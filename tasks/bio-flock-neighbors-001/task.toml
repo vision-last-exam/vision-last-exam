@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-flock-neighbors-001"
+version = "0.1.0"
+description = "Accumulate per-bird neighbor counts over a moving flock."
+keywords = ["vle", "superhuman-vision", "multi-object-tracking", "spatial-aggregation", "flock"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "wikimedia_commons"
+source_id = "File:Flying Birds 1 2022-12-05.webm"
+source_license = "CC-BY-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "3840x1140"
+video_fps = 30.0
+video_duration_sec = 3.533333333
+reward_rule = "Binary pass/fail. Every totals entry must be within 5 of its reference in order, with exact array length."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
