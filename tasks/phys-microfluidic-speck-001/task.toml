@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-microfluidic-speck-001"
+version = "0.1.0"
+description = "Localize a small moving speck in a microfluidic channel at six specified frames."
+keywords = ["vle", "superhuman-vision", "microfluidics", "small-object-localization", "microscopy"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "mdpi"
+source_id = "10.3390/mi14030622, supplementary Video S2"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1024x1024"
+video_fps = 50.0
+video_duration_sec = 10.420000000
+reward_rule = "Binary pass/fail. Every centers entry must be within 2 of its reference in order, with exact array length."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
