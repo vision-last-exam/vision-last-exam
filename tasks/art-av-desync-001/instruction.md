@@ -30,3 +30,5 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   }
 }
 ```
+
+The score is 1 if all six signed offsets are within 40 ms of their respective reference offsets, inclusive. Otherwise it is 0.
