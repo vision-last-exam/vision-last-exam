@@ -1,0 +1,62 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main, Infra-Governance]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate Harbor tasks & registry
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (sparse, skip unchanged media)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/tasks/*/environment/assets/*
+            !/tasks/*/environment/assets/**
+            !/media/**
+          sparse-checkout-cone-mode: false
+
+      - name: Materialize assets for changed tasks on PR
+        if: github.event_name == 'pull_request'
+        run: |
+          set -euo pipefail
+          CHANGED_TASKS=$(git diff --name-only "${{ github.event.pull_request.base.sha }}...HEAD" \
+            | awk -F/ '$1=="tasks" && NF>=3 {print $2}' | sort -u)
+          if [ -n "$CHANGED_TASKS" ]; then
+            sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+            for tid in $CHANGED_TASKS; do
+              if [ -d "tasks/$tid" ]; then
+                echo "Materializing assets for tasks/$tid..."
+                git sparse-checkout add "tasks/$tid/environment/assets"
+              fi
+            done
+          fi
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run full registry & schema check
+        env:
+          PR_LABELS: ${{ toJson(github.event.pull_request.labels.*.name) }}
+        run: python3 scripts/validate_tasks.py
+
+      - name: Run PR scope & changed-task media check
+        if: github.event_name == 'pull_request'
+        env:
+          PR_LABELS: ${{ toJson(github.event.pull_request.labels.*.name) }}
+        run: python3 scripts/validate_tasks.py --pr-base "${{ github.event.pull_request.base.sha }}"
