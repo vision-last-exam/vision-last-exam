@@ -38,7 +38,11 @@ def main():
         return
 
     vals = [pmap.get(k) for k in gt_map]
-    is_bijection = (len(set(vals)) == len(gt_map)) and set(vals) == valid_vals
+    is_bijection = (
+        all(isinstance(v, str) for v in vals)
+        and len(set(vals)) == len(gt_map)
+        and set(vals) == valid_vals
+    )
     correct = sum(1 for k, v in gt_map.items() if pmap.get(k) == v)
     passed = (correct >= gt.get("pass_min_correct", len(gt_map))) and is_bijection
     report["correct"] = correct
