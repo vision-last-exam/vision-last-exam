@@ -1,0 +1,14 @@
+Source media and annotations: Jarosław Nowisz and Michał Kopania (2026),
+A Video Dataset of Shuttlecock-to-Ground Contact Events for Machine
+Learning-Based Detection in Badminton, version 1.0.0.
+https://doi.org/10.5281/zenodo.21984503
+
+The selected images and adapted annotations retain the upstream
+Creative Commons Attribution 4.0 International license (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+See authoring/LICENSE.txt for terms including the disclaimer of warranties.
+
+Changes: selected equal-length windows of grayscale test patches, transposed
+them to upright orientation, tiled them without interpolation, removed source
+identifiers from solver inputs and shifted event indices to window-local time.
+No endorsement by the dataset authors is implied.
