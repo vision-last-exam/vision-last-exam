@@ -1,0 +1,868 @@
+{
+  "benchmark": "Vision's Last Exam (VLE)",
+  "schema_version": "1.0",
+  "releases": {
+    "v0.1": {
+      "frozen": true,
+      "base_commit": "1e2c29a9941868b66825a2082f6587f9905acaef",
+      "released_at": "2026-12-25",
+      "task_count": 122,
+      "tasks": {
+        "art-av-desync-001": {
+          "version": "0.1.0",
+          "domain": "D10 Arts & Media",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "29ea28855ae918d11780cee36f6cae3e01ec4c7e"
+        },
+        "art-av-tapdance-sync-001": {
+          "version": "0.1.0",
+          "domain": "D10 Arts & Media",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "6ff76f34ec1c6b1dfa24f96984cf88b59c1c1cf9"
+        },
+        "art-camera-revisit-001": {
+          "version": "0.1.0",
+          "domain": "D10 Arts & Media",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "58c114f99135dfe83633ef7b1a250585c7a49762"
+        },
+        "art-origami-crease-001": {
+          "version": "0.1.0",
+          "domain": "D10 Arts & Media",
+          "capability": "II. Hyper-Capacity",
+          "modality": "multi_image",
+          "git_tree": "89814c35fd4480d00de96886bece071eda52e1c1"
+        },
+        "art-papercut-count-001": {
+          "version": "0.1.0",
+          "domain": "D10 Arts & Media",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "4a8f0d1c5e8908c2b6e9a09f54954831ccf8fd58"
+        },
+        "art-papercut-pattern-001": {
+          "version": "0.1.0",
+          "domain": "D10 Arts & Media",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "6d76adffe459f38adaf398ce6984c4ad63bf2a40"
+        },
+        "art-papercut-pattern-002": {
+          "version": "0.1.0",
+          "domain": "D10 Arts & Media",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "378a3b40eae80785d4b1ad289b1e48a87acc154b"
+        },
+        "bio-av-horse-gait-sync-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "ed1a37dc042a1dda207cd55e292aa4181103126a"
+        },
+        "bio-bioscan-cryptic-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "7a3ab4166f62484c629c30d2db88db6ef7648b83"
+        },
+        "bio-bird-source-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "cca98e808076c72a9785a16cbfc5544e18066fce"
+        },
+        "bio-canine-attack-anticipation-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "6cc32b87546795f7007ff3acde26e267b5633e44"
+        },
+        "bio-cell-tracking-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "5308761f17ba16897c439644921e14442529b2f9"
+        },
+        "bio-rhesus-microexpr-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "8059444cac086caa1e7cfc52b4e4bf2a79becf11"
+        },
+        "bio-shoal-align-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "d98225398861258962bfe531bc8107bf9b3d4283"
+        },
+        "bio-watermelon-ripeness-001": {
+          "version": "0.1.0",
+          "domain": "D03 Life Sciences & Agri-Food",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "ddc4cff1e855dce015a24a6198853ed2fd068170"
+        },
+        "comm-airwrite-kanji-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "9b280e2ebb9288e066d968f1b20ef6e0752cb7b3"
+        },
+        "comm-cw-keyer-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "aeba68672ec44934d89d13dfed74fd9a1b6a79d9"
+        },
+        "comm-lipread-address-en-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "a6569f875543b16679780ba08d6dc340e630cba7"
+        },
+        "comm-lipread-address-fr-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "65a1187a006e3aa046727ae1ba3a2ffa180142f4"
+        },
+        "comm-lipread-debate-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "2412fbce1f1a009061bed75a7ddf7a7ab9e9e5f1"
+        },
+        "comm-lipread-jp-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "21763e7207fe7ce8fdef816cf1ffc32a9f5a40f6"
+        },
+        "comm-lipread-news-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "e93e505b512aa660820f2b152322d228dbc11d62"
+        },
+        "comm-lipread-ted-en-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "5e3b0f5517dc74e675c714ff28d814508233ea20"
+        },
+        "comm-lipread-vertical-zh-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "0cb557467dbf33b469b50ec65cd27c2c6db136c3"
+        },
+        "comm-morse-paddle-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "18924e973aa033f662470ffdb2b6b4681e12ea84"
+        },
+        "comm-paper-impressions-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "3146178a086b212184e53e449ea7f97bb24e6820"
+        },
+        "comm-penbarrel-audio-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "8982a88ff5abf8bc29716415653a781004b3629c"
+        },
+        "comm-penbarrel-audio-002": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "cc8b9d12915ff293027dd1a923c287636dff3496"
+        },
+        "comm-pentail-write-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "de90ada7fa43bb0f936d5c9b343967b345852ced"
+        },
+        "comm-phone-back-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "b9ff83cf967e7d2f417627e00ac54e576962d17c"
+        },
+        "comm-phone-back-002": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "4b785f420f23cacae2479adc31eae2d72df9e055"
+        },
+        "comm-qwerty-blind-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "a94fbd7187130c3ae5d4cfacc081b31f521694a1"
+        },
+        "comm-signlang-news-001": {
+          "version": "0.1.0",
+          "domain": "D11 Human Communication",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "7414bc736948ccff365c031aa8c81535a91fe5ab"
+        },
+        "forensics-av-forgery-001": {
+          "version": "0.1.0",
+          "domain": "D12 Forensics & Authentication",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "454fab8d17970763e3cc8fd095b1367bdeb06831"
+        },
+        "forensics-ballistics-match-001": {
+          "version": "0.1.0",
+          "domain": "D12 Forensics & Authentication",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "dc60fe5a6ca5978eedd0b57007ac418ab9c58ebf"
+        },
+        "forensics-coin-ping-001": {
+          "version": "0.1.0",
+          "domain": "D12 Forensics & Authentication",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "f0838c0004eeffd48e0b0c6960d29f97c21ac2d4"
+        },
+        "forensics-foley-mismatch-001": {
+          "version": "0.1.0",
+          "domain": "D12 Forensics & Authentication",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "7e1b462cf119cdfa5ad3fa6ca80b1a603338fffe"
+        },
+        "forensics-forensic-splicing-001": {
+          "version": "0.1.0",
+          "domain": "D12 Forensics & Authentication",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "a23a2916e7613e7f5bd42af38668d437da773d01"
+        },
+        "forensics-keystroke-acoustic-001": {
+          "version": "0.1.0",
+          "domain": "D12 Forensics & Authentication",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "dfd834c2f6c8ff69ca58303d33df3228cf0cb1e8"
+        },
+        "game-15puzzle-blind-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "5901fdf47494d4185bb7943075a23097a4576667"
+        },
+        "game-15puzzle-rapid-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "3efd7bed11afcdc199ac8c9b00c5f8ebc25eaa7e"
+        },
+        "game-card-position-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "f6552e8bd5a79545989b0f201c059cb5d44d6037"
+        },
+        "game-card-position-002": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "0ab563076633f5e0a774a0fec3726342f1ca6fa3"
+        },
+        "game-card-shuffle-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "410ce80c961893a9275d90d53e19b0bf1d6bf377"
+        },
+        "game-dice-cup-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "e57afbf57e3cb087e4f916343db57251cd4ca7ee"
+        },
+        "game-dice-cup-002": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "6e378e96ec2bf0294556e6e52945d1f13ca8479d"
+        },
+        "game-dice-cup-003": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "07aecc91482b496afcfa9fee32ad115f4bba7af6"
+        },
+        "game-dice-cup-004": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "f445730edd912aee8048d228237f4ba102b35b14"
+        },
+        "game-hitbox-combo-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "cd3e0f65f565d539d93c8072a6a729835e38913a"
+        },
+        "game-jigsaw-reconstruct-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "dc99d1e11c7c3b276f4e0357aa6144569479e65e"
+        },
+        "game-mahjong-shuffle-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "47f42676dfe88f655dcef50c079578ded55268dd"
+        },
+        "game-marble-collision-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "557b23c4e302e8fc5f559a828d58de6fac310870"
+        },
+        "game-rubik-blind-001": {
+          "version": "0.1.0",
+          "domain": "D08 Games & Magic",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "184903bdf56eb053fb6cc34a77f4f0caa728c2e1"
+        },
+        "geo-blast-distance-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "35627028506ff2f2be53adee6948301d08fcc0b8"
+        },
+        "geo-disaster-damage-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "5516230cef5c332301abe1baf40ccc7e3500e7b4"
+        },
+        "geo-floorplan-tour-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "II. Hyper-Capacity",
+          "modality": "silent_video",
+          "git_tree": "bd69ea685161bff25a566b045b1082ebce661fba"
+        },
+        "geo-geoloc-dslr-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "multi_image",
+          "git_tree": "3dc9f2c3499eae2855477a03b852c0414edb755a"
+        },
+        "geo-geolocation-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "1516e6ac6806527db226b0760dc3c42210c2400d"
+        },
+        "geo-hydraulic-jump-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "32157d27d4722c7a4dc6b757b8342a91e94c7cd2"
+        },
+        "geo-multicam-layout-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "II. Hyper-Capacity",
+          "modality": "multi_image",
+          "git_tree": "462052eb10cb96341a9c4a26bbce5e6f304d4054"
+        },
+        "geo-petrography-xpl-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "1aa9082409b72c8fa245c0b852a82f2c2107c2c8"
+        },
+        "geo-shaketable-drift-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "269ca0ce91c304a44af6ce5c079bde53d0895fcd"
+        },
+        "geo-tile-hollow-001": {
+          "version": "0.1.0",
+          "domain": "D05 Civil & Earth Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "5077cd734461a8a8d3d539237a15e0d85042a3a7"
+        },
+        "ind-av-lathe-sync-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "823e4dc721c51c8eb4709ff7b2fedc6f151dc75b"
+        },
+        "ind-composite-tap-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "1ec2335a9d52ee22fa35de3d77dfac733422240b"
+        },
+        "ind-machine-fault-av-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "4305da65f6acd135f70a88995460fa3116ce3f10"
+        },
+        "ind-mig-welding-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "6b96b2537ef821b15eb80aad64f6e9eda4c17666"
+        },
+        "ind-mvtec-defect-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "54b59c236a733907ca97530df52dd1301da1324a"
+        },
+        "ind-pcb-defect-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "18d0d44230fd8e2fa19128ba3ab43c1413c4a946"
+        },
+        "ind-pulley-phase-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "9a9fcc547aab2e53d25cbc0f1a412c9a2089929d"
+        },
+        "ind-solder-reflow-001": {
+          "version": "0.1.0",
+          "domain": "D04 Industrial Engineering",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "70dfda731aa9c432982666ff172ad28a2158d450"
+        },
+        "med-brain-mri-tumor-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "488a349b661132b2c9653751529403ecc40ba7e8"
+        },
+        "med-cardiac-mri-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "3c1235c2cc316cb5146d0154dceaca12af0a4887"
+        },
+        "med-chest-xray-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "94cf31fb7ecc47b9fede39b16e19d7dea9f837c5"
+        },
+        "med-ctpa-localize-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "bed18a099316e12afbef421e5ec4e66507840003"
+        },
+        "med-dermoscopy-lesion-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "fb84588ad6c3cd05d5edebc396504e5fc1c8bd37"
+        },
+        "med-ecg-auscultation-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "audio_visual",
+          "git_tree": "76793838791725e5bb0b464658910132566ef49e"
+        },
+        "med-fundus-dr-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "multi_image",
+          "git_tree": "aa67090016dc17af1f0851721374724d42728a1e"
+        },
+        "med-respiration-rate-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "2a1bd77f96cdc08c3718b6d8408ae38f61d3277b"
+        },
+        "med-rppg-recovery-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "9bbd6c3c1520b4f976d97e63569203468641bfa1"
+        },
+        "med-rppg-seated-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "7c0a148f7e84bea5ce34719956546a29082ae161"
+        },
+        "med-ultrasound-lesion-001": {
+          "version": "0.1.0",
+          "domain": "D02 Clinical Medicine",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "d0ba167e615896e4e2ccb6a80b77d1acc49afc9e"
+        },
+        "music-erhu-silent-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "487fe09e181972d98b10bb7592636bddd78c5aa6"
+        },
+        "music-guitar-rollingshutter-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "4296b56708a7db9e4f8d76e7db1741f542e2e944"
+        },
+        "music-guitar-tab-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "48f1e83f70c2cc88214c00d0e6c83da67e955ff3"
+        },
+        "music-guitar-tab-002": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "2fec9a3c0e0cf672d3653907cf92aa4bb6ec3b01"
+        },
+        "music-pen-click-song-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "b2b0f1bb7d1f7318db459a3c426cb70c4fece6d6"
+        },
+        "music-penbeat-silent-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "201b0594b06fb9e127e9f361947eeac3d0ce81ae"
+        },
+        "music-piano-silent-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "24d4c8c22fe2544593bdd583d6ecabd0444082da"
+        },
+        "music-piano-silent-002": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "33fd6bd9d20b23db3b812ee9509a84275365a336"
+        },
+        "music-piano-silent-003": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "e818d567b24075293b469c3cfd9cbf9a3380308e"
+        },
+        "music-polyphonic-av-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "1f633729eba90cdb3411294964cecbd3acc1921f"
+        },
+        "music-ripple-song-001": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "d4f3a09850abff0aa641e9bd68b4aec4530eb9d4"
+        },
+        "music-ripple-song-002": {
+          "version": "0.1.0",
+          "domain": "D09 Music & Acoustics",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "69e47675fe858baeee83c4787328a13228534b92"
+        },
+        "phys-balloon-count-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "2c631e6246ddc67dfd6382db41aa9bbdc16a0cf5"
+        },
+        "phys-balloon-count-002": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "3c979d53d784f7498d412bd418260b907251e8fe"
+        },
+        "phys-balloon-count-003": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "b2c5805e3827147b4e54d9e7f0940f60959deb75"
+        },
+        "phys-chladni-video-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "b525d9b7a36ef6c604cfd0838cf2f1d821d5f242"
+        },
+        "phys-fluid-flow-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "d63e17362dfe7a19239a35e08939bf0282451c6a"
+        },
+        "phys-focus-distance-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "717e9c4bfaa1bcc6bde309eefff6bb211f4a60c7"
+        },
+        "phys-hidden-prop-av-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "7b17d29dac8e2c460fce64ef119ace59cfa90813"
+        },
+        "phys-honeycomb-pressure-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "multi_image",
+          "git_tree": "7ff6ea128d3861442539c4b04683ce342d036883"
+        },
+        "phys-photoelastic-stress-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "d95b28c8798561fd42301aea229323a8d1699e40"
+        },
+        "phys-pour-volume-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "2980fec97704b7cc960eb809d1fbbea6c57415fc"
+        },
+        "phys-pour-volume-002": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "6784249c4331aa6ef676aa721f7ef00451c9395d"
+        },
+        "phys-tempnoise-read-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "9941f9e9f424a2dd19d3f9605ac29da8648c3c30"
+        },
+        "phys-windtunnel-wake-001": {
+          "version": "0.1.0",
+          "domain": "D01 Physical Sciences",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "c58569c7a22de04be7cf712db411d858827ee66f"
+        },
+        "sport-badminton-tension-001": {
+          "version": "0.1.0",
+          "domain": "D07 Competitive Sports",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "437d01fe9c64ec09a0e2cb5054995127b9bbcb05"
+        },
+        "sport-cueball-leave-001": {
+          "version": "0.1.0",
+          "domain": "D07 Competitive Sports",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "50caac035638ad73776f3bf5ae1ab6eb33b3f1fd"
+        },
+        "sport-snooker-multicushion-001": {
+          "version": "0.1.0",
+          "domain": "D07 Competitive Sports",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "a7df00691652cf4222ebeefb6b95869599c9215e"
+        },
+        "sport-tennis-serve-001": {
+          "version": "0.1.0",
+          "domain": "D07 Competitive Sports",
+          "capability": "III. Super-Decoding",
+          "modality": "audio_visual",
+          "git_tree": "0d2e0bab5e29179b953bfa147d0e827cd0011468"
+        },
+        "sport-tt-spin-001": {
+          "version": "0.1.0",
+          "domain": "D07 Competitive Sports",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "188f447a6a581f6687801f6ef65b5940cec04517"
+        },
+        "trans-f1-speed-001": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "c34737a2b8381ee8749f4a8a3365c1fe304a4db3"
+        },
+        "trans-fpv-heading-001": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "f7468622ca5039b7ae283863aaa1683cd9e5f7e7"
+        },
+        "trans-rail-speed-001": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "26e675f5b77ca26cdab0c036587eadf9c6a4262b"
+        },
+        "trans-rally-speed-001": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "f5abfcee33566251c16a3cad82265019567cb43a"
+        },
+        "trans-rally-speed-002": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "964798a8701a8992c222857f8358b48c74c9c7d1"
+        },
+        "trans-rover-slip-001": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "7356145a4a3d2e4c4a3d2dd8805672aaa137e39b"
+        },
+        "trans-superzoom-text-001": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "7dc17df68232cb4ce074c23c5ed3b591b4b32f56"
+        },
+        "trans-superzoom-text-002": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "471fe9b269ddeb5eaff35a141919f933379aec38"
+        },
+        "trans-superzoom-text-003": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "I. Micro-Perception",
+          "modality": "silent_video",
+          "git_tree": "6983e26a6db69f04e36eb06261e444e972b373c1"
+        },
+        "trans-uav-gravity-accel-001": {
+          "version": "0.1.0",
+          "domain": "D06 Transportation & Aerospace",
+          "capability": "III. Super-Decoding",
+          "modality": "silent_video",
+          "git_tree": "be3f8813bb7c409ee5ce151234e79a61f1189495"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Task scripts and Dockerfiles run in Linux containers; enforce LF line endings across platforms.
+*.sh text eol=lf
+*.py text eol=lf
+Dockerfile* text eol=lf
