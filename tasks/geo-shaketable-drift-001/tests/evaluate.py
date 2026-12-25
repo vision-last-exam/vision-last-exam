@@ -2,6 +2,7 @@
 """Strict evaluator for geo-shaketable-drift-001."""
 import argparse
 import json
+from fractions import Fraction
 from pathlib import Path
 
 
@@ -37,11 +38,10 @@ def main():
         return
 
     ref_order = [int(x) for x in gt["ascending_frequency_order"]]
-    try:
-        pred_order = [int(x) for x in ans.get("ascending_frequency_order", [])]
-    except Exception:
-        pred_order = []
-    order_ok = (pred_order == ref_order)
+    pred_order = ans.get("ascending_frequency_order")
+    order_ok = (isinstance(pred_order, list)
+                and all(type(x) is int for x in pred_order)
+                and pred_order == ref_order)
 
     tol = float(gt.get("freq_tol_hz", 0.20))
     freqs_pred = ans.get("run_frequencies_hz")
@@ -52,7 +52,7 @@ def main():
             try:
                 val = float(freqs_pred[rid])
                 err = abs(val - float(ref_hz))
-                ok = err <= tol
+                ok = abs(Fraction(str(val)) - Fraction(str(ref_hz))) <= Fraction(str(tol))
                 freq_checks[rid] = {"pred": val, "ref": ref_hz, "err_hz": round(err, 3), "ok": ok}
                 if not ok:
                     all_freqs_ok = False
@@ -62,7 +62,7 @@ def main():
 
     res_pred = ans.get("resonance_runs")
     res_ok = isinstance(res_pred, dict) and all(
-        str(k) in res_pred and int(res_pred[k]) == int(v)
+        type(res_pred.get(k)) is int and res_pred[k] == v
         for k, v in gt["resonance_runs"].items()
     )
 
