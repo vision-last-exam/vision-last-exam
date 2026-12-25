@@ -4,7 +4,7 @@
   "releases": {
     "v0.1": {
       "frozen": true,
-      "base_commit": "1e2c29a9941868b66825a2082f6587f9905acaef",
+      "base_commit": "0238621028e4d8c03dd7e3b1a57079b802209072",
       "released_at": "2026-12-25",
       "task_count": 122,
       "tasks": {
@@ -83,7 +83,7 @@
           "domain": "D03 Life Sciences & Agri-Food",
           "capability": "I. Micro-Perception",
           "modality": "silent_video",
-          "git_tree": "6cc32b87546795f7007ff3acde26e267b5633e44"
+          "git_tree": "9ff91bad7f942f5d81e65cf61328d4d04cfc1d12"
         },
         "bio-cell-tracking-001": {
           "version": "0.1.0",
@@ -97,7 +97,7 @@
           "domain": "D03 Life Sciences & Agri-Food",
           "capability": "I. Micro-Perception",
           "modality": "silent_video",
-          "git_tree": "8059444cac086caa1e7cfc52b4e4bf2a79becf11"
+          "git_tree": "7a45f08c8d2587ed93448d7afdc8040cda6091cb"
         },
         "bio-shoal-align-001": {
           "version": "0.1.0",
