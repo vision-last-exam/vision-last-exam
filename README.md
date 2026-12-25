@@ -10,6 +10,7 @@
   <a href="https://vision-last-exam.github.io/#results">Leaderboard</a> &nbsp;·&nbsp;
   <a href="tasks/README.md">Task Suite (122)</a> &nbsp;·&nbsp;
   <a href="https://harborframework.com/">Harbor 1.4</a> &nbsp;·&nbsp;
+  <a href="#contributing">Contributing</a> &nbsp;·&nbsp;
   <a href="#community">Community</a>
 </p>
 
@@ -275,6 +276,16 @@ If you use Vision's Last Exam (VLE) in your research, please cite:
   howpublished = {\url{https://github.com/vision-last-exam/vision-last-exam}}
 }
 ```
+
+## Contributing
+
+**Vision's Last Exam** is maintained as a **continuous, community-driven benchmark** and welcomes long-term task contributions from researchers and domain experts:
+
+- **New Tasks via Pull Requests, Task Feedback via Issues:** New tasks follow the standard Harbor 1.4 directory contract (`tasks/<domain>-<task>-<nnn>/`) with objective ground truth, deterministic binary `{0, 1}` verification, and a verified `oracle` solution. To report a bug, grading issue, or takedown request on an existing task, please [open an issue](https://github.com/vision-last-exam/vision-last-exam/issues/new).
+- **Release Policy:** Release `v0.1` (**122 tasks**) is frozen as a stable evaluation baseline. Approved community task PRs are merged continuously into the repository and promoted into versioned releases (`v0.2+`) with batched leaderboard evaluations.
+- **Attribution & Co-Authorship Rules:** Contributors whose tasks ship in an official release are credited in the release notes and repository citation, and substantial contributors are eligible for **paper and release co-authorship**.
+
+> **Coming Soon:** Detailed **PR submission guidelines (`CONTRIBUTING.md`)**, automated task validation checks, the **`v0.2+` release roadmap**, and **co-authorship criteria** will be published shortly. Feel free to join our [Community](#community) in the meantime to discuss task ideas.
 
 ## Community
 

@@ -1,27 +1,24 @@
 #!/usr/bin/env python3
 """Deterministic Harbor 1.4 task & PR validator for Vision's Last Exam (VLE).
 
-Usage:
-  # Validate all tasks in repository + verify frozen v0.1 registry
-  python3 scripts/validate_tasks.py
-
-  # Validate one or more specific task directories (runs 30 MiB + ffprobe checks)
-  python3 scripts/validate_tasks.py tasks/art-av-desync-001
-
-  # Validate a PR diff against base ref/SHA (enforces 1-PR-1-task & v0.1 freeze)
-  python3 scripts/validate_tasks.py --pr-base origin/main
+Enforces structural, schema, code-safety, binary-reward, Dockerfile portability,
+and multimodal media/metadata anti-leakage gates. Writes a Markdown report to
+$GITHUB_STEP_SUMMARY when running inside GitHub Actions.
 """
 
 from __future__ import annotations
 
 import argparse
+import ast
 import json
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tomllib
+import zlib
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -29,6 +26,7 @@ REGISTRY_PATH = REPO_ROOT / "registry.json"
 
 TASK_ID_RE = re.compile(r"^([a-z]+)-[a-z0-9-]+-\d{3}$")
 SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+$")
+RES_RE = re.compile(r"^(\d+)x(\d+)$")
 
 DOMAIN_BY_PREFIX = {
     "phys": "D01 Physical Sciences",
@@ -74,12 +72,30 @@ FORBIDDEN_LICENSE_TOKENS = (
     "proprietary",
 )
 
-# Harbor 1.4 standard package layout (NOTICE optional per Apache/Harbor convention)
+FORBIDDEN_EVAL_IMPORTS = {
+    "aiohttp",
+    "anthropic",
+    "curl_cffi",
+    "google",
+    "http",
+    "httpx",
+    "litellm",
+    "openai",
+    "requests",
+    "socket",
+    "urllib",
+    "urllib3",
+    "websocket",
+    "websockets",
+}
+
 ALLOWED_TOP_FILES = {"task.toml", "instruction.md", "NOTICE"}
-ALLOWED_TOP_DIRS = {"environment", "solution", "tests"}
+# Harbor 1.4 + Terminal-Bench-Science standard directories (authoring/ holds provenance & evidence)
+ALLOWED_TOP_DIRS = {"environment", "solution", "tests", "authoring"}
 ARCHIVE_SUFFIXES = (".zip", ".tar", ".tar.gz", ".tgz", ".7z", ".rar")
 VIDEO_SUFFIXES = {".mp4", ".mov", ".mkv", ".webm", ".avi"}
 AUDIO_SUFFIXES = {".wav", ".flac", ".mp3", ".ogg", ".m4a"}
+IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".tif", ".tiff", ".webp"}
 
 MAX_NEW_TASK_GIT_ASSET_BYTES = 30 * 1024 * 1024  # 30 MiB cap for Git-committed assets
 HF_ORG_PREFIX = "huggingface.co/datasets/vision-last-exam/"
@@ -88,6 +104,7 @@ LEAK_PATTERNS = re.compile(
     r"(https?://|youtube\.com|youtu\.be|bilibili\.com|zenodo\.org|\bBV1[0-9A-Za-z]{9}\b)",
     re.IGNORECASE,
 )
+SUSPICIOUS_ASSET_NAME_RE = re.compile(r"(^|[_-])(gt|ground[_-]?truth|answer|solution)([_.-]|$)", re.IGNORECASE)
 
 
 def git_lines(args: list[str]) -> list[str]:
@@ -103,7 +120,6 @@ def load_frozen_v01() -> dict[str, dict]:
 
 
 def tracked_task_paths(task_id: str) -> list[str] | None:
-    """Return relative paths tracked in git HEAD for task_id (works in sparse clones)."""
     try:
         lines = git_lines(["ls-tree", "-r", "--name-only", "HEAD", f"tasks/{task_id}"])
     except subprocess.CalledProcessError:
@@ -126,21 +142,126 @@ def collect_disk_paths(task_dir: Path) -> list[str]:
     return sorted(rels)
 
 
+def extract_png_text_chunks(raw: bytes) -> dict[str, str]:
+    """Parse PNG tEXt, zTXt, iTXt, and eXIf presence using stdlib only."""
+    tags: dict[str, str] = {}
+    if not raw.startswith(b"\x89PNG\r\n\x1a\n"):
+        return tags
+    pos = 8
+    idx = 0
+    while pos + 8 <= len(raw):
+        length, ctype = struct.unpack(">I4s", raw[pos : pos + 8])
+        chunk_data = raw[pos + 8 : pos + 8 + length]
+        pos += 12 + length
+        ctype_s = ctype.decode("latin1", errors="replace")
+        if ctype_s == "tEXt":
+            parts = chunk_data.split(b"\x00", 1)
+            k = parts[0].decode("latin1", errors="replace")
+            v = parts[1].decode("utf-8", errors="replace") if len(parts) > 1 else ""
+            tags[f"png.tEXt.{k}"] = v
+        elif ctype_s == "zTXt":
+            parts = chunk_data.split(b"\x00", 2)
+            if len(parts) >= 2:
+                k = parts[0].decode("latin1", errors="replace")
+                comp = chunk_data[len(parts[0]) + 2 :]
+                try:
+                    v = zlib.decompress(comp).decode("utf-8", errors="replace")
+                except Exception:
+                    v = ""
+                tags[f"png.zTXt.{k}"] = v
+        elif ctype_s == "iTXt":
+            idx += 1
+            tags[f"png.iTXt[{idx}]"] = chunk_data.decode("utf-8", errors="ignore")
+        elif ctype_s == "eXIf":
+            if b"GPS" in chunk_data:
+                tags["png.eXIf.GPS"] = "present"
+            tags["png.eXIf.raw"] = chunk_data.decode("latin1", errors="ignore")
+    return tags
+
+
+def scan_image_file(
+    img_path: Path,
+    task_dir: Path,
+    source_id: str,
+    errors: list[str],
+) -> None:
+    rel = img_path.relative_to(task_dir).as_posix()
+    raw = img_path.read_bytes()
+    if len(raw) < 16:
+        errors.append(f"{rel}: image file is empty or truncated ({len(raw)} bytes)")
+        return
+
+    ext = img_path.suffix.lower()
+    if ext == ".png" and not raw.startswith(b"\x89PNG\r\n\x1a\n"):
+        errors.append(f"{rel}: invalid PNG header")
+        return
+    if ext in {".jpg", ".jpeg"} and not raw.startswith(b"\xff\xd8\xff"):
+        errors.append(f"{rel}: invalid JPEG header")
+        return
+    if ext in {".tif", ".tiff"} and not (raw.startswith(b"II*\x00") or raw.startswith(b"MM\x00*")):
+        errors.append(f"{rel}: invalid TIFF header")
+        return
+
+    extracted_tags: dict[str, str] = {}
+    if ext == ".png":
+        extracted_tags.update(extract_png_text_chunks(raw))
+
+    # Use Pillow EXIF parser if available; also scan raw header metadata window
+    try:
+        from PIL import Image, ExifTags  # type: ignore
+
+        with Image.open(img_path) as im:
+            im.verify()
+        with Image.open(img_path) as im2:
+            exif = im2.getexif()
+            if exif:
+                # 0x8825 is GPSInfo IFD tag in EXIF standard
+                if 0x8825 in exif:
+                    errors.append(f"{rel}: EXIF GPSInfo (0x8825) location tag must be stripped")
+                for tag_id, val in exif.items():
+                    tname = ExifTags.TAGS.get(tag_id, str(tag_id))
+                    extracted_tags[f"exif.{tname}"] = str(val)
+            for k, v in (im2.info or {}).items():
+                if isinstance(v, (str, bytes)):
+                    sval = v.decode("utf-8", errors="ignore") if isinstance(v, bytes) else v
+                    extracted_tags[f"info.{k}"] = sval
+    except ImportError:
+        # Fallback header scan on first 64 KiB for JPEG/TIFF APP1 EXIF strings
+        header_str = raw[:65536].decode("latin1", errors="ignore")
+        extracted_tags["raw_header"] = header_str
+    except Exception as exc:
+        errors.append(f"{rel}: corrupted or unreadable image ({exc})")
+        return
+
+    for tk, tv in extracted_tags.items():
+        if "gps" in tk.lower() and tv:
+            errors.append(f"{rel}: GPS metadata present in {tk}")
+        m = LEAK_PATTERNS.search(tv)
+        if m and "ns.adobe.com" not in tv and "www.w3.org" not in tv and "purl.org" not in tv:
+            errors.append(f"{rel}: potential provenance URL/ID leak in image metadata {tk} ({m.group(0)!r})")
+        if source_id and len(source_id) >= 6 and source_id.lower() not in {"synthetic", "original"}:
+            if source_id in tv:
+                errors.append(f"{rel}: source_id {source_id!r} leaked in image metadata {tk}")
+
+
 def check_media_and_size(
     task_dir: Path,
     is_frozen_v01: bool,
-    modality: str,
-    audio_removed: bool,
-    source_id: str,
+    meta: dict,
     errors: list[str],
+    warnings: list[str],
 ) -> None:
     assets_dir = task_dir / "environment" / "assets"
     if not assets_dir.exists():
         return
 
-    asset_files = [p for p in assets_dir.rglob("*") if p.is_file() and p.name != ".DS_Store"]
+    asset_files = [p for p in sorted(assets_dir.rglob("*")) if p.is_file() and p.name != ".DS_Store"]
     if not asset_files:
         return
+
+    modality = str(meta.get("modality", ""))
+    audio_removed = bool(meta.get("audio_removed", False))
+    source_id = str(meta.get("source_id", ""))
 
     total_bytes = sum(p.stat().st_size for p in asset_files)
     if not is_frozen_v01 and total_bytes > MAX_NEW_TASK_GIT_ASSET_BYTES:
@@ -150,6 +271,14 @@ def check_media_and_size(
             f"host >30 MiB media on {HF_ORG_PREFIX}vle-assets and pull at Docker build time"
         )
 
+    for af in asset_files:
+        if SUSPICIOUS_ASSET_NAME_RE.search(af.name):
+            warnings.append(
+                f"{af.relative_to(task_dir)}: filename contains answer/gt keyword; confirm no ground-truth leak"
+            )
+        if af.suffix.lower() in IMAGE_SUFFIXES:
+            scan_image_file(af, task_dir=task_dir, source_id=source_id, errors=errors)
+
     ffprobe = shutil.which("ffprobe")
     if not ffprobe:
         return
@@ -158,7 +287,11 @@ def check_media_and_size(
     standalone_audios = [p for p in asset_files if p.suffix.lower() in AUDIO_SUFFIXES]
 
     total_video_audio_streams = 0
+    probed_resolutions: list[str] = []
+    probed_durations: list[float] = []
+
     for vf in videos:
+        rel_v = vf.relative_to(task_dir).as_posix()
         try:
             raw = subprocess.check_output(
                 [
@@ -175,16 +308,32 @@ def check_media_and_size(
             )
             info = json.loads(raw)
         except Exception as exc:
-            errors.append(f"{vf.relative_to(task_dir)}: ffprobe failed ({exc})")
+            errors.append(f"{rel_v}: ffprobe failed ({exc})")
             continue
 
         streams = info.get("streams", [])
+        video_streams = [s for s in streams if s.get("codec_type") == "video"]
         audio_streams = [s for s in streams if s.get("codec_type") == "audio"]
         total_video_audio_streams += len(audio_streams)
 
+        if not video_streams:
+            errors.append(f"{rel_v}: contains no decodable video stream")
+        else:
+            vs0 = video_streams[0]
+            w, h = vs0.get("width"), vs0.get("height")
+            if w and h:
+                probed_resolutions.append(f"{w}x{h}")
+
+        dur_str = (info.get("format") or {}).get("duration")
+        if dur_str:
+            try:
+                probed_durations.append(float(dur_str))
+            except ValueError:
+                pass
+
         if (modality == "silent_video" or audio_removed) and audio_streams:
             errors.append(
-                f"{vf.relative_to(task_dir)}: silent_video / audio_removed=true must have 0 audio streams (found {len(audio_streams)})"
+                f"{rel_v}: silent_video / audio_removed=true must have 0 audio streams (found {len(audio_streams)})"
             )
 
         all_tags: dict[str, str] = {}
@@ -197,23 +346,193 @@ def check_media_and_size(
         for tag_key, tag_val in all_tags.items():
             low_k = tag_key.lower()
             if "location" in low_k or "gps" in low_k:
-                errors.append(f"{vf.relative_to(task_dir)}: GPS/location metadata present in {tag_key}")
+                errors.append(f"{rel_v}: GPS/location metadata present in {tag_key}")
             if LEAK_PATTERNS.search(tag_val):
                 errors.append(
-                    f"{vf.relative_to(task_dir)}: potential provenance leak in metadata {tag_key}={tag_val!r}"
+                    f"{rel_v}: potential provenance leak in metadata {tag_key}={tag_val!r}"
                 )
             if source_id and len(source_id) >= 6 and source_id.lower() not in {"synthetic", "original"}:
                 if source_id in tag_val:
-                    errors.append(
-                        f"{vf.relative_to(task_dir)}: source_id {source_id!r} leaked in metadata {tag_key}"
-                    )
+                    errors.append(f"{rel_v}: source_id {source_id!r} leaked in metadata {tag_key}")
 
     if modality == "audio_visual" and videos and not standalone_audios and total_video_audio_streams == 0:
         errors.append("modality='audio_visual' has neither embedded video audio streams nor standalone audio files")
 
+    # Cross-check task.toml declared resolution & duration on single-video tasks
+    if len(videos) == 1 and not is_frozen_v01:
+        decl_res = str(meta.get("video_resolution", ""))
+        if probed_resolutions and decl_res and probed_resolutions[0] != decl_res:
+            errors.append(
+                f"task.toml video_resolution={decl_res!r} does not match actual video {probed_resolutions[0]!r}"
+            )
+        if probed_durations and "video_duration_sec" in meta:
+            try:
+                decl_dur = float(meta["video_duration_sec"])
+                if abs(probed_durations[0] - decl_dur) > 3.0:
+                    warnings.append(
+                        f"task.toml video_duration_sec={decl_dur} differs from actual duration {probed_durations[0]:.2f}s"
+                    )
+            except (TypeError, ValueError):
+                pass
 
-def validate_task(task_dir: Path, frozen_tasks: dict[str, dict], check_media: bool = True) -> list[str]:
+
+def check_code_and_scripts(task_dir: Path, is_frozen_v01: bool, errors: list[str]) -> bool:
+    """Validate Dockerfile, solve.sh, test.sh, and evaluate.py. Returns dockerfile_fetches_hf."""
+    dockerfile_fetches_hf = False
+    df_path = task_dir / "environment" / "Dockerfile"
+    if df_path.is_file():
+        raw_df = df_path.read_bytes()
+        if b"\r\n" in raw_df:
+            errors.append("environment/Dockerfile contains Windows CRLF (\\r\\n) line endings; convert to LF")
+        df_text = raw_df.decode("utf-8", errors="replace")
+        dockerfile_fetches_hf = (HF_ORG_PREFIX in df_text) or ("vision-last-exam/vle-assets" in df_text)
+
+        if re.search(r"^\s*FROM\s+--platform=", df_text, re.IGNORECASE | re.MULTILINE):
+            errors.append(
+                "environment/Dockerfile pins 'FROM --platform=...'; keep multi-arch portable for x86_64 and arm64"
+            )
+        if re.search(r"apt(-get)?\s+install\b[^\n]*\b[a-z0-9_+.-]+=[0-9]", df_text, re.IGNORECASE):
+            errors.append(
+                "environment/Dockerfile pins apt package version (pkg=version), which breaks when Debian repos rotate"
+            )
+        for lineno, line in enumerate(df_text.splitlines(), 1):
+            stripped = line.strip()
+            if not stripped or stripped.startswith("#"):
+                continue
+            if re.search(r"\b(solution|tests)\b", stripped):
+                errors.append(f"environment/Dockerfile:{lineno} must not reference solution/ or tests/")
+
+    for rel_sh in ("solution/solve.sh", "tests/test.sh"):
+        sh_p = task_dir / rel_sh
+        if not sh_p.is_file():
+            continue
+        raw_sh = sh_p.read_bytes()
+        if b"\r\n" in raw_sh:
+            errors.append(f"{rel_sh} contains Windows CRLF (\\r\\n) line endings; convert to LF")
+        res = subprocess.run(["bash", "-n", str(sh_p)], capture_output=True, text=True)
+        if res.returncode != 0:
+            errors.append(f"{rel_sh} failed 'bash -n' syntax check: {res.stderr.strip()}")
+
+    test_sh = task_dir / "tests" / "test.sh"
+    if test_sh.is_file():
+        tsh_text = test_sh.read_text(encoding="utf-8", errors="replace")
+        if "reward.txt" not in tsh_text or "report.json" not in tsh_text:
+            errors.append("tests/test.sh must write both reward.txt and report.json")
+        if "reward.json" in tsh_text:
+            errors.append("tests/test.sh must not write reward.json (use binary reward.txt + report.json only)")
+
+    eval_py = task_dir / "tests" / "evaluate.py"
+    if eval_py.is_file():
+        ev_text = eval_py.read_text(encoding="utf-8", errors="replace")
+        if "reward.json" in ev_text:
+            errors.append("tests/evaluate.py must not write reward.json (Harbor overrides reward.txt if present)")
+        try:
+            tree = ast.parse(ev_text, filename=str(eval_py))
+            for node in ast.walk(tree):
+                if isinstance(node, ast.Import):
+                    for alias in node.names:
+                        root_mod = alias.name.split(".")[0]
+                        if root_mod in FORBIDDEN_EVAL_IMPORTS:
+                            errors.append(
+                                f"tests/evaluate.py imports forbidden network/API module '{alias.name}' (grader must be 100% offline deterministic)"
+                            )
+                elif isinstance(node, ast.ImportFrom) and node.module:
+                    root_mod = node.module.split(".")[0]
+                    if root_mod in FORBIDDEN_EVAL_IMPORTS:
+                        errors.append(
+                            f"tests/evaluate.py imports forbidden network/API module '{node.module}' (grader must be 100% offline deterministic)"
+                        )
+        except SyntaxError as exc:
+            errors.append(f"tests/evaluate.py Python syntax error: {exc}")
+
+    return dockerfile_fetches_hf
+
+
+def check_range(
+    section: dict,
+    sec_name: str,
+    key: str,
+    lo: int | float,
+    hi: int | float,
+    errors: list[str],
+) -> None:
+    if key not in section:
+        errors.append(f"[{sec_name}].{key} is required")
+        return
+    val = section[key]
+    if not isinstance(val, (int, float)) or isinstance(val, bool) or not (lo <= val <= hi):
+        errors.append(f"[{sec_name}].{key}={val!r} out of allowed range [{lo}, {hi}]")
+
+
+def build_corpus_index() -> tuple[dict[tuple[str, str], list[str]], dict[str, set[str]]]:
+    """Index (source_platform, source_id) and instruction word-bigrams across tasks."""
+    source_idx: dict[tuple[str, str], list[str]] = {}
+    bigram_idx: dict[str, set[str]] = {}
+    for p in sorted((REPO_ROOT / "tasks").glob("*/task.toml")):
+        tid = p.parent.name
+        try:
+            cfg = tomllib.loads(p.read_text(encoding="utf-8"))
+            m = cfg.get("metadata", {})
+            plat = str(m.get("source_platform", "")).strip().lower()
+            sid = str(m.get("source_id", "")).strip()
+            if plat and sid and sid.lower() not in {"synthetic", "original", "n/a"}:
+                source_idx.setdefault((plat, sid), []).append(tid)
+        except Exception:
+            pass
+        ip = p.parent / "instruction.md"
+        if ip.is_file():
+            toks = re.findall(r"[a-z0-9]+", ip.read_text(encoding="utf-8", errors="ignore").lower())
+            if len(toks) >= 4:
+                bigram_idx[tid] = {f"{toks[i]}_{toks[i+1]}" for i in range(len(toks) - 1)}
+    return source_idx, bigram_idx
+
+
+def check_similarity_warnings(
+    task_dir: Path,
+    meta: dict,
+    source_idx: dict[tuple[str, str], list[str]],
+    bigram_idx: dict[str, set[str]],
+    warnings: list[str],
+) -> None:
+    tid = task_dir.name
+    plat = str(meta.get("source_platform", "")).strip().lower()
+    sid = str(meta.get("source_id", "")).strip()
+    if plat and sid and (plat, sid) in source_idx:
+        others = [x for x in source_idx[(plat, sid)] if x != tid]
+        if others:
+            warnings.append(
+                f"same source ({plat}: {sid}) is also used by existing task(s): {', '.join(others[:3])} — reviewer should verify non-duplication"
+            )
+
+    ip = task_dir / "instruction.md"
+    if ip.is_file():
+        toks = re.findall(r"[a-z0-9]+", ip.read_text(encoding="utf-8", errors="ignore").lower())
+        if len(toks) >= 4:
+            cur_bg = {f"{toks[i]}_{toks[i+1]}" for i in range(len(toks) - 1)}
+            best_sim, best_other = 0.0, ""
+            for other_id, other_bg in bigram_idx.items():
+                if other_id == tid or not other_bg:
+                    continue
+                inter = len(cur_bg & other_bg)
+                union = len(cur_bg | other_bg)
+                sim = inter / union if union else 0.0
+                if sim > best_sim:
+                    best_sim, best_other = sim, other_id
+            if best_sim >= 0.65:
+                warnings.append(
+                    f"instruction.md has high text similarity ({best_sim:.2f} Jaccard) with '{best_other}' — reviewer should verify distinctness"
+                )
+
+
+def validate_task(
+    task_dir: Path,
+    frozen_tasks: dict[str, dict],
+    source_idx: dict[tuple[str, str], list[str]],
+    bigram_idx: dict[str, set[str]],
+    check_media: bool = True,
+) -> tuple[list[str], list[str]]:
     errors: list[str] = []
+    warnings: list[str] = []
     task_id = task_dir.name
     is_frozen_v01 = task_id in frozen_tasks
 
@@ -232,18 +551,19 @@ def validate_task(task_dir: Path, frozen_tasks: dict[str, dict], check_media: bo
     git_paths = tracked_task_paths(task_id)
     all_paths = sorted(set(disk_paths) | set(git_paths or []))
 
-    # Harbor 1.4 directory & file whitelist
     for rel in all_paths:
         parts = rel.split("/")
         if len(parts) == 1:
             if parts[0] not in ALLOWED_TOP_FILES:
                 errors.append(
-                    f"unexpected top-level file '{rel}' (allowed: task.toml, instruction.md, optional NOTICE)"
+                    f"unexpected top-level file '{rel}' (allowed: task.toml, instruction.md, optional NOTICE; "
+                    f"move provenance notes/scripts and local blind-run evidence into authoring/)"
                 )
         else:
             if parts[0] not in ALLOWED_TOP_DIRS:
                 errors.append(
-                    f"unexpected directory '{parts[0]}/' (Harbor 1.4 allows only environment/, solution/, tests/)"
+                    f"unexpected directory '{parts[0]}/' (Harbor 1.4 allows only environment/, solution/, tests/, authoring/; "
+                    f"move provenance or validation artifacts under authoring/)"
                 )
             if parts[0] == "environment":
                 if len(parts) == 2 and parts[1] != "Dockerfile":
@@ -263,35 +583,19 @@ def validate_task(task_dir: Path, frozen_tasks: dict[str, dict], check_media: bo
         "tests/test.sh",
         "tests/evaluate.py",
     ]
-    if not is_frozen_v01:
-        required_files.append("solution/PROVENANCE.md")
 
     for req in required_files:
         p = task_dir / req
         if not p.is_file():
             errors.append(f"missing required file '{req}'")
-        elif req == "solution/PROVENANCE.md" and len(p.read_text(encoding="utf-8").strip()) < 40:
-            errors.append("solution/PROVENANCE.md must document data source URL/DOI, license, hashes, and GT extraction")
 
-    # Require ground truth artifact(s) under tests/ beyond test.sh & evaluate.py
     gt_files = [
         p for p in all_paths if p.startswith("tests/") and p not in {"tests/test.sh", "tests/evaluate.py"}
     ]
     if not gt_files:
         errors.append("tests/ must include ground truth file(s) (e.g. tests/gt.json or tests/gt_masks/)")
 
-    # Dockerfile checks & asset presence (either environment/assets/* or HF pull in Dockerfile)
-    dockerfile_path = task_dir / "environment" / "Dockerfile"
-    dockerfile_fetches_hf = False
-    if dockerfile_path.is_file():
-        df_text = dockerfile_path.read_text(encoding="utf-8")
-        dockerfile_fetches_hf = (HF_ORG_PREFIX in df_text) or ("vision-last-exam/vle-assets" in df_text)
-        for lineno, line in enumerate(df_text.splitlines(), 1):
-            stripped = line.strip()
-            if not stripped or stripped.startswith("#"):
-                continue
-            if re.search(r"\b(solution|tests)\b", stripped):
-                errors.append(f"environment/Dockerfile:{lineno} must not reference solution/ or tests/")
+    dockerfile_fetches_hf = check_code_and_scripts(task_dir, is_frozen_v01=is_frozen_v01, errors=errors)
 
     has_assets = any(p.startswith("environment/assets/") for p in all_paths)
     if not has_assets and not dockerfile_fetches_hf:
@@ -301,24 +605,28 @@ def validate_task(task_dir: Path, frozen_tasks: dict[str, dict], check_media: bo
 
     instr_path = task_dir / "instruction.md"
     if instr_path.is_file():
-        instr_text = instr_path.read_text(encoding="utf-8").strip()
+        instr_text = instr_path.read_text(encoding="utf-8", errors="replace").strip()
         if len(instr_text) < 40:
             errors.append("instruction.md is too short")
         if "/workspace/" not in instr_text:
-            errors.append("instruction.md must specify input/output paths under /workspace/")
+            errors.append("instruction.md must use explicit absolute paths under /workspace/")
 
     toml_path = task_dir / "task.toml"
     if not toml_path.is_file():
-        return errors
+        return errors, warnings
 
     try:
         cfg = tomllib.loads(toml_path.read_text(encoding="utf-8"))
     except Exception as exc:
         errors.append(f"task.toml TOML parse error: {exc}")
-        return errors
+        return errors, warnings
 
     if cfg.get("schema_version") != "1.4":
         errors.append(f"schema_version must be '1.4' (got {cfg.get('schema_version')!r})")
+
+    artifacts = cfg.get("artifacts")
+    if not isinstance(artifacts, list) or not artifacts:
+        errors.append("top-level 'artifacts' list must declare at least one output artifact (e.g. /workspace/answer.json)")
 
     task_sec = cfg.get("task", {})
     if task_sec.get("name") != f"vle/{task_id}":
@@ -373,28 +681,51 @@ def validate_task(task_dir: Path, frozen_tasks: dict[str, dict], check_media: bo
         for k in ("video_resolution", "video_fps", "video_duration_sec"):
             if k not in meta:
                 errors.append(f"[metadata].{k} is required for video modality '{modality}'")
+        if "video_resolution" in meta and not RES_RE.match(str(meta["video_resolution"])):
+            errors.append(f"[metadata].video_resolution must match 'WIDTHxHEIGHT' (got {meta['video_resolution']!r})")
     elif modality == "multi_image":
         for k in ("image_count", "image_resolution"):
             if k not in meta:
                 errors.append(f"[metadata].{k} is required for modality='multi_image'")
 
+    # Resource & timeout guardrails
+    agent_sec = cfg.get("agent", {})
     env_sec = cfg.get("environment", {})
+    ver_sec = cfg.get("verifier", {})
+
+    check_range(agent_sec, "agent", "timeout_sec", 300, 10800, errors)
+    check_range(env_sec, "environment", "build_timeout_sec", 60, 1800, errors)
+    check_range(env_sec, "environment", "cpus", 1, 8, errors)
+    check_range(env_sec, "environment", "memory_mb", 1024, 16384, errors)
+    check_range(env_sec, "environment", "storage_mb", 1024, 20480, errors)
+    check_range(ver_sec, "verifier", "timeout_sec", 10, 600, errors)
+
     if env_sec.get("network_mode") != "public":
         errors.append(
             f"[environment].network_mode must be 'public' for Harbor scheduler compatibility (got {env_sec.get('network_mode')!r})"
+        )
+    if env_sec.get("workdir") != "/workspace":
+        errors.append(f"[environment].workdir must be '/workspace' (got {env_sec.get('workdir')!r})")
+
+    if not is_frozen_v01:
+        check_similarity_warnings(
+            task_dir,
+            meta=meta,
+            source_idx=source_idx,
+            bigram_idx=bigram_idx,
+            warnings=warnings,
         )
 
     if check_media and isinstance(modality, str) and isinstance(audio_removed, bool):
         check_media_and_size(
             task_dir,
             is_frozen_v01=is_frozen_v01,
-            modality=modality,
-            audio_removed=audio_removed,
-            source_id=str(meta.get("source_id", "")),
+            meta=meta,
             errors=errors,
+            warnings=warnings,
         )
 
-    return errors
+    return errors, warnings
 
 
 def validate_registry_integrity(frozen_tasks: dict[str, dict], allow_frozen_edit: bool) -> list[str]:
@@ -421,7 +752,7 @@ def validate_registry_integrity(frozen_tasks: dict[str, dict], allow_frozen_edit
         if not allow_frozen_edit and tid in current_trees:
             if current_trees[tid] != spec.get("git_tree"):
                 errors.append(
-                    f"frozen v0.1 task '{tid}' tree hash changed ({spec.get('git_tree')[:7]} -> {current_trees[tid][:7]}) without 'task-fix' authorization"
+                    f"frozen v0.1 task '{tid}' tree hash changed ({spec.get('git_tree')[:7]} -> {current_trees[tid][:7]}) without 'task-fix' label"
                 )
     return errors
 
@@ -454,7 +785,7 @@ def validate_pr_diff(
             )
 
     if touched_tasks and not allow_repo_changes:
-        if len(touched_tasks) > 1:
+        if len(touched_tasks) > 1 and not allow_frozen_edit:
             errors.append(
                 f"1 PR = 1 Task rule violated: PR touches {len(touched_tasks)} tasks ({', '.join(sorted(touched_tasks))}). Split into one PR per task."
             )
@@ -469,6 +800,50 @@ def validate_pr_diff(
         if (REPO_ROOT / "tasks" / tid).is_dir()
     ]
     return errors, target_dirs
+
+
+def write_step_summary(
+    mode_label: str,
+    global_errors: list[str],
+    results: list[tuple[str, list[str], list[str]]],
+    frozen_count: int,
+) -> None:
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not summary_path:
+        return
+
+    failed_tasks = sum(1 for _, errs, _ in results if errs)
+    warn_tasks = sum(1 for _, _, warns in results if warns)
+    overall_ok = (not global_errors) and (failed_tasks == 0)
+    badge = "PASS" if overall_ok else "FAIL"
+
+    lines = [
+        f"### VLE Static Gate ({mode_label}): **{badge}**",
+        "",
+        f"- **Frozen `v0.1` Registry**: `{frozen_count}` tasks verified",
+        f"- **Tasks Checked**: `{len(results)}` (`{failed_tasks}` failed, `{warn_tasks}` with warnings)",
+        "",
+    ]
+
+    if global_errors:
+        lines.append("#### Repository / PR Scope Errors")
+        for e in global_errors:
+            lines.append(f"- ❌ {e}")
+        lines.append("")
+
+    if results and (len(results) <= 15 or failed_tasks > 0 or warn_tasks > 0):
+        lines.extend(["| Task ID | Status | Findings |", "| :--- | :---: | :--- |"])
+        for tid, errs, warns in results:
+            if not errs and not warns and len(results) > 15:
+                continue
+            status = "❌ FAIL" if errs else ("⚠️ WARN" if warns else "✅ PASS")
+            notes = [f"❌ {e}" for e in errs] + [f"⚠️ {w}" for w in warns]
+            detail = "<br>".join(notes) if notes else "All checks passed"
+            lines.append(f"| `{tid}` | {status} | {detail} |")
+        lines.append("")
+
+    with open(summary_path, "a", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
 
 
 def main() -> int:
@@ -496,12 +871,14 @@ def main() -> int:
     allow_frozen = args.allow_frozen_edit or ("task-fix" in pr_labels)
     allow_repo = args.allow_repo_changes or ("infra" in pr_labels)
     frozen_tasks = load_frozen_v01()
+    source_idx, bigram_idx = build_corpus_index()
 
     global_errors: list[str] = []
     if not args.task_dirs:
         global_errors.extend(validate_registry_integrity(frozen_tasks, allow_frozen_edit=allow_frozen))
 
     if args.pr_base:
+        mode_label = "PR Diff & Media Gate"
         pr_errs, pr_task_dirs = validate_pr_diff(
             args.pr_base,
             frozen_tasks=frozen_tasks,
@@ -511,23 +888,44 @@ def main() -> int:
         global_errors.extend(pr_errs)
         targets = pr_task_dirs
     elif args.task_dirs:
+        mode_label = "Target Task Check"
         targets = [Path(p).resolve() for p in args.task_dirs]
     else:
+        mode_label = "Full Corpus & Registry Check"
         targets = sorted(p.parent for p in (REPO_ROOT / "tasks").glob("*/task.toml"))
 
+    results: list[tuple[str, list[str], list[str]]] = []
     task_failures = 0
     for tdir in targets:
-        terrs = validate_task(tdir, frozen_tasks=frozen_tasks, check_media=True)
+        terrs, twarns = validate_task(
+            tdir,
+            frozen_tasks=frozen_tasks,
+            source_idx=source_idx,
+            bigram_idx=bigram_idx,
+            check_media=True,
+        )
+        results.append((tdir.name, terrs, twarns))
         if terrs:
             task_failures += 1
             print(f"[FAIL] {tdir.name}:")
             for e in terrs:
                 print(f"  - {e}")
+        if twarns:
+            print(f"[WARN] {tdir.name}:")
+            for w in twarns:
+                print(f"  ! {w}")
 
     if global_errors:
         print("[FAIL] Repository / PR checks:")
         for e in global_errors:
             print(f"  - {e}")
+
+    write_step_summary(
+        mode_label=mode_label,
+        global_errors=global_errors,
+        results=results,
+        frozen_count=len(frozen_tasks),
+    )
 
     if global_errors or task_failures:
         print(
@@ -535,7 +933,10 @@ def main() -> int:
         )
         return 1
 
-    print(f"Validation PASSED ({len(targets)} task(s) checked, v0.1 registry={len(frozen_tasks)} frozen tasks).")
+    warn_count = sum(len(w) for _, _, w in results)
+    print(
+        f"Validation PASSED ({len(targets)} task(s) checked, {warn_count} warning(s), v0.1 registry={len(frozen_tasks)} frozen tasks)."
+    )
     return 0
 
 

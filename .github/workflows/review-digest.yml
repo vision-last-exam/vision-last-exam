@@ -1,0 +1,32 @@
+name: Daily Review Queue Digest
+
+on:
+  schedule:
+    # Runs daily at 10:00 Beijing Time (02:00 UTC)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  digest:
+    name: Summarize pending PR reviews
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts/review_digest.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate review queue digest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REVIEW_WEBHOOK_URL: ${{ secrets.REVIEW_WEBHOOK_URL }}
+        run: python3 .github/scripts/review_digest.py --repo "${{ github.repository }}"

@@ -4,18 +4,26 @@ on:
   pull_request:
   push:
     branches: [main, Infra-Governance]
+  workflow_dispatch:
+    inputs:
+      task_id:
+        description: "Optional task ID to run full Harbor oracle & nop validation on (e.g. art-av-desync-001)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.workflow }}-${{ github.ref }}
+  group: ci-${{ github.workflow }}-${{ github.ref }}-${{ inputs.task_id || 'auto' }}
   cancel-in-progress: true
 
 jobs:
   validate:
     name: Validate Harbor tasks & registry
     runs-on: ubuntu-latest
+    outputs:
+      changed_tasks: ${{ steps.detect.outputs.changed_tasks }}
     steps:
       - name: Checkout repository (sparse, skip unchanged media)
         uses: actions/checkout@v4
@@ -29,15 +37,21 @@ jobs:
             !/media/**
           sparse-checkout-cone-mode: false
 
-      - name: Materialize assets for changed tasks on PR
-        if: github.event_name == 'pull_request'
+      - name: Detect & materialize assets for target tasks
+        id: detect
         run: |
           set -euo pipefail
-          CHANGED_TASKS=$(git diff --name-only "${{ github.event.pull_request.base.sha }}...HEAD" \
-            | awk -F/ '$1=="tasks" && NF>=3 {print $2}' | sort -u)
-          if [ -n "$CHANGED_TASKS" ]; then
+          TARGETS=""
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            TARGETS=$(git diff --name-only "${{ github.event.pull_request.base.sha }}...HEAD" \
+              | awk -F/ '$1=="tasks" && NF>=3 {print $2}' | sort -u | tr '\n' ' ' | sed 's/[[:space:]]*$//')
+          elif [ -n "${{ inputs.task_id }}" ]; then
+            TARGETS="${{ inputs.task_id }}"
+          fi
+          echo "changed_tasks=$TARGETS" >> "$GITHUB_OUTPUT"
+          if [ -n "$TARGETS" ]; then
             sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
-            for tid in $CHANGED_TASKS; do
+            for tid in $TARGETS; do
               if [ -d "tasks/$tid" ]; then
                 echo "Materializing assets for tasks/$tid..."
                 git sparse-checkout add "tasks/$tid/environment/assets"
@@ -50,7 +64,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run full registry & schema check
+      - name: Install Pillow for EXIF/image metadata checks on target tasks
+        if: steps.detect.outputs.changed_tasks != ''
+        run: python3 -m pip install --quiet Pillow
+
+      - name: Run validator unit tests & frozen README count check
+        run: |
+          python3 scripts/test_validate_tasks.py
+          python3 scripts/check_stats.py --verify-frozen
+
+      - name: Run full registry & corpus check
         env:
           PR_LABELS: ${{ toJson(github.event.pull_request.labels.*.name) }}
         run: python3 scripts/validate_tasks.py
@@ -60,3 +83,93 @@ jobs:
         env:
           PR_LABELS: ${{ toJson(github.event.pull_request.labels.*.name) }}
         run: python3 scripts/validate_tasks.py --pr-base "${{ github.event.pull_request.base.sha }}"
+
+      - name: Run target task media check (manual dispatch)
+        if: inputs.task_id != ''
+        run: python3 scripts/validate_tasks.py "tasks/${{ inputs.task_id }}"
+
+  harbor-oracle:
+    name: Harbor Oracle & Nop Validation
+    needs: validate
+    if: needs.validate.outputs.changed_tasks != ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (sparse, target task only)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/tasks/*
+            !/media/**
+          sparse-checkout-cone-mode: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Install pinned Harbor CLI
+        run: |
+          HARBOR_VER=$(tr -d '[:space:]' < .github/harbor-version)
+          uv tool install --python 3.12 "harbor==${HARBOR_VER}"
+
+      - name: Run Harbor oracle (=1.0) and nop (=0.0) validation
+        env:
+          CHANGED_TASKS: ${{ needs.validate.outputs.changed_tasks }}
+        run: |
+          set -euo pipefail
+          {
+            echo "### Harbor Execution Checks (\`env=docker\`)"
+            echo ""
+            echo "| Task ID | \`harbor --agent oracle\` | \`harbor --agent nop\` |"
+            echo "| :--- | :---: | :---: |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          FAILED=0
+          for tid in $CHANGED_TASKS; do
+            git sparse-checkout add "tasks/$tid"
+            if [ ! -d "tasks/$tid" ]; then
+              continue
+            fi
+
+            echo "=== Running Harbor Oracle for $tid ==="
+            ORACLE_CELL="❌"
+            if OUT_ORA=$(harbor run -p "tasks/$tid" --agent oracle --env docker -o "harbor-out-oracle-$tid" --job-name "ci-oracle-$tid" 2>&1); then
+              echo "$OUT_ORA"
+              REW_ORA=$(python3 -c "import glob; vals=[float(open(p).read().strip()) for p in glob.glob('harbor-out-oracle-${tid}/**/reward.txt', recursive=True)]; print(vals[-1] if vals else 'missing')")
+              if [ "$REW_ORA" = "1.0" ] || [ "$REW_ORA" = "1" ]; then
+                ORACLE_CELL="✅ \`reward=1\`"
+              else
+                ORACLE_CELL="❌ \`reward=$REW_ORA\`"
+                FAILED=1
+              fi
+            else
+              echo "$OUT_ORA"
+              ORACLE_CELL="❌ harbor oracle failed"
+              FAILED=1
+            fi
+
+            echo "=== Running Harbor Nop for $tid ==="
+            NOP_CELL="❌"
+            if OUT_NOP=$(harbor run -p "tasks/$tid" --agent nop --env docker -o "harbor-out-nop-$tid" --job-name "ci-nop-$tid" 2>&1); then
+              echo "$OUT_NOP"
+              REW_NOP=$(python3 -c "import glob; vals=[float(open(p).read().strip()) for p in glob.glob('harbor-out-nop-${tid}/**/reward.txt', recursive=True)]; print(vals[-1] if vals else 'missing')")
+              if [ "$REW_NOP" = "0.0" ] || [ "$REW_NOP" = "0" ]; then
+                NOP_CELL="✅ \`reward=0\`"
+              else
+                NOP_CELL="❌ \`reward=$REW_NOP\`"
+                FAILED=1
+              fi
+            else
+              echo "$OUT_NOP"
+              NOP_CELL="❌ harbor nop crashed"
+              FAILED=1
+            fi
+
+            echo "| \`$tid\` | $ORACLE_CELL | $NOP_CELL |" >> "$GITHUB_STEP_SUMMARY"
+          done
+
+          if [ "$FAILED" -ne 0 ]; then
+            echo "::error::Harbor oracle/nop validation failed."
+            exit 1
+          fi

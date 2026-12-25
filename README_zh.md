@@ -10,6 +10,7 @@
   <a href="https://vision-last-exam.github.io/#results">实时榜单</a> &nbsp;·&nbsp;
   <a href="tasks/README_zh.md">完整任务规格 (122)</a> &nbsp;·&nbsp;
   <a href="https://harborframework.com/">Harbor 1.4</a> &nbsp;·&nbsp;
+  <a href="#参与贡献">参与贡献</a> &nbsp;·&nbsp;
   <a href="#社区">社区</a>
 </p>
 
@@ -275,6 +276,16 @@ harbor run -p tasks/ -a oracle -n 4
   howpublished = {\url{https://github.com/vision-last-exam/vision-last-exam}}
 }
 ```
+
+## 参与贡献
+
+**Vision's Last Exam** 作为**持续演进的开源社区评测基准（Continuous Benchmark）**，长期欢迎研究者与各领域专家贡献高质量多模态任务：
+
+- **新题直接提 PR，问题反馈提 Issue：** 新增任务遵循标准 Harbor 1.4 单题目录协议（`tasks/<domain>-<task>-<nnn>/`，具备 100% 客观真值、确定性 `{0, 1}` 二值判分脚本与通过验证的 `oracle` 参考解）；如发现现有任务存在缺陷、判分争议或版权异议，请直接提交 [Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new)。
+- **发版说明：** `v0.1`（**122 题**）已锁定为稳定评测基线；日常审核通过的社区新题 PR 将持续合入仓库候选池，并按版本批次（`v0.2+`）统一开展增量模型评测、发布正式 Release 与刷新榜单。
+- **贡献署名与 Co-author 规则：** 凡任务入选正式发布版本的贡献者均将列入版本致谢与引用名单；持续贡献高质量任务的作者可申请成为论文及后续版本的 **Co-author（共同作者）**。
+
+> **细则即将公布：** 完整的 **PR 提交规范与自动化校验细则（`CONTRIBUTING.md`）**、**版本发布计划（Release Policy）** 以及 **Co-author 认定标准** 即将发布；在此之前欢迎先加入下方[开发者社区](#社区)交流选题。
 
 ## 社区
 

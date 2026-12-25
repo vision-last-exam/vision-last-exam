@@ -1,0 +1,39 @@
+name: Review Event Bridge
+
+# Captures PR review submissions (Approve / Request changes) as a read-only
+# artifact so pr-queue.yml can update queue labels cleanly even on fork PRs
+# (where pull_request_review receives a read-only GITHUB_TOKEN).
+
+on:
+  pull_request_review:
+    types: [submitted]
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    if: >-
+      github.event.review.state == 'approved' ||
+      github.event.review.state == 'changes_requested'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Write review metadata
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REVIEW_STATE: ${{ github.event.review.state }}
+          REVIEWER: ${{ github.event.review.user.login }}
+        run: |
+          mkdir -p review-meta
+          jq -n \
+            --arg pr "$PR_NUMBER" \
+            --arg state "$REVIEW_STATE" \
+            --arg reviewer "$REVIEWER" \
+            '{pr_number: ($pr | tonumber), review_state: $state, reviewer: $reviewer}' \
+            > review-meta/context.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review-context
+          path: review-meta/context.json
+          retention-days: 1

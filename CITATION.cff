@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use Vision's Last Exam (VLE) in your research, please cite it as below."
+title: "Vision's Last Exam (VLE): A Native Multimodal Benchmark for Superhuman Visual Intelligence"
+type: dataset
+version: 0.1.0
+date-released: "2026-12-23"
+url: "https://vision-last-exam.github.io/"
+repository-code: "https://github.com/vision-last-exam/vision-last-exam"
+repository-artifact: "https://huggingface.co/datasets/vision-last-exam/vle-assets"
+license: MIT
+# Append-only contributor ledger: add new task authors and reviewers at each release.
+authors:
+  - name: "Vision's Last Exam (VLE) Contributors"

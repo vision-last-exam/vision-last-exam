@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Compute VLE task distribution tables from task.toml manifests.
+
+Usage:
+  # Print v0.1 frozen baseline vs current total corpus breakdown (capabilities & 12 domains)
+  python3 scripts/check_stats.py
+
+  # Verify root README.md & README_zh.md counts match the frozen v0.1 registry
+  python3 scripts/check_stats.py --verify-frozen
+"""
+
+from __future__ import annotations
+
+import argparse
+import collections
+import json
+import sys
+import tomllib
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+REGISTRY_PATH = REPO_ROOT / "registry.json"
+
+CAP_ORDER = [
+    "I. Micro-Perception",
+    "II. Hyper-Capacity",
+    "III. Super-Decoding",
+]
+
+DOMAIN_ORDER = [
+    ("D01 Physical Sciences", "phys-*", "物质科学"),
+    ("D02 Clinical Medicine", "med-*", "临床医学"),
+    ("D03 Life Sciences & Agri-Food", "bio-*", "生命科学与农食"),
+    ("D04 Industrial Engineering", "ind-*", "工业与制造工程"),
+    ("D05 Civil & Earth Sciences", "geo-*", "土木与地球科学"),
+    ("D06 Transportation & Aerospace", "trans-*", "交通与航空航天"),
+    ("D07 Competitive Sports", "sport-*", "竞技体育"),
+    ("D08 Games & Magic", "game-*", "棋牌与魔术游艺"),
+    ("D09 Music & Acoustics", "music-*", "音乐与声学"),
+    ("D10 Arts & Media", "art-*", "艺术与传媒"),
+    ("D11 Human Communication", "comm-*", "语言与人机交互"),
+    ("D12 Forensics & Authentication", "forensics-*", "安全取证与鉴真"),
+]
+
+MOD_ORDER = ["silent_video", "audio_visual", "multi_image"]
+
+
+def load_tasks() -> dict[str, dict]:
+    tasks: dict[str, dict] = {}
+    for p in sorted((REPO_ROOT / "tasks").glob("*/task.toml")):
+        cfg = tomllib.loads(p.read_text(encoding="utf-8"))
+        tasks[p.parent.name] = cfg["metadata"]
+    return tasks
+
+
+def load_frozen_v01_ids() -> set[str]:
+    if not REGISTRY_PATH.is_file():
+        return set()
+    data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+    return set(data.get("releases", {}).get("v0.1", {}).get("tasks", {}).keys())
+
+
+def summarize(subset: dict[str, dict], title: str) -> str:
+    total = len(subset)
+    cap_mod: dict[str, collections.Counter] = {c: collections.Counter() for c in CAP_ORDER}
+    dom_mod: dict[str, collections.Counter] = {d: collections.Counter() for d, _, _ in DOMAIN_ORDER}
+    mod_tot: collections.Counter = collections.Counter()
+
+    for meta in subset.values():
+        c = meta["capability"]
+        d = meta["domain"]
+        m = meta["modality"]
+        cap_mod[c][m] += 1
+        dom_mod[d][m] += 1
+        mod_tot[m] += 1
+
+    lines = [
+        f"## {title} ({total} tasks)",
+        "",
+        "### Visual Capabilities x Modality",
+        "",
+        "| Capability | Total | Silent Video | Audio-Visual | Multi-Image |",
+        "| :--- | :---: | :---: | :---: | :---: |",
+    ]
+    for c in CAP_ORDER:
+        ct = sum(cap_mod[c].values())
+        lines.append(
+            f"| **{c}** | **{ct}** | {cap_mod[c]['silent_video']} | {cap_mod[c]['audio_visual']} | {cap_mod[c]['multi_image']} |"
+        )
+    lines.append(
+        f"| **Total** | **{total}** | **{mod_tot['silent_video']}** | **{mod_tot['audio_visual']}** | **{mod_tot['multi_image']}** |"
+    )
+
+    lines.extend(
+        [
+            "",
+            "### 12 Application Domains",
+            "",
+            "| Domain | Prefix | Tasks | Share | Silent Video | Audio-Visual | Multi-Image |",
+            "| :--- | :---: | :---: | :---: | :---: | :---: | :---: |",
+        ]
+    )
+    for d_key, prefix, zh_name in DOMAIN_ORDER:
+        dt = sum(dom_mod[d_key].values())
+        pct = (100.0 * dt / total) if total else 0.0
+        lines.append(
+            f"| {d_key} ({zh_name}) | `{prefix}` | **{dt}** | {pct:.1f}% | "
+            f"{dom_mod[d_key]['silent_video']} | {dom_mod[d_key]['audio_visual']} | {dom_mod[d_key]['multi_image']} |"
+        )
+
+    return "\n".join(lines)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Compute VLE task distribution statistics.")
+    ap.add_argument("--verify-frozen", action="store_true", help="Assert frozen v0.1 counts match README headers")
+    args = ap.parse_args()
+
+    all_tasks = load_tasks()
+    frozen_ids = load_frozen_v01_ids()
+    frozen_subset = {k: v for k, v in all_tasks.items() if k in frozen_ids}
+    staged_ids = sorted(set(all_tasks) - frozen_ids)
+
+    print(summarize(frozen_subset, "Frozen v0.1 Baseline"))
+    print()
+    if staged_ids:
+        print(f"Staged for v0.2+ ({len(staged_ids)} new task(s)): {', '.join(staged_ids)}")
+        print()
+        print(summarize(all_tasks, "Full Repository (v0.1 + Staged v0.2+)"))
+    else:
+        print("Staged for v0.2+: 0 new tasks currently on branch.")
+
+    if args.verify_frozen:
+        if len(frozen_subset) != 122:
+            print(f"[FAIL] Expected 122 frozen v0.1 tasks, got {len(frozen_subset)}", file=sys.stderr)
+            return 1
+        for readme in ("README.md", "README_zh.md"):
+            txt = (REPO_ROOT / readme).read_text(encoding="utf-8")
+            for expected_num in ("122", "34", "18", "70", "77", "30", "15"):
+                if expected_num not in txt:
+                    print(f"[FAIL] {readme} missing expected v0.1 count '{expected_num}'", file=sys.stderr)
+                    return 1
+        print("\nFrozen v0.1 README counts verified (122 = 34/18/70 capabilities = 77/30/15 modalities).")
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
