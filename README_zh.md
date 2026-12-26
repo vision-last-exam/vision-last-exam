@@ -281,7 +281,7 @@ harbor run -p tasks/ -a oracle -n 4
 
 **Vision's Last Exam** 作为**持续演进的开源社区评测基准（Continuous Benchmark）**，长期欢迎研究者与各领域专家贡献高质量多模态任务：
 
-- **新题直接提 PR，问题反馈提 Issue：** 新增任务遵循标准 Harbor 1.4 单题目录协议（`tasks/<domain>-<task>-<nnn>/`，具备 100% 客观真值、确定性 `{0, 1}` 二值判分脚本与通过验证的 `oracle` 参考解）；如发现现有任务存在缺陷、判分争议或版权异议，请直接提交 [Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new)。
+- **新题直接提 PR，问题反馈提 Issue：** 新增任务遵循标准 Harbor 1.4 单题目录协议（`tasks/<domain>-<task>-<nnn>/`，具备 100% 客观真值、确定性 `{0, 1}` 二值判分脚本与通过验证的 `oracle` 参考解）；如发现现有任务存在缺陷、判分争议或版权异议，请直接提交 [Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new)。新增任务请遵循单题单 PR（`1 PR = 1 Task`）；针对现有任务的同类机械性评测脚本或元数据修复，请按缺陷类别打包为**单个 `task-fix` Issue / PR** 提交，请勿拆分为大量单题 Issue 或 PR。
 - **发版说明：** `v0.1`（**122 题**）已锁定为稳定评测基线；日常审核通过的社区新题 PR 将持续合入仓库候选池，并按版本批次（`v0.2+`）统一开展增量模型评测、发布正式 Release 与刷新榜单。
 - **贡献署名与 Co-author 规则：** 凡任务入选正式发布版本的贡献者均将列入版本致谢与引用名单；持续贡献高质量任务的作者可申请成为论文及后续版本的 **Co-author（共同作者）**。
 
