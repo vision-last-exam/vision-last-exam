@@ -1,4 +1,4 @@
-You are given **14 silent, fixed-camera close-up video clips** (`960×540`, `30 fps`, uniform duration `1.25 s` each, audio removed) showing an amateur radio operator's right hand sending single **International Morse Code** characters on a dual-lever **Iambic Mode B** electronic keyer paddle (~16 WPM; nominal `dit` ≈ 70 ms, `dah` ≈ 190 ms):
+You are given **14 silent, fixed-camera close-up video clips** (`960×540`, `30000/1001 fps`, 38 decoded frames per clip, about `1.268 s` of video each, audio removed) showing an amateur radio operator's right hand sending single **International Morse Code** characters on a dual-lever **Iambic Mode B** electronic keyer paddle (~16 WPM; nominal `dit` ≈ 70 ms, `dah` ≈ 190 ms):
 
 - **2 labeled calibration references** in `/workspace/`:
   - `/workspace/ref_S.mp4` — sends the letter **`S`** (`...`, three consecutive `dit`s via the thumb-side paddle).
@@ -11,7 +11,7 @@ You are given **14 silent, fixed-camera close-up video clips** (`960×540`, `30 
 In **Iambic Mode B** squeeze keying:
 1. Pressing only the `dit` paddle generates repeating `dit`s; pressing only the `dah` paddle generates repeating `dah`s.
 2. **Squeezing both paddles simultaneously** causes the electronic keyer to automatically alternate elements (`dit-dah-dit-dah...` or `dah-dit-dah-dit...`, starting with whichever paddle made contact first).
-3. Upon releasing a **both-paddles squeeze** while an element is sounding, **Mode B memory automatically appends one additional opposite element** after the currently sounding element finishes (e.g., squeezing `dah`-first and releasing during the second element produces `C` = `-.-.` or `K` = `-.-` depending on exact release phase).
+3. In the timing model for this task, releasing both paddles together while an element is sounding completes that element and appends **one opposite element**, provided neither paddle is pressed again. For a continuous squeeze starting with a `dah`, releasing during the **second** sounding element (`-.` so far) gives `-.-` (**K**). Releasing during the **third** sounding element (`-.-` so far) gives `-.-.` (**C**). Count sounding elements from one. These examples do not describe releases in the gaps between elements.
 
 Each blind clip contains **exactly one** uppercase English letter (`A`–`Z`) keyed cleanly in isolation. Decode the exact letter sent in each blind clip purely from the subtle finger and paddle deflections.
 
