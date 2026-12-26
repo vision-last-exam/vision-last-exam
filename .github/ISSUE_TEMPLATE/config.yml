@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Read Contributing Guidelines
+  - name: Contributing Guide (CONTRIBUTING.md)
     url: https://github.com/vision-last-exam/vision-last-exam/blob/main/CONTRIBUTING.md
-    about: New task submissions go directly through Pull Requests after running local validation.
+    about: Submission workflow, local validation, and attribution rules.
+  - name: Task Design Criteria (docs/TASK_DESIGN.md)
+    url: https://github.com/vision-last-exam/vision-last-exam/blob/main/docs/TASK_DESIGN.md
+    about: Task positioning, difficulty, solvability, and anti-cheat criteria.

@@ -1,12 +1,18 @@
-<!-- PREVIEW DRAFT: active once merged into main. -->
-
 ## Summary
 
-<!-- Short summary of the task or fix. Link related Issues with `Fixes #<num>` or `Part of #<num>`. -->
+<!-- Short summary of the task or fix. Link related Issues with `Fixes #<num>` or `Part of #<num>`. See CONTRIBUTING.md and docs/TASK_DESIGN.md. -->
 
 - **Type:** [ ] New Task (`1 PR = 1 Task`)  /  [ ] Task Fix (`task-fix`, batched by defect class)  /  [ ] Infra / Docs
 - **Task ID(s):** ``
+- **Domain / Capability (New Tasks):** ``
 - **HF Asset PR (only if media > 30 MiB via `scripts/stage_large_assets.py`):** `N/A`
+
+### Solvability Reason & Frontier Failure (New Tasks — skip for Fix / Infra PRs)
+
+<!-- 3–4 sentences: (1) decisive frames/regions/bands, (2) extraction & derivation chain, (3) uniqueness & why tolerance exceeds observation error. -->
+- **Solvability Reason:**
+<!-- Airgapped failure log/summary on >= 1 flagship model (Claude Opus 5.6 xhigh or GPT-6.3 Astra xhigh) confirming visual/reasoning bottleneck rather than prompt ambiguity. -->
+- **Frontier Model Failure:**
 
 ## Checklist
 
@@ -16,6 +22,6 @@
 - [ ] *(Task PRs)* `harbor run -p tasks/<task-id> --agent oracle` (`= 1.0`) and `--agent nop` (`= 0.0`) pass.
 - [ ] *(Task PRs)* All tolerances, units, and schema rules in `tests/evaluate.py` are stated in `instruction.md` (no leaked GT values in examples), and invalid JSON exits `0` with `reward = 0`.
 - [ ] *(Task PRs)* Media is uncompressed, `<= 30 MiB` total in Git (or staged via `scripts/stage_large_assets.py`), stripped of URLs/IDs/GPS/EXIF, and has `0` audio streams if `silent_video` / `audio_removed = true`.
-- [ ] *(New Tasks)* Includes provenance and airgapped failure results from `>= 2` frontier models (no vendor-written work or undisclosed COI).
+- [ ] *(New Tasks)* Meets [docs/TASK_DESIGN.md](https://github.com/vision-last-exam/vision-last-exam/blob/main/docs/TASK_DESIGN.md) (no reskin, random-guess chance `< 5%`, `Solvability Reason`, airgapped failure on `>= 1` flagship model, no vendor-written work or undisclosed COI).
 - [ ] **"Allow edits by maintainers"** is checked on this PR (on personal forks where available).
 - [ ] **AI usage disclosure** (tools/models used and what the human verified):

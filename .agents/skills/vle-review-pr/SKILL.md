@@ -46,10 +46,10 @@ Read `task.toml`, `instruction.md`, `environment/Dockerfile`, `solution/solve.sh
    - Every JSON key, type, unit, coordinate frame, completeness/bijection rule, and tolerance enforced in `tests/evaluate.py` must be stated in `instruction.md` with no leaked ground-truth numbers in examples.
    - `reward.txt` must be strictly `{0, 1}` (no `reward.json`); malformed JSON or wrong types must exit `0` with `reward = 0`.
    - Check for common grading bugs: rounding before threshold comparison, inclusive boundary (`<=` / `>=`) float flips, accepting incomplete items, duplicate JSON keys, whitespace-trimmed key collisions, or extra entries breaking 1-to-1 bijections.
-3. **Solvability, anti-shortcut, non-saturation & provenance:**
-   - Verify the task is physically/mathematically solvable under airgapped execution (`web_search = 0`).
-   - Check that `tests/gt.*` has no exploitable label-order pattern and a blind text-only baseline scores `0` (random-guess pass rate `< 1%`).
-   - For new tasks, check that failure evidence on `>= 2` frontier multimodal models is provided (confirming non-saturation and genuine visual failure rather than prompt ambiguity).
+3. **Solvability, anti-shortcut, non-saturation & provenance** (see [docs/TASK_DESIGN.md](../../../docs/TASK_DESIGN.md)):
+   - Verify the task is physically/mathematically solvable under airgapped execution (`web_search = 0`) and includes a closed 3–4 sentence `Solvability Reason`.
+   - Check that `tests/gt.*` has no exploitable label-order pattern and a blind text-only baseline scores `0` (random-guess pass rate `< 5%`).
+   - For new tasks, check that failure evidence on `>= 1` flagship model (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`) is provided (confirming visual/reasoning failure rather than prompt ambiguity).
    - Verify `[metadata]` provenance/license, `face_policy`, and that `/workspace/` filenames and payloads do not leak answers.
 
 ## Step 4: Containerized Harbor Oracle & Nop Check

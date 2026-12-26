@@ -20,6 +20,7 @@ body:
         - D10 Arts & Media (art-*)
         - D11 Human Communication (comm-*)
         - D12 Forensics & Authentication (forensics-*)
+        - New Domain (propose prefix in pitch below)
     validations:
       required: true
   - type: textarea

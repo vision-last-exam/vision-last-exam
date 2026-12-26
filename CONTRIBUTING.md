@@ -1,10 +1,8 @@
-> **[PREVIEW / UNPUBLISHED DRAFT]** This draft lives on `Infra-Governance` for team review and takes effect once merged into `main`.
->
 > **Language / 语言:** **English** | [中文](CONTRIBUTING_zh.md)
 
 # Contributing to Vision's Last Exam (VLE)
 
-Thank you for your interest in contributing to **Vision's Last Exam (VLE)**. We welcome new multimodal tasks, fixes to existing benchmark items, and infrastructure improvements from researchers and domain experts. This guide describes our submission standards, two-reviewer workflow, and public attribution policy. If you have questions regarding scope or guidelines, please open an Issue to contact the maintainers.
+Thank you for contributing to **Vision's Last Exam (VLE)**. This guide covers submission mechanics, engineering checks, review flow, and attribution; for task design and acceptance criteria, see [docs/TASK_DESIGN.md](docs/TASK_DESIGN.md). Questions can be raised via [Issues](https://github.com/vision-last-exam/vision-last-exam/issues/new/choose).
 
 ## General Principles
 
@@ -17,15 +15,14 @@ Thank you for your interest in contributing to **Vision's Last Exam (VLE)**. We 
 
 Contributors may open a Pull Request directly, or submit an Idea Issue beforehand for early scope confirmation. Before starting, please review `tasks/` and open PRs to avoid `<task-id>` collisions.
 
-### Task Design Criteria (Draft — Work in Progress)
+### Task Design & Acceptance Summary (Full Guide & Examples: [docs/TASK_DESIGN.md](docs/TASK_DESIGN.md))
 
-> **Note:** This section is an initial working draft informed by `v0.1` community audits and will be refined for `v0.2`.
+Once CI passes, reviewers evaluate new tasks across **4 criteria**. Verify all four before authoring:
 
-- **Visual capability and objective ground truth:** Target **Micro-Perception**, **Hyper-Capacity**, or **Super-Decoding**. Ground truth must be anchored in verifiable objective measurements or records (sensors, calibrated instruments, clinical diagnoses, pixel masks, unedited captures, or exact physical/geometric derivation) with deterministic binary `{0, 1}` grading—no subjective rubrics or LLM-as-a-Judge.
-- **Airgapped well-posed solvability:** Under airgapped execution (`web_search = 0`), every physical or geometric target must be well-posed from the provided media and prompt alone, with all required reference scales, units, and coordinate frames supplied explicitly (no underdetermined guesswork).
-- **Anti-shortcut and low chance baseline:** Solutions must require genuine multimodal inspection. Randomize clip/item ordering and never place real ground-truth values in prompt examples so a text-only or order-pattern baseline scores `0`. Discrete classification or matching tasks should include enough independent items to keep random-guess pass rates below `1%`.
-- **Exact prompt–verifier alignment:** Keep `instruction.md` zero-hint while explicitly stating every pass threshold, tolerance, unit, completeness, and bijection requirement enforced by `evaluate.py`. Do not round metrics before threshold comparison, and strictly reject missing entries, duplicate keys, or extra mappings to avoid boundary flips.
-- **Non-saturation and privacy-by-design:** Demonstrate airgapped failure on at least 2 frontier multimodal models due to visual limits rather than prompt ambiguity. Default to `strict_zero_face`. Standard VQA/OCR caption-reading tasks, web-lookup trivia, and AI-generated media masquerading as real physical captures are out of scope.
+- **Clear positioning, no reskins:** Assign the exact Domain (open an `[Idea]` Issue first to propose a new domain outside the existing 12) and Capability (Micro-Perception / Hyper-Capacity / Super-Decoding). Core visual bottlenecks must be genuinely novel—reskins of existing templates are rejected.
+- **Superhuman & frontier-unsolved:** Must defeat trained humans even with unlimited pausing/frame-stepping, and fail (`reward = 0`) under airgapped execution on **>= 1 flagship frontier model** (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`) due to visual/reasoning limits rather than prompt ambiguity.
+- **Well-posed solvability & objective GT:** Under airgapped execution, `/workspace/` assets and `instruction.md` must support a closed deterministic reasoning chain anchored in independent objective measurements. **Every new-task PR must include a 3–4 sentence `Solvability Reason`** (information source, extraction method, uniqueness & tolerance justification).
+- **Anti-cheat & verifier rigor:** Zero metadata/prompt leaks, truly shuffled label orders (blind text-only baseline scores `0`, random-guess chance `< 5%`), strict binary `{0, 1}` grading with no pre-threshold rounding flips, rejection of missing/duplicate/whitespace-colliding/extra keys, and crash-free `reward = 0` on malformed inputs.
 
 ### Directory Layout (Harbor 1.4)
 
@@ -68,6 +65,8 @@ CI checks the following fields and ranges:
 | `geo` | `"D05 Civil & Earth Sciences"` | `comm` | `"D11 Human Communication"` |
 | `trans` | `"D06 Transportation & Aerospace"` | `forensics` | `"D12 Forensics & Authentication"` |
 
+  *(To propose a new domain outside the 12 above, open an `[Idea]` Issue first to agree on a prefix before submitting a PR.)*
+
 - `[metadata].capability`: `"I. Micro-Perception"`, `"II. Hyper-Capacity"`, or `"III. Super-Decoding"`.
 - `[metadata].modality` and `audio_removed` (boolean, required for all modalities):
   - `"silent_video"`: `audio_removed = true`, plus `video_resolution` (`"WIDTHxHEIGHT"`), `video_fps`, `video_duration_sec`.
@@ -108,7 +107,7 @@ harbor run -p tasks/<task-id> --agent oracle     # must score 1.0
 harbor run -p tasks/<task-id> --agent nop        # must score 0.0
 ```
 
-For new tasks, include airgapped results and a short failure breakdown from at least 2 frontier multimodal models (in the PR body or `authoring/`) showing that the task is not saturated and failures come from visual limits rather than prompt ambiguity.
+For new tasks, include a **3–4 sentence `Solvability Reason`** plus airgapped failure logs and brief attribution from **>= 1 flagship frontier model** (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`, in the PR body or `authoring/`) confirming failures stem from visual/reasoning limits rather than prompt ambiguity.
 
 ## 2. Fixing Existing Tasks (`task-fix`)
 

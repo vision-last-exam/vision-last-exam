@@ -1,10 +1,8 @@
-> **[PREVIEW / 未发布预览稿]** 本文档位于 `Infra-Governance` 分支供内部核对，合入 `main` 后生效。
->
 > **语言 / Language:** **中文** | [English](CONTRIBUTING.md)
 
 # Contributing to Vision's Last Exam (VLE)
 
-感谢您关注并参与 **Vision's Last Exam (VLE)**。我们欢迎研究者与领域专家贡献新任务、修复现有基准题目或完善评测基础设施。本文档说明新题提交、老题修复、双人审题流程以及公开署名与共同作者认定规范；如有疑问，欢迎通过 Issue 与维护团队沟通。
+感谢您关注并参与 **Vision's Last Exam (VLE)**。本文档说明提交流程、工程规范、审题机制与署名规则；题目设计与验收标准见 [docs/TASK_DESIGN_zh.md](docs/TASK_DESIGN_zh.md)。如有疑问，欢迎提交 [Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new/choose)。
 
 ## 基本准则
 
@@ -17,15 +15,14 @@
 
 可直接提交 Pull Request；如需提前确认选题方向与范围，亦可先提交 Idea Issue。提交前请先查阅 `tasks/` 目录及当前 Open PR，避免 `<task-id>` 命名冲突。
 
-### 题目设计标准（草案，待定稿）
+### 题目设计与验收标准摘要（完整细则与案例见 [docs/TASK_DESIGN_zh.md](docs/TASK_DESIGN_zh.md)）
 
-> **注：** 本节为初期草案（结合 `v0.1` 社区审计反馈整理），后续将随 `v0.2` 征题细化完善。
+审题人将在 CI 通过后按 **4 个维度** 评估新任务，动手造题前请先确认满足以下核心要求：
 
-- **视觉能力与真值锚定：** 明确瞄准 **Micro-Perception / Hyper-Capacity / Super-Decoding** 之一；真值须来自可核验的客观测量或记录（传感器、仪器读数、临床确诊、像素掩码、无剪辑实拍或严格物理/几何推导），采用确定性二值 `{0, 1}` 判分，不使用主观评分或 LLM 裁判。
-- **断网良定可解：** 在严格断网（`web_search = 0`）下物理与数学上须有唯一可解依据，所需标定尺度、参考帧、单位与坐标系须在素材或题面中完整给出，避免欠定估测。
-- **反捷径与反随机猜测：** 须依赖多模态观察本身，且随机打乱样本顺序，避免出现标签排列规律或题面示例泄露真值（须确保仅看题面的盲猜基线得 `0` 分）；离散分类/匹配题应具备足够独立子项，将随机蒙对率压至 `< 1%`。
-- **题面与判分严格一致：** `instruction.md` 保持零提示极简风格，但必须完整披露 `evaluate.py` 的全部阈值、容差、单位与完整性/一一对应要求；判分脚本不得先四舍五入再比较阈值，须严格拒收缺项、重复键或多余映射，避免边界翻转。
-- **非饱和与隐私优先：** 经至少 2 个前沿多模态模型断网实测未能稳定通过（失分源于视觉瓶颈而非题面歧义）；默认采用 `strict_zero_face`，不接收普通 VQA/字幕 OCR、联网知识题或以 AI 生成冒充真实物理采样的任务。
+- **定位清晰、拒绝换皮：** 准确归类 Domain（欢迎先开 `[Idea]` Issue 提报 12 域之外的新领域）与 Capability（微感知 / 超容量 / 超解码），核心视觉瓶颈须有实质新意，不接收同母题换皮。
+- **难度足够：** 本质难倒允许慢放逐帧的人类观察者，且在严格断网下实测 **≥ 1 个顶级前沿模型**（`Claude Opus 5.6 xhigh` 或 `GPT-6.3 Astra xhigh`）未通过（`reward = 0`），失分源于视觉/推理瓶颈而非题面歧义。
+- **理论可解与客观真值：** 断网下仅凭 `/workspace/` 素材与 `instruction.md` 存在闭合推理链路，真值来自独立客观测量；**PR 必交 3–4 句 `Solvability Reason`**（写清信息源、提取方法、唯一性与容差依据）。
+- **防 Hack 与判分严谨：** 零泄露、随机打乱样本标签顺序（盲猜基线 `0` 分，离散题随机猜对率 `< 5%`）；判分脚本严格二值 `{0, 1}`，不得提前 `round()` 翻转边界，拒收缺项、重复键、空格撞键与多余映射，畸形输入退出 `0` 并给 `0` 分。
 
 ### 目录结构（Harbor 1.4）
 
@@ -68,6 +65,8 @@ CI 将对以下字段与取值范围进行严格校验：
 | `geo` | `"D05 Civil & Earth Sciences"` | `comm` | `"D11 Human Communication"` |
 | `trans` | `"D06 Transportation & Aerospace"` | `forensics` | `"D12 Forensics & Authentication"` |
 
+  *(如需开拓上述 12 域之外的新 Domain，请先提交 `[Idea]` Issue 与维护者确认新前缀并注册至校验表后再提 PR。)*
+
 - `[metadata].capability`：取值为 `"I. Micro-Perception"`、`"II. Hyper-Capacity"` 或 `"III. Super-Decoding"`。
 - `[metadata].modality` 与 `audio_removed`（所有模态均须提供布尔值 `audio_removed`）：
   - `"silent_video"`：`audio_removed = true`，并填写 `video_resolution`（`"WIDTHxHEIGHT"`）、`video_fps`、`video_duration_sec`。
@@ -108,7 +107,7 @@ harbor run -p tasks/<task-id> --agent oracle     # 须稳定获得 1.0
 harbor run -p tasks/<task-id> --agent nop        # 须稳定获得 0.0
 ```
 
-提交新任务时，请在 PR 描述或 `authoring/` 目录中附上至少 2 个主流前沿多模态模型在断网条件下的评测结果与简要失败分析，以证实任务尚未饱和且失分源于视觉能力局限而非题面歧义。
+提交新任务 PR 时，请在 PR 描述（或 `authoring/` 目录）中附上 **3–4 句 `Solvability Reason`**，以及至少 **1 个顶级前沿模型**（`Claude Opus 5.6 xhigh` 或 `GPT-6.3 Astra xhigh`）在断网下的失败日志与简要归因，证实失分源于视觉或推理瓶颈而非题面歧义。
 
 ## 2. 修复现有任务（`task-fix`）
 
