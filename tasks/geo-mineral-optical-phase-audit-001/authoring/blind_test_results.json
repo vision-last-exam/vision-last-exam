@@ -1,0 +1,33 @@
+{
+  "evaluation": "local binary verifier, three independent fresh solver-only copies; tools permitted; final answers only",
+  "pass_rate": 0.0,
+  "trials": [
+    {
+      "trial": 1,
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "matched": 116,
+      "total": 124,
+      "pass": false,
+      "answer_sha256": "c16fecdb8683a56549de96c5938157fa359f559eef68f98fd84fb320f23a26c8"
+    },
+    {
+      "trial": 2,
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "matched": 114,
+      "total": 124,
+      "pass": false,
+      "answer_sha256": "ceb9a8dc72b0c2d33dae4a5228df0161396cafad03a32b2ab67a5c935be95b13"
+    },
+    {
+      "trial": 3,
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "matched": 116,
+      "total": 124,
+      "pass": false,
+      "answer_sha256": "8b1be23dea964bf7e4407fd2b8506052275e5cd2e7c0acbb6bfb75d192b998cf"
+    }
+  ]
+}

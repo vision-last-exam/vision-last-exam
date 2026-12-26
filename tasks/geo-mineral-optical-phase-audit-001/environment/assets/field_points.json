@@ -1,0 +1,3146 @@
+{
+  "image_width": 1280,
+  "image_height": 1024,
+  "fields": [
+    {
+      "field": "F01",
+      "image_directory": "assets/F01",
+      "allowed_minerals": [
+        "alkali_feldspar",
+        "plagioclase",
+        "pyroxene"
+      ],
+      "anchors": [
+        {
+          "id": "F01-A001",
+          "x": 874,
+          "y": 609,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A002",
+          "x": 477,
+          "y": 676,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A003",
+          "x": 1125,
+          "y": 742,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A004",
+          "x": 512,
+          "y": 460,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A005",
+          "x": 353,
+          "y": 820,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A006",
+          "x": 881,
+          "y": 646,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A007",
+          "x": 837,
+          "y": 663,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A008",
+          "x": 454,
+          "y": 451,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A009",
+          "x": 542,
+          "y": 681,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A010",
+          "x": 1134,
+          "y": 675,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A011",
+          "x": 1114,
+          "y": 794,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A012",
+          "x": 714,
+          "y": 619,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A013",
+          "x": 795,
+          "y": 545,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A014",
+          "x": 722,
+          "y": 723,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A015",
+          "x": 443,
+          "y": 706,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A016",
+          "x": 584,
+          "y": 703,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A017",
+          "x": 474,
+          "y": 611,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A018",
+          "x": 806,
+          "y": 759,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A019",
+          "x": 397,
+          "y": 893,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A020",
+          "x": 294,
+          "y": 822,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A021",
+          "x": 965,
+          "y": 646,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A022",
+          "x": 594,
+          "y": 565,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A023",
+          "x": 759,
+          "y": 560,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A024",
+          "x": 994,
+          "y": 449,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F01-A025",
+          "x": 851,
+          "y": 375,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A026",
+          "x": 778,
+          "y": 298,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A027",
+          "x": 800,
+          "y": 334,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A028",
+          "x": 963,
+          "y": 319,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A029",
+          "x": 888,
+          "y": 216,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A030",
+          "x": 1064,
+          "y": 954,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A031",
+          "x": 510,
+          "y": 131,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A032",
+          "x": 425,
+          "y": 61,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A033",
+          "x": 204,
+          "y": 367,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A034",
+          "x": 610,
+          "y": 408,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A035",
+          "x": 855,
+          "y": 334,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A036",
+          "x": 972,
+          "y": 355,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A037",
+          "x": 1051,
+          "y": 306,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A038",
+          "x": 332,
+          "y": 355,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A039",
+          "x": 897,
+          "y": 377,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A040",
+          "x": 1051,
+          "y": 917,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A041",
+          "x": 1080,
+          "y": 560,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A042",
+          "x": 844,
+          "y": 224,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A043",
+          "x": 806,
+          "y": 465,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A044",
+          "x": 919,
+          "y": 319,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A045",
+          "x": 1025,
+          "y": 232,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A046",
+          "x": 862,
+          "y": 439,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A047",
+          "x": 727,
+          "y": 330,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A048",
+          "x": 306,
+          "y": 430,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F01-A049",
+          "x": 760,
+          "y": 232,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A050",
+          "x": 304,
+          "y": 189,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A051",
+          "x": 840,
+          "y": 921,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A052",
+          "x": 580,
+          "y": 207,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A053",
+          "x": 351,
+          "y": 42,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A054",
+          "x": 305,
+          "y": 64,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A055",
+          "x": 197,
+          "y": 593,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A056",
+          "x": 928,
+          "y": 971,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A057",
+          "x": 554,
+          "y": 762,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A058",
+          "x": 471,
+          "y": 380,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A059",
+          "x": 540,
+          "y": 215,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A060",
+          "x": 867,
+          "y": 78,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A061",
+          "x": 586,
+          "y": 787,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A062",
+          "x": 356,
+          "y": 465,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A063",
+          "x": 687,
+          "y": 92,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A064",
+          "x": 306,
+          "y": 676,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A065",
+          "x": 627,
+          "y": 114,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A066",
+          "x": 834,
+          "y": 131,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A067",
+          "x": 905,
+          "y": 123,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A068",
+          "x": 559,
+          "y": 889,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A069",
+          "x": 792,
+          "y": 943,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A070",
+          "x": 438,
+          "y": 796,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A071",
+          "x": 357,
+          "y": 628,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F01-A072",
+          "x": 793,
+          "y": 997,
+          "mineral": "alkali_feldspar"
+        }
+      ],
+      "queries": [
+        {
+          "id": "F01-Q001",
+          "x": 319,
+          "y": 268
+        },
+        {
+          "id": "F01-Q002",
+          "x": 1047,
+          "y": 369
+        },
+        {
+          "id": "F01-Q003",
+          "x": 833,
+          "y": 48
+        },
+        {
+          "id": "F01-Q004",
+          "x": 698,
+          "y": 58
+        },
+        {
+          "id": "F01-Q005",
+          "x": 798,
+          "y": 243
+        },
+        {
+          "id": "F01-Q006",
+          "x": 1174,
+          "y": 487
+        },
+        {
+          "id": "F01-Q007",
+          "x": 1118,
+          "y": 506
+        },
+        {
+          "id": "F01-Q008",
+          "x": 460,
+          "y": 283
+        },
+        {
+          "id": "F01-Q009",
+          "x": 1103,
+          "y": 953
+        },
+        {
+          "id": "F01-Q010",
+          "x": 535,
+          "y": 266
+        },
+        {
+          "id": "F01-Q011",
+          "x": 400,
+          "y": 639
+        },
+        {
+          "id": "F01-Q012",
+          "x": 458,
+          "y": 201
+        },
+        {
+          "id": "F01-Q013",
+          "x": 408,
+          "y": 430
+        },
+        {
+          "id": "F01-Q014",
+          "x": 690,
+          "y": 956
+        },
+        {
+          "id": "F01-Q015",
+          "x": 196,
+          "y": 142
+        },
+        {
+          "id": "F01-Q016",
+          "x": 575,
+          "y": 381
+        },
+        {
+          "id": "F01-Q017",
+          "x": 970,
+          "y": 923
+        },
+        {
+          "id": "F01-Q018",
+          "x": 662,
+          "y": 1001
+        },
+        {
+          "id": "F01-Q019",
+          "x": 504,
+          "y": 422
+        },
+        {
+          "id": "F01-Q020",
+          "x": 247,
+          "y": 506
+        },
+        {
+          "id": "F01-Q021",
+          "x": 1003,
+          "y": 147
+        }
+      ]
+    },
+    {
+      "field": "F02",
+      "image_directory": "assets/F02",
+      "allowed_minerals": [
+        "alkali_feldspar",
+        "plagioclase",
+        "pyroxene"
+      ],
+      "anchors": [
+        {
+          "id": "F02-A001",
+          "x": 533,
+          "y": 298,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A002",
+          "x": 743,
+          "y": 56,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A003",
+          "x": 698,
+          "y": 522,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A004",
+          "x": 951,
+          "y": 252,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A005",
+          "x": 563,
+          "y": 904,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A006",
+          "x": 954,
+          "y": 309,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A007",
+          "x": 575,
+          "y": 195,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A008",
+          "x": 718,
+          "y": 802,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A009",
+          "x": 558,
+          "y": 480,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A010",
+          "x": 541,
+          "y": 265,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A011",
+          "x": 543,
+          "y": 372,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A012",
+          "x": 692,
+          "y": 375,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A013",
+          "x": 746,
+          "y": 451,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A014",
+          "x": 633,
+          "y": 676,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A015",
+          "x": 812,
+          "y": 505,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A016",
+          "x": 484,
+          "y": 595,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A017",
+          "x": 555,
+          "y": 532,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A018",
+          "x": 671,
+          "y": 257,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A019",
+          "x": 553,
+          "y": 585,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A020",
+          "x": 634,
+          "y": 529,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A021",
+          "x": 781,
+          "y": 617,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A022",
+          "x": 520,
+          "y": 339,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A023",
+          "x": 633,
+          "y": 842,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A024",
+          "x": 484,
+          "y": 309,
+          "mineral": "pyroxene"
+        },
+        {
+          "id": "F02-A025",
+          "x": 401,
+          "y": 434,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A026",
+          "x": 370,
+          "y": 609,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A027",
+          "x": 418,
+          "y": 393,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A028",
+          "x": 256,
+          "y": 447,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A029",
+          "x": 363,
+          "y": 574,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A030",
+          "x": 885,
+          "y": 556,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A031",
+          "x": 345,
+          "y": 858,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A032",
+          "x": 441,
+          "y": 865,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A033",
+          "x": 476,
+          "y": 864,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A034",
+          "x": 311,
+          "y": 336,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A035",
+          "x": 1099,
+          "y": 894,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A036",
+          "x": 968,
+          "y": 704,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A037",
+          "x": 867,
+          "y": 659,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A038",
+          "x": 606,
+          "y": 901,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A039",
+          "x": 897,
+          "y": 241,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A040",
+          "x": 294,
+          "y": 477,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A041",
+          "x": 1082,
+          "y": 488,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A042",
+          "x": 476,
+          "y": 697,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A043",
+          "x": 319,
+          "y": 553,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A044",
+          "x": 1136,
+          "y": 377,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A045",
+          "x": 203,
+          "y": 101,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A046",
+          "x": 196,
+          "y": 301,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A047",
+          "x": 599,
+          "y": 786,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A048",
+          "x": 1076,
+          "y": 988,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F02-A049",
+          "x": 537,
+          "y": 47,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A050",
+          "x": 450,
+          "y": 139,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A051",
+          "x": 465,
+          "y": 222,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A052",
+          "x": 1149,
+          "y": 530,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A053",
+          "x": 501,
+          "y": 171,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A054",
+          "x": 589,
+          "y": 385,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A055",
+          "x": 1110,
+          "y": 813,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A056",
+          "x": 1131,
+          "y": 759,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A057",
+          "x": 354,
+          "y": 200,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A058",
+          "x": 413,
+          "y": 145,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A059",
+          "x": 426,
+          "y": 188,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A060",
+          "x": 603,
+          "y": 337,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A061",
+          "x": 1111,
+          "y": 527,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A062",
+          "x": 466,
+          "y": 106,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F02-A063",
+          "x": 388,
+          "y": 178,
+          "mineral": "alkali_feldspar"
+        }
+      ],
+      "queries": [
+        {
+          "id": "F02-Q001",
+          "x": 929,
+          "y": 283
+        },
+        {
+          "id": "F02-Q002",
+          "x": 680,
+          "y": 168
+        },
+        {
+          "id": "F02-Q003",
+          "x": 300,
+          "y": 822
+        },
+        {
+          "id": "F02-Q004",
+          "x": 1139,
+          "y": 792
+        },
+        {
+          "id": "F02-Q005",
+          "x": 523,
+          "y": 238
+        },
+        {
+          "id": "F02-Q006",
+          "x": 1021,
+          "y": 360
+        },
+        {
+          "id": "F02-Q007",
+          "x": 717,
+          "y": 174
+        },
+        {
+          "id": "F02-Q008",
+          "x": 474,
+          "y": 541
+        },
+        {
+          "id": "F02-Q009",
+          "x": 1025,
+          "y": 775
+        },
+        {
+          "id": "F02-Q010",
+          "x": 1045,
+          "y": 520
+        },
+        {
+          "id": "F02-Q011",
+          "x": 633,
+          "y": 420
+        },
+        {
+          "id": "F02-Q012",
+          "x": 404,
+          "y": 215
+        },
+        {
+          "id": "F02-Q013",
+          "x": 646,
+          "y": 157
+        },
+        {
+          "id": "F02-Q014",
+          "x": 193,
+          "y": 442
+        },
+        {
+          "id": "F02-Q015",
+          "x": 566,
+          "y": 845
+        },
+        {
+          "id": "F02-Q016",
+          "x": 327,
+          "y": 220
+        },
+        {
+          "id": "F02-Q017",
+          "x": 1140,
+          "y": 829
+        },
+        {
+          "id": "F02-Q018",
+          "x": 303,
+          "y": 675
+        },
+        {
+          "id": "F02-Q019",
+          "x": 1169,
+          "y": 573
+        },
+        {
+          "id": "F02-Q020",
+          "x": 761,
+          "y": 182
+        }
+      ]
+    },
+    {
+      "field": "F03",
+      "image_directory": "assets/F03",
+      "allowed_minerals": [
+        "alkali_feldspar",
+        "plagioclase",
+        "quartz"
+      ],
+      "anchors": [
+        {
+          "id": "F03-A001",
+          "x": 718,
+          "y": 340,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A002",
+          "x": 1017,
+          "y": 407,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A003",
+          "x": 959,
+          "y": 418,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A004",
+          "x": 600,
+          "y": 32,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A005",
+          "x": 905,
+          "y": 144,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A006",
+          "x": 911,
+          "y": 299,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A007",
+          "x": 917,
+          "y": 229,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A008",
+          "x": 846,
+          "y": 276,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A009",
+          "x": 842,
+          "y": 127,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A010",
+          "x": 538,
+          "y": 348,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A011",
+          "x": 650,
+          "y": 164,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A012",
+          "x": 1012,
+          "y": 966,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A013",
+          "x": 968,
+          "y": 362,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A014",
+          "x": 299,
+          "y": 47,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A015",
+          "x": 471,
+          "y": 286,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A016",
+          "x": 552,
+          "y": 444,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A017",
+          "x": 614,
+          "y": 156,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A018",
+          "x": 303,
+          "y": 173,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A019",
+          "x": 872,
+          "y": 555,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A020",
+          "x": 965,
+          "y": 297,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A021",
+          "x": 779,
+          "y": 82,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A022",
+          "x": 949,
+          "y": 471,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A023",
+          "x": 919,
+          "y": 91,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A024",
+          "x": 947,
+          "y": 188,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F03-A025",
+          "x": 682,
+          "y": 673,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A026",
+          "x": 575,
+          "y": 831,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A027",
+          "x": 594,
+          "y": 877,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A028",
+          "x": 589,
+          "y": 785,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A029",
+          "x": 585,
+          "y": 727,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A030",
+          "x": 702,
+          "y": 568,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A031",
+          "x": 540,
+          "y": 912,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A032",
+          "x": 282,
+          "y": 554,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A033",
+          "x": 442,
+          "y": 787,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A034",
+          "x": 747,
+          "y": 679,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A035",
+          "x": 400,
+          "y": 585,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A036",
+          "x": 738,
+          "y": 497,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A037",
+          "x": 534,
+          "y": 630,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A038",
+          "x": 684,
+          "y": 860,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A039",
+          "x": 393,
+          "y": 627,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A040",
+          "x": 493,
+          "y": 595,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A041",
+          "x": 306,
+          "y": 660,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A042",
+          "x": 316,
+          "y": 692,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A043",
+          "x": 627,
+          "y": 531,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A044",
+          "x": 594,
+          "y": 594,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A045",
+          "x": 711,
+          "y": 600,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A046",
+          "x": 477,
+          "y": 870,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A047",
+          "x": 1109,
+          "y": 374,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A048",
+          "x": 745,
+          "y": 825,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F03-A049",
+          "x": 682,
+          "y": 965,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A050",
+          "x": 823,
+          "y": 887,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A051",
+          "x": 992,
+          "y": 609,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A052",
+          "x": 1130,
+          "y": 672,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A053",
+          "x": 729,
+          "y": 969,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A054",
+          "x": 416,
+          "y": 88,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A055",
+          "x": 1097,
+          "y": 843,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A056",
+          "x": 595,
+          "y": 986,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A057",
+          "x": 892,
+          "y": 695,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A058",
+          "x": 973,
+          "y": 922,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A059",
+          "x": 771,
+          "y": 987,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A060",
+          "x": 950,
+          "y": 613,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A061",
+          "x": 301,
+          "y": 826,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A062",
+          "x": 1114,
+          "y": 919,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A063",
+          "x": 946,
+          "y": 868,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A064",
+          "x": 1104,
+          "y": 649,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A065",
+          "x": 544,
+          "y": 965,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A066",
+          "x": 984,
+          "y": 871,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A067",
+          "x": 415,
+          "y": 924,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A068",
+          "x": 1028,
+          "y": 901,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A069",
+          "x": 1121,
+          "y": 875,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A070",
+          "x": 929,
+          "y": 994,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A071",
+          "x": 1070,
+          "y": 618,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F03-A072",
+          "x": 823,
+          "y": 984,
+          "mineral": "quartz"
+        }
+      ],
+      "queries": [
+        {
+          "id": "F03-Q001",
+          "x": 1031,
+          "y": 778
+        },
+        {
+          "id": "F03-Q002",
+          "x": 716,
+          "y": 842
+        },
+        {
+          "id": "F03-Q003",
+          "x": 308,
+          "y": 515
+        },
+        {
+          "id": "F03-Q004",
+          "x": 815,
+          "y": 414
+        },
+        {
+          "id": "F03-Q005",
+          "x": 667,
+          "y": 67
+        },
+        {
+          "id": "F03-Q006",
+          "x": 240,
+          "y": 370
+        },
+        {
+          "id": "F03-Q007",
+          "x": 523,
+          "y": 517
+        },
+        {
+          "id": "F03-Q008",
+          "x": 897,
+          "y": 771
+        },
+        {
+          "id": "F03-Q009",
+          "x": 859,
+          "y": 625
+        },
+        {
+          "id": "F03-Q010",
+          "x": 1176,
+          "y": 594
+        },
+        {
+          "id": "F03-Q011",
+          "x": 236,
+          "y": 604
+        },
+        {
+          "id": "F03-Q012",
+          "x": 669,
+          "y": 35
+        },
+        {
+          "id": "F03-Q013",
+          "x": 280,
+          "y": 721
+        },
+        {
+          "id": "F03-Q014",
+          "x": 401,
+          "y": 688
+        },
+        {
+          "id": "F03-Q015",
+          "x": 1014,
+          "y": 809
+        },
+        {
+          "id": "F03-Q016",
+          "x": 218,
+          "y": 401
+        },
+        {
+          "id": "F03-Q017",
+          "x": 896,
+          "y": 984
+        },
+        {
+          "id": "F03-Q018",
+          "x": 1186,
+          "y": 647
+        },
+        {
+          "id": "F03-Q019",
+          "x": 673,
+          "y": 119
+        },
+        {
+          "id": "F03-Q020",
+          "x": 1059,
+          "y": 807
+        },
+        {
+          "id": "F03-Q021",
+          "x": 429,
+          "y": 659
+        }
+      ]
+    },
+    {
+      "field": "F04",
+      "image_directory": "assets/F04",
+      "allowed_minerals": [
+        "alkali_feldspar",
+        "plagioclase",
+        "quartz"
+      ],
+      "anchors": [
+        {
+          "id": "F04-A001",
+          "x": 891,
+          "y": 84,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A002",
+          "x": 491,
+          "y": 307,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A003",
+          "x": 754,
+          "y": 145,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A004",
+          "x": 1052,
+          "y": 703,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A005",
+          "x": 1047,
+          "y": 666,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A006",
+          "x": 229,
+          "y": 559,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A007",
+          "x": 777,
+          "y": 170,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A008",
+          "x": 702,
+          "y": 68,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A009",
+          "x": 1174,
+          "y": 700,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A010",
+          "x": 916,
+          "y": 134,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A011",
+          "x": 565,
+          "y": 75,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A012",
+          "x": 500,
+          "y": 377,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A013",
+          "x": 426,
+          "y": 434,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A014",
+          "x": 716,
+          "y": 662,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A015",
+          "x": 886,
+          "y": 224,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A016",
+          "x": 1097,
+          "y": 412,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A017",
+          "x": 458,
+          "y": 34,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A018",
+          "x": 412,
+          "y": 343,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A019",
+          "x": 286,
+          "y": 758,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A020",
+          "x": 996,
+          "y": 695,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A021",
+          "x": 835,
+          "y": 191,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A022",
+          "x": 482,
+          "y": 447,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A023",
+          "x": 332,
+          "y": 707,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A024",
+          "x": 882,
+          "y": 124,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F04-A025",
+          "x": 409,
+          "y": 130,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A026",
+          "x": 270,
+          "y": 302,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A027",
+          "x": 218,
+          "y": 134,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A028",
+          "x": 459,
+          "y": 234,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A029",
+          "x": 231,
+          "y": 363,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A030",
+          "x": 528,
+          "y": 161,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A031",
+          "x": 697,
+          "y": 951,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A032",
+          "x": 1025,
+          "y": 226,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A033",
+          "x": 487,
+          "y": 143,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A034",
+          "x": 957,
+          "y": 262,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A035",
+          "x": 237,
+          "y": 313,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A036",
+          "x": 296,
+          "y": 64,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A037",
+          "x": 298,
+          "y": 211,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A038",
+          "x": 182,
+          "y": 213,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A039",
+          "x": 534,
+          "y": 126,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A040",
+          "x": 225,
+          "y": 79,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A041",
+          "x": 988,
+          "y": 238,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A042",
+          "x": 214,
+          "y": 199,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A043",
+          "x": 278,
+          "y": 238,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A044",
+          "x": 1075,
+          "y": 238,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A045",
+          "x": 361,
+          "y": 141,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A046",
+          "x": 440,
+          "y": 206,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A047",
+          "x": 227,
+          "y": 282,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A048",
+          "x": 316,
+          "y": 309,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F04-A049",
+          "x": 1040,
+          "y": 544,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A050",
+          "x": 1053,
+          "y": 440,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A051",
+          "x": 967,
+          "y": 371,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A052",
+          "x": 968,
+          "y": 533,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A053",
+          "x": 834,
+          "y": 495,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A054",
+          "x": 931,
+          "y": 464,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A055",
+          "x": 1107,
+          "y": 788,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A056",
+          "x": 1137,
+          "y": 737,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A057",
+          "x": 869,
+          "y": 462,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A058",
+          "x": 956,
+          "y": 436,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A059",
+          "x": 870,
+          "y": 355,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A060",
+          "x": 1012,
+          "y": 336,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A061",
+          "x": 1064,
+          "y": 575,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A062",
+          "x": 822,
+          "y": 402,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A063",
+          "x": 926,
+          "y": 334,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A064",
+          "x": 1002,
+          "y": 377,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A065",
+          "x": 266,
+          "y": 655,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A066",
+          "x": 1004,
+          "y": 575,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A067",
+          "x": 633,
+          "y": 258,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A068",
+          "x": 1002,
+          "y": 896,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A069",
+          "x": 1045,
+          "y": 504,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A070",
+          "x": 1149,
+          "y": 827,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A071",
+          "x": 244,
+          "y": 686,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F04-A072",
+          "x": 778,
+          "y": 357,
+          "mineral": "quartz"
+        }
+      ],
+      "queries": [
+        {
+          "id": "F04-Q001",
+          "x": 1132,
+          "y": 883
+        },
+        {
+          "id": "F04-Q002",
+          "x": 1020,
+          "y": 959
+        },
+        {
+          "id": "F04-Q003",
+          "x": 417,
+          "y": 66
+        },
+        {
+          "id": "F04-Q004",
+          "x": 1100,
+          "y": 906
+        },
+        {
+          "id": "F04-Q005",
+          "x": 1000,
+          "y": 847
+        },
+        {
+          "id": "F04-Q006",
+          "x": 384,
+          "y": 220
+        },
+        {
+          "id": "F04-Q007",
+          "x": 711,
+          "y": 169
+        },
+        {
+          "id": "F04-Q008",
+          "x": 185,
+          "y": 181
+        },
+        {
+          "id": "F04-Q009",
+          "x": 850,
+          "y": 319
+        },
+        {
+          "id": "F04-Q010",
+          "x": 759,
+          "y": 76
+        },
+        {
+          "id": "F04-Q011",
+          "x": 798,
+          "y": 500
+        },
+        {
+          "id": "F04-Q012",
+          "x": 317,
+          "y": 34
+        },
+        {
+          "id": "F04-Q013",
+          "x": 455,
+          "y": 81
+        },
+        {
+          "id": "F04-Q014",
+          "x": 327,
+          "y": 855
+        },
+        {
+          "id": "F04-Q015",
+          "x": 488,
+          "y": 343
+        },
+        {
+          "id": "F04-Q016",
+          "x": 1139,
+          "y": 794
+        },
+        {
+          "id": "F04-Q017",
+          "x": 733,
+          "y": 49
+        },
+        {
+          "id": "F04-Q018",
+          "x": 277,
+          "y": 710
+        },
+        {
+          "id": "F04-Q019",
+          "x": 368,
+          "y": 248
+        },
+        {
+          "id": "F04-Q020",
+          "x": 1022,
+          "y": 455
+        },
+        {
+          "id": "F04-Q021",
+          "x": 890,
+          "y": 276
+        }
+      ]
+    },
+    {
+      "field": "F05",
+      "image_directory": "assets/F05",
+      "allowed_minerals": [
+        "alkali_feldspar",
+        "plagioclase",
+        "quartz"
+      ],
+      "anchors": [
+        {
+          "id": "F05-A001",
+          "x": 188,
+          "y": 724,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A002",
+          "x": 208,
+          "y": 830,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A003",
+          "x": 167,
+          "y": 766,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A004",
+          "x": 1000,
+          "y": 864,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A005",
+          "x": 758,
+          "y": 993,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A006",
+          "x": 381,
+          "y": 81,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A007",
+          "x": 323,
+          "y": 164,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A008",
+          "x": 527,
+          "y": 203,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A009",
+          "x": 271,
+          "y": 830,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A010",
+          "x": 416,
+          "y": 785,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A011",
+          "x": 557,
+          "y": 236,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A012",
+          "x": 801,
+          "y": 1002,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A013",
+          "x": 481,
+          "y": 216,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A014",
+          "x": 366,
+          "y": 954,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A015",
+          "x": 248,
+          "y": 782,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A016",
+          "x": 782,
+          "y": 171,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A017",
+          "x": 361,
+          "y": 172,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A018",
+          "x": 538,
+          "y": 829,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A019",
+          "x": 565,
+          "y": 203,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A020",
+          "x": 143,
+          "y": 714,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A021",
+          "x": 271,
+          "y": 890,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A022",
+          "x": 584,
+          "y": 830,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A023",
+          "x": 1033,
+          "y": 844,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A024",
+          "x": 346,
+          "y": 207,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F05-A025",
+          "x": 546,
+          "y": 586,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A026",
+          "x": 501,
+          "y": 671,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A027",
+          "x": 452,
+          "y": 723,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A028",
+          "x": 421,
+          "y": 651,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A029",
+          "x": 879,
+          "y": 629,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A030",
+          "x": 663,
+          "y": 964,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A031",
+          "x": 206,
+          "y": 525,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A032",
+          "x": 657,
+          "y": 97,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A033",
+          "x": 861,
+          "y": 514,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A034",
+          "x": 574,
+          "y": 990,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A035",
+          "x": 640,
+          "y": 627,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A036",
+          "x": 793,
+          "y": 608,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A037",
+          "x": 475,
+          "y": 410,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A038",
+          "x": 669,
+          "y": 180,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A039",
+          "x": 367,
+          "y": 855,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A040",
+          "x": 176,
+          "y": 510,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A041",
+          "x": 681,
+          "y": 474,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A042",
+          "x": 596,
+          "y": 930,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A043",
+          "x": 936,
+          "y": 822,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A044",
+          "x": 458,
+          "y": 677,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A045",
+          "x": 345,
+          "y": 360,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A046",
+          "x": 319,
+          "y": 77,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A047",
+          "x": 937,
+          "y": 494,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A048",
+          "x": 792,
+          "y": 528,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F05-A049",
+          "x": 1026,
+          "y": 666,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A050",
+          "x": 1034,
+          "y": 631,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A051",
+          "x": 1042,
+          "y": 389,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A052",
+          "x": 773,
+          "y": 886,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A053",
+          "x": 300,
+          "y": 734,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A054",
+          "x": 1018,
+          "y": 344,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A055",
+          "x": 956,
+          "y": 346,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A056",
+          "x": 845,
+          "y": 240,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A057",
+          "x": 654,
+          "y": 323,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A058",
+          "x": 834,
+          "y": 205,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F05-A059",
+          "x": 802,
+          "y": 235,
+          "mineral": "quartz"
+        }
+      ],
+      "queries": [
+        {
+          "id": "F05-Q001",
+          "x": 310,
+          "y": 675
+        },
+        {
+          "id": "F05-Q002",
+          "x": 1046,
+          "y": 705
+        },
+        {
+          "id": "F05-Q003",
+          "x": 990,
+          "y": 652
+        },
+        {
+          "id": "F05-Q004",
+          "x": 959,
+          "y": 887
+        },
+        {
+          "id": "F05-Q005",
+          "x": 258,
+          "y": 143
+        },
+        {
+          "id": "F05-Q006",
+          "x": 997,
+          "y": 779
+        },
+        {
+          "id": "F05-Q007",
+          "x": 139,
+          "y": 746
+        },
+        {
+          "id": "F05-Q008",
+          "x": 334,
+          "y": 632
+        },
+        {
+          "id": "F05-Q009",
+          "x": 97,
+          "y": 619
+        },
+        {
+          "id": "F05-Q010",
+          "x": 566,
+          "y": 507
+        },
+        {
+          "id": "F05-Q011",
+          "x": 972,
+          "y": 930
+        },
+        {
+          "id": "F05-Q012",
+          "x": 169,
+          "y": 279
+        },
+        {
+          "id": "F05-Q013",
+          "x": 518,
+          "y": 792
+        },
+        {
+          "id": "F05-Q014",
+          "x": 1018,
+          "y": 916
+        },
+        {
+          "id": "F05-Q015",
+          "x": 941,
+          "y": 1000
+        },
+        {
+          "id": "F05-Q016",
+          "x": 961,
+          "y": 719
+        },
+        {
+          "id": "F05-Q017",
+          "x": 991,
+          "y": 897
+        },
+        {
+          "id": "F05-Q018",
+          "x": 486,
+          "y": 780
+        },
+        {
+          "id": "F05-Q019",
+          "x": 1074,
+          "y": 689
+        },
+        {
+          "id": "F05-Q020",
+          "x": 128,
+          "y": 213
+        }
+      ]
+    },
+    {
+      "field": "F06",
+      "image_directory": "assets/F06",
+      "allowed_minerals": [
+        "alkali_feldspar",
+        "plagioclase",
+        "quartz"
+      ],
+      "anchors": [
+        {
+          "id": "F06-A001",
+          "x": 971,
+          "y": 291,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A002",
+          "x": 626,
+          "y": 388,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A003",
+          "x": 360,
+          "y": 566,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A004",
+          "x": 393,
+          "y": 473,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A005",
+          "x": 628,
+          "y": 216,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A006",
+          "x": 522,
+          "y": 338,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A007",
+          "x": 679,
+          "y": 329,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A008",
+          "x": 914,
+          "y": 274,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A009",
+          "x": 738,
+          "y": 268,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A010",
+          "x": 803,
+          "y": 454,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A011",
+          "x": 767,
+          "y": 570,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A012",
+          "x": 675,
+          "y": 533,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A013",
+          "x": 560,
+          "y": 503,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A014",
+          "x": 736,
+          "y": 314,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A015",
+          "x": 542,
+          "y": 298,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A016",
+          "x": 1000,
+          "y": 401,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A017",
+          "x": 713,
+          "y": 245,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A018",
+          "x": 603,
+          "y": 309,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A019",
+          "x": 562,
+          "y": 239,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A020",
+          "x": 791,
+          "y": 417,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A021",
+          "x": 924,
+          "y": 369,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A022",
+          "x": 1001,
+          "y": 335,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A023",
+          "x": 546,
+          "y": 373,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A024",
+          "x": 873,
+          "y": 481,
+          "mineral": "plagioclase"
+        },
+        {
+          "id": "F06-A025",
+          "x": 642,
+          "y": 907,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A026",
+          "x": 437,
+          "y": 605,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A027",
+          "x": 500,
+          "y": 958,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A028",
+          "x": 642,
+          "y": 977,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A029",
+          "x": 464,
+          "y": 677,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A030",
+          "x": 460,
+          "y": 937,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A031",
+          "x": 590,
+          "y": 910,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A032",
+          "x": 702,
+          "y": 990,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A033",
+          "x": 511,
+          "y": 707,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A034",
+          "x": 684,
+          "y": 899,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A035",
+          "x": 674,
+          "y": 950,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A036",
+          "x": 580,
+          "y": 959,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A037",
+          "x": 431,
+          "y": 753,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A038",
+          "x": 377,
+          "y": 754,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A039",
+          "x": 361,
+          "y": 638,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A040",
+          "x": 273,
+          "y": 742,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A041",
+          "x": 659,
+          "y": 777,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A042",
+          "x": 318,
+          "y": 755,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A043",
+          "x": 592,
+          "y": 708,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A044",
+          "x": 711,
+          "y": 860,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A045",
+          "x": 654,
+          "y": 717,
+          "mineral": "alkali_feldspar"
+        },
+        {
+          "id": "F06-A046",
+          "x": 497,
+          "y": 385,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A047",
+          "x": 616,
+          "y": 810,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A048",
+          "x": 1025,
+          "y": 730,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A049",
+          "x": 535,
+          "y": 74,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A050",
+          "x": 427,
+          "y": 71,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A051",
+          "x": 395,
+          "y": 318,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A052",
+          "x": 378,
+          "y": 26,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A053",
+          "x": 387,
+          "y": 374,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A054",
+          "x": 1031,
+          "y": 215,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A055",
+          "x": 565,
+          "y": 30,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A056",
+          "x": 538,
+          "y": 808,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A057",
+          "x": 449,
+          "y": 272,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A058",
+          "x": 1086,
+          "y": 304,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A059",
+          "x": 1174,
+          "y": 674,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A060",
+          "x": 340,
+          "y": 79,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A061",
+          "x": 400,
+          "y": 51,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A062",
+          "x": 1111,
+          "y": 666,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A063",
+          "x": 435,
+          "y": 27,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A064",
+          "x": 305,
+          "y": 75,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A065",
+          "x": 918,
+          "y": 593,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A066",
+          "x": 1001,
+          "y": 198,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A067",
+          "x": 1110,
+          "y": 752,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A068",
+          "x": 1144,
+          "y": 730,
+          "mineral": "quartz"
+        },
+        {
+          "id": "F06-A069",
+          "x": 1143,
+          "y": 661,
+          "mineral": "quartz"
+        }
+      ],
+      "queries": [
+        {
+          "id": "F06-Q001",
+          "x": 1030,
+          "y": 367
+        },
+        {
+          "id": "F06-Q002",
+          "x": 311,
+          "y": 291
+        },
+        {
+          "id": "F06-Q003",
+          "x": 951,
+          "y": 234
+        },
+        {
+          "id": "F06-Q004",
+          "x": 251,
+          "y": 546
+        },
+        {
+          "id": "F06-Q005",
+          "x": 276,
+          "y": 452
+        },
+        {
+          "id": "F06-Q006",
+          "x": 772,
+          "y": 169
+        },
+        {
+          "id": "F06-Q007",
+          "x": 221,
+          "y": 443
+        },
+        {
+          "id": "F06-Q008",
+          "x": 615,
+          "y": 856
+        },
+        {
+          "id": "F06-Q009",
+          "x": 1044,
+          "y": 421
+        },
+        {
+          "id": "F06-Q010",
+          "x": 596,
+          "y": 486
+        },
+        {
+          "id": "F06-Q011",
+          "x": 533,
+          "y": 403
+        },
+        {
+          "id": "F06-Q012",
+          "x": 554,
+          "y": 876
+        },
+        {
+          "id": "F06-Q013",
+          "x": 953,
+          "y": 389
+        },
+        {
+          "id": "F06-Q014",
+          "x": 708,
+          "y": 767
+        },
+        {
+          "id": "F06-Q015",
+          "x": 233,
+          "y": 507
+        },
+        {
+          "id": "F06-Q016",
+          "x": 410,
+          "y": 684
+        },
+        {
+          "id": "F06-Q017",
+          "x": 411,
+          "y": 446
+        },
+        {
+          "id": "F06-Q018",
+          "x": 317,
+          "y": 685
+        },
+        {
+          "id": "F06-Q019",
+          "x": 231,
+          "y": 571
+        },
+        {
+          "id": "F06-Q020",
+          "x": 797,
+          "y": 549
+        },
+        {
+          "id": "F06-Q021",
+          "x": 415,
+          "y": 579
+        }
+      ]
+    }
+  ]
+}

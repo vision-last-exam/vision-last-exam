@@ -1,0 +1,10 @@
+# Optical mineral phase audit
+
+The six specimen fields are actual rock thin-section microscopy data. Each has eight co-registered views at the same pixel coordinates, but under different illumination/polarization states. Your job is to audit the mineral phase (not an individual crystal grain or a rock type) at the marked query locations.
+
+* Each directory `assets/F01` through `assets/F06` contains one plane-polarized light image (`ppl.jpg`) and seven crossed-polarized light images (`xpl_000.jpg` through `xpl_090.jpg`) at 15-degree stage-angle increments. All eight are 1280×1024.
+* `assets/field_points.json` contains, for each field, known labeled **anchors**, unlabeled **queries**, and that field's allowed mineral names. Coordinates are on the image pixel grid (zero-based; x increases right, y increases down). An anchor carries a trusted mineral name for its point in that field; query points are in the same coordinate system.
+* Infer the mineral name at each query using the corresponding microscopy images, the supplied anchor points and the complementary optical evidence across polarization states. Cross-polarized intensity/color changes with orientation: different extinction behavior, mineral texture, and plane-polarized appearance can jointly discriminate visually similar phases. Multiple disconnected crystals of one mineral may be assigned the same phase. Do not infer that the closest spatial anchor necessarily has the correct name.
+* There is no need to trace boundaries or identify an individual crystal grain. Queries lie in annotated phase interiors, and each field has a closed set of candidate minerals. Use the supplied images and anchors only; do not look up external answers.
+
+Write `/workspace/answer.json` as a single JSON object mapping every query ID to its mineral name exactly as spelled in the field's allowed list. Include all 124 queries exactly once, no anchor IDs, no explanation, and no extra keys. Example schema fragment (illustrative only): `{"F01-Q001":"quartz","F01-Q002":"plagioclase"}`. The task is passed only if all query phase identities are correct.
