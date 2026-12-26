@@ -1,0 +1,26 @@
+{
+  "protocol": "Strictly isolated airgapped blind trials (copy of environment/assets/ + instruction.md only; 30-minute local wall-clock budget; zero web, zero tests/solution access).",
+  "trials": [
+    {
+      "run": "run_1",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "timeout_36min",
+      "reward": 0
+    },
+    {
+      "run": "run_2",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "timeout_34min",
+      "reward": 0
+    }
+  ],
+  "pass_rate_primary": "0/2 (0.0%)",
+  "notes": "Both independent blind runs exceeded 34-36 minutes in slow custom PIV sweeps without producing answer.json, whereas the vectorized 5-pass FFT reference solver passes 100% in ~16s.",
+  "task_id": "phys-piv-vortex-001",
+  "frozen_hashes": {
+    "instruction.md": "fd0dbc354d3c47acff6886a155942063b855347d209567f6134273347550d0e9",
+    "tests/evaluate.py": "5dc02d8fe7e5c163d5db26558747e9cb4498e9d1219d733662cc811c937aed21",
+    "tests/gt.json": "2b3578671e5feb9df12e73798d599797bc41fd8add15a30bb060167eb93cd312",
+    "task.toml": "0925a8bc41563d1d03f26ecc32bef149d49e54942db7650db6c912003bdacd88"
+  }
+}

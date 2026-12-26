@@ -1,0 +1,302 @@
+{
+  "image_width": 256,
+  "image_height": 256,
+  "coordinate_convention": {
+    "x_axis": "+x right (column index, 0..255)",
+    "y_axis": "+y down (row index, 0..255)",
+    "displacement": "particle at (x, y) in frame_t0 moves to (x + u, y + v) in frame_t1 (units: pixels/frame)",
+    "vorticity": "omega_z = dv/dx - du/dy; circulation_sign is 'cw' if omega_z > 0 and 'ccw' if omega_z < 0"
+  },
+  "flows": [
+    {
+      "flow_id": "flow_01",
+      "frame_t0": "flow_01_t0.png",
+      "frame_t1": "flow_01_t1.png",
+      "vortex_roi": {
+        "x_min": 40,
+        "x_max": 216,
+        "y_min": 40,
+        "y_max": 216
+      },
+      "query_points": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "flow_id": "flow_02",
+      "frame_t0": "flow_02_t0.png",
+      "frame_t1": "flow_02_t1.png",
+      "vortex_roi": {
+        "x_min": 84,
+        "x_max": 164,
+        "y_min": 80,
+        "y_max": 184
+      },
+      "query_points": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 92
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 92
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 92
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 164
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 164
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 164
+        }
+      ]
+    },
+    {
+      "flow_id": "flow_03",
+      "frame_t0": "flow_03_t0.png",
+      "frame_t1": "flow_03_t1.png",
+      "vortex_roi": {
+        "x_min": 36,
+        "x_max": 120,
+        "y_min": 36,
+        "y_max": 120
+      },
+      "query_points": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "flow_id": "flow_04",
+      "frame_t0": "flow_04_t0.png",
+      "frame_t1": "flow_04_t1.png",
+      "vortex_roi": {
+        "x_min": 36,
+        "x_max": 180,
+        "y_min": 96,
+        "y_max": 224
+      },
+      "query_points": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196
+        }
+      ]
+    },
+    {
+      "flow_id": "flow_05",
+      "frame_t0": "flow_05_t0.png",
+      "frame_t1": "flow_05_t1.png",
+      "vortex_roi": {
+        "x_min": 64,
+        "x_max": 216,
+        "y_min": 48,
+        "y_max": 196
+      },
+      "query_points": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "task_id": "phys-piv-vortex-001",
+  "version": "1.0",
+  "tolerances": {
+    "global_mean_epe_max_px": 0.22,
+    "per_flow_mean_epe_max_px": 0.3,
+    "per_query_epe_max_px": 0.5,
+    "vortex_core_error_max_px": 10.0,
+    "roi_mean_speed_abs_err_max_px": 0.15
+  },
+  "flows": [
+    {
+      "flow_id": "flow_01",
+      "vectors": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60,
+          "u": 0.493259,
+          "v": -1.386185
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60,
+          "u": 0.231578,
+          "v": 0.193567
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60,
+          "u": 1.594471,
+          "v": -0.125463
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128,
+          "u": 0.27615,
+          "v": 0.08392
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128,
+          "u": -0.290611,
+          "v": 0.382412
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128,
+          "u": 0.323693,
+          "v": -0.925596
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196,
+          "u": -0.262129,
+          "v": -0.132573
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196,
+          "u": 0.343072,
+          "v": 0.996443
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196,
+          "u": -1.1259,
+          "v": -0.015671
+        }
+      ],
+      "dominant_vortex": {
+        "x_core": 164.0,
+        "y_core": 81.0,
+        "circulation_sign": "cw",
+        "omega_z_sigma5": 0.528146,
+        "peak_to_second_ratio": 1.3182,
+        "scale_drift_sigma3_to_7_px": 0.0,
+        "distance_from_roi_center_px": 59.203
+      },
+      "roi_mean_speed": 0.827821,
+      "provenance": {
+        "source_dataset": "Five-Frame-Sequence Synthetic PIV (FFS-S-PIV) v2.0.0",
+        "doi": "10.5281/zenodo.24900479",
+        "archive": "FFS-S-PIV-test.tar",
+        "archive_md5": "1e1db2a4199b5b32cbd555ff8d13e665",
+        "license": "CC-BY-4.0",
+        "scenario": "SQG",
+        "regime_description": "Surface Quasi-Geostrophic (SQG) geophysical vortices",
+        "stem": "SQG_001484_SQG_01485_flow",
+        "warp_correlation_i1_to_i2": 0.969288,
+        "frame_t0_member": "test/SQG/png/SQG_001484_SQG_01485_flow_I1.png",
+        "frame_t0_sha256": "31526ed6be5f9b920f51fd088e0b02629804139de4a90e04b64517868809dcd3",
+        "frame_t1_member": "test/SQG/png/SQG_001484_SQG_01485_flow_I2.png",
+        "frame_t1_sha256": "d804f2bceb2e7db006eea0dd075b8290fb97f44b3ff193ccbf44b15a71fee99e",
+        "flow_member": "test/SQG/flo/SQG_001484_SQG_01485_flow_flow12.flo",
+        "flow_sha256": "120ab0d786744da7d76cd31844c151bae36cd487bef8c672a79bd96b5414459a"
+      }
+    },
+    {
+      "flow_id": "flow_02",
+      "vectors": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 92,
+          "u": 4.577968,
+          "v": 1.540365
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 92,
+          "u": 0.909752,
+          "v": -2.075061
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 92,
+          "u": 3.725014,
+          "v": 0.795534
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128,
+          "u": 4.637537,
+          "v": 3.155287
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128,
+          "u": 5.578638,
+          "v": -1.654884
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128,
+          "u": 5.12379,
+          "v": 1.90071
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 164,
+          "u": 2.187223,
+          "v": 0.852908
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 164,
+          "u": 4.021416,
+          "v": -0.838769
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 164,
+          "u": 1.841876,
+          "v": 1.983134
+        }
+      ],
+      "dominant_vortex": {
+        "x_core": 121.0,
+        "y_core": 107.0,
+        "circulation_sign": "ccw",
+        "omega_z_sigma5": -0.430013,
+        "peak_to_second_ratio": 1.9588,
+        "scale_drift_sigma3_to_7_px": 1.0,
+        "distance_from_roi_center_px": 25.179
+      },
+      "roi_mean_speed": 4.053231,
+      "provenance": {
+        "source_dataset": "Five-Frame-Sequence Synthetic PIV (FFS-S-PIV) v2.0.0",
+        "doi": "10.5281/zenodo.24900479",
+        "archive": "FFS-S-PIV-test.tar",
+        "archive_md5": "1e1db2a4199b5b32cbd555ff8d13e665",
+        "license": "CC-BY-4.0",
+        "scenario": "cylinder",
+        "regime_description": "Circular cylinder Karman vortex wake (Re=400)",
+        "stem": "cylinder_001859_cylinder_Re400_00360_flow",
+        "warp_correlation_i1_to_i2": 0.87627,
+        "frame_t0_member": "test/cylinder/png/cylinder_001859_cylinder_Re400_00360_flow_I1.png",
+        "frame_t0_sha256": "905ee90112d52e5e16edcb4ae0d53f8911cca3476ffc7656f4948a80bf7c1fe9",
+        "frame_t1_member": "test/cylinder/png/cylinder_001859_cylinder_Re400_00360_flow_I2.png",
+        "frame_t1_sha256": "4242630aa6b7cf81f3a53b0a7c7a76a8859e2a590785663d36f30066f7e29844",
+        "flow_member": "test/cylinder/flo/cylinder_001859_cylinder_Re400_00360_flow_flow12.flo",
+        "flow_sha256": "7cc04289f96cc5e22f5c3614c2b942ce9702807c990f3b8ca4fc6e4fa80f2eb7"
+      }
+    },
+    {
+      "flow_id": "flow_03",
+      "vectors": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60,
+          "u": -0.016703,
+          "v": -0.10554
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60,
+          "u": -0.161313,
+          "v": 0.224796
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60,
+          "u": 0.041423,
+          "v": -0.126778
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128,
+          "u": 0.352557,
+          "v": -0.178101
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128,
+          "u": -0.025975,
+          "v": 0.350542
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128,
+          "u": -0.371136,
+          "v": 0.237148
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196,
+          "u": 0.070569,
+          "v": -0.624483
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196,
+          "u": -0.291333,
+          "v": 0.193802
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196,
+          "u": 0.193054,
+          "v": -0.729155
+        }
+      ],
+      "dominant_vortex": {
+        "x_core": 58.0,
+        "y_core": 61.0,
+        "circulation_sign": "ccw",
+        "omega_z_sigma5": -0.084933,
+        "peak_to_second_ratio": 1.4563,
+        "scale_drift_sigma3_to_7_px": 2.236,
+        "distance_from_roi_center_px": 26.249
+      },
+      "roi_mean_speed": 0.378436,
+      "provenance": {
+        "source_dataset": "Five-Frame-Sequence Synthetic PIV (FFS-S-PIV) v2.0.0",
+        "doi": "10.5281/zenodo.24900479",
+        "archive": "FFS-S-PIV-test.tar",
+        "archive_md5": "1e1db2a4199b5b32cbd555ff8d13e665",
+        "license": "CC-BY-4.0",
+        "scenario": "mhd",
+        "regime_description": "Forced Magnetohydrodynamic (MHD) turbulence (JHTDB)",
+        "stem": "mhd_000447_000251",
+        "warp_correlation_i1_to_i2": 0.907846,
+        "frame_t0_member": "test/mhd/png/mhd_000447_000251_I1.png",
+        "frame_t0_sha256": "43d061a85954b8325c2e82f51a71643972438e079c73736de2b149425d8be757",
+        "frame_t1_member": "test/mhd/png/mhd_000447_000251_I2.png",
+        "frame_t1_sha256": "227781c18c03ec1a44e070d55d2e9f260e473f817b13cfa52bc1c6d5debe6ea5",
+        "flow_member": "test/mhd/flo/mhd_000447_000251_flow12.flo",
+        "flow_sha256": "340ca484c89dac17afc327d93078321c2913fb6c5d0cb91308ca2b00f2c6bfa4"
+      }
+    },
+    {
+      "flow_id": "flow_04",
+      "vectors": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60,
+          "u": -0.443992,
+          "v": 0.749138
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60,
+          "u": -1.131462,
+          "v": -0.084565
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60,
+          "u": 1.429042,
+          "v": -0.244625
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128,
+          "u": -1.236111,
+          "v": 0.493699
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128,
+          "u": 0.821923,
+          "v": -0.015116
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128,
+          "u": 1.223979,
+          "v": 0.308559
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196,
+          "u": 1.184043,
+          "v": -1.149507
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196,
+          "u": -0.108096,
+          "v": 0.89528
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196,
+          "u": -1.198139,
+          "v": -1.15929
+        }
+      ],
+      "dominant_vortex": {
+        "x_core": 69.0,
+        "y_core": 202.0,
+        "circulation_sign": "cw",
+        "omega_z_sigma5": 0.40633,
+        "peak_to_second_ratio": 1.6014,
+        "scale_drift_sigma3_to_7_px": 0.0,
+        "distance_from_roi_center_px": 57.315
+      },
+      "roi_mean_speed": 0.953458,
+      "provenance": {
+        "source_dataset": "Five-Frame-Sequence Synthetic PIV (FFS-S-PIV) v2.0.0",
+        "doi": "10.5281/zenodo.24900479",
+        "archive": "FFS-S-PIV-test.tar",
+        "archive_md5": "1e1db2a4199b5b32cbd555ff8d13e665",
+        "license": "CC-BY-4.0",
+        "scenario": "DNS",
+        "regime_description": "2D/3D Direct Numerical Simulation (DNS) turbulence",
+        "stem": "DNS_001978_DNS_turbulence_01979_flow",
+        "warp_correlation_i1_to_i2": 0.965169,
+        "frame_t0_member": "test/DNS/png/DNS_001978_DNS_turbulence_01979_flow_I1.png",
+        "frame_t0_sha256": "7347d1f68fc628f08dd78a991cf19912dcf082b0993400b44125c87c8943609b",
+        "frame_t1_member": "test/DNS/png/DNS_001978_DNS_turbulence_01979_flow_I2.png",
+        "frame_t1_sha256": "a472ea60d2d69126668b16880ebc3cd302a7e2496df639783322886d17428e12",
+        "flow_member": "test/DNS/flo/DNS_001978_DNS_turbulence_01979_flow_flow12.flo",
+        "flow_sha256": "6a01b6dac1f29d71e76fe4b0d17be8050370e3c466ddee75bac8030c65e436d6"
+      }
+    },
+    {
+      "flow_id": "flow_05",
+      "vectors": [
+        {
+          "point_id": "p01",
+          "x": 60,
+          "y": 60,
+          "u": -0.507436,
+          "v": -0.317937
+        },
+        {
+          "point_id": "p02",
+          "x": 128,
+          "y": 60,
+          "u": -0.038999,
+          "v": -0.037384
+        },
+        {
+          "point_id": "p03",
+          "x": 196,
+          "y": 60,
+          "u": -0.233368,
+          "v": 0.157858
+        },
+        {
+          "point_id": "p04",
+          "x": 60,
+          "y": 128,
+          "u": -0.446833,
+          "v": -0.016516
+        },
+        {
+          "point_id": "p05",
+          "x": 128,
+          "y": 128,
+          "u": -0.409741,
+          "v": -0.04483
+        },
+        {
+          "point_id": "p06",
+          "x": 196,
+          "y": 128,
+          "u": 0.155539,
+          "v": -0.025327
+        },
+        {
+          "point_id": "p07",
+          "x": 60,
+          "y": 196,
+          "u": 0.054494,
+          "v": 0.049543
+        },
+        {
+          "point_id": "p08",
+          "x": 128,
+          "y": 196,
+          "u": -0.101588,
+          "v": -0.329446
+        },
+        {
+          "point_id": "p09",
+          "x": 196,
+          "y": 196,
+          "u": 0.285399,
+          "v": -0.480758
+        }
+      ],
+      "dominant_vortex": {
+        "x_core": 147.0,
+        "y_core": 80.0,
+        "circulation_sign": "cw",
+        "omega_z_sigma5": 0.064335,
+        "peak_to_second_ratio": 1.3271,
+        "scale_drift_sigma3_to_7_px": 2.828,
+        "distance_from_roi_center_px": 42.579
+      },
+      "roi_mean_speed": 0.387924,
+      "provenance": {
+        "source_dataset": "Five-Frame-Sequence Synthetic PIV (FFS-S-PIV) v2.0.0",
+        "doi": "10.5281/zenodo.24900479",
+        "archive": "FFS-S-PIV-test.tar",
+        "archive_md5": "1e1db2a4199b5b32cbd555ff8d13e665",
+        "license": "CC-BY-4.0",
+        "scenario": "homogeneous",
+        "regime_description": "Homogeneous turbulence",
+        "stem": "homogeneous_000938_homogeneous_000938",
+        "warp_correlation_i1_to_i2": 0.952996,
+        "frame_t0_member": "test/homogeneous/png/homogeneous_000938_homogeneous_000938_I1.png",
+        "frame_t0_sha256": "e24e3d147c6e9d1d5714552473df58d868d8c2fcb0cf3c8ff1d9b0de894d092b",
+        "frame_t1_member": "test/homogeneous/png/homogeneous_000938_homogeneous_000938_I2.png",
+        "frame_t1_sha256": "d0e10f9a3f7f9fd84821d59da92bf8e10b63f57f9cc88d34ca18265044c61fdc",
+        "flow_member": "test/homogeneous/flo/homogeneous_000938_homogeneous_000938_flow12.flo",
+        "flow_sha256": "8018d1a9b1902867a844bc059db204265c6e14e88b574aa1d5372724294a39b4"
+      }
+    }
+  ],
+  "fastest_flow_id": "flow_02",
+  "cw_flow_ids": [
+    "flow_01",
+    "flow_04",
+    "flow_05"
+  ]
+}

@@ -1,0 +1,53 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-piv-vortex-001"
+version = "0.1.0"
+description = "Particle Image Velocimetry (PIV) dense tracer-field sub-pixel velocity vector, vorticity, and dominant vortex-core inversion across five diverse fluid flow regimes"
+keywords = [
+    "vle",
+    "superhuman-vision",
+    "physical-sciences",
+    "fluid-mechanics",
+    "particle-image-velocimetry",
+    "piv",
+    "vorticity",
+    "vortex-core",
+    "hyper-capacity",
+    "D01",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.24900479"
+source_url = "https://doi.org/10.5281/zenodo.24900479"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 10
+image_resolution = "256x256"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 45 queried sub-pixel velocities achieve global mean EPE <= 0.22 px, per-flow mean EPE <= 0.30 px, and per-query EPE <= 0.50 px; all 5 dominant vortex cores fall within <= 10.0 px with exact circulation_sign; all 5 roi_mean_speed values are within <= 0.15 px/frame; and fastest_flow_id and cw_flow_ids match exactly"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
