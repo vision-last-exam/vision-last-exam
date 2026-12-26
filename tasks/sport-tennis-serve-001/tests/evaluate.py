@@ -1,7 +1,20 @@
 #!/usr/bin/env python3
 """Deterministic verifier for sport-tennis-serve-001."""
 import argparse, json, math
+from decimal import Decimal
+from fractions import Fraction
 from pathlib import Path
+
+
+def coordinate(value):
+    # Bound exponent expansion before converting untrusted decimals to ratios.
+    if isinstance(value, bool) or not isinstance(value, (int, float, Decimal, str)):
+        raise ValueError("invalid coordinate")
+    number = Decimal(str(value))
+    if not number.is_finite() or abs(number.adjusted()) > 1000 or abs(number.as_tuple().exponent) > 1000:
+        raise ValueError("invalid coordinate")
+    return Fraction(number)
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -17,7 +30,7 @@ def main():
         Path(args.report).write_text(json.dumps({"reward": 0, "error": "missing answer.json"}, indent=2) + "\n", encoding="utf-8")
         return
     try:
-        pred = json.loads(ans_p.read_text(encoding="utf-8"))
+        pred = json.loads(ans_p.read_text(encoding="utf-8"), parse_float=Decimal)
         if not isinstance(pred, dict): raise ValueError("root must be object")
     except Exception as e:
         Path(args.reward).write_text("0\n", encoding="utf-8")
@@ -26,19 +39,22 @@ def main():
 
     pred_serves = pred.get("serves", {}) if isinstance(pred.get("serves"), dict) else {}
     tol = float(gt.get("tol_px", 40.0))
+    max_dist_sq = Fraction(str(tol)) ** 2
     min_c = int(gt.get("min_correct", len(gt["serves"])))
     correct = 0; details = {}
     for sid, g in gt["serves"].items():
         pt = pred_serves.get(sid)
         if not (isinstance(pt, list) and len(pt) == 2):
             details[sid] = "missing"; continue
-        try:
-            px, py = float(pt[0]), float(pt[1])
-        except Exception:
-            details[sid] = "bad_point"; continue
         gx, gy = g["bounce_xy"]
-        err = math.hypot(px - gx, py - gy)
-        if err <= tol:
+        try:
+            # Compare exact squared distances. Use hypot only for diagnostics.
+            dx = coordinate(pt[0]) - Fraction(str(gx))
+            dy = coordinate(pt[1]) - Fraction(str(gy))
+            err = math.hypot(dx, dy)
+        except (ValueError, ArithmeticError):
+            details[sid] = "bad_point"; continue
+        if dx * dx + dy * dy <= max_dist_sq:
             correct += 1; details[sid] = f"OK err={err:.1f}px"
         else:
             details[sid] = f"MISS err={err:.1f}px"

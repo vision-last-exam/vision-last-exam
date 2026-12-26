@@ -4,11 +4,21 @@
 import argparse
 import json
 import math
+from decimal import Decimal
+from fractions import Fraction
 from pathlib import Path
 
 
 def is_valid_number(val) -> bool:
-    return isinstance(val, (int, float)) and not isinstance(val, bool) and math.isfinite(float(val))
+    if isinstance(val, bool) or not isinstance(val, (int, Decimal)):
+        return False
+    # Bound exponent expansion before converting untrusted decimals to ratios.
+    if isinstance(val, Decimal) and (not val.is_finite() or abs(val.as_tuple().exponent) > 1000):
+        return False
+    try:
+        return math.isfinite(float(val))
+    except OverflowError:
+        return False
 
 
 def circular_error_deg(pred_deg: float, gt_deg: float) -> float:
@@ -44,6 +54,7 @@ def main() -> int:
     gt = json.loads(gt_path.read_text(encoding="utf-8"))
     gt_views = gt["views"]
     th = gt["thresholds"]
+    max_dist_sq = Fraction(str(th["max_pos_err_px"])) ** 2
     valid_slides = {"slide_01.png", "slide_02.png", "slide_03.png", "slide_04.png"}
 
     if not pred_path.is_file():
@@ -51,7 +62,7 @@ def main() -> int:
         return 0
 
     try:
-        pred = json.loads(pred_path.read_text(encoding="utf-8"))
+        pred = json.loads(pred_path.read_text(encoding="utf-8"), parse_float=Decimal)
     except Exception as exc:
         fail_result(f"Malformed JSON in {pred_path}: {exc}", reward_path, report_path)
         return 0
@@ -95,9 +106,12 @@ def main() -> int:
 
         g = gt_views[vname]
         sl_ok = (sl == g["slide"])
-        pe = math.hypot(float(cx) - float(g["center_x"]), float(cy) - float(g["center_y"])) if sl_ok else 9999.0
+        # Compare exact squared distances. Use hypot only for diagnostics.
+        dx = Fraction(cx) - Fraction(str(g["center_x"]))
+        dy = Fraction(cy) - Fraction(str(g["center_y"]))
+        pe = math.hypot(dx, dy) if sl_ok else 9999.0
         re_deg = circular_error_deg(float(rot), float(g["rotation_deg"])) if sl_ok else 180.0
-        ok = sl_ok and pe <= float(th["max_pos_err_px"]) and re_deg <= float(th["max_rot_err_deg"])
+        ok = sl_ok and dx * dx + dy * dy <= max_dist_sq and re_deg <= float(th["max_rot_err_deg"])
         if sl_ok:
             slide_hits += 1
             pos_errs.append(pe)
