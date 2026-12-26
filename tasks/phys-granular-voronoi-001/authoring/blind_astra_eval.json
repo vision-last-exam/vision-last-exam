@@ -1,0 +1,17 @@
+{
+  "task_id": "phys-granular-voronoi-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-25T19:58:28Z",
+  "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_phys_v2/workspace containing only clip_01.mp4..clip_14.mp4 and queries.json + instruction.md)",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "provider": "codex",
+  "reward": 0,
+  "section_scores": {
+    "ordered_clips": "12/12",
+    "gap_frames_within_pm1": "7/11",
+    "terminal_positions": "35/35",
+    "neighbor_changes": "36/36"
+  },
+  "failure_mode_summary": "The blind gpt-6.3-astra (high) agent excluded both later-cycle distractor clips, ordered all 12 main-interval clips, bridged all 35 grain identities across the 11 blackouts and D4 camera transforms, and recovered all 36 Delaunay opposite-angle gain/loss histories, but estimated blackout durations from global 1D cyclic-shear phase rather than subpixel 2D non-affine velocity-bridged constellation alignment, missing 4 of 11 blackout gap counts by 2 frames (outside the +-1 frame tolerance) and scoring binary reward = 0."
+}

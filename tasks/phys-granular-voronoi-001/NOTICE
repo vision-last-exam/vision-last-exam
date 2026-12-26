@@ -1,0 +1,11 @@
+Source dataset:
+Cecilio Tapia Ignacio, Ruben Fossion, Donato Valdez-Perez, Martha Galaz Larios, and Francisco Lopez Gonzalez (2026).
+"Experimental data on the structural order of soft particles for vibrated granular systems subjected to cyclic shear (shear frequency of 0.1 Hz and vibrated reference without shear)."
+Zenodo: https://doi.org/10.5281/zenodo.22117193
+Associated publication: C. Tapia-Ignacio, R. Y. M. Fossion, and F. Lopez-Gonzalez, "Mechanical annealing in a soft granular layer under cyclic shear at varying frequencies," Scientific Reports 16, 9067 (2026), https://doi.org/10.1038/s41598-026-39600-6
+License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+Modifications for Vision's Last Exam (VLE):
+- Extracted 10 Hz subsampled intervals from MVI_0959_prueba1_cutted.mp4 with 11 omitted intervals (blackouts) and 2 later-cycle distractor clips.
+- Applied per-clip 368x368 spatial crops, D4 symmetries (rotations/reflections), and linear contrast/brightness adjustments; stripped container/stream metadata and audio tracks.
+- The original authors do not endorse this benchmark adaptation.

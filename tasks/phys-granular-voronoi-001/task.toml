@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-granular-voronoi-001"
+version = "0.2.0"
+description = "Reassemble a cyclic-shear recording across camera changes and blackouts, track 35 grains and count changes to their Delaunay graph"
+keywords = ["vle", "superhuman-vision", "physical-sciences", "granular-matter", "cyclic-shear", "voronoi", "D01", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.22117193"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "368x368"
+video_fps = 10
+video_duration_sec = 33.4
+reward_rule = "Binary {0, 1}. Exact 12-clip order, 11 omitted-frame counts within one frame each, all 35 terminal positions and all 36 Delaunay gain/loss pairs correct."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
