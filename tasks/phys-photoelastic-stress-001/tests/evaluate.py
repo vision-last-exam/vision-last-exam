@@ -34,13 +34,11 @@ def main():
         write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": f"invalid json: {exc}"})
         return
 
-    arr = ans.get("ascending_load_order") if isinstance(ans, dict) else None
-    if not isinstance(arr, list):
+    pred = ans.get("ascending_load_order") if isinstance(ans, dict) else None
+    if not isinstance(pred, list):
         write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": "missing ascending_load_order list"})
         return
-    try:
-        pred = [int(x) for x in arr]
-    except Exception:
+    if not all(type(x) is int for x in pred):
         write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": "non-integer entries"})
         return
 
