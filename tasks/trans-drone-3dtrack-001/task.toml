@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-drone-3dtrack-001"
+version = "0.1.0"
+description = "Wide-baseline stereo 3D multi-UAV trajectory reconstruction, cross-view epipolar identity association, single-camera FOV-exit re-acquisition, and 3D altitude hierarchy inversion across 4 indoor quadcopters"
+keywords = ["vle", "superhuman-vision", "uav-tracking", "stereo-triangulation", "epipolar-geometry", "multi-object-tracking", "vicon-3d", "D06", "transportation", "aerospace"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.14748573"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1920x720"
+video_fps = 25.0
+video_duration_sec = 12.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff exact 4/4 t=0 cross-view stereo bijection, all 20/20 3D UAV coordinates across 5 query frames within 320 mm of Vicon motion-capture ground truth, all 5/5 3D Z-altitude orderings exact, and all 4/4 net 3D displacements within +-250 mm"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
