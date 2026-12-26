@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-airhockey-blackout-001"
+version = "0.2.0"
+description = "Pair 32 air hockey approaches with 40 possible exits across unseen single and double rebounds, reconstructing every blackout duration and turn."
+keywords = ["vle", "sport", "air-hockey", "trajectory", "event-camera", "rebound"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "11371798"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x272"
+video_fps = 100
+video_duration_sec = 5.76
+reward_rule = "Binary {0, 1}. Match all 32 returns and gap lengths exactly. Every reversal must be within one tick and 11 columns."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
