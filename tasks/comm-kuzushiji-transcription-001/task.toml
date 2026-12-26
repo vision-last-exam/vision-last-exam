@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-kuzushiji-transcription-001"
+version = "0.1.0"
+description = "Diplomatic transcription of three connected vertical passages from distinct premodern Japanese books, using real archival kuzushiji page scans."
+keywords = ["vle", "kuzushiji", "historical-documents", "ocr", "vertical-reading", "communication"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "CODH official dataset + Hugging Face metadata mirror"
+source_id = "Kotomiya07/kuzushiji-dataset-coco@3950c79d9436372197663ebaf0fdd1b11603ee29; CODH Kuzushiji Dataset DOI 10.20676/00000340"
+source_license = "CC BY-SA 4.0; see authoring/DATA_SOURCES.md for individual book attribution"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 3
+image_resolution = "Native corrected archival page images: 1801x2365, 2150x3202, 1850x3030"
+reward_rule = "binary pass/fail {0,1}: 1 iff normalized aggregate CER <= 0.05 and each passage CER <= 0.10"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

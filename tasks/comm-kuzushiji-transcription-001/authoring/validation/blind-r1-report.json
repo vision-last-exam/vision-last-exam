@@ -1,0 +1,29 @@
+{
+  "reward": 0,
+  "passages": {
+    "passage_01": {
+      "reference_characters": 52,
+      "submitted_characters": 45,
+      "edit_errors": 38,
+      "cer": 0.7307692307692307,
+      "pass": false
+    },
+    "passage_02": {
+      "reference_characters": 68,
+      "submitted_characters": 71,
+      "edit_errors": 45,
+      "cer": 0.6617647058823529,
+      "pass": false
+    },
+    "passage_03": {
+      "reference_characters": 62,
+      "submitted_characters": 60,
+      "edit_errors": 23,
+      "cer": 0.3709677419354839,
+      "pass": false
+    }
+  },
+  "reference_characters": 182,
+  "edit_errors": 106,
+  "cer": 0.5824175824175825
+}

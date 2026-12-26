@@ -1,0 +1,36 @@
+{
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "trials": [
+    {
+      "trial": 1,
+      "reward": 0,
+      "reference_characters": 182,
+      "edit_errors": 106,
+      "cer": 0.5824175824175825,
+      "answer_sha256": "ee098e14b726b26aa1e8f036c76caab0d03bd34d49990887c390dab5a7a92374"
+    },
+    {
+      "trial": 2,
+      "reward": 0,
+      "reference_characters": 182,
+      "edit_errors": 103,
+      "cer": 0.5659340659340659,
+      "answer_sha256": "11930f25c1ab0ac6574b4cd9b900c3b3edc48b8de27ccbe0596833306400af59"
+    },
+    {
+      "trial": 3,
+      "reward": 0,
+      "reference_characters": 182,
+      "edit_errors": 91,
+      "cer": 0.5,
+      "answer_sha256": "e716f9b743b057661c868e5604ce477c7c49f06e9f5c7116bc9bf808f0fb4fd3"
+    }
+  ],
+  "pass_count": 0,
+  "trial_count": 3,
+  "pass_rate": 0.0,
+  "reference_reward": 1,
+  "reference_cer": 0,
+  "conditions": "Local fresh independent model contexts with identical solver-only copies containing instruction, three original archive JPEGs and span guide; no web, source annotation, reference or verifier supplied. Shared execution host; not a formal Harbor airgapped trial. Scored after completion using frozen evaluator. All final-version attempts included."
+}

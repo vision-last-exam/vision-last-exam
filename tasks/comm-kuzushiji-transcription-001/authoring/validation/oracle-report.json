@@ -1,0 +1,29 @@
+{
+  "reward": 1,
+  "passages": {
+    "passage_01": {
+      "reference_characters": 52,
+      "submitted_characters": 52,
+      "edit_errors": 0,
+      "cer": 0.0,
+      "pass": true
+    },
+    "passage_02": {
+      "reference_characters": 68,
+      "submitted_characters": 68,
+      "edit_errors": 0,
+      "cer": 0.0,
+      "pass": true
+    },
+    "passage_03": {
+      "reference_characters": 62,
+      "submitted_characters": 62,
+      "edit_errors": 0,
+      "cer": 0.0,
+      "pass": true
+    }
+  },
+  "reference_characters": 182,
+  "edit_errors": 0,
+  "cer": 0.0
+}

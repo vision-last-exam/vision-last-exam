@@ -1,0 +1,2083 @@
+{
+  "dataset": "Kotomiya07/kuzushiji-dataset-coco",
+  "revision": "3950c79d9436372197663ebaf0fdd1b11603ee29",
+  "source_doi": "10.20676/00000340",
+  "records": [
+    {
+      "page": "page_01.jpg",
+      "book_id": "200010454",
+      "image_id": "200010454_00020_1",
+      "hf_row": 2101,
+      "columns": [
+        3,
+        4,
+        5
+      ],
+      "width": 1801,
+      "height": 2365,
+      "asset_sha256": "142d8265bcb65b8e4260d4aa02fba1cce30fde5b32d5f1406882685b7d8a2b48",
+      "downloaded_asset_sha256": "a769e9f01f33b91dc4806c6103ebc6b3d1096c12b0c5275f4418e42a81fa22a3",
+      "chars": [
+        {
+          "char_id": "C0022",
+          "codepoint": "U+3042",
+          "xywh": [
+            1217.0,
+            526.0,
+            102.0,
+            105.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0023",
+          "codepoint": "U+3089",
+          "xywh": [
+            1254.0,
+            642.0,
+            27.0,
+            87.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0024",
+          "codepoint": "U+304D",
+          "xywh": [
+            1245.0,
+            741.0,
+            51.0,
+            122.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0025",
+          "codepoint": "U+304B",
+          "xywh": [
+            1246.0,
+            891.0,
+            19.0,
+            55.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0026",
+          "codepoint": "U+305B",
+          "xywh": [
+            1201.0,
+            968.0,
+            98.0,
+            149.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0027",
+          "codepoint": "U+3075",
+          "xywh": [
+            1178.0,
+            1119.0,
+            113.0,
+            102.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0028",
+          "codepoint": "U+305B",
+          "xywh": [
+            1216.0,
+            1235.0,
+            67.0,
+            64.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0029",
+          "codepoint": "U+304D",
+          "xywh": [
+            1230.0,
+            1319.0,
+            54.0,
+            98.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0030",
+          "codepoint": "U+3057",
+          "xywh": [
+            1253.0,
+            1417.0,
+            18.0,
+            120.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0031",
+          "codepoint": "U+304B",
+          "xywh": [
+            1232.0,
+            1539.0,
+            16.0,
+            47.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0032",
+          "codepoint": "U+3051",
+          "xywh": [
+            1200.0,
+            1598.0,
+            99.0,
+            109.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0033",
+          "codepoint": "U+306E",
+          "xywh": [
+            1194.0,
+            1698.0,
+            91.0,
+            109.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0034",
+          "codepoint": "U+304B",
+          "xywh": [
+            1227.0,
+            1791.0,
+            12.0,
+            37.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0035",
+          "codepoint": "U+308C",
+          "xywh": [
+            1180.0,
+            1849.0,
+            116.0,
+            98.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0036",
+          "codepoint": "U+3057",
+          "xywh": [
+            1273.0,
+            1918.0,
+            22.0,
+            105.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0037",
+          "codepoint": "U+3088",
+          "xywh": [
+            1225.0,
+            1984.0,
+            60.0,
+            112.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0038",
+          "codepoint": "U+308A",
+          "xywh": [
+            1076.0,
+            355.0,
+            69.0,
+            121.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0039",
+          "codepoint": "U+3053",
+          "xywh": [
+            1090.0,
+            505.0,
+            38.0,
+            88.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0040",
+          "codepoint": "U+306F",
+          "xywh": [
+            1079.0,
+            604.0,
+            45.0,
+            115.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0041",
+          "codepoint": "U+304D",
+          "xywh": [
+            1059.0,
+            772.0,
+            94.0,
+            115.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0042",
+          "codepoint": "U+304B",
+          "xywh": [
+            1095.0,
+            872.0,
+            26.0,
+            62.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0043",
+          "codepoint": "U+3046",
+          "xywh": [
+            1075.0,
+            952.0,
+            41.0,
+            128.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0044",
+          "codepoint": "U+3078",
+          "xywh": [
+            1032.0,
+            1094.0,
+            148.0,
+            40.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0045",
+          "codepoint": "U+305D",
+          "xywh": [
+            1074.0,
+            1121.0,
+            41.0,
+            148.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0046",
+          "codepoint": "U+3057",
+          "xywh": [
+            1077.0,
+            1257.0,
+            30.0,
+            156.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0047",
+          "codepoint": "U+3064",
+          "xywh": [
+            1041.0,
+            1409.0,
+            110.0,
+            55.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0048",
+          "codepoint": "U+3053",
+          "xywh": [
+            1083.0,
+            1473.0,
+            35.0,
+            54.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0049",
+          "codepoint": "U+309D",
+          "xywh": [
+            1095.0,
+            1546.0,
+            12.0,
+            39.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0050",
+          "codepoint": "U+308D",
+          "xywh": [
+            1046.0,
+            1591.0,
+            99.0,
+            105.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0051",
+          "codepoint": "U+306A",
+          "xywh": [
+            1065.0,
+            1689.0,
+            60.0,
+            84.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0052",
+          "codepoint": "U+304D",
+          "xywh": [
+            1088.0,
+            1795.0,
+            52.0,
+            98.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0053",
+          "codepoint": "U+306A",
+          "xywh": [
+            1087.0,
+            1887.0,
+            72.0,
+            80.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0054",
+          "codepoint": "U+3068",
+          "xywh": [
+            1125.0,
+            1966.0,
+            33.0,
+            78.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0055",
+          "codepoint": "U+3084",
+          "xywh": [
+            1056.0,
+            2048.0,
+            127.0,
+            74.0
+          ],
+          "column_id": "COL0004"
+        },
+        {
+          "char_id": "C0056",
+          "codepoint": "U+3046",
+          "xywh": [
+            940.0,
+            364.0,
+            38.0,
+            154.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0057",
+          "codepoint": "U+306B",
+          "xywh": [
+            949.0,
+            522.0,
+            30.0,
+            85.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0058",
+          "codepoint": "U+307F",
+          "xywh": [
+            887.0,
+            620.0,
+            121.0,
+            110.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0059",
+          "codepoint": "U+305F",
+          "xywh": [
+            943.0,
+            747.0,
+            38.0,
+            110.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0060",
+          "codepoint": "U+308A",
+          "xywh": [
+            936.0,
+            836.0,
+            49.0,
+            151.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0061",
+          "codepoint": "U+304B",
+          "xywh": [
+            943.0,
+            994.0,
+            22.0,
+            51.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0062",
+          "codepoint": "U+306F",
+          "xywh": [
+            927.0,
+            1050.0,
+            62.0,
+            29.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0063",
+          "codepoint": "U+3057",
+          "xywh": [
+            961.0,
+            1114.0,
+            14.0,
+            150.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0064",
+          "codepoint": "U+304D",
+          "xywh": [
+            927.0,
+            1233.0,
+            79.0,
+            145.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0065",
+          "codepoint": "U+3092",
+          "xywh": [
+            903.0,
+            1386.0,
+            97.0,
+            79.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0066",
+          "codepoint": "U+5FC3",
+          "xywh": [
+            900.0,
+            1489.0,
+            126.0,
+            56.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0067",
+          "codepoint": "U+304A",
+          "xywh": [
+            900.0,
+            1559.0,
+            103.0,
+            110.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0068",
+          "codepoint": "U+3055",
+          "xywh": [
+            946.0,
+            1647.0,
+            39.0,
+            63.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0069",
+          "codepoint": "U+3081",
+          "xywh": [
+            935.0,
+            1731.0,
+            65.0,
+            72.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0070",
+          "codepoint": "U+3055",
+          "xywh": [
+            938.0,
+            1807.0,
+            49.0,
+            67.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0071",
+          "codepoint": "U+308A",
+          "xywh": [
+            959.0,
+            1883.0,
+            46.0,
+            132.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0072",
+          "codepoint": "U+3051",
+          "xywh": [
+            934.0,
+            1993.0,
+            95.0,
+            89.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0073",
+          "codepoint": "U+308B",
+          "xywh": [
+            947.0,
+            2036.0,
+            54.0,
+            76.0
+          ],
+          "column_id": "COL0005"
+        }
+      ],
+      "official_zip_url": "https://codh.rois.ac.jp/char-shape/dataset/v2/200010454.zip",
+      "official_sha256": "142d8265bcb65b8e4260d4aa02fba1cce30fde5b32d5f1406882685b7d8a2b48",
+      "official_coordinate_sha256": "e5c22f5f3af98f5a2d619a2ffe5fe356ffdd6a55bf6cba6cb4003e586d37496f",
+      "official_label_validation": 52
+    },
+    {
+      "page": "page_02.jpg",
+      "book_id": "200015843",
+      "image_id": "200015843_00086_1",
+      "hf_row": 2851,
+      "columns": [
+        5,
+        6,
+        7
+      ],
+      "width": 2150,
+      "height": 3202,
+      "asset_sha256": "36fdf47da3178ecb99c3dbc96c31dbd4049651564beff068f8671701f189ec96",
+      "downloaded_asset_sha256": "716ca7c268552c1e2f2d797103e7900bf7da282bea73367a57e76d1cac7c04a3",
+      "chars": [
+        {
+          "char_id": "C0092",
+          "codepoint": "U+3088",
+          "xywh": [
+            1330.0,
+            589.0,
+            41.0,
+            101.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0093",
+          "codepoint": "U+308B",
+          "xywh": [
+            1311.0,
+            691.0,
+            92.0,
+            118.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0094",
+          "codepoint": "U+6240",
+          "xywh": [
+            1302.0,
+            810.0,
+            103.0,
+            100.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0095",
+          "codepoint": "U+306B",
+          "xywh": [
+            1337.0,
+            916.0,
+            29.0,
+            97.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0096",
+          "codepoint": "U+3066",
+          "xywh": [
+            1312.0,
+            1015.0,
+            82.0,
+            98.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0097",
+          "codepoint": "U+5916",
+          "xywh": [
+            1304.0,
+            1117.0,
+            110.0,
+            128.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0098",
+          "codepoint": "U+3088",
+          "xywh": [
+            1333.0,
+            1257.0,
+            41.0,
+            105.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0099",
+          "codepoint": "U+308A",
+          "xywh": [
+            1321.0,
+            1358.0,
+            64.0,
+            104.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0100",
+          "codepoint": "U+884C",
+          "xywh": [
+            1303.0,
+            1456.0,
+            92.0,
+            132.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0101",
+          "codepoint": "U+3066",
+          "xywh": [
+            1317.0,
+            1589.0,
+            55.0,
+            118.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0102",
+          "codepoint": "U+4F4F",
+          "xywh": [
+            1303.0,
+            1716.0,
+            93.0,
+            111.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0103",
+          "codepoint": "U+5BB6",
+          "xywh": [
+            1308.0,
+            1826.0,
+            92.0,
+            119.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0104",
+          "codepoint": "U+306F",
+          "xywh": [
+            1315.0,
+            1955.0,
+            73.0,
+            49.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0105",
+          "codepoint": "U+6210",
+          "xywh": [
+            1301.0,
+            2004.0,
+            111.0,
+            106.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0106",
+          "codepoint": "U+304C",
+          "xywh": [
+            1340.0,
+            2103.0,
+            63.0,
+            75.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0107",
+          "codepoint": "U+305F",
+          "xywh": [
+            1311.0,
+            2184.0,
+            75.0,
+            80.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0108",
+          "codepoint": "U+3057",
+          "xywh": [
+            1329.0,
+            2263.0,
+            24.0,
+            119.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0109",
+          "codepoint": "U+5143",
+          "xywh": [
+            1304.0,
+            2377.0,
+            92.0,
+            124.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0110",
+          "codepoint": "U+65E5",
+          "xywh": [
+            1324.0,
+            2509.0,
+            54.0,
+            91.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0111",
+          "codepoint": "U+3088",
+          "xywh": [
+            1323.0,
+            2600.0,
+            47.0,
+            112.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0112",
+          "codepoint": "U+308A",
+          "xywh": [
+            1310.0,
+            2713.0,
+            61.0,
+            96.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0113",
+          "codepoint": "U+5927",
+          "xywh": [
+            1297.0,
+            2802.0,
+            104.0,
+            98.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0114",
+          "codepoint": "U+5E74",
+          "xywh": [
+            1308.0,
+            2878.0,
+            92.0,
+            155.0
+          ],
+          "column_id": "COL0005"
+        },
+        {
+          "char_id": "C0115",
+          "codepoint": "U+8FC4",
+          "xywh": [
+            1175.0,
+            584.0,
+            70.0,
+            147.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0116",
+          "codepoint": "U+3092",
+          "xywh": [
+            1164.0,
+            728.0,
+            99.0,
+            132.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0117",
+          "codepoint": "U+4E00",
+          "xywh": [
+            1167.0,
+            874.0,
+            92.0,
+            27.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0118",
+          "codepoint": "U+5EA6",
+          "xywh": [
+            1174.0,
+            925.0,
+            85.0,
+            126.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0119",
+          "codepoint": "U+306B",
+          "xywh": [
+            1156.0,
+            1051.0,
+            103.0,
+            104.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0120",
+          "codepoint": "U+3082",
+          "xywh": [
+            1189.0,
+            1138.0,
+            41.0,
+            110.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0121",
+          "codepoint": "U+308A",
+          "xywh": [
+            1178.0,
+            1248.0,
+            64.0,
+            90.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0122",
+          "codepoint": "U+4ED8",
+          "xywh": [
+            1160.0,
+            1331.0,
+            92.0,
+            129.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0123",
+          "codepoint": "U+3066",
+          "xywh": [
+            1168.0,
+            1446.0,
+            59.0,
+            143.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0124",
+          "codepoint": "U+5176",
+          "xywh": [
+            1178.0,
+            1595.0,
+            55.0,
+            122.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0125",
+          "codepoint": "U+5916",
+          "xywh": [
+            1160.0,
+            1721.0,
+            104.0,
+            132.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0126",
+          "codepoint": "U+306F",
+          "xywh": [
+            1177.0,
+            1868.0,
+            68.0,
+            43.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0127",
+          "codepoint": "U+58F1",
+          "xywh": [
+            1164.0,
+            1911.0,
+            83.0,
+            136.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0128",
+          "codepoint": "U+92AD",
+          "xywh": [
+            1154.0,
+            2054.0,
+            107.0,
+            146.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0129",
+          "codepoint": "U+3082",
+          "xywh": [
+            1175.0,
+            2180.0,
+            72.0,
+            114.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0130",
+          "codepoint": "U+5316",
+          "xywh": [
+            1149.0,
+            2304.0,
+            106.0,
+            99.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0131",
+          "codepoint": "U+306B",
+          "xywh": [
+            1161.0,
+            2412.0,
+            94.0,
+            97.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0132",
+          "codepoint": "U+3064",
+          "xywh": [
+            1157.0,
+            2508.0,
+            89.0,
+            71.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0133",
+          "codepoint": "U+304B",
+          "xywh": [
+            1186.0,
+            2579.0,
+            31.0,
+            56.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0134",
+          "codepoint": "U+306F",
+          "xywh": [
+            1171.0,
+            2640.0,
+            68.0,
+            45.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0135",
+          "codepoint": "U+3059",
+          "xywh": [
+            1177.0,
+            2690.0,
+            65.0,
+            115.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0136",
+          "codepoint": "U+8AF8",
+          "xywh": [
+            1148.0,
+            2811.0,
+            107.0,
+            128.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0137",
+          "codepoint": "U+4E8B",
+          "xywh": [
+            1175.0,
+            2930.0,
+            72.0,
+            106.0
+          ],
+          "column_id": "COL0006"
+        },
+        {
+          "char_id": "C0138",
+          "codepoint": "U+306E",
+          "xywh": [
+            1013.0,
+            583.0,
+            99.0,
+            111.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0139",
+          "codepoint": "U+7269",
+          "xywh": [
+            1015.0,
+            694.0,
+            107.0,
+            99.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0140",
+          "codepoint": "U+5E74",
+          "xywh": [
+            1021.0,
+            801.0,
+            97.0,
+            183.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0141",
+          "codepoint": "U+3005",
+          "xywh": [
+            1049.0,
+            986.0,
+            28.0,
+            68.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0142",
+          "codepoint": "U+62F5",
+          "xywh": [
+            1013.0,
+            1053.0,
+            110.0,
+            127.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0143",
+          "codepoint": "U+3066",
+          "xywh": [
+            1034.0,
+            1183.0,
+            50.0,
+            156.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0144",
+          "codepoint": "U+6165",
+          "xywh": [
+            1014.0,
+            1324.0,
+            97.0,
+            112.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0145",
+          "codepoint": "U+6210",
+          "xywh": [
+            1021.0,
+            1439.0,
+            98.0,
+            89.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0146",
+          "codepoint": "U+4E16",
+          "xywh": [
+            1015.0,
+            1529.0,
+            107.0,
+            84.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0147",
+          "codepoint": "U+5E2F",
+          "xywh": [
+            1030.0,
+            1616.0,
+            89.0,
+            143.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0148",
+          "codepoint": "U+306A",
+          "xywh": [
+            1034.0,
+            1759.0,
+            75.0,
+            87.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0149",
+          "codepoint": "U+308A",
+          "xywh": [
+            1030.0,
+            1847.0,
+            64.0,
+            103.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0150",
+          "codepoint": "U+7537",
+          "xywh": [
+            1027.0,
+            1948.0,
+            78.0,
+            134.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0151",
+          "codepoint": "U+306F",
+          "xywh": [
+            1031.0,
+            2094.0,
+            59.0,
+            42.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0152",
+          "codepoint": "U+7D2C",
+          "xywh": [
+            1015.0,
+            2143.0,
+            97.0,
+            108.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0153",
+          "codepoint": "U+5CF6",
+          "xywh": [
+            1008.0,
+            2251.0,
+            105.0,
+            113.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0154",
+          "codepoint": "U+306E",
+          "xywh": [
+            1009.0,
+            2373.0,
+            96.0,
+            100.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0155",
+          "codepoint": "U+7FBD",
+          "xywh": [
+            1009.0,
+            2476.0,
+            100.0,
+            103.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0156",
+          "codepoint": "U+7E54",
+          "xywh": [
+            1004.0,
+            2577.0,
+            103.0,
+            155.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0157",
+          "codepoint": "U+3072",
+          "xywh": [
+            1014.0,
+            2721.0,
+            87.0,
+            94.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0158",
+          "codepoint": "U+3068",
+          "xywh": [
+            1043.0,
+            2817.0,
+            31.0,
+            93.0
+          ],
+          "column_id": "COL0007"
+        },
+        {
+          "char_id": "C0159",
+          "codepoint": "U+3064",
+          "xywh": [
+            1017.0,
+            2908.0,
+            86.0,
+            125.0
+          ],
+          "column_id": "COL0007"
+        }
+      ],
+      "official_zip_url": "https://codh.rois.ac.jp/char-shape/dataset/v2/200015843.zip",
+      "official_sha256": "36fdf47da3178ecb99c3dbc96c31dbd4049651564beff068f8671701f189ec96",
+      "official_coordinate_sha256": "08d1496a0d8584373a574bd0407dfcbae766865ff820b529443db2a1d763866c",
+      "official_label_validation": 68
+    },
+    {
+      "page": "page_03.jpg",
+      "book_id": "100249371",
+      "image_id": "100249371_00022_2",
+      "hf_row": 120,
+      "columns": [
+        1,
+        2,
+        3
+      ],
+      "width": 1850,
+      "height": 3030,
+      "asset_sha256": "8db5156dbf29a66ac38159756a3474872567503e64bd87ca5a036db955d2738a",
+      "downloaded_asset_sha256": "19d48af4e2a140ea5dc72d1a8debe15a43a378e3cb39b24bee7bb8537e403d12",
+      "chars": [
+        {
+          "char_id": "C0001",
+          "codepoint": "U+25CB",
+          "xywh": [
+            1597.0,
+            565.0,
+            57.0,
+            61.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0002",
+          "codepoint": "U+714E",
+          "xywh": [
+            1572.0,
+            665.0,
+            94.0,
+            102.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0003",
+          "codepoint": "U+3058",
+          "xywh": [
+            1623.0,
+            777.0,
+            49.0,
+            82.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0004",
+          "codepoint": "U+7802",
+          "xywh": [
+            1574.0,
+            887.0,
+            96.0,
+            82.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0005",
+          "codepoint": "U+7CD6",
+          "xywh": [
+            1566.0,
+            973.0,
+            95.0,
+            113.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0006",
+          "codepoint": "U+306E",
+          "xywh": [
+            1590.0,
+            1097.0,
+            52.0,
+            66.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0007",
+          "codepoint": "U+65B9",
+          "xywh": [
+            1578.0,
+            1163.0,
+            59.0,
+            117.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0008",
+          "codepoint": "U+4E0A",
+          "xywh": [
+            1573.0,
+            1348.0,
+            74.0,
+            98.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0009",
+          "codepoint": "U+3005",
+          "xywh": [
+            1599.0,
+            1446.0,
+            23.0,
+            76.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0010",
+          "codepoint": "U+592A",
+          "xywh": [
+            1570.0,
+            1544.0,
+            75.0,
+            101.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0011",
+          "codepoint": "U+767D",
+          "xywh": [
+            1580.0,
+            1655.0,
+            60.0,
+            85.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0012",
+          "codepoint": "U+7802",
+          "xywh": [
+            1554.0,
+            1773.0,
+            112.0,
+            71.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0013",
+          "codepoint": "U+7CD6",
+          "xywh": [
+            1558.0,
+            1852.0,
+            103.0,
+            123.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0014",
+          "codepoint": "U+58F1",
+          "xywh": [
+            1579.0,
+            1968.0,
+            59.0,
+            129.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0015",
+          "codepoint": "U+3006",
+          "xywh": [
+            1568.0,
+            2110.0,
+            53.0,
+            72.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0016",
+          "codepoint": "U+76EE",
+          "xywh": [
+            1576.0,
+            2193.0,
+            63.0,
+            110.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0017",
+          "codepoint": "U+6C34",
+          "xywh": [
+            1567.0,
+            2303.0,
+            66.0,
+            125.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0018",
+          "codepoint": "U+58F1",
+          "xywh": [
+            1565.0,
+            2431.0,
+            56.0,
+            125.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0019",
+          "codepoint": "U+5347",
+          "xywh": [
+            1576.0,
+            2556.0,
+            46.0,
+            93.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0020",
+          "codepoint": "U+5165",
+          "xywh": [
+            1534.0,
+            2655.0,
+            108.0,
+            80.0
+          ],
+          "column_id": "COL0001"
+        },
+        {
+          "char_id": "C0021",
+          "codepoint": "U+714E",
+          "xywh": [
+            1403.0,
+            571.0,
+            91.0,
+            95.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0022",
+          "codepoint": "U+3057",
+          "xywh": [
+            1446.0,
+            676.0,
+            20.0,
+            110.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0023",
+          "codepoint": "U+4E0A",
+          "xywh": [
+            1403.0,
+            800.0,
+            79.0,
+            95.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0024",
+          "codepoint": "U+306B",
+          "xywh": [
+            1432.0,
+            896.0,
+            31.0,
+            84.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0025",
+          "codepoint": "U+6E26",
+          "xywh": [
+            1398.0,
+            1014.0,
+            103.0,
+            88.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0026",
+          "codepoint": "U+51FA",
+          "xywh": [
+            1405.0,
+            1115.0,
+            85.0,
+            79.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0027",
+          "codepoint": "U+3057",
+          "xywh": [
+            1414.0,
+            1197.0,
+            44.0,
+            104.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0028",
+          "codepoint": "U+3092",
+          "xywh": [
+            1412.0,
+            1301.0,
+            66.0,
+            69.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0029",
+          "codepoint": "U+6368",
+          "xywh": [
+            1390.0,
+            1389.0,
+            93.0,
+            113.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0030",
+          "codepoint": "U+3066",
+          "xywh": [
+            1429.0,
+            1502.0,
+            23.0,
+            106.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0031",
+          "codepoint": "U+767D",
+          "xywh": [
+            1400.0,
+            1627.0,
+            77.0,
+            98.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0032",
+          "codepoint": "U+304D",
+          "xywh": [
+            1420.0,
+            1728.0,
+            36.0,
+            104.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0033",
+          "codepoint": "U+6E26",
+          "xywh": [
+            1397.0,
+            1832.0,
+            95.0,
+            101.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0034",
+          "codepoint": "U+51FA",
+          "xywh": [
+            1394.0,
+            1950.0,
+            88.0,
+            87.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0035",
+          "codepoint": "U+305F",
+          "xywh": [
+            1403.0,
+            2037.0,
+            55.0,
+            72.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0036",
+          "codepoint": "U+308B",
+          "xywh": [
+            1410.0,
+            2109.0,
+            44.0,
+            71.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0037",
+          "codepoint": "U+3092",
+          "xywh": [
+            1395.0,
+            2201.0,
+            69.0,
+            83.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0038",
+          "codepoint": "U+3082",
+          "xywh": [
+            1399.0,
+            2299.0,
+            45.0,
+            87.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0039",
+          "codepoint": "U+53D6",
+          "xywh": [
+            1402.0,
+            2415.0,
+            56.0,
+            109.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0040",
+          "codepoint": "U+3059",
+          "xywh": [
+            1402.0,
+            2525.0,
+            55.0,
+            99.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0041",
+          "codepoint": "U+3066",
+          "xywh": [
+            1399.0,
+            2629.0,
+            51.0,
+            98.0
+          ],
+          "column_id": "COL0002"
+        },
+        {
+          "char_id": "C0042",
+          "codepoint": "U+7D79",
+          "xywh": [
+            1223.0,
+            573.0,
+            93.0,
+            123.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0043",
+          "codepoint": "U+306B",
+          "xywh": [
+            1264.0,
+            696.0,
+            26.0,
+            83.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0044",
+          "codepoint": "U+3066",
+          "xywh": [
+            1243.0,
+            779.0,
+            55.0,
+            62.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0045",
+          "codepoint": "U+6F09",
+          "xywh": [
+            1223.0,
+            873.0,
+            113.0,
+            106.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0046",
+          "codepoint": "U+3057",
+          "xywh": [
+            1265.0,
+            993.0,
+            17.0,
+            109.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0047",
+          "codepoint": "U+53C8",
+          "xywh": [
+            1234.0,
+            1123.0,
+            69.0,
+            92.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0048",
+          "codepoint": "U+934B",
+          "xywh": [
+            1224.0,
+            1245.0,
+            101.0,
+            123.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0049",
+          "codepoint": "U+3078",
+          "xywh": [
+            1228.0,
+            1368.0,
+            86.0,
+            59.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0050",
+          "codepoint": "U+5165",
+          "xywh": [
+            1206.0,
+            1442.0,
+            105.0,
+            81.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0051",
+          "codepoint": "U+308C",
+          "xywh": [
+            1243.0,
+            1516.0,
+            43.0,
+            125.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0052",
+          "codepoint": "U+3066",
+          "xywh": [
+            1239.0,
+            1645.0,
+            51.0,
+            61.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0053",
+          "codepoint": "U+58F1",
+          "xywh": [
+            1232.0,
+            1725.0,
+            56.0,
+            138.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0054",
+          "codepoint": "U+5347",
+          "xywh": [
+            1234.0,
+            1863.0,
+            57.0,
+            115.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0055",
+          "codepoint": "U+3092",
+          "xywh": [
+            1226.0,
+            1984.0,
+            70.0,
+            88.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0056",
+          "codepoint": "U+4E03",
+          "xywh": [
+            1211.0,
+            2091.0,
+            79.0,
+            83.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0057",
+          "codepoint": "U+5408",
+          "xywh": [
+            1207.0,
+            2174.0,
+            89.0,
+            113.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0058",
+          "codepoint": "U+306B",
+          "xywh": [
+            1252.0,
+            2292.0,
+            37.0,
+            39.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0059",
+          "codepoint": "U+714E",
+          "xywh": [
+            1208.0,
+            2330.0,
+            87.0,
+            101.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0060",
+          "codepoint": "U+3058",
+          "xywh": [
+            1258.0,
+            2428.0,
+            78.0,
+            65.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0061",
+          "codepoint": "U+8A70",
+          "xywh": [
+            1200.0,
+            2493.0,
+            101.0,
+            102.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0062",
+          "codepoint": "U+308B",
+          "xywh": [
+            1239.0,
+            2595.0,
+            45.0,
+            68.0
+          ],
+          "column_id": "COL0003"
+        },
+        {
+          "char_id": "C0063",
+          "codepoint": "U+4E5F",
+          "xywh": [
+            1217.0,
+            2665.0,
+            86.0,
+            59.0
+          ],
+          "column_id": "COL0003"
+        }
+      ],
+      "official_zip_url": "https://codh.rois.ac.jp/char-shape/dataset/v2/100249371.zip",
+      "official_sha256": "8db5156dbf29a66ac38159756a3474872567503e64bd87ca5a036db955d2738a",
+      "official_coordinate_sha256": "321cb3078e3743cf7155b95ff656fc7b4a605e70de423fd275260896c186f2b4",
+      "official_label_validation": 63
+    }
+  ]
+}

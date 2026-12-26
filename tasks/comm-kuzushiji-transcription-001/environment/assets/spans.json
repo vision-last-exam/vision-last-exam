@@ -1,0 +1,74 @@
+{
+  "passage_01": {
+    "page": "pages/page_01.jpg",
+    "columns_xywh": [
+      [
+        1178,
+        526,
+        141,
+        1570
+      ],
+      [
+        1032,
+        355,
+        151,
+        1767
+      ],
+      [
+        887,
+        364,
+        142,
+        1748
+      ]
+    ],
+    "reading_order": "listed (right to left); within each column top to bottom"
+  },
+  "passage_02": {
+    "page": "pages/page_02.jpg",
+    "columns_xywh": [
+      [
+        1297,
+        589,
+        117,
+        2444
+      ],
+      [
+        1148,
+        584,
+        116,
+        2452
+      ],
+      [
+        1004,
+        583,
+        119,
+        2450
+      ]
+    ],
+    "reading_order": "listed (right to left); within each column top to bottom"
+  },
+  "passage_03": {
+    "page": "pages/page_03.jpg",
+    "columns_xywh": [
+      [
+        1534,
+        565,
+        138,
+        2170
+      ],
+      [
+        1390,
+        571,
+        111,
+        2156
+      ],
+      [
+        1200,
+        573,
+        136,
+        2151
+      ]
+    ],
+    "reading_order": "listed (right to left); within each column top to bottom"
+  }
+}
