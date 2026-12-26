@@ -1,0 +1,24 @@
+{
+  "task_id": "music-cymbal-register-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-25T20:55:53Z",
+  "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_music_v2_zero/workspace containing only wall.avi and room_mono.wav + instruction.md)",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "provider": "codex",
+  "reward": 0,
+  "metrics": {
+    "complete_panels": 5,
+    "total_panels": 12,
+    "exact_takes": 32,
+    "total_takes": 48,
+    "correct_delays": 9,
+    "total_delays": 12,
+    "correct_mutes": 10,
+    "total_mutes": 12,
+    "correct_destinations": 25,
+    "total_live_takes": 36,
+    "exact_live_takes": 22
+  },
+  "failure_mode_summary": "With strict zero source-stroke reuse across all 48 independent physical cymbal performances (eliminating cross-slot waveform template triangulation) and 9 overlapping cymbal voices per mono reverberant slot, the blind gpt-6.3-astra (high) agent could not resolve sub-frame mallet-reversal / plate-closing contact instants accurately enough against the overlapping polyphonic cymbal wash, recovering only 5/12 complete panels, 9/12 panel delays, and 22/36 exact live [slot, rank] entries (reward = 0)."
+}

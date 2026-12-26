@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/music-cymbal-register-001"
+version = "0.2.0"
+description = "Recover the offsets, destinations, mutes and entry ranks of 48 distinct percussion takes from a twelve-panel camera wall and four nine-part mono mixes."
+keywords = ["vle", "music", "acoustics", "cymbals", "audio-visual", "synchronization", "percussion"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "II. Hyper-Capacity"
+modality = "audio_visual"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.21710617"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "1024x384"
+video_fps = 30
+video_duration_sec = 8.0
+reward_rule = "Binary 1 iff every panel delay, mute, destination and initial attack rank matches the edit exactly across all 12 panels. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

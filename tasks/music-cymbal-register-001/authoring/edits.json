@@ -1,0 +1,834 @@
+{
+  "sources": {
+    "1": [
+      "MP4/flam_downwards_b_medium0001_video2.mp4",
+      "e38324bd3391eb2d3d83a2c3828942aa8154c6f5a255310b2243f1d847313af4"
+    ],
+    "2": [
+      "MP4/flam_downwards_b_medium0002_video2.mp4",
+      "9705190ff8bbf5decebe72665ce8610e567a7e9571905f74f550a3a5b5facad8"
+    ],
+    "3": [
+      "MP4/flam_downwards_b_medium_damped0001_video2.mp4",
+      "925fc9de8637b7360227c02a3346033f8148016e2363e5f36dcb4f1fef869094"
+    ],
+    "4": [
+      "MP4/flam_downwards_b_medium_damped0002_video2.mp4",
+      "58bca21696993245e7610adf6003aeacdd2b595b1dfc4bdb284329dbfba13f11"
+    ],
+    "5": [
+      "MP4/flam_downwards_b_soft0001_video2.mp4",
+      "c075d32742dbfe419e1d00a4a04548c7233d4f0aea6d1af1eadfa7d8192126ce"
+    ],
+    "6": [
+      "MP4/flam_downwards_b_soft0002_video2.mp4",
+      "37abd5e6552eb8a21176c96af19c2835f26ee4656d331891913dca543100497c"
+    ],
+    "7": [
+      "MP4/flam_downwards_b_soft_damped0001_video2.mp4",
+      "9390424e4e58f3ca10daaf9cb6d7f18a067e1c6c2895e23e14af365f854c6fa9"
+    ],
+    "8": [
+      "MP4/flam_downwards_b_soft_damped0002_video2.mp4",
+      "7730830c1b605cfe2aff3ea896a50f412a8729b8631544f29b3430ec5b7636c4"
+    ],
+    "9": [
+      "MP4/flam_downwards_b_strong0001_video2.mp4",
+      "0b842019dcd21eb4099533b0b232cc40e96d2ba28bf347945992abc95c12c158"
+    ],
+    "10": [
+      "MP4/flam_downwards_b_strong0002_video2.mp4",
+      "f29ea3c0eba8c014f22e091a9e94f9992f89548cb8072b4e2776f335181fa6ef"
+    ],
+    "11": [
+      "MP4/flam_downwards_b_strong_damped0001_video2.mp4",
+      "79c1feda1991dfa7cd26482be14ddb68f59b61a98698ecfaa9626356e9ce51a2"
+    ],
+    "12": [
+      "MP4/flam_downwards_b_strong_damped0002_video2.mp4",
+      "8cb8fafc1904168cb1f3bee5fd1f5ab4761d3b7e4a5532768a31e20d3d52649b"
+    ],
+    "13": [
+      "MP4/flam_upwards_a_medium0001_video2.mp4",
+      "89424118f1165d12ad2c93714455c24d5b195472c839d509d010cc9438331e33"
+    ],
+    "14": [
+      "MP4/flam_upwards_a_medium0002_video2.mp4",
+      "d20b8187497355274ff82a055d14170f2a849da552c96149bcf91c5f90894e81"
+    ],
+    "15": [
+      "MP4/flam_upwards_a_soft0001_video2.mp4",
+      "160c6cfae16a7aabb39f147c4cc8c032b8be148aaee8be74e16b32fc41dc9f8a"
+    ],
+    "16": [
+      "MP4/flam_upwards_a_soft0002_video2.mp4",
+      "b7c1542445dbef783b4d36fbf6e3cccf2102ac555911b66d459fb6954c898651"
+    ],
+    "17": [
+      "MP4/flam_upwards_a_strong0001_video2.mp4",
+      "7f9ad11f6f5ad1d203fbf000ca958d2d7400be16ebd729a429863ee385f6df44"
+    ],
+    "18": [
+      "MP4/flam_upwards_a_strong0002_video2.mp4",
+      "0ea72fa53cbceb81a5b1344d460e81c153d79b6be7cfc16664d46f5fca841da3"
+    ],
+    "20": [
+      "MP4/rulleslag_medium0001_video2.mp4",
+      "3fbbc8d237d7d23b1f6b7f681abe6fe93b8f9ead59e0246960f2903e481b78cf"
+    ],
+    "21": [
+      "MP4/rulleslag_medium0002_video2.mp4",
+      "2e593747c4f4f053c4b50ee28d26d80bbb3c94fe9c0ec561aa837318be07b4b0"
+    ],
+    "22": [
+      "MP4/rulleslag_medium0003_video2.mp4",
+      "2c61e7ca27f6c0b7de87219baafdc116bd663500f20f61196b6dce3dca13395f"
+    ],
+    "23": [
+      "MP4/rulleslag_strong0001_video2.mp4",
+      "9b37d067cf9901987f4af40093951f34657f61ae9a6a080ac1be8edc9d9e2279"
+    ],
+    "24": [
+      "MP4/rulleslag_strong0002_video2.mp4",
+      "d84344bbf75951b055640d4b60507916cb1abcd16b811cce8c861f1987540914"
+    ],
+    "25": [
+      "MP4/staccato_f0001_video2.mp4",
+      "1071a1dd26003b75fd02870d3fe15cd856f1c9c182867c0c83518034b12eb830"
+    ],
+    "26": [
+      "MP4/staccato_f0002_video2.mp4",
+      "65cd1101ee3ee9ac8080fc9ca9e1eecefaa1125e0fc05355fcbe08e9e677e6d2"
+    ],
+    "28": [
+      "MP4/staccato_mf0002_video2.mp4",
+      "7fe5f499f495927583e6a857f04ede34096c82f14cdff75af66bdd98b2436bbe"
+    ],
+    "35": [
+      "MP4/staccatto_strong_damped0001_video2.mp4",
+      "300ca45db4ef14444642238025dc53ea9012aa4b8c11cc43322ec1dc487ea743"
+    ],
+    "37": [
+      "MP4/suspeso_attack_center_soft0001_video2.mp4",
+      "60b517e5d1a98220f2751702048a506ef219b3107906ee592e59a3442298ac56"
+    ],
+    "38": [
+      "MP4/suspeso_attack_center_soft0002_video2.mp4",
+      "0e7a8bcfa984c414994bf91683b25a81ef31523e1b042038581fd425374f769f"
+    ],
+    "39": [
+      "MP4/suspeso_attack_center_strong0001_video2.mp4",
+      "da6fed15ce65690a934e58c09808a3aff550ac724198eab3bc3f821ffc1b2524"
+    ],
+    "40": [
+      "MP4/suspeso_attack_center_strong0002_video2.mp4",
+      "3e30cf8632dd08efab0ae32cb962cef2ffdb5929b43c63541b30dfe21f35368d"
+    ],
+    "41": [
+      "MP4/suspeso_attack_kant_soft0001_video2.mp4",
+      "0a0c42b0ab836b79fb6e1080d697327e6edd56e18645e55260a17f25f136b70d"
+    ],
+    "42": [
+      "MP4/suspeso_attack_kant_soft0002_video2.mp4",
+      "59bf0f452639f18ab277b8303ccfc4c5ac21ed6c2a2f17817ea654a200c164b6"
+    ],
+    "43": [
+      "MP4/suspeso_attack_kant_strong0001_video2.mp4",
+      "ddf67f50938d2177619c72d22ac344e5478fd51ceef324e522707562385b2886"
+    ],
+    "44": [
+      "MP4/suspeso_attack_kant_strong0002_video2.mp4",
+      "f9f230980bcda3c54aa0f59305d0c49f5c7496a66190ba49fe2ac2aa224438e9"
+    ],
+    "45": [
+      "MP4/suspeso_attack_midt_soft0001_video2.mp4",
+      "18533df6026ac99fcd62f254bdf2737c7d45b97b0b6582187bb233a6bab9cca3"
+    ],
+    "46": [
+      "MP4/suspeso_attack_midt_soft0002_video2.mp4",
+      "4fd346e8fd624fbf381197f5daa1fcea40379c3b717f8a37721f4f8eb41ef07c"
+    ],
+    "47": [
+      "MP4/suspeso_attack_midt_strong0001_video2.mp4",
+      "0d88511dd1fb02e73fd4e46c70f181d019b0d4f0da64268c3a404fffdd5f04f5"
+    ],
+    "48": [
+      "MP4/suspeso_attack_midt_strong0002_video2.mp4",
+      "9a8ab5f2208bca8545378856f4fa443c9db5055fccb50b0c66cf37b52b197def"
+    ],
+    "50": [
+      "MP4/suspeso_nonattack_center_soft0002_video2.mp4",
+      "ed10e02327367587bd09d821a591f1b80c98e159018f4b0dc93fa29ed4dc8966"
+    ],
+    "51": [
+      "MP4/suspeso_nonattack_center_strong0001_video2.mp4",
+      "81e186febe4cade2411bd56ab04ed0c22e930a63b9e89ea4591c035fb43b39e7"
+    ],
+    "52": [
+      "MP4/suspeso_nonattack_center_strong0002_video2.mp4",
+      "8849c5e922673f7ff494f2094bab3d7568bde1cf78141d8ae714a08e743ba235"
+    ],
+    "55": [
+      "MP4/suspeso_nonattack_kant_strong0001_video2.mp4",
+      "1952544b2adaceff9b034b37fd97a6ef36aaf8448a905646ca6b6f1968a18f3c"
+    ],
+    "56": [
+      "MP4/suspeso_nonattack_kant_strong0002_video2.mp4",
+      "caf7d38645baedf40e310eeefce22be3786e95d14812a66a31860cced6929cef"
+    ],
+    "57": [
+      "MP4/suspeso_nonattack_midt_soft0001_video2.mp4",
+      "c915421117d3c2422932bfc098422d0960759bf6fa1816f89bb734bffa405bf1"
+    ],
+    "58": [
+      "MP4/suspeso_nonattack_midt_soft0002_video2.mp4",
+      "48c09e8dd97989cdeec8d3634afa23f6bb77355109316bf71533d3716b836ff5"
+    ],
+    "59": [
+      "MP4/suspeso_nonattack_midt_strong0001_video2.mp4",
+      "5efec92bd9bef31bae095b1ed09c8af1b11563c21e1b8f0a05894543e68832f8"
+    ],
+    "60": [
+      "MP4/suspeso_nonattack_midt_strong0002_video2.mp4",
+      "e693e7f7c63aeab682ea69bb10d5a9a94f90217213433ce78d4fc3d2759ece43"
+    ]
+  },
+  "panels": [
+    {
+      "d": -7,
+      "takes": [
+        {
+          "slot": 3,
+          "event": [
+            58,
+            27255,
+            1003,
+            21,
+            0,
+            961,
+            1931521172
+          ]
+        },
+        {
+          "slot": 4,
+          "event": [
+            39,
+            7185,
+            991,
+            10,
+            1,
+            1238,
+            1625937812
+          ]
+        },
+        {
+          "slot": 2,
+          "event": [
+            42,
+            16139,
+            993,
+            27,
+            0,
+            866,
+            1542987936
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            48,
+            24361,
+            1017,
+            18,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "d": 1,
+      "takes": [
+        {
+          "slot": 2,
+          "event": [
+            10,
+            2258,
+            1016,
+            23,
+            1,
+            1255,
+            74982599
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            6,
+            20723,
+            1018,
+            22,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 4,
+          "event": [
+            18,
+            1343,
+            1014,
+            16,
+            1,
+            1885,
+            1648191869
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            5,
+            40562,
+            992,
+            29,
+            1,
+            624,
+            570724285
+          ]
+        }
+      ]
+    },
+    {
+      "d": -1,
+      "takes": [
+        {
+          "slot": 4,
+          "event": [
+            25,
+            5792,
+            1002,
+            11,
+            1,
+            758,
+            1612456089
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            57,
+            19910,
+            993,
+            25,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            15,
+            3741,
+            1012,
+            10,
+            0,
+            957,
+            1540473770
+          ]
+        },
+        {
+          "slot": 3,
+          "event": [
+            4,
+            3054,
+            1014,
+            13,
+            0,
+            1127,
+            1521549073
+          ]
+        }
+      ]
+    },
+    {
+      "d": -5,
+      "takes": [
+        {
+          "slot": 3,
+          "event": [
+            2,
+            6894,
+            986,
+            32,
+            1,
+            1135,
+            1262912237
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            51,
+            30321,
+            1010,
+            16,
+            1,
+            720,
+            88323681
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            45,
+            2912,
+            1018,
+            25,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 2,
+          "event": [
+            8,
+            11833,
+            1000,
+            9,
+            1,
+            1640,
+            1221804967
+          ]
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "takes": [
+        {
+          "slot": 4,
+          "event": [
+            16,
+            3052,
+            993,
+            14,
+            0,
+            1105,
+            1927526653
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            21,
+            4773,
+            1002,
+            30,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            59,
+            5855,
+            1013,
+            32,
+            1,
+            1973,
+            1488788704
+          ]
+        },
+        {
+          "slot": 2,
+          "event": [
+            26,
+            18200,
+            1002,
+            9,
+            0,
+            1015,
+            1124434618
+          ]
+        }
+      ]
+    },
+    {
+      "d": -3,
+      "takes": [
+        {
+          "slot": 2,
+          "event": [
+            3,
+            26229,
+            1016,
+            31,
+            1,
+            407,
+            1089105587
+          ]
+        },
+        {
+          "slot": 4,
+          "event": [
+            50,
+            4577,
+            983,
+            23,
+            0,
+            1407,
+            794782363
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            52,
+            3112,
+            1016,
+            29,
+            0,
+            1672,
+            1174672038
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            28,
+            9954,
+            997,
+            13,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "d": 11,
+      "takes": [
+        {
+          "slot": 0,
+          "event": [
+            23,
+            31680,
+            990,
+            10,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 4,
+          "event": [
+            44,
+            5347,
+            1008,
+            22,
+            0,
+            835,
+            2070475611
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            14,
+            5407,
+            1008,
+            10,
+            0,
+            856,
+            414686570
+          ]
+        },
+        {
+          "slot": 3,
+          "event": [
+            35,
+            1500,
+            1012,
+            25,
+            1,
+            1267,
+            1521416387
+          ]
+        }
+      ]
+    },
+    {
+      "d": 5,
+      "takes": [
+        {
+          "slot": 3,
+          "event": [
+            55,
+            3732,
+            1013,
+            22,
+            0,
+            2021,
+            2112492873
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            11,
+            9751,
+            988,
+            23,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            38,
+            16199,
+            982,
+            14,
+            0,
+            1124,
+            281337872
+          ]
+        },
+        {
+          "slot": 2,
+          "event": [
+            60,
+            17399,
+            1017,
+            24,
+            1,
+            1270,
+            514648837
+          ]
+        }
+      ]
+    },
+    {
+      "d": 7,
+      "takes": [
+        {
+          "slot": 3,
+          "event": [
+            37,
+            2473,
+            990,
+            29,
+            0,
+            997,
+            297654643
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            17,
+            7919,
+            989,
+            15,
+            0,
+            1121,
+            1633509021
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            41,
+            10616,
+            998,
+            19,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 2,
+          "event": [
+            40,
+            4182,
+            1016,
+            14,
+            1,
+            1349,
+            1686899302
+          ]
+        }
+      ]
+    },
+    {
+      "d": -9,
+      "takes": [
+        {
+          "slot": 0,
+          "event": [
+            7,
+            9294,
+            1013,
+            28,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 3,
+          "event": [
+            20,
+            18943,
+            984,
+            21,
+            0,
+            692,
+            504302424
+          ]
+        },
+        {
+          "slot": 4,
+          "event": [
+            13,
+            20235,
+            999,
+            8,
+            1,
+            382,
+            1627186516
+          ]
+        },
+        {
+          "slot": 1,
+          "event": [
+            56,
+            23958,
+            986,
+            24,
+            1,
+            643,
+            21889306
+          ]
+        }
+      ]
+    },
+    {
+      "d": 9,
+      "takes": [
+        {
+          "slot": 2,
+          "event": [
+            47,
+            1709,
+            986,
+            19,
+            0,
+            1390,
+            1228379688
+          ]
+        },
+        {
+          "slot": 3,
+          "event": [
+            12,
+            10597,
+            982,
+            16,
+            0,
+            1255,
+            891599687
+          ]
+        },
+        {
+          "slot": 4,
+          "event": [
+            22,
+            15606,
+            999,
+            16,
+            1,
+            1161,
+            49003423
+          ]
+        },
+        {
+          "slot": 0,
+          "event": [
+            43,
+            5656,
+            1008,
+            24,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "d": -11,
+      "takes": [
+        {
+          "slot": 0,
+          "event": [
+            24,
+            39753,
+            1014,
+            21,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": 4,
+          "event": [
+            9,
+            18400,
+            984,
+            23,
+            1,
+            716,
+            2121032904
+          ]
+        },
+        {
+          "slot": 2,
+          "event": [
+            1,
+            28988,
+            995,
+            15,
+            0,
+            651,
+            2053294751
+          ]
+        },
+        {
+          "slot": 3,
+          "event": [
+            46,
+            32287,
+            998,
+            23,
+            1,
+            536,
+            734453969
+          ]
+        }
+      ]
+    }
+  ]
+}
