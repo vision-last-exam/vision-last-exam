@@ -1,0 +1,90 @@
+{
+  "ratio_abs_tolerance": 0.03,
+  "cards": {
+    "hand_1/card_1": {
+      "regime": "regime_C",
+      "card_code": "5D",
+      "calibrated_ink_ratio": 0.48881
+    },
+    "hand_1/card_2": {
+      "regime": "regime_A",
+      "card_code": "10D",
+      "calibrated_ink_ratio": 0.37417
+    },
+    "hand_1/card_3": {
+      "regime": "regime_B",
+      "card_code": "3D",
+      "calibrated_ink_ratio": 0.50726
+    },
+    "hand_1/card_4": {
+      "regime": "regime_B",
+      "card_code": "7D",
+      "calibrated_ink_ratio": 0.51481
+    },
+    "hand_1/card_5": {
+      "regime": "regime_A",
+      "card_code": "4D",
+      "calibrated_ink_ratio": 0.47428
+    },
+    "hand_2/card_1": {
+      "regime": "regime_B",
+      "card_code": "6H",
+      "calibrated_ink_ratio": 0.46268
+    },
+    "hand_2/card_2": {
+      "regime": "regime_A",
+      "card_code": "9H",
+      "calibrated_ink_ratio": 0.42548
+    },
+    "hand_2/card_3": {
+      "regime": "regime_A",
+      "card_code": "6C",
+      "calibrated_ink_ratio": 0.12842
+    },
+    "hand_2/card_4": {
+      "regime": "regime_C",
+      "card_code": "9D",
+      "calibrated_ink_ratio": 0.48615
+    },
+    "hand_2/card_5": {
+      "regime": "regime_B",
+      "card_code": "9C",
+      "calibrated_ink_ratio": 0.13232
+    },
+    "hand_3/card_1": {
+      "regime": "regime_B",
+      "card_code": "8H",
+      "calibrated_ink_ratio": 0.48766
+    },
+    "hand_3/card_2": {
+      "regime": "regime_C",
+      "card_code": "6S",
+      "calibrated_ink_ratio": 0.13323
+    },
+    "hand_3/card_3": {
+      "regime": "regime_C",
+      "card_code": "10H",
+      "calibrated_ink_ratio": 0.50805
+    },
+    "hand_3/card_4": {
+      "regime": "regime_A",
+      "card_code": "9S",
+      "calibrated_ink_ratio": 0.08299
+    },
+    "hand_3/card_5": {
+      "regime": "regime_C",
+      "card_code": "7H",
+      "calibrated_ink_ratio": 0.47985
+    }
+  },
+  "hands": {
+    "hand_1": "flush",
+    "hand_2": "full_house",
+    "hand_3": "straight"
+  },
+  "ranking_strongest_to_weakest": [
+    "hand_2",
+    "hand_1",
+    "hand_3"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "bit_depth": 16,
+  "sensor_channels": "monochrome_uint16_raw",
+  "phantom_image_size_wh": [
+    400,
+    1125
+  ],
+  "phantom_steps_top_to_bottom": [
+    {
+      "step_index": 1,
+      "y_range_inclusive_exclusive": [
+        60,
+        215
+      ],
+      "x_range_inclusive_exclusive": [
+        20,
+        380
+      ]
+    },
+    {
+      "step_index": 2,
+      "y_range_inclusive_exclusive": [
+        285,
+        440
+      ],
+      "x_range_inclusive_exclusive": [
+        20,
+        380
+      ]
+    },
+    {
+      "step_index": 3,
+      "y_range_inclusive_exclusive": [
+        510,
+        665
+      ],
+      "x_range_inclusive_exclusive": [
+        20,
+        380
+      ]
+    },
+    {
+      "step_index": 4,
+      "y_range_inclusive_exclusive": [
+        735,
+        890
+      ],
+      "x_range_inclusive_exclusive": [
+        20,
+        380
+      ]
+    },
+    {
+      "step_index": 5,
+      "y_range_inclusive_exclusive": [
+        960,
+        1115
+      ],
+      "x_range_inclusive_exclusive": [
+        20,
+        380
+      ]
+    }
+  ],
+  "radiometric_transfer_definition": "For each regime R in {regime_A, regime_B, regime_C}, compute the mean uint16 intensity u_m over each of the 5 interior step rectangles in phantom_<R>.png and v_m over the matching 5 rectangles in phantom_reference.png. Sort {(u_m, v_m)} in ascending order of u_m (m=0..4). Define T_R(z) as piecewise-linear interpolation across [u_0, u_4], with linear extrapolation along segment (u_0,v_0)-(u_1,v_1) clamped at >=0 for z < u_0 and linear extrapolation along segment (u_3,v_3)-(u_4,v_4) for z > u_4. For each card tile, calibrated_ink_ratio = T_R(I_pip) / T_R(I_stock), where I_pip is the mean raw uint16 intensity of the eroded interior of the card's central pips (excluding corner index glyphs) and I_stock is the mean raw uint16 intensity of the unprinted white card-stock plateau.",
+  "card_tile_canonical_portrait_size_wh": [
+    400,
+    630
+  ],
+  "card_rotations_possible_deg_ccw": [
+    0,
+    90,
+    180,
+    270
+  ]
+}
