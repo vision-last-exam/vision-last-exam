@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+from fractions import Fraction
 from pathlib import Path
 
 def unique(pairs):
@@ -47,7 +48,8 @@ def distance(p, ref):
     return best
 
 def compare(marks,gt):
-    hits = predicted = 0.0
+    # Keep per-slice weights exact through the inclusive F1 comparison.
+    hits = predicted = Fraction(0)
     positives = 0
     evidence = []
     unmarked = []
@@ -60,15 +62,16 @@ def compare(marks,gt):
             if points:
                 unmarked.append(r["slice"])
             continue
-        predicted += len(points)/n
+        predicted += Fraction(len(points), n)
         positives += 1
         correct = sum(distance(p,r["points"]) <= r["radius_px"] for p in points)
-        hits += correct/n
+        hits += Fraction(correct, n)
         if r["basis"] == "lecture":
             evidence.append(correct > 0)
-    f1 = 2*hits/(predicted+positives) if positives else 0.0
-    passed = bool(evidence) and all(evidence) and f1 >= gt["provisional_min_f1"]
-    return dict(reward=int(passed), draft_f1=f1, educator_hits=sum(evidence),
+    f1 = 2*hits/(predicted+positives) if positives else Fraction(0)
+    threshold = Fraction(str(gt["provisional_min_f1"]))
+    passed = bool(evidence) and all(evidence) and f1 >= threshold
+    return dict(reward=int(passed), draft_f1=float(f1), educator_hits=sum(evidence),
                 educator_total=len(evidence), unmarked_slices_for_review=unmarked,
                 requires_expert_review=True, label_status=gt["status"])
 
