@@ -1,18 +1,34 @@
 #!/usr/bin/env python3
 """Deterministic verifier for med-ultrasound-lesion-001."""
 import argparse, json
+from decimal import Decimal
+from fractions import Fraction
 from pathlib import Path
 
-def bbox_iou(a, b):
-    ax1, ay1, ax2, ay2 = [float(v) for v in a]
-    bx1, by1, bx2, by2 = [float(v) for v in b]
-    if ax2 <= ax1 or ay2 <= ay1 or bx2 <= bx1 or by2 <= by1:
-        return 0.0
+
+def coordinate(value):
+    # Bound exponent expansion before converting untrusted decimals to ratios.
+    if isinstance(value, bool) or not isinstance(value, (int, float, Decimal, str)):
+        raise ValueError("invalid coordinate")
+    number = Decimal(str(value))
+    if not number.is_finite() or abs(number.adjusted()) > 1000 or abs(number.as_tuple().exponent) > 1000:
+        raise ValueError("invalid coordinate")
+    return Fraction(number)
+
+
+def bbox_iou(a, b, resolution):
+    width, height = resolution
+    ax1, ay1, ax2, ay2 = map(coordinate, a)
+    if not (0 <= ax1 < ax2 < width and 0 <= ay1 < ay2 < height):
+        raise ValueError("out-of-frame or degenerate box")
+    bx1, by1, bx2, by2 = map(coordinate, b)
+    if bx2 <= bx1 or by2 <= by1:
+        return Fraction(0)
     ix1, iy1 = max(ax1, bx1), max(ay1, by1)
     ix2, iy2 = min(ax2, bx2), min(ay2, by2)
-    inter = max(0.0, ix2 - ix1) * max(0.0, iy2 - iy1)
+    inter = max(0, ix2 - ix1) * max(0, iy2 - iy1)
     union = (ax2 - ax1)*(ay2 - ay1) + (bx2 - bx1)*(by2 - by1) - inter
-    return inter / union if union > 0 else 0.0
+    return inter / union
 
 def main():
     ap = argparse.ArgumentParser()
@@ -28,7 +44,7 @@ def main():
         Path(args.report).write_text(json.dumps({"reward": 0, "error": "missing answer.json"}, indent=2) + "\n", encoding="utf-8")
         return
     try:
-        pred = json.loads(ans_p.read_text(encoding="utf-8"))
+        pred = json.loads(ans_p.read_text(encoding="utf-8"), parse_float=Decimal)
         if not isinstance(pred, dict): raise ValueError("root must be object")
     except Exception as e:
         Path(args.reward).write_text("0\n", encoding="utf-8")
@@ -36,7 +52,7 @@ def main():
         return
 
     pred_cases = pred.get("cases", {}) if isinstance(pred.get("cases"), dict) else {}
-    thr = float(gt.get("iou_threshold", 0.50))
+    thr = Fraction(str(gt.get("iou_threshold", 0.50)))
     correct = 0; total = 0; details = {}
     for cid, frames in gt["cases"].items():
         pc = pred_cases.get(cid, {}) if isinstance(pred_cases.get(cid), dict) else {}
@@ -47,16 +63,16 @@ def main():
             if not (isinstance(pb, list) and len(pb) == 4):
                 details[key] = "missing"; continue
             try:
-                iou = bbox_iou(pb, g["bbox"])
-            except Exception:
+                iou = bbox_iou(pb, g["bbox"], gt["resolution"])
+            except (ValueError, ArithmeticError):
                 details[key] = "bad_bbox"; continue
             if iou >= thr:
-                correct += 1; details[key] = f"OK iou={iou:.3f}"
+                correct += 1; details[key] = f"OK iou={float(iou):.3f}"
             else:
-                details[key] = f"MISS iou={iou:.3f}"
+                details[key] = f"MISS iou={float(iou):.3f}"
     min_c = int(gt.get("min_correct", total))
     reward = 1 if correct >= min_c else 0
-    rep = {"correct": correct, "total": total, "iou_threshold": thr, "min_correct": min_c, "reward": reward, "details": details}
+    rep = {"correct": correct, "total": total, "iou_threshold": float(thr), "min_correct": min_c, "reward": reward, "details": details}
     Path(args.reward).write_text(f"{reward}\n", encoding="utf-8")
     Path(args.report).write_text(json.dumps(rep, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(rep, indent=2))
