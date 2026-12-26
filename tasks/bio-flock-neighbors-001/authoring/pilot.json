@@ -1,0 +1,58 @@
+{
+  "agent": "Codex CLI",
+  "cli": "0.180.0-alpha.5.1",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "web_search": "disabled",
+  "network": "none",
+  "agent_timeout_sec": 5400,
+  "attempts": 1,
+  "solver_files": [
+    "input.mp4"
+  ],
+  "pilot_prompt": "In /workspace/input.mp4, track the 12 birds whose silhouettes are centered nearest these first-frame pixels (x,y), with (0,0) at top left: (854,638), (995,675), (1408,891), (1524,200), (2033,573), (2390,899), (2609,585), (2711,569), (2738,514), (2828,490), (2842,687), (2863,920).\n\nFor each bird in the listed order, sum over all frames the number of the other 11 birds whose silhouette centroids are within 450 pixels of its silhouette centroid (Euclidean distance, inclusive).\n\nWrite /workspace/answer.json as {\"totals\": [<int>, ...]}.",
+  "note": "The submitted prompt states the grading requirements explicitly. The pilot used the prompt above with the same input, ground truth and grading criteria.",
+  "submitted_answer": {
+    "totals": [
+      116,
+      204,
+      160,
+      10,
+      230,
+      378,
+      612,
+      619,
+      499,
+      586,
+      578,
+      386
+    ]
+  },
+  "verifier_report": {
+    "reward": 1,
+    "continuous_score": 1.0,
+    "absolute_errors": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "within_tolerance": 12,
+    "total": 12
+  },
+  "submission_sha256": {
+    "instruction.md": "a946d020fcc991ee962bbbbfb9e66dfd20033b6b37bb562d24c1d4a339fe2250",
+    "environment/assets/input.mp4": "370b8372f7c516ff3497514fe0b85974872ff89d081a72488485655f8ffcbcf7",
+    "tests/gt.json": "11f0eb7a91cb0be5c24c77acd28a03b056e9d3b0a23c6e4852eaabc279202524",
+    "tests/test.sh": "d14fbbf6cb1afd4ea8444575e453e9588e7d12e29565e7526636ca893107a1c8",
+    "tests/evaluate.py": "7dd10729b76bba896c73f7c61299ead4730c20bdfd53a52331afc4b79329b3cc"
+  }
+}
