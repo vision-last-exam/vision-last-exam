@@ -8,6 +8,13 @@ import numpy as np
 from scipy.stats import kendalltau
 
 
+def unique_object(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("duplicate JSON key")
+    return obj
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gt", required=True)
@@ -21,7 +28,7 @@ def main():
     gt_est = gt["estimates"]
 
     try:
-        pred = json.loads(Path(args.pred).read_text())
+        pred = json.loads(Path(args.pred).read_text(), object_pairs_hook=unique_object)
     except Exception as e:
         Path(args.reward).write_text("0\n")
         Path(args.report).write_text(json.dumps({"passed": False, "error": f"Invalid JSON: {e}"}, indent=2))
