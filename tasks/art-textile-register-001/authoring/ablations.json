@@ -1,0 +1,233 @@
+{
+  "records": {
+    "R01": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 33,
+      "footprint_order_exact_sites": 1,
+      "locally_unique": 5,
+      "lowest_residual_including_ties": 8,
+      "lowest_residual_strictly": 7,
+      "oracle_affine_exact_holes": 0,
+      "oracle_affine_squared_errors": [
+        180,
+        20,
+        52,
+        80
+      ]
+    },
+    "R02": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 2,
+      "footprint_order_exact_sites": 0,
+      "locally_unique": 0,
+      "lowest_residual_including_ties": 0,
+      "lowest_residual_strictly": 0,
+      "oracle_affine_exact_holes": 0,
+      "oracle_affine_squared_errors": [
+        4,
+        8,
+        52,
+        16
+      ]
+    },
+    "R03": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 6,
+      "footprint_order_exact_sites": 0,
+      "locally_unique": 1,
+      "lowest_residual_including_ties": 2,
+      "lowest_residual_strictly": 1,
+      "oracle_affine_exact_holes": 1,
+      "oracle_affine_squared_errors": [
+        148,
+        0,
+        20,
+        136
+      ]
+    },
+    "R04": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 39,
+      "footprint_order_exact_sites": 1,
+      "locally_unique": 1,
+      "lowest_residual_including_ties": 6,
+      "lowest_residual_strictly": 5,
+      "oracle_affine_exact_holes": 1,
+      "oracle_affine_squared_errors": [
+        8,
+        0,
+        20,
+        8
+      ]
+    },
+    "R05": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 18,
+      "footprint_order_exact_sites": 2,
+      "locally_unique": 0,
+      "lowest_residual_including_ties": 0,
+      "lowest_residual_strictly": 0,
+      "oracle_affine_exact_holes": 1,
+      "oracle_affine_squared_errors": [
+        148,
+        40,
+        100,
+        0
+      ]
+    },
+    "R06": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 9,
+      "footprint_order_exact_sites": 2,
+      "locally_unique": 0,
+      "lowest_residual_including_ties": 3,
+      "lowest_residual_strictly": 3,
+      "oracle_affine_exact_holes": 0,
+      "oracle_affine_squared_errors": [
+        20,
+        36,
+        20,
+        20
+      ]
+    },
+    "R07": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 10,
+      "footprint_order_exact_sites": 0,
+      "locally_unique": 3,
+      "lowest_residual_including_ties": 6,
+      "lowest_residual_strictly": 6,
+      "oracle_affine_exact_holes": 0,
+      "oracle_affine_squared_errors": [
+        36,
+        40,
+        16,
+        116
+      ]
+    },
+    "R08": {
+      "all_17_true_consistent": true,
+      "donor_margin_in_channel_units": 12,
+      "footprint_order_exact_sites": 1,
+      "locally_unique": 0,
+      "lowest_residual_including_ties": 0,
+      "lowest_residual_strictly": 0,
+      "oracle_affine_exact_holes": 0,
+      "oracle_affine_squared_errors": [
+        148,
+        16,
+        20,
+        40
+      ]
+    }
+  },
+  "aggregate": {
+    "footprint_order_exact_sites": 7,
+    "locally_unique": 10,
+    "lowest_residual_including_ties": 25,
+    "lowest_residual_strictly": 22,
+    "oracle_affine_exact_holes": 3,
+    "genuine_readings": 136,
+    "median_candidate_count_correct_plate": 44.0,
+    "max_candidate_count_correct_plate": 133932,
+    "min_donor_margin": 2
+  },
+  "calibration": {
+    "R01": {
+      "independent_step_calibrations": 270000000000,
+      "feasible_intended_pixel_counts": [
+        1,
+        63,
+        6,
+        154
+      ],
+      "uncorrected_coordinates_exact": 1,
+      "calibrations_after_deletion": 128,
+      "distinct_surviving_coordinate_answers": 128
+    },
+    "R02": {
+      "independent_step_calibrations": 4050000000000,
+      "feasible_intended_pixel_counts": [
+        440,
+        840,
+        15,
+        120
+      ],
+      "uncorrected_coordinates_exact": 0,
+      "calibrations_after_deletion": 18,
+      "distinct_surviving_coordinate_answers": 18
+    },
+    "R03": {
+      "independent_step_calibrations": 270000000000,
+      "feasible_intended_pixel_counts": [
+        323,
+        378,
+        864,
+        20
+      ],
+      "uncorrected_coordinates_exact": 0,
+      "calibrations_after_deletion": 48,
+      "distinct_surviving_coordinate_answers": 48
+    },
+    "R04": {
+      "independent_step_calibrations": 4218750000000,
+      "feasible_intended_pixel_counts": [
+        132,
+        1,
+        20,
+        63
+      ],
+      "uncorrected_coordinates_exact": 1,
+      "calibrations_after_deletion": 4,
+      "distinct_surviving_coordinate_answers": 4
+    },
+    "R05": {
+      "independent_step_calibrations": 410062500000,
+      "feasible_intended_pixel_counts": [
+        576,
+        324,
+        255,
+        15
+      ],
+      "uncorrected_coordinates_exact": 0,
+      "calibrations_after_deletion": 36,
+      "distinct_surviving_coordinate_answers": 36
+    },
+    "R06": {
+      "independent_step_calibrations": 291600000000,
+      "feasible_intended_pixel_counts": [
+        450,
+        216,
+        221,
+        308
+      ],
+      "uncorrected_coordinates_exact": 0,
+      "calibrations_after_deletion": 18,
+      "distinct_surviving_coordinate_answers": 18
+    },
+    "R07": {
+      "independent_step_calibrations": 72000000000,
+      "feasible_intended_pixel_counts": [
+        156,
+        182,
+        169,
+        575
+      ],
+      "uncorrected_coordinates_exact": 0,
+      "calibrations_after_deletion": 768,
+      "distinct_surviving_coordinate_answers": 768
+    },
+    "R08": {
+      "independent_step_calibrations": 135000000000,
+      "feasible_intended_pixel_counts": [
+        891,
+        80,
+        437,
+        99
+      ],
+      "uncorrected_coordinates_exact": 0,
+      "calibrations_after_deletion": 8,
+      "distinct_surviving_coordinate_answers": 8
+    }
+  }
+}
