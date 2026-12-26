@@ -1,0 +1,1038 @@
+{
+  "meta": {
+    "task_id": "bio-mitosis-lineage-001",
+    "source_dataset": "Cell Tracking Challenge Fluo-N2DL-HeLa (training sequence 01)",
+    "source_url": "https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DL-HeLa.zip",
+    "source_archive_sha256": "35dd99d58e071aba0b03880128d920bd1c063783cc280f9531fbdc5be614c82e",
+    "source_license": "CC-BY-4.0",
+    "raw_frame_range_inclusive": [
+      30,
+      89
+    ],
+    "num_frames": 60,
+    "image_width": 1100,
+    "image_height": 700,
+    "final_frame_index": 59,
+    "final_instance_mask": "final_instance_mask.png",
+    "final_instance_mask_sha256": "6e205a1e3ce2badf64785721c343e2ae807a2e8fa0871dc1f464aae587a56d6e",
+    "mitosis_frame_tolerance": 2,
+    "mask_dilation_px": 3,
+    "min_centroid_radius_px": 12.0,
+    "seed_count": 20,
+    "dividing_seed_count": 14,
+    "non_dividing_seed_count": 6,
+    "multi_generation_seed_count": 4,
+    "total_mitosis_events": 20,
+    "total_final_descendants": 40
+  },
+  "lineages": {
+    "seed_01": {
+      "ctc_root_track_id": 19,
+      "initial_centroid": [
+        227.74,
+        66.26
+      ],
+      "divided": false,
+      "mitosis_frames": [],
+      "final_descendant_count": 1,
+      "final_descendants": [
+        {
+          "track_id": 19,
+          "centroid": [
+            208.25,
+            76.74
+          ],
+          "gt_tra_centroid": [
+            210.9,
+            77.97
+          ],
+          "area_px": 477,
+          "equiv_radius_px": 12.32
+        }
+      ],
+      "lineage_events": []
+    },
+    "seed_02": {
+      "ctc_root_track_id": 33,
+      "initial_centroid": [
+        383.87,
+        175.96
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        15
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 40,
+          "centroid": [
+            384.07,
+            184.64
+          ],
+          "gt_tra_centroid": [
+            382.08,
+            183.44
+          ],
+          "area_px": 634,
+          "equiv_radius_px": 14.21
+        },
+        {
+          "track_id": 39,
+          "centroid": [
+            409.17,
+            156.06
+          ],
+          "gt_tra_centroid": [
+            409.12,
+            153.92
+          ],
+          "area_px": 659,
+          "equiv_radius_px": 14.48
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 33,
+          "daughter_track_ids": [
+            39,
+            40
+          ],
+          "mitosis_frame": 15,
+          "raw_ctc_frame": 45
+        }
+      ]
+    },
+    "seed_03": {
+      "ctc_root_track_id": 41,
+      "initial_centroid": [
+        508.45,
+        145.79
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        3
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 43,
+          "centroid": [
+            494.4,
+            158.42
+          ],
+          "gt_tra_centroid": [
+            494.0,
+            159.0
+          ],
+          "area_px": 258,
+          "equiv_radius_px": 9.06
+        },
+        {
+          "track_id": 44,
+          "centroid": [
+            510.47,
+            153.51
+          ],
+          "gt_tra_centroid": [
+            511.0,
+            154.0
+          ],
+          "area_px": 230,
+          "equiv_radius_px": 8.56
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 41,
+          "daughter_track_ids": [
+            43,
+            44
+          ],
+          "mitosis_frame": 3,
+          "raw_ctc_frame": 33
+        }
+      ]
+    },
+    "seed_04": {
+      "ctc_root_track_id": 79,
+      "initial_centroid": [
+        793.43,
+        166.93
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        21
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 82,
+          "centroid": [
+            760.93,
+            184.18
+          ],
+          "gt_tra_centroid": [
+            760.65,
+            183.11
+          ],
+          "area_px": 649,
+          "equiv_radius_px": 14.37
+        },
+        {
+          "track_id": 80,
+          "centroid": [
+            796.99,
+            158.6
+          ],
+          "gt_tra_centroid": [
+            796.34,
+            158.08
+          ],
+          "area_px": 565,
+          "equiv_radius_px": 13.41
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 79,
+          "daughter_track_ids": [
+            80,
+            82
+          ],
+          "mitosis_frame": 21,
+          "raw_ctc_frame": 51
+        }
+      ]
+    },
+    "seed_05": {
+      "ctc_root_track_id": 88,
+      "initial_centroid": [
+        811.69,
+        225.14
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        55
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 124,
+          "centroid": [
+            809.07,
+            198.4
+          ],
+          "gt_tra_centroid": [
+            808.0,
+            200.0
+          ],
+          "area_px": 422,
+          "equiv_radius_px": 11.59
+        },
+        {
+          "track_id": 123,
+          "centroid": [
+            817.98,
+            238.19
+          ],
+          "gt_tra_centroid": [
+            818.0,
+            237.0
+          ],
+          "area_px": 410,
+          "equiv_radius_px": 11.42
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 88,
+          "daughter_track_ids": [
+            123,
+            124
+          ],
+          "mitosis_frame": 55,
+          "raw_ctc_frame": 85
+        }
+      ]
+    },
+    "seed_06": {
+      "ctc_root_track_id": 89,
+      "initial_centroid": [
+        852.66,
+        203.97
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        28
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 93,
+          "centroid": [
+            808.97,
+            131.3
+          ],
+          "gt_tra_centroid": [
+            810.0,
+            133.0
+          ],
+          "area_px": 593,
+          "equiv_radius_px": 13.74
+        },
+        {
+          "track_id": 91,
+          "centroid": [
+            928.86,
+            109.8
+          ],
+          "gt_tra_centroid": [
+            929.69,
+            108.27
+          ],
+          "area_px": 658,
+          "equiv_radius_px": 14.47
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 89,
+          "daughter_track_ids": [
+            91,
+            93
+          ],
+          "mitosis_frame": 28,
+          "raw_ctc_frame": 58
+        }
+      ]
+    },
+    "seed_07": {
+      "ctc_root_track_id": 50,
+      "initial_centroid": [
+        240.5,
+        362.82
+      ],
+      "divided": false,
+      "mitosis_frames": [],
+      "final_descendant_count": 1,
+      "final_descendants": [
+        {
+          "track_id": 50,
+          "centroid": [
+            188.87,
+            362.89
+          ],
+          "gt_tra_centroid": [
+            186.84,
+            361.16
+          ],
+          "area_px": 856,
+          "equiv_radius_px": 16.51
+        }
+      ],
+      "lineage_events": []
+    },
+    "seed_08": {
+      "ctc_root_track_id": 53,
+      "initial_centroid": [
+        245.14,
+        325.09
+      ],
+      "divided": false,
+      "mitosis_frames": [],
+      "final_descendant_count": 1,
+      "final_descendants": [
+        {
+          "track_id": 53,
+          "centroid": [
+            230.1,
+            358.93
+          ],
+          "gt_tra_centroid": [
+            230.34,
+            358.74
+          ],
+          "area_px": 617,
+          "equiv_radius_px": 14.01
+        }
+      ],
+      "lineage_events": []
+    },
+    "seed_09": {
+      "ctc_root_track_id": 54,
+      "initial_centroid": [
+        278.78,
+        331.95
+      ],
+      "divided": false,
+      "mitosis_frames": [],
+      "final_descendant_count": 1,
+      "final_descendants": [
+        {
+          "track_id": 54,
+          "centroid": [
+            307.52,
+            307.92
+          ],
+          "gt_tra_centroid": [
+            308.01,
+            306.35
+          ],
+          "area_px": 663,
+          "equiv_radius_px": 14.53
+        }
+      ],
+      "lineage_events": []
+    },
+    "seed_10": {
+      "ctc_root_track_id": 140,
+      "initial_centroid": [
+        38.52,
+        462.36
+      ],
+      "divided": false,
+      "mitosis_frames": [],
+      "final_descendant_count": 1,
+      "final_descendants": [
+        {
+          "track_id": 140,
+          "centroid": [
+            54.59,
+            488.32
+          ],
+          "gt_tra_centroid": [
+            53.84,
+            487.77
+          ],
+          "area_px": 1335,
+          "equiv_radius_px": 20.61
+        }
+      ],
+      "lineage_events": []
+    },
+    "seed_11": {
+      "ctc_root_track_id": 200,
+      "initial_centroid": [
+        352.71,
+        450.31
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        6
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 202,
+          "centroid": [
+            341.35,
+            493.23
+          ],
+          "gt_tra_centroid": [
+            344.0,
+            493.0
+          ],
+          "area_px": 582,
+          "equiv_radius_px": 13.61
+        },
+        {
+          "track_id": 203,
+          "centroid": [
+            342.95,
+            451.56
+          ],
+          "gt_tra_centroid": [
+            343.0,
+            451.0
+          ],
+          "area_px": 523,
+          "equiv_radius_px": 12.9
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 200,
+          "daughter_track_ids": [
+            202,
+            203
+          ],
+          "mitosis_frame": 6,
+          "raw_ctc_frame": 36
+        }
+      ]
+    },
+    "seed_12": {
+      "ctc_root_track_id": 220,
+      "initial_centroid": [
+        493.17,
+        470.9
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        11,
+        50,
+        53
+      ],
+      "final_descendant_count": 4,
+      "final_descendants": [
+        {
+          "track_id": 223,
+          "centroid": [
+            464.54,
+            462.36
+          ],
+          "gt_tra_centroid": [
+            464.0,
+            462.0
+          ],
+          "area_px": 515,
+          "equiv_radius_px": 12.8
+        },
+        {
+          "track_id": 224,
+          "centroid": [
+            484.61,
+            489.86
+          ],
+          "gt_tra_centroid": [
+            486.0,
+            493.0
+          ],
+          "area_px": 498,
+          "equiv_radius_px": 12.59
+        },
+        {
+          "track_id": 217,
+          "centroid": [
+            536.18,
+            512.17
+          ],
+          "gt_tra_centroid": [
+            537.0,
+            511.0
+          ],
+          "area_px": 544,
+          "equiv_radius_px": 13.16
+        },
+        {
+          "track_id": 218,
+          "centroid": [
+            553.73,
+            532.97
+          ],
+          "gt_tra_centroid": [
+            550.0,
+            533.0
+          ],
+          "area_px": 559,
+          "equiv_radius_px": 13.34
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 220,
+          "daughter_track_ids": [
+            211,
+            212
+          ],
+          "mitosis_frame": 11,
+          "raw_ctc_frame": 41
+        },
+        {
+          "parent_track_id": 211,
+          "daughter_track_ids": [
+            217,
+            218
+          ],
+          "mitosis_frame": 50,
+          "raw_ctc_frame": 80
+        },
+        {
+          "parent_track_id": 212,
+          "daughter_track_ids": [
+            223,
+            224
+          ],
+          "mitosis_frame": 53,
+          "raw_ctc_frame": 83
+        }
+      ]
+    },
+    "seed_13": {
+      "ctc_root_track_id": 207,
+      "initial_centroid": [
+        500.05,
+        433.43
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        10,
+        46
+      ],
+      "final_descendant_count": 3,
+      "final_descendants": [
+        {
+          "track_id": 208,
+          "centroid": [
+            441.91,
+            404.24
+          ],
+          "gt_tra_centroid": [
+            442.0,
+            404.0
+          ],
+          "area_px": 438,
+          "equiv_radius_px": 11.81
+        },
+        {
+          "track_id": 214,
+          "centroid": [
+            481.88,
+            408.17
+          ],
+          "gt_tra_centroid": [
+            481.0,
+            405.0
+          ],
+          "area_px": 531,
+          "equiv_radius_px": 13.0
+        },
+        {
+          "track_id": 215,
+          "centroid": [
+            497.69,
+            352.71
+          ],
+          "gt_tra_centroid": [
+            498.0,
+            351.0
+          ],
+          "area_px": 692,
+          "equiv_radius_px": 14.84
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 207,
+          "daughter_track_ids": [
+            208,
+            221
+          ],
+          "mitosis_frame": 10,
+          "raw_ctc_frame": 40
+        },
+        {
+          "parent_track_id": 221,
+          "daughter_track_ids": [
+            214,
+            215
+          ],
+          "mitosis_frame": 46,
+          "raw_ctc_frame": 76
+        }
+      ]
+    },
+    "seed_14": {
+      "ctc_root_track_id": 228,
+      "initial_centroid": [
+        545.44,
+        418.15
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        15,
+        50,
+        52
+      ],
+      "final_descendant_count": 4,
+      "final_descendants": [
+        {
+          "track_id": 245,
+          "centroid": [
+            549.62,
+            356.67
+          ],
+          "gt_tra_centroid": [
+            548.0,
+            355.0
+          ],
+          "area_px": 567,
+          "equiv_radius_px": 13.43
+        },
+        {
+          "track_id": 244,
+          "centroid": [
+            550.68,
+            383.05
+          ],
+          "gt_tra_centroid": [
+            551.0,
+            382.0
+          ],
+          "area_px": 537,
+          "equiv_radius_px": 13.07
+        },
+        {
+          "track_id": 247,
+          "centroid": [
+            575.91,
+            413.83
+          ],
+          "gt_tra_centroid": [
+            575.0,
+            416.0
+          ],
+          "area_px": 486,
+          "equiv_radius_px": 12.44
+        },
+        {
+          "track_id": 248,
+          "centroid": [
+            625.59,
+            409.76
+          ],
+          "gt_tra_centroid": [
+            624.0,
+            408.0
+          ],
+          "area_px": 428,
+          "equiv_radius_px": 11.67
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 228,
+          "daughter_track_ids": [
+            230,
+            231
+          ],
+          "mitosis_frame": 15,
+          "raw_ctc_frame": 45
+        },
+        {
+          "parent_track_id": 230,
+          "daughter_track_ids": [
+            247,
+            248
+          ],
+          "mitosis_frame": 52,
+          "raw_ctc_frame": 82
+        },
+        {
+          "parent_track_id": 231,
+          "daughter_track_ids": [
+            244,
+            245
+          ],
+          "mitosis_frame": 50,
+          "raw_ctc_frame": 80
+        }
+      ]
+    },
+    "seed_15": {
+      "ctc_root_track_id": 144,
+      "initial_centroid": [
+        100.78,
+        547.52
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        8
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 147,
+          "centroid": [
+            107.47,
+            572.04
+          ],
+          "gt_tra_centroid": [
+            107.0,
+            572.5
+          ],
+          "area_px": 480,
+          "equiv_radius_px": 12.36
+        },
+        {
+          "track_id": 146,
+          "centroid": [
+            126.94,
+            543.29
+          ],
+          "gt_tra_centroid": [
+            126.16,
+            543.9
+          ],
+          "area_px": 509,
+          "equiv_radius_px": 12.73
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 144,
+          "daughter_track_ids": [
+            146,
+            147
+          ],
+          "mitosis_frame": 8,
+          "raw_ctc_frame": 38
+        }
+      ]
+    },
+    "seed_16": {
+      "ctc_root_track_id": 259,
+      "initial_centroid": [
+        929.95,
+        543.6
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        13,
+        56
+      ],
+      "final_descendant_count": 3,
+      "final_descendants": [
+        {
+          "track_id": 280,
+          "centroid": [
+            885.72,
+            576.87
+          ],
+          "gt_tra_centroid": [
+            885.0,
+            579.0
+          ],
+          "area_px": 405,
+          "equiv_radius_px": 11.35
+        },
+        {
+          "track_id": 282,
+          "centroid": [
+            912.19,
+            593.02
+          ],
+          "gt_tra_centroid": [
+            913.0,
+            590.0
+          ],
+          "area_px": 443,
+          "equiv_radius_px": 11.87
+        },
+        {
+          "track_id": 263,
+          "centroid": [
+            931.01,
+            476.52
+          ],
+          "gt_tra_centroid": [
+            928.0,
+            479.0
+          ],
+          "area_px": 652,
+          "equiv_radius_px": 14.41
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 259,
+          "daughter_track_ids": [
+            262,
+            263
+          ],
+          "mitosis_frame": 13,
+          "raw_ctc_frame": 43
+        },
+        {
+          "parent_track_id": 262,
+          "daughter_track_ids": [
+            280,
+            282
+          ],
+          "mitosis_frame": 56,
+          "raw_ctc_frame": 86
+        }
+      ]
+    },
+    "seed_17": {
+      "ctc_root_track_id": 260,
+      "initial_centroid": [
+        980.55,
+        521.04
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        16
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 266,
+          "centroid": [
+            921.32,
+            541.4
+          ],
+          "gt_tra_centroid": [
+            919.0,
+            540.0
+          ],
+          "area_px": 699,
+          "equiv_radius_px": 14.92
+        },
+        {
+          "track_id": 265,
+          "centroid": [
+            975.17,
+            480.97
+          ],
+          "gt_tra_centroid": [
+            976.5,
+            481.0
+          ],
+          "area_px": 574,
+          "equiv_radius_px": 13.52
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 260,
+          "daughter_track_ids": [
+            265,
+            266
+          ],
+          "mitosis_frame": 16,
+          "raw_ctc_frame": 46
+        }
+      ]
+    },
+    "seed_18": {
+      "ctc_root_track_id": 273,
+      "initial_centroid": [
+        982.7,
+        544.84
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        23
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 279,
+          "centroid": [
+            962.24,
+            532.89
+          ],
+          "gt_tra_centroid": [
+            963.0,
+            530.0
+          ],
+          "area_px": 727,
+          "equiv_radius_px": 15.21
+        },
+        {
+          "track_id": 278,
+          "centroid": [
+            1013.63,
+            508.68
+          ],
+          "gt_tra_centroid": [
+            1011.0,
+            509.0
+          ],
+          "area_px": 705,
+          "equiv_radius_px": 14.98
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 273,
+          "daughter_track_ids": [
+            278,
+            279
+          ],
+          "mitosis_frame": 23,
+          "raw_ctc_frame": 53
+        }
+      ]
+    },
+    "seed_19": {
+      "ctc_root_track_id": 355,
+      "initial_centroid": [
+        281.08,
+        650.07
+      ],
+      "divided": false,
+      "mitosis_frames": [],
+      "final_descendant_count": 1,
+      "final_descendants": [
+        {
+          "track_id": 355,
+          "centroid": [
+            266.4,
+            642.22
+          ],
+          "gt_tra_centroid": [
+            268.0,
+            643.0
+          ],
+          "area_px": 656,
+          "equiv_radius_px": 14.45
+        }
+      ],
+      "lineage_events": []
+    },
+    "seed_20": {
+      "ctc_root_track_id": 328,
+      "initial_centroid": [
+        326.44,
+        648.49
+      ],
+      "divided": true,
+      "mitosis_frames": [
+        10
+      ],
+      "final_descendant_count": 2,
+      "final_descendants": [
+        {
+          "track_id": 343,
+          "centroid": [
+            283.35,
+            625.65
+          ],
+          "gt_tra_centroid": [
+            282.0,
+            625.0
+          ],
+          "area_px": 524,
+          "equiv_radius_px": 12.91
+        },
+        {
+          "track_id": 344,
+          "centroid": [
+            284.39,
+            605.91
+          ],
+          "gt_tra_centroid": [
+            283.0,
+            603.0
+          ],
+          "area_px": 451,
+          "equiv_radius_px": 11.98
+        }
+      ],
+      "lineage_events": [
+        {
+          "parent_track_id": 328,
+          "daughter_track_ids": [
+            343,
+            344
+          ],
+          "mitosis_frame": 10,
+          "raw_ctc_frame": 40
+        }
+      ]
+    }
+  }
+}

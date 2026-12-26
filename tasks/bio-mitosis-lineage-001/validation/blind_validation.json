@@ -1,0 +1,42 @@
+{
+  "protocol": "Strictly isolated airgapped blind trials (copy of environment/assets/ + instruction.md only; zero web, zero tests/solution access; container-matched stdlib+numpy+scipy+cv2+PIL).",
+  "trials": [
+    {
+      "run": "run_1",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "completed",
+      "reward": 0,
+      "metrics": {
+        "reward": 0,
+        "lineages_passed": 18,
+        "lineages_total": 20,
+        "mitosis_f1": 0.9524,
+        "mitosis_timing_mae_frames": 0.0,
+        "centroid_error_mean_px": 0.256
+      }
+    },
+    {
+      "run": "run_2",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "completed",
+      "reward": 0,
+      "metrics": {
+        "reward": 0,
+        "lineages_passed": 18,
+        "lineages_total": 20,
+        "mitosis_f1": 0.9524,
+        "mitosis_timing_mae_frames": 0.0,
+        "centroid_error_mean_px": 0.443
+      }
+    }
+  ],
+  "pass_rate_primary": "0/2 (0.0%)",
+  "notes": "Both independent blind runs achieved 18/20 lineages (20/20 true mitoses at 0.00 frame MAE, 0.26-0.44 px centroid error) yet both fell for the exact same two biological passing-neighbor merge-split traps on seed_10 (track 139 passing track 140) and seed_13 (track 199 passing track 208), verified 100% indisputable in CTC man_track.txt.",
+  "task_id": "bio-mitosis-lineage-001",
+  "frozen_hashes": {
+    "instruction.md": "4e7305687e752c00cc94972d03481d30a58ce213044aa53a94dce9dd378a8af2",
+    "tests/evaluate.py": "af0f0c585bd734913cc85ac19bcf48fecd36b119adc48c50f548c539d692a80f",
+    "tests/gt.json": "f4d5f1a3aefd8de582a287b9cd3f15a5ce8a0eb2c5df24c54445a06f61766452",
+    "task.toml": "e396241dda2f7f7bdd340139d9fd20e869d98691a6c0d616ed08232e97aa990e"
+  }
+}

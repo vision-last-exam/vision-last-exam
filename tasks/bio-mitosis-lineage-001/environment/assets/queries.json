@@ -1,0 +1,275 @@
+{
+  "task_id": "bio-mitosis-lineage-001",
+  "image_width": 1100,
+  "image_height": 700,
+  "num_frames": 60,
+  "frame_index_range": [
+    0,
+    59
+  ],
+  "frame_path_template": "frames/frame_{index:03d}.png",
+  "seed_frame_index": 0,
+  "final_frame_index": 59,
+  "seeds": [
+    {
+      "seed_id": "seed_01",
+      "initial_centroid": [
+        227.74,
+        66.26
+      ],
+      "initial_bbox": [
+        216,
+        54,
+        239,
+        80
+      ]
+    },
+    {
+      "seed_id": "seed_02",
+      "initial_centroid": [
+        383.87,
+        175.96
+      ],
+      "initial_bbox": [
+        367,
+        162,
+        401,
+        188
+      ]
+    },
+    {
+      "seed_id": "seed_03",
+      "initial_centroid": [
+        508.45,
+        145.79
+      ],
+      "initial_bbox": [
+        493,
+        127,
+        522,
+        165
+      ]
+    },
+    {
+      "seed_id": "seed_04",
+      "initial_centroid": [
+        793.43,
+        166.93
+      ],
+      "initial_bbox": [
+        778,
+        155,
+        808,
+        180
+      ]
+    },
+    {
+      "seed_id": "seed_05",
+      "initial_centroid": [
+        811.69,
+        225.14
+      ],
+      "initial_bbox": [
+        799,
+        212,
+        826,
+        237
+      ]
+    },
+    {
+      "seed_id": "seed_06",
+      "initial_centroid": [
+        852.66,
+        203.97
+      ],
+      "initial_bbox": [
+        840,
+        186,
+        866,
+        223
+      ]
+    },
+    {
+      "seed_id": "seed_07",
+      "initial_centroid": [
+        240.5,
+        362.82
+      ],
+      "initial_bbox": [
+        227,
+        346,
+        254,
+        381
+      ]
+    },
+    {
+      "seed_id": "seed_08",
+      "initial_centroid": [
+        245.14,
+        325.09
+      ],
+      "initial_bbox": [
+        231,
+        315,
+        258,
+        337
+      ]
+    },
+    {
+      "seed_id": "seed_09",
+      "initial_centroid": [
+        278.78,
+        331.95
+      ],
+      "initial_bbox": [
+        267,
+        317,
+        292,
+        346
+      ]
+    },
+    {
+      "seed_id": "seed_10",
+      "initial_centroid": [
+        38.52,
+        462.36
+      ],
+      "initial_bbox": [
+        25,
+        449,
+        52,
+        476
+      ]
+    },
+    {
+      "seed_id": "seed_11",
+      "initial_centroid": [
+        352.71,
+        450.31
+      ],
+      "initial_bbox": [
+        342,
+        435,
+        363,
+        466
+      ]
+    },
+    {
+      "seed_id": "seed_12",
+      "initial_centroid": [
+        493.17,
+        470.9
+      ],
+      "initial_bbox": [
+        479,
+        458,
+        507,
+        484
+      ]
+    },
+    {
+      "seed_id": "seed_13",
+      "initial_centroid": [
+        500.05,
+        433.43
+      ],
+      "initial_bbox": [
+        484,
+        422,
+        515,
+        445
+      ]
+    },
+    {
+      "seed_id": "seed_14",
+      "initial_centroid": [
+        545.44,
+        418.15
+      ],
+      "initial_bbox": [
+        531,
+        406,
+        560,
+        430
+      ]
+    },
+    {
+      "seed_id": "seed_15",
+      "initial_centroid": [
+        100.78,
+        547.52
+      ],
+      "initial_bbox": [
+        88,
+        532,
+        115,
+        561
+      ]
+    },
+    {
+      "seed_id": "seed_16",
+      "initial_centroid": [
+        929.95,
+        543.6
+      ],
+      "initial_bbox": [
+        915,
+        528,
+        943,
+        558
+      ]
+    },
+    {
+      "seed_id": "seed_17",
+      "initial_centroid": [
+        980.55,
+        521.04
+      ],
+      "initial_bbox": [
+        966,
+        509,
+        998,
+        534
+      ]
+    },
+    {
+      "seed_id": "seed_18",
+      "initial_centroid": [
+        982.7,
+        544.84
+      ],
+      "initial_bbox": [
+        966,
+        533,
+        999,
+        557
+      ]
+    },
+    {
+      "seed_id": "seed_19",
+      "initial_centroid": [
+        281.08,
+        650.07
+      ],
+      "initial_bbox": [
+        275,
+        641,
+        287,
+        659
+      ]
+    },
+    {
+      "seed_id": "seed_20",
+      "initial_centroid": [
+        326.44,
+        648.49
+      ],
+      "initial_bbox": [
+        311,
+        635,
+        343,
+        661
+      ]
+    }
+  ]
+}

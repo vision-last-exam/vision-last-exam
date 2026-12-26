@@ -1,0 +1,145 @@
+{
+  "task_id": "bio-mitosis-lineage-001",
+  "source_dataset": "Cell Tracking Challenge Fluo-N2DL-HeLa (training sequence 01)",
+  "source_url": "https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DL-HeLa.zip",
+  "source_license": "CC-BY-4.0",
+  "source_archive_sha256": "35dd99d58e071aba0b03880128d920bd1c063783cc280f9531fbdc5be614c82e",
+  "assets_total_bytes": 21804795,
+  "assets_total_mb": 20.79,
+  "queries_sha256": "284d90e748b7a2a61e51be9399df435fac89fcdc05c068e73217fc450dcae815",
+  "gt_sha256": "f4d5f1a3aefd8de582a287b9cd3f15a5ce8a0eb2c5df24c54445a06f61766452",
+  "final_instance_mask_sha256": "6e205a1e3ce2badf64785721c343e2ae807a2e8fa0871dc1f464aae587a56d6e",
+  "reference_solver": {
+    "runtime_sec": 12.899,
+    "reward": 1,
+    "lineages_passed": 20,
+    "lineages_total": 20,
+    "division_accuracy": 1.0,
+    "mitosis_f1": 1.0,
+    "mitosis_timing_mae_frames": 0.0,
+    "mitosis_timing_max_err_frames": 0,
+    "descendant_count_accuracy": 1.0,
+    "final_descendants_matched": 40,
+    "final_descendants_total": 40,
+    "final_descendant_accuracy": 1.0,
+    "centroid_error_mean_px": 1.385,
+    "centroid_error_max_px": 6.41
+  },
+  "controls_passed": 12,
+  "controls_total": 12,
+  "control_matrix": {
+    "pos_exact_gt_st_centroids": {
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "passed": true,
+      "lineages_passed": 20,
+      "mitosis_f1": 1.0,
+      "final_descendants_matched": 40,
+      "error": null
+    },
+    "pos_exact_gt_tra_centroids": {
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "passed": true,
+      "lineages_passed": 20,
+      "mitosis_f1": 1.0,
+      "final_descendants_matched": 40,
+      "error": null
+    },
+    "pos_reference_solver_solve_sh": {
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "passed": true,
+      "lineages_passed": 20,
+      "mitosis_f1": 1.0,
+      "final_descendants_matched": 40,
+      "error": null,
+      "runtime_sec": 12.899,
+      "mitosis_timing_mae_frames": 0.0,
+      "mitosis_timing_max_err_frames": 0,
+      "centroid_error_mean_px": 1.385,
+      "centroid_error_max_px": 6.41
+    },
+    "neg_constant_position": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": 0,
+      "mitosis_f1": 0.0,
+      "final_descendants_matched": 4,
+      "error": null
+    },
+    "neg_nn_tracking_no_mitosis": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": 6,
+      "mitosis_f1": 0.0,
+      "final_descendants_matched": 20,
+      "error": null
+    },
+    "neg_permuted_seed_ids": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": 0,
+      "mitosis_f1": 0.05,
+      "final_descendants_matched": 0,
+      "error": null
+    },
+    "neg_mitosis_shifted_beyond_tol": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": 19,
+      "mitosis_f1": 0.95,
+      "final_descendants_matched": 40,
+      "error": null
+    },
+    "neg_missing_one_descendant": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": 19,
+      "mitosis_f1": 1.0,
+      "final_descendants_matched": 39,
+      "error": null
+    },
+    "neg_duplicate_json_keys": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": null,
+      "mitosis_f1": null,
+      "final_descendants_matched": null,
+      "error": "invalid JSON: Duplicate JSON key detected: 'seed_01'"
+    },
+    "neg_nan_coordinate": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": null,
+      "mitosis_f1": null,
+      "final_descendants_matched": null,
+      "error": "invalid JSON: Non-finite JSON constant not allowed: 'NaN'"
+    },
+    "neg_missing_answer_file": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": null,
+      "mitosis_f1": null,
+      "final_descendants_matched": null,
+      "error": "missing answer.json"
+    },
+    "neg_extra_root_key": {
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "passed": true,
+      "lineages_passed": null,
+      "mitosis_f1": null,
+      "final_descendants_matched": null,
+      "error": "root JSON object must contain exact key set {'lineages'}"
+    }
+  }
+}

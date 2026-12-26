@@ -1,0 +1,52 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-mitosis-lineage-001"
+version = "0.1.0"
+description = "Dense live-cell multi-generation mitosis lineage tree reconstruction of 20 seeded HeLa H2B-GFP nuclei across 60 fluorescence microscopy frames"
+keywords = [
+    "vle",
+    "superhuman-vision",
+    "biology",
+    "fluorescence-microscopy",
+    "live-cell-imaging",
+    "mitosis-detection",
+    "cell-lineage-tracking",
+    "hyper-capacity",
+    "D03",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "ctc"
+source_id = "Fluo-N2DL-HeLa/01:frames_030_089"
+source_url = "https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DL-HeLa.zip"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 60
+image_resolution = "1100x700"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 20 seeded lineages exactly match division status, mitosis event count with every mitosis onset frame within +/-2 frames of CTC gold truth, exact final-frame descendant count, and optimal 1-to-1 final-frame centroid matching with all 40 descendants falling inside each gold-truth descendant instance mask (3px dilation) and within max(12px, equivalent nucleus radius) of its centroid"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
