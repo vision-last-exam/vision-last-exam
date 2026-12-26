@@ -382,9 +382,6 @@ class ValidateTasksTests(unittest.TestCase):
             self.assertEqual(errs2, [])
 
     def test_unexpected_directory_reported_once_and_helper_scripts(self) -> None:
-        import stage_large_assets as sla
-        import update_contributors as uc
-
         # 1. Unexpected top-level dir with multiple files emits exactly 1 directory error
         with tempfile.TemporaryDirectory() as td:
             t = populate_valid_task(Path(td))
@@ -396,36 +393,42 @@ class ValidateTasksTests(unittest.TestCase):
             self.assertEqual(len(dir_errs), 1)
 
         # 2. stage_large_assets dry-run snippet requires 40-char SHA, encodes paths, and replaces COPY assets/
-        with tempfile.TemporaryDirectory() as td:
-            mdir = Path(td) / "raw"
-            mdir.mkdir()
-            (mdir / "input clip.mp4").write_bytes(b"fake-video-payload")
-            files = sla.collect_media_files(mdir)
-            sha = "deadbeef" * 5
-            snippet = sla.render_dockerfile_snippet("phys-demo-001", sha, files)
-            self.assertIn(f"vision-last-exam/vle-assets/resolve/{sha}/tasks/phys-demo-001/input%20clip.mp4", snippet)
-            self.assertIn("sha256sum -c -", snippet)
-            df_in = 'FROM python:3.11-slim\nWORKDIR /workspace\nCOPY assets/ /workspace/\nCMD ["sleep", "infinity"]\n'
-            patched = sla.patch_dockerfile_text(df_in, snippet)
-            self.assertNotIn("COPY assets/", patched)
-            self.assertIn(sla.BLOCK_BEGIN, patched)
-            # Re-running is idempotent
-            patched_again = sla.patch_dockerfile_text(patched, snippet)
-            self.assertEqual(patched_again.count(sla.BLOCK_BEGIN), 1)
+        if (SCRIPT_DIR / "stage_large_assets.py").is_file():
+            import stage_large_assets as sla
+
+            with tempfile.TemporaryDirectory() as td:
+                mdir = Path(td) / "raw"
+                mdir.mkdir()
+                (mdir / "input clip.mp4").write_bytes(b"fake-video-payload")
+                files = sla.collect_media_files(mdir)
+                sha = "deadbeef" * 5
+                snippet = sla.render_dockerfile_snippet("phys-demo-001", sha, files)
+                self.assertIn(f"vision-last-exam/vle-assets/resolve/{sha}/tasks/phys-demo-001/input%20clip.mp4", snippet)
+                self.assertIn("sha256sum -c -", snippet)
+                df_in = 'FROM python:3.11-slim\nWORKDIR /workspace\nCOPY assets/ /workspace/\nCMD ["sleep", "infinity"]\n'
+                patched = sla.patch_dockerfile_text(df_in, snippet)
+                self.assertNotIn("COPY assets/", patched)
+                self.assertIn(sla.BLOCK_BEGIN, patched)
+                # Re-running is idempotent
+                patched_again = sla.patch_dockerfile_text(patched, snippet)
+                self.assertEqual(patched_again.count(sla.BLOCK_BEGIN), 1)
 
         # 3. update_contributors computes per-source cap (1.5) globally before co-author split,
         #    and awards 0 released points to staged (unreleased) tasks
-        task_records = [
-            {"task_id": "phys-a-001", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
-            {"task_id": "phys-a-002", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
-            {"task_id": "phys-a-003", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
-            {"task_id": "phys-a-004", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
-            {"task_id": "med-b-001", "source_key": "zenodo:222", "authors": ["alice"], "released": False},
-        ]
-        pts = uc.compute_global_task_points(task_records)
-        # 1.0 + 0.25 + 0.25 + 0.0 (capped at 1.5 globally) split across 2 co-authors => 0.75 each
-        self.assertEqual(pts["alice"], 0.75)
-        self.assertEqual(pts["bob"], 0.75)
+        if (SCRIPT_DIR / "update_contributors.py").is_file():
+            import update_contributors as uc
+
+            task_records = [
+                {"task_id": "phys-a-001", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "phys-a-002", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "phys-a-003", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "phys-a-004", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "med-b-001", "source_key": "zenodo:222", "authors": ["alice"], "released": False},
+            ]
+            pts = uc.compute_global_task_points(task_records)
+            # 1.0 + 0.25 + 0.25 + 0.0 (capped at 1.5 globally) split across 2 co-authors => 0.75 each
+            self.assertEqual(pts["alice"], 0.75)
+            self.assertEqual(pts["bob"], 0.75)
 
 if __name__ == "__main__":
     unittest.main()

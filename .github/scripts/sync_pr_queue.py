@@ -113,14 +113,22 @@ def reviewer_policy() -> tuple[int, int]:
     return per_pr, req_approvals
 
 
+def auto_assign_categories() -> set[str]:
+    cfg = load_reviewer_config()
+    raw = cfg.get("auto_assign_categories")
+    if raw is None:
+        return {"new-task", "task-fix"}
+    return {str(x).strip().lower() for x in raw if str(x).strip()}
+
+
 def pick_reviewers(
     task_id: str,
     pr_author: str,
     pr_number: int,
-    count: int = 1,
+    count: int | None = 1,
     exclude: set[str] | None = None,
 ) -> list[str]:
-    if count <= 0:
+    if count is not None and count <= 0:
         return []
     cfg = load_reviewer_config()
     if not cfg:
@@ -139,7 +147,7 @@ def pick_reviewers(
     if not candidates:
         return []
     start = int(hashlib.sha256(f"{prefix}:{pr_number}".encode()).hexdigest(), 16) % len(candidates)
-    take = min(count, len(candidates))
+    take = len(candidates) if count is None else min(count, len(candidates))
     return [candidates[(start + offset) % len(candidates)] for offset in range(take)]
 
 
@@ -496,20 +504,29 @@ def handle_pr(
     )
 
     is_assignable_scope = (len(touched_tasks) == 1) or (category_label == "task-fix")
+    auto_assign_enabled = (category_label is not None) and (category_label in auto_assign_categories())
     engaged_low = {u.lower() for u in requested_reviewers} | {u.lower() for u in decisive_users}
     needed_slots = max(0, reviewers_per_pr - len(engaged_low))
     newly_requested: list[str] = []
     capacity_warning = ""
 
-    if ci_conclusion == "success" and target == "waiting-on-reviewer" and is_assignable_scope and needed_slots > 0:
+    if (
+        ci_conclusion == "success"
+        and target == "waiting-on-reviewer"
+        and is_assignable_scope
+        and auto_assign_enabled
+        and needed_slots > 0
+    ):
         candidates = pick_reviewers(
             touched_tasks[0],
             pr_author=pr_author,
             pr_number=pr_number,
-            count=needed_slots,
+            count=None,
             exclude=engaged_low,
         )
         for rev in candidates:
+            if len(newly_requested) >= needed_slots:
+                break
             print(f"PR #{pr_number}: CI green -> requesting review from @{rev}")
             if dry_run:
                 newly_requested.append(rev)

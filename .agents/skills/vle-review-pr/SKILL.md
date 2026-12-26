@@ -10,6 +10,8 @@ description: >-
 
 Follow these steps when reviewing Pull Request `#<PR_NUMBER>` in `vision-last-exam`. Do **not** merge, approve, or post GitHub comments unless explicitly instructed by the maintainer after reading your report.
 
+> **Scope note:** This skill currently assists with **non-design engineering checks** (PR scope, code safety, schema/format, and common `evaluate.py` edge-case bugs). If a PR touches **task design or principle-level issues** (grading semantics, prompt/calibration ambiguity, or dataset/ground-truth disputes), flag it for **human-eye inspection** and hold it as a TODO for core-team decision instead of approving/merging.
+
 ## Step 1: Inspect PR Scope & Queue Policy
 
 ```bash
@@ -29,6 +31,8 @@ Check:
 gh pr checkout <PR_NUMBER>
 git sparse-checkout add "/tasks/<task-id>/environment/assets/**" 2>/dev/null || true
 python3 scripts/validate_tasks.py "tasks/<task-id>"
+# For batched multi-task `task-fix` PRs, run the full diff gate instead:
+python3 scripts/validate_tasks.py --pr-base origin/main
 ```
 
 See [validate_tasks.py](../../../scripts/validate_tasks.py) for the 30 MiB Git cap (`stage_large_assets.py` for `> 30 MiB`), `task.toml` schema, `Dockerfile` portability, offline binary `{0, 1}` rules, and `ffprobe` / EXIF anti-leak checks.
@@ -38,11 +42,13 @@ See [validate_tasks.py](../../../scripts/validate_tasks.py) for the 30 MiB Git c
 Read `task.toml`, `instruction.md`, `environment/Dockerfile`, `solution/solve.sh`, `tests/test.sh`, `tests/evaluate.py`, and any `authoring/` files in full before running containers:
 
 1. **Code safety:** Confirm no network, credential, or host-escape commands exist in `Dockerfile`, `solve.sh`, `test.sh`, or `evaluate.py`. Exception: `environment/Dockerfile` may fetch `> 30 MiB` task media at image build time from `https://huggingface.co/datasets/vision-last-exam/vle-assets/resolve/<40-char-sha>/tasks/<task-id>/...` when verified by `sha256sum -c -`.
-2. **Instruction <-> Verifier alignment:**
-   - Every JSON key, type, unit, coordinate frame, and tolerance enforced in `tests/evaluate.py` must be stated in `instruction.md` with no leaked ground-truth numbers in examples.
+2. **Instruction <-> Verifier alignment & edge-case checks:**
+   - Every JSON key, type, unit, coordinate frame, completeness/bijection rule, and tolerance enforced in `tests/evaluate.py` must be stated in `instruction.md` with no leaked ground-truth numbers in examples.
    - `reward.txt` must be strictly `{0, 1}` (no `reward.json`); malformed JSON or wrong types must exit `0` with `reward = 0`.
-3. **Solvability, non-saturation & provenance:**
+   - Check for common grading bugs: rounding before threshold comparison, inclusive boundary (`<=` / `>=`) float flips, accepting incomplete items, duplicate JSON keys, whitespace-trimmed key collisions, or extra entries breaking 1-to-1 bijections.
+3. **Solvability, anti-shortcut, non-saturation & provenance:**
    - Verify the task is physically/mathematically solvable under airgapped execution (`web_search = 0`).
+   - Check that `tests/gt.*` has no exploitable label-order pattern and a blind text-only baseline scores `0` (random-guess pass rate `< 1%`).
    - For new tasks, check that failure evidence on `>= 2` frontier multimodal models is provided (confirming non-saturation and genuine visual failure rather than prompt ambiguity).
    - Verify `[metadata]` provenance/license, `face_policy`, and that `/workspace/` filenames and payloads do not leak answers.
 

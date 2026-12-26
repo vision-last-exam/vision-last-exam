@@ -8,8 +8,12 @@
 reviewers_per_pr = 2
 required_approvals = 2
 
+# Phase 1: auto-assign reviewers only for existing-task repairs (`task-fix`).
+# Add "new-task" here when ready to open the v0.2 new-task review queue.
+auto_assign_categories = ["task-fix"]
+
 # Shared reviewer pool (hashed evenly across all domains; edit this single line to add/remove reviewers)
-default = ["bijiaxihh", "joeyyhu"]
+default = ["bijiaxihh", "joeyyhu", "Qiming-Zhu", "rosierao"]
 
 # Optional per-domain overrides (leave empty to route evenly via `default`)
 [domains]

@@ -14,6 +14,8 @@ _Core team roster & institutional affiliations to be finalized prior to `v0.2` p
 | :--- | :--- |
 | [@bijiaxihh](https://github.com/bijiaxihh) | All domains |
 | [@joeyyhu](https://github.com/joeyyhu) | All domains |
+| [@Qiming-Zhu](https://github.com/Qiming-Zhu) | All domains |
+| [@rosierao](https://github.com/rosierao) | All domains |
 
 ## Task Authors (`v0.2+`)
 

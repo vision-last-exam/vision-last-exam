@@ -67,6 +67,11 @@ if args[0] == "api":
     else:
         raise SystemExit("Unexpected API endpoint: " + endpoint)
 elif args[:2] == ["pr", "edit"]:
+    if "--add-reviewer" in args:
+        rev = args[args.index("--add-reviewer") + 1]
+        if rev in (fixture.get("reject_reviewers") or []):
+            sys.stderr.write(f"Could not add reviewer {rev}: not a collaborator\n")
+            raise SystemExit(1)
     record(None)
 elif args[:2] == ["pr", "list"]:
     print("42")
@@ -98,7 +103,7 @@ def review(state="APPROVED", sha=HEAD, user="human", association="COLLABORATOR")
 class QueueWorkflowTests(unittest.TestCase):
     def execute(self, *, event="workflow_dispatch", wf_event="pull_request",
                 sha=HEAD, runs=(), reviews=(), comments=(), queue=(), initial_labels=("new-task",),
-                requested_reviewers=(), reviewers_toml='default = ["reviewer"]\n', registry_obj=None,
+                requested_reviewers=(), reject_reviewers=(), reviewers_toml='default = ["reviewer"]\n', registry_obj=None,
                 advanced_head=None, review_state="approved", pr_action="synchronize",
                 associated=(42,), ambiguous=False, other_fork=False, draft=False,
                 use_isolated_meta_dir=False, wf_path=".github/workflows/ci.yml"):
@@ -126,7 +131,7 @@ class QueueWorkflowTests(unittest.TestCase):
                     "requested_reviewers": [{"login": u} for u in requested_reviewers],
                 },
                 "runs": list(runs), "reviews": list(reviews), "comments": list(comments),
-                "advanced_head": advanced_head,
+                "reject_reviewers": list(reject_reviewers), "advanced_head": advanced_head,
             }
             if ambiguous or other_fork:
                 extra = dict(fixture["pr"], number=43)
@@ -314,6 +319,36 @@ class QueueWorkflowTests(unittest.TestCase):
         api_writes = [x["args"] for x in m if x["args"][0] == "api"]
         self.assertTrue(any("--method" in a and a[a.index("--method") + 1] == "POST" for a in api_writes))
         self.assertFalse(any("--method" in a and a[a.index("--method") + 1] == "PATCH" for a in api_writes))
+
+    def test_auto_assign_categories_can_pause_new_tasks_while_routing_task_fix(self):
+        toml_fix_only = 'reviewers_per_pr = 2\nrequired_approvals = 2\nauto_assign_categories = ["task-fix"]\ndefault = ["rev1", "rev2"]\n'
+        # New task does NOT auto-assign reviewers when only task-fix is enabled
+        m_new = self.execute(event="workflow_run", reviewers_toml=toml_fix_only, runs=[ci()])
+        self.assert_state(m_new, "waiting-on-reviewer", assigned=False)
+
+        # Frozen task-fix PR DOES auto-assign 2 reviewers
+        reg = {"releases": {"v0.1": {"tasks": {TASK: {"git_tree": "1234567"}}}}}
+        m_fix = self.execute(
+            event="workflow_run",
+            initial_labels=(),
+            registry_obj=reg,
+            reviewers_toml=toml_fix_only,
+            runs=[ci()],
+        )
+        self.assert_state(m_fix, "waiting-on-reviewer", assigned=True)
+
+    def test_reviewer_assignment_falls_back_when_candidate_lacks_permission(self):
+        toml_pool = 'reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["pending1", "ready1", "ready2"]\n'
+        m = self.execute(
+            event="workflow_run",
+            reviewers_toml=toml_pool,
+            reject_reviewers=("pending1",),
+            runs=[ci()],
+        )
+        edits, card = self.assert_state(m, "waiting-on-reviewer", assigned=True)
+        assigned = {e[e.index("--add-reviewer") + 1] for e in edits if "--add-reviewer" in e}
+        self.assertEqual(assigned, {"ready1", "ready2"})
+        self.assertNotIn("Routing Notice", card)
 
 
 if __name__ == "__main__":
