@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-relay-probe-001"
+version = "0.1.0"
+description = "Decode a multi-panel switch console recording and construct a stateful adaptive diagnostic policy and the shortest fixed sequence."
+keywords = ["vle", "diagnosis", "D04", "silent-video"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "original_simulated_recording"
+source_id = "relay-console-patch-v3"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1600x900"
+video_fps = 8
+video_duration_sec = 194.0
+reward_rule = "Binary. All cases and all fields must be exactly correct. Object key order is ignored and duplicate keys are rejected."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
