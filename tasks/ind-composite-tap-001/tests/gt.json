@@ -14,18 +14,18 @@
         {
           "point_id": "C1-P1",
           "clip_id": 1,
-          "x_px": 219,
-          "y_px": 308,
-          "state": "hollow_delaminated",
-          "approx_tap_sec": 6.73
-        },
-        {
-          "point_id": "C1-P2",
-          "clip_id": 1,
           "x_px": 271,
           "y_px": 303,
           "state": "solid_bonded",
           "approx_tap_sec": 3.74
+        },
+        {
+          "point_id": "C1-P2",
+          "clip_id": 1,
+          "x_px": 219,
+          "y_px": 308,
+          "state": "hollow_delaminated",
+          "approx_tap_sec": 6.73
         }
       ]
     },
@@ -37,18 +37,18 @@
         {
           "point_id": "C2-P1",
           "clip_id": 2,
-          "x_px": 282,
-          "y_px": 295,
-          "state": "solid_bonded",
-          "approx_tap_sec": 9.12
-        },
-        {
-          "point_id": "C2-P2",
-          "clip_id": 2,
           "x_px": 349,
           "y_px": 295,
           "state": "hollow_delaminated",
           "approx_tap_sec": 11.15
+        },
+        {
+          "point_id": "C2-P2",
+          "clip_id": 2,
+          "x_px": 282,
+          "y_px": 295,
+          "state": "solid_bonded",
+          "approx_tap_sec": 9.12
         }
       ]
     },
@@ -103,30 +103,30 @@
     {
       "point_id": "C1-P1",
       "clip_id": 1,
-      "x_px": 219,
-      "y_px": 308,
-      "state": "hollow_delaminated"
-    },
-    {
-      "point_id": "C1-P2",
-      "clip_id": 1,
       "x_px": 271,
       "y_px": 303,
       "state": "solid_bonded"
     },
     {
-      "point_id": "C2-P1",
-      "clip_id": 2,
-      "x_px": 282,
-      "y_px": 295,
-      "state": "solid_bonded"
+      "point_id": "C1-P2",
+      "clip_id": 1,
+      "x_px": 219,
+      "y_px": 308,
+      "state": "hollow_delaminated"
     },
     {
-      "point_id": "C2-P2",
+      "point_id": "C2-P1",
       "clip_id": 2,
       "x_px": 349,
       "y_px": 295,
       "state": "hollow_delaminated"
+    },
+    {
+      "point_id": "C2-P2",
+      "clip_id": 2,
+      "x_px": 282,
+      "y_px": 295,
+      "state": "solid_bonded"
     },
     {
       "point_id": "C3-P1",
