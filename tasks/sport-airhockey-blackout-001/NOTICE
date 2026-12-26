@@ -1,0 +1,12 @@
+Luna Gava (2024), PUCK: Parallel Surface and Convolution-kernel Tracking for
+Event-Based Cameras. Italian Institute of Technology. Contributors Marco
+Monforte and Massimiliano Iacono. Supervisors Arren Glover and Chiara Bartolozzi.
+Zenodo record 11371798, https://zenodo.org/records/11371798
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+This adaptation bins the real camera events in time, crops the field of view,
+selects and splits returns, omits intervals and shuffles clips. The silent
+video retains the last event polarity at each address. The ledger uses the
+published puck boxes and clip chronology. The adapted media and data are
+available under CC BY 4.0. No endorsement is implied.

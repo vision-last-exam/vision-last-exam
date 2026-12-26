@@ -1,0 +1,31 @@
+{
+  "task_id": "sport-airhockey-blackout-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-25T21:28:57Z",
+  "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_sport_airhockey_v2/workspace containing only input.mp4 + instruction.md)",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "provider": "codex",
+  "reward": 0,
+  "metrics": {
+    "pairs_correct": 32,
+    "gaps_correct": 32,
+    "ticks_within_one": 32,
+    "ticks_exact": 23,
+    "columns_within_eleven": 31,
+    "max_tick_error": 1,
+    "max_column_error": 12
+  },
+  "missed_returns": {
+    "A13": {
+      "is_left_side_bank": true,
+      "gt": [10, 25, 12, 41],
+      "pred": [10, 25, 12, 29],
+      "column_error_px": -12,
+      "pre_frozen_tolerance_px": 11,
+      "public_reference_solver_pred": [10, 25, 12, 35],
+      "public_reference_solver_error_px": -6
+    }
+  },
+  "failure_mode_summary": "Without calibration clips, the blind gpt-6.3-astra (high) agent recovered all 32 approach-departure pairings (rejecting all 8 distractor departures), all 32 blackout durations, and all 32 turn ticks within +-1 frame, but modeled the four hidden left-side-wall + lower-end double-bank collisions using a fixed isotropic restitution heuristic (e = 0.74), producing a systematic leftward bias (-6 to -12 px) across all four banked returns and exceeding the pre-frozen 11-column threshold on the longest 25-tick double-banked return A13 (|29 - 41| = 12 px, binary reward = 0)."
+}
