@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-spacecraft-pose-001"
+version = "0.1.0"
+description = "Bijective 6-pair monocular rendezvous matching, 3D relative attitude rotation estimation, and metric range-rate recovery of a tumbling spacecraft in hardware-in-the-loop deep-space imagery (SPEED+)"
+keywords = ["vle", "superhuman-vision", "aerospace", "spacecraft-pose", "epipolar-geometry", "rendezvous", "speedplus", "D06", "transportation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.25740/wv398fc4383"
+source_license = "CC-BY-NC-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 12
+image_resolution = "1920x1200"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 6/6 spacecraft reference-to-target bijective matches, all 6/6 radial motion directions, all 6 relative 3D rotation angles (<=4.0 deg), and all 6 target ranges (<=0.30 m) pass"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

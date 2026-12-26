@@ -1,0 +1,64 @@
+{
+  "image_resolution": [
+    1920,
+    1200
+  ],
+  "cameraMatrix": [
+    [
+      2988.5795163815555,
+      0,
+      960
+    ],
+    [
+      0,
+      2988.3401159176124,
+      600
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "distCoeffs": [
+    -0.22383016606510672,
+    0.5140979708910638,
+    -0.0006649961199834066,
+    -0.00021404771667484594,
+    -0.13124227429077406
+  ],
+  "references": {
+    "ref_01": {
+      "image_path": "/workspace/reference/ref_01.png",
+      "ref_range_m": 4.2387
+    },
+    "ref_02": {
+      "image_path": "/workspace/reference/ref_02.png",
+      "ref_range_m": 2.6772
+    },
+    "ref_03": {
+      "image_path": "/workspace/reference/ref_03.png",
+      "ref_range_m": 3.7502
+    },
+    "ref_04": {
+      "image_path": "/workspace/reference/ref_04.png",
+      "ref_range_m": 2.884
+    },
+    "ref_05": {
+      "image_path": "/workspace/reference/ref_05.png",
+      "ref_range_m": 3.7407
+    },
+    "ref_06": {
+      "image_path": "/workspace/reference/ref_06.png",
+      "ref_range_m": 3.3119
+    }
+  },
+  "target_images": {
+    "target_A": "/workspace/targets/target_A.png",
+    "target_B": "/workspace/targets/target_B.png",
+    "target_C": "/workspace/targets/target_C.png",
+    "target_D": "/workspace/targets/target_D.png",
+    "target_E": "/workspace/targets/target_E.png",
+    "target_F": "/workspace/targets/target_F.png"
+  }
+}
