@@ -6,6 +6,13 @@ from pathlib import Path
 VALID_LABELS = {"attack_snap", "no_attack"}
 
 
+def unique_keys(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("duplicate JSON key")
+    return obj
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gt", required=True)
@@ -25,7 +32,9 @@ def main():
         return
 
     try:
-        raw = json.loads(pred_path.read_text(encoding="utf-8"))
+        raw = json.loads(
+            pred_path.read_text(encoding="utf-8"), object_pairs_hook=unique_keys
+        )
         if isinstance(raw, dict):
             pred_map = raw.get("predictions", raw)
             if not isinstance(pred_map, dict):

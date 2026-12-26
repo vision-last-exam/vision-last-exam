@@ -9,6 +9,13 @@ from pathlib import Path
 SHOT_KEYS = [str(i) for i in range(1, 9)]
 
 
+def unique_keys(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("duplicate JSON key")
+    return obj
+
+
 def parse_point(raw) -> tuple[float, float] | None:
     if not isinstance(raw, (list, tuple)) or len(raw) != 2:
         return None
@@ -61,7 +68,9 @@ def main() -> int:
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(
+                args.pred.read_text(encoding="utf-8"), object_pairs_hook=unique_keys
+            )
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
