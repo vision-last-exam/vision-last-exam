@@ -3,6 +3,14 @@
 import argparse, json
 from pathlib import Path
 
+def reject_dup_keys(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f"duplicate JSON key: {k}")
+        out[k] = v
+    return out
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gt", required=True)
@@ -17,9 +25,11 @@ def main():
         Path(args.report).write_text(json.dumps({"reward": 0, "error": "missing answer.json"}, indent=2) + "\n", encoding="utf-8")
         return
     try:
-        pred = json.loads(ans_p.read_text(encoding="utf-8"))
+        pred = json.loads(ans_p.read_text(encoding="utf-8"), object_pairs_hook=reject_dup_keys)
+        if not isinstance(pred, dict): raise ValueError("root must be object")
         pg = pred["grades"]
-        if not isinstance(pg, dict): raise ValueError("grades must be dict")
+        if not isinstance(pg, dict) or set(pg.keys()) != set(gt["grades"].keys()):
+            raise ValueError("grades must map exact case IDs")
     except Exception as e:
         Path(args.reward).write_text("0\n", encoding="utf-8")
         Path(args.report).write_text(json.dumps({"reward": 0, "error": f"parse error: {e}"}, indent=2) + "\n", encoding="utf-8")
@@ -29,9 +39,8 @@ def main():
     for cid, g in gt["grades"].items():
         if cid not in pg:
             details[cid] = "missing"; max_err = 99; continue
-        try:
-            pv = int(pg[cid])
-        except Exception:
+        pv = pg[cid]
+        if type(pv) is not int or not (0 <= pv <= 4):
             details[cid] = "bad_int"; max_err = 99; continue
         err = abs(pv - g)
         mae_sum += err

@@ -19,3 +19,5 @@ Write a JSON object to `/workspace/answer.json` with this exact schema:
   }
 }
 ```
+
+Reference distance uses acoustic propagation speed `340 m/s` from the visible event onset to the arriving shockwave. To earn reward `1`, all six predictions must satisfy `|pred - d| <= max(35.0, 0.05 * d)` meters (inclusive); otherwise reward is `0`.

@@ -5,6 +5,15 @@ import json
 from pathlib import Path
 
 
+def reject_dup_keys(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f"duplicate JSON key: {k}")
+        out[k] = v
+    return out
+
+
 def write_outputs(reward_path: Path, report_path: Path, reward: float, report: dict):
     reward_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.parent.mkdir(parents=True, exist_ok=True)
@@ -29,25 +38,25 @@ def main():
         write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": "answer.json missing"})
         return
     try:
-        ans = json.loads(pred_path.read_text(encoding="utf-8"))
+        ans = json.loads(pred_path.read_text(encoding="utf-8"), object_pairs_hook=reject_dup_keys)
     except Exception as exc:
         write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": f"invalid json: {exc}"})
         return
 
     items = ans.get("clips") if isinstance(ans, dict) else None
-    if not isinstance(items, list):
-        write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": "missing 'clips' list"})
+    if not isinstance(items, list) or len(items) != len(ref):
+        write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": "expected clips list with one entry per ID"})
         return
 
     pred_map = {}
     for item in items:
         if not isinstance(item, dict) or "clip_id" not in item or "condition" not in item:
             continue
-        try:
-            cid = int(item["clip_id"])
-        except Exception:
+        cid = item["clip_id"]
+        raw_val = item["condition"]
+        if type(cid) is not int or not isinstance(raw_val, str) or cid in pred_map:
             continue
-        pred_map[cid] = str(item["condition"]).strip().lower()
+        pred_map[cid] = raw_val.strip().lower()
 
     if set(pred_map.keys()) != set(ref.keys()):
         write_outputs(
