@@ -315,14 +315,17 @@ def check_media_and_size(
         mb = total_bytes / (1024 * 1024)
         errors.append(
             f"environment/assets total size {mb:.1f} MiB exceeds 30.0 MiB Git limit; "
-            f"host >30 MiB media on {HF_ORG_PREFIX}vle-assets and pull at Docker build time"
+            f"run `python3 scripts/stage_large_assets.py tasks/{task_dir.name} <media-dir>` "
+            f"to stage >30 MiB media on {HF_ORG_PREFIX}vle-assets and pull at Docker build time"
         )
 
     for af in asset_files:
         if SUSPICIOUS_ASSET_NAME_RE.search(af.name):
-            warnings.append(
-                f"{af.relative_to(task_dir)}: filename contains answer/gt keyword; confirm no ground-truth leak"
-            )
+            msg = f"{af.relative_to(task_dir)}: filename contains answer/gt keyword; confirm no ground-truth leak"
+            if is_frozen_v01:
+                warnings.append(msg)
+            else:
+                errors.append(msg)
         if af.suffix.lower() in IMAGE_SUFFIXES:
             scan_image_file(af, task_dir=task_dir, source_id=source_id, errors=errors)
 
@@ -414,7 +417,13 @@ def check_code_and_scripts(task_dir: Path, is_frozen_v01: bool, errors: list[str
         if b"\r\n" in raw_df:
             errors.append("environment/Dockerfile contains Windows CRLF (\\r\\n) line endings; convert to LF")
         df_text = raw_df.decode("utf-8", errors="replace")
-        dockerfile_fetches_hf = (HF_ORG_PREFIX in df_text) or ("vision-last-exam/vle-assets" in df_text)
+        active_df = "\n".join(
+            line for line in df_text.splitlines() if line.strip() and not line.lstrip().startswith("#")
+        )
+        hf_url_re = re.compile(
+            rf"https://huggingface\.co/datasets/vision-last-exam/vle-assets/resolve/[0-9a-f]{{40}}/tasks/{re.escape(task_dir.name)}/"
+        )
+        dockerfile_fetches_hf = bool(hf_url_re.search(active_df)) and ("sha256sum" in active_df)
 
         if re.search(r"^\s*FROM\s+--platform=", df_text, re.IGNORECASE | re.MULTILINE):
             errors.append(
@@ -596,6 +605,7 @@ def validate_task(
                 f"'/tasks/{task_id}/environment/assets/**' before scoped media validation"
             )
 
+    reported_bad_dirs: set[str] = set()
     for rel in all_paths:
         parts = rel.split("/")
         if len(parts) == 1:
@@ -606,10 +616,12 @@ def validate_task(
                 )
         else:
             if parts[0] not in ALLOWED_TOP_DIRS:
-                errors.append(
-                    f"unexpected directory '{parts[0]}/' (Harbor 1.4 allows only environment/, solution/, tests/, authoring/; "
-                    f"move provenance or validation artifacts under authoring/)"
-                )
+                if parts[0] not in reported_bad_dirs:
+                    reported_bad_dirs.add(parts[0])
+                    errors.append(
+                        f"unexpected directory '{parts[0]}/' (Harbor 1.4 allows only environment/, solution/, tests/, authoring/; "
+                        f"move provenance or validation artifacts under authoring/)"
+                    )
             if parts[0] == "environment":
                 if len(parts) == 2 and parts[1] != "Dockerfile":
                     errors.append(
@@ -745,6 +757,12 @@ def validate_task(
     check_range(env_sec, "environment", "storage_mb", 1024, 20480, errors)
     check_range(ver_sec, "verifier", "timeout_sec", 10, 600, errors)
 
+    env_mode = ver_sec.get("environment_mode")
+    if env_mode is not None and env_mode not in {"shared", "separate"}:
+        errors.append(
+            f"[verifier].environment_mode must be 'shared' or 'separate' (got {env_mode!r})"
+        )
+
     if env_sec.get("network_mode") != "public":
         errors.append(
             f"[environment].network_mode must be 'public' for Harbor scheduler compatibility (got {env_sec.get('network_mode')!r})"
@@ -809,6 +827,15 @@ def validate_registry_integrity(
     return errors, warnings
 
 
+def is_protected_frozen_subpath(rel: str) -> bool:
+    """Return True if a subpath under a frozen v0.1 task is media or ground truth."""
+    if rel.startswith("environment/assets/"):
+        return True
+    if rel.startswith("tests/") and rel not in {"tests/evaluate.py", "tests/test.sh"}:
+        return True
+    return False
+
+
 def validate_pr_diff(
     pr_base: str,
     frozen_tasks: dict[str, dict],
@@ -819,6 +846,7 @@ def validate_pr_diff(
     diff_lines = git_lines(["diff", "--name-status", f"{pr_base}...HEAD"])
 
     touched_tasks: set[str] = set()
+    frozen_subpaths: dict[str, list[str]] = {}
     outside_task_files: list[str] = []
 
     for line in diff_lines:
@@ -826,40 +854,49 @@ def validate_pr_diff(
         for p in parts[1:]:
             segs = p.split("/")
             if len(segs) >= 3 and segs[0] == "tasks":
-                touched_tasks.add(segs[1])
+                tid = segs[1]
+                touched_tasks.add(tid)
+                if tid in frozen_tasks:
+                    frozen_subpaths.setdefault(tid, []).append("/".join(segs[2:]))
             else:
                 outside_task_files.append(p)
 
     touched_frozen = sorted(tid for tid in touched_tasks if tid in frozen_tasks)
     touched_new = sorted(tid for tid in touched_tasks if tid not in frozen_tasks)
-    is_pure_frozen_repair = (
-        bool(touched_frozen)
-        and not touched_new
-        and not outside_task_files
-        and all((REPO_ROOT / "tasks" / tid / "task.toml").is_file() for tid in touched_frozen)
-    )
-    effective_allow_frozen = allow_frozen_edit or is_pure_frozen_repair
 
-    if touched_frozen and touched_new and not allow_repo_changes:
+    # Scope rules for new tasks are derived strictly from the diff and cannot
+    # be bypassed by stale 'task-fix' or 'infra' labels.
+    if touched_frozen and touched_new:
         errors.append(
             f"PR mixes new task(s) ({', '.join(touched_new)}) with frozen v0.1 task(s) ({', '.join(touched_frozen)}). "
             "Submit new tasks (1 PR = 1 Task) and existing-task fixes in separate PRs."
         )
 
-    for tid in touched_frozen:
-        if not effective_allow_frozen:
-            errors.append(
-                f"PR modifies frozen v0.1 task '{tid}' alongside non-task or mixed changes without 'task-fix'/'infra' label."
-            )
+    if len(touched_new) > 1:
+        errors.append(
+            f"1 PR = 1 Task rule violated: PR adds {len(touched_new)} new tasks ({', '.join(touched_new)}). Split into one PR per task."
+        )
 
-    if touched_tasks and not allow_repo_changes:
-        if len(touched_tasks) > 1 and not effective_allow_frozen:
+    if touched_new and outside_task_files:
+        errors.append(
+            f"New task PR must only modify files under tasks/<task-id>/ (unexpected changes: {', '.join(outside_task_files[:5])})"
+        )
+
+    if touched_frozen and outside_task_files and not allow_repo_changes:
+        errors.append(
+            f"Task PR must only modify files under tasks/ (unexpected changes: {', '.join(outside_task_files[:5])})"
+        )
+
+    for tid in touched_frozen:
+        if not (REPO_ROOT / "tasks" / tid / "task.toml").is_file() and not allow_frozen_edit:
             errors.append(
-                f"1 PR = 1 Task rule violated: PR touches {len(touched_tasks)} tasks ({', '.join(sorted(touched_tasks))}). Split into one PR per task."
+                f"PR removes frozen v0.1 task '{tid}' without explicit --allow-frozen-edit / 'allow-frozen-gt-edit' override."
             )
-        if outside_task_files:
+        protected = sorted({rel for rel in frozen_subpaths.get(tid, []) if is_protected_frozen_subpath(rel)})
+        if protected and not allow_frozen_edit:
             errors.append(
-                f"Task PR must only modify files under tasks/<task-id>/ (unexpected changes: {', '.join(outside_task_files[:5])})"
+                f"Frozen v0.1 task '{tid}' modifies protected media/ground-truth ({', '.join(protected[:3])}); "
+                "defer ground-truth/media changes to v0.2 or require maintainer 'allow-frozen-gt-edit' override."
             )
 
     target_dirs = [
@@ -928,12 +965,12 @@ def main() -> int:
     ap.add_argument(
         "--allow-frozen-edit",
         action="store_true",
-        help="Allow modifying frozen v0.1 tasks (auto-enabled when PR has 'task-fix' label)",
+        help="Allow modifying frozen v0.1 media/ground-truth (or add maintainer 'allow-frozen-gt-edit' label)",
     )
     ap.add_argument(
         "--allow-repo-changes",
         action="store_true",
-        help="Allow multi-task or repo-level changes (auto-enabled when PR has 'infra' label)",
+        help="Allow outer repo files alongside frozen task edits (auto-enabled when PR has 'infra' label)",
     )
     ap.add_argument(
         "--strict-registry",
@@ -948,7 +985,7 @@ def main() -> int:
     except Exception:
         pr_labels = set()
 
-    allow_frozen = args.allow_frozen_edit or ("task-fix" in pr_labels)
+    allow_frozen = args.allow_frozen_edit or ("allow-frozen-gt-edit" in pr_labels)
     allow_repo = args.allow_repo_changes or ("infra" in pr_labels)
     frozen_tasks = load_frozen_v01()
     source_idx, bigram_idx = build_corpus_index()
