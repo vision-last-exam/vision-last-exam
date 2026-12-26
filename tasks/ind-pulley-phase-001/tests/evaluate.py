@@ -2,6 +2,8 @@
 """Strict evaluator for ind-pulley-phase-001."""
 import argparse
 import json
+import math
+from decimal import Decimal
 from pathlib import Path
 
 
@@ -33,7 +35,7 @@ def main():
         write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": "answer.json missing"})
         return
     try:
-        ans = json.loads(pred_path.read_text(encoding="utf-8"))
+        ans = json.loads(pred_path.read_text(encoding="utf-8"), parse_float=Decimal)
     except Exception as exc:
         write_outputs(Path(args.reward), Path(args.report), 0.0, {"reward": 0, "reason": f"invalid json: {exc}"})
         return
@@ -42,10 +44,8 @@ def main():
         return
 
     dir_ok = str(ans.get("rotation_direction", "")).strip().lower() == gt["rotation_direction"]
-    try:
-        order_ok = int(ans.get("clicks_per_revolution")) == int(gt["clicks_per_revolution"])
-    except Exception:
-        order_ok = False
+    order = ans.get("clicks_per_revolution")
+    order_ok = type(order) is int and order == gt["clicks_per_revolution"]
     try:
         phase_err = circ_diff(float(ans.get("lug_trigger_phase_deg")), float(gt["lug_trigger_phase_deg"]), float(gt["phase_mod_deg"]))
         phase_ok = phase_err <= float(gt["phase_tol_deg"])
@@ -59,10 +59,16 @@ def main():
     if isinstance(rpms_pred, dict):
         for wid, ref_rpm in gt["stroke_rpms"].items():
             try:
-                val = float(rpms_pred[wid])
-                rel = abs(val - ref_rpm) / ref_rpm
-                ok = rel <= float(gt["rpm_rel_tol"])
-                rpm_checks[wid] = {"pred": val, "ref": ref_rpm, "rel_err": round(rel, 4), "ok": ok}
+                # Parse decimal values exactly and compare against the inclusive
+                # bounds before converting to floats for the diagnostic report.
+                val = Decimal(str(rpms_pred[wid]))
+                if not val.is_finite() or not math.isfinite(float(val)):
+                    raise ValueError("RPM must be finite")
+                ref = Decimal(str(ref_rpm))
+                tol = Decimal(str(gt["rpm_rel_tol"]))
+                ok = ref * (1 - tol) <= val <= ref * (1 + tol)
+                rel = abs(val - ref) / ref
+                rpm_checks[wid] = {"pred": float(val), "ref": ref_rpm, "rel_err": round(float(rel), 4), "ok": ok}
                 if not ok:
                     all_rpms_ok = False
             except Exception:
