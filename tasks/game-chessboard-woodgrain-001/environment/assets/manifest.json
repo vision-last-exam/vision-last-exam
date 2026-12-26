@@ -1,0 +1,29 @@
+{
+  "image_size_px": [
+    184,
+    184
+  ],
+  "aperture_center_xy": [
+    92,
+    92
+  ],
+  "aperture_radius_px": 86,
+  "specimens": {
+    "specimen_A": "/workspace/specimens/specimen_A.png",
+    "specimen_B": "/workspace/specimens/specimen_B.png",
+    "specimen_C": "/workspace/specimens/specimen_C.png",
+    "specimen_D": "/workspace/specimens/specimen_D.png",
+    "specimen_E": "/workspace/specimens/specimen_E.png",
+    "specimen_F": "/workspace/specimens/specimen_F.png",
+    "specimen_G": "/workspace/specimens/specimen_G.png"
+  },
+  "queries": {
+    "query_01": "/workspace/queries/query_01.png",
+    "query_02": "/workspace/queries/query_02.png",
+    "query_03": "/workspace/queries/query_03.png",
+    "query_04": "/workspace/queries/query_04.png",
+    "query_05": "/workspace/queries/query_05.png",
+    "query_06": "/workspace/queries/query_06.png",
+    "query_07": "/workspace/queries/query_07.png"
+  }
+}
