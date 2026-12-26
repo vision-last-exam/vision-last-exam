@@ -284,7 +284,7 @@ harbor run -p tasks/ -a oracle -n 4
 - **提交规范与流程：** [CONTRIBUTING_zh.md](CONTRIBUTING_zh.md)（[English](CONTRIBUTING.md)）
 - **题目设计与验收标准：** [docs/TASK_DESIGN_zh.md](docs/TASK_DESIGN_zh.md)（[English](docs/TASK_DESIGN.md)）
 - **问题反馈、新题预审与下架：** [提交 Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new/choose)（编程 Agent 请遵守 [AGENTS.md](AGENTS.md)）
-- **贡献者名录与署名：** [CONTRIBUTORS.md](CONTRIBUTORS.md) — **2027 年 1 月 10 日 12:00（北京时间）前提交**且最终通过审核随版本收录的完整 PR 计入本次 Paper 署名统计（新题 `>= 3.0` 分，即至少 3 道多样化独立任务）；截止时间后的有效贡献计入 GitHub 与公开 Blog 的 Contributor 名单。
+- **贡献者名录与署名：** [CONTRIBUTORS.md](CONTRIBUTORS.md) — **2027 年 1 月 10 日 12:00（北京时间）前提交**、通过审核合入 `main` 并最终入选正式发布版本的高质量任务计入本次 Paper 署名统计（新题 `>= 3.0` 分，即至少 3 道多样化独立任务）；截止时间后的有效贡献计入 GitHub 与公开 Blog 的 Contributor 名单。
 
 ## 社区
 
@@ -309,4 +309,4 @@ harbor run -p tasks/ -a oracle -n 4
 
 本群 🈲 **发布广告、招聘信息等**，需要发布社区合作、活动通知或其他推广内容，请先私信群主与管理员确认。
 
-👏 社区面向开发者**长期开放任务贡献**，贡献较多者可以申请成为 **co-author**，项目 git clone 地址：`git clone https://github.com/vision-last-exam/vision-last-exam`。
+👏 社区面向开发者**长期开放任务贡献**，参与方式与署名说明详见 [CONTRIBUTING_zh.md](CONTRIBUTING_zh.md)，项目 git clone 地址：`git clone https://github.com/vision-last-exam/vision-last-exam`。

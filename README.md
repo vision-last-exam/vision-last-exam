@@ -284,7 +284,7 @@ If you use Vision's Last Exam (VLE) in your research, please cite:
 - **Submission & review guide:** [CONTRIBUTING.md](CONTRIBUTING.md) ([中文](CONTRIBUTING_zh.md))
 - **Task design & acceptance criteria:** [docs/TASK_DESIGN.md](docs/TASK_DESIGN.md) ([中文](docs/TASK_DESIGN_zh.md))
 - **Issues, ideas & takedowns:** [Open an Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new/choose) (coding agents: see [AGENTS.md](AGENTS.md))
-- **Contributors & authorship:** [CONTRIBUTORS.md](CONTRIBUTORS.md) — Complete PRs submitted before **January 10, 2027, 12:00 PM (UTC+8)** that pass review and ship in the release count toward paper co-authorship (`>= 3.0` points, i.e., 3 diverse tasks); post-cutoff contributions are credited on GitHub and the public blog.
+- **Contributors & authorship:** [CONTRIBUTORS.md](CONTRIBUTORS.md) — High-quality tasks submitted before **January 10, 2027, 12:00 PM (UTC+8)** that are merged into `main` through review and included in the official release count toward paper co-authorship (`>= 3.0` points, i.e., 3 diverse tasks); post-cutoff contributions are credited on GitHub and the public blog.
 
 ## Community
 
@@ -307,4 +307,4 @@ Join our WeChat developer group (Chinese):
 
 Everyone is welcome to discuss anything about large models, share industry insights, and exchange open-source projects. 🈲 **No advertising, recruiting, or promotion** — for community collaborations, events, or other promotional content, please DM the group owner or an admin for approval first.
 
-👏 We keep tasks **open for long-term community contribution** — frequent contributors can apply to become a **co-author**.
+👏 We keep tasks **open for long-term community contribution** — see [CONTRIBUTING.md](CONTRIBUTING.md) for submission guidelines and authorship details.

@@ -134,7 +134,7 @@ To keep pre-merge review focused on task quality and avoid blocking PRs on autho
 
 ### Paper Authorship Cutoff
 
-- **Submission deadline for paper authorship:** Complete PRs submitted before **January 10, 2027, 12:00 PM (Beijing Time / UTC+8)** that pass automated validation—and subsequently pass two-reviewer sign-off and ship in the official release—count toward paper authorship eligibility (placeholder drafts submitted before the deadline do not qualify).
+- **Submission deadline for paper authorship:** Complete PRs submitted before **January 10, 2027, 12:00 PM (Beijing Time / UTC+8)** that pass automated validation—and are subsequently merged into `main` through review and included in the official release as high-quality tasks—count toward paper authorship eligibility (placeholder drafts submitted before the deadline do not qualify).
 - **Post-cutoff contributions:** Valid contributions submitted after **January 10, 2027, 12:00 PM (UTC+8)** remain welcome and will be recognized on the **GitHub contributor ledger (`CONTRIBUTORS.md`, Release Notes, `CITATION.cff`) and public blog**, but will not be included in paper authorship.
 
 ### Recognition Tiers
@@ -148,7 +148,8 @@ To keep pre-merge review focused on task quality and avoid blocking PRs on autho
 
 ### Conditions & Integrity
 
-- **Earned at release:** Points count only when a task ships in an official release, not merely on PR merge. Tasks removed before release for broken ground truth, reward shortcuts, or license issues earn no credit.
+- **Earned upon final release inclusion:** To uphold the scientific quality and reliability of the benchmark, points and paper co-authorship apply to high-quality tasks **directly authored by the contributor, merged into `main` through review, and included in the final official release**. Opening a PR, passing CI, or entering the `main` staging pool is part of the pre-release curation process; before each official release, tasks are curated based on full frontier-model evaluations, overall quality, and domain balance, and tasks that prove saturated, ambiguous, shortcut-prone, below release quality, or encumbered by license issues may be deferred or excluded from the release.
+- **Direct authorship:** Authorship recognizes the individuals who directly designed, built, and verified each task (collaborative tasks are welcome and split points equally). Tasks authored for hire by commercial data vendors are not accepted.
 - **Exclusivity:** Submitted tasks (in review or merged) must not appear in or be sold to other benchmarks, public datasets, RL environments, or commercial training sets. Disclose prior related work when building on public scientific datasets.
 - **Post-merge follow-up:** Co-author candidates stay reachable through release and paper submission to fix edge cases from full runs and check frontier-model failure trajectories on their tasks. Unmaintained tasks from unreachable authors may be dropped before release.
-- **No data vendors or leaks:** Commercial vendor-written tasks, leaking hidden ground truth/solutions outside the task folder, or hiding conflicts of interest disqualifies the task and withdraws credit.
+- **Confidentiality & conflicts of interest:** Do not leak hidden ground truth or reference solutions outside the task folder. Disclose any institutional or commercial conflicts of interest in advance; undisclosed conflicts disqualify the task and withdraw credit.
