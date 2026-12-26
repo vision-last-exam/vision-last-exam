@@ -1,0 +1,68 @@
+{
+  "protocol": "Strictly isolated airgapped blind trials (copy of environment/assets/ + instruction.md only; zero web, zero tests/solution access; container-matched stdlib+numpy+scipy+cv2+PIL).",
+  "trials": [
+    {
+      "run": "run_1",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "completed",
+      "reward": 1,
+      "metrics": {
+        "reward": 1,
+        "passed_cases": 10,
+        "total_cases": 10,
+        "summary_metrics": {
+          "global_max_centroid_err_px": 0.0,
+          "global_max_area_rel_err": 0.0,
+          "global_max_axis_err_px": 0.0,
+          "global_max_total_area_rel_err": 0.0,
+          "global_max_orientation_err_deg": 0.0
+        }
+      }
+    },
+    {
+      "run": "run_2",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "completed",
+      "reward": 1,
+      "metrics": {
+        "reward": 1,
+        "passed_cases": 10,
+        "total_cases": 10,
+        "summary_metrics": {
+          "global_max_centroid_err_px": 0.0,
+          "global_max_area_rel_err": 0.0,
+          "global_max_axis_err_px": 0.0,
+          "global_max_total_area_rel_err": 0.0,
+          "global_max_orientation_err_deg": 0.0
+        }
+      }
+    },
+    {
+      "run": "run_flash",
+      "model": "Gemini Flash",
+      "status": "completed",
+      "reward": 1,
+      "metrics": {
+        "reward": 1,
+        "passed_cases": 10,
+        "total_cases": 10,
+        "summary_metrics": {
+          "global_max_centroid_err_px": 0.0,
+          "global_max_area_rel_err": 0.0,
+          "global_max_axis_err_px": 0.0,
+          "global_max_total_area_rel_err": 0.0,
+          "global_max_orientation_err_deg": 0.0
+        }
+      }
+    }
+  ],
+  "pass_rate_primary": "2/2 (100.0%)",
+  "notes": "Superhuman to human eyes and pure VLMs (raw-hologram baseline scores 0/10), but tractable for strong coding agents when exact propagation distance z is supplied in optics.json.",
+  "task_id": "phys-hologram-refocus-001",
+  "frozen_hashes": {
+    "instruction.md": "5dca55d42764b2ea98e999886a6091607415dc272aa03450bc33162da88de06b",
+    "tests/evaluate.py": "0d0d4631c58b520a2c5dcdbebf4c02f2d22c53d9aa7d99225718cb9b8bfa749d",
+    "tests/gt.json": "bcd983b50922f3aad6b1d422072721e06ebc190ac081573b33a04f9209a8fc9f",
+    "task.toml": "53344d103cfc2c41397925ab2f753a0f28e19c110b6b9e12dcdfffa9a58defbb"
+  }
+}

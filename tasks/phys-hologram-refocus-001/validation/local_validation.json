@@ -1,0 +1,391 @@
+{
+  "task_id": "phys-hologram-refocus-001",
+  "validated_at_utc": "2026-12-25T15:36:04Z",
+  "python_version": "3.11.6",
+  "source_dataset": {
+    "platform": "HuggingFace",
+    "source_id": "gokhankocmarli/inline-digital-holography-v3",
+    "url": "https://huggingface.co/datasets/gokhankocmarli/inline-digital-holography-v3",
+    "license": "MIT",
+    "source_parquet_sha256": {
+      "ground_truth_0000.parquet": "14350f7e86098b53bcc779fbcbcb38ddc34e775fb871efc6cb58824ba24f1372",
+      "hologram_0000.parquet": "7fc034ad84fad593db71f100e09d3a8730e1eda097d92db57b65d4f2573ffc2e",
+      "ground_truth_0025.parquet": "33013519fc5fe38ddb5e69909e235156e220d1e4bd93b0350da8661afafd58eb",
+      "hologram_0025.parquet": "64d25849194f55150208baf48cfdedc1be13c2cdae01e14560561a9458c7ec1b",
+      "ground_truth_0050.parquet": "98c8d2f002284f29fcad5a1c2375c41a4f8c00473e7f82fa39618860aa0b286d",
+      "hologram_0050.parquet": "febb8a0de847f7e4a4171f6e4b7b83783f70d116b75e54624e1d34e21f6f0bb0",
+      "ground_truth_0063.parquet": "7869f5c871a2095ed7ea4104e3ce42f5c4f809f1887b7fa1f3a69add52387803",
+      "hologram_0063.parquet": "21ba274e87255a522190427d694e3c6cbb0867159d76320dddbe2604f592527b"
+    }
+  },
+  "assets": {
+    "file_count": 11,
+    "total_bytes": 563916,
+    "total_mb": 0.5378,
+    "files": {
+      "holo_01.png": {
+        "bytes": 55160,
+        "sha256": "2935b7b7943c29e14dce650662898441ebdff5beeb771ad6c30157636eef0abe"
+      },
+      "holo_02.png": {
+        "bytes": 55039,
+        "sha256": "418f33c88578ee8d59e9995f164c39110df4c342eb3bc01dcebea7b38de4fed6"
+      },
+      "holo_03.png": {
+        "bytes": 56095,
+        "sha256": "de396036205a49f48e8160c282ea64895ba8070c71c8b6b87140cd07c394db57"
+      },
+      "holo_04.png": {
+        "bytes": 61968,
+        "sha256": "6b9926db4102a9bbf2a049cccb048119234567e5c2fc8088ed9df033e58f78a0"
+      },
+      "holo_05.png": {
+        "bytes": 52650,
+        "sha256": "a5d209453d34d57a3fcc365e298c9eadfbd011e369c7044cd4576ed53ed23055"
+      },
+      "holo_06.png": {
+        "bytes": 52004,
+        "sha256": "655aa21456275ee63a08b729daec0b84d6c33f33ee1dddc0038f3e5519ed1e2a"
+      },
+      "holo_07.png": {
+        "bytes": 55761,
+        "sha256": "55acef516efaaafba51dd570a6b187a8b2376f5f20ee1c2ecce2e56c26303a30"
+      },
+      "holo_08.png": {
+        "bytes": 61345,
+        "sha256": "f2fe99cbd2c9c23c6993b176c00f4c3b46baf4f5fa00a6db0762219794e8e849"
+      },
+      "holo_09.png": {
+        "bytes": 56215,
+        "sha256": "3aed147c2c7db67693f8fa2dfe7a7f1a675cbe6831eabff23a58d597063d96ca"
+      },
+      "holo_10.png": {
+        "bytes": 56758,
+        "sha256": "ef018bbb822df51e92b02c271afadd7b2a87a2b9a05a60118d13794b2df6fcd5"
+      },
+      "optics.json": {
+        "bytes": 921,
+        "sha256": "2d640694b58ca5338efb9141db9d00b93b5b5ff4f0eaae0b805b117fc9c8adf4"
+      }
+    }
+  },
+  "tolerances": {
+    "centroid_px": 1.5,
+    "area_rel": 0.12,
+    "axis_px": 2.0,
+    "total_area_rel": 0.08,
+    "orientation_deg": 6.0
+  },
+  "reference_solver": {
+    "script": "solution/reference_solver.py",
+    "runtime_sec": 3.6049,
+    "reward": 1,
+    "passed_cases": 10,
+    "total_cases": 10,
+    "summary_metrics": {
+      "global_max_centroid_err_px": 0.149,
+      "global_max_area_rel_err": 0.02229,
+      "global_max_axis_err_px": 0.3901,
+      "global_max_total_area_rel_err": 0.00752,
+      "global_max_orientation_err_deg": 0.1723
+    },
+    "tolerance_utilization_ratios": {
+      "centroid_px_ratio_of_tol": 0.0993,
+      "area_rel_ratio_of_tol": 0.1858,
+      "axis_px_ratio_of_tol": 0.1951,
+      "total_area_rel_ratio_of_tol": 0.094,
+      "orientation_deg_ratio_of_tol": 0.0287
+    },
+    "per_case": {
+      "holo_01": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0,
+        "max_area_rel_err": 0.0,
+        "max_major_axis_err_px": 0.0,
+        "max_minor_axis_err_px": 0.0,
+        "total_area_rel_err": 0.0,
+        "largest_area_centroid_err_px": 0.0,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_02": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0,
+        "max_area_rel_err": 0.0,
+        "max_major_axis_err_px": 0.0,
+        "max_minor_axis_err_px": 0.0,
+        "total_area_rel_err": 0.0,
+        "largest_area_centroid_err_px": 0.0,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_03": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0,
+        "max_area_rel_err": 0.0,
+        "max_major_axis_err_px": 0.0,
+        "max_minor_axis_err_px": 0.0,
+        "total_area_rel_err": 0.0,
+        "largest_area_centroid_err_px": 0.0,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_04": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0263,
+        "max_area_rel_err": 0.00217,
+        "max_major_axis_err_px": 0.0628,
+        "max_minor_axis_err_px": 0.0112,
+        "total_area_rel_err": 0.00061,
+        "largest_area_centroid_err_px": 0.0263,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_05": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0,
+        "max_area_rel_err": 0.0,
+        "max_major_axis_err_px": 0.0,
+        "max_minor_axis_err_px": 0.0,
+        "total_area_rel_err": 0.0,
+        "largest_area_centroid_err_px": 0.0,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_06": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0,
+        "max_area_rel_err": 0.0,
+        "max_major_axis_err_px": 0.0,
+        "max_minor_axis_err_px": 0.0,
+        "total_area_rel_err": 0.0,
+        "largest_area_centroid_err_px": 0.0,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_07": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0,
+        "max_area_rel_err": 0.0,
+        "max_major_axis_err_px": 0.0,
+        "max_minor_axis_err_px": 0.0,
+        "total_area_rel_err": 0.0,
+        "largest_area_centroid_err_px": 0.0,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_08": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.149,
+        "max_area_rel_err": 0.02229,
+        "max_major_axis_err_px": 0.3901,
+        "max_minor_axis_err_px": 0.0985,
+        "total_area_rel_err": 0.00752,
+        "largest_area_centroid_err_px": 0.044,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.149,
+        "orientation_err_deg": 0.1723
+      },
+      "holo_09": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0,
+        "max_area_rel_err": 0.0,
+        "max_major_axis_err_px": 0.0,
+        "max_minor_axis_err_px": 0.0,
+        "total_area_rel_err": 0.0,
+        "largest_area_centroid_err_px": 0.0,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      },
+      "holo_10": {
+        "passed": true,
+        "reasons": [],
+        "max_centroid_err_px": 0.0449,
+        "max_area_rel_err": 0.00328,
+        "max_major_axis_err_px": 0.0321,
+        "max_minor_axis_err_px": 0.0617,
+        "total_area_rel_err": 0.00172,
+        "largest_area_centroid_err_px": 0.0449,
+        "highest_phase_centroid_err_px": 0.0,
+        "most_elongated_centroid_err_px": 0.0,
+        "orientation_err_deg": 0.0
+      }
+    }
+  },
+  "independent_fresnel_baseline": {
+    "reward": 1,
+    "passed_cases": 10,
+    "total_cases": 10,
+    "summary_metrics": {
+      "global_max_centroid_err_px": 0.1717,
+      "global_max_area_rel_err": 0.04777,
+      "global_max_axis_err_px": 0.9732,
+      "global_max_total_area_rel_err": 0.01709,
+      "global_max_orientation_err_deg": 1.107
+    }
+  },
+  "controls": {
+    "total_controls": 14,
+    "all_passed": true,
+    "results": [
+      {
+        "name": "pos_exact_gt",
+        "expected_reward": 1,
+        "actual_reward": 1,
+        "passed": true,
+        "passed_cases": 10,
+        "total_cases": 10,
+        "failure_reason": null
+      },
+      {
+        "name": "pos_reference_solver",
+        "expected_reward": 1,
+        "actual_reward": 1,
+        "passed": true,
+        "passed_cases": 10,
+        "total_cases": 10,
+        "failure_reason": null,
+        "runtime_sec": 3.6049,
+        "summary_metrics": {
+          "global_max_centroid_err_px": 0.149,
+          "global_max_area_rel_err": 0.02229,
+          "global_max_axis_err_px": 0.3901,
+          "global_max_total_area_rel_err": 0.00752,
+          "global_max_orientation_err_deg": 0.1723
+        }
+      },
+      {
+        "name": "pos_independent_fresnel_single_shot",
+        "expected_reward": 1,
+        "actual_reward": 1,
+        "passed": true,
+        "passed_cases": 10,
+        "total_cases": 10,
+        "failure_reason": null,
+        "summary_metrics": {
+          "global_max_centroid_err_px": 0.1717,
+          "global_max_area_rel_err": 0.04777,
+          "global_max_axis_err_px": 0.9732,
+          "global_max_total_area_rel_err": 0.01709,
+          "global_max_orientation_err_deg": 1.107
+        }
+      },
+      {
+        "name": "neg_raw_hologram_no_propagation",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Only 0/10 cases passed"
+      },
+      {
+        "name": "neg_wrong_propagation_sign",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Only 0/10 cases passed"
+      },
+      {
+        "name": "neg_wrong_propagation_depth_15mm",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Only 0/10 cases passed"
+      },
+      {
+        "name": "neg_permuted_case_ids",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Only 0/10 cases passed"
+      },
+      {
+        "name": "neg_perturb_centroid_1p6px",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 9,
+        "total_cases": 10,
+        "failure_reason": "Only 9/10 cases passed"
+      },
+      {
+        "name": "neg_perturb_orientation_6p5deg",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 9,
+        "total_cases": 10,
+        "failure_reason": "Only 9/10 cases passed"
+      },
+      {
+        "name": "neg_duplicate_json_key",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Duplicate JSON key detected: 'cases'"
+      },
+      {
+        "name": "neg_nan_constant",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Non-finite JSON constant not allowed: 'NaN'"
+      },
+      {
+        "name": "neg_missing_answer_json",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Prediction file does not exist: /tmp/oacp-501/d35a704f/run-cyBdaP/vle_holo_ctrl_dtt5dl3m/ws_neg_missing/answer.json"
+      },
+      {
+        "name": "neg_symlink_answer_json",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "Prediction path must not be a symlink: /tmp/oacp-501/d35a704f/run-cyBdaP/vle_holo_ctrl_dtt5dl3m/ws_neg_symlink/answer.json"
+      },
+      {
+        "name": "neg_extra_json_key",
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true,
+        "passed_cases": 0,
+        "total_cases": 10,
+        "failure_reason": "holo_01: field mismatch missing=[], extra=['unexpected_extra']"
+      }
+    ]
+  }
+}

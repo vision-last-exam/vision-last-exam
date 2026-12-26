@@ -1,0 +1,52 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-hologram-refocus-001"
+version = "0.1.0"
+description = "Numerically backpropagate ten blind 16-bit inline digital holograms from the sensor plane to the object plane using wave-optics scalar diffraction and recover the exact hidden micro-object inventory, subpixel centroids, areas, inertia-equivalent ellipse axes, phase dominance, and orientation"
+keywords = [
+    "vle",
+    "superhuman-vision",
+    "physical-sciences",
+    "digital-holography",
+    "wave-optics",
+    "angular-spectrum",
+    "fresnel-diffraction",
+    "super-decoding",
+    "D01",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "gokhankocmarli/inline-digital-holography-v3"
+source_url = "https://huggingface.co/datasets/gokhankocmarli/inline-digital-holography-v3"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 10
+image_resolution = "224x224"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10 blind holograms pass exact object_count match, 1-to-1 optimal centroid matching within 1.5 px, per-object area within 12% relative error, per-object major and minor axis diameters within 2.0 px, total foreground area within 8% relative error, largest-area/highest-phase/most-elongated centroids within 1.5 px, and most-elongated orientation within 6.0 deg modulo 180 deg"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

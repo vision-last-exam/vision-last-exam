@@ -1,0 +1,50 @@
+{
+  "wavelength_m": 5.32e-07,
+  "pixel_pitch_m": 4.65e-06,
+  "propagation_distance_m": 0.02,
+  "image_width_px": 224,
+  "image_height_px": 224,
+  "intensity_bit_depth": 16,
+  "cases": [
+    {
+      "case_id": "holo_01",
+      "filename": "holo_01.png"
+    },
+    {
+      "case_id": "holo_02",
+      "filename": "holo_02.png"
+    },
+    {
+      "case_id": "holo_03",
+      "filename": "holo_03.png"
+    },
+    {
+      "case_id": "holo_04",
+      "filename": "holo_04.png"
+    },
+    {
+      "case_id": "holo_05",
+      "filename": "holo_05.png"
+    },
+    {
+      "case_id": "holo_06",
+      "filename": "holo_06.png"
+    },
+    {
+      "case_id": "holo_07",
+      "filename": "holo_07.png"
+    },
+    {
+      "case_id": "holo_08",
+      "filename": "holo_08.png"
+    },
+    {
+      "case_id": "holo_09",
+      "filename": "holo_09.png"
+    },
+    {
+      "case_id": "holo_10",
+      "filename": "holo_10.png"
+    }
+  ]
+}
