@@ -8,11 +8,20 @@ import json
 from pathlib import Path
 
 
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key: {key!r}")
+        result[key] = value
+    return result
+
+
 def write_outputs(reward_path: Path, report_path: Path, reward: int, report: dict) -> None:
     reward_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.parent.mkdir(parents=True, exist_ok=True)
     reward_path.write_text(f"{reward}\n", encoding="utf-8")
-    report_path.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    report_path.write_text(json.dumps(report, indent=2, sort_keys=True, allow_nan=False) + "\n", encoding="utf-8")
 
 
 def main() -> int:
@@ -38,7 +47,7 @@ def main() -> int:
         return 0
 
     try:
-        pred_data = json.loads(pred_path.read_text(encoding="utf-8"))
+        pred_data = json.loads(pred_path.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
     except Exception as exc:
         report = {"status": "invalid_json", "error": str(exc), "correct": 0, "total": len(gt_matches), "reward": 0}
         write_outputs(reward_path, report_path, 0, report)
@@ -52,6 +61,7 @@ def main() -> int:
         return 0
 
     pred_matches = pred_data["matches"]
+    unexpected_keys = sorted(set(pred_matches) - set(gt_matches))
     per_clip: dict[str, dict] = {}
     invalid_keys: list[str] = []
     seen_vals: set[str] = set()
@@ -62,7 +72,9 @@ def main() -> int:
         raw = pred_matches.get(cid)
         if not isinstance(raw, str):
             invalid_keys.append(cid)
-            per_clip[cid] = {"gt": gt_rid, "pred": raw, "match": False}
+            # Raw invalid values can be arbitrarily nested or overflow to
+            # infinity; recording their type keeps diagnostics serializable.
+            per_clip[cid] = {"gt": gt_rid, "pred": None, "pred_type": type(raw).__name__, "match": False}
             continue
         norm = raw.strip().upper()
         if norm not in valid_recipes:
@@ -77,10 +89,12 @@ def main() -> int:
             correct += 1
         per_clip[cid] = {"gt": gt_rid, "pred": norm, "match": is_match}
 
-    ok = (not invalid_keys) and (not duplicate_vals) and (correct >= min_correct)
+    ok = (not unexpected_keys) and (not invalid_keys) and (not duplicate_vals) and (correct >= min_correct)
     reward = 1 if ok else 0
     status = "ok"
-    if invalid_keys:
+    if unexpected_keys:
+        status = "invalid_schema"
+    elif invalid_keys:
         status = "invalid_values"
     elif duplicate_vals:
         status = "duplicate_recipes"
@@ -91,6 +105,7 @@ def main() -> int:
         "total": len(gt_matches),
         "min_correct": min_correct,
         "invalid_keys": invalid_keys,
+        "unexpected_keys": unexpected_keys,
         "duplicate_recipes": sorted(set(duplicate_vals)),
         "reward": reward,
         "per_clip": per_clip,
