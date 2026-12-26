@@ -19,6 +19,16 @@ def normalize_label(raw) -> str:
     return raw.strip().lower().replace("-", "_").replace(" ", "_")
 
 
+def unique_object_fields(pairs):
+    # Reject conflicting or redundant literal keys before JSON decoding drops them.
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON object key: {key!r}")
+        result[key] = value
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--gt", required=True, type=Path)
@@ -49,19 +59,28 @@ def main() -> int:
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(args.pred.read_text(encoding="utf-8"), object_pairs_hook=unique_object_fields)
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
 
         if isinstance(pred_data, dict) and isinstance(pred_data.get("cases"), dict):
             raw_cases = pred_data["cases"]
-            pred_cases = {normalize_key(k): normalize_label(v) for k, v in raw_cases.items()}
+            pred_cases = {}
+            duplicates = set()
+            for raw_key, value in raw_cases.items():
+                key = normalize_key(raw_key)
+                if key in pred_cases:
+                    duplicates.add(key)
+                else:
+                    pred_cases[key] = normalize_label(value)
             report["pred_cases"] = pred_cases
 
             missing = [k for k in expected_keys if k not in pred_cases]
             invalid = {k: pred_cases[k] for k in expected_keys if k in pred_cases and pred_cases[k] not in valid_labels}
-            if missing:
+            if duplicates:
+                report["error"] = f"duplicate normalized case keys: {sorted(duplicates)}"
+            elif missing:
                 report["error"] = f"missing case keys: {missing}"
             elif invalid:
                 report["error"] = f"invalid labels: {invalid}; valid labels are {sorted(valid_labels)}"
@@ -84,8 +103,8 @@ def main() -> int:
     args.reward.parent.mkdir(parents=True, exist_ok=True)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.reward.write_text(f"{report['reward']}\n", encoding="utf-8")
-    args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False))
+    args.report.write_text(json.dumps(report, ensure_ascii=True, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report, ensure_ascii=True))
     return 0
 
 

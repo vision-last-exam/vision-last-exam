@@ -24,10 +24,21 @@ def normalize_model(raw) -> str:
 
 def lookup_cp(raw_matches: dict, cp_key: str):
     candidates = [cp_key, f"cp_{cp_key}", f"CP_{cp_key}", f"cp_{cp_key}.png", f"CP_{cp_key}.png"]
-    for c in candidates:
-        if c in raw_matches:
-            return raw_matches[c]
-    return ""
+    present = [c for c in candidates if c in raw_matches]
+    # An alias is a supported alternative spelling, not an additional answer.
+    if len(present) != 1:
+        return ""
+    return raw_matches[present[0]]
+
+
+def unique_object_fields(pairs):
+    # Reject conflicting or redundant literal keys before JSON decoding drops them.
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON object key: {key!r}")
+        result[key] = value
+    return result
 
 
 def main() -> int:
@@ -59,7 +70,7 @@ def main() -> int:
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(args.pred.read_text(encoding="utf-8"), object_pairs_hook=unique_object_fields)
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
@@ -71,7 +82,7 @@ def main() -> int:
 
             if not all(pred_norm[k] in VALID_MODELS for k in EXPECTED_CP_KEYS):
                 report["error"] = (
-                    f"all keys {EXPECTED_CP_KEYS} must map to valid model labels A..H, got: {pred_norm}"
+                    f"all keys {EXPECTED_CP_KEYS} must each have one unambiguous valid model label A..H, got: {pred_norm}"
                 )
             else:
                 report["valid_format"] = True
@@ -99,8 +110,8 @@ def main() -> int:
     args.reward.parent.mkdir(parents=True, exist_ok=True)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.reward.write_text(f"{report['reward']}\n", encoding="utf-8")
-    args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False))
+    args.report.write_text(json.dumps(report, ensure_ascii=True, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report, ensure_ascii=True))
     return 0
 
 

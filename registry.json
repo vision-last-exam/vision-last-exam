@@ -4,7 +4,7 @@
   "releases": {
     "v0.1": {
       "frozen": true,
-      "base_commit": "2d745a400d576a4c1abbe846ac767ab545ca3207",
+      "base_commit": "4a31d586e2fb5639b854b4dc37f1363e7ce2fb8e",
       "released_at": "2026-12-25",
       "task_count": 122,
       "tasks": {
@@ -34,7 +34,7 @@
           "domain": "D10 Arts & Media",
           "capability": "II. Hyper-Capacity",
           "modality": "multi_image",
-          "git_tree": "89814c35fd4480d00de96886bece071eda52e1c1"
+          "git_tree": "2625c6bfdab4942830bbc8b515e61c7a5f950cca"
         },
         "art-papercut-count-001": {
           "version": "0.1.0",
@@ -69,7 +69,7 @@
           "domain": "D03 Life Sciences & Agri-Food",
           "capability": "I. Micro-Perception",
           "modality": "multi_image",
-          "git_tree": "7a3ab4166f62484c629c30d2db88db6ef7648b83"
+          "git_tree": "6f7e2038e04194170acbc1b98bbf8f8801af7198"
         },
         "bio-bird-source-001": {
           "version": "0.1.0",
@@ -755,7 +755,7 @@
           "domain": "D01 Physical Sciences",
           "capability": "III. Super-Decoding",
           "modality": "silent_video",
-          "git_tree": "c58569c7a22de04be7cf712db411d858827ee66f"
+          "git_tree": "adb774e788a898a83c581db49c785c860cf3ef1a"
         },
         "sport-badminton-tension-001": {
           "version": "0.1.0",

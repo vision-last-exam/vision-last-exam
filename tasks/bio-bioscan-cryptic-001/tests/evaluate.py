@@ -19,6 +19,16 @@ def normalize_group(raw) -> str:
     return s
 
 
+def unique_object_fields(pairs):
+    # Reject conflicting or redundant literal keys before JSON decoding drops them.
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON object key: {key!r}")
+        result[key] = value
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--gt", required=True, type=Path)
@@ -47,7 +57,7 @@ def main() -> int:
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(args.pred.read_text(encoding="utf-8"), object_pairs_hook=unique_object_fields)
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
@@ -56,8 +66,9 @@ def main() -> int:
             raw_preds = pred_data["predictions"]
             pred_norm = {}
             for k in expected_keys:
-                v = raw_preds.get(k, raw_preds.get(f"{k}.jpg", ""))
-                pred_norm[k] = normalize_group(v)
+                present = [c for c in (k, f"{k}.jpg") if c in raw_preds]
+                # A filename alias may replace, but not accompany, the query ID.
+                pred_norm[k] = normalize_group(raw_preds[present[0]]) if len(present) == 1 else ""
             report["pred_predictions"] = pred_norm
             if all(pred_norm[k] in VALID_GROUPS for k in expected_keys):
                 report["valid_format"] = True
@@ -68,7 +79,7 @@ def main() -> int:
                 report["reward"] = reward
             else:
                 report["error"] = (
-                    f"all keys {expected_keys} must map to valid group labels A, B, or C, got: {pred_norm}"
+                    f"all keys {expected_keys} must each have one unambiguous valid group label A, B, or C, got: {pred_norm}"
                 )
         elif report["error"] is None:
             report["error"] = "JSON must be an object containing a 'predictions' object"
@@ -81,8 +92,8 @@ def main() -> int:
     args.reward.parent.mkdir(parents=True, exist_ok=True)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.reward.write_text(f"{report['reward']}\n", encoding="utf-8")
-    args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False))
+    args.report.write_text(json.dumps(report, ensure_ascii=True, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report, ensure_ascii=True))
     return 0
 
 
