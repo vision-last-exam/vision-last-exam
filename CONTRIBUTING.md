@@ -17,6 +17,16 @@ Thank you for your interest in contributing to **Vision's Last Exam (VLE)**. We 
 
 Contributors may open a Pull Request directly, or submit an Idea Issue beforehand for early scope confirmation. Before starting, please review `tasks/` and open PRs to avoid `<task-id>` collisions.
 
+### Task Design Criteria (Draft — Work in Progress)
+
+> **Note:** This section is an initial working draft informed by `v0.1` community audits and will be refined for `v0.2`.
+
+- **Visual capability and objective ground truth:** Target **Micro-Perception**, **Hyper-Capacity**, or **Super-Decoding**. Ground truth must be anchored in verifiable objective measurements or records (sensors, calibrated instruments, clinical diagnoses, pixel masks, unedited captures, or exact physical/geometric derivation) with deterministic binary `{0, 1}` grading—no subjective rubrics or LLM-as-a-Judge.
+- **Airgapped well-posed solvability:** Under airgapped execution (`web_search = 0`), every physical or geometric target must be well-posed from the provided media and prompt alone, with all required reference scales, units, and coordinate frames supplied explicitly (no underdetermined guesswork).
+- **Anti-shortcut and low chance baseline:** Solutions must require genuine multimodal inspection. Randomize clip/item ordering and never place real ground-truth values in prompt examples so a text-only or order-pattern baseline scores `0`. Discrete classification or matching tasks should include enough independent items to keep random-guess pass rates below `1%`.
+- **Exact prompt–verifier alignment:** Keep `instruction.md` zero-hint while explicitly stating every pass threshold, tolerance, unit, completeness, and bijection requirement enforced by `evaluate.py`. Do not round metrics before threshold comparison, and strictly reject missing entries, duplicate keys, or extra mappings to avoid boundary flips.
+- **Non-saturation and privacy-by-design:** Demonstrate airgapped failure on at least 2 frontier multimodal models due to visual limits rather than prompt ambiguity. Default to `strict_zero_face`. Standard VQA/OCR caption-reading tasks, web-lookup trivia, and AI-generated media masquerading as real physical captures are out of scope.
+
 ### Directory Layout (Harbor 1.4)
 
 Follow the directory structure of the reference tasks in this repository (see [tasks/art-av-desync-001/](tasks/art-av-desync-001/) for audio-visual or [tasks/art-camera-revisit-001/](tasks/art-camera-revisit-001/) for silent video). Name the directory `tasks/<domain>-<slug>-<3-digits>/` using only these top-level entries:
