@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-forest-datetime-001"
+version = "0.1.0"
+description = "Infer month, solar time, continent, country and coordinates from six half-hourly photographs of one fixed outdoor camera"
+keywords = ["vle", "superhuman-vision", "super-decoding", "geolocation", "solar-geometry", "phenology", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.7500220"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 6
+image_resolution = "1296x944"
+reward_rule = "binary pass/fail {0, 1}: 1 iff month, continent and country are exact, solar time is within 60 minutes, and latitude and longitude are each within 2 degrees"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

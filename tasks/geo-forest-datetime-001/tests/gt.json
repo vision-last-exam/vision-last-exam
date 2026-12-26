@@ -1,0 +1,10 @@
+{
+  "month": 5,
+  "solar_time": "11:42",
+  "continent": ["europe"],
+  "country": ["finland", "republic of finland", "suomi", "fi", "fin"],
+  "latitude": 61.8477,
+  "longitude": 24.295,
+  "time_tolerance_min": 60,
+  "coordinate_tolerance_deg": 2.0
+}
