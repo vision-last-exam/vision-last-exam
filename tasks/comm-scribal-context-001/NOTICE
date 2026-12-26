@@ -1,0 +1,24 @@
+Third-party material in comm-scribal-context-001
+
+Manuscript images
+Historical Medical Library of The College of Physicians of Philadelphia
+Shelfmark 10a 135, images 6025_0010-0 and 6025_0012-0
+https://openn.library.upenn.edu/Data/0027/html/cpp_10a_135.html
+Public Domain Mark 1.0
+https://creativecommons.org/publicdomain/mark/1.0/
+
+Transcription
+CREMMA Medii Aevi, Thibault Clérice, Alix Chagué, Malamatenia Vlachou
+Efstathiou and collaborators
+https://github.com/HTR-United/CREMMA-Medieval-LAT/tree/292525969ad98380b398e6606a9c2a36d51913ae/data/Phi_10a135
+https://github.com/HTR-United/CREMMA-Medieval-LAT/blob/292525969ad98380b398e6606a9c2a36d51913ae/htr-united.yml
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Changes
+The two excerpts were cropped at original scale, converted to grayscale
+and re-encoded as JPEG without EXIF. Eight lines of transcription were
+used to derive ordered five-character entries. The adaptation groups
+signs into eight classes, normalizes base letters and permits adjacent
+attachment positions for floating marks. See authoring/README.md for
+the original file hashes and reproduction instructions.

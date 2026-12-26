@@ -1,0 +1,33 @@
+schema_version="1.4"
+artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
+[task]
+name="vle/comm-scribal-context-001"
+version="0.3.0"
+description="Restore a medieval concordance of signs in context"
+keywords=["vle","real","D11","comm"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D11 Human Communication"
+capability="I. Micro-Perception"
+modality="multi_image"
+source_platform="CREMMA Medii Aevi / OPenn"
+source_id="Phi_10a135-6025-0010-0012-2925259"
+source_license="CC-BY-4.0 annotations / PDM-1.0 images"
+face_policy="strict_zero_face"
+audio_removed=true
+image_count=2
+image_resolution="3200x880..3175x737"
+reward_rule="Restore the ordered sign contexts on eight lines. Weighted edit cost may not exceed 17 percent of the reference count."
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"
