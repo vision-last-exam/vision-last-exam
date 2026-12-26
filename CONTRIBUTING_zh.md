@@ -1,59 +1,97 @@
-> **[PREVIEW / 未发布预览稿]** 本文档为审阅与预览版本，尚未合入 `main` 分支正式生效；部分细则（如共同作者积分阈值等）将在维护团队最终定稿后正式发布。
+> **[PREVIEW / 未发布预览稿]** 本文档位于 `Infra-Governance` 开发分支供团队内部核对，合入 `main` 后正式生效。
 >
 > **语言 / Language:** **中文** | [English](CONTRIBUTING.md)
 
-# 参与贡献 Vision's Last Exam (VLE)
+# Contributing to Vision's Last Exam (VLE)
 
-Vision's Last Exam (VLE) 长期欢迎研究者与各领域专家贡献高难度多模态任务、修复现有任务缺陷或改进评测基建。
+本文档规定 VLE 的新题提交、现有题目修复、双人审题工作流及公开署名规则。
 
-## 核心准则（Golden Rules）
+## 基本原则
 
-1. **对提交内容负全责（拒绝未验证的 AI Slop）：** 欢迎使用编程 Agent 辅助编写脚手架与测试，但任务设计、物理/领域可解性验证、题面定稿及 PR/Issue 说明必须由真人把关，并在 PR 模板中如实披露 AI 辅助情况。未经人工核实的自动化扫库刷单 Issue/PR 将被直接关闭。
-2. **保持勾选 `Allow edits by maintainers`：** 从 Fork 仓库提 PR 时请保持右侧栏该选项开启，方便维护者顺手推送微小的格式或元数据修正，加快合入。
-3. **新题单题单 PR（`1 PR = 1 Task`），老题同类修复打包提交：**
-   - 新增任务严格遵循 **1 个 PR 只提交 1 道新题**，且不得混改已有题目或仓库外层脚本。
-   - 针对现有任务的同类机械性评测脚本或元数据修复，请按缺陷类别打包为**单个 `task-fix` Issue / PR**，请勿拆分为大量单题 Issue 或 PR。
-4. **原创性与利益冲突披露：** 不接受商业数据标注商代写或付费买断的任务。如有机构利益关联请如实说明；任务合入后，请作者在目标版本正式发布前保持可联系，以便配合复核评测中的边界问题。
+1. **人工对内容负责：** 可用编程 Agent 辅助编写代码与测试，但题目设计、物理/领域可解性验证、题面定稿与 PR/Issue 说明须由提交者本人核实并在 PR 表单如实填写 AI 辅助情况。未经人工复核的批量扫库 Issue 或 PR 直接关闭。
+2. **开启 `Allow edits by maintainers`：** 从 Fork 仓库提 PR 时保持右侧栏该选项勾选，便于维护者在合入前修正微小格式或补充署名元数据。
+3. **提交粒度：**
+   - **新题严格 `1 PR = 1 Task`**：每个新题 PR 仅新增一个 `tasks/<task-id>/` 目录，不得混改现有题目或仓库外层文件。
+   - **老题修复按类打包（`task-fix`）**：跨多道现有题目的同类评测脚本或元数据修复，合并为**单个 `task-fix` Issue / PR** 提交，勿拆分为大量单题 PR。
+4. **原创与利益冲突：** 不接收商业数据标注公司代写或付费采购的题目。存在机构利益关联须提前声明；题目合入后，作者须在目标版本发布前保持可联系以配合复核评测边界情况。
 
 ---
 
-## 1. 贡献新任务（`new-task`）
+## 1. 提交新题（`new-task`）
 
-可直接提交 PR（若希望在动手做题前先确认选题方向，也可先提 Issue 讨论）。
+可直接提 PR；若需先确认选题方向，也可先提 Issue 讨论。提 PR 前请检查现有目录与 Open PR，避免 `<task-id>` 重名。
 
-### 1.1 目录结构契约（Harbor 1.4）
+### 1.1 目录结构（Harbor 1.4）
 
-每道题位于 `tasks/<domain-prefix>-<slug>-<3位数字>/`（例如 `tasks/phys-interferogram-phase-001/`），顶层**仅允许**以下文件与目录：
+新题目录命名为 `tasks/<domain-prefix>-<slug>-<3位数字>/`（如 `tasks/phys-interferogram-phase-001/`），顶层**仅允许**以下条目：
 
 ```text
 tasks/<domain-prefix>-<slug>-<nnn>/
-├── task.toml              # Harbor 1.4 配置与 [metadata] 分类/溯源信息
-├── instruction.md         # 自包含题面（明确 /workspace/... 路径、输出格式与满分阈值）
-├── NOTICE                 # 可选：第三方开源素材署名与许可证声明
+├── task.toml              # Harbor 1.4 配置与 [metadata] 分类/溯源
+├── instruction.md         # 题面（写明 /workspace/... 输入输出路径、格式与判分阈值）
+├── NOTICE                 # 可选：第三方开源素材署名与许可证原文
 ├── environment/
-│   ├── Dockerfile         # 跨架构容器构建脚本（仅构建环境与拷贝 assets/）
-│   └── assets/            # 未压缩的原始任务媒体（Git 直存总大小 <= 30 MiB）
+│   ├── Dockerfile         # 跨架构构建脚本（仅构建运行环境并放入媒体）
+│   └── assets/            # 未压缩的输入媒体（<= 30 MiB 直存 Git；> 30 MiB 见 1.3 节）
 ├── solution/
-│   └── solve.sh           # 参考解法（Oracle），运行后必须稳定得 1 分
+│   └── solve.sh           # 参考解（Oracle，可调用同目录辅助脚本，须稳定得 1 分）
 ├── tests/
 │   ├── test.sh            # 离线判分入口，写出 /logs/verifier/reward.txt 与 report.json
-│   ├── evaluate.py        # 100% 离线确定性二值 {0, 1} 判分脚本
-│   └── gt.json            # 客观真值文件（如 gt.json 或 gt_masks/，严禁拷入 environment/）
-└── authoring/             # 可选：真值推导/标定脚本、素材出处笔记、前沿模型盲测记录
+│   ├── evaluate.py        # 离线确定性二值 {0, 1} 判分脚本
+│   └── gt.json            # 真值数据（如 gt.json 或 masks/，严禁拷入 environment/）
+└── authoring/             # 可选：真值标定脚本、出处记录、前沿模型盲测日志
 ```
 
-- `environment/` 下仅允许 `Dockerfile` 与解压后的 `environment/assets/`，**禁止**提交 `.zip / .tar / .7z / .rar` 压缩包，**禁止**在 `assets/` 文件名中出现 `gt`、`ground_truth`、`answer`、`solution`。
-- `Dockerfile`、`solution/solve.sh`、`tests/test.sh` 必须使用 **Linux `LF` 换行符**（禁止 Windows `CRLF`）。
+- `environment/` 下仅允许 `Dockerfile` 与解压后的 `environment/assets/`；禁止提交 `.zip / .tar / .7z / .rar` 压缩包，禁止在 `assets/` 文件名中出现 `gt`、`ground_truth`、`answer`、`solution`。
+- `Dockerfile`、`solution/solve.sh`、`tests/test.sh` 须使用 **Linux `LF` 换行符**。
 
-### 1.2 `task.toml` 字段与资源边界规范
+### 1.2 `task.toml` 与脚本最小参考模板
 
-- **顶层与 `[task]`：**
-  - `schema_version = "1.4"`
-  - `artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]`（至少声明 1 个输出产物）
-  - `[task].name = "vle/<task-id>"`（与目录名完全一致），`version = "0.1.0"`（SemVer），非空 `description` 与非空列表 `keywords`。
-- **12 个领域前缀与 `[metadata].domain` 精确对应表（字符串须逐字一致）：**
+```toml
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
-| 目录前缀 | `[metadata].domain` 必填值 | 目录前缀 | `[metadata].domain` 必填值 |
+[task]
+name = "vle/<task-id>"
+version = "0.1.0"
+description = "One-line task summary"
+keywords = ["vle", "<domain-prefix>", "<topic>"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"          # 须与下方 12 领域前缀表逐字一致
+capability = "I. Micro-Perception"        # I. Micro-Perception | II. Hyper-Capacity | III. Super-Decoding
+modality = "silent_video"                 # silent_video | audio_visual | multi_image
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.1234567"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true                      # silent_video 必为 true；audio_visual 必为 false
+video_resolution = "1920x1080"            # multi_image 改为 image_count 与 image_resolution
+video_fps = 30
+video_duration_sec = 15.0
+reward_rule = "binary {0, 1}: exact pass condition"
+
+[agent]
+timeout_sec = 7200                        # 允许范围: 300 .. 10800
+
+[environment]
+build_timeout_sec = 600                   # 允许范围: 60 .. 1800
+cpus = 4                                  # 允许范围: 1 .. 8
+memory_mb = 8192                          # 允许范围: 1024 .. 16384
+storage_mb = 10240                        # 允许范围: 1024 .. 20480
+workdir = "/workspace"
+network_mode = "public"                   # Harbor 调度兼容要求；评测断网由外部沙盒强制执行
+
+[verifier]
+timeout_sec = 120                         # 允许范围: 10 .. 600
+environment_mode = "shared"
+user = "root"
+```
+
+- **12 个领域前缀与 `[metadata].domain` 必填字符串对照：**
+
+| 前缀 | `[metadata].domain` | 前缀 | `[metadata].domain` |
 | :--- | :--- | :--- | :--- |
 | `phys` | `"D01 Physical Sciences"` | `sport` | `"D07 Competitive Sports"` |
 | `med` | `"D02 Clinical Medicine"` | `game` | `"D08 Games & Magic"` |
@@ -62,85 +100,105 @@ tasks/<domain-prefix>-<slug>-<nnn>/
 | `geo` | `"D05 Civil & Earth Sciences"` | `comm` | `"D11 Human Communication"` |
 | `trans` | `"D06 Transportation & Aerospace"` | `forensics` | `"D12 Forensics & Authentication"` |
 
-- **能力、模态与隐私枚举：**
-  - `[metadata].capability`：`"I. Micro-Perception"` | `"II. Hyper-Capacity"` | `"III. Super-Decoding"`
-  - `[metadata].modality` 及必填媒体参数：
-    - `"silent_video"`：`audio_removed = true`，必填 `video_resolution = "宽x高"`、`video_fps`、`video_duration_sec`（单视频题须与实际文件一致）；
-    - `"audio_visual"`：`audio_removed = false`，必填 `video_resolution = "宽x高"`、`video_fps`、`video_duration_sec`；
-    - `"multi_image"`：必填 `image_count`、`image_resolution`。
-  - `[metadata].face_policy`：默认 `"strict_zero_face"`（特殊任务可选 `"face_required_physiological"`、`"public_video_exception"`、`"public_speech_exception"`、`"public_broadcast_exception"`、`"public_film_exception"`）。
-  - **出处与判分说明（均不可为空）：** `source_platform`、`source_id`、`source_license`（须为允许再分发或学术研究许可的明确协议，禁止填 `unknown / none / tbd / proprietary / all rights reserved`）、`reward_rule`。
-- **容器资源与超时允许范围：**
-  - `[agent].timeout_sec`：`300 .. 10800`
-  - `[environment]`：`build_timeout_sec` (`60 .. 1800`)、`cpus` (`1 .. 8`)、`memory_mb` (`1024 .. 16384`)、`storage_mb` (`1024 .. 20480`)、`workdir = "/workspace"`、`network_mode = "public"`（Harbor 调度器兼容要求；断网隔离由外部评测沙盒强制执行）
-  - `[verifier].timeout_sec`：`10 .. 600`
+- **`[metadata].face_policy` 允许值：** 默认 `"strict_zero_face"`；确需保留人物特征的任务须在 PR 中说明理由并使用 `"face_required_physiological"`、`"public_video_exception"`、`"public_speech_exception"`、`"public_broadcast_exception"` 或 `"public_film_exception"`。
+- **最小 `Dockerfile` 与支持本地免容器秒测的 `tests/test.sh` 约定：**
 
-### 1.3 媒体体积、防泄密与代码规范
-
-- **30 MiB 媒体分流：**
-  - 单题媒体总大小 **`<= 30 MiB`**：直接提交未压缩文件至 `environment/assets/`（不使用 Git LFS）。
-  - 单题媒体总大小 **`> 30 MiB`**：在 PR 中联系维护者将大文件上传至官方 Hugging Face 数据集 [`vision-last-exam/vle-assets`](https://huggingface.co/datasets/vision-last-exam/vle-assets)，并在 `environment/Dockerfile` 构建阶段下载并校验 SHA256。
-- **元数据清洗与音轨要求：**
-  - 所有视频、独立音频与图片必须彻底清除来源 URL、原始视频号（如 `BV1...`）、标题、GPS 坐标及 EXIF/PNG 文本块（推荐 `exiftool -all= ` / `ffmpeg -map_metadata -1`）。
-  - `silent_video` 或 `audio_removed = true` 的任务必须为 **0 音轨**（不得残留静音轨或独立音频文件）。
-- **`Dockerfile` 可移植性：** 禁止写死 `FROM --platform=...`（需同时兼容 `x86_64` 与 `arm64`），禁止锁死 `apt-get install pkg=version` 具体小版本号，禁止出现任何指向 `solution/` 或 `tests/` 的引用。
-- **题面与判分严格对齐（二值 `{0, 1}` 离线判分）：**
-  - `instruction.md` 必须写明 `/workspace/...` 输入输出路径，并完整披露 `tests/evaluate.py` 中执行的所有数值容差、JSON 字段类型、单位、坐标系及边界规则；**示例 JSON 中严禁使用真实真值数字**（请用 `<number>` 等占位符）。
-  - `tests/test.sh` 与 `tests/evaluate.py` 必须同时写出 `/logs/verifier/reward.txt`（仅允许 `0` 或 `1`）和 `/logs/verifier/report.json`（连续误差指标仅写入 `report.json`）；**严禁生成 `reward.json`**。
-  - `tests/evaluate.py` 必须 **100% 离线确定性运行**（严禁导入 `requests / urllib / httpx / socket / openai / anthropic / google / litellm` 等网络或大模型库），且面对缺文件、非法 JSON、异常字段类型或非预期 key 时必须安全退出（`exit 0` 并记 `reward = 0`），不得抛出未捕获异常导致评测崩溃。
-
-### 1.4 提交 PR 前的本地必跑自检
-
-在仓库根目录执行以下两条检查并确保全部通过（`0 errors`）：
+```dockerfile
+FROM python:3.11-slim
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /workspace
+COPY assets/ /workspace/
+CMD ["sleep", "infinity"]
+```
 
 ```bash
-# 1. 静态结构、task.toml、代码安全与音视频/图片防泄密检查
+#!/usr/bin/env bash
+set -uo pipefail
+tests_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+workspace="${VLE_WORKSPACE_DIR:-/workspace}"
+log_dir="${VLE_LOG_DIR:-/logs/verifier}"
+mkdir -p "$log_dir" && rm -f "$log_dir/reward.txt" "$log_dir/report.json"
+"${VLE_PYTHON:-python3}" "$tests_dir/evaluate.py" \
+  --gt "$tests_dir/gt.json" --pred "$workspace/answer.json" \
+  --reward "$log_dir/reward.txt" --report "$log_dir/report.json"
+```
+
+### 1.3 大文件无感托管（30 MiB 分流）、许可证与防泄密规则
+
+- **媒体体积分流（上传与评测全程无感）：**
+  - **`<= 30 MiB`**：直接将未压缩文件放入 `tasks/<task-id>/environment/assets/` 随 Git 提交（不使用 Git LFS）。
+  - **`> 30 MiB`**：不要把大文件放入 Git。本地登录个人免费 Hugging Face 账号后运行 **1 条命令**：
+    ```bash
+    pip install -U huggingface_hub && hf auth login   # 仅首次需要
+    python3 scripts/stage_large_assets.py tasks/<task-id> /path/to/local_media_dir --write-dockerfile
+    ```
+    该脚本自动通过 Hugging Face PR 将媒体上传至官方 [`vision-last-exam/vle-assets`](https://huggingface.co/datasets/vision-last-exam/vle-assets) 仓库，并把锁定 `<commit_sha>` 与 `sha256sum -c` 校验的下载指令自动写入 `environment/Dockerfile`（无需联系维护者开权限；评测端运行 `harbor run` 时在镜像构建期自动拉取并断网运行）。请在 GitHub PR 描述中附上脚本输出的 HF PR 链接。
+- **合规许可证类别与版权下架通道：**
+  1. 原创拍摄或自制实验数据：填 `"Original-Capture-CC-BY-4.0"`；
+  2. 开放科学/公共数据集（Zenodo、Wikimedia、HF 等）：填具体开源协议（如 `"CC-BY-4.0"`、`"CC0-1.0"`、`"MIT"`），并在 `NOTICE` 中保留原作者署名；
+  3. 公开学术评测剪辑片段：在严格脱敏去元数据且符合非商业学术评测前提下填 `"YouTube-Standard-Academic-Research"` 或 `"Bilibili-Academic-Research"`。
+  - 禁止填 `unknown / unconfirmed / none / tbd / proprietary / all rights reserved`。权利人如对仓库内任何素材有版权或隐私异议，可直接提 [Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new)，维护团队核实后将第一时间移除替换。
+- **元数据清洗与代码硬门槛：**
+  - 清除所有音视频与图片的 URL、原始视频号（如 `BV1...`）、标题、GPS 坐标及 EXIF/PNG 文本块（`exiftool -all= ` / `ffmpeg -map_metadata -1`）。
+  - `silent_video` 或 `audio_removed = true` 任务须为 **0 音轨**（不含静音流或独立音频文件）。
+  - `Dockerfile` 禁止写 `FROM --platform=...`、禁止锁 `apt-get install pkg=version` 小版本号、禁止引用 `solution/` 或 `tests/`。
+  - `instruction.md` 须完整写明 `evaluate.py` 中的所有容差、单位、坐标系与边界规则；**JSON 示例严禁包含真实真值数值**（请用 `<number>` 等占位符）。
+  - `evaluate.py` 必须 **100% 离线确定性**（禁止导入任何网络或大模型 SDK 库）、**严禁写 `reward.json`**，且遇到缺文件、非法 JSON、错误类型或重复/多余字段时须安全返回 `exit 0` 与 `reward = 0`，不得抛异常崩溃。
+
+### 1.4 提 PR 前必跑的两步自检
+
+```bash
+# 1. 静态结构、schema、代码安全与媒体元数据防泄密检查
 python3 scripts/validate_tasks.py tasks/<task-id>
 
-# 2. Harbor 官方容器沙盒验证（oracle 必得 1.0，nop 必得 0.0）
+# 2. Harbor 容器验证（oracle 必得 1.0，nop 必得 0.0）
 harbor run -p tasks/<task-id> --agent oracle
 harbor run -p tasks/<task-id> --agent nop
 ```
 
-同时建议至少用 1～2 个前沿多模态模型在断网条件下实测，把失败模式分析或日志摘要附在 PR 说明（或 `authoring/`）中，证明题目确实考察了模型的真实视觉短板而非题面歧义。
+新题须同时附上至少 **2 个主流前沿多模态模型**在断网条件下的实测结果与失败原因简析（写在 PR 描述或放入 `authoring/`），确认主流模型尚未饱和且失分源于视觉能力瓶颈而非题面歧义。
 
 ---
 
-## 2. 修复现有任务（`task-fix`）
+## 2. 修复现有题目（`task-fix`）
 
-`v0.1`（**122 道题**，目录指纹锁定于 `registry.json`）为已冻结的评测基线。
+`v0.1`（**122 题**，目录指纹锁定于 `registry.json`）为已冻结基线：
 
-- **允许进 `v0.1.x` 的修复（`task-fix`）：** 确定性评测脚本防崩溃加固、浮点/类型边界缺陷修复、元数据修正、或在不改变原题判分逻辑与真值前提下补齐题面漏写的容差说明。
-- **归入 `v0.2` 批次处理的修订：** 涉及补充标定参照物、更换音视频素材、改变原出题人设定的判分标准、或淘汰欠定题目的建议，请在 Issue 中讨论追踪，统一在 `v0.2` 版本修订，以保持 `v0.1` 历史榜单分数的可比性。
-- **打包提交原则：** 跨多道老题的同类机械性修复请合并为 **1 个 `task-fix` PR** 并关联对应 Issue（如 `Fixes #123`），请勿提交改变原题设计意图的投机性微改 PR。
-
----
-
-## 3. 双人审题流程与版本发布节奏
-
-1. **自动 CI 门禁：** PR 提交或更新后自动运行静态校验（`Validate Harbor tasks & registry`）与容器沙盒验证（`Harbor Oracle & Nop Validation`，基于 `harbor==0.31.0`），并生成置顶概览卡片。**CI 全绿之前不会分配或打扰审题人**。
-2. **双人学科审题（`2 / 2` Approvals）：** CI 通过后，队列机器人自动标记 `waiting-on-reviewer`，并按 `.github/reviewers.toml` 学科路由表指派 **2 位独立 Reviewer** 核查物理/领域可解性、真值溯源、防作弊与题面一致性。集齐 **2 位 Reviewer 对当前最新 commit 的 Approve** 后自动转为 `ready-to-merge`，由维护者通过 `Squash and merge` 合入 `main`。
-3. **持续合入与按批发布（Batched Releases）：** 日常通过双人审核的新题持续合入 `main`（进入 `v0.2+` 候选池），攒够版本批次后统一开展全模型增量评测、锁定 `registry.json`、发布正式 GitHub Release 并刷新榜单。
+- **可合入 `v0.1.x` 的修复：** 不改变真值、媒体与原题既定判分语义的评测脚本防崩溃、浮点/类型边界修复、元数据修正或漏写容差补充。
+- **留入 `v0.2` 的修订：** 补充标定物、更换媒体、改动原题评分标准或淘汰欠定题目的建议，在 Issue 中登记追踪并归入 `v0.2` 批次处理，保证 `v0.1` 榜单分数可比。
+- **打包要求：** 跨多题的同类机械性修复须合并为 **1 个 `task-fix` PR** 并关联 Issue（如 `Fixes #123`）；擅自改变原题设计意图的微改 PR 将被关闭。
 
 ---
 
-## 4. 分层贡献机制与署名规则
+## 3. 双人审题与版本发布工作流
 
-VLE 设立**“任务与数据（Task & Data）”**与**“工程与审题（Engineering & Domain Review）”**双赛道，按实际入选正式 Release 的贡献实行三层署名激励：
+1. **自动门禁：** PR 打开或更新时自动贴上 `new-task` / `task-fix` / `infra` 标签，运行静态检查与 `harbor==0.31.0` `oracle/nop` 容器验证，并维护置顶概览卡片。CI 未全绿前不指派审题人。
+2. **双人盲审（`2 / 2` Approvals）：** CI 全绿后自动标记 `waiting-on-reviewer`，从 `.github/reviewers.toml` 按学科指派 **2 位独立 Reviewer** 核查可解性、真值溯源与防作弊。集齐当前最新 commit 上的 **2 个 Approve** 后自动转为 `ready-to-merge`，由维护者 `Squash and merge` 合入 `main`。
+3. **批次发版：** 合入 `main` 的新题进入 `v0.2+` 候选池，攒够版本批次后统一跑全模型榜单、更新 `registry.json` 并发布正式 GitHub Release。
 
-### 4.1 三层署名阶梯
+---
 
-| 层级 | 认定标准（预览草案） | 署名与权益 |
+## 4. 多赛道贡献记载与署名规则
+
+### 4.1 公开贡献记载机制（Merge 后统一更新）
+
+为避免审题阶段刷名头或因元数据格式卡住 PR，作者署名信息在 **PR 合入后**统一入账并公开记录于仓库内三个位置：
+1. **[`CONTRIBUTORS.md`](CONTRIBUTORS.md) 分赛道公开账本**：合入后由 `python3 scripts/update_contributors.py` 自动从 Git 合并记录与 `task.toml`（合入后可补充 `author_name`、`author_github`、`author_organization`、`author_profile`）提取，分列 **Core Team & Maintainers**、**Domain Reviewers**、**Task Authors（含入选题目 ID 与有效积分）**、**Auditors / Task Fixers / Infra Contributors（含合入 PR 链接）** 四栏。
+2. **[`CITATION.cff`](CITATION.cff)**：每次正式 Release 发布时，将达标贡献者按只增不减原则追加至仓库引用文件。
+3. **GitHub Release Notes**：每次发版按赛道点名致谢。
+
+### 4.2 三层激励与共同作者（Co-Author）标准
+
+| 层级 | 覆盖赛道与量化标准 | 署名权益 |
 | :--- | :--- | :--- |
-| **Tier 1：社区贡献者（Release Contributor）** | 合入有效的 `task-fix` 审计修复、评测基建改进，或有 `1` 道新题入选正式发布版本（`v0.2+`） | 列入对应版本 GitHub Release 致谢名单、仓库 `CITATION.cff` 引用账本及项目官网 Contributors 名单 |
-| **Tier 2：论文与版本共同作者（Paper & Release Co-Author）** | 在目标版本截稿前累计达到 **`>= 2.0` 个有效任务积分**（或实质性承担核心评测管线开发）：<br>• 每道通过双人盲审并**最终入选正式 Release** 的独立原创高难任务计 **`1.0` 分**；<br>• 基于同一原始素材/同一判分脚手架派生的同源变体题按 **`1/3` 分（`0.33` 分）** 折算；<br>• 多人合著单题的，积分在合著者间均分 | 获得后续技术报告 / 正式论文及对应版本发布的 **Co-author（共同作者）** 署名资格（作者顺位按有效积分、题目质量与分析贡献综合排序；贡献者也可自愿选择仅列入致谢） |
-| **Tier 3：学科审题人与资深共同作者（Domain Reviewer & Senior Co-Author）** | • 持续贡献高质量任务的作者可受邀加入 `.github/reviewers.toml` 担任**学科审题人 / 领域负责人（Domain Reviewer / Area Lead）**；<br>• 组织并指导课题组学生批量贡献入选任务、且参与论文审阅定稿的实验室负责人（PI），可提前联系核心团队申请 **Senior Co-Author** | 享有更高顺位的共同作者署名权重、版本准入评审投票权与领域方向规划权 |
+| **Tier 1：公开贡献者（Listed Contributor）** | 合入有效的 `task-fix` 审计修复、评测基建改进，或有 `>= 1` 道新题随正式版本（`v0.2+`）发布 | 记入 `CONTRIBUTORS.md` 对应赛道专栏、GitHub Release 致谢与 `CITATION.cff` |
+| **Tier 2：论文与版本共同作者（Co-Author）** | 在版本截稿前满足以下**任一路径**：<br>• **路径 A（新题赛道）**：累计 **`>= 5.0` 个有效任务积分**——每道通过双人审核、前沿模型未饱和且**最终随正式 Release 发布**的独立原创题计 **`1.0` 分**；同一原始视频/同一公开数据集/同一判分模板派生的变体题每道计 **`0.25` 分**，且**单数据源累计封顶 `1.5` 分**；合著题目积分均分。<br>• **路径 B（审题赛道）**：受邀担任官方 `Domain Reviewer`，高质量完成 **`>= 12` 道**任务的完整审题与失败轨迹核验。<br>• **路径 C（核心基建 / 系统审计）**：主导关键评测基建或经核心团队认定的系统级质量升级。 | 上述全部公开记载 + **技术报告 / 正式论文及对应 Release 的 Co-author 署名**（顺位按有效贡献综合排序；支持自愿选择仅列致谢） |
+| **Tier 3：领域负责人 / 资深共同作者（Area Lead & Senior Co-Author）** | • 统筹某一学科审题与征题的 **Area Lead**；<br>• 组织课题组批量贡献入选任务并参与论文审稿定稿的 **PI / 导师**（须提前与核心团队沟通确认） | 靠前顺位或 **Senior Co-Author** 署名 + 版本评审决策权 |
 
-### 4.2 共同作者资格与学术诚信硬条款
+### 4.3 资格生效与诚信红线
 
-1. **以正式 Release 收录为准（非 Merge 即锁死）：** 贡献积分仅在任务**正式随 Release 发布**时生效。已合入 `main` 的任务若在全量模型评测或复核中被发现存在真值错误、隐藏捷径（Reward Hacking）、版权瑕疵或违反下述诚信条款，维护团队有权在发版前将其移出并撤回对应积分。
-2. **基准独占性（Exclusivity）：** 提交至 VLE 的任务（无论审核中或已合入）**不得**同时投递或已收录于任何其他公开评测基准、公开数据集、RL 训练环境或商业售卖题库中。若基于同一公开科学数据设计了与现有工作完全不同的新问题，须在 PR 中主动说明关联与差异。
-3. **合入后维护与失败归因义务（Post-Merge Commitment）：** 作为 Co-author 的必要条件，作者须在目标版本发布及论文截稿前保持可联系（建议在 PR 中保留有效联系方式）：
-   - **维护修补：** 配合修复全量评测中暴露的容器环境、题面歧义或判分边界问题；
-   - **失败轨迹归因：** 协助阅读前沿模型在自己题目上的失败轨迹（Trajectory），确认模型失分源于真实视觉能力瓶颈而非环境/判分瑕疵，并配合撰写论文案例分析。若多次联系无果，项目组保留将该题移出正式版的权利。
-4. **禁止数据外包商与隐瞒利益冲突：** 不接受商业数据标注商代写或受雇买断的任务；严禁在仓库外公开泄露题目的参考答案、真值或判分细节。隐瞒利益冲突或破坏基准公正性的行为将直接取消收录与署名资格。
+1. **发版生效制：** 任务积分以**最终随正式 Release 发布**为准（非 PR 合入即锁定）。发版前若在全量评测中发现真值错误、作弊捷径（Reward Hacking）、版权问题或违规行为，维护团队有权撤回该题及对应积分。
+2. **独占性：** 提交至 VLE 的任务（审阅中或合入后）不得同时投递、收录于其他基准/公开数据集/RL 环境，亦不得用于商业售卖。基于公开科学数据设计的新问题须主动说明与既有工作的差异。
+3. **合入后维护与失败归因配合：** Co-author 候选人须在目标版本发布与论文截稿前保持可联系，配合修复全量评测暴露的环境/判分边界问题，并协助复核前沿模型在该题上的失败轨迹。长期失联导致题目无法维护的，项目组保留撤题权利。
+4. **数据外包禁令與保密：** 严禁提交商业数据商代写任务，严禁在仓库外泄露隐藏真值或参考解，隐瞒利益冲突将直接取消资格。

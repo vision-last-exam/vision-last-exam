@@ -323,5 +323,39 @@ class ValidateTasksTests(unittest.TestCase):
                     errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
                     self.assertIn("only modify files under tasks/", "\n".join(errs))
 
+    def test_unexpected_directory_reported_once_and_helper_scripts(self) -> None:
+        import stage_large_assets as sla
+        import update_contributors as uc
+
+        # 1. Unexpected top-level dir with multiple files emits exactly 1 directory error
+        with tempfile.TemporaryDirectory() as td:
+            t = populate_valid_task(Path(td))
+            (t / "validation").mkdir()
+            (t / "validation" / "a.json").write_text("{}", encoding="utf-8")
+            (t / "validation" / "b.json").write_text("{}", encoding="utf-8")
+            errs, _ = vt.validate_task(t, frozen_tasks={}, source_idx={}, bigram_idx={}, check_media=False)
+            dir_errs = [e for e in errs if "unexpected directory 'validation/'" in e]
+            self.assertEqual(len(dir_errs), 1)
+
+        # 2. stage_large_assets dry-run snippet includes immutable URL + sha256sum -c
+        with tempfile.TemporaryDirectory() as td:
+            mdir = Path(td) / "raw"
+            mdir.mkdir()
+            (mdir / "input.mp4").write_bytes(b"fake-video-payload")
+            files = sla.collect_media_files(mdir)
+            snippet = sla.render_dockerfile_snippet("phys-demo-001", "deadbeef1234", files)
+            self.assertIn("vision-last-exam/vle-assets/resolve/deadbeef1234/tasks/phys-demo-001/input.mp4", snippet)
+            self.assertIn("sha256sum -c -", snippet)
+
+        # 3. update_contributors per-source variant decay (0.25) and cap (1.5)
+        sources = [
+            ("phys-a-001", "zenodo:111"),
+            ("phys-a-002", "zenodo:111"),
+            ("phys-a-003", "zenodo:111"),
+            ("phys-a-004", "zenodo:111"),  # 1.0 + 3*0.25 = 1.75 -> capped at 1.5
+            ("med-b-001", "zenodo:222"),   # + 1.0 = 2.5
+        ]
+        self.assertEqual(uc.compute_author_task_points(sources), 2.5)
+
 if __name__ == "__main__":
     unittest.main()

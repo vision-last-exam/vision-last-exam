@@ -315,7 +315,8 @@ def check_media_and_size(
         mb = total_bytes / (1024 * 1024)
         errors.append(
             f"environment/assets total size {mb:.1f} MiB exceeds 30.0 MiB Git limit; "
-            f"host >30 MiB media on {HF_ORG_PREFIX}vle-assets and pull at Docker build time"
+            f"run `python3 scripts/stage_large_assets.py tasks/{task_dir.name} <media-dir>` "
+            f"to stage >30 MiB media on {HF_ORG_PREFIX}vle-assets and pull at Docker build time"
         )
 
     for af in asset_files:
@@ -596,6 +597,7 @@ def validate_task(
                 f"'/tasks/{task_id}/environment/assets/**' before scoped media validation"
             )
 
+    reported_bad_dirs: set[str] = set()
     for rel in all_paths:
         parts = rel.split("/")
         if len(parts) == 1:
@@ -606,10 +608,12 @@ def validate_task(
                 )
         else:
             if parts[0] not in ALLOWED_TOP_DIRS:
-                errors.append(
-                    f"unexpected directory '{parts[0]}/' (Harbor 1.4 allows only environment/, solution/, tests/, authoring/; "
-                    f"move provenance or validation artifacts under authoring/)"
-                )
+                if parts[0] not in reported_bad_dirs:
+                    reported_bad_dirs.add(parts[0])
+                    errors.append(
+                        f"unexpected directory '{parts[0]}/' (Harbor 1.4 allows only environment/, solution/, tests/, authoring/; "
+                        f"move provenance or validation artifacts under authoring/)"
+                    )
             if parts[0] == "environment":
                 if len(parts) == 2 and parts[1] != "Dockerfile":
                     errors.append(
