@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-night-park-001"
+version = "0.1.1"
+description = "Identify the park where a nighttime waterfront photograph was taken"
+keywords = ["vle", "superhuman-vision", "geolocation", "skyline", "park", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "original_capture"
+source_id = "image-sha256-10d5ef960a86a63c252c9cac9193e458ef0b6ad7e90191943691f3648b7ad26a"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "3856x3072"
+reward_rule = "Binary. One accepted park name in the park field of a valid UTF-8 JSON object scores 1. The city and river prefixes are optional. Normalize Unicode compatibility forms, case and whitespace. All other answers score 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
