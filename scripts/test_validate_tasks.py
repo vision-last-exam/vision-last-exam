@@ -264,5 +264,171 @@ class ValidateTasksTests(unittest.TestCase):
                 self.assertEqual(len(strict_errs), 1)
                 self.assertEqual(strict_warns, [])
 
+    def test_pr_diff_allows_pure_frozen_repair_but_blocks_mixed_or_multi_new(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            populate_valid_task(root / "tasks", "phys-frozen-001")
+            populate_valid_task(root / "tasks", "phys-frozen-002")
+            populate_valid_task(root / "tasks", "phys-new-001")
+            populate_valid_task(root / "tasks", "phys-new-002")
+            frozen = {"phys-frozen-001": {}, "phys-frozen-002": {}}
+
+            with mock.patch.object(vt, "REPO_ROOT", root):
+                # 1. Pure batched frozen-task repair passes without manual label
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "M\ttasks/phys-frozen-001/tests/evaluate.py",
+                        "M\ttasks/phys-frozen-002/tests/evaluate.py",
+                    ],
+                ):
+                    errs, dirs = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertEqual(errs, [])
+                    self.assertEqual(len(dirs), 2)
+
+                # 2. Mixed new task + frozen task is blocked
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "A\ttasks/phys-new-001/task.toml",
+                        "M\ttasks/phys-frozen-001/tests/evaluate.py",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertIn("mixes new task(s)", "\n".join(errs))
+
+                # 3. Multiple new tasks in 1 PR are blocked
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "A\ttasks/phys-new-001/task.toml",
+                        "A\ttasks/phys-new-002/task.toml",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertIn("1 PR = 1 Task rule violated", "\n".join(errs))
+
+                # 4. Frozen repair modifying outside repo files without infra label is blocked
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "M\ttasks/phys-frozen-001/tests/evaluate.py",
+                        "M\tscripts/validate_tasks.py",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertIn("only modify files under tasks/", "\n".join(errs))
+
+                # 5. Stale task-fix or infra labels CANNOT unlock multiple new tasks or mixed new+frozen PRs
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "A\ttasks/phys-new-001/task.toml",
+                        "A\ttasks/phys-new-002/task.toml",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=True, allow_repo_changes=True)
+                    self.assertIn("1 PR = 1 Task rule violated", "\n".join(errs))
+
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "A\ttasks/phys-new-001/task.toml",
+                        "M\ttasks/phys-frozen-001/tests/evaluate.py",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=True, allow_repo_changes=True)
+                    self.assertIn("mixes new task(s)", "\n".join(errs))
+
+                # 6. Frozen v0.1 ground truth / media edits require explicit override
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=["M\ttasks/phys-frozen-001/tests/gt.json"],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertIn("protected media/ground-truth", "\n".join(errs))
+                    errs_ok, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=True, allow_repo_changes=False)
+                    self.assertEqual(errs_ok, [])
+
+    def test_dockerfile_hf_fetch_requires_pinned_sha_and_checksum_outside_comments(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            t = populate_valid_task(Path(td), "phys-hf-demo-001")
+            (t / "environment" / "assets" / "sample.png").unlink()
+            # Comment mention alone must fail
+            (t / "environment" / "Dockerfile").write_text(
+                "FROM python:3.11-slim\n# TODO: vision-last-exam/vle-assets\nWORKDIR /workspace\n",
+                encoding="utf-8",
+            )
+            errs, _ = vt.validate_task(t, frozen_tasks={}, source_idx={}, bigram_idx={}, check_media=False)
+            self.assertIn("must provide input media", "\n".join(errs))
+
+            # Valid 40-char SHA URL + sha256sum passes
+            sha = "a" * 40
+            (t / "environment" / "Dockerfile").write_text(
+                "FROM python:3.11-slim\n"
+                "WORKDIR /workspace\n"
+                f'RUN curl -fsSL "https://huggingface.co/datasets/vision-last-exam/vle-assets/resolve/{sha}/tasks/phys-hf-demo-001/sample.png" -o /workspace/sample.png '
+                '&& printf "deadbeef  /workspace/sample.png\\n" | sha256sum -c -\n',
+                encoding="utf-8",
+            )
+            errs2, _ = vt.validate_task(t, frozen_tasks={}, source_idx={}, bigram_idx={}, check_media=False)
+            self.assertEqual(errs2, [])
+
+    def test_unexpected_directory_reported_once_and_helper_scripts(self) -> None:
+        # 1. Unexpected top-level dir with multiple files emits exactly 1 directory error
+        with tempfile.TemporaryDirectory() as td:
+            t = populate_valid_task(Path(td))
+            (t / "validation").mkdir()
+            (t / "validation" / "a.json").write_text("{}", encoding="utf-8")
+            (t / "validation" / "b.json").write_text("{}", encoding="utf-8")
+            errs, _ = vt.validate_task(t, frozen_tasks={}, source_idx={}, bigram_idx={}, check_media=False)
+            dir_errs = [e for e in errs if "unexpected directory 'validation/'" in e]
+            self.assertEqual(len(dir_errs), 1)
+
+        # 2. stage_large_assets dry-run snippet requires 40-char SHA, encodes paths, and replaces COPY assets/
+        if (SCRIPT_DIR / "stage_large_assets.py").is_file():
+            import stage_large_assets as sla
+
+            with tempfile.TemporaryDirectory() as td:
+                mdir = Path(td) / "raw"
+                mdir.mkdir()
+                (mdir / "input clip.mp4").write_bytes(b"fake-video-payload")
+                files = sla.collect_media_files(mdir)
+                sha = "deadbeef" * 5
+                snippet = sla.render_dockerfile_snippet("phys-demo-001", sha, files)
+                self.assertIn(f"vision-last-exam/vle-assets/resolve/{sha}/tasks/phys-demo-001/input%20clip.mp4", snippet)
+                self.assertIn("sha256sum -c -", snippet)
+                df_in = 'FROM python:3.11-slim\nWORKDIR /workspace\nCOPY assets/ /workspace/\nCMD ["sleep", "infinity"]\n'
+                patched = sla.patch_dockerfile_text(df_in, snippet)
+                self.assertNotIn("COPY assets/", patched)
+                self.assertIn(sla.BLOCK_BEGIN, patched)
+                # Re-running is idempotent
+                patched_again = sla.patch_dockerfile_text(patched, snippet)
+                self.assertEqual(patched_again.count(sla.BLOCK_BEGIN), 1)
+
+        # 3. update_contributors computes per-source cap (1.5) globally before co-author split,
+        #    and awards 0 released points to staged (unreleased) tasks
+        if (SCRIPT_DIR / "update_contributors.py").is_file():
+            import update_contributors as uc
+
+            task_records = [
+                {"task_id": "phys-a-001", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "phys-a-002", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "phys-a-003", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "phys-a-004", "source_key": "zenodo:111", "authors": ["alice", "bob"], "released": True},
+                {"task_id": "med-b-001", "source_key": "zenodo:222", "authors": ["alice"], "released": False},
+            ]
+            pts = uc.compute_global_task_points(task_records)
+            # 1.0 + 0.25 + 0.25 + 0.0 (capped at 1.5 globally) split across 2 co-authors => 0.75 each
+            self.assertEqual(pts["alice"], 0.75)
+            self.assertEqual(pts["bob"], 0.75)
+
 if __name__ == "__main__":
     unittest.main()

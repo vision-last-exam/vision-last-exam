@@ -3,17 +3,11 @@
 
 Modeled on Terminal-Bench / Terminal-Bench-Science workflows:
 - Ensures the 6 canonical workflow/queue labels exist in the repository.
-- Maintains a single idempotent sticky comment (<!-- vle-pr-status -->) summarizing
-  the task metadata, asset footprint, CI verdict, and current queue state.
-- On CI completion:
-    * failure -> sets 'waiting-on-author' (never pings reviewers on broken PRs)
-    * success -> tags 'new-task' (for new task PRs), sets 'waiting-on-reviewer'
-                 (or 'ready-to-merge' if already approved), and assigns a domain
-                 reviewer from .github/reviewers.toml if none is assigned yet.
-- On human PR review submission:
-    * changes_requested -> switches queue label to 'waiting-on-author'
-    * approved -> switches to 'ready-to-merge' only with successful current-head PR CI
-- Pending, cancelled or approval-required CI is untriaged, not an author failure.
+- Auto-classifies category labels ('new-task', 'task-fix', 'infra') from the PR diff.
+- Clears stale queue labels when a PR is converted back to draft.
+- Maintains a single idempotent bot-owned sticky comment (<!-- vle-pr-status -->).
+- Counts approvals ONLY from configured reviewers (.github/reviewers.toml) or
+  repository collaborators (OWNER / MEMBER / COLLABORATOR) on the current head SHA.
 """
 
 from __future__ import annotations
@@ -35,18 +29,22 @@ STICKY_MARKER = "<!-- vle-pr-status -->"
 
 CANONICAL_LABELS = {
     "new-task": ("0E8A16", "Community contribution adding a new Harbor task"),
-    "task-fix": ("D93F0B", "Authorized repair on a frozen released task"),
+    "task-fix": ("D93F0B", "Repair on an existing released task"),
     "infra": ("5319E7", "Repository infrastructure, CI, or documentation update"),
     "waiting-on-author": ("E99695", "CI failed or reviewer requested changes; action on PR author"),
-    "waiting-on-reviewer": ("FBCA04", "Automated CI passed; ready for human reviewer"),
-    "ready-to-merge": ("2CBE4E", "CI passed and reviewer approved; ready for squash merge"),
+    "waiting-on-reviewer": ("FBCA04", "Automated CI passed; ready for human reviewers"),
+    "ready-to-merge": ("2CBE4E", "CI passed and required reviewers approved; ready for squash merge"),
 }
 
 QUEUE_LABELS = ("waiting-on-author", "waiting-on-reviewer", "ready-to-merge")
+CATEGORY_LABELS = ("new-task", "task-fix", "infra")
+ELIGIBLE_ASSOCIATIONS = {"OWNER", "MEMBER", "COLLABORATOR"}
 
 
-def gh_api(endpoint: str, method: str = "GET", payload: dict | None = None) -> object:
+def gh_api(endpoint: str, method: str = "GET", payload: dict | None = None, paginate: bool = False) -> object:
     cmd = ["gh", "api", endpoint, "--method", method]
+    if paginate:
+        cmd.extend(["--paginate", "--slurp"])
     if payload is not None:
         cmd.extend(["--input", "-"])
         proc = subprocess.run(
@@ -59,11 +57,16 @@ def gh_api(endpoint: str, method: str = "GET", payload: dict | None = None) -> o
     else:
         proc = subprocess.run(cmd, text=True, capture_output=True, check=True)
     out = proc.stdout.strip()
-    return json.loads(out) if out else None
+    if not out:
+        return None
+    data = json.loads(out)
+    if paginate and isinstance(data, list) and all(isinstance(page, list) for page in data):
+        return [item for page in data for item in page]
+    return data
 
 
 def ensure_labels_exist(repo: str, dry_run: bool = False) -> None:
-    existing_raw = gh_api(f"repos/{repo}/labels?per_page=100")
+    existing_raw = gh_api(f"repos/{repo}/labels?per_page=100", paginate=True)
     existing = {item["name"] for item in (existing_raw or [])}  # type: ignore[union-attr]
     for name, (color, desc) in CANONICAL_LABELS.items():
         if name in existing:
@@ -84,19 +87,150 @@ def load_frozen_ids() -> set[str]:
     return set(data.get("releases", {}).get("v0.1", {}).get("tasks", {}).keys())
 
 
-def pick_reviewer(task_id: str, pr_author: str, pr_number: int) -> str | None:
+def load_reviewer_config() -> dict:
     if not REVIEWERS_CONFIG.is_file():
-        return None
-    cfg = tomllib.loads(REVIEWERS_CONFIG.read_text(encoding="utf-8"))
+        return {}
+    return tomllib.loads(REVIEWERS_CONFIG.read_text(encoding="utf-8"))
+
+
+def configured_reviewer_logins() -> set[str]:
+    cfg = load_reviewer_config()
+    handles: set[str] = set()
+    for u in cfg.get("default") or []:
+        if str(u).strip():
+            handles.add(str(u).strip().lower())
+    for pool in (cfg.get("domains") or {}).values():
+        for u in pool or []:
+            if str(u).strip():
+                handles.add(str(u).strip().lower())
+    return handles
+
+
+def reviewer_policy() -> tuple[int, int]:
+    cfg = load_reviewer_config()
+    per_pr = max(1, int(cfg.get("reviewers_per_pr", 1)))
+    req_approvals = max(1, int(cfg.get("required_approvals", 1)))
+    return per_pr, req_approvals
+
+
+def auto_assign_categories() -> set[str]:
+    cfg = load_reviewer_config()
+    raw = cfg.get("auto_assign_categories")
+    if raw is None:
+        return {"new-task", "task-fix"}
+    return {str(x).strip().lower() for x in raw if str(x).strip()}
+
+
+def merge_maintainers() -> list[str]:
+    cfg = load_reviewer_config()
+    out: list[str] = []
+    seen: set[str] = set()
+    for u in cfg.get("merge_maintainers") or []:
+        s = str(u).strip()
+        if s and s.lower() not in seen:
+            seen.add(s.lower())
+            out.append(s)
+    return out
+
+
+def request_single_reviewer(repo: str, pr_number: int, rev: str, dry_run: bool = False) -> bool:
+    """Request one reviewer via REST API and verify GitHub actually added them."""
+    if dry_run:
+        return True
+    try:
+        resp = gh_api(
+            f"repos/{repo}/pulls/{pr_number}/requested_reviewers",
+            method="POST",
+            payload={"reviewers": [rev]},
+        )
+    except subprocess.CalledProcessError as exc:
+        detail = (exc.stderr or exc.stdout or "").strip()
+        print(f"::warning::Failed to request review from @{rev} on PR #{pr_number}: {detail}")
+        return False
+    requested = {
+        str((u or {}).get("login") or "").lower()
+        for u in ((resp or {}).get("requested_reviewers") or [])
+        if isinstance(u, dict)
+    }
+    if rev.lower() not in requested:
+        print(
+            f"::warning::GitHub did not add @{rev} to requested_reviewers on PR #{pr_number} "
+            "(likely pending collaborator invite / read-only permission); falling back."
+        )
+        return False
+    return True
+
+
+def sync_merge_assignees(
+    repo: str,
+    pr_number: int,
+    pr_author: str,
+    current_assignees: set[str],
+    target_state: str | None,
+    dry_run: bool = False,
+) -> None:
+    """Assign merge maintainers when ready-to-merge (sends GitHub email), and unassign otherwise."""
+    maintainers = [m for m in merge_maintainers() if m.lower() != pr_author.lower()]
+    if not maintainers:
+        return
+    cur_low = {a.lower(): a for a in current_assignees}
+    if target_state == "ready-to-merge":
+        for m in maintainers:
+            if m.lower() in cur_low:
+                continue
+            print(f"PR #{pr_number}: ready-to-merge -> assigning merge maintainer @{m}")
+            if not dry_run:
+                proc = subprocess.run(
+                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-assignee", m],
+                    text=True,
+                    capture_output=True,
+                )
+                if proc.returncode != 0:
+                    print(f"::warning::Failed to assign @{m} on PR #{pr_number}: {proc.stderr.strip()}")
+    else:
+        for m in maintainers:
+            actual = cur_low.get(m.lower())
+            if not actual:
+                continue
+            print(f"PR #{pr_number}: no longer ready-to-merge -> unassigning merge maintainer @{actual}")
+            if not dry_run:
+                proc = subprocess.run(
+                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--remove-assignee", actual],
+                    text=True,
+                    capture_output=True,
+                )
+                if proc.returncode != 0:
+                    print(f"::warning::Failed to unassign @{actual} on PR #{pr_number}: {proc.stderr.strip()}")
+
+
+def pick_reviewers(
+    task_id: str,
+    pr_author: str,
+    pr_number: int,
+    count: int | None = 1,
+    exclude: set[str] | None = None,
+) -> list[str]:
+    if count is not None and count <= 0:
+        return []
+    cfg = load_reviewer_config()
+    if not cfg:
+        return []
     prefix = task_id.split("-")[0]
-    pool: list[str] = list(cfg.get("domains", {}).get(prefix) or cfg.get("default") or [])
-    candidates = [u for u in pool if u and u.lower() != pr_author.lower()]
+    raw_pool: list[str] = list(cfg.get("domains", {}).get(prefix) or []) + list(cfg.get("default") or [])
+    excluded = {pr_author.lower()} | {u.lower() for u in (exclude or set())}
+    candidates: list[str] = []
+    seen: set[str] = set()
+    for u in raw_pool:
+        low = str(u).strip().lower()
+        if not low or low in excluded or low in seen:
+            continue
+        seen.add(low)
+        candidates.append(str(u).strip())
     if not candidates:
-        candidates = [u for u in (cfg.get("default") or []) if u and u.lower() != pr_author.lower()]
-    if not candidates:
-        return None
-    idx = int(hashlib.sha256(f"{prefix}:{pr_number}".encode()).hexdigest(), 16) % len(candidates)
-    return candidates[idx]
+        return []
+    start = int(hashlib.sha256(f"{prefix}:{pr_number}".encode()).hexdigest(), 16) % len(candidates)
+    take = len(candidates) if count is None else min(count, len(candidates))
+    return [candidates[(start + offset) % len(candidates)] for offset in range(take)]
 
 
 def set_queue_state(
@@ -105,10 +239,14 @@ def set_queue_state(
     current_labels: set[str],
     target_state: str | None,
     add_extra: list[str] | None = None,
+    remove_extra: list[str] | None = None,
     dry_run: bool = False,
 ) -> None:
     assert target_state is None or target_state in QUEUE_LABELS
     to_remove = [lbl for lbl in QUEUE_LABELS if lbl != target_state and lbl in current_labels]
+    for extra_rm in remove_extra or []:
+        if extra_rm in current_labels and extra_rm not in to_remove:
+            to_remove.append(extra_rm)
     to_add = [target_state] if target_state is not None and target_state not in current_labels else []
     for extra in add_extra or []:
         if extra not in current_labels and extra not in to_add:
@@ -117,17 +255,23 @@ def set_queue_state(
     for lbl in to_remove:
         print(f"PR #{pr_number}: removing label '{lbl}'")
         if not dry_run:
-            subprocess.run(
+            proc = subprocess.run(
                 ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--remove-label", lbl],
-                check=False,
+                text=True,
+                capture_output=True,
             )
+            if proc.returncode != 0:
+                print(f"::warning::Failed to remove label '{lbl}' on PR #{pr_number}: {proc.stderr.strip()}")
     if to_add:
         print(f"PR #{pr_number}: adding label(s) {to_add}")
         if not dry_run:
-            subprocess.run(
+            proc = subprocess.run(
                 ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-label", ",".join(to_add)],
-                check=False,
+                text=True,
+                capture_output=True,
             )
+            if proc.returncode != 0:
+                print(f"::warning::Failed to add label(s) {to_add} on PR #{pr_number}: {proc.stderr.strip()}")
 
 
 def unique_open_pr(repo: str, sha: str, head_repo: str, head_ref: str) -> int | None:
@@ -136,9 +280,8 @@ def unique_open_pr(repo: str, sha: str, head_repo: str, head_ref: str) -> int | 
         return None
     owner = head_repo.split("/", 1)[0]
     head_query = quote(f"{owner}:{head_ref}", safe="")
-    prs = gh_api(f"repos/{repo}/pulls?state=open&head={head_query}&per_page=100") or []
-    if not isinstance(prs, list) or len(prs) >= 100:
-        # Do not infer uniqueness from a partial page.
+    prs = gh_api(f"repos/{repo}/pulls?state=open&head={head_query}&per_page=100", paginate=True) or []
+    if not isinstance(prs, list):
         return None
     matches = [
         p["number"] for p in prs
@@ -151,12 +294,7 @@ def unique_open_pr(repo: str, sha: str, head_repo: str, head_ref: str) -> int | 
 
 
 def latest_pr_ci(repo: str, pr: dict) -> tuple[str | None, str]:
-    """Return the newest PR CI for this head, never a push or manual run.
-
-    GitHub leaves workflow_run.pull_requests empty for fork PRs, so match the
-    actual head repository/ref as well when the association is unavailable.
-    A completed action_required run has not evaluated the task yet.
-    """
+    """Return the newest PR CI for this head, never a push or manual run."""
     head = pr.get("head") or {}
     sha = head.get("sha")
     head_repo = (head.get("repo") or {}).get("full_name")
@@ -167,8 +305,6 @@ def latest_pr_ci(repo: str, pr: dict) -> tuple[str | None, str]:
         f"repos/{repo}/actions/workflows/ci.yml/runs?event=pull_request&head_sha={sha}&per_page=100"
     )
     runs = (response or {}).get("workflow_runs", [])
-    # With no GitHub association, SHA/ref/repository alone can still match
-    # multiple open PRs to different base branches. Fail closed in that case.
     unique = None
     if any(not run.get("pull_requests") for run in runs):
         unique = unique_open_pr(repo, sha, head_repo, head_ref)
@@ -194,29 +330,40 @@ def latest_pr_ci(repo: str, pr: dict) -> tuple[str | None, str]:
     return conclusion, url
 
 
-def latest_human_review_state(repo: str, pr_number: int, pr_author: str, head_sha: str) -> tuple[str | None, int]:
-    reviews = gh_api(f"repos/{repo}/pulls/{pr_number}/reviews?per_page=100") or []
-    latest_by_user: dict[str, str] = {}
+def latest_human_review_state(
+    repo: str,
+    pr_number: int,
+    pr_author: str,
+    head_sha: str,
+    required_approvals: int = 1,
+    eligible_roster: set[str] | None = None,
+) -> tuple[str | None, int, list[str], list[str]]:
+    reviews = gh_api(f"repos/{repo}/pulls/{pr_number}/reviews?per_page=100", paginate=True) or []
+    roster = eligible_roster if eligible_roster is not None else configured_reviewer_logins()
+    latest_by_user: dict[str, tuple[str, str]] = {}
     for r in reviews:  # type: ignore[union-attr]
         user = (r.get("user") or {}).get("login") or ""
         utype = (r.get("user") or {}).get("type") or ""
         state = r.get("state") or ""
+        assoc = str(r.get("author_association") or "").upper()
         if not user or user.lower() == pr_author.lower() or utype == "Bot" or user.endswith("[bot]"):
             continue
+        low = user.lower()
+        # Only count configured reviewers or repository collaborators/owners/members
+        if low not in roster and assoc not in ELIGIBLE_ASSOCIATIONS:
+            continue
         if state in {"APPROVED", "CHANGES_REQUESTED", "DISMISSED"}:
-            # A review on an older commit must not qualify the new head, nor
-            # leave its previous approval active after a later dismissal.
             if state == "DISMISSED" or r.get("commit_id") != head_sha:
-                latest_by_user.pop(user, None)
+                latest_by_user.pop(low, None)
             else:
-                latest_by_user[user] = state
-    if not latest_by_user:
-        return None, 0
-    if "CHANGES_REQUESTED" in latest_by_user.values():
-        return "CHANGES_REQUESTED", len(latest_by_user)
-    if "APPROVED" in latest_by_user.values():
-        return "APPROVED", len(latest_by_user)
-    return None, len(latest_by_user)
+                latest_by_user[low] = (user, state)
+    approvers = [u for u, st in latest_by_user.values() if st == "APPROVED"]
+    decisive_users = [u for u, _ in latest_by_user.values()]
+    if any(st == "CHANGES_REQUESTED" for _, st in latest_by_user.values()):
+        return "CHANGES_REQUESTED", len(approvers), approvers, decisive_users
+    if len(approvers) >= required_approvals:
+        return "APPROVED", len(approvers), approvers, decisive_users
+    return None, len(approvers), approvers, decisive_users
 
 
 def fetch_remote_task_toml(repo: str, head_sha: str, task_id: str) -> dict | None:
@@ -235,10 +382,14 @@ def upsert_sticky_overview(
     pr_number: int,
     head_sha: str,
     touched_tasks: list[str],
+    category_label: str | None,
     ci_conclusion: str | None,
     ci_run_url: str,
     queue_state: str,
-    assigned_reviewer: str | None,
+    assigned_reviewers: list[str],
+    approval_count: int = 0,
+    required_approvals: int = 1,
+    capacity_warning: str = "",
     dry_run: bool = False,
 ) -> None:
     short_sha = head_sha[:7]
@@ -266,8 +417,13 @@ def upsert_sticky_overview(
         f"| **Automated CI** | {ci_badge} |",
         f"| **Queue State** | `{queue_state}` |",
     ]
-    if assigned_reviewer:
-        lines.append(f"| **Reviewer** | @{assigned_reviewer} |")
+    if assigned_reviewers:
+        label_title = "Reviewer" if len(assigned_reviewers) == 1 else "Reviewers"
+        lines.append(f"| **{label_title}** | {', '.join(f'@{u}' for u in assigned_reviewers)} |")
+    if required_approvals > 1:
+        lines.append(f"| **Approvals** | `{approval_count} / {required_approvals}` |")
+    if capacity_warning:
+        lines.append(f"| **Routing Notice** | {capacity_warning} |")
 
     if len(touched_tasks) == 1:
         tid = touched_tasks[0]
@@ -281,15 +437,21 @@ def upsert_sticky_overview(
             lines.append(
                 f"| **Source & License** | `{meta.get('source_platform', '-')}` · `{meta.get('source_id', '-')}` · `{meta.get('source_license', '-')}` |"
             )
+    elif category_label == "task-fix":
+        lines.append(f"| **Touched Tasks ({len(touched_tasks)})** | `{', '.join(touched_tasks)}` (`task-fix` batch) |")
     else:
         lines.append(f"| **Touched Tasks ({len(touched_tasks)})** | `{', '.join(touched_tasks)}` ⚠️ (1 PR = 1 Task required) |")
 
     body = "\n".join(lines) + "\n"
 
-    comments = gh_api(f"repos/{repo}/issues/{pr_number}/comments?per_page=100") or []
+    comments = gh_api(f"repos/{repo}/issues/{pr_number}/comments?per_page=100", paginate=True) or []
     existing_id = None
     for c in comments:  # type: ignore[union-attr]
-        if STICKY_MARKER in (c.get("body") or ""):
+        cuser = c.get("user") or {}
+        clogin = (cuser.get("login") or "").lower()
+        ctype = cuser.get("type") or ""
+        is_bot_owner = (clogin == "github-actions[bot]") or (ctype == "Bot") or (not clogin)
+        if is_bot_owner and STICKY_MARKER in (c.get("body") or ""):
             existing_id = c["id"]
             break
 
@@ -315,44 +477,84 @@ def handle_pr(
         print(f"PR #{pr_number} is not open; skipping.")
         return
 
+    current_labels = {lbl["name"] for lbl in (pr.get("labels") or [])}
     pr_author = (pr.get("user") or {}).get("login") or ""
+    if pr.get("draft"):
+        draft_assignees = {u["login"] for u in (pr.get("assignees") or []) if u.get("login")}
+        sync_merge_assignees(repo, pr_number, pr_author, draft_assignees, target_state=None, dry_run=dry_run)
+        if any(lbl in current_labels for lbl in QUEUE_LABELS):
+            print(f"PR #{pr_number} is a draft; clearing stale queue labels.")
+            set_queue_state(repo, pr_number, current_labels, target_state=None, dry_run=dry_run)
+        else:
+            print(f"PR #{pr_number} is a draft; skipping queue routing until marked ready.")
+        return
+
     head_sha = (pr.get("head") or {}).get("sha") or ""
     if event_kind == "ci_completed" and ci_head_sha and ci_head_sha != head_sha:
         print(f"PR #{pr_number}: stale CI event for {ci_head_sha[:7]}; current head is {head_sha[:7]}, skipping.")
         return
-    current_labels = {lbl["name"] for lbl in (pr.get("labels") or [])}
-    requested_reviewers = [u["login"] for u in (pr.get("requested_reviewers") or [])]
 
-    files = gh_api(f"repos/{repo}/pulls/{pr_number}/files?per_page=100") or []
+    files = gh_api(f"repos/{repo}/pulls/{pr_number}/files?per_page=100", paginate=True) or []
+    filenames = [f["filename"] for f in files]  # type: ignore[union-attr]
     touched_tasks = sorted(
         {
-            f["filename"].split("/")[1]
-            for f in files  # type: ignore[union-attr]
-            if f["filename"].startswith("tasks/") and len(f["filename"].split("/")) >= 3
+            fn.split("/")[1]
+            for fn in filenames
+            if fn.startswith("tasks/") and len(fn.split("/")) >= 3
         }
     )
-    if not touched_tasks and "infra" in current_labels:
-        print(f"PR #{pr_number} is an infra/docs PR; skipping task queue routing.")
-        return
+    outside_task_files = [fn for fn in filenames if not (fn.startswith("tasks/") and len(fn.split("/")) >= 3)]
+
     if not touched_tasks:
-        print(f"PR #{pr_number} touches no task directories; skipping.")
+        if filenames:
+            current = gh_api(f"repos/{repo}/pulls/{pr_number}")
+            if isinstance(current, dict) and current.get("state") == "open" and (current.get("head") or {}).get("sha") == head_sha:
+                cur_lbls = {lbl["name"] for lbl in (current.get("labels") or [])}
+                set_queue_state(
+                    repo,
+                    pr_number,
+                    cur_lbls,
+                    target_state=None,
+                    add_extra=["infra"],
+                    remove_extra=["new-task", "task-fix"],
+                    dry_run=dry_run,
+                )
+        print(f"PR #{pr_number} is an infra/docs PR; skipping task queue routing.")
         return
 
     frozen_ids = load_frozen_ids()
-    is_new_task = all(tid not in frozen_ids for tid in touched_tasks) and ("task-fix" not in current_labels)
-    extra_labels = ["new-task"] if is_new_task else []
+    all_frozen = bool(frozen_ids) and all(tid in frozen_ids for tid in touched_tasks) and not outside_task_files
+    none_frozen = all(tid not in frozen_ids for tid in touched_tasks) and not outside_task_files
 
-    # Every trigger (including manual sync and review events) reconciles the
-    # live PR, not a claimed success in an event payload or an old review.
+    if all_frozen:
+        category_label: str | None = "task-fix"
+        remove_cat = ["new-task", "infra"]
+    elif none_frozen:
+        category_label = "new-task"
+        remove_cat = ["task-fix", "infra"]
+    else:
+        category_label = None
+        remove_cat = []
+    extra_labels = [category_label] if category_label else []
+
+    reviewers_per_pr, required_approvals = reviewer_policy()
+    roster = configured_reviewer_logins()
+
     ci_conclusion, ci_run_url = latest_pr_ci(repo, pr)
-    chosen = requested_reviewers[0] if requested_reviewers else None
-    verdict, review_count = latest_human_review_state(repo, pr_number, pr_author, head_sha)
+    verdict, approval_count, approvers, decisive_users = latest_human_review_state(
+        repo,
+        pr_number,
+        pr_author,
+        head_sha,
+        required_approvals=required_approvals,
+        eligible_roster=roster,
+    )
     if ci_conclusion is None:
         target = "waiting-on-author" if verdict == "CHANGES_REQUESTED" else None
     elif ci_conclusion != "success":
         target = "waiting-on-author"
     else:
-        if event_kind == "review_requested":
+        if event_kind == "review_requested" and verdict != "APPROVED":
             target = "waiting-on-reviewer"
         elif verdict == "APPROVED":
             target = "ready-to-merge"
@@ -361,34 +563,93 @@ def handle_pr(
         else:
             target = "waiting-on-reviewer"
 
-    # The head may have advanced while we fetched files, runs and reviews.
+    # Re-read PR right before mutating to guard against head advancement or draft toggle.
     current = gh_api(f"repos/{repo}/pulls/{pr_number}")
-    if not isinstance(current, dict) or current.get("state") != "open" or (current.get("head") or {}).get("sha") != head_sha:
-        print(f"PR #{pr_number}: head changed during reconciliation; skipping.")
+    if (
+        not isinstance(current, dict)
+        or current.get("state") != "open"
+        or current.get("draft")
+        or (current.get("head") or {}).get("sha") != head_sha
+    ):
+        print(f"PR #{pr_number}: state/head changed during reconciliation; skipping.")
         return
 
     current_labels = {lbl["name"] for lbl in (current.get("labels") or [])}
+    current_assignees = {u["login"] for u in (current.get("assignees") or []) if u.get("login")}
     requested_reviewers = [u["login"] for u in (current.get("requested_reviewers") or [])]
-    chosen = requested_reviewers[0] if requested_reviewers else None
-    set_queue_state(repo, pr_number, current_labels, target_state=target, add_extra=extra_labels, dry_run=dry_run)
-    if ci_conclusion == "success" and target == "waiting-on-reviewer" and not requested_reviewers and review_count == 0 and len(touched_tasks) == 1:
-        chosen = pick_reviewer(touched_tasks[0], pr_author=pr_author, pr_number=pr_number)
-        if chosen:
-            print(f"PR #{pr_number}: CI green -> requesting review from @{chosen}")
-            if not dry_run:
-                subprocess.run(
-                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-reviewer", chosen],
-                    check=False,
-                )
+
+    set_queue_state(
+        repo,
+        pr_number,
+        current_labels,
+        target_state=target,
+        add_extra=extra_labels,
+        remove_extra=remove_cat,
+        dry_run=dry_run,
+    )
+    sync_merge_assignees(
+        repo,
+        pr_number,
+        pr_author=pr_author,
+        current_assignees=current_assignees,
+        target_state=target,
+        dry_run=dry_run,
+    )
+
+    is_assignable_scope = (len(touched_tasks) == 1) or (category_label == "task-fix")
+    auto_assign_enabled = (category_label is not None) and (category_label in auto_assign_categories())
+    engaged_low = {u.lower() for u in requested_reviewers} | {u.lower() for u in decisive_users}
+    needed_slots = max(0, reviewers_per_pr - len(engaged_low))
+    newly_requested: list[str] = []
+    capacity_warning = ""
+
+    if (
+        ci_conclusion == "success"
+        and target == "waiting-on-reviewer"
+        and is_assignable_scope
+        and auto_assign_enabled
+        and needed_slots > 0
+    ):
+        candidates = pick_reviewers(
+            touched_tasks[0],
+            pr_author=pr_author,
+            pr_number=pr_number,
+            count=None,
+            exclude=engaged_low,
+        )
+        for rev in candidates:
+            if len(newly_requested) >= needed_slots:
+                break
+            print(f"PR #{pr_number}: CI green -> requesting review from @{rev}")
+            if request_single_reviewer(repo, pr_number, rev, dry_run=dry_run):
+                newly_requested.append(rev)
+        if len(engaged_low) + len(newly_requested) < reviewers_per_pr:
+            capacity_warning = (
+                f"Only {len(engaged_low) + len(newly_requested)}/{reviewers_per_pr} eligible reviewers assigned "
+                "(check `.github/reviewers.toml` & repo collaborator access)"
+            )
+            print(f"::warning::PR #{pr_number}: {capacity_warning}")
+
+    display_reviewers: list[str] = []
+    seen_disp: set[str] = set()
+    for u in [*requested_reviewers, *newly_requested, *approvers]:
+        if u.lower() not in seen_disp:
+            seen_disp.add(u.lower())
+            display_reviewers.append(u)
+
     upsert_sticky_overview(
         repo,
         pr_number,
         head_sha=head_sha,
         touched_tasks=touched_tasks,
+        category_label=category_label,
         ci_conclusion=ci_conclusion,
         ci_run_url=ci_run_url,
         queue_state=target or "pending-ci",
-        assigned_reviewer=chosen,
+        assigned_reviewers=display_reviewers,
+        approval_count=approval_count,
+        required_approvals=required_approvals,
+        capacity_warning=capacity_warning,
         dry_run=dry_run,
     )
 
