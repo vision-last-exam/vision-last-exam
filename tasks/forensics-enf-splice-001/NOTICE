@@ -1,0 +1,27 @@
+Attribution & License Notice for forensics-enf-splice-001
+=========================================================
+
+Source Dataset:
+  ENF Moving Video Database
+  Zenodo Record: https://doi.org/10.5281/zenodo.3549379
+
+Original Creators & Reference Paper:
+  Samuel Fernández-Menduiña and Fernando Pérez-González (2020).
+  Dataset: "ENF Moving Video Database" [Data set], Zenodo.
+  https://doi.org/10.5281/zenodo.3549379
+  Companion Paper: F. Pérez-González, S. Fernández-Menduiña, "Temporal
+  Localization of Non-Static Digital Videos Using the Electrical Network
+  Frequency," IEEE Signal Processing Letters, 2020.
+
+License:
+  Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for This Benchmark Task:
+  1. Extracted 8 stationary zero-face 512x720 video segments (preserving all 720
+     native vertical rolling-shutter scanlines at 30.0 fps, 240 frames = 8.0 s each)
+     from verified indoor AC-lit recordings, stripped audio and container metadata,
+     and anonymized filenames (`clip_01.mp4` .. `clip_08.mp4`).
+  2. Retained 4 continuous uncut segments and introduced controlled (3m + 1)-frame
+     excisions in 4 segments to create forensic rolling-shutter optical ENF
+     phase-discontinuity test cases.

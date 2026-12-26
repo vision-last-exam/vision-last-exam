@@ -1,0 +1,85 @@
+{
+  "total_asset_mib": 20.119,
+  "clips": [
+    {
+      "clip_id": "clip_01",
+      "source_clip": "MOV2_20190507_233129A_t025_d60",
+      "crop_x0": 506,
+      "start_frame": 60,
+      "splice_frame": 134,
+      "excised_frames": 4,
+      "gt_alias_freq_hz": 10.0288,
+      "size_bytes": 2361917
+    },
+    {
+      "clip_id": "clip_02",
+      "source_clip": "MOV1_20190505_110016A_t400_d18",
+      "crop_x0": 30,
+      "start_frame": 20,
+      "splice_frame": null,
+      "excised_frames": 0,
+      "gt_alias_freq_hz": 10.0289,
+      "size_bytes": 3155413
+    },
+    {
+      "clip_id": "clip_03",
+      "source_clip": "MOV1_20190505_100348A_t180_d18",
+      "crop_x0": 0,
+      "start_frame": 30,
+      "splice_frame": 156,
+      "excised_frames": 4,
+      "gt_alias_freq_hz": 9.9873,
+      "size_bytes": 2367218
+    },
+    {
+      "clip_id": "clip_04",
+      "source_clip": "MOV2_20190507_233129A_t025_d60",
+      "crop_x0": 506,
+      "start_frame": 520,
+      "splice_frame": null,
+      "excised_frames": 0,
+      "gt_alias_freq_hz": 10.0427,
+      "size_bytes": 2379525
+    },
+    {
+      "clip_id": "clip_05",
+      "source_clip": "MOV1_20190505_110016A_t036_d60",
+      "crop_x0": 384,
+      "start_frame": 600,
+      "splice_frame": 98,
+      "excised_frames": 7,
+      "gt_alias_freq_hz": 9.985,
+      "size_bytes": 2941784
+    },
+    {
+      "clip_id": "clip_06",
+      "source_clip": "MOV1_20190505_100348A_t180_d18",
+      "crop_x0": 0,
+      "start_frame": 275,
+      "splice_frame": null,
+      "excised_frames": 0,
+      "gt_alias_freq_hz": 9.9955,
+      "size_bytes": 2359439
+    },
+    {
+      "clip_id": "clip_07",
+      "source_clip": "MOV1_20190505_110016A_t400_d18",
+      "crop_x0": 30,
+      "start_frame": 275,
+      "splice_frame": 171,
+      "excised_frames": 4,
+      "gt_alias_freq_hz": 10.0444,
+      "size_bytes": 3156340
+    },
+    {
+      "clip_id": "clip_08",
+      "source_clip": "MOV2_20190507_233129A_t025_d60",
+      "crop_x0": 506,
+      "start_frame": 980,
+      "splice_frame": null,
+      "excised_frames": 0,
+      "gt_alias_freq_hz": 10.0763,
+      "size_bytes": 2374440
+    }
+  ]
+}
