@@ -19,10 +19,10 @@
 
 审题人将在 CI 通过后按 **4 个维度** 评估新任务，动手造题前请先确认满足以下核心要求：
 
-- **定位清晰、拒绝换皮：** 准确归类 Domain（欢迎先开 `[Idea]` Issue 提报 12 域之外的新领域）与 Capability（微感知 / 超容量 / 超解码），核心视觉瓶颈须有实质新意，不接收同母题换皮。
-- **难度足够：** 本质难倒允许慢放逐帧的人类观察者，且在严格断网下实测 **≥ 1 个顶级前沿模型**（`Claude Opus 5.6 xhigh` 或 `GPT-6.3 Astra xhigh`）未通过（`reward = 0`），失分源于视觉/推理瓶颈而非题面歧义。
+- **定位准确与原创性：** 准确归类 Domain（开拓 12 域之外的新领域请先提交 `[Idea]` Issue）与 Capability（微感知 / 超容量 / 超解码），核心视觉瓶颈须具实质新意，不接收同质化变体。
+- **难度门槛：** 超越允许不限时慢放与逐帧查看的人类观察者上限，且在严格断网条件下实测 **≥ 1 个前沿旗舰模型**（`Claude Opus 5.6 xhigh` 或 `GPT-6.3 Astra xhigh`）未通过（`reward = 0`），失分源于视觉或推理瓶颈而非题面歧义。
 - **理论可解与客观真值：** 断网下仅凭 `/workspace/` 素材与 `instruction.md` 存在闭合推理链路，真值来自独立客观测量；**PR 必交 3–4 句 `Solvability Reason`**（写清信息源、提取方法、唯一性与容差依据）。
-- **防 Hack 与判分严谨：** 零泄露、随机打乱样本标签顺序（盲猜基线 `0` 分，离散题随机猜对率 `< 5%`）；判分脚本严格二值 `{0, 1}`，不得提前 `round()` 翻转边界，拒收缺项、重复键、空格撞键与多余映射，畸形输入退出 `0` 并给 `0` 分。
+- **防作弊与判分严谨性：** 零泄露、随机打乱样本标签顺序（纯文本无视觉基线 `0` 分，离散题随机猜测通过率 `< 5%`）；判分脚本严格二值 `{0, 1}`，不得提前 `round()` 翻转边界，拒收缺项、重复键、去空白键冲突与多余映射，畸形输入退出 `0` 并输出 `reward = 0`。
 
 ### 目录结构（Harbor 1.4）
 
@@ -107,7 +107,7 @@ harbor run -p tasks/<task-id> --agent oracle     # 须稳定获得 1.0
 harbor run -p tasks/<task-id> --agent nop        # 须稳定获得 0.0
 ```
 
-提交新任务 PR 时，请在 PR 描述（或 `authoring/` 目录）中附上 **3–4 句 `Solvability Reason`**，以及至少 **1 个顶级前沿模型**（`Claude Opus 5.6 xhigh` 或 `GPT-6.3 Astra xhigh`）在断网下的失败日志与简要归因，证实失分源于视觉或推理瓶颈而非题面歧义。
+提交新任务 PR 时，请在 PR 描述（或 `authoring/` 目录）中附上 **定位与差异说明**（`domain`、`capability` 及与现有题库的差异）、**3–4 句 `Solvability Reason`**，以及至少 **1 个前沿旗舰模型**（`Claude Opus 5.6 xhigh` 或 `GPT-6.3 Astra xhigh`）在断网下的失败日志与简要归因，证实失分源于视觉或推理瓶颈而非题面歧义。
 
 ## 2. 修复现有任务（`task-fix`）
 
@@ -115,12 +115,12 @@ harbor run -p tasks/<task-id> --agent nop        # 须稳定获得 0.0
 
 - **`v0.1.x` 接收范围：** 不改变真值、输入媒体与原定判分语义的修复，包括防崩溃加固、浮点与类型边界修正、元数据勘误及补齐题面遗漏的容差说明。CI 默认阻止修改冻结任务的 `environment/assets/` 与真值文件。
 - **纳入 `v0.2` 规划：** 涉及补充标定参照物、更换素材、调整原定判分标准或淘汰欠定任务的建议，请通过 Issue 登记，统一在 `v0.2` 批次处理，以维持 `v0.1` 榜单结果的可比性。
-- 跨多题的同类机械性修复应整合为单个 `task-fix` PR，并关联对应 Issue（如 `Fixes #123`）。
+- 跨多题的同类机械性修复应整合为单个 `task-fix` PR，关联对应 Issue（如 `Fixes #123`），并在 PR 描述中附问题复现说明与改动范围说明（确认未引入新泄露或破坏既有合法解）。
 
 ## 3. 审核与发版流程
 
 1. **自动化门禁：** PR 创建或更新后，工作流将自动标注 `new-task`、`task-fix` 或 `infra`，运行静态规范校验与 `harbor==0.31.0` `oracle`/`nop` 验证，并更新置顶状态概览卡（首次从 Fork 提交的 PR 需维护者在 GitHub Actions 页面批准后启动 CI；Draft PR 与纯 `infra` PR 不进入审题指派队列）。在自动化检查全部通过前，系统不会通知审题人。
-2. **双人审题（`2 / 2`）：** CI 通过后，PR 自动标记为 `waiting-on-reviewer`，系统依据 `.github/reviewers.toml` 按学科指派 2 位审题人。当最新 commit 获得 2 位具备权限审题人的 Approve 后，状态转为 `ready-to-merge`，由维护者通过 `Squash and merge` 合入 `main`。
+2. **双人审题（`2 / 2`）：** CI 通过后，PR 自动标记为 `waiting-on-reviewer`，系统依据 `.github/reviewers.toml` 按学科指派 2 位审题人。若作者推送新 commit，CI 将重新运行，旧提交上的审批不再计入最新 commit 的放行条件。当最新 commit 获得 2 位具备权限审题人的 Approve 后，状态转为 `ready-to-merge`，由维护者通过 `Squash and merge` 合入 `main`（含 `> 30 MiB` 媒体时同步合入对应的 HF Dataset PR）。
 3. **批次发版：** 合入 `main` 的新任务进入 `v0.2+` 候选池，按版本周期统一开展全量模型评测、更新 `registry.json` 并发布正式 GitHub Release。
 
 ## 4. 公开署名与共同作者规则

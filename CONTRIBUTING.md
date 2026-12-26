@@ -19,8 +19,8 @@ Contributors may open a Pull Request directly, or submit an Idea Issue beforehan
 
 Once CI passes, reviewers evaluate new tasks across **4 criteria**. Verify all four before authoring:
 
-- **Clear positioning, no reskins:** Assign the exact Domain (open an `[Idea]` Issue first to propose a new domain outside the existing 12) and Capability (Micro-Perception / Hyper-Capacity / Super-Decoding). Core visual bottlenecks must be genuinely novel—reskins of existing templates are rejected.
-- **Superhuman & frontier-unsolved:** Must defeat trained humans even with unlimited pausing/frame-stepping, and fail (`reward = 0`) under airgapped execution on **>= 1 flagship frontier model** (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`) due to visual/reasoning limits rather than prompt ambiguity.
+- **Task positioning & originality:** Assign the exact Domain (open an `[Idea]` Issue first to propose a new domain outside the existing 12) and Capability (Micro-Perception / Hyper-Capacity / Super-Decoding). Core visual bottlenecks must be genuinely novel—near-duplicate variants of existing templates are not accepted.
+- **Difficulty threshold:** Must exceed trained human limits even with unlimited pausing and frame-stepping, and fail (`reward = 0`) under airgapped execution on **>= 1 flagship frontier model** (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`) due to visual or reasoning limits rather than prompt ambiguity.
 - **Well-posed solvability & objective GT:** Under airgapped execution, `/workspace/` assets and `instruction.md` must support a closed deterministic reasoning chain anchored in independent objective measurements. **Every new-task PR must include a 3–4 sentence `Solvability Reason`** (information source, extraction method, uniqueness & tolerance justification).
 - **Anti-cheat & verifier rigor:** Zero metadata/prompt leaks, truly shuffled label orders (blind text-only baseline scores `0`, random-guess chance `< 5%`), strict binary `{0, 1}` grading with no pre-threshold rounding flips, rejection of missing/duplicate/whitespace-colliding/extra keys, and crash-free `reward = 0` on malformed inputs.
 
@@ -107,7 +107,7 @@ harbor run -p tasks/<task-id> --agent oracle     # must score 1.0
 harbor run -p tasks/<task-id> --agent nop        # must score 0.0
 ```
 
-For new tasks, include a **3–4 sentence `Solvability Reason`** plus airgapped failure logs and brief attribution from **>= 1 flagship frontier model** (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`, in the PR body or `authoring/`) confirming failures stem from visual/reasoning limits rather than prompt ambiguity.
+For new tasks, include a **positioning & novelty note** (`domain`, `capability`, and difference from existing tasks), a **3–4 sentence `Solvability Reason`**, and airgapped failure logs with brief attribution from **>= 1 flagship frontier model** (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`, in the PR body or `authoring/`) confirming failures stem from visual or reasoning limits rather than prompt ambiguity.
 
 ## 2. Fixing Existing Tasks (`task-fix`)
 
@@ -115,12 +115,12 @@ For new tasks, include a **3–4 sentence `Solvability Reason`** plus airgapped 
 
 - **In scope for `v0.1.x`:** Verifier crash guards, float/type boundary bugs, metadata fixes, or disclosing omitted pass thresholds without changing ground truth, media, or intended grading semantics. CI blocks changes to frozen `v0.1` `environment/assets/` and ground-truth files by default.
 - **Deferred to `v0.2`:** Adding calibration anchors, replacing media, changing intended grading criteria, or retiring underdetermined tasks. Track these in Issues for batched `v0.2` updates so `v0.1` scores stay comparable.
-- Batch same-class mechanical repairs into one `task-fix` PR linked to the Issue (`Fixes #123`).
+- Batch same-class mechanical repairs into one `task-fix` PR linked to the Issue (`Fixes #123`), with minimal reproduction steps and a scope note confirming no new leaks or regressions to valid solutions.
 
 ## 3. Review & Release Flow
 
 1. **Automated checks:** Opening or updating a PR automatically applies `new-task`, `task-fix`, or `infra`, runs static validation and `harbor==0.31.0` `oracle`/`nop` trials, and updates the sticky overview card. First-time fork PRs require maintainer approval in GitHub Actions before CI executes; draft PRs and `infra`-only PRs do not enter task reviewer routing. Reviewers are not notified until all automated checks pass.
-2. **Two-reviewer sign-off (`2 / 2`):** Once CI passes, the PR receives the `waiting-on-reviewer` label and is assigned to 2 domain reviewers from `.github/reviewers.toml`. Upon receiving 2 eligible reviewer approvals on the current head commit, the PR transitions to `ready-to-merge` and is merged into `main` via `Squash and merge`.
+2. **Two-reviewer sign-off (`2 / 2`):** Once CI passes, the PR receives the `waiting-on-reviewer` label and is assigned to 2 domain reviewers from `.github/reviewers.toml`. Pushing a new commit re-runs CI and requires fresh review confirmation on the latest head commit. Upon receiving 2 eligible reviewer approvals on the current head commit, the PR transitions to `ready-to-merge` and is merged into `main` via `Squash and merge` (merging the paired HF Dataset PR alongside it if the task uses `> 30 MiB` media).
 3. **Batched releases:** Merged new tasks enter the `main` staging pool for `v0.2+`, and are released in scheduled batches alongside full-model leaderboard evaluations, an updated `registry.json`, and an official GitHub Release.
 
 ## 4. Public Attribution & Co-Authorship
