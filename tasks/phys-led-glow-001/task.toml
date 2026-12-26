@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-led-glow-001"
+version = "0.1.0"
+description = "Recover optical pulse onsets from indirect light."
+keywords = ["vle", "superhuman-vision", "optical-signaling", "indirect-light", "temporal-localization"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "github"
+source_id = "13thrule/led-data-transmission@b64de4832e5cbe79743fbca596d97f673b201688/demo.mp4"
+source_license = "No explicit upstream license. Redistribution permission unconfirmed."
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "384x192"
+video_fps = 20.0
+video_duration_sec = 30.850000000
+reward_rule = "Binary pass/fail. Every onsets entry must be within 1 of its reference in order, with exact array length. Entries must strictly increase."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
