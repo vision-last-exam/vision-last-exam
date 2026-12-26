@@ -1,0 +1,13 @@
+Third-Party Dataset Attribution & License Notice
+================================================
+
+Task ID: vle/trans-spacecraft-pose-001
+Dataset: SPEED+ (Next-Generation Spacecraft Pose Estimation Dataset) — TRON Hardware-in-the-Loop Lightbox & Sunlamp Domains
+Upstream Host: Stanford Digital Repository (https://purl.stanford.edu/wv398fc4383, DOI: 10.25740/wv398fc4383)
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA-4.0)
+
+Mandatory Citation:
+T. H. Park, M. Martens, G. Lecuyer, D. Izzo, and S. D'Amico, "SPEED+: Next-Generation
+Dataset for Spacecraft Pose Estimation across Domain Gap," in Proc. IEEE Aerospace
+Conference (AERO), Big Sky, MT, USA, Mar. 2022, pp. 1-15.
+DOI: 10.1109/AERO53065.2022.9843439

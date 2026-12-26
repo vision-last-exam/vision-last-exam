@@ -1,0 +1,50 @@
+{
+  "maneuvers": {
+    "ref_01": {
+      "matched_target": "target_D",
+      "relative_rotation_deg": 10.5309,
+      "target_range_m": 3.0305,
+      "radial_motion": "approaching",
+      "ref_range_m": 4.2387
+    },
+    "ref_02": {
+      "matched_target": "target_F",
+      "relative_rotation_deg": 9.8496,
+      "target_range_m": 3.0437,
+      "radial_motion": "receding",
+      "ref_range_m": 2.6772
+    },
+    "ref_03": {
+      "matched_target": "target_B",
+      "relative_rotation_deg": 7.8638,
+      "target_range_m": 3.2625,
+      "radial_motion": "approaching",
+      "ref_range_m": 3.7502
+    },
+    "ref_04": {
+      "matched_target": "target_E",
+      "relative_rotation_deg": 12.3783,
+      "target_range_m": 3.806,
+      "radial_motion": "receding",
+      "ref_range_m": 2.884
+    },
+    "ref_05": {
+      "matched_target": "target_A",
+      "relative_rotation_deg": 18.7315,
+      "target_range_m": 3.0667,
+      "radial_motion": "approaching",
+      "ref_range_m": 3.7407
+    },
+    "ref_06": {
+      "matched_target": "target_C",
+      "relative_rotation_deg": 9.9661,
+      "target_range_m": 4.1389,
+      "radial_motion": "receding",
+      "ref_range_m": 3.3119
+    }
+  },
+  "tolerances": {
+    "rotation_abs_deg": 4.0,
+    "range_abs_m": 0.3
+  }
+}
