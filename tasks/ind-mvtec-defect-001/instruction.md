@@ -22,6 +22,8 @@ Each image is either **defect-free** (`status = "good"`, `defect_type = "none"`,
 
 For every defective image, also localize the defect by reporting a single pixel coordinate `[x, y]` (`0 <= x < 1024`, `0 <= y < 1024`, origin at top-left, `x` rightward, `y` downward) falling on the defective region.
 
+**Scoring:** A binary reward of 1 requires all 10 items to match the exact status and defect type. Every defect-free item must include `"point": null`. For defective items, the point is rounded to the nearest integer pixel (ties to even), checked against the image bounds, and must lie within the ground-truth defect mask or its Euclidean 16-pixel dilation (inclusive). Any incorrect item gives reward 0.
+
 Write `/workspace/answer.json` with this exact JSON schema:
 
 ```json

@@ -44,6 +44,8 @@ def main():
         if ps != g["status"] or pd != g["defect_type"]:
             details[iid] = f"mismatch pred=({ps},{pd}) gt=({g['status']},{g['defect_type']})"; continue
         if g["status"] == "good":
+            if "point" not in p or p["point"] is not None:
+                details[iid] = "expected_null_point"; continue
             correct += 1; details[iid] = "OK (good)"; continue
         pt = p.get("point")
         if not (isinstance(pt, list) and len(pt) == 2):
