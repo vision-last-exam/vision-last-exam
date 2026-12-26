@@ -32,7 +32,7 @@ Write your final answer to `/workspace/answer.json` using the exact JSON schema 
 }
 ```
 
-Provide all 12 entries (`call_id` 1 through 12), each with `"caller"` equal to `"left"` or `"right"`.
+Provide exactly one entry per call, using each integer `call_id` from 1 through 12 exactly once (as a JSON integer, not a string, boolean, or a number written with a decimal point or exponent), in any order. Each `"caller"` must be a string equal to `"left"` or `"right"`.
 
 Requirements:
 - Exact match across all **12 / 12** calls is required for `reward = 1.0`; any error yields `reward = 0.0`.

@@ -42,12 +42,25 @@ def main():
     pred_map = {}
     for item in items:
         if not isinstance(item, dict) or "call_id" not in item or "caller" not in item:
-            continue
-        try:
-            cid = int(item["call_id"])
-        except Exception:
-            continue
-        val = str(item["caller"]).strip().lower()
+            write_outputs(Path(args.reward), Path(args.report), 0.0,
+                          {"reward": 0, "reason": "malformed call entry"})
+            return
+        cid = item["call_id"]
+        # The submitted schema uses integer IDs. bool is a subclass of int,
+        # so an isinstance check would incorrectly accept true as call 1.
+        if type(cid) is not int:
+            write_outputs(Path(args.reward), Path(args.report), 0.0,
+                          {"reward": 0, "reason": "call_id must be a JSON integer"})
+            return
+        if cid in pred_map:
+            write_outputs(Path(args.reward), Path(args.report), 0.0,
+                          {"reward": 0, "reason": f"duplicate call_id: {cid}"})
+            return
+        if not isinstance(item["caller"], str):
+            write_outputs(Path(args.reward), Path(args.report), 0.0,
+                          {"reward": 0, "reason": "caller must be a string"})
+            return
+        val = item["caller"].strip().lower()
         pred_map[cid] = val
 
     if set(pred_map.keys()) != set(ref.keys()):
