@@ -135,6 +135,9 @@ class QueueWorkflowTests(unittest.TestCase):
             meta_dir.mkdir()
             ctx_target = (meta_dir / "context.json") if use_isolated_meta_dir else (root / "context.json")
             ctx_target.write_text(json.dumps({"pr_number": 42, "review_state": review_state}))
+            pr_meta_dir = root / "isolated_pr_meta"
+            pr_meta_dir.mkdir()
+            (pr_meta_dir / "context.json").write_text(json.dumps({"pr_number": 42, "action": pr_action}))
             fixture = {
                 "labels": LABELS,
                 "pr": {
@@ -165,13 +168,15 @@ class QueueWorkflowTests(unittest.TestCase):
                 "WF_NAME": "Review Event Bridge" if event == "review_bridge" else "ci",
                 "WF_PRS_JSON": json.dumps([{"number": p} for p in associated]), "TARGET_PR": "42",
                 "WF_HEAD_REPO": "fork/vle", "WF_HEAD_REF": "task", "WF_PATH": wf_path,
-                "PR_ACTION": pr_action, "REVIEW_META_DIR": str(meta_dir),
+                "REVIEW_META_DIR": str(meta_dir), "PR_META_DIR": str(pr_meta_dir),
                 # The original workflow consumes these claims without verifying the run.
                 "WF_CONCLUSION": str(runs[0].get("conclusion", "success") or "") if runs else "success",
                 "WF_RUN_URL": "https://example.invalid/stale",
             }
             if event == "review_bridge":
                 env.update(EVENT_NAME="workflow_run", WF_EVENT="pull_request_review", WF_PATH=".github/workflows/review-trigger.yml")
+            elif event == "pr_bridge":
+                env.update(EVENT_NAME="workflow_run", WF_NAME="PR Event Bridge", WF_EVENT="pull_request", WF_PATH=".github/workflows/pr-sync-trigger.yml")
             proc = subprocess.run(["bash", "-c", script], cwd=root, env=env,
                                   capture_output=True, text=True, timeout=10)
             self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
@@ -266,7 +271,7 @@ class QueueWorkflowTests(unittest.TestCase):
                                        review_state="changes_requested"), "waiting-on-author", card_optional=True)
 
     def test_sync_on_push_clears_previous_ready_label(self):
-        edits, _ = self.assert_state(self.execute(event="pull_request_target", queue=["ready-to-merge"],
+        edits, _ = self.assert_state(self.execute(event="pr_bridge", queue=["ready-to-merge"],
                                                   runs=[ci(sha=OLD_HEAD)], reviews=[review(sha=OLD_HEAD)]), None)
         self.assertTrue(any("--remove-label" in e and "ready-to-merge" in e for e in edits))
 
@@ -318,7 +323,7 @@ class QueueWorkflowTests(unittest.TestCase):
 
     def test_converted_to_draft_clears_stale_queue_labels(self):
         m = self.execute(
-            event="pull_request_target",
+            event="pr_bridge",
             pr_action="converted_to_draft",
             draft=True,
             queue=["ready-to-merge"],
@@ -392,7 +397,7 @@ class QueueWorkflowTests(unittest.TestCase):
 
         # New push resets approvals -> unassigns YihDu
         m2 = self.execute(
-            event="pull_request_target",
+            event="pr_bridge",
             reviewers_toml=toml_m,
             queue=["ready-to-merge"],
             assignees=("YihDu",),

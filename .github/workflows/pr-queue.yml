@@ -1,19 +1,18 @@
 name: PR Queue & Reviewer Routing
 
-# Runs solely from the trusted base branch (never checks out untrusted PR code):
-# 1. On PR open/update/draft-change: auto-classifies category labels and clears
-#    stale queue labels on draft conversion.
+# Runs solely from the trusted base branch via workflow_run / workflow_dispatch
+# (never uses pull_request_target and never checks out untrusted PR code):
+# 1. On PR open/update/draft-change (via PR Event Bridge): auto-classifies
+#    category labels and clears stale queue labels/assignees on push or draft.
 # 2. When 'ci' finishes on a PR: sets waiting-on-author vs waiting-on-reviewer
 #    and assigns up to 2 domain reviewers from .github/reviewers.toml once green.
-# 3. On review submission/dismissal (via isolated temp artifact): reconciles live
+# 3. On review submission/dismissal (via Review Event Bridge): reconciles live
 #    head, CI, and eligible human approvals before marking ready-to-merge.
 
 on:
   workflow_run:
-    workflows: ["ci", "Review Event Bridge"]
+    workflows: ["ci", "Review Event Bridge", "PR Event Bridge"]
     types: [completed]
-  pull_request_target:
-    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft, review_requested]
   workflow_dispatch:
     inputs:
       pr_number:
@@ -27,7 +26,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pr-queue-${{ github.event.inputs.pr_number || github.event.pull_request.number || github.event.workflow_run.head_sha }}
+  group: pr-queue-${{ github.event.inputs.pr_number || github.event.workflow_run.head_sha }}
   cancel-in-progress: true
 
 jobs:
@@ -63,6 +62,20 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: ${{ runner.temp }}/review-meta
 
+      - name: Download pr-context artifact into isolated temp dir
+        if: >-
+          github.event_name == 'workflow_run' &&
+          github.event.workflow_run.name == 'PR Event Bridge' &&
+          github.event.workflow_run.event == 'pull_request' &&
+          startsWith(github.event.workflow_run.path, '.github/workflows/pr-sync-trigger.yml') &&
+          github.event.workflow_run.conclusion == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: pr-context
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/pr-meta
+
       - name: Route PR queue state & reviewer
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -73,27 +86,39 @@ jobs:
           WF_PATH: ${{ github.event.workflow_run.path }}
           WF_HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
           WF_HEAD_REF: ${{ github.event.workflow_run.head_branch }}
-          PR_ACTION: ${{ github.event.action }}
           WF_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           WF_PRS_JSON: ${{ toJson(github.event.workflow_run.pull_requests) }}
-          TARGET_PR: ${{ github.event.pull_request.number || github.event.inputs.pr_number }}
+          TARGET_PR: ${{ github.event.inputs.pr_number }}
           REVIEW_META_DIR: ${{ runner.temp }}/review-meta
+          PR_META_DIR: ${{ runner.temp }}/pr-meta
         run: |
           set -euo pipefail
-
-          if [ "$EVENT_NAME" = "pull_request_target" ]; then
-            ROUTE_EVENT=reconcile
-            if [ "$PR_ACTION" = "review_requested" ]; then
-              ROUTE_EVENT=review_requested
-            fi
-            python3 .github/scripts/sync_pr_queue.py \
-              --repo "$REPO" --pr "$TARGET_PR" --event "$ROUTE_EVENT"
-            exit 0
-          fi
 
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             python3 .github/scripts/sync_pr_queue.py \
               --repo "$REPO" --pr "$TARGET_PR" --event reconcile
+            exit 0
+          fi
+
+          if [ "$WF_NAME" = "PR Event Bridge" ] && [ "${WF_PATH%%@*}" = ".github/workflows/pr-sync-trigger.yml" ] && [ "$WF_EVENT" = "pull_request" ]; then
+            CTX_FILE=""
+            [ -f "${PR_META_DIR}/context.json" ] && CTX_FILE="${PR_META_DIR}/context.json"
+            if [ -z "$CTX_FILE" ]; then
+              echo "No PR context artifact; skipping."
+              exit 0
+            fi
+            PR_NUM=$(jq -r '.pr_number // empty' "$CTX_FILE")
+            PR_ACT=$(jq -r '.action // empty' "$CTX_FILE")
+            if ! [[ "$PR_NUM" =~ ^[0-9]+$ ]]; then
+              echo "Invalid pr_number in PR context; skipping."
+              exit 0
+            fi
+            ROUTE_EVENT=reconcile
+            if [ "$PR_ACT" = "review_requested" ]; then
+              ROUTE_EVENT=review_requested
+            fi
+            python3 .github/scripts/sync_pr_queue.py \
+              --repo "$REPO" --pr "$PR_NUM" --event "$ROUTE_EVENT"
             exit 0
           fi
 
