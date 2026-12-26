@@ -1,0 +1,34 @@
+{
+  "evaluation": "local exact-match grader; independent fresh solver-only file copies; agents could use tools; final answers only",
+  "n_trials": 3,
+  "pass_rate": 0.3333333333333333,
+  "trials": [
+    {
+      "trial": 1,
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "matched": 97,
+      "total": 100,
+      "pass": false,
+      "answer_sha256": "d85762871bf85169cf97b6da10dbcaa59b844ef9c2bacbee296761c2035dc8ce"
+    },
+    {
+      "trial": 2,
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "matched": 100,
+      "total": 100,
+      "pass": true,
+      "answer_sha256": "8fb57335a287f04b0306ee06594be30ed387cd5e922714708c1af2a61b7d82f5"
+    },
+    {
+      "trial": 3,
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "matched": 98,
+      "total": 100,
+      "pass": false,
+      "answer_sha256": "cb6fc46ce3b417dd4edcbd2077806f5cd7216941855b74a41b7c2a072d6f5c78"
+    }
+  ]
+}

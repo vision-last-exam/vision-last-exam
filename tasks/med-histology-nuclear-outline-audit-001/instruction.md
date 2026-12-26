@@ -1,0 +1,7 @@
+# Histology nuclear-outline audit (image geometry)
+
+The assets folder contains 100 independent audit cases, Q001 through Q100. Each case has an original 80x80 RGB histology image crop, image.png, with one target nucleus centered in the crop. The color image may include adjacent nuclei, overlapping visual structures, textured chromatin, staining variation and cytoplasmic boundaries.
+
+Each case has four candidate nucleus masks A.png, B.png, C.png, D.png, all 80x80 binary PNGs in the exact pixel coordinate system of the image. White pixels indicate the proposed nuclear region; black indicates background. These candidate shapes come from real annotated nuclear contours, centered on the target; three are similar-shaped distractors from other nuclei. Choose the one mask that best matches the actual target nuclear outline in the photographic evidence. Do not select the whole cell, surrounding cytoplasm, or neighboring nucleus. Overlaying candidate contours over the photograph may help. The candidate mask names and case names are arbitrary; no dataset lookup or external data are needed.
+
+Write /workspace/answer.json as one JSON object mapping all case IDs to uppercase A, B, C, or D: for example {"Q001":"B","Q002":"D"}. This is only an illustrative schema, not the answer. Reward 1 requires every choice correct against the source expert contour. This is a technical image segmentation geometry task only; do not infer diagnosis, molecular markers or treatment.

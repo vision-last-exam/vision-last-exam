@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+[task]
+name = "vle/med-histology-nuclear-outline-audit-001"
+version = "0.1.0"
+description = "Expert nuclear contour recognition among similar-sized real annotated shapes in crowded H&E histology crops."
+keywords = ["vle","superhuman-vision","medical-imaging","histology","segmentation-audit","D02"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.15310323"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 500
+image_resolution = "80x80"
+reward_rule = "All 100 expert outline choices correct."
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
