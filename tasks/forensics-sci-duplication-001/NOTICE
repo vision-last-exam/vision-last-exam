@@ -1,0 +1,30 @@
+Attribution & License Notice for forensics-sci-duplication-001
+==============================================================
+
+Source Dataset:
+  Recod.ai Scientific Image Integrity Dataset (RSIID)
+  Zenodo Record: https://zenodo.org/records/15095089
+  Publication DOI: https://doi.org/10.1007/s11948-022-00391-4
+
+Original Creators & Reference Paper:
+  João Phillipe Cardenuto and Anderson Rocha (2022).
+  Dataset: "Recod.ai Scientific Image Integrity Dataset (RSIID)" [Data set],
+  Zenodo (Record 15095089).
+  Companion Paper: J. P. Cardenuto and A. Rocha, "Benchmarking scientific image
+  forgery detectors," Science and Engineering Ethics, vol. 28, no. 4, 35, 2022
+  (https://doi.org/10.1007/s11948-022-00391-4).
+  Underlying microscopy source subset: Broad Bioimage Benchmark Collection
+  BBBC019 (CC BY).
+
+License:
+  Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for This Benchmark Task:
+  1. Selected 8 distinct inter-panel overlap duplication test cases (spanning
+     rot90_cw, rot180, rot90_ccw, and horizontal mirror flip with brightness
+     shifts and 2.45%-32.5% overlap areas) and 4 distinct pristine 1024x1024
+     microscopy images (split into disjoint 512x512 quadrant control pairs with
+     matched brightness/orientation shifts) from RSIID `testset/simple`.
+  2. Standardized all 24 panels to metadata-free 512x512 grayscale PNGs and
+     applied shared base 90-degree rotations to eliminate corner-location bias.

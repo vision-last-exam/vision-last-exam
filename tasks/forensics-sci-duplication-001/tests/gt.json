@@ -1,0 +1,122 @@
+{
+  "mask_dilate_px": 6,
+  "correspondence_tolerance_px": 12.0,
+  "cases": {
+    "case_01": {
+      "is_duplicated": true,
+      "transform_A_to_B": "rot90_ccw",
+      "mask_A": "case_01_A.png",
+      "mask_B": "case_01_B.png",
+      "shift_xy_after_transform": [
+        -410.0,
+        -409.0
+      ],
+      "overlap_fraction": 0.0401
+    },
+    "case_02": {
+      "is_duplicated": false,
+      "transform_A_to_B": null,
+      "mask_A": null,
+      "mask_B": null,
+      "shift_xy_after_transform": null
+    },
+    "case_03": {
+      "is_duplicated": true,
+      "transform_A_to_B": "rot90_cw",
+      "mask_A": "case_03_A.png",
+      "mask_B": "case_03_B.png",
+      "shift_xy_after_transform": [
+        -410.0,
+        -409.0
+      ],
+      "overlap_fraction": 0.0401
+    },
+    "case_04": {
+      "is_duplicated": true,
+      "transform_A_to_B": "hflip",
+      "mask_A": "case_04_A.png",
+      "mask_B": "case_04_B.png",
+      "shift_xy_after_transform": [
+        256.0,
+        204.0
+      ],
+      "overlap_fraction": 0.3008
+    },
+    "case_05": {
+      "is_duplicated": false,
+      "transform_A_to_B": null,
+      "mask_A": null,
+      "mask_B": null,
+      "shift_xy_after_transform": null
+    },
+    "case_06": {
+      "is_duplicated": true,
+      "transform_A_to_B": "rot180",
+      "mask_A": "case_06_A.png",
+      "mask_B": "case_06_B.png",
+      "shift_xy_after_transform": [
+        308.0,
+        -308.0
+      ],
+      "overlap_fraction": 0.1588
+    },
+    "case_07": {
+      "is_duplicated": true,
+      "transform_A_to_B": "rot90_ccw",
+      "mask_A": "case_07_A.png",
+      "mask_B": "case_07_B.png",
+      "shift_xy_after_transform": [
+        274.0,
+        -485.0
+      ],
+      "overlap_fraction": 0.0245
+    },
+    "case_08": {
+      "is_duplicated": false,
+      "transform_A_to_B": null,
+      "mask_A": null,
+      "mask_B": null,
+      "shift_xy_after_transform": null
+    },
+    "case_09": {
+      "is_duplicated": true,
+      "transform_A_to_B": "rot90_cw",
+      "mask_A": "case_09_A.png",
+      "mask_B": "case_09_B.png",
+      "shift_xy_after_transform": [
+        410.0,
+        409.0
+      ],
+      "overlap_fraction": 0.0401
+    },
+    "case_10": {
+      "is_duplicated": true,
+      "transform_A_to_B": "hflip",
+      "mask_A": "case_10_A.png",
+      "mask_B": "case_10_B.png",
+      "shift_xy_after_transform": [
+        236.0,
+        -203.0
+      ],
+      "overlap_fraction": 0.3253
+    },
+    "case_11": {
+      "is_duplicated": false,
+      "transform_A_to_B": null,
+      "mask_A": null,
+      "mask_B": null,
+      "shift_xy_after_transform": null
+    },
+    "case_12": {
+      "is_duplicated": true,
+      "transform_A_to_B": "rot180",
+      "mask_A": "case_12_A.png",
+      "mask_B": "case_12_B.png",
+      "shift_xy_after_transform": [
+        -308.0,
+        308.0
+      ],
+      "overlap_fraction": 0.1588
+    }
+  }
+}
