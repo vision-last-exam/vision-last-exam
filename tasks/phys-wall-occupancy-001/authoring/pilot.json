@@ -1,0 +1,50 @@
+{
+  "agent": "Codex CLI",
+  "cli": "0.180.0-alpha.5.1",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "web_search": "disabled",
+  "network": "none",
+  "agent_timeout_sec": 5400,
+  "attempts": 1,
+  "solver_files": [
+    "input.mp4"
+  ],
+  "pilot_prompt": "In /workspace/input.mp4, the marker below the wall shows the hidden walker’s horizontal position for frames 1–250. For each successive 60-frame block from frame 251 onward, report how many frames the walker is at or right of the midpoint. Frame numbers start at 1.\n\nWrite /workspace/answer.json as {\"counts\": [<int>, ...]}.",
+  "note": "The submitted prompt states the grading requirements explicitly. The pilot used the prompt above with the same input, ground truth and grading criteria.",
+  "submitted_answer": {
+    "counts": [
+      20,
+      0,
+      0,
+      30,
+      35,
+      0,
+      0,
+      6
+    ]
+  },
+  "verifier_report": {
+    "reward": 0,
+    "continuous_score": 0.625,
+    "absolute_errors": [
+      12,
+      0,
+      0,
+      7,
+      13,
+      0,
+      0,
+      1
+    ],
+    "within_tolerance": 5,
+    "total": 8
+  },
+  "submission_sha256": {
+    "instruction.md": "82577fe73ce9e28d6e104cb61e48012d227ec791c2a870401a1f6ea1d242c0fc",
+    "environment/assets/input.mp4": "8689a39a75d278bb9d62f5c81cc9e0d52632358f4aa9ea89b5d01425029a9ccd",
+    "tests/gt.json": "8bd9a0f64fa8cfc9fdd4a483d4f77b2c15cc35a2af476f830c5f41c4fccd3502",
+    "tests/test.sh": "d14fbbf6cb1afd4ea8444575e453e9588e7d12e29565e7526636ca893107a1c8",
+    "tests/evaluate.py": "974514705ab8175366c5445a0f06499978cf77bedc1cd9d03258bf76b922c782"
+  }
+}

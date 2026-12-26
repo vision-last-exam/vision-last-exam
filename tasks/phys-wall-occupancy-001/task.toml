@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-wall-occupancy-001"
+version = "0.1.0"
+description = "Estimate how long an unseen walker spends on one side of a room from reflected light."
+keywords = ["vle", "superhuman-vision", "non-line-of-sight", "relay-wall", "time-integration"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "kaggle"
+source_id = "againstentropy1/nlos-track, v1, real-shot/0000–0004"
+source_license = "CC-BY-NC-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "128x144"
+video_fps = 25.0
+video_duration_sec = 29.200000000
+reward_rule = "Binary pass/fail. Every counts entry must be within 5 of its reference in order, with exact array length."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
