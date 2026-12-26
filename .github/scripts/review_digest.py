@@ -20,10 +20,18 @@ import sys
 import urllib.request
 
 
-def gh_api(endpoint: str) -> object:
-    proc = subprocess.run(["gh", "api", endpoint], text=True, capture_output=True, check=True)
+def gh_api(endpoint: str, paginate: bool = False) -> object:
+    cmd = ["gh", "api", endpoint]
+    if paginate:
+        cmd.extend(["--paginate", "--slurp"])
+    proc = subprocess.run(cmd, text=True, capture_output=True, check=True)
     out = proc.stdout.strip()
-    return json.loads(out) if out else []
+    if not out:
+        return []
+    data = json.loads(out)
+    if paginate and isinstance(data, list) and all(isinstance(page, list) for page in data):
+        return [item for page in data for item in page]
+    return data
 
 
 def age_days(iso_ts: str, now: dt.datetime) -> float:
@@ -58,7 +66,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    prs = gh_api(f"repos/{args.repo}/pulls?state=open&per_page=100") or []
+    prs = gh_api(f"repos/{args.repo}/pulls?state=open&per_page=100", paginate=True) or []
     now = dt.datetime.now(dt.timezone.utc)
 
     ready: list[dict] = []
