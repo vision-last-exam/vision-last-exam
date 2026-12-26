@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-enf-splice-001"
+version = "0.1.0"
+description = "Forensic rolling-shutter optical Electrical Network Frequency (ENF) phase-discontinuity splice localization and aliased flicker-frequency decoding across 8 stationary silent indoor videos"
+keywords = ["vle", "superhuman-vision", "forensics", "enf", "rolling-shutter", "video-splicing", "phase-discontinuity", "D12"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.3549379"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "512x720"
+video_fps = 30
+video_duration_sec = 64
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 8/8 silent videos are correctly authenticated (null for 4 uncut clips, exact splice_frame within +-2 frames for 4 excised clips) and all 8/8 aliased rolling-shutter flicker frequencies match within +-0.03 Hz"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
