@@ -1,0 +1,55 @@
+{
+  "total_asset_mib": 18.766,
+  "trials": [
+    {
+      "clip_id": "clip_01",
+      "source_trial": "6_IMP_B10B11_Y",
+      "start_sec": 4.72,
+      "duration_sec": 20.0,
+      "size_bytes": 4022323,
+      "accelerometer_workbook": "Impulsive_Y_2022_01_19.xlsx",
+      "accelerometer_f1_hz": 4.0771,
+      "regime": "x_braced"
+    },
+    {
+      "clip_id": "clip_02",
+      "source_trial": "1_IMP_WO_Y",
+      "start_sec": 4.68,
+      "duration_sec": 20.0,
+      "size_bytes": 3927447,
+      "accelerometer_workbook": "Impulsive_Y_2022_01_19.xlsx",
+      "accelerometer_f1_hz": 2.9541,
+      "regime": "unbraced"
+    },
+    {
+      "clip_id": "clip_03",
+      "source_trial": "14_RH_B10B11_2Y",
+      "start_sec": 4.0,
+      "duration_sec": 20.0,
+      "size_bytes": 3955041,
+      "accelerometer_workbook": "Roving_hammer_B10B11_Y_2022_01_19.xlsx",
+      "accelerometer_f1_hz": 4.1504,
+      "regime": "x_braced"
+    },
+    {
+      "clip_id": "clip_04",
+      "source_trial": "2_IMP_B10_Y",
+      "start_sec": 4.48,
+      "duration_sec": 20.0,
+      "size_bytes": 3983384,
+      "accelerometer_workbook": "Impulsive_Y_2022_01_19.xlsx",
+      "accelerometer_f1_hz": 3.8086,
+      "regime": "single_braced"
+    },
+    {
+      "clip_id": "clip_05",
+      "source_trial": "20_RH_WO_2Y",
+      "start_sec": 4.5,
+      "duration_sec": 20.0,
+      "size_bytes": 3789373,
+      "accelerometer_workbook": "Roving_hammer_WO_Y_2022_01_19.xlsx",
+      "accelerometer_f1_hz": 2.9785,
+      "regime": "unbraced"
+    }
+  ]
+}

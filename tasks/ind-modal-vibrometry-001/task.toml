@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-modal-vibrometry-001"
+version = "0.1.0"
+description = "Sub-pixel phase-based visual vibrometry of a 3-story aluminum structural frame across 5 silent 25 fps laboratory videos against 200 Hz physical accelerometer modal ground truth"
+keywords = ["vle", "superhuman-vision", "visual-vibrometry", "phase-based-motion", "modal-analysis", "structural-health-monitoring", "D04", "ind"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.10412857"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "384x600"
+video_fps = 25
+video_duration_sec = 100
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 5/5 silent structural vibration clips match 200 Hz physical accelerometer fundamental lateral bending frequency within +-0.10 Hz and all 3 ascending modal frequency tiers match exactly"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
