@@ -1,0 +1,360 @@
+{
+  "sha256": "d90f832b7f3f7e9c517ee70f0e041afdfd912699e4d0bf997d00116d6ea18655",
+  "offsets": [
+    -3,
+    0,
+    3
+  ],
+  "panels": {
+    "P1": {
+      "leave_one_out": [
+        88,
+        12,
+        11,
+        11,
+        13
+      ],
+      "optimal_first": [
+        4
+      ],
+      "ordered_counts": [
+        0,
+        0,
+        11
+      ],
+      "squared_branch_sizes": [
+        28,
+        50,
+        38,
+        24,
+        50,
+        38,
+        50,
+        50,
+        30,
+        38,
+        50,
+        50
+      ],
+      "paths": {
+        "A0 F0": {
+          "adaptive": "1011",
+          "reset_after_first": "1011",
+          "fixed": "011011"
+        },
+        "D1 F0": {
+          "adaptive": "0011",
+          "reset_after_first": "0011",
+          "fixed": "111000"
+        },
+        "E0 F0": {
+          "adaptive": "0111",
+          "reset_after_first": "0111",
+          "fixed": "011001"
+        },
+        "F0 H0": {
+          "adaptive": "0001",
+          "reset_after_first": "0001",
+          "fixed": "011000"
+        },
+        "F0 J0": {
+          "adaptive": "0110",
+          "reset_after_first": "0110",
+          "fixed": "011101"
+        },
+        "F0 J1": {
+          "adaptive": "0010",
+          "reset_after_first": "0010",
+          "fixed": "101000"
+        },
+        "F0 K0": {
+          "adaptive": "0000",
+          "reset_after_first": "0000",
+          "fixed": "001000"
+        },
+        "F0 L0": {
+          "adaptive": "1010",
+          "reset_after_first": "1011",
+          "fixed": "011010"
+        }
+      },
+      "fixed_sorted_works": false,
+      "distinct_reading_sequences": {
+        "adaptive": 8,
+        "fixed": 8,
+        "reset_after_first": 7
+      },
+      "ablation_survivors": {
+        "erase_verticals": 0,
+        "erase_nc": 0,
+        "hold_as_zero": 12,
+        "all_switches_at_rest": 0
+      }
+    },
+    "P2": {
+      "leave_one_out": [
+        12,
+        12,
+        10,
+        95,
+        13
+      ],
+      "optimal_first": [
+        6
+      ],
+      "ordered_counts": [
+        0,
+        0,
+        1
+      ],
+      "squared_branch_sizes": [
+        53,
+        65,
+        39,
+        65,
+        39,
+        25,
+        51,
+        51,
+        51,
+        41,
+        65,
+        51
+      ],
+      "paths": {
+        "A0 N0": {
+          "adaptive": "0010",
+          "reset_after_first": "0010",
+          "fixed": "001001"
+        },
+        "B0 N0": {
+          "adaptive": "0111",
+          "reset_after_first": "0111",
+          "fixed": "011101"
+        },
+        "C0 N0": {
+          "adaptive": "0011",
+          "reset_after_first": "0011",
+          "fixed": "001000"
+        },
+        "G1 N0": {
+          "adaptive": "0110",
+          "reset_after_first": "0110",
+          "fixed": "011001"
+        },
+        "J0 N0": {
+          "adaptive": "1010",
+          "reset_after_first": "1000",
+          "fixed": "101010"
+        },
+        "K0 N0": {
+          "adaptive": "1000",
+          "reset_after_first": "1000",
+          "fixed": "101001"
+        },
+        "L0 N0": {
+          "adaptive": "0000",
+          "reset_after_first": "0000",
+          "fixed": "000001"
+        },
+        "M0 N0": {
+          "adaptive": "0001",
+          "reset_after_first": "0001",
+          "fixed": "000101"
+        },
+        "N0 P1": {
+          "adaptive": "11",
+          "reset_after_first": "11",
+          "fixed": "111001"
+        }
+      },
+      "fixed_sorted_works": false,
+      "distinct_reading_sequences": {
+        "adaptive": 9,
+        "fixed": 9,
+        "reset_after_first": 8
+      },
+      "ablation_survivors": {
+        "erase_verticals": 0,
+        "erase_nc": 0,
+        "hold_as_zero": 1,
+        "all_switches_at_rest": 0
+      }
+    },
+    "P3": {
+      "leave_one_out": [
+        13,
+        10,
+        73,
+        13,
+        11
+      ],
+      "optimal_first": [
+        5
+      ],
+      "ordered_counts": [
+        0,
+        0,
+        1
+      ],
+      "squared_branch_sizes": [
+        65,
+        51,
+        41,
+        45,
+        25,
+        51,
+        41,
+        41,
+        41,
+        65,
+        41,
+        41
+      ],
+      "paths": {
+        "A1 B0": {
+          "adaptive": "0001",
+          "reset_after_first": "0001",
+          "fixed": "000001"
+        },
+        "B0 D0": {
+          "adaptive": "0110",
+          "reset_after_first": "0110",
+          "fixed": "001010"
+        },
+        "B0 F1": {
+          "adaptive": "11",
+          "reset_after_first": "11",
+          "fixed": "101010"
+        },
+        "B0 J0": {
+          "adaptive": "1010",
+          "reset_after_first": "1010",
+          "fixed": "100010"
+        },
+        "B0 J1": {
+          "adaptive": "0011",
+          "reset_after_first": "0001",
+          "fixed": "000011"
+        },
+        "B0 K1": {
+          "adaptive": "0000",
+          "reset_after_first": "0000",
+          "fixed": "000000"
+        },
+        "B0 M0": {
+          "adaptive": "0010",
+          "reset_after_first": "0001",
+          "fixed": "000010"
+        },
+        "B0 N1": {
+          "adaptive": "1000",
+          "reset_after_first": "1000",
+          "fixed": "010010"
+        },
+        "B0 P1": {
+          "adaptive": "0111",
+          "reset_after_first": "0111",
+          "fixed": "001110"
+        }
+      },
+      "fixed_sorted_works": false,
+      "distinct_reading_sequences": {
+        "adaptive": 9,
+        "fixed": 9,
+        "reset_after_first": 7
+      },
+      "ablation_survivors": {
+        "erase_verticals": 0,
+        "erase_nc": 0,
+        "hold_as_zero": 0,
+        "all_switches_at_rest": 0
+      }
+    },
+    "P4": {
+      "leave_one_out": [
+        15,
+        12,
+        31,
+        10,
+        11
+      ],
+      "optimal_first": [
+        7
+      ],
+      "ordered_counts": [
+        0,
+        0,
+        1
+      ],
+      "squared_branch_sizes": [
+        38,
+        50,
+        38,
+        50,
+        40,
+        40,
+        24,
+        26,
+        38,
+        38,
+        22,
+        40
+      ],
+      "paths": {
+        "E0 M1": {
+          "adaptive": "0110",
+          "reset_after_first": "0110",
+          "fixed": "000110"
+        },
+        "F0 M1": {
+          "adaptive": "0101",
+          "reset_after_first": "0110",
+          "fixed": "000101"
+        },
+        "F1 P1": {
+          "adaptive": "0011",
+          "reset_after_first": "0011",
+          "fixed": "110111"
+        },
+        "G1 M1": {
+          "adaptive": "0010",
+          "reset_after_first": "0000",
+          "fixed": "000011"
+        },
+        "J0 M1": {
+          "adaptive": "1111",
+          "reset_after_first": "1100",
+          "fixed": "000111"
+        },
+        "L1 M1": {
+          "adaptive": "1110",
+          "reset_after_first": "1100",
+          "fixed": "001111"
+        },
+        "M1 N1": {
+          "adaptive": "0100",
+          "reset_after_first": "0110",
+          "fixed": "000100"
+        },
+        "M1 P1": {
+          "adaptive": "0111",
+          "reset_after_first": "0111",
+          "fixed": "010111"
+        }
+      },
+      "fixed_sorted_works": false,
+      "distinct_reading_sequences": {
+        "adaptive": 8,
+        "fixed": 8,
+        "reset_after_first": 5
+      },
+      "ablation_survivors": {
+        "erase_verticals": 0,
+        "erase_nc": 0,
+        "hold_as_zero": 0,
+        "all_switches_at_rest": 0
+      }
+    }
+  }
+}
