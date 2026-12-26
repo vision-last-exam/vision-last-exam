@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-lowphoton-cards-001"
+version = "0.1.0"
+description = "Low-photon 16-bit monochrome raw sensor regime identification, 5-step phantom nonlinear radiometric inversion, geometric pip-suit decoding, and 5-card poker hand ranking across 15 rotated card exposures"
+keywords = ["vle", "superhuman-vision", "low-photon", "radiometric-calibration", "inverse-problems", "playing-cards", "poker", "D08", "game"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.1195556"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 19
+image_resolution = "400x630"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 15/15 low-photon monochrome card tiles recover exact sensor regime, phantom-calibrated pip-to-stock reflectance ratio within +-0.030, exact rank+suit code, and all 3/3 five-card poker hand categories plus strict strongest-to-weakest ranking match"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

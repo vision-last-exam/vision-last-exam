@@ -1,0 +1,13 @@
+Third-Party Dataset Notice for game-lowphoton-cards-001
+
+Source Dataset:
+  Title: Photographic dataset of playing cards
+  Authors: Teemu Helenius, Santeri Kaupinmäki, David Villacís, Samuli Siltanen (Industrial Mathematics Laboratory, Department of Mathematics and Statistics, University of Helsinki / Finnish Inverse Problems Society)
+  Platform: Zenodo
+  DOI / Identifier: 10.5281/zenodo.1195556
+  Reference Paper: arXiv:1701.07354 ("A photographic dataset for testing image denoising and restoration algorithms")
+  License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Modifications for Benchmark Packaging:
+  - Cropped and 2x area-downsampled 15 non-face playing cards (ranks 3 through 10 only; zero court cards) and the 5-step grayscale radiometric calibration phantom from co-registered 16-bit raw TIFF acquisitions (`im_clean.tif`, `im_noise1.tif`, `im_noise2.tif`, `im_noise3.tif`).
+  - Assigned the three degraded sensor exposure/ISO acquisitions to anonymized regimes (`regime_A`, `regime_B`, `regime_C`), organized the 15 distinct cards into three 5-card poker hands (`hand_1`, `hand_2`, `hand_3`), applied 90-degree rotations, and stripped file metadata.
