@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-echo-biplane-ef-001"
+version = "0.1.0"
+description = "Biplane Modified Simpson left ventricular volume, ejection fraction, and cardiac phase inversion across 6 anonymized 2D apical 4-chamber and 2-chamber echocardiography cine pairs"
+keywords = ["vle", "superhuman-vision", "echocardiography", "speckle-tracking", "biplane-simpson", "ejection-fraction", "cardiology", "D02", "medicine"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "miyuki17/CAMUS_public"
+source_license = "CC-BY-NC-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "800x640"
+video_fps = 20
+video_duration_sec = 13.25
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 12 view cardiac phases, all 6 clinical EF categories, all 6 biplane EDV (<=20% rel err), ESV (<=25% rel err), and LVEF (<=8.0 percentage points) values, and the 6-case ascending LVEF order pass"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

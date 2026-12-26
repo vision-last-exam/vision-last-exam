@@ -1,0 +1,65 @@
+{
+  "cases": {
+    "case_01": {
+      "phase_4ch": "diastolic",
+      "phase_2ch": "diastolic",
+      "edv_ml": 80.63,
+      "esv_ml": 34.91,
+      "lvef_pct": 56.7,
+      "ef_category": "preserved"
+    },
+    "case_02": {
+      "phase_4ch": "diastolic",
+      "phase_2ch": "systolic",
+      "edv_ml": 47.61,
+      "esv_ml": 12.37,
+      "lvef_pct": 74.02,
+      "ef_category": "preserved"
+    },
+    "case_03": {
+      "phase_4ch": "diastolic",
+      "phase_2ch": "systolic",
+      "edv_ml": 115.93,
+      "esv_ml": 73.18,
+      "lvef_pct": 36.88,
+      "ef_category": "reduced"
+    },
+    "case_04": {
+      "phase_4ch": "diastolic",
+      "phase_2ch": "systolic",
+      "edv_ml": 60.79,
+      "esv_ml": 19.58,
+      "lvef_pct": 67.79,
+      "ef_category": "preserved"
+    },
+    "case_05": {
+      "phase_4ch": "systolic",
+      "phase_2ch": "diastolic",
+      "edv_ml": 173.68,
+      "esv_ml": 125.15,
+      "lvef_pct": 27.94,
+      "ef_category": "reduced"
+    },
+    "case_06": {
+      "phase_4ch": "systolic",
+      "phase_2ch": "systolic",
+      "edv_ml": 108.47,
+      "esv_ml": 55.04,
+      "lvef_pct": 49.26,
+      "ef_category": "mildly_reduced"
+    }
+  },
+  "ascending_lvef_order": [
+    "case_05",
+    "case_03",
+    "case_06",
+    "case_01",
+    "case_04",
+    "case_02"
+  ],
+  "tolerances": {
+    "lvef_abs_pct_points": 8.0,
+    "edv_rel_tol": 0.2,
+    "esv_rel_tol": 0.25
+  }
+}

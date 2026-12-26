@@ -1,0 +1,15 @@
+Third-Party Dataset Attribution & License Notice
+================================================
+
+Task ID: vle/med-echo-biplane-ef-001
+Dataset: CAMUS — Cardiac Acquisitions for Multi-structure Ultrasound Segmentation
+Upstream Host: https://huggingface.co/datasets/miyuki17/CAMUS_public (canonical CREATIS CAMUS release)
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA-4.0)
+
+Mandatory Citation:
+S. Leclerc, E. Smistad, J. Pedrosa, A. Ostvik, F. Cervenansky, F. Espinosa,
+T. Espeland, E. A. R. Berg, P.-M. Jodoin, T. Grenier, C. Lartizien, J. D'hooge,
+L. Lovstakken, and O. Bernard, "Deep Learning for Segmentation using an Open
+Large-Scale Dataset in 2D Echocardiography," IEEE Transactions on Medical
+Imaging, vol. 38, no. 9, pp. 2198-2210, Sept. 2019.
+DOI: 10.1109/TMI.2019.2900516
