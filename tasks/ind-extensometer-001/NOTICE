@@ -1,0 +1,16 @@
+Third-party material in ind-extensometer-001
+
+Source
+TheRobotStudio, SO-ARM100, SO100 follower assembly
+https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO100/Follower_Specific/SO_5DOF_ARM100_Assembly.step
+Apache License, Version 2.0 (see authoring/LICENSE)
+
+Changes
+The task converts the CAD solids to triangle meshes and renders them
+orthographically with a uniform finish. The inputs contain seven
+component cards and six assembly views. Sampled visible surfaces
+determine the component ownership masks used for scoring.
+
+The original STEP file is not distributed with this task. The measurement
+scenario is a simulation. See authoring/DATA_SOURCES.md for the rendering
+and verification procedures.
