@@ -1,0 +1,2076 @@
+{
+  "summary": {
+    "public_bytes": 9197825,
+    "png_count": 40,
+    "native_frames": 88,
+    "syntax_queries": 80,
+    "unique_polygon_hits": 80,
+    "syntax_codes": 14,
+    "minima": {
+      "polygon_edge_px": 4.56,
+      "nearest_background_px": 5.0,
+      "nearest_other_px": 20.591,
+      "contrast": 9.635
+    },
+    "distinct_cadica_patients": 24,
+    "positive_runs": 16,
+    "nonlesion_runs": 8,
+    "single_box_frames_checked": 48,
+    "nonlesion_frames_checked": 24,
+    "primary_categories": {
+      "p90_98": 4,
+      "p70_90": 8,
+      "p50_70": 4
+    },
+    "max_box_side_all_frames_px": 65,
+    "min_center_clearance_px": 8,
+    "max_accepted_fraction": 0.0139313
+  },
+  "segments": {
+    "A01": {
+      "image_id": 194,
+      "png_sha256": "9eaafe7fb903ad9e0710ea7df311f1fee7829f36a679214dd9c8f419cc6485dd",
+      "queries": [
+        {
+          "point": [
+            258,
+            65
+          ],
+          "code": "6",
+          "annotation_id": 1069,
+          "polygon_edge_px": 7.513,
+          "nearest_background_px": 8.944,
+          "nearest_other_px": 40.224,
+          "contrast": 26.234
+        },
+        {
+          "point": [
+            151,
+            102
+          ],
+          "code": "5",
+          "annotation_id": 1075,
+          "polygon_edge_px": 6.298,
+          "nearest_background_px": 7.0,
+          "nearest_other_px": 43.012,
+          "contrast": 15.253
+        },
+        {
+          "point": [
+            441,
+            209
+          ],
+          "code": "12a",
+          "annotation_id": 1072,
+          "polygon_edge_px": 8.226,
+          "nearest_background_px": 8.485,
+          "nearest_other_px": 93.005,
+          "contrast": 23.877
+        },
+        {
+          "point": [
+            232,
+            166
+          ],
+          "code": "11",
+          "annotation_id": 1070,
+          "polygon_edge_px": 7.357,
+          "nearest_background_px": 8.062,
+          "nearest_other_px": 45.177,
+          "contrast": 21.553
+        },
+        {
+          "point": [
+            261,
+            381
+          ],
+          "code": "13",
+          "annotation_id": 1071,
+          "polygon_edge_px": 9.233,
+          "nearest_background_px": 9.849,
+          "nearest_other_px": 75.961,
+          "contrast": 11.904
+        }
+      ]
+    },
+    "A02": {
+      "image_id": 48,
+      "png_sha256": "500b9fd7d704c2c0c2a9248bcb2131e90e3f7f266923b40c32a0f0d61591e1d1",
+      "queries": [
+        {
+          "point": [
+            210,
+            261
+          ],
+          "code": "13",
+          "annotation_id": 259,
+          "polygon_edge_px": 5.145,
+          "nearest_background_px": 5.385,
+          "nearest_other_px": 45.486,
+          "contrast": 17.384
+        },
+        {
+          "point": [
+            329,
+            314
+          ],
+          "code": "14",
+          "annotation_id": 255,
+          "polygon_edge_px": 5.55,
+          "nearest_background_px": 6.325,
+          "nearest_other_px": 103.044,
+          "contrast": 20.39
+        },
+        {
+          "point": [
+            198,
+            110
+          ],
+          "code": "6",
+          "annotation_id": 257,
+          "polygon_edge_px": 5.289,
+          "nearest_background_px": 6.325,
+          "nearest_other_px": 26.926,
+          "contrast": 31.622
+        },
+        {
+          "point": [
+            181,
+            149
+          ],
+          "code": "11",
+          "annotation_id": 260,
+          "polygon_edge_px": 4.676,
+          "nearest_background_px": 5.385,
+          "nearest_other_px": 36.125,
+          "contrast": 17.482
+        },
+        {
+          "point": [
+            134,
+            114
+          ],
+          "code": "5",
+          "annotation_id": 256,
+          "polygon_edge_px": 5.821,
+          "nearest_background_px": 6.708,
+          "nearest_other_px": 24.698,
+          "contrast": 16.492
+        }
+      ]
+    },
+    "A03": {
+      "image_id": 58,
+      "png_sha256": "2f073b3c061a6bec41d46cdca3685cf62853fc45eb8d119baad79562399722bb",
+      "queries": [
+        {
+          "point": [
+            431,
+            385
+          ],
+          "code": "4",
+          "annotation_id": 312,
+          "polygon_edge_px": 4.834,
+          "nearest_background_px": 5.657,
+          "nearest_other_px": 34.0,
+          "contrast": 15.094
+        },
+        {
+          "point": [
+            240,
+            320
+          ],
+          "code": "3",
+          "annotation_id": 315,
+          "polygon_edge_px": 7.53,
+          "nearest_background_px": 8.544,
+          "nearest_other_px": 91.088,
+          "contrast": 16.184
+        },
+        {
+          "point": [
+            184,
+            174
+          ],
+          "code": "1",
+          "annotation_id": 314,
+          "polygon_edge_px": 7.091,
+          "nearest_background_px": 7.211,
+          "nearest_other_px": 43.0,
+          "contrast": 23.412
+        },
+        {
+          "point": [
+            436,
+            260
+          ],
+          "code": "16",
+          "annotation_id": 316,
+          "polygon_edge_px": 6.318,
+          "nearest_background_px": 6.708,
+          "nearest_other_px": 27.659,
+          "contrast": 16.836
+        },
+        {
+          "point": [
+            96,
+            267
+          ],
+          "code": "2",
+          "annotation_id": 318,
+          "polygon_edge_px": 7.153,
+          "nearest_background_px": 8.0,
+          "nearest_other_px": 78.518,
+          "contrast": 27.099
+        }
+      ]
+    },
+    "A04": {
+      "image_id": 291,
+      "png_sha256": "efc03ad8e8a052701dfa9e7119604669692c705218f5159d7112d4a6b9bc774b",
+      "queries": [
+        {
+          "point": [
+            379,
+            416
+          ],
+          "code": "8",
+          "annotation_id": 1624,
+          "polygon_edge_px": 4.999,
+          "nearest_background_px": 5.385,
+          "nearest_other_px": 75.584,
+          "contrast": 10.84
+        },
+        {
+          "point": [
+            55,
+            140
+          ],
+          "code": "5",
+          "annotation_id": 1623,
+          "polygon_edge_px": 6.493,
+          "nearest_background_px": 7.071,
+          "nearest_other_px": 82.298,
+          "contrast": 17.713
+        },
+        {
+          "point": [
+            174,
+            97
+          ],
+          "code": "6",
+          "annotation_id": 1622,
+          "polygon_edge_px": 6.91,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 32.0,
+          "contrast": 21.691
+        },
+        {
+          "point": [
+            297,
+            251
+          ],
+          "code": "7",
+          "annotation_id": 1625,
+          "polygon_edge_px": 5.403,
+          "nearest_background_px": 6.0,
+          "nearest_other_px": 35.511,
+          "contrast": 13.186
+        },
+        {
+          "point": [
+            312,
+            129
+          ],
+          "code": "9",
+          "annotation_id": 1620,
+          "polygon_edge_px": 4.692,
+          "nearest_background_px": 5.657,
+          "nearest_other_px": 53.226,
+          "contrast": 16.667
+        }
+      ]
+    },
+    "A05": {
+      "image_id": 29,
+      "png_sha256": "4adca95daa16ba9ee9029cd8e238e492f3b722ae347e8645cd0bb00fc4aca721",
+      "queries": [
+        {
+          "point": [
+            208,
+            143
+          ],
+          "code": "6",
+          "annotation_id": 154,
+          "polygon_edge_px": 7.615,
+          "nearest_background_px": 8.062,
+          "nearest_other_px": 38.601,
+          "contrast": 24.112
+        },
+        {
+          "point": [
+            169,
+            202
+          ],
+          "code": "11",
+          "annotation_id": 153,
+          "polygon_edge_px": 7.418,
+          "nearest_background_px": 8.062,
+          "nearest_other_px": 34.0,
+          "contrast": 17.209
+        },
+        {
+          "point": [
+            231,
+            343
+          ],
+          "code": "13",
+          "annotation_id": 156,
+          "polygon_edge_px": 6.005,
+          "nearest_background_px": 6.325,
+          "nearest_other_px": 55.866,
+          "contrast": 12.214
+        },
+        {
+          "point": [
+            364,
+            179
+          ],
+          "code": "9",
+          "annotation_id": 157,
+          "polygon_edge_px": 6.295,
+          "nearest_background_px": 6.708,
+          "nearest_other_px": 98.98,
+          "contrast": 34.571
+        },
+        {
+          "point": [
+            111,
+            168
+          ],
+          "code": "5",
+          "annotation_id": 158,
+          "polygon_edge_px": 7.093,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 40.447,
+          "contrast": 26.036
+        }
+      ]
+    },
+    "A06": {
+      "image_id": 169,
+      "png_sha256": "1a6b4bab9fd6c7417aea37250258c626a127c97653e32aa7c588c3ffc32b7db8",
+      "queries": [
+        {
+          "point": [
+            222,
+            141
+          ],
+          "code": "6",
+          "annotation_id": 938,
+          "polygon_edge_px": 5.163,
+          "nearest_background_px": 6.0,
+          "nearest_other_px": 33.242,
+          "contrast": 33.054
+        },
+        {
+          "point": [
+            250,
+            283
+          ],
+          "code": "13",
+          "annotation_id": 935,
+          "polygon_edge_px": 4.787,
+          "nearest_background_px": 5.831,
+          "nearest_other_px": 38.013,
+          "contrast": 20.83
+        },
+        {
+          "point": [
+            300,
+            295
+          ],
+          "code": "14",
+          "annotation_id": 940,
+          "polygon_edge_px": 4.574,
+          "nearest_background_px": 5.0,
+          "nearest_other_px": 39.294,
+          "contrast": 21.424
+        },
+        {
+          "point": [
+            142,
+            156
+          ],
+          "code": "5",
+          "annotation_id": 939,
+          "polygon_edge_px": 4.818,
+          "nearest_background_px": 5.831,
+          "nearest_other_px": 24.515,
+          "contrast": 12.699
+        },
+        {
+          "point": [
+            212,
+            185
+          ],
+          "code": "11",
+          "annotation_id": 936,
+          "polygon_edge_px": 6.749,
+          "nearest_background_px": 7.81,
+          "nearest_other_px": 30.414,
+          "contrast": 27.479
+        }
+      ]
+    },
+    "A07": {
+      "image_id": 256,
+      "png_sha256": "f1ab43e071770e183b8f9e48c30979a2a4ee26544b69163a63dbd579f9e31ece",
+      "queries": [
+        {
+          "point": [
+            58,
+            234
+          ],
+          "code": "2",
+          "annotation_id": 1421,
+          "polygon_edge_px": 6.078,
+          "nearest_background_px": 7.0,
+          "nearest_other_px": 76.662,
+          "contrast": 15.698
+        },
+        {
+          "point": [
+            358,
+            344
+          ],
+          "code": "4",
+          "annotation_id": 1417,
+          "polygon_edge_px": 5.008,
+          "nearest_background_px": 5.831,
+          "nearest_other_px": 66.483,
+          "contrast": 15.32
+        },
+        {
+          "point": [
+            216,
+            113
+          ],
+          "code": "1",
+          "annotation_id": 1422,
+          "polygon_edge_px": 7.213,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 95.708,
+          "contrast": 23.687
+        },
+        {
+          "point": [
+            274,
+            232
+          ],
+          "code": "16",
+          "annotation_id": 1418,
+          "polygon_edge_px": 5.791,
+          "nearest_background_px": 6.325,
+          "nearest_other_px": 36.346,
+          "contrast": 16.776
+        },
+        {
+          "point": [
+            136,
+            298
+          ],
+          "code": "3",
+          "annotation_id": 1420,
+          "polygon_edge_px": 7.215,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 61.685,
+          "contrast": 16.206
+        }
+      ]
+    },
+    "A08": {
+      "image_id": 107,
+      "png_sha256": "29c596b8328cd75d2852c14895434eee78d375e2c763c910b81a3010a07ef0f8",
+      "queries": [
+        {
+          "point": [
+            397,
+            399
+          ],
+          "code": "4",
+          "annotation_id": 572,
+          "polygon_edge_px": 6.36,
+          "nearest_background_px": 7.0,
+          "nearest_other_px": 36.125,
+          "contrast": 10.146
+        },
+        {
+          "point": [
+            218,
+            406
+          ],
+          "code": "3",
+          "annotation_id": 574,
+          "polygon_edge_px": 7.482,
+          "nearest_background_px": 8.0,
+          "nearest_other_px": 50.01,
+          "contrast": 32.502
+        },
+        {
+          "point": [
+            142,
+            306
+          ],
+          "code": "2",
+          "annotation_id": 575,
+          "polygon_edge_px": 7.129,
+          "nearest_background_px": 7.81,
+          "nearest_other_px": 93.963,
+          "contrast": 31.76
+        },
+        {
+          "point": [
+            231,
+            145
+          ],
+          "code": "1",
+          "annotation_id": 571,
+          "polygon_edge_px": 6.89,
+          "nearest_background_px": 8.0,
+          "nearest_other_px": 35.805,
+          "contrast": 27.999
+        },
+        {
+          "point": [
+            375,
+            362
+          ],
+          "code": "16",
+          "annotation_id": 573,
+          "polygon_edge_px": 4.889,
+          "nearest_background_px": 5.0,
+          "nearest_other_px": 33.377,
+          "contrast": 11.05
+        }
+      ]
+    },
+    "A09": {
+      "image_id": 122,
+      "png_sha256": "1d1d2c0a3d8953d2e6684aea79344ecb32588e00dd89374d4955d98062424a40",
+      "queries": [
+        {
+          "point": [
+            165,
+            312
+          ],
+          "code": "13",
+          "annotation_id": 659,
+          "polygon_edge_px": 5.85,
+          "nearest_background_px": 7.0,
+          "nearest_other_px": 52.0,
+          "contrast": 32.566
+        },
+        {
+          "point": [
+            259,
+            158
+          ],
+          "code": "9",
+          "annotation_id": 661,
+          "polygon_edge_px": 6.043,
+          "nearest_background_px": 6.325,
+          "nearest_other_px": 95.189,
+          "contrast": 22.045
+        },
+        {
+          "point": [
+            132,
+            123
+          ],
+          "code": "6",
+          "annotation_id": 662,
+          "polygon_edge_px": 7.018,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 22.023,
+          "contrast": 26.309
+        },
+        {
+          "point": [
+            77,
+            143
+          ],
+          "code": "5",
+          "annotation_id": 665,
+          "polygon_edge_px": 6.962,
+          "nearest_background_px": 8.062,
+          "nearest_other_px": 25.495,
+          "contrast": 29.393
+        },
+        {
+          "point": [
+            115,
+            165
+          ],
+          "code": "11",
+          "annotation_id": 663,
+          "polygon_edge_px": 7.099,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 20.591,
+          "contrast": 15.871
+        }
+      ]
+    },
+    "A10": {
+      "image_id": 108,
+      "png_sha256": "bb1582ec799c63284ecf4610779e3d86246abaec2bdc7dbe40c884b09aba8378",
+      "queries": [
+        {
+          "point": [
+            367,
+            314
+          ],
+          "code": "4",
+          "annotation_id": 581,
+          "polygon_edge_px": 6.88,
+          "nearest_background_px": 7.28,
+          "nearest_other_px": 50.16,
+          "contrast": 20.043
+        },
+        {
+          "point": [
+            223,
+            286
+          ],
+          "code": "3",
+          "annotation_id": 577,
+          "polygon_edge_px": 8.536,
+          "nearest_background_px": 8.944,
+          "nearest_other_px": 47.434,
+          "contrast": 19.633
+        },
+        {
+          "point": [
+            264,
+            232
+          ],
+          "code": "16",
+          "annotation_id": 580,
+          "polygon_edge_px": 7.094,
+          "nearest_background_px": 8.0,
+          "nearest_other_px": 37.802,
+          "contrast": 15.206
+        },
+        {
+          "point": [
+            238,
+            142
+          ],
+          "code": "1",
+          "annotation_id": 576,
+          "polygon_edge_px": 6.934,
+          "nearest_background_px": 7.81,
+          "nearest_other_px": 57.245,
+          "contrast": 19.443
+        },
+        {
+          "point": [
+            127,
+            276
+          ],
+          "code": "2",
+          "annotation_id": 582,
+          "polygon_edge_px": 6.947,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 50.448,
+          "contrast": 23.91
+        }
+      ]
+    },
+    "A11": {
+      "image_id": 5,
+      "png_sha256": "ab8d7f447b84399c2c2fc7597d8c2f01adf790ff17094ac1eaa16fca4cd805fe",
+      "queries": [
+        {
+          "point": [
+            275,
+            81
+          ],
+          "code": "9",
+          "annotation_id": 27,
+          "polygon_edge_px": 4.618,
+          "nearest_background_px": 5.0,
+          "nearest_other_px": 31.064,
+          "contrast": 15.502
+        },
+        {
+          "point": [
+            200,
+            394
+          ],
+          "code": "8",
+          "annotation_id": 25,
+          "polygon_edge_px": 5.831,
+          "nearest_background_px": 6.083,
+          "nearest_other_px": 29.53,
+          "contrast": 28.265
+        },
+        {
+          "point": [
+            123,
+            15
+          ],
+          "code": "5",
+          "annotation_id": 28,
+          "polygon_edge_px": 7.287,
+          "nearest_background_px": 8.0,
+          "nearest_other_px": 36.878,
+          "contrast": 31.422
+        },
+        {
+          "point": [
+            203,
+            61
+          ],
+          "code": "6",
+          "annotation_id": 26,
+          "polygon_edge_px": 8.727,
+          "nearest_background_px": 9.434,
+          "nearest_other_px": 43.566,
+          "contrast": 27.972
+        },
+        {
+          "point": [
+            282,
+            232
+          ],
+          "code": "7",
+          "annotation_id": 24,
+          "polygon_edge_px": 7.198,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 64.195,
+          "contrast": 18.721
+        }
+      ]
+    },
+    "A12": {
+      "image_id": 261,
+      "png_sha256": "ff86fc080060ff290672bf3b08e6653eac460f6ec512cee4947aa0e3d85f89cf",
+      "queries": [
+        {
+          "point": [
+            250,
+            253
+          ],
+          "code": "12a",
+          "annotation_id": 1448,
+          "polygon_edge_px": 5.086,
+          "nearest_background_px": 6.0,
+          "nearest_other_px": 23.259,
+          "contrast": 16.344
+        },
+        {
+          "point": [
+            253,
+            143
+          ],
+          "code": "6",
+          "annotation_id": 1452,
+          "polygon_edge_px": 6.511,
+          "nearest_background_px": 7.211,
+          "nearest_other_px": 43.29,
+          "contrast": 20.607
+        },
+        {
+          "point": [
+            289,
+            412
+          ],
+          "code": "14",
+          "annotation_id": 1453,
+          "polygon_edge_px": 4.562,
+          "nearest_background_px": 5.385,
+          "nearest_other_px": 79.906,
+          "contrast": 26.353
+        },
+        {
+          "point": [
+            150,
+            128
+          ],
+          "code": "5",
+          "annotation_id": 1449,
+          "polygon_edge_px": 7.273,
+          "nearest_background_px": 8.0,
+          "nearest_other_px": 44.283,
+          "contrast": 35.084
+        },
+        {
+          "point": [
+            223,
+            265
+          ],
+          "code": "13",
+          "annotation_id": 1450,
+          "polygon_edge_px": 4.997,
+          "nearest_background_px": 5.831,
+          "nearest_other_px": 23.707,
+          "contrast": 14.852
+        }
+      ]
+    },
+    "A13": {
+      "image_id": 248,
+      "png_sha256": "b5a1a3d87ca135f2b1683fb7ba726a1b12b0b318293af51f23ae6e98686fb85f",
+      "queries": [
+        {
+          "point": [
+            58,
+            190
+          ],
+          "code": "5",
+          "annotation_id": 1374,
+          "polygon_edge_px": 9.764,
+          "nearest_background_px": 11.0,
+          "nearest_other_px": 48.01,
+          "contrast": 11.637
+        },
+        {
+          "point": [
+            146,
+            152
+          ],
+          "code": "6",
+          "annotation_id": 1378,
+          "polygon_edge_px": 5.645,
+          "nearest_background_px": 6.083,
+          "nearest_other_px": 38.897,
+          "contrast": 10.411
+        },
+        {
+          "point": [
+            160,
+            231
+          ],
+          "code": "11",
+          "annotation_id": 1377,
+          "polygon_edge_px": 6.817,
+          "nearest_background_px": 7.211,
+          "nearest_other_px": 41.485,
+          "contrast": 14.763
+        },
+        {
+          "point": [
+            243,
+            280
+          ],
+          "code": "13",
+          "annotation_id": 1376,
+          "polygon_edge_px": 4.645,
+          "nearest_background_px": 5.385,
+          "nearest_other_px": 45.277,
+          "contrast": 14.122
+        },
+        {
+          "point": [
+            347,
+            317
+          ],
+          "code": "14",
+          "annotation_id": 1379,
+          "polygon_edge_px": 5.471,
+          "nearest_background_px": 5.831,
+          "nearest_other_px": 68.359,
+          "contrast": 25.645
+        }
+      ]
+    },
+    "A14": {
+      "image_id": 200,
+      "png_sha256": "7b68f7ce2a8d9411cbbdc9294b18b7bcae0a6bee723a182ba5e7ac47666a3e24",
+      "queries": [
+        {
+          "point": [
+            286,
+            337
+          ],
+          "code": "7",
+          "annotation_id": 1103,
+          "polygon_edge_px": 6.173,
+          "nearest_background_px": 7.071,
+          "nearest_other_px": 49.497,
+          "contrast": 14.677
+        },
+        {
+          "point": [
+            113,
+            101
+          ],
+          "code": "5",
+          "annotation_id": 1107,
+          "polygon_edge_px": 6.915,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 67.119,
+          "contrast": 23.857
+        },
+        {
+          "point": [
+            239,
+            96
+          ],
+          "code": "11",
+          "annotation_id": 1106,
+          "polygon_edge_px": 7.498,
+          "nearest_background_px": 8.485,
+          "nearest_other_px": 53.759,
+          "contrast": 30.475
+        },
+        {
+          "point": [
+            309,
+            264
+          ],
+          "code": "9",
+          "annotation_id": 1102,
+          "polygon_edge_px": 5.745,
+          "nearest_background_px": 6.403,
+          "nearest_other_px": 51.43,
+          "contrast": 14.033
+        },
+        {
+          "point": [
+            190,
+            169
+          ],
+          "code": "6",
+          "annotation_id": 1105,
+          "polygon_edge_px": 6.897,
+          "nearest_background_px": 7.616,
+          "nearest_other_px": 34.059,
+          "contrast": 19.886
+        }
+      ]
+    },
+    "A15": {
+      "image_id": 132,
+      "png_sha256": "7f2f2987da78e515534f9ce4ac7fa18916bad1918ca2e4371ecb852c2d21dc08",
+      "queries": [
+        {
+          "point": [
+            113,
+            340
+          ],
+          "code": "4",
+          "annotation_id": 716,
+          "polygon_edge_px": 4.56,
+          "nearest_background_px": 5.0,
+          "nearest_other_px": 27.203,
+          "contrast": 14.818
+        },
+        {
+          "point": [
+            75,
+            249
+          ],
+          "code": "3",
+          "annotation_id": 713,
+          "polygon_edge_px": 6.252,
+          "nearest_background_px": 7.071,
+          "nearest_other_px": 31.953,
+          "contrast": 18.632
+        },
+        {
+          "point": [
+            221,
+            325
+          ],
+          "code": "16",
+          "annotation_id": 719,
+          "polygon_edge_px": 5.27,
+          "nearest_background_px": 6.0,
+          "nearest_other_px": 52.479,
+          "contrast": 33.302
+        },
+        {
+          "point": [
+            109,
+            186
+          ],
+          "code": "2",
+          "annotation_id": 717,
+          "polygon_edge_px": 6.841,
+          "nearest_background_px": 7.071,
+          "nearest_other_px": 40.0,
+          "contrast": 27.686
+        },
+        {
+          "point": [
+            172,
+            103
+          ],
+          "code": "1",
+          "annotation_id": 718,
+          "polygon_edge_px": 7.78,
+          "nearest_background_px": 9.0,
+          "nearest_other_px": 55.866,
+          "contrast": 31.519
+        }
+      ]
+    },
+    "A16": {
+      "image_id": 174,
+      "png_sha256": "4a485f3b8c3619a7ede0d1ff8a994c36fed431bbc45f55feb4b60af48b169bb8",
+      "queries": [
+        {
+          "point": [
+            171,
+            62
+          ],
+          "code": "5",
+          "annotation_id": 967,
+          "polygon_edge_px": 6.969,
+          "nearest_background_px": 8.0,
+          "nearest_other_px": 40.608,
+          "contrast": 22.023
+        },
+        {
+          "point": [
+            340,
+            278
+          ],
+          "code": "7",
+          "annotation_id": 965,
+          "polygon_edge_px": 6.197,
+          "nearest_background_px": 7.0,
+          "nearest_other_px": 62.626,
+          "contrast": 18.64
+        },
+        {
+          "point": [
+            419,
+            305
+          ],
+          "code": "9",
+          "annotation_id": 968,
+          "polygon_edge_px": 7.483,
+          "nearest_background_px": 8.485,
+          "nearest_other_px": 62.169,
+          "contrast": 17.351
+        },
+        {
+          "point": [
+            299,
+            108
+          ],
+          "code": "6",
+          "annotation_id": 966,
+          "polygon_edge_px": 5.536,
+          "nearest_background_px": 6.403,
+          "nearest_other_px": 45.607,
+          "contrast": 28.646
+        },
+        {
+          "point": [
+            358,
+            463
+          ],
+          "code": "8",
+          "annotation_id": 969,
+          "polygon_edge_px": 5.213,
+          "nearest_background_px": 6.0,
+          "nearest_other_px": 35.44,
+          "contrast": 9.635
+        }
+      ]
+    }
+  },
+  "localizations": {
+    "L01": {
+      "png_sha256": "2069e11d37beb88d804f74934a77f20c516cd2c3b80eb77fea53054c1ebdbeec",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p21_v11_00026",
+          "box_xywh": [
+            233,
+            105,
+            40,
+            35
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p21_v11_00021",
+          "box_xywh": [
+            242,
+            101,
+            41,
+            33
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p21_v11_00031",
+          "box_xywh": [
+            254,
+            123,
+            29,
+            27
+          ],
+          "category": "p90_98"
+        }
+      ],
+      "accepted_points": 1954,
+      "center_clearance_px": 17
+    },
+    "L02": {
+      "png_sha256": "26f42bbb0277797a72e66b252de57a1772bb02723605439842148a3bd8e9fb3a",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p28_v3_00027",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p28_v3_00022",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p28_v3_00031",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L03": {
+      "png_sha256": "f3e57ceb50c8c0fad288cea09735944a7b4ef89744bafcd52ff5e49192c225ed",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p39_v3_00025",
+          "box_xywh": [
+            324,
+            157,
+            37,
+            33
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p39_v3_00018",
+          "box_xywh": [
+            311,
+            136,
+            32,
+            30
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p39_v3_00028",
+          "box_xywh": [
+            303,
+            146,
+            33,
+            29
+          ],
+          "category": "p70_90"
+        }
+      ],
+      "accepted_points": 1740,
+      "center_clearance_px": 16
+    },
+    "L04": {
+      "png_sha256": "6a4de935361b54f94dadb92565fb175d87291a3dd0b085d7494a62c06dc11b9a",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p6_v2_00017",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p6_v2_00009",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p6_v2_00024",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L05": {
+      "png_sha256": "6bc278fceb6af8b7f81f5ca569725b0035535fc60067391221e710d254553087",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p31_v5_00027",
+          "box_xywh": [
+            218,
+            80,
+            63,
+            21
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p31_v5_00024",
+          "box_xywh": [
+            213,
+            79,
+            62,
+            23
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p31_v5_00031",
+          "box_xywh": [
+            208,
+            64,
+            65,
+            21
+          ],
+          "category": "p70_90"
+        }
+      ],
+      "accepted_points": 1940,
+      "center_clearance_px": 10
+    },
+    "L06": {
+      "png_sha256": "cd8cb55902dfef09cf2a100397477618127baaa8759012c25797eee01e3342fe",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p7_v7_00027",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p7_v7_00021",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p7_v7_00033",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L07": {
+      "png_sha256": "c614b45524b07f9717a830d6b39e04a13fc385315b1cc1e66589721c9d184e45",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p9_v6_00035",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p9_v6_00027",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p9_v6_00042",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L08": {
+      "png_sha256": "1022ab14e73b7fc1d25e9bb4d23718c8f6f0ac78f946d71a35d4851aef1d5e30",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p22_v32_00034",
+          "box_xywh": [
+            122,
+            134,
+            61,
+            47
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p22_v32_00032",
+          "box_xywh": [
+            88,
+            124,
+            60,
+            47
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p22_v32_00037",
+          "box_xywh": [
+            151,
+            155,
+            63,
+            42
+          ],
+          "category": "p70_90"
+        }
+      ],
+      "accepted_points": 3652,
+      "center_clearance_px": 23
+    },
+    "L09": {
+      "png_sha256": "b626b822e84b7e5af1c20f19000bdda7ce4f25adc55e8fe2f737655cdda90403",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p26_v2_00027",
+          "box_xywh": [
+            210,
+            91,
+            50,
+            23
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p26_v2_00025",
+          "box_xywh": [
+            216,
+            98,
+            50,
+            26
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p26_v2_00028",
+          "box_xywh": [
+            210,
+            89,
+            50,
+            26
+          ],
+          "category": "p50_70"
+        }
+      ],
+      "accepted_points": 1690,
+      "center_clearance_px": 11
+    },
+    "L10": {
+      "png_sha256": "9d5802f1821361a505ed42297ff6ff09f824da5ab51457b575dadfd6c5ed0075",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p1_v1_00039",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p1_v1_00031",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p1_v1_00047",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L11": {
+      "png_sha256": "b26215ba0e18efb88c1b36b23943a6b61e7d42874453c2afd645ea64b024934a",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p20_v8_00024",
+          "box_xywh": [
+            102,
+            35,
+            61,
+            25
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p20_v8_00018",
+          "box_xywh": [
+            142,
+            49,
+            46,
+            25
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p20_v8_00031",
+          "box_xywh": [
+            127,
+            39,
+            60,
+            26
+          ],
+          "category": "p50_70"
+        }
+      ],
+      "accepted_points": 2156,
+      "center_clearance_px": 12
+    },
+    "L12": {
+      "png_sha256": "4da2d2eecf04737f8826f5a0aef00c86c2d4eef1b3aa8af35994afd83b76d57e",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p29_v4_00029",
+          "box_xywh": [
+            159,
+            72,
+            29,
+            19
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p29_v4_00027",
+          "box_xywh": [
+            161,
+            90,
+            29,
+            19
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p29_v4_00030",
+          "box_xywh": [
+            156,
+            69,
+            29,
+            19
+          ],
+          "category": "p70_90"
+        }
+      ],
+      "accepted_points": 916,
+      "center_clearance_px": 9
+    },
+    "L13": {
+      "png_sha256": "94b9954dcc25bbc7055aebf1b7e666d488a67555ca3259375b5f3f0d34c6d8f3",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p25_v10_00032",
+          "box_xywh": [
+            345,
+            195,
+            33,
+            44
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p25_v10_00035",
+          "box_xywh": [
+            338,
+            202,
+            31,
+            42
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p25_v10_00038",
+          "box_xywh": [
+            343,
+            233,
+            31,
+            47
+          ],
+          "category": "p90_98"
+        }
+      ],
+      "accepted_points": 2020,
+      "center_clearance_px": 16
+    },
+    "L14": {
+      "png_sha256": "98a9dbd1bbf02c749bd588b9723fa590d4cfbb1e3d153ed000afc9b10161f0de",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p18_v4_00026",
+          "box_xywh": [
+            118,
+            71,
+            37,
+            21
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p18_v4_00021",
+          "box_xywh": [
+            158,
+            80,
+            33,
+            25
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p18_v4_00029",
+          "box_xywh": [
+            141,
+            77,
+            38,
+            21
+          ],
+          "category": "p70_90"
+        }
+      ],
+      "accepted_points": 1212,
+      "center_clearance_px": 10
+    },
+    "L15": {
+      "png_sha256": "a0b76203ddc0ee65771b0519bebf7fd3747bce4415b4094b7398920eadf19e91",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p27_v2_00024",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p27_v2_00018",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p27_v2_00030",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L16": {
+      "png_sha256": "1924de9a8e938a4d03e4778c92bf3897cf0b790967a96e41000dd5ce9e665b60",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p17_v16_00025",
+          "box_xywh": [
+            281,
+            108,
+            39,
+            25
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p17_v16_00022",
+          "box_xywh": [
+            279,
+            104,
+            40,
+            26
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p17_v16_00031",
+          "box_xywh": [
+            293,
+            106,
+            37,
+            25
+          ],
+          "category": "p50_70"
+        }
+      ],
+      "accepted_points": 1452,
+      "center_clearance_px": 12
+    },
+    "L17": {
+      "png_sha256": "ec2626dfbdaf610203229ff1298a55d86c234fe9d774fae9aa9269fc89c016f4",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p38_v8_00024",
+          "box_xywh": [
+            219,
+            150,
+            45,
+            21
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p38_v8_00020",
+          "box_xywh": [
+            217,
+            140,
+            50,
+            22
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p38_v8_00028",
+          "box_xywh": [
+            222,
+            146,
+            51,
+            23
+          ],
+          "category": "p90_98"
+        }
+      ],
+      "accepted_points": 1436,
+      "center_clearance_px": 10
+    },
+    "L18": {
+      "png_sha256": "442f797cd5b9a051ae3119f91cc2805e1a8fc4dd1960b390b26fb1aec0c37fe8",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p40_v12_00021",
+          "box_xywh": [
+            213,
+            107,
+            36,
+            26
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p40_v12_00013",
+          "box_xywh": [
+            218,
+            105,
+            38,
+            26
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p40_v12_00027",
+          "box_xywh": [
+            189,
+            87,
+            43,
+            26
+          ],
+          "category": "p70_90"
+        }
+      ],
+      "accepted_points": 1399,
+      "center_clearance_px": 13
+    },
+    "L19": {
+      "png_sha256": "31d8e656ffe447de9336ce08b092f4e803ad47f806eb7cf45fda7ad18a96be05",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p19_v4_00032",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p19_v4_00028",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p19_v4_00036",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L20": {
+      "png_sha256": "203e4329680133035710abf9aa72c35445142c0fe2493a86287c0af226a87118",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p15_v5_00029",
+          "box_xywh": [
+            319,
+            122,
+            21,
+            20
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p15_v5_00021",
+          "box_xywh": [
+            316,
+            129,
+            15,
+            11
+          ],
+          "category": "p90_98"
+        },
+        {
+          "source": "p15_v5_00024",
+          "box_xywh": [
+            327,
+            136,
+            21,
+            23
+          ],
+          "category": "p90_98"
+        }
+      ],
+      "accepted_points": 736,
+      "center_clearance_px": 10
+    },
+    "L21": {
+      "png_sha256": "524b1e2b25d74e2d2c6b08622d742c3271f27aec3fa9719c6533c46f88543af9",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p42_v10_00021",
+          "box_xywh": [
+            295,
+            28,
+            34,
+            24
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p42_v10_00016",
+          "box_xywh": [
+            302,
+            20,
+            29,
+            22
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p42_v10_00019",
+          "box_xywh": [
+            281,
+            13,
+            32,
+            24
+          ],
+          "category": "p50_70"
+        }
+      ],
+      "accepted_points": 1251,
+      "center_clearance_px": 12
+    },
+    "L22": {
+      "png_sha256": "b7d28026692ae0eb4702f0f3afec6053eca0abd24f5ebfc6f2b722c5dcf4b19f",
+      "run_list": "nonlesionVideos.txt",
+      "frames": [
+        {
+          "source": "p4_v1_00022",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p4_v1_00014",
+          "box_xywh": null,
+          "category": null
+        },
+        {
+          "source": "p4_v1_00029",
+          "box_xywh": null,
+          "category": null
+        }
+      ]
+    },
+    "L23": {
+      "png_sha256": "f10e61f9ded15e1900efabd5ccb5bb24a3d6b9f1f886e01b5a42fdd4930ff700",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p41_v6_00028",
+          "box_xywh": [
+            157,
+            40,
+            45,
+            16
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p41_v6_00019",
+          "box_xywh": [
+            205,
+            54,
+            52,
+            22
+          ],
+          "category": "p50_70"
+        },
+        {
+          "source": "p41_v6_00036",
+          "box_xywh": [
+            123,
+            47,
+            50,
+            19
+          ],
+          "category": "p50_70"
+        }
+      ],
+      "accepted_points": 1176,
+      "center_clearance_px": 8
+    },
+    "L24": {
+      "png_sha256": "11954f1c15398015af4c330e044e3b322cce42d6b0059ba774af61d46055f9ae",
+      "run_list": "lesionVideos.txt",
+      "frames": [
+        {
+          "source": "p30_v3_00022",
+          "box_xywh": [
+            229,
+            74,
+            47,
+            31
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p30_v3_00015",
+          "box_xywh": [
+            215,
+            71,
+            55,
+            35
+          ],
+          "category": "p70_90"
+        },
+        {
+          "source": "p30_v3_00028",
+          "box_xywh": [
+            235,
+            93,
+            59,
+            34
+          ],
+          "category": "p70_90"
+        }
+      ],
+      "accepted_points": 2032,
+      "center_clearance_px": 15
+    }
+  },
+  "source_members_sha256": {
+    "arcade/syntax/test/annotations/test.json": "2d186a22a19af54dd798e0cc26bf80c6dfc3b45d6a735d15006d5559845992ab",
+    "arcade/syntax/test/images/273.png": "81877f7b8cb2a538a9f22de942b9ab5c1c5f78e20ea9feb1ba2bae135bd62049",
+    "arcade/syntax/test/images/141.png": "34faa9313684db99d3e10f792ddcbc448afd63f4e81c1898b2607b010a9cc73f",
+    "arcade/syntax/test/images/150.png": "81523d2ee0d3132554b380fcd3faa3344d3c4d5dc4c318824670c768c1d54b80",
+    "arcade/syntax/test/images/90.png": "d97a0d71e4665dcab344d8941b7747e74781420a236a9498f9c7870fba955ed6",
+    "arcade/syntax/test/images/124.png": "361f2ab8639158f5e16341242dae84e870087cc6ccbc20bf88b530bee89edf87",
+    "arcade/syntax/test/images/250.png": "8d28c921212ffc5097230c3f67afc26980bd2a5df2fd863b87e447ccff12c3b9",
+    "arcade/syntax/test/images/59.png": "28dbd46dfe1d6f399f81e80af9c26a484e9003a2fa7afdec13765df432d85285",
+    "arcade/syntax/test/images/195.png": "ef9e2a13fa551b06e0ecf448f78a90854440555e310c1b2ad0ecc8b5d010f894",
+    "arcade/syntax/test/images/208.png": "3f69a0dbfe4218c31387f8f47502e3736d0de09b97f61357eb52f6aa1a248217",
+    "arcade/syntax/test/images/196.png": "ea132ff1136734d51e2e6dfb27f693a5a6fd9bb3ed03b62d8e6ac08c69caba9b",
+    "arcade/syntax/test/images/102.png": "d2571b2e56efb80a9c121a6a4f79ad48f7011294c561e755db057f7a393af268",
+    "arcade/syntax/test/images/63.png": "0c4deadb088723b9c54b61f9121b41d995685c13673d2897da1d12f56f375aad",
+    "arcade/syntax/test/images/51.png": "1ce6886822b748fb8e2f7be959d6e0c9dd32a255e1c04ca2f1cb6f276fd7d949",
+    "arcade/syntax/test/images/279.png": "75457aaaa5cd6e00138035cc02cbeefb03c73d2a3aa9514d0dcf5a79807e9337",
+    "arcade/syntax/test/images/217.png": "72b086ac9fa90c9befa59aa0f3d0b861a66046b6b97e88a94146b5c6baa8c15a",
+    "arcade/syntax/test/images/255.png": "c2df6461570658e6e0de2f2d054baf9dee849b64d4cdc8a44af4b472e5bd80f1",
+    "CADICA/selectedVideos/p21/lesionVideos.txt": "84e0e9176eb24d9c8575d353a6816c20d37ffd886db3c9a2705946c0d7406cf1",
+    "CADICA/selectedVideos/p21/nonlesionVideos.txt": "d31562fd8d75c28a5dde61d093550a03f2c52785a5c47503776f06aea37c837d",
+    "CADICA/selectedVideos/p21/v11/p21_v11_selectedFrames.txt": "5bceb03eef3669066f1401e8b2750396a0188762f0173ded13b0b15f41ffd9e0",
+    "CADICA/selectedVideos/p21/v11/input/p21_v11_00026.png": "0dd7c676ce81939946241939b9abfe5cb8caa3de289ea54f613401f4c70cd74a",
+    "CADICA/selectedVideos/p21/v11/groundtruth/p21_v11_00026.txt": "7d6c33e7e6f3c1775a340d8e2f1a9c8a2d5c40bd6f3bedbc4580d3cc170405a2",
+    "CADICA/selectedVideos/p21/v11/input/p21_v11_00021.png": "7132078e23baaef70a72f42d718d1d075a6957fd2586c2f136a97d76b8d87d3e",
+    "CADICA/selectedVideos/p21/v11/groundtruth/p21_v11_00021.txt": "bd9433ca32b460790bcdd144478098df12b3a325d10efba80cfc8a0c11578f46",
+    "CADICA/selectedVideos/p21/v11/input/p21_v11_00031.png": "a107f41b7a51bf43bfcd23b801e250f2b68b692808e94d0ddab2f2b7322b37b7",
+    "CADICA/selectedVideos/p21/v11/groundtruth/p21_v11_00031.txt": "44cb14eedb3f8426d6fa197388f49e2329f681da4d7cce62049c370c06d783b5",
+    "CADICA/selectedVideos/p28/lesionVideos.txt": "f68e33d5cc8ae038a92a937c4e234df2c75fbc2aec1033c3b71879d13e40f1ce",
+    "CADICA/selectedVideos/p28/nonlesionVideos.txt": "eed1086f1327ba064fe04efaf56846c630b4df8d5a0e4764bc70bcb77d28c315",
+    "CADICA/selectedVideos/p28/v3/p28_v3_selectedFrames.txt": "7c0a1687aca04d12bf65d2b4d25f5767c8c2b4252937428f0dffa02aaeaeac6e",
+    "CADICA/selectedVideos/p28/v3/input/p28_v3_00027.png": "a16420335a9f48c9fcddf0dcb045bff368c8fb3395aa9bb59197f48d87f20aa0",
+    "CADICA/selectedVideos/p28/v3/input/p28_v3_00022.png": "60da077c8ebf408199f3ddc7afd861dbf14f642dfcbbda0c273328da94b70ee2",
+    "CADICA/selectedVideos/p28/v3/input/p28_v3_00031.png": "3494be2801127b152755d920a1ed8001aa592261cc93c9ea09c81142748f826e",
+    "CADICA/selectedVideos/p39/lesionVideos.txt": "593a9190b45dc3e96841a5945f489822f5f7ad0bb3d76feba644475af65d4e09",
+    "CADICA/selectedVideos/p39/nonlesionVideos.txt": "b0f2fff57a19a3bf05d955f9ccaa8c50c85222d8fa934f43fc6246fe8da0ace7",
+    "CADICA/selectedVideos/p39/v3/p39_v3_selectedFrames.txt": "8ed82021a82ed50c86fbe12c7d7699a5052da858c170e5313c20febc072b1268",
+    "CADICA/selectedVideos/p39/v3/input/p39_v3_00025.png": "a31e6faf10998d18bf870b9e8d4aba7ea4efdc732ec00e40aef0afdab2a8675b",
+    "CADICA/selectedVideos/p39/v3/groundtruth/p39_v3_00025.txt": "0cdc8962a4835814c9d54476677d4165dd38c3ff3917f7a1e51e2a0f76e8a4fb",
+    "CADICA/selectedVideos/p39/v3/input/p39_v3_00018.png": "11a0ea30feddd7d45b78032e0ce64d78344d4de7886e6bf78d6a199ca4806b70",
+    "CADICA/selectedVideos/p39/v3/groundtruth/p39_v3_00018.txt": "bda20ef304d1bb7ea83af4c3939cdbbeb1e2ba33b08064f52374ba5af1801541",
+    "CADICA/selectedVideos/p39/v3/input/p39_v3_00028.png": "6d3d15aa9eb859175c63bdce680083a07884c09ce0de54452499838c646d8562",
+    "CADICA/selectedVideos/p39/v3/groundtruth/p39_v3_00028.txt": "1fc5290bb974e5f33e4a4b1e74254965ec68af6810389cc2291b82a1042a222e",
+    "CADICA/selectedVideos/p6/lesionVideos.txt": "5033ac3e09f3a727069183f2423f459a3a2bd45b383194376e0021e869ef3fe6",
+    "CADICA/selectedVideos/p6/nonlesionVideos.txt": "ccf8fed26457cb95168dc300d9f594b3b961f6af7b1ef987d393654fdb9373f5",
+    "CADICA/selectedVideos/p6/v2/p6_v2_selectedFrames.txt": "ae27fb4ed5c947fa1a06127f259146d0bad76659f5fd522fb84f3f4e506e36c3",
+    "CADICA/selectedVideos/p6/v2/input/p6_v2_00017.png": "0b300c1fafc0fa9c8f48ce99c6136cbcea8affda2e9e43ad86321f6106e92476",
+    "CADICA/selectedVideos/p6/v2/input/p6_v2_00009.png": "abfd32dc5156271bd3d28b977991b984ea8a27490621c1610db4088804a957e1",
+    "CADICA/selectedVideos/p6/v2/input/p6_v2_00024.png": "759e7a85498138237e074d6821243ff6616be31f4dc90bb36494f75323773ec1",
+    "CADICA/selectedVideos/p31/lesionVideos.txt": "1f7b95d74691b7a4a268903df9592ac68a2b3250b919b9c6bbcf7f7f8afd5a8b",
+    "CADICA/selectedVideos/p31/nonlesionVideos.txt": "588e034cd5fbafc5301f3c8470cb214bfbff72aa773cdacec53d667f5e03e8d6",
+    "CADICA/selectedVideos/p31/v5/p31_v5_selectedFrames.txt": "3dfb548e4bc5ca9d7236c101ccd50954d3b09a73fb73b4011e1615d80e0ec1d5",
+    "CADICA/selectedVideos/p31/v5/input/p31_v5_00027.png": "005a10e90a94b0479605514098a36a36dbc29a580de310fc55b66ee9d343ae43",
+    "CADICA/selectedVideos/p31/v5/groundtruth/p31_v5_00027.txt": "90ed95d977565d7afe4f3c569b9d7990bbffc2ec9526418aee1d52a0ffa4d0e0",
+    "CADICA/selectedVideos/p31/v5/input/p31_v5_00024.png": "19be98ed95a7bbd2784d4b5be9469aca69893e3fbc29dd5d1774f76e56637791",
+    "CADICA/selectedVideos/p31/v5/groundtruth/p31_v5_00024.txt": "46af3e4358bbee8ae02bc76eb38afad5a10e04ecc1a9a56c2e534264e2501fea",
+    "CADICA/selectedVideos/p31/v5/input/p31_v5_00031.png": "0ab8e0fe90b5fab700a5dec23fe24bf6d6615f023c47f4a05b77ad9221540faa",
+    "CADICA/selectedVideos/p31/v5/groundtruth/p31_v5_00031.txt": "dfd150110b257c8263cc2ed6c65bcd0c9e25a7ef7fedce2580320c97a96e8f8e",
+    "CADICA/selectedVideos/p7/lesionVideos.txt": "6cab03167b93e69a96c26e6c7cd72e6c8adc8230b58fbb7238e60213f43be9eb",
+    "CADICA/selectedVideos/p7/nonlesionVideos.txt": "f8867ecdbd56240dc9a13095895d75dd23f778290bc4f6f3899e31da33513528",
+    "CADICA/selectedVideos/p7/v7/p7_v7_selectedFrames.txt": "f38eb87379ed3710e32aeb257b1dc0e3191be2883d621d2debd28eb134640855",
+    "CADICA/selectedVideos/p7/v7/input/p7_v7_00027.png": "d71c51c675c11bba6b88cc29511e8e6ae6e81c836cd046d0198fc2aaaac047ff",
+    "CADICA/selectedVideos/p7/v7/input/p7_v7_00021.png": "d1d55e7f9a9ace0c79bd82505134b1a4e28f76e083d8449ab07b50ef6788c5b1",
+    "CADICA/selectedVideos/p7/v7/input/p7_v7_00033.png": "f6ab2c95b1e3dd9aa7809ceccac884ff9a9afb11e092066e19ee97ad7438db1c",
+    "CADICA/selectedVideos/p9/lesionVideos.txt": "c22a03eee0617889089227e1da46c9a2da73457a412c2fffb49203b448f13207",
+    "CADICA/selectedVideos/p9/nonlesionVideos.txt": "600bf9220b3160a8abb22dca63042131f168ee4a903ae5bf43ffc5fd206ae98f",
+    "CADICA/selectedVideos/p9/v6/p9_v6_selectedFrames.txt": "d0b490be6d820794c9c31c534be6bdaae0447800d3176d99e88a38152e508796",
+    "CADICA/selectedVideos/p9/v6/input/p9_v6_00035.png": "a8c4e84fe2dffd5e9cddf904ee4fa42e04cd2b26dd553e40587c27cc3868ee6e",
+    "CADICA/selectedVideos/p9/v6/input/p9_v6_00027.png": "5655781844b1ccd446c029a55dcb7e97af0c128bf1647761662b97973af48237",
+    "CADICA/selectedVideos/p9/v6/input/p9_v6_00042.png": "8714f3d367c63d52464f1af3d3e9ced296c97349a4c5835068dd8697300f84fe",
+    "CADICA/selectedVideos/p22/lesionVideos.txt": "f8c5249952c62dba7b5731244a980be88addee594a9481161fd5bcd7b9eb1920",
+    "CADICA/selectedVideos/p22/nonlesionVideos.txt": "84753fafb06fc80127dbe83446c78be18577c458d4dd8323bba13069f731113b",
+    "CADICA/selectedVideos/p22/v32/p22_v32_selectedFrames.txt": "fcd7122754dc4b7d4a6bde14bd7a35b0828efeec1589fc6b3f4a8ba8c583628a",
+    "CADICA/selectedVideos/p22/v32/input/p22_v32_00034.png": "be39f9fbb369b53a6c436546719fec4ba1e45a2360c48c437071ae70a8a4a34e",
+    "CADICA/selectedVideos/p22/v32/groundtruth/p22_v32_00034.txt": "71ac91e79e97d5f298765e604486ebcf9e09c099f8ae638171edc54a8b102f6a",
+    "CADICA/selectedVideos/p22/v32/input/p22_v32_00032.png": "26ae46d15630c240889a351e8278175a0dcc1d4d26b048559289713ea4b80592",
+    "CADICA/selectedVideos/p22/v32/groundtruth/p22_v32_00032.txt": "c5e858ac705c0e4167de0f413df10961ca359cf3280c6c268ac03bacf508b931",
+    "CADICA/selectedVideos/p22/v32/input/p22_v32_00037.png": "a30fbdcfd1f747af9843c1ce8553cdc51809666568a9435e2e74f1ced234b89a",
+    "CADICA/selectedVideos/p22/v32/groundtruth/p22_v32_00037.txt": "148d58065c409f65c0ba0a37eb607a961c170aeff706b9d8e6f7291503ce9d2d",
+    "CADICA/selectedVideos/p26/lesionVideos.txt": "14c228dd93aafa7f1847fa08db0da63ea5770cde56eb225f98a3aab8f805961b",
+    "CADICA/selectedVideos/p26/nonlesionVideos.txt": "191f93f791cc812267348e85d381268fc543a583b3a8289e537666b2de9b352a",
+    "CADICA/selectedVideos/p26/v2/p26_v2_selectedFrames.txt": "74eb5df9d7ad0d666a9c50448a0713983f110a00de4e1357573bf4a05de89137",
+    "CADICA/selectedVideos/p26/v2/input/p26_v2_00027.png": "79e2d78c8ed8f1d16015827842c3d52133a7876cb67d54cbb4750b2bdf75ff04",
+    "CADICA/selectedVideos/p26/v2/groundtruth/p26_v2_00027.txt": "b16eec93d8a2a6f689df60c9d9a227d795e4f1f039090a2496ad0a5ac705f03f",
+    "CADICA/selectedVideos/p26/v2/input/p26_v2_00025.png": "4253ff839e5cafe28055c8b0388a21f987c6689804df7a1af0152ed5dade5036",
+    "CADICA/selectedVideos/p26/v2/groundtruth/p26_v2_00025.txt": "27e8af1238d9a16c5fc15f56f08e2060a85a2a06f36e301976f4382afa122768",
+    "CADICA/selectedVideos/p26/v2/input/p26_v2_00028.png": "56d2949b2cd8a489a0cb0b36afe551af5e56609ac3a5dcd1795adb5f9164fc57",
+    "CADICA/selectedVideos/p26/v2/groundtruth/p26_v2_00028.txt": "04a54741a4d548772d84f25c9b4434bef1faf0e2f98ebb008f54b773e5228825",
+    "CADICA/selectedVideos/p1/lesionVideos.txt": "335e9645478979f22596365a414ab41cc3dc5ff5d3e97451e73b4a815c1f7c0d",
+    "CADICA/selectedVideos/p1/nonlesionVideos.txt": "6445c6ba57d25f6f1a5646aae853e18aa23cf2b48978282bcbdf49412e6a7d47",
+    "CADICA/selectedVideos/p1/v1/p1_v1_selectedFrames.txt": "8297a99124d8a137c1773ace6c9b55816e0a026b4d383eab9036dd44188ed410",
+    "CADICA/selectedVideos/p1/v1/input/p1_v1_00039.png": "24ad74b6f78955ac0537bee223a032492e73afb25d43fc0ad46e9fcb7f41354e",
+    "CADICA/selectedVideos/p1/v1/input/p1_v1_00031.png": "5cfcca27cd7e29ff6914ac60e0b020e46cbd553c603c6ce37a997f61360c3d72",
+    "CADICA/selectedVideos/p1/v1/input/p1_v1_00047.png": "2af32778cd30510ee1a542a0afbc04c76e9eb2f02efdebffe6853bf779a8d400",
+    "CADICA/selectedVideos/p20/lesionVideos.txt": "a46e2999728e2c0b872810c69699c5e1782e0eddbfd9d998b9cdd33935e42b06",
+    "CADICA/selectedVideos/p20/nonlesionVideos.txt": "288ffe4d2e7a7a9bef66b3ac030d3112df75940b90fb33496f5feb797a5e5012",
+    "CADICA/selectedVideos/p20/v8/p20_v8_selectedFrames.txt": "140aace0ecb5708ba21382ba4e0b7918ffc329266156b1882651c684333e3673",
+    "CADICA/selectedVideos/p20/v8/input/p20_v8_00024.png": "6ff03fbf67d41b45fbef8f060f20162832e588e23f934c8670693c833c02920c",
+    "CADICA/selectedVideos/p20/v8/groundtruth/p20_v8_00024.txt": "a84de87a23d1f86c8cd20fe4327566529238810b8a1af1cc8234d021e2302e6e",
+    "CADICA/selectedVideos/p20/v8/input/p20_v8_00018.png": "f318023dbd3fd3197ca9216cf27355bf9dbf96e074a7bfb6c9e9cb20ba3c227a",
+    "CADICA/selectedVideos/p20/v8/groundtruth/p20_v8_00018.txt": "8cf0b5bb88f8c278d65aa7bcd60540095e8f67800b1a1c2f00344bda6bf72f5d",
+    "CADICA/selectedVideos/p20/v8/input/p20_v8_00031.png": "1e4dc6e79c5dd24c18a1bc9249c244c38eefe409061bf790d6403ee68dced6f8",
+    "CADICA/selectedVideos/p20/v8/groundtruth/p20_v8_00031.txt": "83025a44e4541e9b58e3ece9bb5a8e1ff7d2541d161417d1c64eb5189cfc4604",
+    "CADICA/selectedVideos/p29/lesionVideos.txt": "6c8ea642f87e45bee6fe9442f760867dc524238e4a94fd4b8908583fecd015f4",
+    "CADICA/selectedVideos/p29/nonlesionVideos.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CADICA/selectedVideos/p29/v4/p29_v4_selectedFrames.txt": "fae86cab240ed75851ccee848e6e5a887f8e632e8515ad7163ba61265226d582",
+    "CADICA/selectedVideos/p29/v4/input/p29_v4_00029.png": "dd1ae0abd7534fd44118e1fbd414494bdc4b289ac2bedaf7635e3877f6705e7f",
+    "CADICA/selectedVideos/p29/v4/groundtruth/p29_v4_00029.txt": "2b909bee13d2f1c0f10d64973535d1138d534cc4ab8748c86224c314b0366628",
+    "CADICA/selectedVideos/p29/v4/input/p29_v4_00027.png": "aa6913b40b3f530bc8d8d77b8064a63d136d8df4609bdd442df4e84a8d42cfb3",
+    "CADICA/selectedVideos/p29/v4/groundtruth/p29_v4_00027.txt": "4402e80a0dc682bb22ee981b4af61eec52933f5868d36993fbe5d2f6f0a3dcda",
+    "CADICA/selectedVideos/p29/v4/input/p29_v4_00030.png": "4691f09ed050cbff97e66f1886e9e9e1014c6e7e0d9be77e379291ae0027db30",
+    "CADICA/selectedVideos/p29/v4/groundtruth/p29_v4_00030.txt": "47f8530118024eb48d154b9693b437a5245c27f7461e368aab7d503d9e104cef",
+    "CADICA/selectedVideos/p25/lesionVideos.txt": "fe7965e2313a5369af09f865438931a50f74c1c0149a257a410c9fadbe4e8656",
+    "CADICA/selectedVideos/p25/nonlesionVideos.txt": "7db5fb64cd643ffea9f884eaf3a899c3c1582e8523195957ac645d9801221d58",
+    "CADICA/selectedVideos/p25/v10/p25_v10_selectedFrames.txt": "db387b021e6a70cad1518965533ffadb6a77b0612fd61af70a21d1f0cf41f54d",
+    "CADICA/selectedVideos/p25/v10/input/p25_v10_00032.png": "a1681debc23e09e461c87d6e1015c03d425434284c619a9922b82327c6253f05",
+    "CADICA/selectedVideos/p25/v10/groundtruth/p25_v10_00032.txt": "2c80bbc47e7fa74f70ef3a6292b952c03359ef4b71506f676406a77b3e4cbd2a",
+    "CADICA/selectedVideos/p25/v10/input/p25_v10_00035.png": "22d36e2df799889dc63d46c240c8b2947122c1e4cd0a95953b43da32fb2a1f16",
+    "CADICA/selectedVideos/p25/v10/groundtruth/p25_v10_00035.txt": "d41919215f5302ef03938c8bad8be2bf552bef7a59b359392e755aabfb1a17ba",
+    "CADICA/selectedVideos/p25/v10/input/p25_v10_00038.png": "b7ca742ef4cd567b6fcfcb6d6879ccde3c659761d5ad8e2fce6ebef7f7d4984f",
+    "CADICA/selectedVideos/p25/v10/groundtruth/p25_v10_00038.txt": "d8fb32b373ce9b8b6371aad5abb2c26c0ef1bf2244dce2f9bd73dd849b592a17",
+    "CADICA/selectedVideos/p18/lesionVideos.txt": "3d434f72643a28358dbee053997cfb7e8d7216aea13ddc0ec2afac631e511024",
+    "CADICA/selectedVideos/p18/nonlesionVideos.txt": "2bd455b339303a2fd1c7d153429b4c7ccb6a42aa41fc466a991c9df729d1ee54",
+    "CADICA/selectedVideos/p18/v4/p18_v4_selectedFrames.txt": "8fe2b3c2915cb724fb34e4197334ff071656a4926bc0d403d54aa57ef1c4591e",
+    "CADICA/selectedVideos/p18/v4/input/p18_v4_00026.png": "252d6341676464b94e681b2fc85dbfc3896424cd818ef7047507baa32badfcf3",
+    "CADICA/selectedVideos/p18/v4/groundtruth/p18_v4_00026.txt": "a1459dea6b66f22a566f12e57260e3932d0c2d8c8c91186fc2ba98286f1bb067",
+    "CADICA/selectedVideos/p18/v4/input/p18_v4_00021.png": "ce6dc33029f109b3a6451b314f9010a4b978592ff9310c559ef486e5b8a32737",
+    "CADICA/selectedVideos/p18/v4/groundtruth/p18_v4_00021.txt": "c58ce9168d974c63d8f4fe3876244767aaa627d804acd15fab8da2377a9b0444",
+    "CADICA/selectedVideos/p18/v4/input/p18_v4_00029.png": "d32db2ec63a397135795e358db9d6fcd0cc3217b21f20faa41b3e52694cdfe4c",
+    "CADICA/selectedVideos/p18/v4/groundtruth/p18_v4_00029.txt": "5832cd6127b090e5d1d053159db8a707f7e8b92cb63ef69d993087612072fef5",
+    "CADICA/selectedVideos/p27/lesionVideos.txt": "f68e33d5cc8ae038a92a937c4e234df2c75fbc2aec1033c3b71879d13e40f1ce",
+    "CADICA/selectedVideos/p27/nonlesionVideos.txt": "d9eca11bdd9a37c8e2a4e5820b248ed7b87b9831ace5e35d34ef61a5a4eba442",
+    "CADICA/selectedVideos/p27/v2/p27_v2_selectedFrames.txt": "395994b287abfc4e7a314ee852806450980ec8080c1e3b25cd311cae729e2f03",
+    "CADICA/selectedVideos/p27/v2/input/p27_v2_00024.png": "3704e8280a60df1b4f91803f844e4ab00c3a7db4d2ac80799d47bf8be8e6df31",
+    "CADICA/selectedVideos/p27/v2/input/p27_v2_00018.png": "4449bd5f4d8127b3f36e43ab3d5c1d3d9e80d95fff2a965d901f6c7b3985390c",
+    "CADICA/selectedVideos/p27/v2/input/p27_v2_00030.png": "7c955daf5a287477d0d8a20dea7137296b94d6c2746f28f21dedb0f1ec06dac7",
+    "CADICA/selectedVideos/p17/lesionVideos.txt": "0ce38ff58eb1ab86825cce9fa97c57643bc223d76997f9c22a9b649566270775",
+    "CADICA/selectedVideos/p17/nonlesionVideos.txt": "ec33992dd7b03a439ff1185cbccb19b8221cb75504e21105d6795084f82fe097",
+    "CADICA/selectedVideos/p17/v16/p17_v16_selectedFrames.txt": "03193c8c1de720479aa99daa0d74897ff031281b12fa20ee57b4902719026556",
+    "CADICA/selectedVideos/p17/v16/input/p17_v16_00025.png": "8beece85b60e93888656a6602f26d4c30e2ef36567b20c7b80da447fcba5481e",
+    "CADICA/selectedVideos/p17/v16/groundtruth/p17_v16_00025.txt": "00b51c2730e1f9ed297a3165632fbbbd2a79b0c2aeea30bc7c592ac305bcfca7",
+    "CADICA/selectedVideos/p17/v16/input/p17_v16_00022.png": "5c395c916ce1468c2ce4dff79d653a3ae39a47beb9331e5ba5787dee74fca91e",
+    "CADICA/selectedVideos/p17/v16/groundtruth/p17_v16_00022.txt": "a129078d89c2966be76039c1ffdbfa497aa4fc35d9eb0a6ac15059c00012097d",
+    "CADICA/selectedVideos/p17/v16/input/p17_v16_00031.png": "7b97e3a1053d7dae097bf723a0d49084e9cd12eb88773381e71c6067fd61c83d",
+    "CADICA/selectedVideos/p17/v16/groundtruth/p17_v16_00031.txt": "5b4b5d6c3e0eda2bacf5dc93207cc18330d4d4a570fe21bb37572cd6076f9f07",
+    "CADICA/selectedVideos/p38/lesionVideos.txt": "e356bc61811eafe357890048572de4deb80ad328f518c2d8d8e9895360f8c3c0",
+    "CADICA/selectedVideos/p38/nonlesionVideos.txt": "41b8535ac3fa5f3cc634fb3a7aa4223ad990d76e12fec0b10753e3e979727d9e",
+    "CADICA/selectedVideos/p38/v8/p38_v8_selectedFrames.txt": "d81b46c6b5b952b10e7fa94859b104c14251a310113bc948e8caaa2accda8f9e",
+    "CADICA/selectedVideos/p38/v8/input/p38_v8_00024.png": "92c426d3f99913bb9f9b57dca5dd5e533a687dd4b3bd5d0ffb2f0f6377752d55",
+    "CADICA/selectedVideos/p38/v8/groundtruth/p38_v8_00024.txt": "4eb40e7e5d8d05a4b7dc357eb9022153d037161a690202b05184be2856533b32",
+    "CADICA/selectedVideos/p38/v8/input/p38_v8_00020.png": "765faecc3111557b965d2d54dc930edfd77772e68951e6de0e4dec8c88a0a27f",
+    "CADICA/selectedVideos/p38/v8/groundtruth/p38_v8_00020.txt": "eafa609f4991f88eacb6bf58924ccd79d2dd22ae4dc664da7f7c7d3d66cfff30",
+    "CADICA/selectedVideos/p38/v8/input/p38_v8_00028.png": "8c1e138189947fd1418e79dab209c1c0c853ef31777943bb326b79ebd740e51d",
+    "CADICA/selectedVideos/p38/v8/groundtruth/p38_v8_00028.txt": "247bb56ff1294b4add109f938cc9f41584d7d3936cc7af57fbe6dd0c0af8d49f",
+    "CADICA/selectedVideos/p40/lesionVideos.txt": "bd39e63b6ef1055e5809a4c3346264e906f7097168fe9951771e09f0e5b7e22c",
+    "CADICA/selectedVideos/p40/nonlesionVideos.txt": "113cb07fd0df4f861773c8c80680f790db22da37e632e3e512611462d44e1e77",
+    "CADICA/selectedVideos/p40/v12/p40_v12_selectedFrames.txt": "144a02d95f6b3a8e849e9a4a07343f5badf3c020251e187e09449c1f5eef139a",
+    "CADICA/selectedVideos/p40/v12/input/p40_v12_00021.png": "8f1ac26895c3702d3399823fdc4b00b9ec6763dbd859dbb4143d1053ad583e89",
+    "CADICA/selectedVideos/p40/v12/groundtruth/p40_v12_00021.txt": "8f0896a4902609ea2d41bdeff84af2fb3754dd446c7d555ac89c3704e228f368",
+    "CADICA/selectedVideos/p40/v12/input/p40_v12_00013.png": "253259ee465378111c848bbd95673598e177a0599aea1c126bb1d78ca0754196",
+    "CADICA/selectedVideos/p40/v12/groundtruth/p40_v12_00013.txt": "ea67c5589aed578ff1d102e5c56254ad4480c25a264dd108a56e315bbe2406f8",
+    "CADICA/selectedVideos/p40/v12/input/p40_v12_00027.png": "b9a5c3b7a0b485b709d7410506bd018e2ae92e74152b4cfb8b4cb9cbf5a756de",
+    "CADICA/selectedVideos/p40/v12/groundtruth/p40_v12_00027.txt": "6a427578107315ee264291b02c4c46fe3b2b2261dcab1f7fbcd29829d952835c",
+    "CADICA/selectedVideos/p19/lesionVideos.txt": "2ebfe220b7d3b35d1c49807f5d31bf6e24452b61ca023b840627547d2771f4ba",
+    "CADICA/selectedVideos/p19/nonlesionVideos.txt": "95a478075ffc1cffa8cc75e03b19d39ee3d417d3a0dc3c974414a817b855fd93",
+    "CADICA/selectedVideos/p19/v4/p19_v4_selectedFrames.txt": "7c09e77634d3361048e15a6cff87ad6e014a753ad0f343f6cb142f1524645689",
+    "CADICA/selectedVideos/p19/v4/input/p19_v4_00032.png": "f81775f01b84bf8d2cb8b9c0b48cc96678a0cee49b35a71c2f800dfbf0101a52",
+    "CADICA/selectedVideos/p19/v4/input/p19_v4_00028.png": "d3b5c44c73ee03a8bd54f9ab297d1d830a59b93a7a0598c6a8abd29c1033940a",
+    "CADICA/selectedVideos/p19/v4/input/p19_v4_00036.png": "4f650863868bbe74b56e667a45d938a6d2eb521c72416328c2c754a72b64e83b",
+    "CADICA/selectedVideos/p15/lesionVideos.txt": "1b0d94660139b19ea9ab7949b71aec0f87b951633041368f612b17fb71c08fdc",
+    "CADICA/selectedVideos/p15/nonlesionVideos.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CADICA/selectedVideos/p15/v5/p15_v5_selectedFrames.txt": "f444abf68dcfd6edc2c7ce2d6bfacffb7834724e19896d8c07e84aa5aee4f91c",
+    "CADICA/selectedVideos/p15/v5/input/p15_v5_00029.png": "f7a0804d86212109b26772dbb2f826eca03087cc25eeb12fbe9f54ae9c62915b",
+    "CADICA/selectedVideos/p15/v5/groundtruth/p15_v5_00029.txt": "b14bdfa528a8b18f830ae71f728ca2c09f85b75fce1c6e0972124b453f2223b3",
+    "CADICA/selectedVideos/p15/v5/input/p15_v5_00021.png": "3e82068757f2cb7a4c175309edd641a0584342f92fc07a561cfe322c0fd4035b",
+    "CADICA/selectedVideos/p15/v5/groundtruth/p15_v5_00021.txt": "4db5a37afcfed15f665ca308f7db7da35b49a49839ce368a1f314ea96709e088",
+    "CADICA/selectedVideos/p15/v5/input/p15_v5_00024.png": "fc32a917bf8c1800c1c6c567ac7cd317354129dac3f34b53817106ecec0e3ecf",
+    "CADICA/selectedVideos/p15/v5/groundtruth/p15_v5_00024.txt": "7bcf1ef36ccff6dfc8b98b28323082e100e402711f274a823a68cb89319185ac",
+    "CADICA/selectedVideos/p42/lesionVideos.txt": "285d343c7386eee21d247371f68bd99d174d6eb79214c8a1e7b270db629e88f0",
+    "CADICA/selectedVideos/p42/nonlesionVideos.txt": "cf23f6b7a0e60ef27909ac94d191d1fb42a227723c6716bc5c727aa46f51c31c",
+    "CADICA/selectedVideos/p42/v10/p42_v10_selectedFrames.txt": "27468686bd03f2094333d95b6b8fdb2023bfc1b9d4472fbc6149746cefe27b27",
+    "CADICA/selectedVideos/p42/v10/input/p42_v10_00021.png": "8a83ac5739e2c3ed5881dc299c8a1f14a508c492ec5cb6076ea27d078c55101e",
+    "CADICA/selectedVideos/p42/v10/groundtruth/p42_v10_00021.txt": "d5f79adf81dfcb3c945add807838d09c5676c8e9371421f6a50043ad9d790da2",
+    "CADICA/selectedVideos/p42/v10/input/p42_v10_00016.png": "9b848f353ec7c9491acfe087a6b7d8e41cacffc210592263a849822cddbe05ba",
+    "CADICA/selectedVideos/p42/v10/groundtruth/p42_v10_00016.txt": "9f4d95fd64c6e3a007af5d0036bca98c25fa664d8d7ba0bea47cc4b92a104d94",
+    "CADICA/selectedVideos/p42/v10/input/p42_v10_00019.png": "6f8d642f9680b359b78f6ae0820ce25eeb4ad05288329a32c435e6fd9e3ddcd3",
+    "CADICA/selectedVideos/p42/v10/groundtruth/p42_v10_00019.txt": "1d8de198da322ececc4277f261ea4dd20baed2ca3c8f7e538ab703b8930d4796",
+    "CADICA/selectedVideos/p4/lesionVideos.txt": "aa9f2b1ade2d2326597eb648bedb4f13bb5b4f4e1228fe317fdd2ead71b85b68",
+    "CADICA/selectedVideos/p4/nonlesionVideos.txt": "55cfe21d989ac15e5a609f530dc9995d8839b293a913bef1b425cae08758f99c",
+    "CADICA/selectedVideos/p4/v1/p4_v1_selectedFrames.txt": "6b4d036358ac2d24417798b1f4e7630cacbeff0af244f36e9c5df3ddc2f4dd71",
+    "CADICA/selectedVideos/p4/v1/input/p4_v1_00022.png": "9f8fd20822f5446fdb8385950fd08aa8839a0c706fef412b010d6be655265a6f",
+    "CADICA/selectedVideos/p4/v1/input/p4_v1_00014.png": "8947194061e2e71fbd60bec99e91a7cb98cc489fa6c76fdac1933f876666cd66",
+    "CADICA/selectedVideos/p4/v1/input/p4_v1_00029.png": "c65c2b6002fe3423f434c4a5f9972dfe9ca5ef309c30fca00fc6d777d9698fa9",
+    "CADICA/selectedVideos/p41/lesionVideos.txt": "14d3fb7fcad2ff71481225e09de4f83e0b048b59b5075970f4d3353cd251fd53",
+    "CADICA/selectedVideos/p41/nonlesionVideos.txt": "e00906942c4612bdec6c0de23bf5d6746e1296645797540545da12cd51081133",
+    "CADICA/selectedVideos/p41/v6/p41_v6_selectedFrames.txt": "4b2099d5e2bd2f6e797146b126ca24e2f9d7c645efc31202d610e6136d2a0b73",
+    "CADICA/selectedVideos/p41/v6/input/p41_v6_00028.png": "a0208c3f36a4a8a5fd9da9210c785671912b9b3f489eb0a4dc99b7f66c375501",
+    "CADICA/selectedVideos/p41/v6/groundtruth/p41_v6_00028.txt": "5830ab91467e14eb342d2ebb42a68bc64203505f7ffe4ec7405ef2bdeeaa5968",
+    "CADICA/selectedVideos/p41/v6/input/p41_v6_00019.png": "9f90a018c9068074ccf222f4b5ea8921c42c857de4c3392f0f359f60ac1b0ddd",
+    "CADICA/selectedVideos/p41/v6/groundtruth/p41_v6_00019.txt": "cc6987e32f8144cf4b37e7992c2eb80374e924fb6ba5b313a92e14b7e8e557b9",
+    "CADICA/selectedVideos/p41/v6/input/p41_v6_00036.png": "7141832186c34859e6fb3dc652205a3eeea345ed6048f397e311449dce277fe3",
+    "CADICA/selectedVideos/p41/v6/groundtruth/p41_v6_00036.txt": "4414cf33b7d9e709194c10f10b1a5a2f8113b04a137c6a81813576a2a2d7a05b",
+    "CADICA/selectedVideos/p30/lesionVideos.txt": "05c4d46cf81c220353cf4cdb885876ea39544e5c97017cdc1cabdc04e38b2905",
+    "CADICA/selectedVideos/p30/nonlesionVideos.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CADICA/selectedVideos/p30/v3/p30_v3_selectedFrames.txt": "792be0fb35851f4bae191f78ac1909aec869ab8262a7b796ae76d0033cb4a8c1",
+    "CADICA/selectedVideos/p30/v3/input/p30_v3_00022.png": "ded2c7a211bca610dcecad5d27c108d29f7e20c98ccb0f40ac687a07ec7e91bd",
+    "CADICA/selectedVideos/p30/v3/groundtruth/p30_v3_00022.txt": "5c00fbcf3e45a8d66aedd88826c34226b4221b84b3f1ab37170946a04083120d",
+    "CADICA/selectedVideos/p30/v3/input/p30_v3_00015.png": "61df2250338a4bb0fa0d7c0618f801e0b6d08275a3816e5392dbb743b131946f",
+    "CADICA/selectedVideos/p30/v3/groundtruth/p30_v3_00015.txt": "1acce6b3c2d70f27b301cb6426bbb21aef9d2151e3710aa84d3ebd96042c0a5e",
+    "CADICA/selectedVideos/p30/v3/input/p30_v3_00028.png": "e7478c46e416ef559a90f5987a440efee13af863936c7880f34807790817cfdb",
+    "CADICA/selectedVideos/p30/v3/groundtruth/p30_v3_00028.txt": "b8ca4271170213ec889baf1b48aaa794cca2e360280585612beed5c6e17ea6fb"
+  }
+}

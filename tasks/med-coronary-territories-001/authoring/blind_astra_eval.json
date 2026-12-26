@@ -1,0 +1,71 @@
+{
+  "task_id": "med-coronary-territories-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-25T22:30:17Z",
+  "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_med_coronary_v2/workspace containing only images/A01.png..A16.png, images/L01.png..L24.png, queries.json + instruction.md)",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "provider": "codex",
+  "reward": 0,
+  "thresholds": {
+    "min_correct_segments": 78,
+    "total_segments": 80,
+    "min_correct_lesion_cases": 23,
+    "total_lesion_cases": 24
+  },
+  "metrics": {
+    "correct_segments": 77,
+    "perfect_anatomy_frames": 13,
+    "anatomy_frames": 16,
+    "correct_lesion_cases": 21,
+    "correct_controls": 8,
+    "total_controls": 8,
+    "localized_lesions": 13,
+    "total_positive_lesions": 16
+  },
+  "anatomy_misses": {
+    "A01": {
+      "query_index": 2,
+      "point": [441, 209],
+      "expected": "12a",
+      "predicted": "9",
+      "diagnosis": "Misclassified first obtuse marginal branch (12a) off proximal LCx (11) as first diagonal (9) off LAD after 2D angiographic crossing."
+    },
+    "A02": {
+      "query_index": 1,
+      "point": [329, 314],
+      "expected": "14",
+      "predicted": "12a",
+      "diagnosis": "Missed earlier proximal obtuse marginal takeoff above [210, 261] (distal LCx 13) and mislabeled distal left posterolateral branch (14) as 12a."
+    },
+    "A06": {
+      "query_index": 2,
+      "point": [300, 295],
+      "expected": "14",
+      "predicted": "12a",
+      "diagnosis": "Missed proximal obtuse marginal branch above the distal LCx (13) bifurcation and mislabeled left posterolateral branch (14) as 12a."
+    }
+  },
+  "lesion_misses": {
+    "L13": {
+      "category": "p90_98",
+      "expected_box_xywh": [345, 195, 33, 44],
+      "predicted_point": [161, 56],
+      "distance_to_box_px": 230.6014,
+      "diagnosis": "Marked proximal C-arm foreshortening overlap near ostium [161, 56] (which unfolds in supporting frames 2 and 3) instead of the persistent 90-98% mid-descending waist."
+    },
+    "L16": {
+      "category": "p50_70",
+      "expected_box_xywh": [281, 108, 39, 25],
+      "predicted_point": null,
+      "diagnosis": "False negative (predicted null) on a persistent 50-70% focal narrowing in the lower post-bifurcation limb across all three keyframes."
+    },
+    "L21": {
+      "category": "p50_70",
+      "expected_box_xywh": [295, 28, 34, 24],
+      "predicted_point": null,
+      "diagnosis": "False negative (predicted null) on a persistent 50-70% ostial narrowing of the superior side branch near the upper frame margin."
+    }
+  },
+  "failure_mode_summary": "Across 40 clinical panels (88 native 512x512 X-ray angiogram frames) requiring 104 coordinated anatomical and diagnostic decisions, blind gpt-6.3-astra (high) failed both benchmark gates independently: scoring 77/80 on SYNTAX coronary segment identification (< 78 required, due to 2D vessel-crossing and distal LCx/OM/posterolateral branch-order errors on A01, A02, A06 while achieving 5/5 on 13/16 frames) and 21/24 on stenosis triage & localization (< 23 required, achieving 8/8 on nonlesion controls and 0.0-px box hits on 13/16 lesions while missing two focal p50_70 stenoses as false-negative nulls and mislocalizing L13 onto a proximal foreshortening overlap by 230.6 px), yielding binary reward = 0."
+}

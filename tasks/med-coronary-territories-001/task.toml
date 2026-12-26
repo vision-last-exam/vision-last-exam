@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-coronary-territories-001"
+version = "0.2.0"
+description = "Identify 80 coronary segments in 16 angiograms and triage and localize stenoses in 24 three-frame angiography runs."
+keywords = ["vle", "clinical-medicine", "D02", "med", "coronary-angiography", "anatomy", "stenosis"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo, mendeley-data"
+source_id = "10.5281/zenodo.10390295, 10.17632/p9bpx9ctcv.1"
+source_license = "CC0-1.0 (ARCADE), CC-BY-4.0 (CADICA)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 40
+image_resolution = "16 x 512x512 and 24 x 1536x512 (three 512x512 frames per run)"
+reward_rule = "1 iff the answer is valid, at least 78 of 80 segment codes are correct and at least 23 of 24 cases have either a correct null or a point within 3 px of the closed expert rectangle. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

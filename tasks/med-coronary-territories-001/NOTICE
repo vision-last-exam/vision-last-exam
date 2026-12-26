@@ -1,0 +1,24 @@
+Third-party images and annotations in med-coronary-territories-001
+
+A01–A16 and their segment labels derive from Maxim Popov et al. (2023),
+“ARCADE: Automatic Region-based Coronary Artery Disease diagnostics using
+x-ray angiography imagEs Dataset”, Zenodo, https://doi.org/10.5281/zenodo.10390295
+CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+Sixteen frames were selected, renamed and losslessly re-encoded. Query points
+were selected within released segment polygons.
+
+L01–L24 and their lesion annotations derive from Ariadna Jiménez-Partinen,
+Miguel A. Molina-Cabello, Karl Thurnhofer-Hemsi, Esteban Palomo,
+Jorge Rodríguez-Capitán, Ana I. Molina-Ramos and Manuel Jiménez-Navarro
+(2024), “CADICA: a new dataset for coronary artery disease”, Mendeley Data,
+V1, https://doi.org/10.17632/p9bpx9ctcv.1
+Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+Three frames from each of twenty-four angiography runs were selected, arranged
+side by side at native resolution, renamed and losslessly re-encoded.
+Run labels come from the official lesion and nonlesion video lists.
+Target rectangles are transcribed from the original keyframe labels.
+The example answer points and the scoring tolerances are benchmark choices.
+
+Original licenses continue to apply to these materials. Retain this
+attribution with redistributed copies. No endorsement is implied.
