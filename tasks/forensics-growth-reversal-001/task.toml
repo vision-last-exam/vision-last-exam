@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-growth-reversal-001"
+version = "0.1.0"
+description = "Locate the boundaries of reversed intervals in a growth time-lapse."
+keywords = ["vle", "superhuman-vision", "temporal-forensics", "time-lapse", "reversal"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "wikimedia_commons"
+source_id = "File:Strawberry growth (Video).webm"
+source_license = "CC-BY-SA-3.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "600x468"
+video_fps = 10.0
+video_duration_sec = 25.000000000
+reward_rule = "Binary pass/fail. Every bounds entry must be within 1 of its reference in order, with exact array length. Entries must strictly increase."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

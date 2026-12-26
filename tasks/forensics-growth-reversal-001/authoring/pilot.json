@@ -1,0 +1,62 @@
+{
+  "agent": "Codex CLI",
+  "cli": "0.180.0-alpha.5.1",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "web_search": "disabled",
+  "network": "none",
+  "agent_timeout_sec": 5400,
+  "attempts": 1,
+  "solver_files": [
+    "input.mp4"
+  ],
+  "pilot_prompt": "Find every locally reversed interval in the time-lapse /workspace/input.mp4. Report the first and last frame of each reversed interval, inclusive, in chronological order. Count from 1.\n\nWrite /workspace/answer.json as {\"bounds\": [<start>, <end>, ...]}.",
+  "note": "The submitted prompt states the grading requirements explicitly. The pilot used the prompt above with the same input, ground truth and grading criteria.",
+  "submitted_answer": {
+    "bounds": [
+      19,
+      27,
+      53,
+      65,
+      84,
+      91,
+      119,
+      128,
+      152,
+      166,
+      192,
+      198,
+      222,
+      232
+    ]
+  },
+  "verifier_report": {
+    "reward": 1,
+    "continuous_score": 1.0,
+    "absolute_errors": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "within_tolerance": 14,
+    "total": 14
+  },
+  "submission_sha256": {
+    "instruction.md": "47229855db8c0c1931edd30c30f63f800bedd443f3fc36f7a403b85f7cb0c308",
+    "environment/assets/input.mp4": "f9595ea9e4c76db00da3b767aef922c145f93334d6ae0bf13a77d4f054433358",
+    "tests/gt.json": "ad79301ea42394684fe826adb22921e370ed8599a485ad509a4711ecbb85d641",
+    "tests/test.sh": "d14fbbf6cb1afd4ea8444575e453e9588e7d12e29565e7526636ca893107a1c8",
+    "tests/evaluate.py": "46b0b2032568c1252ab9d393609a34745611364222e75c33ceb9a8d911024b17"
+  }
+}
