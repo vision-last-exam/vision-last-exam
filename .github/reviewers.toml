@@ -15,6 +15,9 @@ auto_assign_categories = ["task-fix"]
 # Shared reviewer pool (hashed evenly across all domains; edit this single line to add/remove reviewers)
 default = ["bijiaxihh", "joeyyhu", "Qiming-Zhu", "rosierao"]
 
+# Maintainers auto-assigned as PR Assignee (triggers GitHub email notification) once a PR reaches `ready-to-merge`
+merge_maintainers = ["YihDu"]
+
 # Optional per-domain overrides (leave empty to route evenly via `default`)
 [domains]
 phys      = []  # D01 Physical Sciences
