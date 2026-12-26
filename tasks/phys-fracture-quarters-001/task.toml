@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-fracture-quarters-001"
+version = "0.1.0"
+description = "Forecast the distribution of fracture contacts from a truncated high-speed recording."
+keywords = ["vle", "superhuman-vision", "fracture", "physical-prediction", "branching"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.10821855, data/Test"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "400x220"
+video_fps = 12.0
+video_duration_sec = 5.333333333
+reward_rule = "Binary pass/fail. Exact counts array in order."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
