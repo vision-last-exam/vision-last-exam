@@ -1,0 +1,64 @@
+{
+  "vnir_wavelength_nm": 583.06,
+  "swir_wavelength_nm": 1666.0,
+  "tile_resolution": [
+    112,
+    112
+  ],
+  "bit_depth": 16,
+  "saturation_threshold_uint16": 65000,
+  "filter_wheel_angles_deg": [
+    7.79,
+    51.99,
+    94.94,
+    139.23
+  ],
+  "filter_wheel_exact_angles_deg": {
+    "7.79": 7.7877,
+    "51.99": 51.9893,
+    "94.94": 94.942,
+    "139.23": 139.2297
+  },
+  "tiles": {
+    "tile_01": {
+      "anchor_exposure": "exp_2",
+      "anchor_angle_deg": 51.99,
+      "anchor_angle_exact_deg": 51.9893
+    },
+    "tile_02": {
+      "anchor_exposure": "exp_2",
+      "anchor_angle_deg": 139.23,
+      "anchor_angle_exact_deg": 139.2297
+    },
+    "tile_03": {
+      "anchor_exposure": "exp_2",
+      "anchor_angle_deg": 94.94,
+      "anchor_angle_exact_deg": 94.942
+    },
+    "tile_04": {
+      "anchor_exposure": "exp_3",
+      "anchor_angle_deg": 7.79,
+      "anchor_angle_exact_deg": 7.7877
+    },
+    "tile_05": {
+      "anchor_exposure": "exp_3",
+      "anchor_angle_deg": 51.99,
+      "anchor_angle_exact_deg": 51.9893
+    },
+    "tile_06": {
+      "anchor_exposure": "exp_4",
+      "anchor_angle_deg": 139.23,
+      "anchor_angle_exact_deg": 139.2297
+    },
+    "tile_07": {
+      "anchor_exposure": "exp_1",
+      "anchor_angle_deg": 94.94,
+      "anchor_angle_exact_deg": 94.942
+    },
+    "tile_08": {
+      "anchor_exposure": "exp_3",
+      "anchor_angle_deg": 7.79,
+      "anchor_angle_exact_deg": 7.7877
+    }
+  }
+}

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-oilpaint-polarization-001"
+version = "0.1.0"
+description = "Cross-tile Malus-law Stokes polarimetric filter-angle decoding, specular-glare removal, and rotated SWIR-to-VNIR impasto reflectance inversion across 8 oil-painting regions"
+keywords = ["vle", "superhuman-vision", "polarimetry", "malus-law", "stokes-parameters", "hyperspectral", "swir", "art-conservation", "D10", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.10814944"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 40
+image_resolution = "112x112"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 8/8 oil-paint tiles recover exact 4-exposure linear polarizer angles, pixelwise Stokes mean DoLP within +-0.015, exact 1-to-1 SWIR 1666 nm patch bijection and 90-degree rotation, and glare-stripped SWIR-to-diffuse-VNIR reflectance ratio within +-5%"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
