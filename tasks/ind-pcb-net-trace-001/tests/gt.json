@@ -1,0 +1,16 @@
+{
+  "routes": {
+    "I-L": {"connected": true, "vias": [[3293, 3242], [4125, 2828]]},
+    "A-H": {"connected": false, "vias": []},
+    "N-F": {"connected": true, "vias": [[1988, 3245], [4065, 2625]]},
+    "G-C": {"connected": true, "vias": [[5753, 1945]]},
+    "A-K": {"connected": true, "vias": [[4766, 518]]},
+    "M-D": {"connected": false, "vias": []},
+    "H-B": {"connected": true, "vias": [[5750, 2014], [1675, 1338]]},
+    "J-G": {"connected": false, "vias": []},
+    "N-M": {"connected": true, "vias": [[1988, 3245], [3339, 2512]]},
+    "P-F": {"connected": false, "vias": []},
+    "O-I": {"connected": false, "vias": []},
+    "J-E": {"connected": false, "vias": []}
+  }
+}
