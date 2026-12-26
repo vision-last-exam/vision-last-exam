@@ -1,0 +1,11 @@
+S01 {'nodes': 70, 'found': 1, 'best': [71813]}
+S02 {'nodes': 134, 'found': 1, 'best': [69982]}
+S03 {'nodes': 46, 'found': 1, 'best': [41094]}
+S04 {'nodes': 37, 'found': 1, 'best': [19129]}
+S05 {'nodes': 139, 'found': 1, 'best': [59042]}
+S06 {'nodes': 35, 'found': 1, 'best': [41681]}
+S07 {'nodes': 27, 'found': 1, 'best': [44649]}
+S08 {'nodes': 180, 'found': 1, 'best': [95578]}
+feasible leaves [1, 1, 1, 1, 1, 1, 1, 1]
+fields 48/48. points 272 max error 0.11642371568438026 median 0.010872246068204135
+max true residual 0.14326963576925855 min alternative residual 6.484958063004265 minimum assignment gap 10.314681434817583

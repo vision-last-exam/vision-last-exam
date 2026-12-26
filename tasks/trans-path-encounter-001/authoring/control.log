@@ -1,0 +1,7 @@
+Baseline 48/48
+jitter 0.5 n 5 errors []
+jitter 0.5 n 10 errors []
+jitter 0.5 n 25 errors []
+jitter 1 n 5 errors []
+jitter 1 n 10 errors []
+jitter 1 n 25 errors []
