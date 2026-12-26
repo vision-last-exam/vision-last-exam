@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-shredded-records-001"
+version = "0.1.0"
+description = "Reassemble three independent sets of cross-cut handwritten records to recover collaborators, a referenced title and three message fragments."
+keywords = ["vle", "forensics", "document-reassembly", "handwriting", "cross-cut", "multi-image"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "darpa"
+source_id = "shredder-challenge-2011-puzzles-4-1-5"
+source_license = "DARPA Usage Policy (educational and informational use, see NOTICE)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 28
+image_resolution = "4676x3609"
+reward_rule = "1 iff the full collaborator set, single title and all three translated fragments match. Array order is immaterial. Otherwise 0."
+
+[agent]
+timeout_sec = 10800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
