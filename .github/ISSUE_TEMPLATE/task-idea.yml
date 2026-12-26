@@ -1,0 +1,38 @@
+name: New Task Idea (Optional)
+description: Optional early scope check before building a new Harbor 1.4 task PR
+title: "[Idea] <domain-prefix>-<slug>: <short summary>"
+labels: ["new-task"]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Target Domain
+      options:
+        - D01 Physical Sciences (phys-*)
+        - D02 Clinical Medicine (med-*)
+        - D03 Life Sciences & Agri-Food (bio-*)
+        - D04 Industrial Engineering (ind-*)
+        - D05 Civil & Earth Sciences (geo-*)
+        - D06 Transportation & Aerospace (trans-*)
+        - D07 Competitive Sports (sport-*)
+        - D08 Games & Magic (game-*)
+        - D09 Music & Acoustics (music-*)
+        - D10 Arts & Media (art-*)
+        - D11 Human Communication (comm-*)
+        - D12 Forensics & Authentication (forensics-*)
+    validations:
+      required: true
+  - type: textarea
+    id: pitch
+    attributes:
+      label: Visual Signal, Ground Truth & Licensing
+      description: Summarize the input media, objective ground-truth derivation, binary {0, 1} grading rule, and data license.
+    validations:
+      required: true
+  - type: textarea
+    id: difficulty
+    attributes:
+      label: Frontier Model Challenge
+      description: Why do current frontier multimodal models fail under airgapped execution?
+    validations:
+      required: false

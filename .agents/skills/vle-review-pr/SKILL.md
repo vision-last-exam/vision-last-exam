@@ -8,56 +8,57 @@ description: >-
 
 # VLE Task PR Review Runbook
 
-Follow these steps when reviewing Pull Request `#<PR_NUMBER>` in `vision-last-exam`. Do **not** merge the PR or post GitHub review comments automatically unless explicitly instructed by the maintainer after reading your report.
+Follow these steps when reviewing Pull Request `#<PR_NUMBER>` in `vision-last-exam`. Do **not** merge, approve, or post GitHub comments unless explicitly instructed by the maintainer after reading your report.
 
-## Step 1: Inspect PR Scope & CI Status
+## Step 1: Inspect PR Scope & Queue Policy
 
 ```bash
-gh pr view <PR_NUMBER> --repo vision-last-exam/vision-last-exam
+gh pr view <PR_NUMBER> --repo vision-last-exam/vision-last-exam --json number,title,headRefOid,labels,reviews,statusCheckRollup
 gh pr diff <PR_NUMBER> --repo vision-last-exam/vision-last-exam --name-only
 ```
 
 Check:
-- `1 PR = 1 Task`: modifies only one `tasks/<task-id>/` directory.
-- Does not modify any frozen `v0.1` task in [registry.json](../../../registry.json) unless labeled `task-fix`.
-- Uses only Harbor 1.4 directories (`environment/`, `solution/`, `tests/`, optional `authoring/`).
+- **New task (`new-task`):** modifies only one new `tasks/<task-id>/` directory (`1 PR = 1 Task`) and no outer repo files.
+- **Existing task repair (`task-fix`):** modifies only existing `v0.1` task directories in [registry.json](../../../registry.json) (same-class multi-task batching is allowed; mixing new tasks and frozen tasks is not). Confirm it preserves ground truth, media, and intended `v0.1` grading semantics.
+- **Directory whitelist:** uses only `task.toml`, `instruction.md`, optional `NOTICE`, `environment/`, `solution/`, `tests/`, and optional `authoring/`.
+- **Two-reviewer gate:** note whether CI is green on the current head SHA and how many of the 2 required approvals (`2 / 2`) are already present.
 
 ## Step 2: Check Out & Run Static Validator
 
 ```bash
 gh pr checkout <PR_NUMBER>
-git sparse-checkout add "tasks/<task-id>" 2>/dev/null || true
+git sparse-checkout add "/tasks/<task-id>/environment/assets/**" 2>/dev/null || true
 python3 scripts/validate_tasks.py "tasks/<task-id>"
 ```
 
-See [validate_tasks.py](../../../scripts/validate_tasks.py) for the exact 30 MiB Git cap, `task.toml` schema, `Dockerfile` portability, offline binary `{0, 1}` verifier rules, and `ffprobe` / EXIF anti-leakage checks.
+See [validate_tasks.py](../../../scripts/validate_tasks.py) for the 30 MiB Git cap (`stage_large_assets.py` for `> 30 MiB`), `task.toml` schema, `Dockerfile` portability, offline binary `{0, 1}` rules, and `ffprobe` / EXIF anti-leak checks.
 
-## Step 3: Human-Level Alignment & Anti-Cheat Audit
+## Step 3: Human-Level Alignment, Difficulty & Anti-Cheat Audit
 
-Read `task.toml`, `instruction.md`, `environment/Dockerfile`, `solution/solve.sh`, `tests/test.sh`, `tests/evaluate.py`, and any `authoring/` provenance files in full before running containers:
+Read `task.toml`, `instruction.md`, `environment/Dockerfile`, `solution/solve.sh`, `tests/test.sh`, `tests/evaluate.py`, and any `authoring/` files in full before running containers:
 
-1. **Code safety**: Confirm no malicious network/credential/host-escape commands exist in `Dockerfile`, `solve.sh`, `test.sh`, or `evaluate.py`.
-2. **Instruction <-> Verifier alignment**:
-   - Every JSON key, type, unit, sign convention, coordinate frame, and rounding/tolerance expectation enforced in `tests/evaluate.py` must be stated clearly in `instruction.md`.
-   - Confirm `reward.txt` is strictly binary `{0, 1}` (continuous metrics go only in `report.json`).
-   - Confirm tolerances exclude trivial constant/heuristic guesses while accommodating legitimate measurement noise.
-3. **Anti-cheating & provenance**:
-   - Confirm `/workspace/` filenames and JSON payloads do not leak ground-truth IDs or ordering hints.
-   - Verify `[metadata].source_platform`, `source_id`, and `source_license` point to an authentic, redistributable source and comply with `face_policy` (`strict_zero_face` by default).
+1. **Code safety:** Confirm no network, credential, or host-escape commands exist in `Dockerfile`, `solve.sh`, `test.sh`, or `evaluate.py`. Exception: `environment/Dockerfile` may fetch `> 30 MiB` task media at image build time from `https://huggingface.co/datasets/vision-last-exam/vle-assets/resolve/<40-char-sha>/tasks/<task-id>/...` when verified by `sha256sum -c -`.
+2. **Instruction <-> Verifier alignment:**
+   - Every JSON key, type, unit, coordinate frame, and tolerance enforced in `tests/evaluate.py` must be stated in `instruction.md` with no leaked ground-truth numbers in examples.
+   - `reward.txt` must be strictly `{0, 1}` (no `reward.json`); malformed JSON or wrong types must exit `0` with `reward = 0`.
+3. **Solvability, non-saturation & provenance:**
+   - Verify the task is physically/mathematically solvable under airgapped execution (`web_search = 0`).
+   - For new tasks, check that failure evidence on `>= 2` frontier multimodal models is provided (confirming non-saturation and genuine visual failure rather than prompt ambiguity).
+   - Verify `[metadata]` provenance/license, `face_policy`, and that `/workspace/` filenames and payloads do not leak answers.
 
 ## Step 4: Containerized Harbor Oracle & Nop Check
 
 If CI's `harbor-oracle` job has not already passed on the current head SHA (or if re-verifying locally):
 
 ```bash
-harbor run -p "tasks/<task-id>" --agent oracle --env docker   # must score reward = 1.0
-harbor run -p "tasks/<task-id>" --agent nop --env docker      # must score reward = 0.0
+harbor run -p "tasks/<task-id>" --agent oracle --env docker   # must score 1.0
+harbor run -p "tasks/<task-id>" --agent nop --env docker      # must score 0.0
 ```
 
 ## Step 5: Concise Output Format (<= 12 lines)
 
 Return only:
-1. **Verdict**: `APPROVE` / `REQUEST CHANGES` / `SPLIT OR REJECT`
-2. **Gate Results**: `validate_tasks.py` + `harbor oracle/nop` status
-3. **Blocking Issues** (`file:line`): exact schema, license, leak, or instruction-verifier mismatch items
-4. **Draft Reply**: concise comment ready for the maintainer to paste on GitHub
+1. **Verdict:** `APPROVE` / `REQUEST CHANGES` / `SPLIT OR REJECT`
+2. **Gate Results:** `validate_tasks.py` + `harbor oracle/nop` + current approval count (`k / 2`)
+3. **Blocking Issues** (`file:line`): exact schema, license, leak, solvability, or instruction-verifier mismatch items
+4. **Draft Reply:** short, direct comment ready for the maintainer to paste on GitHub

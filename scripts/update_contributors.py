@@ -4,9 +4,10 @@
 Run post-merge (`python3 scripts/update_contributors.py`) to refresh:
 1. Core Team & Maintainers (preserved between manual HTML markers)
 2. Domain Reviewers (synced from .github/reviewers.toml)
-3. Task Authors — v0.2+ Staged & Released (from tasks/*/task.toml + Git commit metadata,
-   applying the 1.0 primary / 0.25 same-source variant / 1.5 per-source cap scoring rule)
-4. Auditors, Task Fixers & Infrastructure Contributors (from merged (#PR) commits on main)
+3. Task Authors — v0.2+ (separating Staged tasks from Released tasks in registry.json;
+   only tasks included in an official release count toward Co-Authorship points,
+   with global per-source variant decay 0.25 / cap 1.5 computed BEFORE co-author splits)
+4. Auditors, Task Fixers & Infrastructure Contributors (from first-parent main PR merges)
 """
 
 from __future__ import annotations
@@ -33,7 +34,6 @@ DEFAULT_CORE_BLOCK = """<!-- BEGIN CORE TEAM -->
 _Core team roster & institutional affiliations to be finalized prior to `v0.2` publication._
 <!-- END CORE TEAM -->"""
 
-# Internal maintainers excluded from the external Auditors/Fixers & Infra table
 CORE_LOGINS = {
     "tongxuluo",
     "bijiaxihh",
@@ -54,43 +54,87 @@ VARIANT_POINTS = 0.25
 PER_SOURCE_CAP = 1.5
 
 
-def compute_author_task_points(task_sources: list[tuple[str, str]]) -> float:
-    """Compute qualifying points for one author's tasks given [(task_id, source_key), ...].
+def _metadata_list(val: object) -> list[str]:
+    """Read author metadata as a list without splitting comma-containing strings."""
+    if isinstance(val, list):
+        return [str(x).strip() for x in val if str(x).strip()]
+    raw = str(val or "").strip()
+    return [raw] if raw else []
 
-    Independent unique source -> 1.0 pt; additional variants from the same
-    (source_platform, source_id) -> 0.25 pt each, capped at 1.5 pts per source.
+
+def compute_global_task_points(tasks: list[dict]) -> dict[str, float]:
+    """Compute per-author points globally so per-source caps hold across co-authors.
+
+    Each item in `tasks` has:
+      - `task_id`: str
+      - `source_key`: str (empty for unique/original source)
+      - `authors`: list[str] (normalized author keys)
+      - `released`: bool (only released tasks count toward qualifying points)
+
+    For each source group across all released tasks:
+      - 1st task earns 1.0 pt, each additional variant earns 0.25 pt,
+        with the total awarded across that source capped at 1.5 pts.
+      - Each task's awarded points are split equally across its co-authors.
     """
-    by_source: dict[str, int] = defaultdict(int)
-    for idx, (tid, src_key) in enumerate(sorted(task_sources)):
-        key = src_key if src_key else f"__unique__:{tid}:{idx}"
-        by_source[key] += 1
-    total = 0.0
-    for count in by_source.values():
-        pts = PRIMARY_POINTS + max(0, count - 1) * VARIANT_POINTS
-        total += min(PER_SOURCE_CAP, pts)
-    return round(total, 2)
+    by_source: dict[str, list[dict]] = defaultdict(list)
+    for idx, t in enumerate(sorted(tasks, key=lambda x: x["task_id"])):
+        if not t.get("released", False):
+            continue
+        src = t.get("source_key") or f"__unique__:{t['task_id']}:{idx}"
+        by_source[src].append(t)
+
+    author_totals: dict[str, float] = defaultdict(float)
+    for group in by_source.values():
+        remaining_cap = PER_SOURCE_CAP
+        for pos, task in enumerate(group):
+            raw_val = PRIMARY_POINTS if pos == 0 else VARIANT_POINTS
+            awarded = min(raw_val, remaining_cap)
+            remaining_cap = max(0.0, remaining_cap - awarded)
+            if awarded <= 0:
+                continue
+            co_authors = task.get("authors") or []
+            if not co_authors:
+                continue
+            share = awarded / len(co_authors)
+            for ak in co_authors:
+                author_totals[ak] += share
+    return {k: round(v, 2) for k, v in author_totals.items()}
 
 
-def load_v01_ids() -> set[str]:
+def load_release_maps() -> tuple[set[str], set[str]]:
+    """Return (v01_ids, post_v01_released_ids) from registry.json."""
     if not REGISTRY_PATH.is_file():
-        return set()
+        return set(), set()
     data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
-    return set(data.get("releases", {}).get("v0.1", {}).get("tasks", {}).keys())
+    releases = data.get("releases") or {}
+    v01_ids = set((releases.get("v0.1") or {}).get("tasks", {}).keys())
+    post_released: set[str] = set()
+    for rel_name, rel_obj in releases.items():
+        if rel_name == "v0.1":
+            continue
+        post_released.update((rel_obj or {}).get("tasks", {}).keys())
+    return v01_ids, post_released
 
 
-def parse_github_login(name: str, email: str) -> str:
+def parse_github_login(email: str) -> str:
+    """Only infer a GitHub login from a verified noreply email address."""
     m = NOREPLY_RE.match(email.strip())
-    if m:
-        return m.group(1)
-    if " " not in name.strip():
-        return name.strip()
-    return ""
+    return m.group(1) if m else ""
+
+
+def resolve_main_ref() -> str:
+    for ref in ("main", "origin/main", "HEAD"):
+        res = subprocess.run(["git", "rev-parse", "--verify", ref], cwd=REPO_ROOT, capture_output=True)
+        if res.returncode == 0:
+            return ref
+    return "HEAD"
 
 
 def collect_merged_prs() -> list[dict]:
+    ref = resolve_main_ref()
     try:
         raw = subprocess.check_output(
-            ["git", "log", "--reverse", "--format=%H|%an|%ae|%s"],
+            ["git", "log", "--first-parent", "--reverse", "--format=%H|%an|%ae|%s", ref],
             cwd=REPO_ROOT,
             text=True,
         )
@@ -107,7 +151,7 @@ def collect_merged_prs() -> list[dict]:
         if not m:
             continue
         pr_num = int(m.group(1))
-        login = parse_github_login(aname, aemail)
+        login = parse_github_login(aemail)
         try:
             changed = subprocess.check_output(
                 ["git", "diff-tree", "--no-commit-id", "--name-status", "-r", sha],
@@ -158,14 +202,15 @@ def build_domain_reviewers_section() -> list[str]:
         return lines
     lines.extend(["| Reviewer | Assigned Domains |", "| :--- | :--- |"])
     for u in sorted(by_user, key=str.lower):
-        doms = ", ".join(f"`{d}-*`" for d in by_user[u]) if by_user[u] else "Default pool"
+        doms = ", ".join(f"`{d}-*`" for d in by_user[u]) if by_user[u] else "All domains"
         lines.append(f"| [@{u}](https://github.com/{u}) | {doms} |")
     lines.append("")
     return lines
 
 
-def build_task_authors_and_fixers(v01_ids: set[str], merged_prs: list[dict]) -> tuple[list[str], list[str]]:
-    # Map added post-v0.1 task -> (login, name, pr_num)
+def build_task_authors_and_fixers(
+    v01_ids: set[str], post_released_ids: set[str], merged_prs: list[dict]
+) -> tuple[list[str], list[str]]:
     added_task_pr: dict[str, tuple[str, str, int]] = {}
     fix_prs_by_user: dict[str, dict] = {}
 
@@ -205,8 +250,9 @@ def build_task_authors_and_fixers(v01_ids: set[str], merged_prs: list[dict]) -> 
             if touches_infra and not added_tomls and rec["pr"] not in entry["infra_prs"]:
                 entry["infra_prs"].append(rec["pr"])
 
-    # Scan post-v0.1 tasks on disk
     authors: dict[str, dict] = {}
+    global_tasks: list[dict] = []
+
     for toml_p in sorted((REPO_ROOT / "tasks").glob("*/task.toml")):
         tid = toml_p.parent.name
         if tid in v01_ids:
@@ -217,22 +263,51 @@ def build_task_authors_and_fixers(v01_ids: set[str], merged_prs: list[dict]) -> 
             continue
         meta = cfg.get("metadata", {})
         git_login, git_name, pr_num = added_task_pr.get(tid, ("", "", 0))
-        login = str(meta.get("author_github", "")).strip().lstrip("@") or git_login
-        disp_name = str(meta.get("author_name", "")).strip() or git_name or login or "Contributor"
-        org = str(meta.get("author_organization", "")).strip() or "-"
-        profile = str(meta.get("author_profile", "")).strip()
+        logins = [u.lstrip("@") for u in _metadata_list(meta.get("author_github"))]
+        names = _metadata_list(meta.get("author_name"))
+        orgs = _metadata_list(meta.get("author_organization"))
+        profiles = _metadata_list(meta.get("author_profile"))
+        n_co = max(len(logins), len(names), 1)
+        if not logins and not names:
+            logins = [git_login] if git_login else [""]
+            names = [git_name or git_login or "Contributor"]
+
+        src_group = str(meta.get("source_group", "")).strip().lower()
         plat = str(meta.get("source_platform", "")).strip().lower()
         sid = str(meta.get("source_id", "")).strip()
-        src_key = f"{plat}:{sid}" if (plat and sid and sid.lower() not in {"synthetic", "original", "n/a"}) else ""
-
-        akey = (login or disp_name).lower()
-        aentry = authors.setdefault(
-            akey,
-            {"login": login, "name": disp_name, "org": org, "profile": profile, "tasks": [], "sources": []},
+        src_key = src_group or (
+            f"{plat}:{sid}" if (plat and sid and sid.lower() not in {"synthetic", "original", "n/a"}) else ""
         )
+        is_released = tid in post_released_ids
         label = f"`{tid}` ([#{pr_num}]({REPO_URL}/pull/{pr_num}))" if pr_num else f"`{tid}`"
-        aentry["tasks"].append(label)
-        aentry["sources"].append((tid, src_key))
+
+        task_author_keys: list[str] = []
+        for i in range(n_co):
+            login = logins[i] if i < len(logins) else ""
+            disp_name = names[i] if i < len(names) else (login or "Contributor")
+            org = orgs[i] if i < len(orgs) else (orgs[0] if len(orgs) == 1 else "-")
+            profile = profiles[i] if i < len(profiles) else ""
+            akey = (login or disp_name).lower()
+            task_author_keys.append(akey)
+            aentry = authors.setdefault(
+                akey,
+                {"login": login, "name": disp_name, "org": org, "profile": profile, "released": [], "staged": []},
+            )
+            if is_released:
+                aentry["released"].append(label)
+            else:
+                aentry["staged"].append(label)
+
+        global_tasks.append(
+            {
+                "task_id": tid,
+                "source_key": src_key,
+                "authors": task_author_keys,
+                "released": is_released,
+            }
+        )
+
+    points_by_author = compute_global_task_points(global_tasks)
 
     task_lines = ["## Task Authors (`v0.2+`)", ""]
     if not authors:
@@ -240,20 +315,22 @@ def build_task_authors_and_fixers(v01_ids: set[str], merged_prs: list[dict]) -> 
     else:
         task_lines.extend(
             [
-                "| Contributor | Affiliation | Accepted / Staged Tasks | Qualifying Points |",
-                "| :--- | :--- | :--- | :---: |",
+                "| Contributor | Affiliation | Released Tasks | Staged (`main`) | Released Points |",
+                "| :--- | :--- | :--- | :--- | :---: |",
             ]
         )
         ranked = sorted(
-            authors.values(),
-            key=lambda x: (-compute_author_task_points(x["sources"]), x["name"].lower()),
+            authors.items(),
+            key=lambda kv: (-points_by_author.get(kv[0], 0.0), -len(kv[1]["staged"]), kv[1]["name"].lower()),
         )
-        for a in ranked:
-            pts = compute_author_task_points(a["sources"])
+        for akey, a in ranked:
+            pts = points_by_author.get(akey, 0.0)
             who = f"[{a['name']}](https://github.com/{a['login']}) (`@{a['login']}`)" if a["login"] else a["name"]
             if a["profile"]:
                 who += f" · [Profile]({a['profile']})"
-            task_lines.append(f"| {who} | {a['org']} | {', '.join(a['tasks'])} | `{pts:.2f}` |")
+            rel_col = ", ".join(a["released"]) or "-"
+            stg_col = ", ".join(a["staged"]) or "-"
+            task_lines.append(f"| {who} | {a['org']} | {rel_col} | {stg_col} | `{pts:.2f}` |")
         task_lines.append("")
 
     fixer_lines = ["## Benchmark Auditors, Task Fixers & Infrastructure Contributors", ""]
@@ -286,16 +363,16 @@ def build_task_authors_and_fixers(v01_ids: set[str], merged_prs: list[dict]) -> 
 
 
 def render_contributors_md() -> str:
-    v01_ids = load_v01_ids()
+    v01_ids, post_released_ids = load_release_maps()
     merged_prs = collect_merged_prs()
     core_block = extract_core_block()
     rev_lines = build_domain_reviewers_section()
-    task_lines, fixer_lines = build_task_authors_and_fixers(v01_ids, merged_prs)
+    task_lines, fixer_lines = build_task_authors_and_fixers(v01_ids, post_released_ids, merged_prs)
 
     doc = [
         "# Vision's Last Exam — Contributors",
         "",
-        "Public attribution ledger across VLE's four contribution tracks (Core & Maintainers, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Updated post-merge via `python3 scripts/update_contributors.py`.",
+        "Public attribution ledger across VLE's four contribution tracks (Core & Maintainers, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Refreshed post-merge by maintainers via `python3 scripts/update_contributors.py`.",
         "",
         "## Core Team & Maintainers",
         "",

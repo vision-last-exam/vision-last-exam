@@ -1,6 +1,6 @@
 # Vision's Last Exam — Contributors
 
-Public attribution ledger across VLE's four contribution tracks (Core & Maintainers, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Updated post-merge via `python3 scripts/update_contributors.py`.
+Public attribution ledger across VLE's four contribution tracks (Core & Maintainers, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Refreshed post-merge by maintainers via `python3 scripts/update_contributors.py`.
 
 ## Core Team & Maintainers
 
@@ -12,7 +12,8 @@ _Core team roster & institutional affiliations to be finalized prior to `v0.2` p
 
 | Reviewer | Assigned Domains |
 | :--- | :--- |
-| [@bijiaxihh](https://github.com/bijiaxihh) | `art-*`, `bio-*`, `comm-*`, `forensics-*`, `game-*`, `geo-*`, `ind-*`, `med-*`, `music-*`, `phys-*`, `sport-*`, `trans-*` |
+| [@bijiaxihh](https://github.com/bijiaxihh) | All domains |
+| [@joeyyhu](https://github.com/joeyyhu) | All domains |
 
 ## Task Authors (`v0.2+`)
 

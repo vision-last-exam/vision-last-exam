@@ -31,6 +31,9 @@ args = sys.argv[1:]
 def record(payload):
     with open(os.environ["MUTATIONS"], "a") as f:
         f.write(json.dumps({"args": args, "payload": payload}) + "\n")
+def emit_list(items):
+    print(json.dumps([items] if "--slurp" in args else items))
+
 if args[0] == "api":
     endpoint = args[1]
     method = args[args.index("--method") + 1]
@@ -39,9 +42,9 @@ if args[0] == "api":
         record(payload)
         print("{}")
     elif endpoint.endswith("/labels?per_page=100"):
-        print(json.dumps([{"name": s} for s in fixture["labels"]]))
+        emit_list([{"name": s} for s in fixture["labels"]])
     elif "/pulls?state=open&head=" in endpoint:
-        print(json.dumps(fixture.get("open_prs") or [fixture["pr"]]))
+        emit_list(fixture.get("open_prs") or [fixture["pr"]])
     elif endpoint.endswith("/pulls/42"):
         marker = p.with_suffix(".read")
         if marker.exists() and fixture.get("advanced_head"):
@@ -52,15 +55,15 @@ if args[0] == "api":
         marker.touch()
         print(json.dumps(pr))
     elif endpoint.endswith("/pulls/42/files?per_page=100"):
-        print(json.dumps([{"filename": "tasks/bio-fixture-001/task.toml"}]))
+        emit_list([{"filename": "tasks/bio-fixture-001/task.toml"}])
     elif "/actions/workflows/ci.yml/runs?" in endpoint:
         print(json.dumps({"workflow_runs": fixture["runs"]}))
     elif endpoint.endswith("/pulls/42/reviews?per_page=100"):
-        print(json.dumps(fixture["reviews"]))
+        emit_list(fixture["reviews"])
     elif "/contents/tasks/" in endpoint:
         print("{}")
     elif endpoint.endswith("/issues/42/comments?per_page=100"):
-        print("[]")
+        emit_list(fixture.get("comments") or [])
     else:
         raise SystemExit("Unexpected API endpoint: " + endpoint)
 elif args[:2] == ["pr", "edit"]:
@@ -83,17 +86,22 @@ def ci(conclusion="success", *, sha=HEAD, event="pull_request", status="complete
     }
 
 
-def review(state="APPROVED", sha=HEAD, user="human"):
-    return {"user": {"login": user, "type": "User"}, "state": state, "commit_id": sha}
+def review(state="APPROVED", sha=HEAD, user="human", association="COLLABORATOR"):
+    return {
+        "user": {"login": user, "type": "User"},
+        "state": state,
+        "commit_id": sha,
+        "author_association": association,
+    }
 
 
 class QueueWorkflowTests(unittest.TestCase):
     def execute(self, *, event="workflow_dispatch", wf_event="pull_request",
-                sha=HEAD, runs=(), reviews=(), queue=(), initial_labels=("new-task",),
+                sha=HEAD, runs=(), reviews=(), comments=(), queue=(), initial_labels=("new-task",),
                 requested_reviewers=(), reviewers_toml='default = ["reviewer"]\n', registry_obj=None,
                 advanced_head=None, review_state="approved", pr_action="synchronize",
-                associated=(42,), ambiguous=False, other_fork=False,
-                wf_path=".github/workflows/ci.yml"):
+                associated=(42,), ambiguous=False, other_fork=False, draft=False,
+                use_isolated_meta_dir=False, wf_path=".github/workflows/ci.yml"):
         workflow = (ROOT / ".github/workflows/pr-queue.yml").read_text()
         # The routing step is the last step and its run block is shell source.
         script = textwrap.dedent(workflow.split("- name: Route PR queue state & reviewer", 1)[1]
@@ -105,16 +113,20 @@ class QueueWorkflowTests(unittest.TestCase):
             shutil.copyfile(ROOT / ".github/scripts/sync_pr_queue.py", scripts / "sync_pr_queue.py")
             (root / ".github/reviewers.toml").write_text(reviewers_toml)
             (root / "registry.json").write_text(json.dumps(registry_obj or {}))
-            (root / "context.json").write_text(json.dumps({"pr_number": 42, "review_state": review_state}))
+            meta_dir = root / "isolated_meta"
+            meta_dir.mkdir()
+            ctx_target = (meta_dir / "context.json") if use_isolated_meta_dir else (root / "context.json")
+            ctx_target.write_text(json.dumps({"pr_number": 42, "review_state": review_state}))
             fixture = {
                 "labels": LABELS,
                 "pr": {
-                    "number": 42, "state": "open", "user": {"login": "author"},
+                    "number": 42, "state": "open", "draft": draft, "user": {"login": "author"},
                     "head": {"sha": HEAD, "repo": {"full_name": "fork/vle"}, "ref": "task"},
                     "labels": [{"name": name} for name in (*initial_labels, *queue)],
                     "requested_reviewers": [{"login": u} for u in requested_reviewers],
                 },
-                "runs": list(runs), "reviews": list(reviews), "advanced_head": advanced_head,
+                "runs": list(runs), "reviews": list(reviews), "comments": list(comments),
+                "advanced_head": advanced_head,
             }
             if ambiguous or other_fork:
                 extra = dict(fixture["pr"], number=43)
@@ -132,7 +144,7 @@ class QueueWorkflowTests(unittest.TestCase):
                 "WF_NAME": "Review Event Bridge" if event == "review_bridge" else "ci",
                 "WF_PRS_JSON": json.dumps([{"number": p} for p in associated]), "TARGET_PR": "42",
                 "WF_HEAD_REPO": "fork/vle", "WF_HEAD_REF": "task", "WF_PATH": wf_path,
-                "PR_ACTION": pr_action,
+                "PR_ACTION": pr_action, "REVIEW_META_DIR": str(meta_dir),
                 # The original workflow consumes these claims without verifying the run.
                 "WF_CONCLUSION": str(runs[0].get("conclusion", "success") or "") if runs else "success",
                 "WF_RUN_URL": "https://example.invalid/stale",
@@ -261,6 +273,47 @@ class QueueWorkflowTests(unittest.TestCase):
                           reviews=[review("APPROVED", user="rev1"), review("APPROVED", user="rev2")])
         _, card3 = self.assert_state(m3, "ready-to-merge")
         self.assertIn("`2 / 2`", card3)
+
+    def test_unaffiliated_external_approval_is_ignored(self):
+        toml_two = 'reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["rev1", "rev2"]\n'
+        m = self.execute(
+            event="review_bridge",
+            reviewers_toml=toml_two,
+            runs=[ci()],
+            reviews=[review("APPROVED", user="random-user", association="NONE")],
+            use_isolated_meta_dir=True,
+        )
+        _, card = self.assert_state(m, "waiting-on-reviewer", assigned=True)
+        self.assertIn("`0 / 2`", card)
+
+    def test_converted_to_draft_clears_stale_queue_labels(self):
+        m = self.execute(
+            event="pull_request_target",
+            pr_action="converted_to_draft",
+            draft=True,
+            queue=["ready-to-merge"],
+            runs=[ci()],
+        )
+        edits = [x["args"] for x in m if x["args"][:2] == ["pr", "edit"]]
+        self.assertTrue(any("--remove-label" in e and "ready-to-merge" in e for e in edits))
+        self.assertFalse(any("--add-reviewer" in e for e in edits))
+
+    def test_insufficient_reviewer_pool_emits_capacity_notice(self):
+        toml_one = 'reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["onlyrev"]\n'
+        m = self.execute(event="workflow_run", reviewers_toml=toml_one, runs=[ci()])
+        _, card = self.assert_state(m, "waiting-on-reviewer", assigned=True)
+        self.assertIn("only 1", card.lower())
+
+    def test_non_bot_sticky_marker_comment_is_not_patched(self):
+        fake_user_comment = {
+            "id": 999,
+            "user": {"login": "attacker", "type": "User"},
+            "body": "<!-- vle-pr-status --> spoofed",
+        }
+        m = self.execute(event="workflow_run", runs=[ci()], comments=[fake_user_comment])
+        api_writes = [x["args"] for x in m if x["args"][0] == "api"]
+        self.assertTrue(any("--method" in a and a[a.index("--method") + 1] == "POST" for a in api_writes))
+        self.assertFalse(any("--method" in a and a[a.index("--method") + 1] == "PATCH" for a in api_writes))
 
 
 if __name__ == "__main__":
