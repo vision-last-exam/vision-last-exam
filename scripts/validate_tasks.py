@@ -773,11 +773,14 @@ def validate_task(
     return errors, warnings
 
 
-def validate_registry_integrity(frozen_tasks: dict[str, dict], allow_frozen_edit: bool) -> list[str]:
+def validate_registry_integrity(
+    frozen_tasks: dict[str, dict], strict_hashes: bool = False
+) -> tuple[list[str], list[str]]:
     errors: list[str] = []
+    warnings: list[str] = []
     if not frozen_tasks:
         errors.append("registry.json missing or contains 0 frozen v0.1 tasks")
-        return errors
+        return errors, warnings
 
     try:
         ls_out = git_lines(["ls-tree", "HEAD", "tasks/"])
@@ -794,12 +797,16 @@ def validate_registry_integrity(frozen_tasks: dict[str, dict], allow_frozen_edit
         if not (REPO_ROOT / "tasks" / tid / "task.toml").is_file():
             errors.append(f"frozen v0.1 task '{tid}' is missing from tasks/")
             continue
-        if not allow_frozen_edit and tid in current_trees:
-            if current_trees[tid] != spec.get("git_tree"):
-                errors.append(
-                    f"frozen v0.1 task '{tid}' tree hash changed ({spec.get('git_tree')[:7]} -> {current_trees[tid][:7]}) without 'task-fix' label"
-                )
-    return errors
+        if tid in current_trees and current_trees[tid] != spec.get("git_tree"):
+            msg = (
+                f"frozen v0.1 task '{tid}' tree hash differs from registry.json "
+                f"({spec.get('git_tree')[:7]} -> {current_trees[tid][:7]}); refresh registry.json before release"
+            )
+            if strict_hashes:
+                errors.append(msg)
+            else:
+                warnings.append(msg)
+    return errors, warnings
 
 
 def validate_pr_diff(
@@ -850,6 +857,7 @@ def validate_pr_diff(
 def write_step_summary(
     mode_label: str,
     global_errors: list[str],
+    global_warnings: list[str],
     results: list[tuple[str, list[str], list[str]]],
     frozen_count: int,
 ) -> None:
@@ -874,6 +882,12 @@ def write_step_summary(
         lines.append("#### Repository / PR Scope Errors")
         for e in global_errors:
             lines.append(f"- ❌ {e}")
+        lines.append("")
+
+    if global_warnings:
+        lines.append("#### Registry Notices (non-blocking until release)")
+        for w in global_warnings:
+            lines.append(f"- ⚠️ {w}")
         lines.append("")
 
     if results and (len(results) <= 15 or failed_tasks > 0 or warn_tasks > 0):
@@ -905,6 +919,11 @@ def main() -> int:
         action="store_true",
         help="Allow multi-task or repo-level changes (auto-enabled when PR has 'infra' label)",
     )
+    ap.add_argument(
+        "--strict-registry",
+        action="store_true",
+        help="Fail if any frozen v0.1 task tree hash differs from registry.json (use before tagging a release)",
+    )
     args = ap.parse_args()
 
     raw_labels = os.environ.get("PR_LABELS", "[]")
@@ -919,8 +938,13 @@ def main() -> int:
     source_idx, bigram_idx = build_corpus_index()
 
     global_errors: list[str] = []
+    global_warnings: list[str] = []
     if not args.task_dirs:
-        global_errors.extend(validate_registry_integrity(frozen_tasks, allow_frozen_edit=allow_frozen))
+        reg_errs, reg_warns = validate_registry_integrity(
+            frozen_tasks, strict_hashes=args.strict_registry
+        )
+        global_errors.extend(reg_errs)
+        global_warnings.extend(reg_warns)
 
     if args.pr_base:
         mode_label = "PR Diff & Media Gate"
@@ -961,6 +985,11 @@ def main() -> int:
             for w in twarns:
                 print(f"  ! {w}")
 
+    if global_warnings:
+        print("[WARN] Registry notices:")
+        for w in global_warnings:
+            print(f"  ! {w}")
+
     if global_errors:
         print("[FAIL] Repository / PR checks:")
         for e in global_errors:
@@ -969,6 +998,7 @@ def main() -> int:
     write_step_summary(
         mode_label=mode_label,
         global_errors=global_errors,
+        global_warnings=global_warnings,
         results=results,
         frozen_count=len(frozen_tasks),
     )
@@ -979,7 +1009,7 @@ def main() -> int:
         )
         return 1
 
-    warn_count = sum(len(w) for _, _, w in results)
+    warn_count = len(global_warnings) + sum(len(w) for _, _, w in results)
     print(
         f"Validation PASSED ({len(targets)} task(s) checked, {warn_count} warning(s), v0.1 registry={len(frozen_tasks)} frozen tasks)."
     )

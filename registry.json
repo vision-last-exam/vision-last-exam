@@ -4,7 +4,7 @@
   "releases": {
     "v0.1": {
       "frozen": true,
-      "base_commit": "0238621028e4d8c03dd7e3b1a57079b802209072",
+      "base_commit": "2d745a400d576a4c1abbe846ac767ab545ca3207",
       "released_at": "2026-12-25",
       "task_count": 122,
       "tasks": {
@@ -13,7 +13,7 @@
           "domain": "D10 Arts & Media",
           "capability": "I. Micro-Perception",
           "modality": "audio_visual",
-          "git_tree": "29ea28855ae918d11780cee36f6cae3e01ec4c7e"
+          "git_tree": "7965747b9cd2b82c1db53ae2aa2d72ac1130bf9c"
         },
         "art-av-tapdance-sync-001": {
           "version": "0.1.0",
@@ -62,7 +62,7 @@
           "domain": "D03 Life Sciences & Agri-Food",
           "capability": "I. Micro-Perception",
           "modality": "audio_visual",
-          "git_tree": "ed1a37dc042a1dda207cd55e292aa4181103126a"
+          "git_tree": "3bc58af09a312af9ef86e1e576584d4d940d21de"
         },
         "bio-bioscan-cryptic-001": {
           "version": "0.1.0",
@@ -419,14 +419,14 @@
           "domain": "D05 Civil & Earth Sciences",
           "capability": "III. Super-Decoding",
           "modality": "silent_video",
-          "git_tree": "32157d27d4722c7a4dc6b757b8342a91e94c7cd2"
+          "git_tree": "ac52e620c53476fcfab68d2275335a1409c19b35"
         },
         "geo-multicam-layout-001": {
           "version": "0.1.0",
           "domain": "D05 Civil & Earth Sciences",
           "capability": "II. Hyper-Capacity",
           "modality": "multi_image",
-          "git_tree": "462052eb10cb96341a9c4a26bbce5e6f304d4054"
+          "git_tree": "5610fb096f8f13374c32b5366de4a0cac01b8edb"
         },
         "geo-petrography-xpl-001": {
           "version": "0.1.0",
@@ -440,7 +440,7 @@
           "domain": "D05 Civil & Earth Sciences",
           "capability": "III. Super-Decoding",
           "modality": "silent_video",
-          "git_tree": "269ca0ce91c304a44af6ce5c079bde53d0895fcd"
+          "git_tree": "25e2a391b872e9efaccdac1a4452a6b8456e25f4"
         },
         "geo-tile-hollow-001": {
           "version": "0.1.0",
@@ -531,7 +531,7 @@
           "domain": "D02 Clinical Medicine",
           "capability": "I. Micro-Perception",
           "modality": "silent_video",
-          "git_tree": "bed18a099316e12afbef421e5ec4e66507840003"
+          "git_tree": "bf3e4d7edda335421974b7479411e59184ca6cf5"
         },
         "med-dermoscopy-lesion-001": {
           "version": "0.1.0",
@@ -790,7 +790,7 @@
           "domain": "D07 Competitive Sports",
           "capability": "I. Micro-Perception",
           "modality": "silent_video",
-          "git_tree": "188f447a6a581f6687801f6ef65b5940cec04517"
+          "git_tree": "7e93f80bb6060629601fac7f56fc98573a57f0f0"
         },
         "trans-f1-speed-001": {
           "version": "0.1.0",

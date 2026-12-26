@@ -250,5 +250,19 @@ class ValidateTasksTests(unittest.TestCase):
                 calls.assert_not_called()
             self.assertEqual(errors, [])
 
+    def test_registry_hash_drift_warns_by_default_and_fails_in_strict_mode(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            populate_valid_task(root / "tasks", "phys-frozen-001")
+            frozen = {"phys-frozen-001": {"git_tree": "aaaaaaa000000000000000000000000000000000"}}
+            fake_ls = ["040000 tree bbbbbbb000000000000000000000000000000000\ttasks/phys-frozen-001"]
+            with mock.patch.object(vt, "REPO_ROOT", root), mock.patch.object(vt, "git_lines", return_value=fake_ls):
+                errs, warns = vt.validate_registry_integrity(frozen, strict_hashes=False)
+                self.assertEqual(errs, [])
+                self.assertEqual(len(warns), 1)
+                strict_errs, strict_warns = vt.validate_registry_integrity(frozen, strict_hashes=True)
+                self.assertEqual(len(strict_errs), 1)
+                self.assertEqual(strict_warns, [])
+
 if __name__ == "__main__":
     unittest.main()
