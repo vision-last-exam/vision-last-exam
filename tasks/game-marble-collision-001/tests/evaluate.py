@@ -6,6 +6,13 @@ import sys
 from pathlib import Path
 
 
+def unique_keys(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("duplicate JSON key")
+    return obj
+
+
 def winner_label(left: int, right: int) -> str:
     if left > right:
         return "left"
@@ -51,7 +58,9 @@ def main() -> int:
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(
+                args.pred.read_text(encoding="utf-8"), object_pairs_hook=unique_keys
+            )
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
