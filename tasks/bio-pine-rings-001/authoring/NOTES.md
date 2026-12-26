@@ -108,22 +108,27 @@ Run `python3 authoring/replay.py` to verify the input hashes and rescore
 the saved final answer text through the same shell verifier. The script
 also evaluates the coordinate-only guess. It makes no inference requests.
 
-These are local, single-turn development trials through Claude Code CLI
-2.1.341 with high effort requested. Each used a separate empty directory
-and a fresh conversation without tools, web search, skills, files or
-prior solutions. The image request contained the submitted instruction
-text followed by the delivery note in `trials.json`, the path and contents
-of probes.json, and the original scan as a PNG attachment. Only the model
-responses and task metadata are included here. Model identifiers are as
-reported by the configured service.
+These were two separate, single-turn image tests run locally through
+Claude Code CLI 2.1.341 and DeepSeek Harness 0.3.0-rc.5 (ACP). Each
+started in an empty directory with a fresh conversation, high effort
+requested, and no execution, file or web tools. Each user message
+contained the exact instruction text, the delivery note in
+`trials.json`, the path and contents of probes.json, and the original
+scan as a PNG attachment. The clients handle image preprocessing.
+The model IDs are those reported by the respective services or clients.
 
-The CLI controls image preprocessing. These trials measure direct visual
-estimation, not a complete tool-enabled Harbor evaluation. Authentication
-failures, connection interruptions and earlier timed-out runs without
-a final response are excluded from scoring. Stream start counts refer to
-the CLI invocation that returned each saved response.
+| Model | Order | Radii A, B, C, D | Correct locations | Reward |
+|---|---|---|---:|---:|
+| Claude Opus 5.6 | ADCB | 622, 629, 299, 399 | 1/4 | 0 |
+| DeepSeek V4.1 Flash | CDAB | 618, 657, 245, 463 | 0/4 | 0 |
 
-Only the Opus trial currently has a scoreable final answer. It is valid
-JSON. It misorders the areas and locates only C within the accepted
-intervals. This is one direct-image result. Sonnet produced no final
-answer and is excluded. The two-model review criterion is still open.
+Both final answers were valid JSON. Opus recovered C's opposite
+midpoint but reversed several area comparisons. DeepSeek interchanged
+the two largest bands and missed C's opposite midpoint by more than
+55 pixels. This is consistent with difficulty tracing the same band
+across the pith. The answers alone do not establish the cause.
+
+These trials measure direct visual estimation. Tool-enabled agents
+can do better, as the executable pixel-based oracle illustrates.
+Earlier authentication errors, timeouts and incomplete runs (including
+Sonnet) are excluded. Only the two completed responses are scored.
