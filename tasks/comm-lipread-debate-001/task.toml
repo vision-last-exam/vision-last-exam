@@ -23,7 +23,7 @@ audio_removed = true
 video_resolution = "640x640"
 video_fps = 23.976
 video_duration_sec = 10.89
-reward_rule = "binary pass/fail {0, 1}: 1 iff normalized Chinese text (punctuation/whitespace removed, Traditional-to-Simplified normalized) exactly matches ground truth (continuous 1-CER logged in report.json)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff Simplified Chinese text (whitespace, punctuation, symbols, separators and Unicode category C removed, no script conversion) exactly matches ground truth (continuous 1-CER logged in report.json)"
 
 [agent]
 timeout_sec = 7200

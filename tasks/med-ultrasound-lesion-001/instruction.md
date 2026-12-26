@@ -26,3 +26,7 @@ Write `/workspace/answer.json` with this exact JSON schema (`12` bounding boxes 
   }
 }
 ```
+
+## Scoring
+
+All 12 boxes must pass individually. Each must have intersection over union (IoU) of at least 0.50 with its reference box. Compute areas using side lengths `x2 - x1` and `y2 - y1`, without adding one pixel.

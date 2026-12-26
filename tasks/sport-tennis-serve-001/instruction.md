@@ -23,3 +23,7 @@ Write `/workspace/answer.json` with this exact JSON schema:
   }
 }
 ```
+
+## Scoring
+
+All eight serves must pass. For each serve the Euclidean distance between the predicted and reference bounce points must be at most 40 pixels in the supplied frame.

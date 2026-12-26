@@ -22,3 +22,7 @@ Write `/workspace/answer.json` with this exact JSON schema:
   }
 }
 ```
+
+## Scoring
+
+All nine scenes must pass. Each coordinate is rounded to the nearest integer (ties to even). The resulting pixel must be in bounds and within 12 pixels, by Euclidean distance, of a pixel in that scene's splice mask.

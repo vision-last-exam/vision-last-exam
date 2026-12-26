@@ -28,3 +28,7 @@ Write your predictions to `/workspace/answer.json` using this exact JSON structu
   }
 }
 ```
+
+## Scoring
+
+All 20 views must pass. For each view, the slide must be correct, the Euclidean center error must be at most 20 overview pixels, and the shortest angular difference modulo 360° must be at most 10°.
