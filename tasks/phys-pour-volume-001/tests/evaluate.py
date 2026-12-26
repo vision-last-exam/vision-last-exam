@@ -71,10 +71,22 @@ def main() -> int:
             report["error"] = f"invalid JSON: {e}"
 
         if isinstance(pred_data, dict) and isinstance(pred_data.get("pours_g"), dict):
-            raw_map = {str(k).strip(): v for k, v in pred_data["pours_g"].items()}
+            raw_map = {}
+            collisions = set()
+            for key, value in pred_data["pours_g"].items():
+                key = key.strip()
+                if key in raw_map:
+                    collisions.add(key)
+                raw_map[key] = value
+
             parsed = {}
-            missing_or_invalid = []
+            missing_or_invalid = [
+                f"duplicate key after whitespace normalization: {key!r}"
+                for key in sorted(collisions)
+            ]
             for k in ordered_keys:
+                if k in collisions:
+                    continue
                 if k not in raw_map:
                     missing_or_invalid.append(f"missing key '{k}'")
                     continue
