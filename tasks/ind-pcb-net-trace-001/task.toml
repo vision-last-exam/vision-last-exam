@@ -1,0 +1,46 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-pcb-net-trace-001"
+version = "0.1.0"
+description = "Trace 12 pad pairs across two registered outer-layer PCB X-ray CT images and locate the vias used by each connection in traversal order."
+keywords = ["vle", "industrial-inspection", "pcb", "x-ray-ct", "net-tracing", "D04", "ind"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "github"
+source_id = "hjl6868/PCBCT-seg/picture-7"
+source_license = "CC-BY-4.0"
+# PCB-CTSeg by Jiale He, Jinjin Hai, Jie Yang, Haoran Zhang, Kai Qiao, Bin Yan and Jian Chen.
+# https://github.com/hjl6868/PCBCT-seg/tree/main/picture-7
+# Images and derived annotations licensed under https://creativecommons.org/licenses/by/4.0/
+# Original slice00.png and slice03.png renamed to top.png and bottom.png without pixel changes.
+# Pad coordinates and routes derived from the board layout and registered masks.
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 2
+image_resolution = "7017x4959"
+reward_rule = "Binary pass iff all 12 connectivity decisions and all ordered via lists are correct. Each via center must be within 8 pixels Euclidean distance, inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
