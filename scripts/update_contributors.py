@@ -31,18 +31,28 @@ CORE_BEGIN = "<!-- BEGIN CORE TEAM -->"
 CORE_END = "<!-- END CORE TEAM -->"
 
 DEFAULT_CORE_BLOCK = """<!-- BEGIN CORE TEAM -->
-_Core team roster & institutional affiliations to be finalized prior to `v0.2` publication._
+## Project Leads
+
+_To be finalized prior to `v0.2` publication._
+
+## Advisors
+
+_To be finalized prior to `v0.2` publication._
 <!-- END CORE TEAM -->"""
 
 CORE_LOGINS = {
     "tongxuluo",
+    "tongxu luo",
     "bijiaxihh",
+    "jiaxi bi",
     "yihdu",
     "yihang du",
     "1ke-ji",
     "ke ji",
     "jike",
     "wangrongsheng",
+    "rongsheng wang",
+    "fan bu",
     "ciwei6107563",
 }
 
@@ -372,9 +382,7 @@ def render_contributors_md() -> str:
     doc = [
         "# Vision's Last Exam — Contributors",
         "",
-        "Public attribution ledger across VLE's four contribution tracks (Core & Maintainers, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Refreshed post-merge by maintainers via `python3 scripts/update_contributors.py`.",
-        "",
-        "## Core Team & Maintainers",
+        "Public attribution ledger across VLE's contribution tracks (Project Leads & Advisors, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Refreshed post-merge by maintainers via `python3 scripts/update_contributors.py`.",
         "",
         core_block,
         "",

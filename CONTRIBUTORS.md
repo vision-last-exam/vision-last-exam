@@ -1,11 +1,17 @@
 # Vision's Last Exam — Contributors
 
-Public attribution ledger across VLE's four contribution tracks (Core & Maintainers, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Refreshed post-merge by maintainers via `python3 scripts/update_contributors.py`.
-
-## Core Team & Maintainers
+Public attribution ledger across VLE's contribution tracks (Project Leads & Advisors, Domain Review, New Tasks, and Audits / Task Fixes / Infrastructure). Refreshed post-merge by maintainers via `python3 scripts/update_contributors.py`.
 
 <!-- BEGIN CORE TEAM -->
-_Core team roster & institutional affiliations to be finalized prior to `v0.2` publication._
+## Project Leads
+
+[Tongxu Luo](https://github.com/tongxuluo)\*, [Jiaxi Bi](https://github.com/bijiaxihh)\*, [Rongsheng Wang](https://github.com/WangRongsheng)\*, [Ke Ji](https://github.com/1KE-JI)\*, Fan Bu\*, [Yihang Du](https://github.com/YihDu)\*
+
+_\* Equal contribution._
+
+## Advisors
+
+Benyou Wang (CUHK-Shenzhen)
 <!-- END CORE TEAM -->
 
 ## Domain Reviewers

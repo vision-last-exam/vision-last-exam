@@ -130,14 +130,19 @@ harbor run -p tasks/<task-id> --agent nop        # 须稳定获得 0.0
 
 为减少署名信息对审题判断的干扰，并避免因署名字段阻塞 PR 合入，贡献者信息在 PR 合入后由维护者统一维护于仓库内：
 
-- **[`CONTRIBUTORS.md`](CONTRIBUTORS.md)：** 维护者在 PR 合入后执行 `python3 scripts/update_contributors.py`，基于 Git 合并历史及可选 `[metadata]` 字段（`author_name`、`author_github`、`author_organization`、`author_profile`）汇总生成，分设 Core Team、Domain Reviewers、Task Authors（区分已发版积分与 `main` 候选池）与 Auditors / Fixers / Infra 四类榜单。提交新题 PR 时无需填写上述字段；合入后如需登记多人合著（使用 TOML 数组，如 `author_github = ["alice", "bob"]`）或机构主页，在 PR 评论留言或提交补充更新即可。
+- **[`CONTRIBUTORS.md`](CONTRIBUTORS.md)：** 维护者在 PR 合入后执行 `python3 scripts/update_contributors.py`，基于 Git 合并历史及可选 `[metadata]` 字段（`author_name`、`author_github`、`author_organization`、`author_profile`）汇总生成，分设 Project Leads、Advisors、Domain Reviewers、Task Authors（区分已发版积分与 `main` 候选池）与 Auditors / Fixers / Infra 五类栏目。提交新题 PR 时无需填写上述字段；合入后如需登记多人合著（使用 TOML 数组，如 `author_github = ["alice", "bob"]`）或机构主页，在 PR 评论留言或提交补充更新即可。
 - **[`CITATION.cff`](CITATION.cff) 与 GitHub Release Notes：** 每次正式发版按只增不减原则追加达标贡献者并按贡献赛道致谢。
+
+### Paper 署名截止时间
+
+- **Paper 贡献截止时间：** **2027 年 1 月 10 日中午 12:00（北京时间 / UTC+8）前提交**完整、通过自动化校验的 PR，且后续通过双人审核并随正式版本收录，可计入本次 Paper 署名统计范围（不接受卡点占坑草稿）。
+- **截止时间之后的后续贡献：** 2027 年 1 月 10 日 12:00（UTC+8）之后提交的有效贡献将持续开放并合入，但仅计入 **GitHub（`CONTRIBUTORS.md` / Release Notes / `CITATION.cff`）与公开 Blog 的 Contributor 名单**，不再纳入本次 Paper 署名。
 
 ### 激励分层
 
-- **Tier 1（公开贡献者）：** 合入有效 `task-fix` 或基础设施 PR，或有 `>= 1` 道新任务随正式版本（`v0.2+`）发布 → 列入 `CONTRIBUTORS.md` 对应栏目、Release Notes 及 `CITATION.cff`。
-- **Tier 2（论文与版本共同作者）：** 在版本截稿前满足以下任一条件即可获得资格（署名顺位按实际贡献排序，贡献者亦可自愿选择仅列致谢）：
-  - **新任务路径：** 累计达到 `>= 5.0` 分。每道通过双人审核、前沿模型未饱和且随正式 Release 发布的独立原创任务计 `1.0` 分；源自同一原始素材、同一数据集中的同一条记录或同一判分模板的派生变体任务每道计 `0.25` 分，单数据源全局累计上限 `1.5` 分；多人合著单题按人数平分该题积分。
+- **Tier 1（公开贡献者）：** 合入有效 `task-fix` 或基础设施 PR，或有 `>= 1` 道新任务随正式版本（`v0.2+`）发布 → 列入 `CONTRIBUTORS.md` 对应栏目、Release Notes、公开 Blog 及 `CITATION.cff`。
+- **Tier 2（论文与版本共同作者）：** 在上述 Paper 贡献截止时间前提交并满足以下任一条件即可获得资格（署名顺位按实际贡献排序，贡献者亦可自愿选择仅列致谢）：
+  - **新任务路径：** 累计达到 **`>= 3.0` 分（至少 3 道多样化独立原创任务）**。每道通过双人审核、前沿模型未饱和且随正式 Release 发布的独立原创任务计 `1.0` 分；源自同一原始素材、同一数据集中的同一条记录或同一判分模板的派生变体任务每道计 `0.25` 分，单数据源全局累计上限 `1.5` 分（以保障任务多样性）；多人合著单题按人数平分该题积分。
   - **领域审题路径：** 受邀担任官方 Domain Reviewer，完成 `>= 12` 道任务的完整审题与失败轨迹核验。
   - **基础设施与系统审计路径：** 主导核心评测基建或系统级质量升级（由核心团队提名）。
 - **Tier 3（领域负责人 / 资深共同作者）：** 统筹 12 个学科之一的征题与审题工作，或指导课题组批量贡献入选任务并参与论文审稿的导师/PI（请提前与核心团队沟通确认）。
