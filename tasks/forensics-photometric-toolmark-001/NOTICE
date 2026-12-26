@@ -1,0 +1,20 @@
+Source of the physical measurements
+
+Xiaoyu Alan Zheng (2019), NIST Ballistics Toolmark Research Database, version 1.0,
+National Institute of Standards and Technology, https://doi.org/10.18434/M32021
+(accessed 26 December 2026). Hamby (2009) Barrel Set 252.
+
+The original measurements were made by NIST employees in the course of their
+federal duties. The measurements are in the public domain in the United States
+under 17 USC 105. Foreign rights may apply. NIST permits redistribution and
+derivative works worldwide, with acknowledgment. The full NIST data terms and
+disclaimer apply. See https://www.nist.gov/open/license under Fair Use of Other
+NIST Data/Works. NIST provides the data as is, without warranties of accuracy,
+merchantability, suitability or noninfringement, and disclaims liability for
+loss or damages arising from their use.
+
+On 26 December 2026 the task authors selected and anonymized surface patches
+and rendered simulated microscope views with variable stage pose, surface
+contamination, unordered flashes, specular reflection, shadows and sensor
+noise. NIST supplied the measurements. The benchmark
+authors are responsible for the rendering, interpretation and evaluation.

@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-photometric-toolmark-001"
+version = "0.2.0"
+description = "Identify or exclude source barrels for 64 individual land impressions under unordered oblique flashes rendered on measured confocal bullet surfaces."
+keywords = ["vle", "forensics", "toolmark", "rifling", "flash-illumination", "microscopy", "open-set", "D12"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "nist"
+source_id = "NIST-NBTRD-Hamby-2009-Barrel-Set-252"
+source_license = "Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "320x320"
+video_fps = 18
+video_duration_sec = 112
+reward_rule = "Binary exact match of all 64 barrel assignments, including OUT for either barrel absent from the gallery."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

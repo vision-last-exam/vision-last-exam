@@ -1,0 +1,18 @@
+{
+  "task_id": "forensics-photometric-toolmark-001",
+  "version": "0.2.0",
+  "evaluated_at_utc": "2026-12-25T20:37:48Z",
+  "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_forensics_v2/workspace containing only inspection_reel.mp4 + instruction.md)",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "provider": "codex",
+  "reward": 0,
+  "correct_assignments": 61,
+  "total_questions": 64,
+  "missed_questions": {
+    "Q02": {"gt": "A", "pred": "OUT"},
+    "Q16": {"gt": "OUT", "pred": "A"},
+    "Q17": {"gt": "A", "pred": "OUT"}
+  },
+  "failure_mode_summary": "The blind gpt-6.3-astra (high) agent implemented multi-exposure factor recovery, orientation alignment, 1D/2D striation correlation across scale/reversal, and visual contact-sheet verification, achieving 61/64 correct labels. However, because it projected uncalibrated factors along maximal 1D variance without enforcing curl-free surface integrability (d_y p = d_x q) and Helmholtz scalar-potential projection under non-uniform surface contamination, specular glints, and hard cast shadows, residual GBR/albedo cross-talk inverted three open-set boundary decisions on consecutively rifled barrel A versus withheld barrels (Q02, Q16, Q17), scoring binary reward = 0."
+}
