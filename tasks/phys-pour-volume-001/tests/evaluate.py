@@ -4,7 +4,10 @@ import argparse
 import json
 import math
 import sys
+from decimal import Decimal
+from fractions import Fraction
 from pathlib import Path
+from statistics import mean
 
 
 def score_rel_error(rel_err: float, full_thresh: float = 0.10, zero_thresh: float = 0.35) -> float:
@@ -17,12 +20,26 @@ def score_rel_error(rel_err: float, full_thresh: float = 0.10, zero_thresh: floa
 
 
 def parse_nonneg_number(val):
-    if isinstance(val, bool) or not isinstance(val, (int, float)):
+    if isinstance(val, bool) or not isinstance(val, (int, Decimal)) or val < 0:
         return None
-    f = float(val)
-    if not math.isfinite(f) or f < 0.0:
+    try:
+        f = float(val)
+    except OverflowError:
         return None
-    return f
+    return f if math.isfinite(f) else None
+
+
+def within_limits(predictions, targets, max_limit, mean_limit):
+    total = Fraction(0)
+    for key, target in targets.items():
+        value = predictions[key]
+        # The frozen targets and 15% bounds are short, exact decimals. Check
+        # them before expanding exponents such as 1e-100000000 into fractions.
+        if not target * (1 - max_limit) <= value <= target * (1 + max_limit):
+            return False
+        total += abs(Fraction(value) - Fraction(target)) / Fraction(target)
+    # A sum of rounded per-pour ratios can straddle the inclusive mean limit.
+    return total <= len(targets) * Fraction(mean_limit)
 
 
 def main() -> int:
@@ -33,12 +50,12 @@ def main() -> int:
     parser.add_argument("--report", required=True, type=Path)
     args = parser.parse_args()
 
-    gt_data = json.loads(args.gt.read_text(encoding="utf-8"))
+    gt_data = json.loads(args.gt.read_text(encoding="utf-8"), parse_float=Decimal)
     gt_pours = {str(k): float(v) for k, v in gt_data["pours_g"].items()}
     ordered_keys = [str(k) for k in gt_data.get("pour_keys", sorted(gt_pours.keys(), key=int))]
     scoring = gt_data.get("scoring", {})
-    max_rel_thresh = float(scoring.get("max_rel_error_threshold", 0.15))
-    mean_rel_thresh = float(scoring.get("mean_rel_error_threshold", 0.10))
+    max_rel_thresh = scoring.get("max_rel_error_threshold", Decimal("0.15"))
+    mean_rel_thresh = scoring.get("mean_rel_error_threshold", Decimal("0.10"))
     full_thresh = float(scoring.get("rel_err_full_score", 0.10))
     zero_thresh = float(scoring.get("rel_err_zero_score", 0.35))
 
@@ -52,8 +69,8 @@ def main() -> int:
         "max_rel_error": None,
         "per_pour": {},
         "pass_thresholds": {
-            "mean_rel_error_lte": mean_rel_thresh,
-            "max_rel_error_lte": max_rel_thresh,
+            "mean_rel_error_lte": float(mean_rel_thresh),
+            "max_rel_error_lte": float(max_rel_thresh),
         },
         "continuous_score": 0.0,
         "passed": False,
@@ -65,7 +82,7 @@ def main() -> int:
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(args.pred.read_text(encoding="utf-8"), parse_float=Decimal)
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
@@ -112,9 +129,10 @@ def main() -> int:
                 mean_rel = sum(rel_errors) / len(rel_errors)
                 max_rel = max(rel_errors)
                 cont_score = sum(scores) / len(scores)
-                passed = (mean_rel <= mean_rel_thresh) and (max_rel <= max_rel_thresh)
+                passed = within_limits(raw_map, gt_data["pours_g"], max_rel_thresh, mean_rel_thresh)
 
-                report["mae_g"] = round(sum(abs_errors) / len(abs_errors), 4)
+                # Avoid an infinite diagnostic when the sum of finite masses overflows.
+                report["mae_g"] = round(mean(abs_errors), 4)
                 report["mean_rel_error"] = round(mean_rel, 6)
                 report["max_rel_error"] = round(max_rel, 6)
                 report["continuous_score"] = round(cont_score, 6)
