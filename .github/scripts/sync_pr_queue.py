@@ -43,6 +43,7 @@ CANONICAL_LABELS = {
 }
 
 QUEUE_LABELS = ("waiting-on-author", "waiting-on-reviewer", "ready-to-merge")
+CATEGORY_LABELS = ("new-task", "task-fix", "infra")
 
 
 def gh_api(endpoint: str, method: str = "GET", payload: dict | None = None) -> object:
@@ -84,19 +85,47 @@ def load_frozen_ids() -> set[str]:
     return set(data.get("releases", {}).get("v0.1", {}).get("tasks", {}).keys())
 
 
-def pick_reviewer(task_id: str, pr_author: str, pr_number: int) -> str | None:
+def load_reviewer_config() -> dict:
     if not REVIEWERS_CONFIG.is_file():
-        return None
-    cfg = tomllib.loads(REVIEWERS_CONFIG.read_text(encoding="utf-8"))
+        return {}
+    return tomllib.loads(REVIEWERS_CONFIG.read_text(encoding="utf-8"))
+
+
+def reviewer_policy() -> tuple[int, int]:
+    cfg = load_reviewer_config()
+    per_pr = max(1, int(cfg.get("reviewers_per_pr", 1)))
+    req_approvals = max(1, int(cfg.get("required_approvals", 1)))
+    return per_pr, req_approvals
+
+
+def pick_reviewers(
+    task_id: str,
+    pr_author: str,
+    pr_number: int,
+    count: int = 1,
+    exclude: set[str] | None = None,
+) -> list[str]:
+    if count <= 0:
+        return []
+    cfg = load_reviewer_config()
+    if not cfg:
+        return []
     prefix = task_id.split("-")[0]
-    pool: list[str] = list(cfg.get("domains", {}).get(prefix) or cfg.get("default") or [])
-    candidates = [u for u in pool if u and u.lower() != pr_author.lower()]
+    raw_pool: list[str] = list(cfg.get("domains", {}).get(prefix) or []) + list(cfg.get("default") or [])
+    excluded = {pr_author.lower()} | {u.lower() for u in (exclude or set())}
+    candidates: list[str] = []
+    seen: set[str] = set()
+    for u in raw_pool:
+        low = u.strip().lower()
+        if not low or low in excluded or low in seen:
+            continue
+        seen.add(low)
+        candidates.append(u.strip())
     if not candidates:
-        candidates = [u for u in (cfg.get("default") or []) if u and u.lower() != pr_author.lower()]
-    if not candidates:
-        return None
-    idx = int(hashlib.sha256(f"{prefix}:{pr_number}".encode()).hexdigest(), 16) % len(candidates)
-    return candidates[idx]
+        return []
+    start = int(hashlib.sha256(f"{prefix}:{pr_number}".encode()).hexdigest(), 16) % len(candidates)
+    take = min(count, len(candidates))
+    return [candidates[(start + offset) % len(candidates)] for offset in range(take)]
 
 
 def set_queue_state(
@@ -105,10 +134,14 @@ def set_queue_state(
     current_labels: set[str],
     target_state: str | None,
     add_extra: list[str] | None = None,
+    remove_extra: list[str] | None = None,
     dry_run: bool = False,
 ) -> None:
     assert target_state is None or target_state in QUEUE_LABELS
     to_remove = [lbl for lbl in QUEUE_LABELS if lbl != target_state and lbl in current_labels]
+    for extra_rm in remove_extra or []:
+        if extra_rm in current_labels and extra_rm not in to_remove:
+            to_remove.append(extra_rm)
     to_add = [target_state] if target_state is not None and target_state not in current_labels else []
     for extra in add_extra or []:
         if extra not in current_labels and extra not in to_add:
@@ -194,29 +227,32 @@ def latest_pr_ci(repo: str, pr: dict) -> tuple[str | None, str]:
     return conclusion, url
 
 
-def latest_human_review_state(repo: str, pr_number: int, pr_author: str, head_sha: str) -> tuple[str | None, int]:
+def latest_human_review_state(
+    repo: str, pr_number: int, pr_author: str, head_sha: str, required_approvals: int = 1
+) -> tuple[str | None, int, list[str], list[str]]:
     reviews = gh_api(f"repos/{repo}/pulls/{pr_number}/reviews?per_page=100") or []
-    latest_by_user: dict[str, str] = {}
+    latest_by_user: dict[str, tuple[str, str]] = {}
     for r in reviews:  # type: ignore[union-attr]
         user = (r.get("user") or {}).get("login") or ""
         utype = (r.get("user") or {}).get("type") or ""
         state = r.get("state") or ""
         if not user or user.lower() == pr_author.lower() or utype == "Bot" or user.endswith("[bot]"):
             continue
+        low = user.lower()
         if state in {"APPROVED", "CHANGES_REQUESTED", "DISMISSED"}:
             # A review on an older commit must not qualify the new head, nor
             # leave its previous approval active after a later dismissal.
             if state == "DISMISSED" or r.get("commit_id") != head_sha:
-                latest_by_user.pop(user, None)
+                latest_by_user.pop(low, None)
             else:
-                latest_by_user[user] = state
-    if not latest_by_user:
-        return None, 0
-    if "CHANGES_REQUESTED" in latest_by_user.values():
-        return "CHANGES_REQUESTED", len(latest_by_user)
-    if "APPROVED" in latest_by_user.values():
-        return "APPROVED", len(latest_by_user)
-    return None, len(latest_by_user)
+                latest_by_user[low] = (user, state)
+    approvers = [u for u, st in latest_by_user.values() if st == "APPROVED"]
+    decisive_users = [u for u, _ in latest_by_user.values()]
+    if any(st == "CHANGES_REQUESTED" for _, st in latest_by_user.values()):
+        return "CHANGES_REQUESTED", len(approvers), approvers, decisive_users
+    if len(approvers) >= required_approvals:
+        return "APPROVED", len(approvers), approvers, decisive_users
+    return None, len(approvers), approvers, decisive_users
 
 
 def fetch_remote_task_toml(repo: str, head_sha: str, task_id: str) -> dict | None:
@@ -235,10 +271,13 @@ def upsert_sticky_overview(
     pr_number: int,
     head_sha: str,
     touched_tasks: list[str],
+    category_label: str | None,
     ci_conclusion: str | None,
     ci_run_url: str,
     queue_state: str,
-    assigned_reviewer: str | None,
+    assigned_reviewers: list[str],
+    approval_count: int = 0,
+    required_approvals: int = 1,
     dry_run: bool = False,
 ) -> None:
     short_sha = head_sha[:7]
@@ -266,8 +305,11 @@ def upsert_sticky_overview(
         f"| **Automated CI** | {ci_badge} |",
         f"| **Queue State** | `{queue_state}` |",
     ]
-    if assigned_reviewer:
-        lines.append(f"| **Reviewer** | @{assigned_reviewer} |")
+    if assigned_reviewers:
+        label_title = "Reviewer" if len(assigned_reviewers) == 1 else "Reviewers"
+        lines.append(f"| **{label_title}** | {', '.join(f'@{u}' for u in assigned_reviewers)} |")
+    if required_approvals > 1:
+        lines.append(f"| **Approvals** | `{approval_count} / {required_approvals}` |")
 
     if len(touched_tasks) == 1:
         tid = touched_tasks[0]
@@ -281,6 +323,8 @@ def upsert_sticky_overview(
             lines.append(
                 f"| **Source & License** | `{meta.get('source_platform', '-')}` · `{meta.get('source_id', '-')}` · `{meta.get('source_license', '-')}` |"
             )
+    elif category_label == "task-fix":
+        lines.append(f"| **Touched Tasks ({len(touched_tasks)})** | `{', '.join(touched_tasks)}` (`task-fix` batch) |")
     else:
         lines.append(f"| **Touched Tasks ({len(touched_tasks)})** | `{', '.join(touched_tasks)}` ⚠️ (1 PR = 1 Task required) |")
 
@@ -314,6 +358,9 @@ def handle_pr(
     if not isinstance(pr, dict) or pr.get("state") != "open":
         print(f"PR #{pr_number} is not open; skipping.")
         return
+    if pr.get("draft"):
+        print(f"PR #{pr_number} is a draft; skipping queue routing until marked ready.")
+        return
 
     pr_author = (pr.get("user") or {}).get("login") or ""
     head_sha = (pr.get("head") or {}).get("sha") or ""
@@ -321,38 +368,64 @@ def handle_pr(
         print(f"PR #{pr_number}: stale CI event for {ci_head_sha[:7]}; current head is {head_sha[:7]}, skipping.")
         return
     current_labels = {lbl["name"] for lbl in (pr.get("labels") or [])}
-    requested_reviewers = [u["login"] for u in (pr.get("requested_reviewers") or [])]
 
     files = gh_api(f"repos/{repo}/pulls/{pr_number}/files?per_page=100") or []
+    filenames = [f["filename"] for f in files]  # type: ignore[union-attr]
     touched_tasks = sorted(
         {
-            f["filename"].split("/")[1]
-            for f in files  # type: ignore[union-attr]
-            if f["filename"].startswith("tasks/") and len(f["filename"].split("/")) >= 3
+            fn.split("/")[1]
+            for fn in filenames
+            if fn.startswith("tasks/") and len(fn.split("/")) >= 3
         }
     )
-    if not touched_tasks and "infra" in current_labels:
-        print(f"PR #{pr_number} is an infra/docs PR; skipping task queue routing.")
-        return
+    outside_task_files = [fn for fn in filenames if not (fn.startswith("tasks/") and len(fn.split("/")) >= 3)]
+
     if not touched_tasks:
-        print(f"PR #{pr_number} touches no task directories; skipping.")
+        if filenames:
+            current = gh_api(f"repos/{repo}/pulls/{pr_number}")
+            if isinstance(current, dict) and current.get("state") == "open" and (current.get("head") or {}).get("sha") == head_sha:
+                cur_lbls = {lbl["name"] for lbl in (current.get("labels") or [])}
+                set_queue_state(
+                    repo,
+                    pr_number,
+                    cur_lbls,
+                    target_state=None,
+                    add_extra=["infra"],
+                    remove_extra=["new-task", "task-fix"],
+                    dry_run=dry_run,
+                )
+        print(f"PR #{pr_number} is an infra/docs PR; skipping task queue routing.")
         return
 
     frozen_ids = load_frozen_ids()
-    is_new_task = all(tid not in frozen_ids for tid in touched_tasks) and ("task-fix" not in current_labels)
-    extra_labels = ["new-task"] if is_new_task else []
+    all_frozen = bool(frozen_ids) and all(tid in frozen_ids for tid in touched_tasks) and not outside_task_files
+    none_frozen = all(tid not in frozen_ids for tid in touched_tasks) and not outside_task_files
+
+    if all_frozen or ("task-fix" in current_labels and not none_frozen):
+        category_label: str | None = "task-fix"
+        remove_cat = ["new-task", "infra"]
+    elif none_frozen:
+        category_label = "new-task"
+        remove_cat = ["task-fix", "infra"]
+    else:
+        category_label = None
+        remove_cat = []
+    extra_labels = [category_label] if category_label else []
+
+    reviewers_per_pr, required_approvals = reviewer_policy()
 
     # Every trigger (including manual sync and review events) reconciles the
     # live PR, not a claimed success in an event payload or an old review.
     ci_conclusion, ci_run_url = latest_pr_ci(repo, pr)
-    chosen = requested_reviewers[0] if requested_reviewers else None
-    verdict, review_count = latest_human_review_state(repo, pr_number, pr_author, head_sha)
+    verdict, approval_count, approvers, decisive_users = latest_human_review_state(
+        repo, pr_number, pr_author, head_sha, required_approvals=required_approvals
+    )
     if ci_conclusion is None:
         target = "waiting-on-author" if verdict == "CHANGES_REQUESTED" else None
     elif ci_conclusion != "success":
         target = "waiting-on-author"
     else:
-        if event_kind == "review_requested":
+        if event_kind == "review_requested" and verdict != "APPROVED":
             target = "waiting-on-reviewer"
         elif verdict == "APPROVED":
             target = "ready-to-merge"
@@ -369,26 +442,56 @@ def handle_pr(
 
     current_labels = {lbl["name"] for lbl in (current.get("labels") or [])}
     requested_reviewers = [u["login"] for u in (current.get("requested_reviewers") or [])]
-    chosen = requested_reviewers[0] if requested_reviewers else None
-    set_queue_state(repo, pr_number, current_labels, target_state=target, add_extra=extra_labels, dry_run=dry_run)
-    if ci_conclusion == "success" and target == "waiting-on-reviewer" and not requested_reviewers and review_count == 0 and len(touched_tasks) == 1:
-        chosen = pick_reviewer(touched_tasks[0], pr_author=pr_author, pr_number=pr_number)
-        if chosen:
-            print(f"PR #{pr_number}: CI green -> requesting review from @{chosen}")
+
+    set_queue_state(
+        repo,
+        pr_number,
+        current_labels,
+        target_state=target,
+        add_extra=extra_labels,
+        remove_extra=remove_cat,
+        dry_run=dry_run,
+    )
+
+    is_assignable_scope = (len(touched_tasks) == 1) or (category_label == "task-fix")
+    engaged_low = {u.lower() for u in requested_reviewers} | {u.lower() for u in decisive_users}
+    needed_slots = max(0, reviewers_per_pr - len(engaged_low))
+    newly_requested: list[str] = []
+    if ci_conclusion == "success" and target == "waiting-on-reviewer" and is_assignable_scope and needed_slots > 0:
+        newly_requested = pick_reviewers(
+            touched_tasks[0],
+            pr_author=pr_author,
+            pr_number=pr_number,
+            count=needed_slots,
+            exclude=engaged_low,
+        )
+        for rev in newly_requested:
+            print(f"PR #{pr_number}: CI green -> requesting review from @{rev}")
             if not dry_run:
                 subprocess.run(
-                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-reviewer", chosen],
+                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-reviewer", rev],
                     check=False,
                 )
+
+    display_reviewers: list[str] = []
+    seen_disp: set[str] = set()
+    for u in [*requested_reviewers, *newly_requested, *approvers]:
+        if u.lower() not in seen_disp:
+            seen_disp.add(u.lower())
+            display_reviewers.append(u)
+
     upsert_sticky_overview(
         repo,
         pr_number,
         head_sha=head_sha,
         touched_tasks=touched_tasks,
+        category_label=category_label,
         ci_conclusion=ci_conclusion,
         ci_run_url=ci_run_url,
         queue_state=target or "pending-ci",
-        assigned_reviewer=chosen,
+        assigned_reviewers=display_reviewers,
+        approval_count=approval_count,
+        required_approvals=required_approvals,
         dry_run=dry_run,
     )
 

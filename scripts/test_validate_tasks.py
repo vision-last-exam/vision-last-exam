@@ -264,5 +264,64 @@ class ValidateTasksTests(unittest.TestCase):
                 self.assertEqual(len(strict_errs), 1)
                 self.assertEqual(strict_warns, [])
 
+    def test_pr_diff_allows_pure_frozen_repair_but_blocks_mixed_or_multi_new(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            populate_valid_task(root / "tasks", "phys-frozen-001")
+            populate_valid_task(root / "tasks", "phys-frozen-002")
+            populate_valid_task(root / "tasks", "phys-new-001")
+            populate_valid_task(root / "tasks", "phys-new-002")
+            frozen = {"phys-frozen-001": {}, "phys-frozen-002": {}}
+
+            with mock.patch.object(vt, "REPO_ROOT", root):
+                # 1. Pure batched frozen-task repair passes without manual label
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "M\ttasks/phys-frozen-001/tests/evaluate.py",
+                        "M\ttasks/phys-frozen-002/tests/evaluate.py",
+                    ],
+                ):
+                    errs, dirs = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertEqual(errs, [])
+                    self.assertEqual(len(dirs), 2)
+
+                # 2. Mixed new task + frozen task is blocked
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "A\ttasks/phys-new-001/task.toml",
+                        "M\ttasks/phys-frozen-001/tests/evaluate.py",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertIn("mixes new task(s)", "\n".join(errs))
+
+                # 3. Multiple new tasks in 1 PR are blocked
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "A\ttasks/phys-new-001/task.toml",
+                        "A\ttasks/phys-new-002/task.toml",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertIn("1 PR = 1 Task rule violated", "\n".join(errs))
+
+                # 4. Frozen repair modifying outside repo files without infra label is blocked
+                with mock.patch.object(
+                    vt,
+                    "git_lines",
+                    return_value=[
+                        "M\ttasks/phys-frozen-001/tests/evaluate.py",
+                        "M\tscripts/validate_tasks.py",
+                    ],
+                ):
+                    errs, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                    self.assertIn("only modify files under tasks/", "\n".join(errs))
+
 if __name__ == "__main__":
     unittest.main()

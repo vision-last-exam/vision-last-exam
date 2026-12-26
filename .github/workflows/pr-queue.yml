@@ -12,7 +12,7 @@ on:
     workflows: ["ci", "Review Event Bridge"]
     types: [completed]
   pull_request_target:
-    types: [review_requested, synchronize]
+    types: [opened, synchronize, reopened, ready_for_review, review_requested]
   workflow_dispatch:
     inputs:
       pr_number:

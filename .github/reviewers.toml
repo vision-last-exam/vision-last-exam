@@ -1,9 +1,12 @@
 # VLE Task Reviewer Routing Table
 #
 # Reviewers are assigned ONLY after automated CI checks (static + Harbor oracle/nop)
-# pass on a task PR. Every handle listed here must have 'Write' (or 'Admin') access
-# on vision-last-exam/vision-last-exam so GitHub allows review requests.
-# The PR author is automatically excluded if they appear in the candidate list.
+# pass on a task PR. Every handle listed here must be a repository collaborator
+# (Triage, Write, or Admin) on vision-last-exam/vision-last-exam so GitHub allows
+# review requests. The PR author is automatically excluded from assignment.
+
+reviewers_per_pr = 2
+required_approvals = 2
 
 default = ["bijiaxihh"]
 
