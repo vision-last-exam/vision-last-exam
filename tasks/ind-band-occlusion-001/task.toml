@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-band-occlusion-001"
+version = "0.1.0"
+description = "Decode clipped five-band resistors across paired exposures"
+keywords = ["vle", "multi-image", "simulation", "band"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+audio_removed = true
+image_count = 12
+image_resolution = "900x640"
+source_platform = "Original synthetic instrument simulation"
+source_id = "ind-band-occlusion-001-v1"
+source_license = "CC BY 4.0"
+face_policy = "strict_zero_face"
+reward_rule = "Binary pass iff all entries match exactly with the required integer array shape"
+
+[agent]
+timeout_sec = 3600
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
