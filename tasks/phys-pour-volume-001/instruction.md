@@ -34,3 +34,7 @@ Example format:
   }
 }
 ```
+
+## Scoring
+
+For each of the six pours, the absolute relative error is the absolute difference between the predicted and measured masses divided by the measured mass. To pass, no error may exceed 15% and the arithmetic mean of the six errors must not exceed 10%.

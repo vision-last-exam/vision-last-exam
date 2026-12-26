@@ -40,3 +40,7 @@ Write `/workspace/answer.json` with this exact JSON schema:
   }
 }
 ```
+
+## Scoring
+
+All 12 points must pass. Each coordinate is rounded to the nearest integer (ties to even). The resulting pixel must be in bounds and within 10 pixels, by Euclidean distance, of a pixel in the specified cell's mask at the requested frame.

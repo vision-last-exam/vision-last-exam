@@ -29,3 +29,11 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   }
 }
 ```
+
+## Scoring
+
+All six defect types must be correct and the pooled localization F1 must be at least 0.85.
+
+Within each board, points are processed in submission order. A point can match an unmatched reference box if it lies inside or on the box expanded by 25 pixels on each side. For a box with origin `(x, y)` and size `(w, h)`, the inclusive ranges are `[x - 25, x + w + 25]` and `[y - 25, y + h + 25]`. Among eligible boxes, the nearest center by Euclidean distance wins (first in reference order on an exact tie). Each match consumes one box.
+
+Pool matches (TP), unmatched points (FP), and unmatched boxes (FN) across all boards before computing `F1 = 2 TP / (2 TP + FP + FN)`.
