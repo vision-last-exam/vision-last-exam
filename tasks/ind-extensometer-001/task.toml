@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json",destination="answer.json"}]
+[task]
+name="vle/ind-extensometer-001"
+version="0.1.0"
+description="Place optical extensometer endpoints on the same visible component"
+keywords=["vle","industrial-inspection","cad","D04","ind"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D04 Industrial Engineering"
+capability="III. Super-Decoding"
+modality="multi_image"
+source_platform="github"
+source_id="TheRobotStudio/SO-ARM100@141aea7bcac2744d92998e30268c413202a56f96"
+source_license="Apache-2.0"
+face_policy="strict_zero_face"
+audio_removed=true
+image_count=13
+image_resolution="1536x512..1536x1536"
+reward_rule="All feasibility calls correct, both endpoints clear by 5 or more, floor of 85 percent achieve at least 70 percent of nominal span"
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"
