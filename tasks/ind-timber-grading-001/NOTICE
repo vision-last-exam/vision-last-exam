@@ -1,0 +1,14 @@
+The inspection images and semantic masks are adapted from Pavel Kodytek,
+Alexandra Bodzas and Petr Bilik (2021), “Supporting data for Deep Learning
+and Machine Vision based approaches for automated wood defect detection
+and quality control.” Zenodo, https://doi.org/10.5281/zenodo.4694695.
+
+The source and these adapted data are licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+This task selects rectangular fields at native pixel scale, changes file
+names, encodes the camera images as JPEG and extracts the corresponding
+instance masks as PNG. The live and dead knot labels are combined as
+intact knots. The 16-pixel tolerance applies only at scoring time.
+No endorsement by the original authors is implied.

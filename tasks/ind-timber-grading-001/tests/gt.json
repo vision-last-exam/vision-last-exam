@@ -1,0 +1,134 @@
+{
+  "size": [
+    2304,
+    1024
+  ],
+  "radius_px": 16,
+  "frames": {
+    "01": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "resin"
+    ],
+    "02": [
+      "resin",
+      "cracked_knot"
+    ],
+    "03": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "04": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "05": [
+      "intact_knot",
+      "crack",
+      "cracked_knot"
+    ],
+    "06": [
+      "crack",
+      "cracked_knot"
+    ],
+    "07": [
+      "intact_knot",
+      "resin"
+    ],
+    "08": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "09": [
+      "intact_knot",
+      "intact_knot",
+      "resin",
+      "missing_knot"
+    ],
+    "10": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "11": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "12": [
+      "resin",
+      "cracked_knot",
+      "cracked_knot"
+    ],
+    "13": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "14": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "15": [
+      "crack"
+    ],
+    "16": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "missing_knot"
+    ],
+    "17": [
+      "intact_knot",
+      "intact_knot",
+      "cracked_knot"
+    ],
+    "18": [
+      "intact_knot",
+      "cracked_knot"
+    ],
+    "19": [
+      "intact_knot",
+      "intact_knot"
+    ],
+    "20": [],
+    "21": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "22": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "intact_knot"
+    ],
+    "23": [
+      "intact_knot",
+      "intact_knot",
+      "intact_knot",
+      "missing_knot"
+    ],
+    "24": []
+  }
+}

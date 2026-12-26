@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-timber-grading-001"
+version = "0.3.0"
+description = "Locate and classify every knot, check and resin pocket across 24 wide sawn-timber inspection scans."
+keywords = ["vle", "ind", "D04", "timber", "line-scan", "visual-inspection", "defect-localization"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.4694695"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 24
+image_resolution = "2304x1024"
+reward_rule = "Binary pass/fail. Require a class-correct one-to-one match within 16 pixels of every annotated instance in all 24 images, with no extra detections."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,29 @@
+{
+  "task_id": "ind-timber-grading-001",
+  "version": "0.3.0",
+  "evaluated_at_utc": "2026-12-25T21:49:44Z",
+  "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_ind_timber_v3/workspace containing only boards/01.jpg..24.jpg + instruction.md)",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "provider": "codex",
+  "reward": 0,
+  "metrics": {
+    "matched": 77,
+    "reported": 78,
+    "expected": 79,
+    "perfect_frames": 22,
+    "frames": 24,
+    "instance_f1": 0.9808917197452229
+  },
+  "missed_boards": {
+    "12": {
+      "issue": "Omitted the 8,996-px resin pitch pocket centered near [551, 844] alongside two large cracked knots (2/3 reported).",
+      "reproduced_across_trials": true
+    },
+    "16": {
+      "issue": "Misclassified the open left-edge fallen-plug notch missing_knot at [164, 398] as intact_knot (5/6 matched).",
+      "reproduced_across_trials": true
+    }
+  },
+  "failure_mode_summary": "Across 24 wide 2304x1024 production-line sawn-timber scans (79 defect instances across 5 physically orthogonal grades plus 2 defect-free controls), the blind gpt-6.3-astra (high) agent achieved 22/24 perfect boards and 77/79 matched instances (F1 = 0.9809), confirming zero taxonomy ambiguity on all 77 other instances, while reproducibly failing across two independent blind runs on Board 12 (omitting a longitudinal 8,996-px resin pocket blended into growth-band grain) and Board 16 (confusing an open board-edge missing_knot notch against the dark conveyor background for a retained intact_knot), scoring binary reward = 0."
+}

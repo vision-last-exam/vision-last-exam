@@ -1,0 +1,673 @@
+{
+  "asset_bytes": 14472688,
+  "oracle": {
+    "status": "scored",
+    "matched": 79,
+    "reported": 79,
+    "expected": 79,
+    "perfect_frames": 24,
+    "frames": 24,
+    "instance_f1": 1.0,
+    "reward": 1
+  },
+  "nop": {
+    "status": "missing_prediction",
+    "reward": 0
+  },
+  "score_note": "All baselines receive true counts per scan and optimal class assignments.",
+  "baselines": {
+    "median_template": {
+      "status": "scored",
+      "matched": 14,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 3,
+      "frames": 24,
+      "instance_f1": 0.17721518987341772,
+      "reward": 0
+    },
+    "canny_density": {
+      "status": "scored",
+      "matched": 8,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 2,
+      "frames": 24,
+      "instance_f1": 0.10126582278481013,
+      "reward": 0
+    },
+    "laplacian": {
+      "status": "scored",
+      "matched": 16,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 2,
+      "frames": 24,
+      "instance_f1": 0.20253164556962025,
+      "reward": 0
+    },
+    "spectral_residual": {
+      "status": "scored",
+      "matched": 0,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 2,
+      "frames": 24,
+      "instance_f1": 0.0,
+      "reward": 0
+    },
+    "white_top_hat": {
+      "status": "scored",
+      "matched": 15,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 2,
+      "frames": 24,
+      "instance_f1": 0.189873417721519,
+      "reward": 0
+    },
+    "black_top_hat": {
+      "status": "scored",
+      "matched": 53,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 9,
+      "frames": 24,
+      "instance_f1": 0.6708860759493671,
+      "reward": 0
+    },
+    "local_variance": {
+      "status": "scored",
+      "matched": 58,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 10,
+      "frames": 24,
+      "instance_f1": 0.7341772151898734,
+      "reward": 0
+    },
+    "darkest": {
+      "status": "scored",
+      "matched": 60,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 11,
+      "frames": 24,
+      "instance_f1": 0.759493670886076,
+      "reward": 0
+    },
+    "uniform": {
+      "status": "scored",
+      "matched": 3,
+      "reported": 79,
+      "expected": 79,
+      "perfect_frames": 2,
+      "frames": 24,
+      "instance_f1": 0.0379746835443038,
+      "reward": 0
+    }
+  },
+  "fields": {
+    "01": {
+      "features": {
+        "4": {
+          "label": "resin",
+          "mask_pixels": 4864,
+          "click_interior_px": 24.08
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 4916,
+          "click_interior_px": 24.08
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 7145,
+          "click_interior_px": 26.25
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 3908,
+          "click_interior_px": 14.56
+        }
+      },
+      "native_review": "A rust-colored bead sits above two lighter intergrown knots near the milled area. The small black pin farther right has a separate margin.",
+      "sha256": "6b13a2348b8e057eb30462bbf6529357d46cc128a4a640b56c5f96f1f2a3aa6b",
+      "mask_sha256": "e7ff538569f30369204d6c0d7d59e8fe2ee92d38cdc7391c3ed37ffd939a77bb"
+    },
+    "02": {
+      "features": {
+        "1": {
+          "label": "resin",
+          "mask_pixels": 19023,
+          "click_interior_px": 37.0
+        },
+        "2": {
+          "label": "cracked_knot",
+          "mask_pixels": 42307,
+          "click_interior_px": 81.58
+        }
+      },
+      "native_review": "One narrow pitch pocket near the bottom left. The upper central knot has a fine diagonal check radiating up and left from its core.",
+      "sha256": "4ebc90a2deec3dca1b0c919c8cee8e74d0c047cd2643c1cc362d06a253fbad2a",
+      "mask_sha256": "100d881e6d96bc1bd876a6080338598318aa9d9b5102456b01e845c3e88f4a3f"
+    },
+    "03": {
+      "features": {
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 3582,
+          "click_interior_px": 17.09
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 3774,
+          "click_interior_px": 21.19
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 4745,
+          "click_interior_px": 23.0
+        }
+      },
+      "native_review": "Three very small high-contrast pin knots in an ascending diagonal. The central pin crosses a pale horizontal tool reflection.",
+      "sha256": "be61f5312b604fb6d955238a6335142ec4c23b9c1e09abe54a0a94d5a3a2ca1f",
+      "mask_sha256": "193e64901720835d362c96786810390964da16c3572ebd29d1326238cf0bd980"
+    },
+    "04": {
+      "features": {
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 33555,
+          "click_interior_px": 52.01
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 13398,
+          "click_interior_px": 44.0
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 7360,
+          "click_interior_px": 35.0
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 7440,
+          "click_interior_px": 37.66
+        },
+        "5": {
+          "label": "intact_knot",
+          "mask_pixels": 17280,
+          "click_interior_px": 44.0
+        }
+      },
+      "native_review": "Five compact branch plugs have closed, contrasting borders. The two smallest knots lie diagonally above the three larger ones.",
+      "sha256": "f7d9c4bd2c0de9d8cd45e71618cd327916cd3a8cd3e036d361ca3f8f45cc04cc",
+      "mask_sha256": "ff934645917113745dcfeed6019c9b1b9f017daed0d1b582e9a3b72330d26936"
+    },
+    "05": {
+      "features": {
+        "3": {
+          "label": "cracked_knot",
+          "mask_pixels": 24139,
+          "click_interior_px": 42.0
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 4572,
+          "click_interior_px": 25.46
+        },
+        "2": {
+          "label": "crack",
+          "mask_pixels": 11204,
+          "click_interior_px": 15.3
+        }
+      },
+      "native_review": "Small warm, intergrown knot above a much larger knot split across its diameter. A separate narrow longitudinal check lies immediately right of both.",
+      "sha256": "3dc56cefd702653ccc674df2adb4ff6c18f041d0228037c340cffc0f0c629642",
+      "mask_sha256": "d656696a8a633bb9e44dd0d502b5445ce14eab8da405776477da1bf122ee6fcd"
+    },
+    "06": {
+      "features": {
+        "1": {
+          "label": "crack",
+          "mask_pixels": 25142,
+          "click_interior_px": 15.0
+        },
+        "2": {
+          "label": "cracked_knot",
+          "mask_pixels": 81029,
+          "click_interior_px": 85.0
+        }
+      },
+      "native_review": "A long tapering split runs down the middle of the wood. An independent radial check crosses the large oval knot in the lower right.",
+      "sha256": "5b8b05af9730474c9511d31c9c7552030aa8e0bfc11d0bf08cb62bff0ca123c8",
+      "mask_sha256": "e0492925c59b5c0e4887bebcb85f834658d20aa873e2a8845075f75260427443"
+    },
+    "07": {
+      "features": {
+        "2": {
+          "label": "resin",
+          "mask_pixels": 11162,
+          "click_interior_px": 36.22
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 2488,
+          "click_interior_px": 24.7
+        }
+      },
+      "native_review": "A tall dark amber pitch pocket is crossed by bright planer marks. A tiny black pin knot with a surrounding whorl lies low in the field.",
+      "sha256": "9419c68e3a6eea481b7514eec3a2a6b20450275c68ca37872957048112f8ece2",
+      "mask_sha256": "d45a3dbdc93670398b73ba9aa37274da67a3260b7b05e252d1899b7682945443"
+    },
+    "08": {
+      "features": {
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 5362,
+          "click_interior_px": 28.46
+        },
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 6501,
+          "click_interior_px": 27.0
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 5127,
+          "click_interior_px": 23.0
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 4731,
+          "click_interior_px": 22.56
+        }
+      },
+      "native_review": "Four intergrown ovals are spread across the grain. The two lowest knots flank the roughened patch, while the upper knot sits just inside a strong growth ring.",
+      "sha256": "f48882e160c83dd23e98c4d5ed795c72053fea995958ebe73062f11b6ded6826",
+      "mask_sha256": "9ee799ae9073216a8681da66804531c39d0ef1066b4658b222005524ca6fad34"
+    },
+    "09": {
+      "features": {
+        "4": {
+          "label": "missing_knot",
+          "mask_pixels": 8306,
+          "click_interior_px": 28.64
+        },
+        "3": {
+          "label": "resin",
+          "mask_pixels": 5823,
+          "click_interior_px": 27.17
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 6625,
+          "click_interior_px": 30.0
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 3580,
+          "click_interior_px": 27.0
+        }
+      },
+      "native_review": "Horizontal socket opens at left. A small vertical pitch bead and a pale intergrown knot sit on adjacent grain bands. The isolated right pin has a black rim.",
+      "sha256": "ae517da91a58aa86595e5d390414213c3dd49b2e444f7e6a932348cd9509300d",
+      "mask_sha256": "5db3830f7b22d47a042a2a0779427fe50244ff72863ad597527e26b39aba484b"
+    },
+    "10": {
+      "features": {
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 13227,
+          "click_interior_px": 35.9
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 2852,
+          "click_interior_px": 22.83
+        },
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 2852,
+          "click_interior_px": 13.45
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 11288,
+          "click_interior_px": 34.0
+        }
+      },
+      "native_review": "Two small brown pin knots sit immediately below a pair of larger, elongated intergrown knots in the rough middle band.",
+      "sha256": "e0beee0e6bbab8b7407fc4d6edbcd486d4de10dc6fe743b2864925a2e7245db2",
+      "mask_sha256": "273b5d70c658e0bd54efab54ad66307869670668bb2cf30f4c02b7ee5ba99e52"
+    },
+    "11": {
+      "features": {
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 5808,
+          "click_interior_px": 20.81
+        },
+        "5": {
+          "label": "intact_knot",
+          "mask_pixels": 4000,
+          "click_interior_px": 17.03
+        },
+        "6": {
+          "label": "intact_knot",
+          "mask_pixels": 2324,
+          "click_interior_px": 17.49
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 2324,
+          "click_interior_px": 11.18
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 2324,
+          "click_interior_px": 21.54
+        },
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 2324,
+          "click_interior_px": 22.47
+        }
+      },
+      "native_review": "Six warm brown, intergrown pin knots without black separation rings. The two short central pins have very narrow exposed cores.",
+      "sha256": "3cd5162134cf6fe99b0df45edf956f59a4c04506dbaf5dbe3398b12620a1f8db",
+      "mask_sha256": "c92ee7b378d7094b63412615b6aea9257108e571e8686a2170ca2d26a843c705"
+    },
+    "12": {
+      "features": {
+        "3": {
+          "label": "cracked_knot",
+          "mask_pixels": 62382,
+          "click_interior_px": 72.34
+        },
+        "1": {
+          "label": "resin",
+          "mask_pixels": 8996,
+          "click_interior_px": 30.0
+        },
+        "2": {
+          "label": "cracked_knot",
+          "mask_pixels": 48576,
+          "click_interior_px": 58.08
+        }
+      },
+      "native_review": "Checks traverse both elongated branch sections. A separate short brown pitch pocket runs vertically below the left knot.",
+      "sha256": "8459cf90b8a3d78af555212c463fe6d198728d2304c85a1ebcdb2da8096901f2",
+      "mask_sha256": "6762fed240a15d51cfab46f032d3675174ed501193c1e21bcf840c846d2bf0e0"
+    },
+    "13": {
+      "features": {
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 13207,
+          "click_interior_px": 46.1
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 4956,
+          "click_interior_px": 29.0
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 18354,
+          "click_interior_px": 39.85
+        },
+        "5": {
+          "label": "intact_knot",
+          "mask_pixels": 5117,
+          "click_interior_px": 27.0
+        },
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 3412,
+          "click_interior_px": 21.59
+        }
+      },
+      "native_review": "The upper left dark pin sits above a textured, intergrown knot. The central oval has a distinct dark upper separation. Another pin lies low and a fourth dark plug lies at right.",
+      "sha256": "4463593ea0109e22e228e59d1b9d550d812d6b4e333de2b10d2a60cc4c72e679",
+      "mask_sha256": "a781685ddc7682f47c3586d675899e596395fbe30cc712b6462a46d855ba2415"
+    },
+    "14": {
+      "features": {
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 20187,
+          "click_interior_px": 40.2
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 8609,
+          "click_interior_px": 35.36
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 16959,
+          "click_interior_px": 43.01
+        },
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 5064,
+          "click_interior_px": 30.68
+        }
+      },
+      "native_review": "A broad dark-rimmed oval and a darker plug lie above the small pin. Intact rings identify the lighter intergrown knot right of center.",
+      "sha256": "f314ddc822b4e78494100b2bcf02d5e8b4b5215dc322953539a48874f0f1afdf",
+      "mask_sha256": "4fee7ac38b3dfb3ad94dfa5dd2669f09f6fe46ce4e0f7c87ed94da84b5ed442b"
+    },
+    "15": {
+      "features": {
+        "1": {
+          "label": "crack",
+          "mask_pixels": 19772,
+          "click_interior_px": 26.31
+        }
+      },
+      "native_review": "A single narrow end check tapers down from the upper edge through the grain.",
+      "sha256": "295f612f6a58a0215df33be4e01c203b9e7cae67c3e2056530b514fae0ceef0d",
+      "mask_sha256": "52e26a6964841156668afaac1756d508fefb434343f61366437a1a7875a475a5"
+    },
+    "16": {
+      "features": {
+        "6": {
+          "label": "missing_knot",
+          "mask_pixels": 724,
+          "click_interior_px": 10.77
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 1280,
+          "click_interior_px": 11.7
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 724,
+          "click_interior_px": 14.56
+        },
+        "5": {
+          "label": "intact_knot",
+          "mask_pixels": 1640,
+          "click_interior_px": 20.0
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 1280,
+          "click_interior_px": 17.72
+        },
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 3898,
+          "click_interior_px": 25.0
+        }
+      },
+      "native_review": "Small edge notch at left and five dark pin knots in three staggered rows. One is close to the lower border.",
+      "sha256": "33ac6684aaec6cfb9d0aa3245fe14f9fd6fdafd4aadce0eb02aef156a97a8cb1",
+      "mask_sha256": "2588dc002fde095e50d1999527133948a655f58ccb62e06aeaba41a02a14aa2a"
+    },
+    "17": {
+      "features": {
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 19261,
+          "click_interior_px": 39.4
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 10457,
+          "click_interior_px": 37.36
+        },
+        "3": {
+          "label": "cracked_knot",
+          "mask_pixels": 36966,
+          "click_interior_px": 65.0
+        }
+      },
+      "native_review": "An inclined fissure passes through the large whorl on the right. Neither of the smaller intergrown branch sections has a split.",
+      "sha256": "b5e4078c9e45610d65926fcc74f7c59d2f576347a845b0cf01c5c6c21e09d346",
+      "mask_sha256": "f8fe0e188f6184233840402b96473478f1b87789de4e982439cc4d0c790bc996"
+    },
+    "18": {
+      "features": {
+        "2": {
+          "label": "cracked_knot",
+          "mask_pixels": 35547,
+          "click_interior_px": 28.44
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 62867,
+          "click_interior_px": 88.68
+        }
+      },
+      "native_review": "An angular check runs across the left branch. The coarse surface around the larger right knot exposes intact intergrown rings.",
+      "sha256": "cb24f5696132498ed6f07683badacf50424c5d93556eaa20284da4f154b55252",
+      "mask_sha256": "5856f9d88159a812210bba80bff073de5b6af9a2bb145b79a94d626d28ac08ed"
+    },
+    "19": {
+      "features": {
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 43128,
+          "click_interior_px": 82.39
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 55480,
+          "click_interior_px": 91.55
+        }
+      },
+      "native_review": "Both large ovals retain the branch plug despite dark separation rings. A wide dark gap hugs the right plug on its lower side.",
+      "sha256": "cd3f24d1ea01d83f1dca66e4e434955e85a2c50c9c4aff14b4587be9844c8849",
+      "mask_sha256": "eb2d7df1dd7919a4c749b2e1ffc212573678a33661ab61ccca832687f0bb467e"
+    },
+    "20": {
+      "features": {},
+      "native_review": "Broad growth rings merge toward the right. A pale tool reflection on the left has no dark pocket or split.",
+      "sha256": "05856e0f9b469b1e888baf302d96006cc2c7b63c74d012cd8cde9b2021adf35b",
+      "mask_sha256": "d2a859382113b96fcd427869df9c748a8102d931ebe68b46417383b0051c0842"
+    },
+    "21": {
+      "features": {
+        "6": {
+          "label": "intact_knot",
+          "mask_pixels": 5552,
+          "click_interior_px": 24.0
+        },
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 2639,
+          "click_interior_px": 17.46
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 6693,
+          "click_interior_px": 34.79
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 3118,
+          "click_interior_px": 21.84
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 5014,
+          "click_interior_px": 27.29
+        },
+        "5": {
+          "label": "intact_knot",
+          "mask_pixels": 5489,
+          "click_interior_px": 24.0
+        }
+      },
+      "native_review": "Three dark isolated plugs bracket three smaller brown knots with blended grain. One of the intergrown knots lies between bright transverse marks at the top.",
+      "sha256": "79543e1382be747683220b73f9fae0d2577de0cdb88e640dd70687f3a7fda497",
+      "mask_sha256": "7eb25a29c61bfab5bb9bfa3bd661ae42df24dd7151dd3739cf5b47afa3d6ead1"
+    },
+    "22": {
+      "features": {
+        "4": {
+          "label": "intact_knot",
+          "mask_pixels": 11211,
+          "click_interior_px": 32.31
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 16013,
+          "click_interior_px": 50.16
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 13622,
+          "click_interior_px": 48.09
+        },
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 18691,
+          "click_interior_px": 43.0
+        }
+      },
+      "native_review": "Three lower branch sections sit near torn fibers and one smaller knot appears above. All four have visible grain blending into the board.",
+      "sha256": "c6da95fa5d016d5480f411a64e8cedeeeb181e95845c9cfaece8ea61ad91d2b2",
+      "mask_sha256": "2a4f99195107fad48a832b612c68bd6d24112e4918c3095d950d128c5375c876"
+    },
+    "23": {
+      "features": {
+        "2": {
+          "label": "intact_knot",
+          "mask_pixels": 36690,
+          "click_interior_px": 56.36
+        },
+        "1": {
+          "label": "intact_knot",
+          "mask_pixels": 16185,
+          "click_interior_px": 39.0
+        },
+        "3": {
+          "label": "intact_knot",
+          "mask_pixels": 30080,
+          "click_interior_px": 53.46
+        },
+        "4": {
+          "label": "missing_knot",
+          "mask_pixels": 26815,
+          "click_interior_px": 50.99
+        }
+      },
+      "native_review": "A rough intergrown branch and two smooth whorls form a triangle. On the right, a dark open notch has lost the plug.",
+      "sha256": "1145b7fa6adac2e1114db50f208a61cf76a911a499ebb10e980c955484ff706c",
+      "mask_sha256": "734db9e62fd1f345f66c68903c6bc4622f3daad7cb21215fb382444f105b01bd"
+    },
+    "24": {
+      "features": {},
+      "native_review": "Clear wood with tight outer rings and pale, regularly spaced transverse tool reflections.",
+      "sha256": "25ac4339e61c14b3be789d9230e0350561f57e008bf1fd3c7cad6a0718b6f686",
+      "mask_sha256": "d2a859382113b96fcd427869df9c748a8102d931ebe68b46417383b0051c0842"
+    }
+  }
+}

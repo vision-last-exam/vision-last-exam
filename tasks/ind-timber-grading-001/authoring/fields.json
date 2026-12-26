@@ -1,0 +1,170 @@
+{
+  "01": {
+    "source": "104900058",
+    "left": 328,
+    "photo_sha256": "c575205396081beec2342369fc7fd59774621b51a4152432d1f12e60f5c3debc",
+    "labels_sha256": "ae3a1199571a9a1eef5884ad5eca32a73cb34c3918d0d517ae3af5941f94415c",
+    "review": "A rust-colored bead sits above two lighter intergrown knots near the milled area. The small black pin farther right has a separate margin."
+  },
+  "02": {
+    "source": "100100036",
+    "left": 248,
+    "photo_sha256": "4f57ec99a5d918c1ebf31bedcbea5d8e5269f2ab79964666b52d1f581d0e3f8f",
+    "labels_sha256": "820036e2b822e208ab3ed285ba81e2d93cc53ff99bb32380ee410379b48bb0af",
+    "review": "One narrow pitch pocket near the bottom left. The upper central knot has a fine diagonal check radiating up and left from its core."
+  },
+  "03": {
+    "source": "104900070",
+    "left": 296,
+    "photo_sha256": "b27bc5af5706bc1720ea7651f2875458751979747da59da04efb178ff5c012e8",
+    "labels_sha256": "114b24b130fb3b2695c0e2317b1075e227a49f7921ae373e1ec7955d57890ee0",
+    "review": "Three very small high-contrast pin knots in an ascending diagonal. The central pin crosses a pale horizontal tool reflection."
+  },
+  "04": {
+    "source": "100400054",
+    "left": 0,
+    "photo_sha256": "3c9a257332093e7aa716b87631e28f3e934ced5bcdde4e7e07ae00af1573859c",
+    "labels_sha256": "05756d59b3c401329136a71e2b02323d5e0824529db8c6ad794fb8579f2afc62",
+    "review": "Five compact branch plugs have closed, contrasting borders. The two smallest knots lie diagonally above the three larger ones."
+  },
+  "05": {
+    "source": "99300074",
+    "left": 344,
+    "photo_sha256": "b13ff71616dfebab55a26577dbf3296bdfafc0f46bd03b737ede077e12490945",
+    "labels_sha256": "ad7d0b9148af78a842c73605e5494988348eade42b013aa25db4d453aca5e5f7",
+    "review": "Small warm, intergrown knot above a much larger knot split across its diameter. A separate narrow longitudinal check lies immediately right of both."
+  },
+  "06": {
+    "source": "102100020",
+    "left": 352,
+    "photo_sha256": "694dfaaf0cf58a295b2f816f8357186f95e66a012439c67b1975671166a01984",
+    "labels_sha256": "fab1cb1fa2ad31c979278427b3601c65a141b49cd17bb9dd2b00b5a64353cf89",
+    "review": "A long tapering split runs down the middle of the wood. An independent radial check crosses the large oval knot in the lower right."
+  },
+  "07": {
+    "source": "105100079",
+    "left": 152,
+    "photo_sha256": "c7364498769505b41da4561457e59c0239b15d75267ad078d8fc7d4744b3281b",
+    "labels_sha256": "bac1ed2792d0e5a5d389e2a7122a1b58db8bc72791254b6676ca3954b548a13c",
+    "review": "A tall dark amber pitch pocket is crossed by bright planer marks. A tiny black pin knot with a surrounding whorl lies low in the field."
+  },
+  "08": {
+    "source": "106100054",
+    "left": 256,
+    "photo_sha256": "402d9e500fef517d1edcf9aef560afda5a74977c5fa38632304766d9de2c990a",
+    "labels_sha256": "c5113650f1002aefea8cf30891f450d25024a5b67fe705bba3497dc6a5d74249",
+    "review": "Four intergrown ovals are spread across the grain. The two lowest knots flank the roughened patch, while the upper knot sits just inside a strong growth ring."
+  },
+  "09": {
+    "source": "103000043",
+    "left": 80,
+    "photo_sha256": "9afd1679b9f227b168dcec473770bfeb5d3d528d5d9253ce0f718680e4ae7503",
+    "labels_sha256": "44bfd63ff44b54d1a9345c5c0b7fcb1c6f9219a1a4fb1c997ae7437ae05e30db",
+    "review": "Horizontal socket opens at left. A small vertical pitch bead and a pale intergrown knot sit on adjacent grain bands. The isolated right pin has a black rim."
+  },
+  "10": {
+    "source": "103400054",
+    "left": 312,
+    "photo_sha256": "5b269514140fb84c503bf6d73fa4705ca4c63fd478fbc9d84960a9bc6da29fa5",
+    "labels_sha256": "2e741e74098883937c061cd1a603b53bc013f5544e6728635764950618ec47bd",
+    "review": "Two small brown pin knots sit immediately below a pair of larger, elongated intergrown knots in the rough middle band."
+  },
+  "11": {
+    "source": "103200012",
+    "left": 400,
+    "photo_sha256": "70e1ea0ab032f8967e448e2d04e6097dd24eb6ec8e4dd4a64250678a4926f108",
+    "labels_sha256": "f59e5397427765ac857e5c2890142d90162a3de91a8d562c882416fd0649d380",
+    "review": "Six warm brown, intergrown pin knots without black separation rings. The two short central pins have very narrow exposed cores."
+  },
+  "12": {
+    "source": "101700081",
+    "left": 248,
+    "photo_sha256": "58ded16a26365a5725c526e949256f46be1d35ec599d39dabf3f877a6ad25e9e",
+    "labels_sha256": "8c5d47d2c5cfc06eccc7284a9bc16cf74ce57f3c6c8f9b8f95dd76863e511fdb",
+    "review": "Checks traverse both elongated branch sections. A separate short brown pitch pocket runs vertically below the left knot."
+  },
+  "13": {
+    "source": "100400012",
+    "left": 192,
+    "photo_sha256": "589eb652646da29e462796db3339c7e32111658e71c4058ac28ffaa6b567a356",
+    "labels_sha256": "0ea13cd78491526ceeeac27eed36cedd2cbcac1709a1d171075995d567c40318",
+    "review": "The upper left dark pin sits above a textured, intergrown knot. The central oval has a distinct dark upper separation. Another pin lies low and a fourth dark plug lies at right."
+  },
+  "14": {
+    "source": "100400052",
+    "left": 0,
+    "photo_sha256": "e30f2e40035e409f8864ea52cc7d8dd88c024fa9fd0bbdf0a3718a6d1c8094d7",
+    "labels_sha256": "b05f27988bbe77d7772b4bb8960be079c5cadc758535910c2c915d6edf2595d0",
+    "review": "A broad dark-rimmed oval and a darker plug lie above the small pin. Intact rings identify the lighter intergrown knot right of center."
+  },
+  "15": {
+    "source": "101100059",
+    "left": 496,
+    "photo_sha256": "215f6101ad5eb3c8748f2669597ce47bfd76d25eba751b437a21e6dcc0dd78eb",
+    "labels_sha256": "e749fd724de4b71a9c4a1663d1f94c977546b21fd05b1ece3a5e744d6f2ad971",
+    "review": "A single narrow end check tapers down from the upper edge through the grain."
+  },
+  "16": {
+    "source": "99100042",
+    "left": 0,
+    "photo_sha256": "dc9b034feafa7a4087fb723fdc877ac82524afa724610d597a8872dd9e870d01",
+    "labels_sha256": "2f08442a0c353bff511e5bd91910fe8a3ff39658a36fbea67b7fe763d8431d81",
+    "review": "Small edge notch at left and five dark pin knots in three staggered rows. One is close to the lower border."
+  },
+  "17": {
+    "source": "100100039",
+    "left": 72,
+    "photo_sha256": "774a63c7eefca2e277abb0cf4603c86a56579d132e9ae787d2d81c897114ca5b",
+    "labels_sha256": "44574619a8f4b54971b4e916462c13c738cbf268a012110f1fdc62712ed81616",
+    "review": "An inclined fissure passes through the large whorl on the right. Neither of the smaller intergrown branch sections has a split."
+  },
+  "18": {
+    "source": "105300075",
+    "left": 216,
+    "photo_sha256": "b39faa86f3098de560e8234e91844da14d8c2faaf1d52e9da684bf4cb8ac1238",
+    "labels_sha256": "411ba20092316ce007fb731e766f04162d8fb6780eb5d51d423226eaa037ab90",
+    "review": "An angular check runs across the left branch. The coarse surface around the larger right knot exposes intact intergrown rings."
+  },
+  "19": {
+    "source": "100500036",
+    "left": 16,
+    "photo_sha256": "1d8007dde21e79ca7eca62488019abbae0c62a757e66c5acc7580f827a9a008d",
+    "labels_sha256": "30cf28bf5c45fe7b14e36fea25aff0d54490925d74cfa735e1dd031d2612d130",
+    "review": "Both large ovals retain the branch plug despite dark separation rings. A wide dark gap hugs the right plug on its lower side."
+  },
+  "20": {
+    "source": "103700045",
+    "left": 0,
+    "photo_sha256": "c353f53f28d240d6608ef4f714842f398883f7c295e4d95ca694c18a770741df",
+    "labels_sha256": "02f1309a1a834d14b7f46fbf74db8302cf5f029c89fedb7e5dad3b0ab78ac800",
+    "review": "Broad growth rings merge toward the right. A pale tool reflection on the left has no dark pocket or split."
+  },
+  "21": {
+    "source": "105300004",
+    "left": 128,
+    "photo_sha256": "632c0a93eb00bae01ddce06d25bf6e0b1c29682c4ef4631aaca9c3fb1313a885",
+    "labels_sha256": "89bdc18db8df7b1615877cd99248b9f980570ad53581764e71aa2924b3d2e421",
+    "review": "Three dark isolated plugs bracket three smaller brown knots with blended grain. One of the intergrown knots lies between bright transverse marks at the top."
+  },
+  "22": {
+    "source": "103200079",
+    "left": 368,
+    "photo_sha256": "1af6ef0fa76800651372174f5dd46566ae49b671daaed407510903dca8368d35",
+    "labels_sha256": "3a48bade71c94e45e094e9d8b925a09fbec8c8b65f05e720a54af0a9a55eb49b",
+    "review": "Three lower branch sections sit near torn fibers and one smaller knot appears above. All four have visible grain blending into the board."
+  },
+  "23": {
+    "source": "100400019",
+    "left": 416,
+    "photo_sha256": "91fb8355f5d9e909bde26523544b89a12318c4621bf29e75c75874faee982c9b",
+    "labels_sha256": "aadd06260e4867c4e321a3100ae859f720042e7237d8f58b63d44561106a4794",
+    "review": "A rough intergrown branch and two smooth whorls form a triangle. On the right, a dark open notch has lost the plug."
+  },
+  "24": {
+    "source": "101900051",
+    "left": 136,
+    "photo_sha256": "4aa79ea84a74fdbbf7859f097d267ee32334f5f7780309cbf950f43ad85faa56",
+    "labels_sha256": "02f1309a1a834d14b7f46fbf74db8302cf5f029c89fedb7e5dad3b0ab78ac800",
+    "review": "Clear wood with tight outer rings and pale, regularly spaced transverse tool reflections."
+  }
+}
