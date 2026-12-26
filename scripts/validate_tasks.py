@@ -830,14 +830,30 @@ def validate_pr_diff(
             else:
                 outside_task_files.append(p)
 
-    for tid in sorted(touched_tasks):
-        if tid in frozen_tasks and not allow_frozen_edit:
+    touched_frozen = sorted(tid for tid in touched_tasks if tid in frozen_tasks)
+    touched_new = sorted(tid for tid in touched_tasks if tid not in frozen_tasks)
+    is_pure_frozen_repair = (
+        bool(touched_frozen)
+        and not touched_new
+        and not outside_task_files
+        and all((REPO_ROOT / "tasks" / tid / "task.toml").is_file() for tid in touched_frozen)
+    )
+    effective_allow_frozen = allow_frozen_edit or is_pure_frozen_repair
+
+    if touched_frozen and touched_new and not allow_repo_changes:
+        errors.append(
+            f"PR mixes new task(s) ({', '.join(touched_new)}) with frozen v0.1 task(s) ({', '.join(touched_frozen)}). "
+            "Submit new tasks (1 PR = 1 Task) and existing-task fixes in separate PRs."
+        )
+
+    for tid in touched_frozen:
+        if not effective_allow_frozen:
             errors.append(
-                f"PR modifies frozen v0.1 task '{tid}'. Modifying published v0.1 tasks requires an issue and maintainer label 'task-fix'."
+                f"PR modifies frozen v0.1 task '{tid}' alongside non-task or mixed changes without 'task-fix'/'infra' label."
             )
 
     if touched_tasks and not allow_repo_changes:
-        if len(touched_tasks) > 1 and not allow_frozen_edit:
+        if len(touched_tasks) > 1 and not effective_allow_frozen:
             errors.append(
                 f"1 PR = 1 Task rule violated: PR touches {len(touched_tasks)} tasks ({', '.join(sorted(touched_tasks))}). Split into one PR per task."
             )
