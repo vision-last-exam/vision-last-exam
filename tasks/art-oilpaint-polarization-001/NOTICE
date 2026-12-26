@@ -1,0 +1,29 @@
+Attribution & License Notice for art-oilpaint-polarization-001
+==============================================================
+
+Source Dataset:
+  Hyperspectral and Polarization images of an experimental oil painting
+  Zenodo Record: https://doi.org/10.5281/zenodo.10814944
+
+Original Creators & Reference Paper:
+  Federico Grillini, Lyes Aksas, Pierre-Jean Lapray, Alban Foulonneau,
+  Jean-Baptiste Thomas, Sony George, and Laurent Bigué (2024).
+  Dataset: "Hyperspectral and Polarization images of an experimental oil
+  painting" [Data set], Zenodo. https://doi.org/10.5281/zenodo.10814944
+  Companion Paper: F. Grillini et al., "Relationship between reflectance and
+  degree of polarization in the VNIR-SWIR: A case study on art paintings with
+  polarimetric reflectance imaging spectroscopy," PLOS ONE, 19(5): e0303018,
+  2024 (https://doi.org/10.1371/journal.pone.0303018).
+
+License:
+  Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for This Benchmark Task:
+  1. Extracted 8 non-overlapping 112x112 non-figurative impasto brushwork regions
+     from co-registered 16-bit VNIR (583.15 nm, 4 linear polarizer angles from
+     theta.xlsx) and SWIR (1665.99 nm, unpolarized average across 4 angles)
+     hyperspectral cubes, excluding central figurative features.
+  2. Independently permuted three of the four VNIR polarizer exposures per tile,
+     shuffled and rotated the 8 SWIR 1666 nm patches by 90-degree increments,
+     and encoded metadata-free 16-bit grayscale PNGs.
