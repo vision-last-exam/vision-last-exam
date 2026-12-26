@@ -1,0 +1,46 @@
+{
+  "tolerance_s": 0.5,
+  "q1": {
+    "title": "A Chinese Odyssey Part One: Pandora's Box",
+    "aliases": [
+      "A Chinese Odyssey Part 1: Pandora's Box",
+      "A Chinese Odyssey Part I: Pandora's Box",
+      "A Chinese Odyssey: Pandora's Box",
+      "A Chinese Odyssey 1: Pandora's Box",
+      "A Chinese Odyssey I: Pandora's Box",
+      "大话西游之月光宝盒",
+      "大話西遊之月光寶盒",
+      "大话西游月光宝盒",
+      "大話西遊月光寶盒",
+      "西游记第壹佰零壹回之月光宝盒",
+      "西遊記第壹佰零壹回之月光寶盒",
+      "大话西游1月光宝盒",
+      "大話西遊1月光寶盒"
+    ],
+    "start_s": 4652.58
+  },
+  "q2": {
+    "title": "Avengers: Doomsday",
+    "aliases": [
+      "Avengers 5: Doomsday",
+      "Avengers 5",
+      "Avengers V",
+      "复仇者联盟5",
+      "復仇者聯盟5",
+      "复仇者联盟五",
+      "復仇者聯盟五",
+      "复仇者联盟：毁灭之日",
+      "复仇者联盟5：毁灭之日",
+      "复仇者联盟：末日之战",
+      "复仇者联盟5：末日之战",
+      "复仇者联盟：末日",
+      "复仇者联盟5：末日",
+      "復仇者聯盟：末日之戰",
+      "復仇者聯盟：末日",
+      "復仇者聯盟：毀滅日",
+      "复联5",
+      "復聯5"
+    ],
+    "start_s": 1.25
+  }
+}

@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-screen-glow-001"
+version = "0.1.0"
+description = "Identify two movies and locate the start of each excerpt from silent recordings of reflected screen light"
+keywords = ["vle", "art", "screen light", "temporal alignment", "movie identification"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "bilibili,github"
+source_id = "BV1tcUuz5Emt,janiezhang52-lab/egg-light-match@eb0557247e753bb45d627d68846874207459c11e"
+source_license = "Creator-hosted research inputs, upstream terms apply. No recordings redistributed in Git. See NOTICE."
+face_policy = "strict_zero_face"
+audio_removed = true
+# Primary recording format, combined duration, and individual stream specifications.
+video_resolution = "1280x720"
+video_fps = 29.93
+video_duration_sec = 51.012
+clip_specs = ["q1: 1280x720, 1078 frames, 36.012 s", "q2: 640x360, 900 frames, 15.000 s, 60 fps"]
+reward_rule = "1 iff both movie titles match accepted aliases and both start times are within 0.50 s (inclusive) of the corresponding source offsets. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

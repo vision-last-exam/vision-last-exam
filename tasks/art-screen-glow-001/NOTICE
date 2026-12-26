@@ -1,0 +1,15 @@
+The two recordings remain the property of their creators. This contribution
+contains a source manifest, build and verification code, and research
+annotations. No recording, film, trailer, soundtrack or candidate database
+is distributed in this Git tree. The repository's MIT license for code
+does not extend to the videos.
+
+01.mp4 — 子时以后, Bilibili BV1tcUuz5Emt. The author shared the silent test
+input in the pinned comment at https://www.bilibili.com/video/BV1tcUuz5Emt/
+02.mp4 — AI崽崽打工记, Bilibili BV1U9ULzwE35. The public reproduction
+package is at https://github.com/janiezhang52-lab/egg-light-match
+
+The environment downloads both files from the creators' public sources
+during the build. Use for non-commercial academic evaluation subject to
+the providers' and rightsholders' terms. No separate permission to mirror
+the recordings or publish a built container has been established.

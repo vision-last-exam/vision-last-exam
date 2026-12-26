@@ -1,0 +1,12 @@
+{
+  "01.mp4": {
+    "share": "https://studio.tftgamer.com/api/studio/v1/personal-shares/X_q2NSr5djh1vivYMB_k6p8G0OqxnWiiKTyXZsoG29Y",
+    "bytes": 9483931,
+    "sha256": "1fbd090948b6c374ba06c3e02aa7aa866a26a4cddf6a2a645da9136a3f127c4a"
+  },
+  "02.mp4": {
+    "url": "https://raw.githubusercontent.com/janiezhang52-lab/egg-light-match/eb0557247e753bb45d627d68846874207459c11e/part1.mp4",
+    "bytes": 1838087,
+    "sha256": "21dcbd6558c173bcce4e9f3dfc0f141dc817eeb3925650673e045376fbfb5e2e"
+  }
+}
