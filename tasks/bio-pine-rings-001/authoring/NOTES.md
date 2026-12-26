@@ -122,3 +122,8 @@ estimation, not a complete tool-enabled Harbor evaluation. Authentication
 failures, connection interruptions and earlier timed-out runs without
 a final response are excluded from scoring. Stream start counts refer to
 the CLI invocation that returned each saved response.
+
+Only the Opus trial currently has a scoreable final answer. It is valid
+JSON. It misorders the areas and locates only C within the accepted
+intervals. This is one direct-image result. Sonnet produced no final
+answer and is excluded. The two-model review criterion is still open.
