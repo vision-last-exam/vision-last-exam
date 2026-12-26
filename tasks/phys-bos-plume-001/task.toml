@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-bos-plume-001"
+version = "0.1.0"
+description = "Sub-pixel Background-Oriented Schlieren (BOS) demodulation and 6,000 fps eddy-advection velocimetry of invisible turbulent helium jets across 8 high-speed speckle bursts"
+keywords = ["vle", "superhuman-vision", "background-oriented-schlieren", "bos", "turbulent-jet", "refractive-index", "high-speed-imaging", "D01", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.6136052"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 200
+image_resolution = "208x208"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 8/8 bursts have exact flow_direction (4-way cardinal or null for 2 quiescent bursts), exact reynolds_number (5890, 11300, or null), and all 6/6 active plume centerlines within +-14.0 px"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
