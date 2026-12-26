@@ -1,0 +1,58 @@
+{
+  "agent": "Codex CLI",
+  "cli": "0.180.0-alpha.5.1",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "web_search": "disabled",
+  "network": "none",
+  "agent_timeout_sec": 5400,
+  "attempts": 1,
+  "solver_files": [
+    "input.mp4"
+  ],
+  "pilot_prompt": "In /workspace/input.mp4, locate the tiny moving dark speck between the channel lip and the retreating liquid surface in frames 158, 188, 208, 417, 447, and 467. Report its center as integer x, y pairs in that order. Frames start at 1. The top-left pixel is (0,0).\n\nWrite /workspace/answer.json as `{\"centers\": [<int>, <int>, <int>, <int>, <int>, <int>, <int>, <int>, <int>, <int>, <int>, <int>]}`.",
+  "note": "The submitted prompt states the grading requirements explicitly. The pilot used the prompt above with the same input, ground truth and grading criteria.",
+  "submitted_answer": {
+    "centers": [
+      502,
+      549,
+      507,
+      540,
+      510,
+      535,
+      501,
+      575,
+      505,
+      562,
+      509,
+      553
+    ]
+  },
+  "verifier_report": {
+    "reward": 1,
+    "continuous_score": 1.0,
+    "absolute_errors": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "within_tolerance": 12,
+    "total": 12
+  },
+  "submission_sha256": {
+    "instruction.md": "6ea289c5d78962e51f10e322298ea609d198d9caae7c10698a09ee6944a3347a",
+    "environment/assets/input.mp4": "b8274bcf2520da69e4f12301f62cd681add42cc947d245a1b1617272b48cc23b",
+    "tests/gt.json": "d3bb11a5ef7223046c9b7bd8d023930e8957384e8a300c39ce457f32306c1d86",
+    "tests/test.sh": "d14fbbf6cb1afd4ea8444575e453e9588e7d12e29565e7526636ca893107a1c8",
+    "tests/evaluate.py": "10878dd99478fe4709ccb40876b0185c99a4a7030753aed79751774e9e1e033d"
+  }
+}
