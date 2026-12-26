@@ -23,7 +23,7 @@ audio_removed = true
 video_resolution = "1440x900"
 video_fps = 29.85
 video_duration_sec = 18.02
-reward_rule = "binary pass/fail {0, 1}: 1 iff decoded CW text (case/whitespace normalized, '+' or '<AR>' accepted for .-.-.) exactly matches sidetone-verified ground truth (CER and edit distance logged in report.json)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff decoded CW text (case normalized and repeated whitespace collapsed, decoded word boundaries retained; '+' or '<AR>' accepted for .-.-.) exactly matches sidetone-verified ground truth (CER and edit distance logged in report.json)"
 
 [agent]
 timeout_sec = 7200
