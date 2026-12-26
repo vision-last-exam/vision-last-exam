@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-interlace-trace-001"
+version = "0.1.0"
+description = "Reconstruct the crossing pairs of a closed cord in a Renaissance woodcut from a directed starting point."
+keywords = ["vle", "art", "woodcut", "interlace", "topology", "contour-tracing"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "The Metropolitan Museum of Art, Open Access"
+source_id = "388375 (18.13.4, DP816466)"
+source_license = "CC0-1.0 (public domain artwork, Met Open Access)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "440x440"
+reward_rule = "Exact ordered list of all even crossing partners in the prescribed traversal."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
