@@ -12,7 +12,7 @@ def normalize_fr(text: str) -> str:
     text = unicodedata.normalize("NFC", text).lower()
     out = []
     for ch in text:
-        if ch in ("-", "\u2013", "\u2014", "/"):
+        if ch in ("-", "\u2010", "\u2011", "\u2013", "\u2014", "/"):
             out.append(" ")
             continue
         if ch.isspace():
