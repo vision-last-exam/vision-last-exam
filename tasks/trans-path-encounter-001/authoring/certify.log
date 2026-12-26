@@ -1,0 +1,11 @@
+S01 {'extensions': 30496, 'prefix_pruned': 30427} unique under 1.22 x ground-truth cost
+S02 {'extensions': 59768, 'prefix_pruned': 59635} unique under 1.22 x ground-truth cost
+S03 {'extensions': 24312, 'prefix_pruned': 24267} unique under 1.22 x ground-truth cost
+S04 {'extensions': 15168, 'prefix_pruned': 15132} unique under 1.22 x ground-truth cost
+S05 {'extensions': 67544, 'prefix_pruned': 67405} unique under 1.22 x ground-truth cost
+S06 {'extensions': 12272, 'prefix_pruned': 12238} unique under 1.22 x ground-truth cost
+S07 {'extensions': 13136, 'prefix_pruned': 13110} unique under 1.22 x ground-truth cost
+S08 {'extensions': 93504, 'prefix_pruned': 93325} unique under 1.22 x ground-truth cost
+Total {'extensions': 316200, 'prefix_pruned': 315539}
+8 global optima, 8 initial and final orders, and 32 metric fields verified with exact source arithmetic.
+Visible-count histogram: Counter({3: 34, 4: 31, 2: 23})

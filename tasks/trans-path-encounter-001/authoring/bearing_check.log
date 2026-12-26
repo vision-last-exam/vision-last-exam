@@ -1,0 +1,8 @@
+Min physical and displayed ray separation degrees: 1.1997268579733649 3.5991805739200946
+Max decoded ray angular error degrees: 0.015494058564864788
+Source true triples 272 max residual 5.605637319182512e-13 least singular value 0.5327359292990332
+Source mixed triples 2814 all residuals >4 units
+triangle+square multiple feasible matchings within map 78 of 88 {2: 31, 1: 10, 4: 7, 6: 30, 12: 3, 24: 4, 14: 2, 3: 1}
+triangle+diamond multiple feasible matchings within map 80 of 88 {4: 13, 1: 8, 6: 19, 2: 31, 8: 1, 3: 1, 14: 1, 18: 3, 24: 6, 12: 5}
+square+diamond multiple feasible matchings within map 84 of 88 {6: 26, 2: 33, 4: 10, 24: 9, 1: 4, 18: 3, 12: 3}
+Same azimuth sort or fixed reversals, complete groups /88 [26, 7, 10, 12]
