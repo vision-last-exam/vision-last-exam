@@ -1,0 +1,2049 @@
+{
+  "trials": [
+    {
+      "id": "clip_01",
+      "frames": [
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                361.56,
+                294.32
+              ],
+              "crop": "clip_01_0_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                437.08500000000004,
+                184.086
+              ],
+              "crop": "clip_01_0_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                415.2,
+                163.14
+              ],
+              "crop": "clip_01_0_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                505.0,
+                167.814
+              ],
+              "crop": "clip_01_0_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                90.5,
+                221.4
+              ],
+              "crop": "clip_01_0_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                259.445,
+                232.684
+              ],
+              "crop": "clip_01_0_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                299.55,
+                296.998
+              ],
+              "crop": "clip_01_0_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                353.22,
+                251.324
+              ],
+              "crop": "clip_01_0_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                310.095,
+                122.476
+              ],
+              "crop": "clip_01_0_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                351.775,
+                274.18399999999997
+              ],
+              "crop": "clip_01_0_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                246.58499999999998,
+                131.202
+              ],
+              "crop": "clip_01_1_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                239.395,
+                216.166
+              ],
+              "crop": "clip_01_1_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                97.0,
+                207.8
+              ],
+              "crop": "clip_01_1_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                492.66999999999996,
+                188.91
+              ],
+              "crop": "clip_01_1_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                347.13,
+                253.488
+              ],
+              "crop": "clip_01_1_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                357.59,
+                293.396
+              ],
+              "crop": "clip_01_1_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                436.25,
+                196.006
+              ],
+              "crop": "clip_01_1_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                393.06,
+                308.758
+              ],
+              "crop": "clip_01_1_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                441.69,
+                274.866
+              ],
+              "crop": "clip_01_1_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                323.99,
+                162.168
+              ],
+              "crop": "clip_01_1_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                286.675,
+                169.452
+              ],
+              "crop": "clip_01_2_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                349.755,
+                270.38800000000003
+              ],
+              "crop": "clip_01_2_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                431.275,
+                227.786
+              ],
+              "crop": "clip_01_2_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                477.745,
+                226.0
+              ],
+              "crop": "clip_01_2_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                362.515,
+                310.10200000000003
+              ],
+              "crop": "clip_01_2_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                116.0,
+                214.8
+              ],
+              "crop": "clip_01_2_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                228.67000000000002,
+                135.73399999999998
+              ],
+              "crop": "clip_01_2_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                219.64999999999998,
+                209.608
+              ],
+              "crop": "clip_01_2_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                500.51,
+                243.094
+              ],
+              "crop": "clip_01_2_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                456.04499999999996,
+                289.32
+              ],
+              "crop": "clip_01_2_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                529.915,
+                263.7
+              ],
+              "crop": "clip_01_3_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                226.07,
+                160.002
+              ],
+              "crop": "clip_01_3_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                509.58,
+                246.414
+              ],
+              "crop": "clip_01_3_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                400.475,
+                251.458
+              ],
+              "crop": "clip_01_3_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                352.23,
+                278.61400000000003
+              ],
+              "crop": "clip_01_3_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                223.0,
+                232.35
+              ],
+              "crop": "clip_01_3_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                280.935,
+                186.548
+              ],
+              "crop": "clip_01_3_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                149.0,
+                247.6
+              ],
+              "crop": "clip_01_3_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                345.5,
+                327.48
+              ],
+              "crop": "clip_01_3_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                521.235,
+                212.636
+              ],
+              "crop": "clip_01_3_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                366.0,
+                302.96000000000004
+              ],
+              "crop": "clip_01_4_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                236.41,
+                176.99200000000002
+              ],
+              "crop": "clip_01_4_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                316.65999999999997,
+                341.33
+              ],
+              "crop": "clip_01_4_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                551.18,
+                241.15800000000002
+              ],
+              "crop": "clip_01_4_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                404.64,
+                270.78
+              ],
+              "crop": "clip_01_4_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                184.5,
+                286.4
+              ],
+              "crop": "clip_01_4_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                526.485,
+                268.01800000000003
+              ],
+              "crop": "clip_01_4_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                289.385,
+                198.32
+              ],
+              "crop": "clip_01_4_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                247.07,
+                258.71000000000004
+              ],
+              "crop": "clip_01_4_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                519.42,
+                197.51
+              ],
+              "crop": "clip_01_4_J.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clip_02",
+      "frames": [
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                464.38,
+                203.65200000000002
+              ],
+              "crop": "clip_02_0_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                392.145,
+                284.91
+              ],
+              "crop": "clip_02_0_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                266.58,
+                316.856
+              ],
+              "crop": "clip_02_0_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                464.05499999999995,
+                181.76000000000002
+              ],
+              "crop": "clip_02_0_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                245.55,
+                300.688
+              ],
+              "crop": "clip_02_0_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                369.18,
+                306.87800000000004
+              ],
+              "crop": "clip_02_0_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                313.15,
+                212.28199999999998
+              ],
+              "crop": "clip_02_0_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                454.175,
+                311.352
+              ],
+              "crop": "clip_02_0_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                235.005,
+                205.77
+              ],
+              "crop": "clip_02_0_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                217.5,
+                336.8
+              ],
+              "crop": "clip_02_0_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                405.375,
+                280.808
+              ],
+              "crop": "clip_02_1_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                377.27,
+                278.754
+              ],
+              "crop": "clip_02_1_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                475.365,
+                193.03400000000002
+              ],
+              "crop": "clip_02_1_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                459.15999999999997,
+                171.4
+              ],
+              "crop": "clip_02_1_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                235.945,
+                313.034
+              ],
+              "crop": "clip_02_1_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                238.025,
+                216.786
+              ],
+              "crop": "clip_02_1_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                255.13,
+                272.242
+              ],
+              "crop": "clip_02_1_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                432.29999999999995,
+                319.842
+              ],
+              "crop": "clip_02_1_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                250.805,
+                342.688
+              ],
+              "crop": "clip_02_1_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                333.58000000000004,
+                221.176
+              ],
+              "crop": "clip_02_1_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                252.33999999999997,
+                250.904
+              ],
+              "crop": "clip_02_2_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                484.495,
+                146.796
+              ],
+              "crop": "clip_02_2_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                468.20500000000004,
+                135.82000000000002
+              ],
+              "crop": "clip_02_2_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                287.63,
+                327.46
+              ],
+              "crop": "clip_02_2_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                219.24,
+                207.202
+              ],
+              "crop": "clip_02_2_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                423.02,
+                291.128
+              ],
+              "crop": "clip_02_2_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                393.145,
+                229.92000000000002
+              ],
+              "crop": "clip_02_2_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                348.735,
+                204.114
+              ],
+              "crop": "clip_02_2_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                415.96000000000004,
+                248.398
+              ],
+              "crop": "clip_02_2_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                284.24,
+                279.854
+              ],
+              "crop": "clip_02_2_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                393.12,
+                206.558
+              ],
+              "crop": "clip_02_3_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                336.67499999999995,
+                174.558
+              ],
+              "crop": "clip_02_3_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                331.57,
+                253.87600000000003
+              ],
+              "crop": "clip_02_3_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                183.45999999999998,
+                197.606
+              ],
+              "crop": "clip_02_3_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                259.25,
+                222.25600000000003
+              ],
+              "crop": "clip_02_3_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                320.32,
+                304.772
+              ],
+              "crop": "clip_02_3_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                483.46000000000004,
+                125.362
+              ],
+              "crop": "clip_02_3_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                427.65999999999997,
+                234.96800000000002
+              ],
+              "crop": "clip_02_3_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                479.77,
+                105.676
+              ],
+              "crop": "clip_02_3_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                410.21500000000003,
+                264.28200000000004
+              ],
+              "crop": "clip_02_3_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                326.94500000000005,
+                317.712
+              ],
+              "crop": "clip_02_4_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                357.945,
+                251.336
+              ],
+              "crop": "clip_02_4_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                254.79500000000002,
+                223.416
+              ],
+              "crop": "clip_02_4_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                406.29999999999995,
+                260.35
+              ],
+              "crop": "clip_02_4_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                476.91,
+                127.668
+              ],
+              "crop": "clip_02_4_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                334.28,
+                176.278
+              ],
+              "crop": "clip_02_4_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                466.645,
+                112.738
+              ],
+              "crop": "clip_02_4_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                432.14,
+                238.042
+              ],
+              "crop": "clip_02_4_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                157.63,
+                227.346
+              ],
+              "crop": "clip_02_4_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                393.93,
+                221.60399999999998
+              ],
+              "crop": "clip_02_4_J.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clip_03",
+      "frames": [
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                426.89,
+                245.984
+              ],
+              "crop": "clip_03_0_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                488.93,
+                141.44
+              ],
+              "crop": "clip_03_0_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                249.64,
+                221.894
+              ],
+              "crop": "clip_03_0_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                300.65,
+                220.728
+              ],
+              "crop": "clip_03_0_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                408.24,
+                261.79400000000004
+              ],
+              "crop": "clip_03_0_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                493.66999999999996,
+                127.17999999999999
+              ],
+              "crop": "clip_03_0_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                353.775,
+                187.548
+              ],
+              "crop": "clip_03_0_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                463.26,
+                239.266
+              ],
+              "crop": "clip_03_0_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                428.075,
+                224.292
+              ],
+              "crop": "clip_03_0_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                411.06500000000005,
+                281.926
+              ],
+              "crop": "clip_03_1_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                442.445,
+                247.764
+              ],
+              "crop": "clip_03_1_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                506.815,
+                165.09199999999998
+              ],
+              "crop": "clip_03_1_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                397.64,
+                225.726
+              ],
+              "crop": "clip_03_1_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                303.355,
+                240.898
+              ],
+              "crop": "clip_03_1_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                488.1,
+                176.912
+              ],
+              "crop": "clip_03_1_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                446.65,
+                254.97799999999998
+              ],
+              "crop": "clip_03_1_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                420.65999999999997,
+                249.038
+              ],
+              "crop": "clip_03_1_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                258.525,
+                248.81799999999998
+              ],
+              "crop": "clip_03_1_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                431.91499999999996,
+                259.234
+              ],
+              "crop": "clip_03_2_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                395.14,
+                259.656
+              ],
+              "crop": "clip_03_2_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                450.46000000000004,
+                272.784
+              ],
+              "crop": "clip_03_2_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                334.765,
+                254.286
+              ],
+              "crop": "clip_03_2_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                492.07000000000005,
+                187.61
+              ],
+              "crop": "clip_03_2_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                431.105,
+                260.758
+              ],
+              "crop": "clip_03_2_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                423.775,
+                301.088
+              ],
+              "crop": "clip_03_2_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                281.145,
+                228.99200000000002
+              ],
+              "crop": "clip_03_2_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                489.53499999999997,
+                178.44400000000002
+              ],
+              "crop": "clip_03_2_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                311.15999999999997,
+                210.40800000000002
+              ],
+              "crop": "clip_03_3_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                368.82,
+                231.858
+              ],
+              "crop": "clip_03_3_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                467.24,
+                197.272
+              ],
+              "crop": "clip_03_3_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                327.8,
+                248.31600000000003
+              ],
+              "crop": "clip_03_3_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                423.215,
+                174.584
+              ],
+              "crop": "clip_03_3_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                417.3,
+                294.688
+              ],
+              "crop": "clip_03_3_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                450.81,
+                298.36400000000003
+              ],
+              "crop": "clip_03_3_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                345.025,
+                311.012
+              ],
+              "crop": "clip_03_3_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                428.18,
+                271.04
+              ],
+              "crop": "clip_03_3_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                450.77,
+                315.156
+              ],
+              "crop": "clip_03_4_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                331.90999999999997,
+                336.492
+              ],
+              "crop": "clip_03_4_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                412.325,
+                331.604
+              ],
+              "crop": "clip_03_4_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                320.63,
+                222.404
+              ],
+              "crop": "clip_03_4_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                322.6,
+                270.532
+              ],
+              "crop": "clip_03_4_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                364.475,
+                208.452
+              ],
+              "crop": "clip_03_4_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                335.7,
+                237.83800000000002
+              ],
+              "crop": "clip_03_4_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                328.555,
+                189.368
+              ],
+              "crop": "clip_03_4_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                412.7,
+                268.76800000000003
+              ],
+              "crop": "clip_03_4_I.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clip_04",
+      "frames": [
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                351.57000000000005,
+                233.052
+              ],
+              "crop": "clip_04_0_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                342.485,
+                205.2
+              ],
+              "crop": "clip_04_0_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                298.49,
+                184.68800000000002
+              ],
+              "crop": "clip_04_0_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                360.03,
+                342.20799999999997
+              ],
+              "crop": "clip_04_0_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                335.8,
+                280.202
+              ],
+              "crop": "clip_04_0_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                411.04999999999995,
+                278.562
+              ],
+              "crop": "clip_04_0_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                460.54499999999996,
+                325.224
+              ],
+              "crop": "clip_04_0_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                371.725,
+                221.826
+              ],
+              "crop": "clip_04_0_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                429.025,
+                335.284
+              ],
+              "crop": "clip_04_0_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                360.835,
+                183.386
+              ],
+              "crop": "clip_04_1_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                502.16999999999996,
+                307.89
+              ],
+              "crop": "clip_04_1_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                435.56,
+                281.294
+              ],
+              "crop": "clip_04_1_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                479.59000000000003,
+                320.918
+              ],
+              "crop": "clip_04_1_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                276.345,
+                167.71
+              ],
+              "crop": "clip_04_1_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                407.66999999999996,
+                330.858
+              ],
+              "crop": "clip_04_1_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                453.9,
+                202.28799999999998
+              ],
+              "crop": "clip_04_1_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                528.045,
+                202.06400000000002
+              ],
+              "crop": "clip_04_1_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                449.735,
+                264.692
+              ],
+              "crop": "clip_04_1_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                417.105,
+                303.46
+              ],
+              "crop": "clip_04_2_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                496.19,
+                289.946
+              ],
+              "crop": "clip_04_2_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                325.34000000000003,
+                175.30599999999998
+              ],
+              "crop": "clip_04_2_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                526.165,
+                250.762
+              ],
+              "crop": "clip_04_2_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                541.35,
+                188.322
+              ],
+              "crop": "clip_04_2_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                272.435,
+                165.984
+              ],
+              "crop": "clip_04_2_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                482.61,
+                243.376
+              ],
+              "crop": "clip_04_2_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                483.595,
+                304.75
+              ],
+              "crop": "clip_04_2_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                612.04,
+                156.782
+              ],
+              "crop": "clip_04_2_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                469.67999999999995,
+                297.468
+              ],
+              "crop": "clip_04_3_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                350.82000000000005,
+                175.712
+              ],
+              "crop": "clip_04_3_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                561.9,
+                178.698
+              ],
+              "crop": "clip_04_3_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                500.355,
+                239.364
+              ],
+              "crop": "clip_04_3_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                623.825,
+                141.38
+              ],
+              "crop": "clip_04_3_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                330.65999999999997,
+                155.93200000000002
+              ],
+              "crop": "clip_04_3_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                385.365,
+                280.55199999999996
+              ],
+              "crop": "clip_04_3_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                490.865,
+                282.06399999999996
+              ],
+              "crop": "clip_04_3_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                554.16,
+                237.084
+              ],
+              "crop": "clip_04_3_I.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                574.155,
+                149.938
+              ],
+              "crop": "clip_04_4_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                486.505,
+                259.02200000000005
+              ],
+              "crop": "clip_04_4_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                350.615,
+                271.564
+              ],
+              "crop": "clip_04_4_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                430.64,
+                195.176
+              ],
+              "crop": "clip_04_4_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                407.915,
+                198.844
+              ],
+              "crop": "clip_04_4_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                438.61,
+                289.52000000000004
+              ],
+              "crop": "clip_04_4_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                514.88,
+                197.75400000000002
+              ],
+              "crop": "clip_04_4_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                472.405,
+                286.86800000000005
+              ],
+              "crop": "clip_04_4_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                488.27,
+                221.076
+              ],
+              "crop": "clip_04_4_I.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clip_05",
+      "frames": [
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                351.55,
+                339.40000000000003
+              ],
+              "crop": "clip_05_0_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                425.04999999999995,
+                285.654
+              ],
+              "crop": "clip_05_0_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                154.01999999999998,
+                270.84
+              ],
+              "crop": "clip_05_0_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                378.37,
+                280.98199999999997
+              ],
+              "crop": "clip_05_0_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                456.16499999999996,
+                228.34
+              ],
+              "crop": "clip_05_0_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                511.6,
+                293.582
+              ],
+              "crop": "clip_05_0_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                441.22,
+                247.788
+              ],
+              "crop": "clip_05_0_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                235.51999999999998,
+                203.266
+              ],
+              "crop": "clip_05_0_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                427.21500000000003,
+                182.596
+              ],
+              "crop": "clip_05_0_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                418.52,
+                268.378
+              ],
+              "crop": "clip_05_0_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                411.63,
+                305.806
+              ],
+              "crop": "clip_05_1_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                433.94,
+                276.678
+              ],
+              "crop": "clip_05_1_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                288.41499999999996,
+                295.55600000000004
+              ],
+              "crop": "clip_05_1_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                361.665,
+                232.424
+              ],
+              "crop": "clip_05_1_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                261.455,
+                339.88800000000003
+              ],
+              "crop": "clip_05_1_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                411.74,
+                200.37
+              ],
+              "crop": "clip_05_1_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                111.82000000000001,
+                267.528
+              ],
+              "crop": "clip_05_1_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                506.9,
+                287.24600000000004
+              ],
+              "crop": "clip_05_1_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                355.1,
+                189.684
+              ],
+              "crop": "clip_05_1_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                153.87,
+                202.526
+              ],
+              "crop": "clip_05_1_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                294.8,
+                183.84400000000002
+              ],
+              "crop": "clip_05_2_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                284.375,
+                224.168
+              ],
+              "crop": "clip_05_2_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                97.05,
+                207.24800000000002
+              ],
+              "crop": "clip_05_2_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                351.525,
+                172.72
+              ],
+              "crop": "clip_05_2_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                91.06,
+                255.954
+              ],
+              "crop": "clip_05_2_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                417.0,
+                268.352
+              ],
+              "crop": "clip_05_2_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                365.5,
+                324.8
+              ],
+              "crop": "clip_05_2_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                471.865,
+                261.43399999999997
+              ],
+              "crop": "clip_05_2_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                221.42000000000002,
+                340.342
+              ],
+              "crop": "clip_05_2_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                189.88,
+                304.62
+              ],
+              "crop": "clip_05_2_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                145.57,
+                185.504
+              ],
+              "crop": "clip_05_3_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                375.375,
+                134.23000000000002
+              ],
+              "crop": "clip_05_3_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                148.175,
+                229.07
+              ],
+              "crop": "clip_05_3_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                250.77499999999998,
+                294.596
+              ],
+              "crop": "clip_05_3_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                347.24,
+                315.832
+              ],
+              "crop": "clip_05_3_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                472.32500000000005,
+                235.31799999999998
+              ],
+              "crop": "clip_05_3_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                321.85,
+                150.43
+              ],
+              "crop": "clip_05_3_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                480.39,
+                218.11
+              ],
+              "crop": "clip_05_3_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                295.18,
+                187.134
+              ],
+              "crop": "clip_05_3_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                182.515,
+                260.472
+              ],
+              "crop": "clip_05_3_J.png"
+            }
+          ]
+        },
+        {
+          "proposals": [
+            {
+              "label": "A",
+              "location_xy": [
+                381.04499999999996,
+                150.988
+              ],
+              "crop": "clip_05_4_A.png"
+            },
+            {
+              "label": "B",
+              "location_xy": [
+                419.64,
+                123.524
+              ],
+              "crop": "clip_05_4_B.png"
+            },
+            {
+              "label": "C",
+              "location_xy": [
+                504.125,
+                210.606
+              ],
+              "crop": "clip_05_4_C.png"
+            },
+            {
+              "label": "D",
+              "location_xy": [
+                250.65,
+                179.942
+              ],
+              "crop": "clip_05_4_D.png"
+            },
+            {
+              "label": "E",
+              "location_xy": [
+                277.21000000000004,
+                279.32
+              ],
+              "crop": "clip_05_4_E.png"
+            },
+            {
+              "label": "F",
+              "location_xy": [
+                313.0,
+                322.8
+              ],
+              "crop": "clip_05_4_F.png"
+            },
+            {
+              "label": "G",
+              "location_xy": [
+                551.16,
+                235.15
+              ],
+              "crop": "clip_05_4_G.png"
+            },
+            {
+              "label": "H",
+              "location_xy": [
+                218.965,
+                237.154
+              ],
+              "crop": "clip_05_4_H.png"
+            },
+            {
+              "label": "I",
+              "location_xy": [
+                242.195,
+                214.74
+              ],
+              "crop": "clip_05_4_I.png"
+            },
+            {
+              "label": "J",
+              "location_xy": [
+                341.65,
+                190.99599999999998
+              ],
+              "crop": "clip_05_4_J.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
