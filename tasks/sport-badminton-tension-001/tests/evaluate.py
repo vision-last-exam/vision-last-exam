@@ -25,9 +25,9 @@ def main() -> int:
             data = json.loads(args.pred.read_text(encoding="utf-8"))
             if not isinstance(data, dict) or not isinstance(data.get("ascending_order"), list):
                 raise ValueError("expected JSON object with list 'ascending_order'")
-            pred = [int(x) for x in data["ascending_order"]]
-            if any(isinstance(x, bool) for x in data["ascending_order"]):
-                raise ValueError("booleans not allowed")
+            pred = data["ascending_order"]
+            if not all(type(x) is int for x in pred):
+                raise ValueError("ascending_order must contain only integer clip IDs")
             report["pred"] = pred
             if sorted(pred) == list(range(1, n + 1)):
                 report["valid_format"] = True

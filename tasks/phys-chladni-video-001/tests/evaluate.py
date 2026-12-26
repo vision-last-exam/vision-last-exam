@@ -18,7 +18,9 @@ def main():
         return
     try:
         data = json.loads(ans_p.read_text(encoding="utf-8"))
-        pred = [int(x) for x in data["ascending_order"]]
+        pred = data["ascending_order"]
+        if not isinstance(pred, list) or not all(type(x) is int for x in pred):
+            raise ValueError("ascending_order must be a list of integer clip IDs")
     except Exception as e:
         Path(args.reward).write_text("0\n", encoding="utf-8")
         Path(args.report).write_text(json.dumps({"reward": 0, "error": f"parse error: {e}"}, indent=2) + "\n", encoding="utf-8")
