@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-aerial-reservoir-001"
+version = "0.1.0"
+description = "Identify a reservoir and its city from one oblique aircraft-window photograph"
+keywords = ["vle", "superhuman-vision", "aerial-geolocation", "reservoir", "shoreline", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "original_capture"
+source_id = "aerial-reservoir-001"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "1280x1706"
+reward_rule = "Binary. A valid answer must match both the city and the reservoir by normalized name."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
