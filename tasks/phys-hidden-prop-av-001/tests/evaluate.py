@@ -6,12 +6,21 @@ import re
 from pathlib import Path
 
 
+def reject_dup_keys(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f"duplicate JSON key: {k}")
+        out[k] = v
+    return out
+
+
 def norm_clip(x):
     if isinstance(x, int) and not isinstance(x, bool):
         return f"Clip {x}"
     if not isinstance(x, str):
         return None
-    m = re.search(r"(\d+)", x.strip())
+    m = re.fullmatch(r"(?:Clip\s*)?([0-9]{1,2})", x.strip(), re.IGNORECASE)
     return f"Clip {int(m.group(1))}" if m else None
 
 
@@ -61,7 +70,7 @@ def main():
         return
 
     try:
-        pred_data = json.loads(pred_file.read_text(encoding="utf-8"))
+        pred_data = json.loads(pred_file.read_text(encoding="utf-8"), object_pairs_hook=reject_dup_keys)
     except Exception as e:
         write_out(reward_path, report_path, 0, {"pass": False, "error": f"malformed json: {e}"})
         return

@@ -18,3 +18,5 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   }
 }
 ```
+
+Provide finite numeric WGS84 coordinates with `lat` in `[-90, 90]` and `lon` in `[-180, 180]`. To earn reward `1`, all five predictions must lie within `100.0 km` (inclusive) of ground truth by Haversine distance (`R = 6371.0088 km`); otherwise reward is `0`.

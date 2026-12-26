@@ -4,7 +4,17 @@ import argparse
 import json
 import math
 import re
+from fractions import Fraction
 from pathlib import Path
+
+
+def reject_dup_keys(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f"duplicate JSON key: {k}")
+        out[k] = v
+    return out
 
 
 def rank_list(vals):
@@ -32,7 +42,9 @@ def spearman_rho(x, y):
 
 
 def parse_clip_num(k):
-    m = re.search(r"(\d+)", str(k))
+    if not isinstance(k, str):
+        return None
+    m = re.fullmatch(r"(?:CLIP_)?([0-9]{1,2})", k.strip(), re.IGNORECASE)
     return str(int(m.group(1))) if m else None
 
 
@@ -60,7 +72,7 @@ def main():
         return
 
     try:
-        raw = json.loads(pred_file.read_text(encoding="utf-8"))
+        raw = json.loads(pred_file.read_text(encoding="utf-8"), object_pairs_hook=reject_dup_keys)
     except Exception as e:
         write_out(reward_path, report_path, 0, {"pass": False, "error": f"malformed json: {e}"})
         return
@@ -76,10 +88,22 @@ def main():
             break
 
     norm_pred = {}
+    raw_frac = {}
     for k, v in src.items():
         ck = parse_clip_num(k)
-        if ck is not None and not isinstance(v, bool) and isinstance(v, (int, float)) and math.isfinite(float(v)) and float(v) >= 0:
-            norm_pred[ck] = float(v)
+        if ck not in gt_map:
+            write_out(reward_path, report_path, 0, {"pass": False, "error": f"unexpected clip key: {k}"})
+            return
+        try:
+            fv = float(v) if type(v) in (int, float) else float("nan")
+            valid = math.isfinite(fv) and fv >= 0
+        except OverflowError:
+            valid = False
+        if not valid or ck in norm_pred:
+            write_out(reward_path, report_path, 0, {"pass": False, "error": f"invalid or duplicate clip entry: {k}"})
+            return
+        norm_pred[ck] = fv
+        raw_frac[ck] = Fraction(v) if type(v) is int else Fraction(str(fv))
 
     if any(ck not in norm_pred for ck in gt_map):
         missing = [ck for ck in gt_map if ck not in norm_pred]
@@ -92,13 +116,17 @@ def main():
     abs_errs = []
     within = 0
     per_clip = {}
+    ratios = []
 
     for ck in sorted(gt_map.keys(), key=int):
         g = float(gt_map[ck])
         p = float(norm_pred[ck])
         ae = abs(p - g)
         re_pct = (ae / g) * 100.0
-        ok = (re_pct <= 20.0) or (ae <= 0.35)
+        gf = Fraction(str(gt_map[ck]))
+        diff = abs(raw_frac[ck] - gf)
+        ratios.append(diff / gf)
+        ok = (ratios[-1] <= Fraction(1, 5)) or (diff <= Fraction(35, 100))
         if ok:
             within += 1
         gt_vals.append(g)
@@ -110,7 +138,7 @@ def main():
     mre = sum(rel_errs) / len(rel_errs)
     mae = sum(abs_errs) / len(abs_errs)
     rho = spearman_rho(pred_vals, gt_vals)
-    passed = (mre <= 15.0) and (within == len(gt_map)) and (rho >= 0.90)
+    passed = (sum(ratios) <= len(ratios) * Fraction(15, 100)) and (within == len(gt_map)) and (rho >= 0.90)
 
     write_out(reward_path, report_path, 1 if passed else 0, {
         "pass": passed,

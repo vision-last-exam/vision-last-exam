@@ -3,7 +3,17 @@
 import argparse
 import json
 import math
+from fractions import Fraction
 from pathlib import Path
+
+
+def reject_dup_keys(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f"duplicate JSON key: {k}")
+        out[k] = v
+    return out
 
 
 def main() -> int:
@@ -24,10 +34,12 @@ def main() -> int:
         report["error"] = f"missing prediction file: {args.pred}"
     else:
         try:
-            data = json.loads(args.pred.read_text(encoding="utf-8"))
+            data = json.loads(args.pred.read_text(encoding="utf-8"), object_pairs_hook=reject_dup_keys)
             if not isinstance(data, dict) or not isinstance(data.get("distances_m"), dict):
                 raise ValueError("root must be object with dict 'distances_m'")
             pd = data["distances_m"]
+            if set(pd.keys()) != set(gt_c.keys()):
+                raise ValueError("distances_m must contain exact clip_1..clip_6 keys")
             report["valid_format"] = True
             ok = 0
             for cid, g in gt_c.items():
@@ -39,7 +51,10 @@ def main() -> int:
                 gv = float(g["distance_m"])
                 tol = max(abs_floor, rel_tol * gv)
                 err = abs(pv - gv)
-                hit = err <= tol
+                pf = Fraction(raw_v) if type(raw_v) is int else Fraction(str(pv))
+                gf = Fraction(str(g["distance_m"]))
+                limit = max(Fraction(str(gt_d["abs_tol_floor_m"])), Fraction(str(gt_d["rel_tol"])) * gf)
+                hit = abs(pf - gf) <= limit
                 ok += int(hit)
                 report["details"][cid] = {"pred_m": round(pv, 1), "gt_m": gv, "abs_err_m": round(err, 1), "tol_m": round(tol, 1), "ok": hit}
             report["passed_clips"] = ok
