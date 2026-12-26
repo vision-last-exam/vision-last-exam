@@ -34,3 +34,5 @@ Example format:
   }
 }
 ```
+
+Each of the five unwrapped heading changes must be within 10 degrees of its reference, inclusive.
