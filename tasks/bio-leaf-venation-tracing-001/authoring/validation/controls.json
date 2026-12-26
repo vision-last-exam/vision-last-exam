@@ -1,0 +1,218 @@
+{
+  "leaf_01": {
+    "manual": {
+      "dice": 1.0,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 284871,
+      "reference_vein_pixels": 284871,
+      "pass_final_gate": true
+    },
+    "dilate_2px": {
+      "dice": 0.9520835004411646,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 313545,
+      "reference_vein_pixels": 284871,
+      "pass_final_gate": true
+    },
+    "erode_1px": {
+      "dice": 0.9726251936216215,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 269690,
+      "reference_vein_pixels": 284871,
+      "pass_final_gate": true
+    },
+    "shift_2px": {
+      "dice": 0.9583646781734454,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 284069,
+      "reference_vein_pixels": 284871,
+      "pass_final_gate": true
+    },
+    "blank": {
+      "dice": 0.0,
+      "cldice": 0.0,
+      "centerline_precision": 0.0,
+      "centerline_recall": 0.0,
+      "pass_final_gate": false
+    },
+    "full_roi": {
+      "dice": 0.5417276386238451,
+      "cldice": 0.6397657012691181,
+      "centerline_precision": 0.47033492822966505,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 766842,
+      "reference_vein_pixels": 284871,
+      "pass_final_gate": false
+    },
+    "primary_only_opening": {
+      "dice": 0.8967575156121411,
+      "cldice": 0.8636447962401831,
+      "centerline_precision": 1.0,
+      "centerline_recall": 0.7600130605137135,
+      "predicted_vein_pixels": 231554,
+      "reference_vein_pixels": 284871,
+      "pass_final_gate": false
+    },
+    "smoothed_otsu": {
+      "dice": 0.8991612133356991,
+      "cldice": 0.9281548656935831,
+      "centerline_precision": 0.9278162911611785,
+      "centerline_recall": 0.9284936874183718,
+      "predicted_vein_pixels": 290007,
+      "reference_vein_pixels": 284871,
+      "pass_final_gate": false
+    }
+  },
+  "leaf_02": {
+    "manual": {
+      "dice": 1.0,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 195184,
+      "reference_vein_pixels": 195184,
+      "pass_final_gate": true
+    },
+    "dilate_2px": {
+      "dice": 0.9351072443215844,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 222274,
+      "reference_vein_pixels": 195184,
+      "pass_final_gate": true
+    },
+    "erode_1px": {
+      "dice": 0.9621129539133996,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 180934,
+      "reference_vein_pixels": 195184,
+      "pass_final_gate": true
+    },
+    "shift_2px": {
+      "dice": 0.9441652994257588,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 194896,
+      "reference_vein_pixels": 195184,
+      "pass_final_gate": true
+    },
+    "blank": {
+      "dice": 0.0,
+      "cldice": 0.0,
+      "centerline_precision": 0.0,
+      "centerline_recall": 0.0,
+      "pass_final_gate": false
+    },
+    "full_roi": {
+      "dice": 0.5018151153343823,
+      "cldice": 0.4920886075949368,
+      "centerline_precision": 0.32633788037775446,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 582728,
+      "reference_vein_pixels": 195184,
+      "pass_final_gate": false
+    },
+    "primary_only_opening": {
+      "dice": 0.7156665986721326,
+      "cldice": 0.6392775789131142,
+      "centerline_precision": 1.0,
+      "centerline_recall": 0.46980748535214634,
+      "predicted_vein_pixels": 108762,
+      "reference_vein_pixels": 195184,
+      "pass_final_gate": false
+    },
+    "smoothed_otsu": {
+      "dice": 0.8424031385231668,
+      "cldice": 0.9014848706371273,
+      "centerline_precision": 0.8212040182120401,
+      "centerline_recall": 0.9991629797919407,
+      "predicted_vein_pixels": 240180,
+      "reference_vein_pixels": 195184,
+      "pass_final_gate": false
+    }
+  },
+  "leaf_03": {
+    "manual": {
+      "dice": 1.0,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 418871,
+      "reference_vein_pixels": 418871,
+      "pass_final_gate": true
+    },
+    "dilate_2px": {
+      "dice": 0.9252748515017705,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 486527,
+      "reference_vein_pixels": 418871,
+      "pass_final_gate": true
+    },
+    "erode_1px": {
+      "dice": 0.9558518348641005,
+      "cldice": 0.9998459800800903,
+      "centerline_precision": 1.0,
+      "centerline_recall": 0.9996920075971459,
+      "predicted_vein_pixels": 383450,
+      "reference_vein_pixels": 418871,
+      "pass_final_gate": true
+    },
+    "shift_2px": {
+      "dice": 0.9355290451473526,
+      "cldice": 1.0,
+      "centerline_precision": 1.0,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 418033,
+      "reference_vein_pixels": 418871,
+      "pass_final_gate": true
+    },
+    "blank": {
+      "dice": 0.0,
+      "cldice": 0.0,
+      "centerline_precision": 0.0,
+      "centerline_recall": 0.0,
+      "pass_final_gate": false
+    },
+    "full_roi": {
+      "dice": 0.6056050903843957,
+      "cldice": 0.7731134432783608,
+      "centerline_precision": 0.630142566191446,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 964443,
+      "reference_vein_pixels": 418871,
+      "pass_final_gate": false
+    },
+    "primary_only_opening": {
+      "dice": 0.6576432942413108,
+      "cldice": 0.44251678925487686,
+      "centerline_precision": 1.0,
+      "centerline_recall": 0.2841229916328731,
+      "predicted_vein_pixels": 205212,
+      "reference_vein_pixels": 418871,
+      "pass_final_gate": false
+    },
+    "smoothed_otsu": {
+      "dice": 0.8338096199268396,
+      "cldice": 0.9295607342954937,
+      "centerline_precision": 0.9158495275450169,
+      "centerline_recall": 0.9436887223448488,
+      "predicted_vein_pixels": 428308,
+      "reference_vein_pixels": 418871,
+      "pass_final_gate": false
+    }
+  }
+}

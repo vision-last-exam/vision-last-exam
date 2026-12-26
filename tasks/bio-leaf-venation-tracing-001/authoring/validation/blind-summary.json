@@ -1,0 +1,100 @@
+{
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "trials": [
+    {
+      "trial": 1,
+      "reward": 0,
+      "mean_dice": 0.8354033982062531,
+      "mean_cldice": 0.899420068152609,
+      "per_leaf": {
+        "leaf_01": {
+          "dice": 0.8724711489043592,
+          "cldice": 0.9169334937086135,
+          "pass": false
+        },
+        "leaf_02": {
+          "dice": 0.7986492716783173,
+          "cldice": 0.8558146239504126,
+          "pass": false
+        },
+        "leaf_03": {
+          "dice": 0.8350897740360825,
+          "cldice": 0.925512086798801,
+          "pass": false
+        }
+      },
+      "answer_and_mask_sha256": {
+        "answer.json": "679df166a1a49c69bb36d5eeacbca61f158c1cae01f72f1a2dd441c5b1be5b81",
+        "leaf_01_mask.png": "3d6fd59df88f98d9fd08133db7b1eab6f2eb3fc5d8225eb417f6b1a716f16f35",
+        "leaf_02_mask.png": "0ba28d40a6a40ce4c30fc17c00819fdd91fd17f01eee4eb050ab1a0680f768a6",
+        "leaf_03_mask.png": "f46beec2722279196d6fe9ac3e13da71d456368a1c009b88b07edc72e7897b97"
+      }
+    },
+    {
+      "trial": 2,
+      "reward": 0,
+      "mean_dice": 0.8145295715810171,
+      "mean_cldice": 0.9090031365760401,
+      "per_leaf": {
+        "leaf_01": {
+          "dice": 0.8441561940808295,
+          "cldice": 0.9104260449134941,
+          "pass": false
+        },
+        "leaf_02": {
+          "dice": 0.771610562306243,
+          "cldice": 0.8724597930432615,
+          "pass": false
+        },
+        "leaf_03": {
+          "dice": 0.827821958355979,
+          "cldice": 0.9441235717713647,
+          "pass": false
+        }
+      },
+      "answer_and_mask_sha256": {
+        "answer.json": "86edc3bc584459ccfa9d86368cbd6bc6bfc9709c1e7281e15875c92f2bf069ea",
+        "leaf_01_mask.png": "62fb5244cd59a1e0e23f185253d35e2806bba3a43f08ce89279a1cc757600677",
+        "leaf_02_mask.png": "ee18d1156c1f7bfa9f3418adc210a528a9417f56739c5412718f4072963a6877",
+        "leaf_03_mask.png": "9368004e21677c1299d806099758774e56d6c92683b85029a7e44597541ef1dc"
+      }
+    },
+    {
+      "trial": 3,
+      "reward": 0,
+      "mean_dice": 0.8426848885230727,
+      "mean_cldice": 0.9303240676920664,
+      "per_leaf": {
+        "leaf_01": {
+          "dice": 0.8650763201885396,
+          "cldice": 0.9318328422126589,
+          "pass": false
+        },
+        "leaf_02": {
+          "dice": 0.8384953290577559,
+          "cldice": 0.9169245025221437,
+          "pass": false
+        },
+        "leaf_03": {
+          "dice": 0.8244830163229223,
+          "cldice": 0.942214858341397,
+          "pass": false
+        }
+      },
+      "answer_and_mask_sha256": {
+        "answer.json": "679df166a1a49c69bb36d5eeacbca61f158c1cae01f72f1a2dd441c5b1be5b81",
+        "leaf_01_mask.png": "751efb0f9eb9214bf25801e1a5be5039c9c19bbd1e82b91e1d2c3a51e1596d9e",
+        "leaf_02_mask.png": "88cfdaccf8fc0d08f7d7f099229b7160f1ea52f3a817539ecc5a82f6e7d5666c",
+        "leaf_03_mask.png": "9fae4ede7ca828ee46d9cedd19fff9ed935b6a2ec01236d1995ffeb4ac537dbc"
+      }
+    }
+  ],
+  "pass_count": 0,
+  "trial_count": 3,
+  "pass_rate": 0.0,
+  "reference_reward": 1,
+  "reference_mean_dice": 1,
+  "reference_mean_cldice": 1,
+  "conditions": "Local fresh independent model contexts with identical solver-only copies containing instruction, three raw photo crops and three ROI masks. No web, expert segmentation, reference or verifier supplied. Shared execution host; not a formal Harbor airgapped trial. All three were offered the identical installed general-purpose dependency versions. Scored after completion with frozen pinned evaluator. All final-version trials included."
+}

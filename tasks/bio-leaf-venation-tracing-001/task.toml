@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+    { source = "/workspace/leaf_01_mask.png", destination = "leaf_01_mask.png" },
+    { source = "/workspace/leaf_02_mask.png", destination = "leaf_02_mask.png" },
+    { source = "/workspace/leaf_03_mask.png", destination = "leaf_03_mask.png" },
+]
+
+[task]
+name = "vle/bio-leaf-venation-tracing-001"
+version = "0.1.0"
+description = "Quantitative segmentation of multiscale leaf vascular networks from real cleared tropical leaf micrographs, including fine terminal branches."
+keywords = ["vle", "botany", "leaf-venation", "micrograph", "topological-segmentation", "bio"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Oxford Research Archive"
+source_id = "uuid:de65fc07-4b8f-4277-a6c4-82836afbdeb3; DOI 10.1002/ecy.2844"
+source_license = "Open Data Commons Attribution (ODC-BY); see authoring/DATA_SOURCES.md"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 3
+image_resolution = "1063x1055, 1080x916, 1143x1335; native-resolution ROI crops"
+reward_rule = "binary pass/fail {0,1}: 1 iff each annotated ROI has Dice >= 0.90 and 3px-tolerant clDice >= 0.95"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

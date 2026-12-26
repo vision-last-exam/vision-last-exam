@@ -1,0 +1,32 @@
+{
+  "reward": 0,
+  "details": {
+    "leaf_01": {
+      "dice": 0.8724711489043592,
+      "cldice": 0.9169334937086135,
+      "centerline_precision": 0.9000340020401224,
+      "centerline_recall": 0.934479756203744,
+      "predicted_vein_pixels": 314413,
+      "reference_vein_pixels": 284871,
+      "pass": false
+    },
+    "leaf_02": {
+      "dice": 0.7986492716783173,
+      "cldice": 0.8558146239504126,
+      "centerline_precision": 0.7479685039370079,
+      "centerline_recall": 1.0,
+      "predicted_vein_pixels": 286334,
+      "reference_vein_pixels": 195184,
+      "pass": false
+    },
+    "leaf_03": {
+      "dice": 0.8350897740360825,
+      "cldice": 0.925512086798801,
+      "centerline_precision": 0.8882228203246064,
+      "centerline_recall": 0.9660695036189108,
+      "predicted_vein_pixels": 506675,
+      "reference_vein_pixels": 418871,
+      "pass": false
+    }
+  }
+}

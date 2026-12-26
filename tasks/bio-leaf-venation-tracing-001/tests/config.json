@@ -1,0 +1,28 @@
+{
+  "samples": [
+    {
+      "id": "leaf_01",
+      "size": [
+        1063,
+        1055
+      ]
+    },
+    {
+      "id": "leaf_02",
+      "size": [
+        1080,
+        916
+      ]
+    },
+    {
+      "id": "leaf_03",
+      "size": [
+        1143,
+        1335
+      ]
+    }
+  ],
+  "min_dice": 0.9,
+  "min_cldice": 0.95,
+  "centerline_tolerance_px": 3
+}

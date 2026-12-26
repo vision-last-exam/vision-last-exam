@@ -1,0 +1,11 @@
+{
+  "tests/config.json": "344bda405cce1f087000f878ca388b4526e05a492d2894961a5309002d2f95ab",
+  "tests/evaluate.py": "b8ec2ffc0b3eea79ad6edd28af66c41351937ad05e649edd1523551ca76325fc",
+  "tests/gt_masks/leaf_01.png": "06f57dd495e3c7b194b3ffb7d66ed5b2e183242d154ec92ef310bc59615a7ea4",
+  "tests/gt_masks/leaf_02.png": "1e991ffddcd87df1bb2484d130e9fb24e52170f837c6ae9a5505fe0191b4cc18",
+  "tests/gt_masks/leaf_03.png": "f3518074e4aa8fea18c7d65f0d7c28ca43d52c7f9de4fada4cc17e41c0c476d8",
+  "tests/roi/leaf_01.png": "e43fafbbff91fba74f85fb22b1598bac2b95dda1bfc35b8d3e5deabd98004429",
+  "tests/roi/leaf_02.png": "22ac5bdbd69a6eace143e56ed5a1ca4b161410e6330a7ad0b10d504d098c89bb",
+  "tests/roi/leaf_03.png": "33fd20c6b8bebf4c49e35eaa497d3771ee605675252c0e2844d5c4205a8e004c",
+  "tests/source_manifest.json": "1ea433142369efb182938f0b0cd44c1089462fbfd602dab036c0ca5b95c55f96"
+}
