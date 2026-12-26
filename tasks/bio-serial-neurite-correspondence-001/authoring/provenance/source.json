@@ -1,0 +1,38 @@
+{
+  "doi": "10.5281/zenodo.7142003",
+  "record": "https://zenodo.org/records/7142003",
+  "official_challenge": "https://snemi3d.grand-challenge.org/snemi3d/",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": [
+    "Ignacio Arganda-Carreras",
+    "H. Sebastian Seung",
+    "Ashwin Vishwanathan",
+    "Daniel R. Berger"
+  ],
+  "source_archive": "snemi.zip",
+  "published_archive_md5": "3d25a7025f66698f33c7850ace885939",
+  "download_method": "Official HTTPS ZIP member ranges; training raw and label members fully decompressed and CRC32 verified. Unused test-image member omitted; full archive MD5 is publisher metadata, not locally verified full archive.",
+  "train_raw": {
+    "member": "image/train-input.tif",
+    "crc32": "7ba1cd9a",
+    "sha256": "7a933c81c882bc111f7098953a6e1d9061c88ea36bcad2c11dbddd95d961af7b"
+  },
+  "train_annotations": {
+    "member": "seg/train-labels.tif",
+    "crc32": "82e060f2",
+    "sha256": "589a18386dd759d0dbf81d3d0d76a0b59a2bcf5c3b55f0ca96c5eda6839194d0"
+  },
+  "native_zyx": [
+    100,
+    1024,
+    1024
+  ],
+  "native_pitch_zyx_nm": [
+    30,
+    6,
+    6
+  ],
+  "annotation_type": "expert 3D neurite instance labels",
+  "adaptations": "lossless crops and PNG encoding; independent endpoint label remapping; annotated interior landmarks; no generated microscopy pixels"
+}

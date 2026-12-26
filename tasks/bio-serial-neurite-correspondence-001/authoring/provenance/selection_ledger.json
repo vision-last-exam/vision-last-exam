@@ -1,0 +1,1355 @@
+{
+  "source_train_raw_sha256": "7a933c81c882bc111f7098953a6e1d9061c88ea36bcad2c11dbddd95d961af7b",
+  "source_train_labels_sha256": "589a18386dd759d0dbf81d3d0d76a0b59a2bcf5c3b55f0ca96c5eda6839194d0",
+  "groups": [
+    {
+      "id": "field-1",
+      "source_crop_zyx": [
+        [
+          12,
+          31
+        ],
+        [
+          100,
+          420
+        ],
+        [
+          100,
+          420
+        ]
+      ],
+      "start_label_remap": {
+        "8": 64904,
+        "10": 39712,
+        "12": 12584,
+        "17": 17586,
+        "22": 15708,
+        "23": 50662,
+        "51": 47440,
+        "52": 64055,
+        "63": 46631,
+        "64": 38853,
+        "65": 47395,
+        "67": 43093,
+        "73": 20252,
+        "74": 45828,
+        "86": 57477,
+        "88": 49159,
+        "94": 12575,
+        "99": 23940,
+        "101": 6475,
+        "121": 24676,
+        "159": 15821,
+        "164": 1022,
+        "165": 58718,
+        "169": 28331,
+        "192": 55942,
+        "206": 16073,
+        "207": 5108,
+        "212": 42536,
+        "213": 47311,
+        "219": 25041,
+        "240": 28428,
+        "281": 8181,
+        "282": 21314,
+        "283": 41036,
+        "328": 55042,
+        "369": 47056,
+        "370": 39560,
+        "373": 40182
+      },
+      "end_label_remap": {
+        "8": 1967,
+        "10": 49492,
+        "17": 16374,
+        "23": 30262,
+        "24": 12225,
+        "41": 13305,
+        "51": 5234,
+        "63": 61520,
+        "64": 63888,
+        "66": 64076,
+        "67": 47175,
+        "71": 32649,
+        "74": 58316,
+        "86": 61616,
+        "88": 9205,
+        "99": 58413,
+        "100": 2302,
+        "101": 45507,
+        "121": 29160,
+        "151": 28566,
+        "159": 27376,
+        "164": 1033,
+        "192": 19741,
+        "193": 41192,
+        "200": 55606,
+        "206": 24889,
+        "207": 19344,
+        "212": 6327,
+        "214": 24346,
+        "215": 22691,
+        "219": 28331,
+        "240": 30906,
+        "257": 61462,
+        "282": 14061,
+        "328": 58360,
+        "357": 26918,
+        "369": 32965
+      }
+    },
+    {
+      "id": "field-2",
+      "source_crop_zyx": [
+        [
+          30,
+          49
+        ],
+        [
+          350,
+          670
+        ],
+        [
+          350,
+          670
+        ]
+      ],
+      "start_label_remap": {
+        "6": 64482,
+        "10": 4453,
+        "12": 26963,
+        "15": 43079,
+        "60": 59615,
+        "71": 48901,
+        "72": 4100,
+        "75": 53465,
+        "79": 52931,
+        "82": 46459,
+        "85": 10484,
+        "87": 26428,
+        "97": 36320,
+        "101": 27432,
+        "108": 57165,
+        "120": 53147,
+        "124": 46502,
+        "126": 17052,
+        "159": 7995,
+        "168": 51188,
+        "169": 63815,
+        "180": 50288,
+        "189": 28956,
+        "190": 44957,
+        "192": 16605,
+        "193": 52802,
+        "194": 31638,
+        "199": 26416,
+        "200": 17039,
+        "208": 15176,
+        "209": 13662,
+        "218": 31011,
+        "222": 52502,
+        "223": 34196,
+        "237": 44815,
+        "238": 41524,
+        "249": 64562,
+        "258": 16695,
+        "369": 11149
+      },
+      "end_label_remap": {
+        "6": 16332,
+        "9": 12755,
+        "10": 55399,
+        "14": 55453,
+        "15": 60166,
+        "16": 8992,
+        "18": 57066,
+        "52": 27069,
+        "55": 45984,
+        "60": 6755,
+        "71": 35109,
+        "72": 7361,
+        "79": 36680,
+        "85": 56275,
+        "86": 27823,
+        "87": 20757,
+        "88": 7693,
+        "96": 46858,
+        "97": 34078,
+        "107": 18665,
+        "108": 5674,
+        "126": 23614,
+        "159": 30795,
+        "161": 16301,
+        "168": 17168,
+        "180": 11138,
+        "190": 58890,
+        "192": 54098,
+        "193": 11931,
+        "194": 32448,
+        "195": 9509,
+        "199": 7619,
+        "220": 24817,
+        "236": 3415,
+        "237": 63875,
+        "258": 25058,
+        "301": 44974,
+        "302": 14805,
+        "357": 14510,
+        "369": 25904
+      }
+    },
+    {
+      "id": "field-3",
+      "source_crop_zyx": [
+        [
+          58,
+          77
+        ],
+        [
+          600,
+          920
+        ],
+        [
+          550,
+          870
+        ]
+      ],
+      "start_label_remap": {
+        "2": 10909,
+        "10": 55382,
+        "11": 37832,
+        "13": 53496,
+        "55": 8905,
+        "56": 44101,
+        "103": 29245,
+        "109": 29024,
+        "119": 3424,
+        "120": 49683,
+        "146": 39145,
+        "184": 56957,
+        "185": 27698,
+        "186": 32594,
+        "190": 11001,
+        "195": 56424,
+        "196": 7551,
+        "233": 27297,
+        "235": 1430,
+        "236": 52112,
+        "242": 64415,
+        "249": 10488,
+        "254": 47951,
+        "276": 51980,
+        "295": 8131,
+        "301": 43564
+      },
+      "end_label_remap": {
+        "2": 52118,
+        "4": 44336,
+        "10": 63113,
+        "56": 37293,
+        "69": 42931,
+        "93": 62686,
+        "103": 44023,
+        "104": 58988,
+        "109": 5375,
+        "119": 27542,
+        "120": 31904,
+        "184": 45801,
+        "185": 21980,
+        "186": 40895,
+        "192": 26874,
+        "194": 58292,
+        "195": 6303,
+        "233": 22584,
+        "235": 51796,
+        "241": 3183,
+        "242": 46094,
+        "249": 63456,
+        "254": 34852,
+        "301": 43734
+      }
+    }
+  ],
+  "queries": {
+    "f7438eb76a0057": {
+      "field": "field-1",
+      "source_zyx": [
+        15,
+        189,
+        350
+      ],
+      "source_label": 88,
+      "interior_distance_px": 6.324555320336759,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "a877b25cdd64ea": {
+      "field": "field-1",
+      "source_zyx": [
+        15,
+        158,
+        361
+      ],
+      "source_label": 212,
+      "interior_distance_px": 8.06225774829855,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "72ee35670762e5": {
+      "field": "field-1",
+      "source_zyx": [
+        15,
+        154,
+        339
+      ],
+      "source_label": 23,
+      "interior_distance_px": 6.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "ea4c821c8f53af": {
+      "field": "field-1",
+      "source_zyx": [
+        15,
+        276,
+        201
+      ],
+      "source_label": 240,
+      "interior_distance_px": 10.63014581273465,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "008d428aee798e": {
+      "field": "field-1",
+      "source_zyx": [
+        18,
+        279,
+        352
+      ],
+      "source_label": 101,
+      "interior_distance_px": 6.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "51e982237dde3c": {
+      "field": "field-1",
+      "source_zyx": [
+        18,
+        366,
+        239
+      ],
+      "source_label": 51,
+      "interior_distance_px": 17.72004514666935,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "6e953109899099": {
+      "field": "field-1",
+      "source_zyx": [
+        18,
+        154,
+        168
+      ],
+      "source_label": 282,
+      "interior_distance_px": 6.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "e19e83c5f4ca9e": {
+      "field": "field-1",
+      "source_zyx": [
+        18,
+        169,
+        360
+      ],
+      "source_label": 212,
+      "interior_distance_px": 9.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "504df664a52b9f": {
+      "field": "field-1",
+      "source_zyx": [
+        21,
+        297,
+        130
+      ],
+      "source_label": 74,
+      "interior_distance_px": 13.601470508735444,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "8ff0e97afcc965": {
+      "field": "field-1",
+      "source_zyx": [
+        21,
+        263,
+        185
+      ],
+      "source_label": 240,
+      "interior_distance_px": 13.45362404707371,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "cec56f48c43451": {
+      "field": "field-1",
+      "source_zyx": [
+        21,
+        159,
+        360
+      ],
+      "source_label": 212,
+      "interior_distance_px": 6.324555320336759,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "90731a685c07f8": {
+      "field": "field-1",
+      "source_zyx": [
+        21,
+        344,
+        173
+      ],
+      "source_label": 159,
+      "interior_distance_px": 9.433981132056603,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "804c2ff0f1a6f7": {
+      "field": "field-1",
+      "source_zyx": [
+        24,
+        267,
+        181
+      ],
+      "source_label": 240,
+      "interior_distance_px": 13.892443989449804,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "566e024133b51c": {
+      "field": "field-1",
+      "source_zyx": [
+        24,
+        227,
+        217
+      ],
+      "source_label": 101,
+      "interior_distance_px": 6.4031242374328485,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "5d55d8f34d7c94": {
+      "field": "field-1",
+      "source_zyx": [
+        24,
+        300,
+        136
+      ],
+      "source_label": 74,
+      "interior_distance_px": 13.152946437965905,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "d4d9588b487add": {
+      "field": "field-1",
+      "source_zyx": [
+        24,
+        163,
+        153
+      ],
+      "source_label": 282,
+      "interior_distance_px": 8.54400374531753,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "253d63fac04454": {
+      "field": "field-1",
+      "source_zyx": [
+        27,
+        159,
+        130
+      ],
+      "source_label": 282,
+      "interior_distance_px": 6.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "0a0cdf39c2a1f0": {
+      "field": "field-1",
+      "source_zyx": [
+        27,
+        269,
+        179
+      ],
+      "source_label": 240,
+      "interior_distance_px": 16.492422502470642,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "93a1c6df7f8b36": {
+      "field": "field-1",
+      "source_zyx": [
+        27,
+        215,
+        197
+      ],
+      "source_label": 101,
+      "interior_distance_px": 12.206555615733702,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "e619622beb92ed": {
+      "field": "field-1",
+      "source_zyx": [
+        27,
+        135,
+        161
+      ],
+      "source_label": 328,
+      "interior_distance_px": 9.219544457292887,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "b449d59a86b322": {
+      "field": "field-2",
+      "source_zyx": [
+        33,
+        565,
+        568
+      ],
+      "source_label": 87,
+      "interior_distance_px": 8.54400374531753,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "376e66539ea706": {
+      "field": "field-2",
+      "source_zyx": [
+        33,
+        467,
+        636
+      ],
+      "source_label": 10,
+      "interior_distance_px": 10.44030650891055,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        5,
+        3
+      ]
+    },
+    "2b2e09b4153f07": {
+      "field": "field-2",
+      "source_zyx": [
+        33,
+        543,
+        513
+      ],
+      "source_label": 159,
+      "interior_distance_px": 6.082762530298219,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        5,
+        3
+      ]
+    },
+    "0bb90ba26350ac": {
+      "field": "field-2",
+      "source_zyx": [
+        33,
+        561,
+        373
+      ],
+      "source_label": 6,
+      "interior_distance_px": 30.364452901377952,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "5d33bc7c1ebea0": {
+      "field": "field-2",
+      "source_zyx": [
+        36,
+        602,
+        409
+      ],
+      "source_label": 199,
+      "interior_distance_px": 7.280109889280518,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "b07255caa4b61f": {
+      "field": "field-2",
+      "source_zyx": [
+        36,
+        375,
+        597
+      ],
+      "source_label": 85,
+      "interior_distance_px": 6.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "5f71f316a6079d": {
+      "field": "field-2",
+      "source_zyx": [
+        36,
+        566,
+        564
+      ],
+      "source_label": 87,
+      "interior_distance_px": 8.06225774829855,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "d698812240ee8b": {
+      "field": "field-2",
+      "source_zyx": [
+        36,
+        429,
+        409
+      ],
+      "source_label": 192,
+      "interior_distance_px": 8.48528137423857,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "cdf84504caa57e": {
+      "field": "field-2",
+      "source_zyx": [
+        39,
+        436,
+        411
+      ],
+      "source_label": 192,
+      "interior_distance_px": 9.219544457292887,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "2cf0f98bd4df06": {
+      "field": "field-2",
+      "source_zyx": [
+        39,
+        387,
+        615
+      ],
+      "source_label": 85,
+      "interior_distance_px": 6.082762530298219,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "ba2e080541e78c": {
+      "field": "field-2",
+      "source_zyx": [
+        39,
+        607,
+        405
+      ],
+      "source_label": 199,
+      "interior_distance_px": 18.384776310850235,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "789253d7abcf41": {
+      "field": "field-2",
+      "source_zyx": [
+        39,
+        413,
+        437
+      ],
+      "source_label": 369,
+      "interior_distance_px": 7.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "d1056e62c1da62": {
+      "field": "field-2",
+      "source_zyx": [
+        42,
+        429,
+        369
+      ],
+      "source_label": 258,
+      "interior_distance_px": 7.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "1de748e572b154": {
+      "field": "field-2",
+      "source_zyx": [
+        42,
+        609,
+        407
+      ],
+      "source_label": 199,
+      "interior_distance_px": 12.083045973594572,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "01a261eaeb0900": {
+      "field": "field-2",
+      "source_zyx": [
+        42,
+        429,
+        619
+      ],
+      "source_label": 10,
+      "interior_distance_px": 7.211102550927978,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "5924570edd37bf": {
+      "field": "field-2",
+      "source_zyx": [
+        42,
+        387,
+        605
+      ],
+      "source_label": 85,
+      "interior_distance_px": 6.708203932499369,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "5fb36a8977ecf5": {
+      "field": "field-2",
+      "source_zyx": [
+        45,
+        426,
+        621
+      ],
+      "source_label": 10,
+      "interior_distance_px": 12.083045973594572,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "8a69d4f597eebc": {
+      "field": "field-2",
+      "source_zyx": [
+        45,
+        424,
+        557
+      ],
+      "source_label": 168,
+      "interior_distance_px": 7.615773105863909,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "a3473a1a714a39": {
+      "field": "field-2",
+      "source_zyx": [
+        45,
+        608,
+        400
+      ],
+      "source_label": 199,
+      "interior_distance_px": 6.324555320336759,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "4cf2fb4aba018f": {
+      "field": "field-2",
+      "source_zyx": [
+        45,
+        447,
+        438
+      ],
+      "source_label": 192,
+      "interior_distance_px": 6.4031242374328485,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "4fa641d7087ab4": {
+      "field": "field-3",
+      "source_zyx": [
+        61,
+        898,
+        824
+      ],
+      "source_label": 103,
+      "interior_distance_px": 10.770329614269007,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "df3c12e5e22291": {
+      "field": "field-3",
+      "source_zyx": [
+        61,
+        788,
+        603
+      ],
+      "source_label": 301,
+      "interior_distance_px": 7.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        4,
+        3
+      ]
+    },
+    "b935ec387ba7df": {
+      "field": "field-3",
+      "source_zyx": [
+        61,
+        877,
+        645
+      ],
+      "source_label": 254,
+      "interior_distance_px": 8.94427190999916,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        5,
+        3
+      ]
+    },
+    "0fbb232ad73a2c": {
+      "field": "field-3",
+      "source_zyx": [
+        61,
+        848,
+        694
+      ],
+      "source_label": 186,
+      "interior_distance_px": 6.708203932499369,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        5,
+        4
+      ]
+    },
+    "2c94a8ca13cd1e": {
+      "field": "field-3",
+      "source_zyx": [
+        64,
+        772,
+        568
+      ],
+      "source_label": 301,
+      "interior_distance_px": 18.027756377319946,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "dd9355a6666389": {
+      "field": "field-3",
+      "source_zyx": [
+        64,
+        895,
+        834
+      ],
+      "source_label": 103,
+      "interior_distance_px": 9.486832980505138,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "e5e28c1f535a2a": {
+      "field": "field-3",
+      "source_zyx": [
+        64,
+        655,
+        652
+      ],
+      "source_label": 10,
+      "interior_distance_px": 7.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        5,
+        3
+      ]
+    },
+    "ae61e38028f67a": {
+      "field": "field-3",
+      "source_zyx": [
+        64,
+        742,
+        708
+      ],
+      "source_label": 235,
+      "interior_distance_px": 7.280109889280518,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "54138d4cf01989": {
+      "field": "field-3",
+      "source_zyx": [
+        67,
+        805,
+        648
+      ],
+      "source_label": 109,
+      "interior_distance_px": 8.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "1f40efb71c3c91": {
+      "field": "field-3",
+      "source_zyx": [
+        67,
+        844,
+        683
+      ],
+      "source_label": 186,
+      "interior_distance_px": 6.324555320336759,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "bb93cd9a7ecefd": {
+      "field": "field-3",
+      "source_zyx": [
+        67,
+        891,
+        836
+      ],
+      "source_label": 103,
+      "interior_distance_px": 13.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "051adc0b94da51": {
+      "field": "field-3",
+      "source_zyx": [
+        67,
+        640,
+        822
+      ],
+      "source_label": 301,
+      "interior_distance_px": 7.0710678118654755,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "7b5da26ad91011": {
+      "field": "field-3",
+      "source_zyx": [
+        70,
+        652,
+        784
+      ],
+      "source_label": 120,
+      "interior_distance_px": 9.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "74b8c7ed41030c": {
+      "field": "field-3",
+      "source_zyx": [
+        70,
+        788,
+        643
+      ],
+      "source_label": 109,
+      "interior_distance_px": 8.94427190999916,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        3
+      ]
+    },
+    "164be524cc7597": {
+      "field": "field-3",
+      "source_zyx": [
+        70,
+        886,
+        845
+      ],
+      "source_label": 103,
+      "interior_distance_px": 6.324555320336759,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        4
+      ]
+    },
+    "ac3168fa2a62d8": {
+      "field": "field-3",
+      "source_zyx": [
+        70,
+        730,
+        767
+      ],
+      "source_label": 119,
+      "interior_distance_px": 6.082762530298219,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        5,
+        3
+      ]
+    },
+    "d04c61daed9219": {
+      "field": "field-3",
+      "source_zyx": [
+        73,
+        776,
+        617
+      ],
+      "source_label": 254,
+      "interior_distance_px": 8.54400374531753,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "0869cf9772fb67": {
+      "field": "field-3",
+      "source_zyx": [
+        73,
+        708,
+        572
+      ],
+      "source_label": 301,
+      "interior_distance_px": 7.810249675906654,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "ff2b71b99f0c1c": {
+      "field": "field-3",
+      "source_zyx": [
+        73,
+        750,
+        679
+      ],
+      "source_label": 235,
+      "interior_distance_px": 6.0,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    },
+    "702c95d0ff1042": {
+      "field": "field-3",
+      "source_zyx": [
+        73,
+        661,
+        802
+      ],
+      "source_label": 120,
+      "interior_distance_px": 10.63014581273465,
+      "vertical_baseline_correct": [
+        false,
+        false
+      ],
+      "propagation_agreement": [
+        3,
+        5
+      ]
+    }
+  }
+}

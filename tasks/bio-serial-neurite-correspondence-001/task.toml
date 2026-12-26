@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+[task]
+name = "vle/bio-serial-neurite-correspondence-001"
+version = "0.1.0"
+description = "Recover true neurite instance correspondence across real serial-section mouse cortex EM using sparse endpoint anchors"
+keywords = ["vle", "superhuman-vision", "electron-microscopy", "connectomics", "neurite", "serial-section", "3d-instance-correspondence"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "7142003/snemi.zip"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 63
+image_resolution = "320x320"
+reward_rule = "binary pass/fail {0, 1}: all 120 endpoint instance labels and 48 same-neurite relations exactly match independently annotated source truth"
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

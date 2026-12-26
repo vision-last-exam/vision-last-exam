@@ -1,0 +1,13 @@
+{
+  "exact_expert_labels": 1,
+  "wrong_start": 0,
+  "wrong_end": 0,
+  "wrong_relation": 0,
+  "swapped_anchor": 0,
+  "wrong_type": 0,
+  "missing_query": 0,
+  "missing_relation": 0,
+  "all_same": 0,
+  "all_different": 0,
+  "empty": 0
+}

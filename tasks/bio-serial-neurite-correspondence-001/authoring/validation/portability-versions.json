@@ -1,0 +1,19 @@
+{
+  "test": "Independent local reference replay with isolated Docker-pinned dependencies",
+  "python": "3.10.1 Windows x86_64",
+  "harbor_oracle_run": false,
+  "docker_base": "python:3.11-slim",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pillow": "11.3.0",
+    "opencv-python-headless": "5.1.0.95"
+  },
+  "linux_cp311_x86_64_wheel_availability": "All four pins verified: NumPy via PyPI artifact metadata; remaining three downloaded manylinux wheels, including OpenCV cp37-abi3.",
+  "reward": 1,
+  "passed_checks": 168,
+  "total_checks": 168,
+  "answer_sha256": "b184680d3b1f91bf51fe33faec31ba659b9c6cde2d7b6c13ea398d1bf50ccc5b",
+  "original_answer_sha256": "b184680d3b1f91bf51fe33faec31ba659b9c6cde2d7b6c13ea398d1bf50ccc5b",
+  "earlier_pin_result": "OpenCV4.10.0.84 with original pins failed image correspondence consensus for one landmark; corrected to supported dependency set without modifying task input, scorer or reference algorithm."
+}

@@ -1,0 +1,909 @@
+{
+  "schema": 1,
+  "section_spacing_nm": 30,
+  "pixel_spacing_nm": 6,
+  "groups": [
+    {
+      "id": "field-1",
+      "sections": [
+        "field-1/section-00.png",
+        "field-1/section-01.png",
+        "field-1/section-02.png",
+        "field-1/section-03.png",
+        "field-1/section-04.png",
+        "field-1/section-05.png",
+        "field-1/section-06.png",
+        "field-1/section-07.png",
+        "field-1/section-08.png",
+        "field-1/section-09.png",
+        "field-1/section-10.png",
+        "field-1/section-11.png",
+        "field-1/section-12.png",
+        "field-1/section-13.png",
+        "field-1/section-14.png",
+        "field-1/section-15.png",
+        "field-1/section-16.png",
+        "field-1/section-17.png",
+        "field-1/section-18.png"
+      ],
+      "start_anchor": "field-1/start-labels.png",
+      "end_anchor": "field-1/end-labels.png",
+      "queries": [
+        {
+          "id": "008d428aee798e",
+          "section": 6,
+          "xy": [
+            252,
+            179
+          ]
+        },
+        {
+          "id": "51e982237dde3c",
+          "section": 6,
+          "xy": [
+            139,
+            266
+          ]
+        },
+        {
+          "id": "d4d9588b487add",
+          "section": 12,
+          "xy": [
+            53,
+            63
+          ]
+        },
+        {
+          "id": "a877b25cdd64ea",
+          "section": 3,
+          "xy": [
+            261,
+            58
+          ]
+        },
+        {
+          "id": "8ff0e97afcc965",
+          "section": 9,
+          "xy": [
+            85,
+            163
+          ]
+        },
+        {
+          "id": "6e953109899099",
+          "section": 6,
+          "xy": [
+            68,
+            54
+          ]
+        },
+        {
+          "id": "566e024133b51c",
+          "section": 12,
+          "xy": [
+            117,
+            127
+          ]
+        },
+        {
+          "id": "93a1c6df7f8b36",
+          "section": 15,
+          "xy": [
+            97,
+            115
+          ]
+        },
+        {
+          "id": "72ee35670762e5",
+          "section": 3,
+          "xy": [
+            239,
+            54
+          ]
+        },
+        {
+          "id": "90731a685c07f8",
+          "section": 9,
+          "xy": [
+            73,
+            244
+          ]
+        },
+        {
+          "id": "0a0cdf39c2a1f0",
+          "section": 15,
+          "xy": [
+            79,
+            169
+          ]
+        },
+        {
+          "id": "e619622beb92ed",
+          "section": 15,
+          "xy": [
+            61,
+            35
+          ]
+        },
+        {
+          "id": "ea4c821c8f53af",
+          "section": 3,
+          "xy": [
+            101,
+            176
+          ]
+        },
+        {
+          "id": "253d63fac04454",
+          "section": 15,
+          "xy": [
+            30,
+            59
+          ]
+        },
+        {
+          "id": "804c2ff0f1a6f7",
+          "section": 12,
+          "xy": [
+            81,
+            167
+          ]
+        },
+        {
+          "id": "cec56f48c43451",
+          "section": 9,
+          "xy": [
+            260,
+            59
+          ]
+        },
+        {
+          "id": "e19e83c5f4ca9e",
+          "section": 6,
+          "xy": [
+            260,
+            69
+          ]
+        },
+        {
+          "id": "5d55d8f34d7c94",
+          "section": 12,
+          "xy": [
+            36,
+            200
+          ]
+        },
+        {
+          "id": "f7438eb76a0057",
+          "section": 3,
+          "xy": [
+            250,
+            89
+          ]
+        },
+        {
+          "id": "504df664a52b9f",
+          "section": 9,
+          "xy": [
+            30,
+            197
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field-2",
+      "sections": [
+        "field-2/section-00.png",
+        "field-2/section-01.png",
+        "field-2/section-02.png",
+        "field-2/section-03.png",
+        "field-2/section-04.png",
+        "field-2/section-05.png",
+        "field-2/section-06.png",
+        "field-2/section-07.png",
+        "field-2/section-08.png",
+        "field-2/section-09.png",
+        "field-2/section-10.png",
+        "field-2/section-11.png",
+        "field-2/section-12.png",
+        "field-2/section-13.png",
+        "field-2/section-14.png",
+        "field-2/section-15.png",
+        "field-2/section-16.png",
+        "field-2/section-17.png",
+        "field-2/section-18.png"
+      ],
+      "start_anchor": "field-2/start-labels.png",
+      "end_anchor": "field-2/end-labels.png",
+      "queries": [
+        {
+          "id": "d698812240ee8b",
+          "section": 6,
+          "xy": [
+            59,
+            79
+          ]
+        },
+        {
+          "id": "1de748e572b154",
+          "section": 12,
+          "xy": [
+            57,
+            259
+          ]
+        },
+        {
+          "id": "0bb90ba26350ac",
+          "section": 3,
+          "xy": [
+            23,
+            211
+          ]
+        },
+        {
+          "id": "b449d59a86b322",
+          "section": 3,
+          "xy": [
+            218,
+            215
+          ]
+        },
+        {
+          "id": "789253d7abcf41",
+          "section": 9,
+          "xy": [
+            87,
+            63
+          ]
+        },
+        {
+          "id": "5f71f316a6079d",
+          "section": 6,
+          "xy": [
+            214,
+            216
+          ]
+        },
+        {
+          "id": "2b2e09b4153f07",
+          "section": 3,
+          "xy": [
+            163,
+            193
+          ]
+        },
+        {
+          "id": "ba2e080541e78c",
+          "section": 9,
+          "xy": [
+            55,
+            257
+          ]
+        },
+        {
+          "id": "8a69d4f597eebc",
+          "section": 15,
+          "xy": [
+            207,
+            74
+          ]
+        },
+        {
+          "id": "01a261eaeb0900",
+          "section": 12,
+          "xy": [
+            269,
+            79
+          ]
+        },
+        {
+          "id": "cdf84504caa57e",
+          "section": 9,
+          "xy": [
+            61,
+            86
+          ]
+        },
+        {
+          "id": "d1056e62c1da62",
+          "section": 12,
+          "xy": [
+            19,
+            79
+          ]
+        },
+        {
+          "id": "5924570edd37bf",
+          "section": 12,
+          "xy": [
+            255,
+            37
+          ]
+        },
+        {
+          "id": "4cf2fb4aba018f",
+          "section": 15,
+          "xy": [
+            88,
+            97
+          ]
+        },
+        {
+          "id": "2cf0f98bd4df06",
+          "section": 9,
+          "xy": [
+            265,
+            37
+          ]
+        },
+        {
+          "id": "5fb36a8977ecf5",
+          "section": 15,
+          "xy": [
+            271,
+            76
+          ]
+        },
+        {
+          "id": "a3473a1a714a39",
+          "section": 15,
+          "xy": [
+            50,
+            258
+          ]
+        },
+        {
+          "id": "5d33bc7c1ebea0",
+          "section": 6,
+          "xy": [
+            59,
+            252
+          ]
+        },
+        {
+          "id": "376e66539ea706",
+          "section": 3,
+          "xy": [
+            286,
+            117
+          ]
+        },
+        {
+          "id": "b07255caa4b61f",
+          "section": 6,
+          "xy": [
+            247,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field-3",
+      "sections": [
+        "field-3/section-00.png",
+        "field-3/section-01.png",
+        "field-3/section-02.png",
+        "field-3/section-03.png",
+        "field-3/section-04.png",
+        "field-3/section-05.png",
+        "field-3/section-06.png",
+        "field-3/section-07.png",
+        "field-3/section-08.png",
+        "field-3/section-09.png",
+        "field-3/section-10.png",
+        "field-3/section-11.png",
+        "field-3/section-12.png",
+        "field-3/section-13.png",
+        "field-3/section-14.png",
+        "field-3/section-15.png",
+        "field-3/section-16.png",
+        "field-3/section-17.png",
+        "field-3/section-18.png"
+      ],
+      "start_anchor": "field-3/start-labels.png",
+      "end_anchor": "field-3/end-labels.png",
+      "queries": [
+        {
+          "id": "0fbb232ad73a2c",
+          "section": 3,
+          "xy": [
+            144,
+            248
+          ]
+        },
+        {
+          "id": "7b5da26ad91011",
+          "section": 12,
+          "xy": [
+            234,
+            52
+          ]
+        },
+        {
+          "id": "2c94a8ca13cd1e",
+          "section": 6,
+          "xy": [
+            18,
+            172
+          ]
+        },
+        {
+          "id": "0869cf9772fb67",
+          "section": 15,
+          "xy": [
+            22,
+            108
+          ]
+        },
+        {
+          "id": "ff2b71b99f0c1c",
+          "section": 15,
+          "xy": [
+            129,
+            150
+          ]
+        },
+        {
+          "id": "d04c61daed9219",
+          "section": 15,
+          "xy": [
+            67,
+            176
+          ]
+        },
+        {
+          "id": "bb93cd9a7ecefd",
+          "section": 9,
+          "xy": [
+            286,
+            291
+          ]
+        },
+        {
+          "id": "e5e28c1f535a2a",
+          "section": 6,
+          "xy": [
+            102,
+            55
+          ]
+        },
+        {
+          "id": "b935ec387ba7df",
+          "section": 3,
+          "xy": [
+            95,
+            277
+          ]
+        },
+        {
+          "id": "ae61e38028f67a",
+          "section": 6,
+          "xy": [
+            158,
+            142
+          ]
+        },
+        {
+          "id": "74b8c7ed41030c",
+          "section": 12,
+          "xy": [
+            93,
+            188
+          ]
+        },
+        {
+          "id": "dd9355a6666389",
+          "section": 6,
+          "xy": [
+            284,
+            295
+          ]
+        },
+        {
+          "id": "4fa641d7087ab4",
+          "section": 3,
+          "xy": [
+            274,
+            298
+          ]
+        },
+        {
+          "id": "1f40efb71c3c91",
+          "section": 9,
+          "xy": [
+            133,
+            244
+          ]
+        },
+        {
+          "id": "164be524cc7597",
+          "section": 12,
+          "xy": [
+            295,
+            286
+          ]
+        },
+        {
+          "id": "702c95d0ff1042",
+          "section": 15,
+          "xy": [
+            252,
+            61
+          ]
+        },
+        {
+          "id": "df3c12e5e22291",
+          "section": 3,
+          "xy": [
+            53,
+            188
+          ]
+        },
+        {
+          "id": "ac3168fa2a62d8",
+          "section": 12,
+          "xy": [
+            217,
+            130
+          ]
+        },
+        {
+          "id": "051adc0b94da51",
+          "section": 9,
+          "xy": [
+            272,
+            40
+          ]
+        },
+        {
+          "id": "54138d4cf01989",
+          "section": 9,
+          "xy": [
+            98,
+            205
+          ]
+        }
+      ]
+    }
+  ],
+  "query_pairs": [
+    {
+      "id": "9bf5079ac0b909",
+      "query_ids": [
+        "cec56f48c43451",
+        "e19e83c5f4ca9e"
+      ]
+    },
+    {
+      "id": "ac8b89a7a4b838",
+      "query_ids": [
+        "93a1c6df7f8b36",
+        "008d428aee798e"
+      ]
+    },
+    {
+      "id": "baa47f1ae10a16",
+      "query_ids": [
+        "804c2ff0f1a6f7",
+        "008d428aee798e"
+      ]
+    },
+    {
+      "id": "22f9bd0d74e634",
+      "query_ids": [
+        "d4d9588b487add",
+        "6e953109899099"
+      ]
+    },
+    {
+      "id": "a210d79d3444ec",
+      "query_ids": [
+        "e19e83c5f4ca9e",
+        "008d428aee798e"
+      ]
+    },
+    {
+      "id": "0e3d3ad963773b",
+      "query_ids": [
+        "cec56f48c43451",
+        "a877b25cdd64ea"
+      ]
+    },
+    {
+      "id": "5d75f6cc43b8a4",
+      "query_ids": [
+        "d1056e62c1da62",
+        "b07255caa4b61f"
+      ]
+    },
+    {
+      "id": "9db63e4563fbdd",
+      "query_ids": [
+        "7b5da26ad91011",
+        "051adc0b94da51"
+      ]
+    },
+    {
+      "id": "06d9e2585d532f",
+      "query_ids": [
+        "bb93cd9a7ecefd",
+        "dd9355a6666389"
+      ]
+    },
+    {
+      "id": "4a4b4b628a58be",
+      "query_ids": [
+        "0869cf9772fb67",
+        "ae61e38028f67a"
+      ]
+    },
+    {
+      "id": "2f27ece2e62671",
+      "query_ids": [
+        "d04c61daed9219",
+        "ac3168fa2a62d8"
+      ]
+    },
+    {
+      "id": "a0d2b3b0e2dafd",
+      "query_ids": [
+        "8a69d4f597eebc",
+        "5f71f316a6079d"
+      ]
+    },
+    {
+      "id": "a1596111f030e7",
+      "query_ids": [
+        "0bb90ba26350ac",
+        "b449d59a86b322"
+      ]
+    },
+    {
+      "id": "ce75d082f722f0",
+      "query_ids": [
+        "0fbb232ad73a2c",
+        "b935ec387ba7df"
+      ]
+    },
+    {
+      "id": "caf37ed16a712b",
+      "query_ids": [
+        "5924570edd37bf",
+        "b449d59a86b322"
+      ]
+    },
+    {
+      "id": "8259cee698a2b5",
+      "query_ids": [
+        "702c95d0ff1042",
+        "7b5da26ad91011"
+      ]
+    },
+    {
+      "id": "a592c3cd6ebede",
+      "query_ids": [
+        "804c2ff0f1a6f7",
+        "6e953109899099"
+      ]
+    },
+    {
+      "id": "06cb21bede25d9",
+      "query_ids": [
+        "5924570edd37bf",
+        "cdf84504caa57e"
+      ]
+    },
+    {
+      "id": "5027a9e69dfcbf",
+      "query_ids": [
+        "e5e28c1f535a2a",
+        "dd9355a6666389"
+      ]
+    },
+    {
+      "id": "9a2b02ba9f3849",
+      "query_ids": [
+        "cec56f48c43451",
+        "008d428aee798e"
+      ]
+    },
+    {
+      "id": "7eff9c77643009",
+      "query_ids": [
+        "253d63fac04454",
+        "6e953109899099"
+      ]
+    },
+    {
+      "id": "944d19f17b945a",
+      "query_ids": [
+        "ba2e080541e78c",
+        "5d33bc7c1ebea0"
+      ]
+    },
+    {
+      "id": "c693e7bac0e4fc",
+      "query_ids": [
+        "ff2b71b99f0c1c",
+        "ae61e38028f67a"
+      ]
+    },
+    {
+      "id": "5a5b546a67d287",
+      "query_ids": [
+        "01a261eaeb0900",
+        "376e66539ea706"
+      ]
+    },
+    {
+      "id": "fac70530729bb0",
+      "query_ids": [
+        "1f40efb71c3c91",
+        "0fbb232ad73a2c"
+      ]
+    },
+    {
+      "id": "c4b0cb900e9e9c",
+      "query_ids": [
+        "0fbb232ad73a2c",
+        "4fa641d7087ab4"
+      ]
+    },
+    {
+      "id": "6ef26b350dd722",
+      "query_ids": [
+        "0a0cdf39c2a1f0",
+        "804c2ff0f1a6f7"
+      ]
+    },
+    {
+      "id": "54e51816595497",
+      "query_ids": [
+        "4cf2fb4aba018f",
+        "b07255caa4b61f"
+      ]
+    },
+    {
+      "id": "25e263dfb21bf3",
+      "query_ids": [
+        "0869cf9772fb67",
+        "2c94a8ca13cd1e"
+      ]
+    },
+    {
+      "id": "7619f2d77f873a",
+      "query_ids": [
+        "5fb36a8977ecf5",
+        "01a261eaeb0900"
+      ]
+    },
+    {
+      "id": "00218e42c4512c",
+      "query_ids": [
+        "93a1c6df7f8b36",
+        "566e024133b51c"
+      ]
+    },
+    {
+      "id": "9261a46167288e",
+      "query_ids": [
+        "051adc0b94da51",
+        "df3c12e5e22291"
+      ]
+    },
+    {
+      "id": "2ea6b79d1b4d4d",
+      "query_ids": [
+        "008d428aee798e",
+        "a877b25cdd64ea"
+      ]
+    },
+    {
+      "id": "b0f6d2332d45b3",
+      "query_ids": [
+        "2c94a8ca13cd1e",
+        "df3c12e5e22291"
+      ]
+    },
+    {
+      "id": "bb80cd2af9255f",
+      "query_ids": [
+        "0869cf9772fb67",
+        "051adc0b94da51"
+      ]
+    },
+    {
+      "id": "4a506b9ddf8409",
+      "query_ids": [
+        "5924570edd37bf",
+        "b07255caa4b61f"
+      ]
+    },
+    {
+      "id": "853d4b315aa771",
+      "query_ids": [
+        "93a1c6df7f8b36",
+        "e19e83c5f4ca9e"
+      ]
+    },
+    {
+      "id": "41819eece9a1a9",
+      "query_ids": [
+        "0bb90ba26350ac",
+        "2b2e09b4153f07"
+      ]
+    },
+    {
+      "id": "97862062c033fb",
+      "query_ids": [
+        "253d63fac04454",
+        "90731a685c07f8"
+      ]
+    },
+    {
+      "id": "ce8e90c6c96fcf",
+      "query_ids": [
+        "7b5da26ad91011",
+        "b935ec387ba7df"
+      ]
+    },
+    {
+      "id": "a87f54a4f8e857",
+      "query_ids": [
+        "1de748e572b154",
+        "5d33bc7c1ebea0"
+      ]
+    },
+    {
+      "id": "639bae21726155",
+      "query_ids": [
+        "cdf84504caa57e",
+        "b449d59a86b322"
+      ]
+    },
+    {
+      "id": "cc096f727f3483",
+      "query_ids": [
+        "2cf0f98bd4df06",
+        "b07255caa4b61f"
+      ]
+    },
+    {
+      "id": "feb67a14c904e3",
+      "query_ids": [
+        "1de748e572b154",
+        "ba2e080541e78c"
+      ]
+    },
+    {
+      "id": "42676ded024122",
+      "query_ids": [
+        "5f71f316a6079d",
+        "b449d59a86b322"
+      ]
+    },
+    {
+      "id": "71d7d1b9096d8d",
+      "query_ids": [
+        "164be524cc7597",
+        "ae61e38028f67a"
+      ]
+    },
+    {
+      "id": "7305ef2e559e9b",
+      "query_ids": [
+        "93a1c6df7f8b36",
+        "504df664a52b9f"
+      ]
+    },
+    {
+      "id": "923a2385c4ae5d",
+      "query_ids": [
+        "0a0cdf39c2a1f0",
+        "8ff0e97afcc965"
+      ]
+    }
+  ]
+}

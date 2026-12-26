@@ -1,0 +1,7 @@
+{
+  "tests/evaluate.py": "b2522ad0d712eb616428bb505d7710e60f4112d3805a998437c224b5c9bf8f5e",
+  "tests/gt.json": "3e05b5a8515bdec74f1285c1eb4051b0c67512f18196a1d68d4b425eb3e0e1e7",
+  "tests/test.sh": "b75d79ec48b08069a2ebb3275ee1f94408cc4f7766096b2856f7524cc11f2c28",
+  "task.toml": "62273e2405ca30eb983425e7c46b0c203ebe77d5a53eb7381efab12b03bb0563",
+  "instruction.md": "b9c6c76a7b2042cda0ddc46a720c19d4ff3ddc96d85a44d68a3ff08db5414b0c"
+}

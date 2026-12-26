@@ -1,0 +1,51 @@
+{
+  "validation": "Local independent reference and blinded model trials",
+  "reference": {
+    "checks_passed": 168,
+    "checks_total": 168,
+    "reward": 1
+  },
+  "model_protocol": "Three fresh independent contexts; identical input-only working directories. Solvers were instructed not to access external lookup, references, verifier, ground truth, previous responses or grading feedback. Each complete answer was graded after its own run ended; no feedback was returned to any solver.",
+  "frozen_scorer_files_verified": 5,
+  "frozen_input_files_verified_per_trial": 65,
+  "runs": [
+    {
+      "run": 1,
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "checks_passed": 167,
+      "checks_total": 168,
+      "reward": 0,
+      "answer_sha256": "5b67b8f2481723f2c0a311eff134e8d9668e37c3a922ccc2a09f95209f37b835",
+      "report_sha256": "8d2c3cefc4b10c0781e1aa2753779f4bb934071dbdd0c98f5a6074b42c2c471e",
+      "reward_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "input_manifest_verified": true
+    },
+    {
+      "run": 2,
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "checks_passed": 168,
+      "checks_total": 168,
+      "reward": 1,
+      "answer_sha256": "339b2b1cc3969103f84e97e3c8b0f4e6deeb5d1371efd709d8d964600bf2fd36",
+      "report_sha256": "98b1931deda016c6be9066c418e99baedc4b5fb79a283d482e645b5c5dfb009f",
+      "reward_sha256": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+      "input_manifest_verified": true
+    },
+    {
+      "run": 3,
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "checks_passed": 165,
+      "checks_total": 168,
+      "reward": 0,
+      "answer_sha256": "b384b9a69bc552ba997e617ff54f717e9b1ee3c8203bc1b676349653f8435c9e",
+      "report_sha256": "1ed210eed2f7f493e5de0073fce19c4fcf14d8beca4cc8bb14835cd5786746de",
+      "reward_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "input_manifest_verified": true
+    }
+  ],
+  "observed_pass_rate": 0.3333333333333333,
+  "harbor_oracle_command": "harbor trial start -p tasks/bio-serial-neurite-correspondence-001 -a oracle"
+}
