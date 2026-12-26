@@ -1,0 +1,43 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-book-sync-001"
+version = "0.1.0"
+description = "Identify the synchronized pair among six calibrated video clips of a book rotating through edge-on views."
+keywords = ["vle", "phys", "multi-view", "synchronization", "epipolar-geometry", "rigid-motion"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "HO-Cap"
+source_id = "HO-Cap/subject_6/20231025_111357/G06_1"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "448x360"
+video_fps = 10
+video_duration_sec = 1.0
+video_count = 6
+reward_rule = "Binary exact match of the one pair with identical source frame indices."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
