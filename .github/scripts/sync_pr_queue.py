@@ -121,6 +121,88 @@ def auto_assign_categories() -> set[str]:
     return {str(x).strip().lower() for x in raw if str(x).strip()}
 
 
+def merge_maintainers() -> list[str]:
+    cfg = load_reviewer_config()
+    out: list[str] = []
+    seen: set[str] = set()
+    for u in cfg.get("merge_maintainers") or []:
+        s = str(u).strip()
+        if s and s.lower() not in seen:
+            seen.add(s.lower())
+            out.append(s)
+    return out
+
+
+def request_single_reviewer(repo: str, pr_number: int, rev: str, dry_run: bool = False) -> bool:
+    """Request one reviewer via REST API and verify GitHub actually added them."""
+    if dry_run:
+        return True
+    try:
+        resp = gh_api(
+            f"repos/{repo}/pulls/{pr_number}/requested_reviewers",
+            method="POST",
+            payload={"reviewers": [rev]},
+        )
+    except subprocess.CalledProcessError as exc:
+        detail = (exc.stderr or exc.stdout or "").strip()
+        print(f"::warning::Failed to request review from @{rev} on PR #{pr_number}: {detail}")
+        return False
+    requested = {
+        str((u or {}).get("login") or "").lower()
+        for u in ((resp or {}).get("requested_reviewers") or [])
+        if isinstance(u, dict)
+    }
+    if rev.lower() not in requested:
+        print(
+            f"::warning::GitHub did not add @{rev} to requested_reviewers on PR #{pr_number} "
+            "(likely pending collaborator invite / read-only permission); falling back."
+        )
+        return False
+    return True
+
+
+def sync_merge_assignees(
+    repo: str,
+    pr_number: int,
+    pr_author: str,
+    current_assignees: set[str],
+    target_state: str | None,
+    dry_run: bool = False,
+) -> None:
+    """Assign merge maintainers when ready-to-merge (sends GitHub email), and unassign otherwise."""
+    maintainers = [m for m in merge_maintainers() if m.lower() != pr_author.lower()]
+    if not maintainers:
+        return
+    cur_low = {a.lower(): a for a in current_assignees}
+    if target_state == "ready-to-merge":
+        for m in maintainers:
+            if m.lower() in cur_low:
+                continue
+            print(f"PR #{pr_number}: ready-to-merge -> assigning merge maintainer @{m}")
+            if not dry_run:
+                proc = subprocess.run(
+                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-assignee", m],
+                    text=True,
+                    capture_output=True,
+                )
+                if proc.returncode != 0:
+                    print(f"::warning::Failed to assign @{m} on PR #{pr_number}: {proc.stderr.strip()}")
+    else:
+        for m in maintainers:
+            actual = cur_low.get(m.lower())
+            if not actual:
+                continue
+            print(f"PR #{pr_number}: no longer ready-to-merge -> unassigning merge maintainer @{actual}")
+            if not dry_run:
+                proc = subprocess.run(
+                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--remove-assignee", actual],
+                    text=True,
+                    capture_output=True,
+                )
+                if proc.returncode != 0:
+                    print(f"::warning::Failed to unassign @{actual} on PR #{pr_number}: {proc.stderr.strip()}")
+
+
 def pick_reviewers(
     task_id: str,
     pr_author: str,
@@ -396,7 +478,10 @@ def handle_pr(
         return
 
     current_labels = {lbl["name"] for lbl in (pr.get("labels") or [])}
+    pr_author = (pr.get("user") or {}).get("login") or ""
     if pr.get("draft"):
+        draft_assignees = {u["login"] for u in (pr.get("assignees") or []) if u.get("login")}
+        sync_merge_assignees(repo, pr_number, pr_author, draft_assignees, target_state=None, dry_run=dry_run)
         if any(lbl in current_labels for lbl in QUEUE_LABELS):
             print(f"PR #{pr_number} is a draft; clearing stale queue labels.")
             set_queue_state(repo, pr_number, current_labels, target_state=None, dry_run=dry_run)
@@ -404,7 +489,6 @@ def handle_pr(
             print(f"PR #{pr_number} is a draft; skipping queue routing until marked ready.")
         return
 
-    pr_author = (pr.get("user") or {}).get("login") or ""
     head_sha = (pr.get("head") or {}).get("sha") or ""
     if event_kind == "ci_completed" and ci_head_sha and ci_head_sha != head_sha:
         print(f"PR #{pr_number}: stale CI event for {ci_head_sha[:7]}; current head is {head_sha[:7]}, skipping.")
@@ -491,6 +575,7 @@ def handle_pr(
         return
 
     current_labels = {lbl["name"] for lbl in (current.get("labels") or [])}
+    current_assignees = {u["login"] for u in (current.get("assignees") or []) if u.get("login")}
     requested_reviewers = [u["login"] for u in (current.get("requested_reviewers") or [])]
 
     set_queue_state(
@@ -500,6 +585,14 @@ def handle_pr(
         target_state=target,
         add_extra=extra_labels,
         remove_extra=remove_cat,
+        dry_run=dry_run,
+    )
+    sync_merge_assignees(
+        repo,
+        pr_number,
+        pr_author=pr_author,
+        current_assignees=current_assignees,
+        target_state=target,
         dry_run=dry_run,
     )
 
@@ -528,18 +621,8 @@ def handle_pr(
             if len(newly_requested) >= needed_slots:
                 break
             print(f"PR #{pr_number}: CI green -> requesting review from @{rev}")
-            if dry_run:
+            if request_single_reviewer(repo, pr_number, rev, dry_run=dry_run):
                 newly_requested.append(rev)
-            else:
-                proc = subprocess.run(
-                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-reviewer", rev],
-                    text=True,
-                    capture_output=True,
-                )
-                if proc.returncode == 0:
-                    newly_requested.append(rev)
-                else:
-                    print(f"::warning::Failed to request review from @{rev} on PR #{pr_number}: {proc.stderr.strip()}")
         if len(engaged_low) + len(newly_requested) < reviewers_per_pr:
             capacity_warning = (
                 f"Only {len(engaged_low) + len(newly_requested)}/{reviewers_per_pr} eligible reviewers assigned "

@@ -39,8 +39,20 @@ if args[0] == "api":
     method = args[args.index("--method") + 1]
     if method != "GET":
         payload = json.load(sys.stdin)
-        record(payload)
-        print("{}")
+        if endpoint.endswith("/requested_reviewers"):
+            revs = payload.get("reviewers") or []
+            if any(r in (fixture.get("reject_reviewers") or []) for r in revs):
+                sys.stderr.write(f"Could not add reviewer {revs}: not a collaborator\n")
+                raise SystemExit(1)
+            if any(r in (fixture.get("silent_drop_reviewers") or []) for r in revs):
+                record(payload)
+                print(json.dumps({"requested_reviewers": []}))
+            else:
+                record(payload)
+                print(json.dumps({"requested_reviewers": [{"login": r} for r in revs]}))
+        else:
+            record(payload)
+            print("{}")
     elif endpoint.endswith("/labels?per_page=100"):
         emit_list([{"name": s} for s in fixture["labels"]])
     elif "/pulls?state=open&head=" in endpoint:
@@ -103,7 +115,8 @@ def review(state="APPROVED", sha=HEAD, user="human", association="COLLABORATOR")
 class QueueWorkflowTests(unittest.TestCase):
     def execute(self, *, event="workflow_dispatch", wf_event="pull_request",
                 sha=HEAD, runs=(), reviews=(), comments=(), queue=(), initial_labels=("new-task",),
-                requested_reviewers=(), reject_reviewers=(), reviewers_toml='default = ["reviewer"]\n', registry_obj=None,
+                requested_reviewers=(), assignees=(), reject_reviewers=(), silent_drop_reviewers=(),
+                reviewers_toml='default = ["reviewer"]\n', registry_obj=None,
                 advanced_head=None, review_state="approved", pr_action="synchronize",
                 associated=(42,), ambiguous=False, other_fork=False, draft=False,
                 use_isolated_meta_dir=False, wf_path=".github/workflows/ci.yml"):
@@ -129,9 +142,12 @@ class QueueWorkflowTests(unittest.TestCase):
                     "head": {"sha": HEAD, "repo": {"full_name": "fork/vle"}, "ref": "task"},
                     "labels": [{"name": name} for name in (*initial_labels, *queue)],
                     "requested_reviewers": [{"login": u} for u in requested_reviewers],
+                    "assignees": [{"login": u} for u in assignees],
                 },
                 "runs": list(runs), "reviews": list(reviews), "comments": list(comments),
-                "reject_reviewers": list(reject_reviewers), "advanced_head": advanced_head,
+                "reject_reviewers": list(reject_reviewers),
+                "silent_drop_reviewers": list(silent_drop_reviewers),
+                "advanced_head": advanced_head,
             }
             if ambiguous or other_fork:
                 extra = dict(fixture["pr"], number=43)
@@ -166,7 +182,12 @@ class QueueWorkflowTests(unittest.TestCase):
         edits = [m["args"] for m in mutations if m["args"][:2] == ["pr", "edit"]]
         adds = [arg for e in edits if "--add-label" in e for arg in e[e.index("--add-label") + 1].split(",")]
         self.assertEqual(set(adds) & set(LABELS[3:]), {label} if label else set())
-        self.assertEqual(any("--add-reviewer" in e for e in edits), assigned)
+        rev_posts = [
+            r for m in mutations
+            if m["args"][0] == "api" and m["args"][1].endswith("/requested_reviewers")
+            for r in ((m["payload"] or {}).get("reviewers") or [])
+        ]
+        self.assertEqual(bool(rev_posts), assigned)
         comments = [m["payload"]["body"] for m in mutations if m["payload"] and "body" in m["payload"]]
         if card_optional and not comments:
             return edits, ""
@@ -261,8 +282,12 @@ class QueueWorkflowTests(unittest.TestCase):
         toml_two = 'reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["rev1", "rev2", "rev3"]\n'
         # 1. Green CI assigns 2 distinct reviewers
         m1 = self.execute(event="workflow_run", reviewers_toml=toml_two, runs=[ci()])
-        edits1, card1 = self.assert_state(m1, "waiting-on-reviewer", assigned=True)
-        assigned_revs = [e[e.index("--add-reviewer") + 1] for e in edits1 if "--add-reviewer" in e]
+        _, card1 = self.assert_state(m1, "waiting-on-reviewer", assigned=True)
+        assigned_revs = [
+            r for x in m1
+            if x["args"][0] == "api" and x["args"][1].endswith("/requested_reviewers")
+            for r in ((x["payload"] or {}).get("reviewers") or [])
+        ]
         self.assertEqual(len(assigned_revs), 2)
         self.assertEqual(len(set(assigned_revs)), 2)
         self.assertIn("`0 / 2`", card1)
@@ -338,17 +363,44 @@ class QueueWorkflowTests(unittest.TestCase):
         self.assert_state(m_fix, "waiting-on-reviewer", assigned=True)
 
     def test_reviewer_assignment_falls_back_when_candidate_lacks_permission(self):
-        toml_pool = 'reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["pending1", "ready1", "ready2"]\n'
+        toml_pool = 'reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["pending1", "silent1", "ready1", "ready2"]\n'
         m = self.execute(
             event="workflow_run",
             reviewers_toml=toml_pool,
             reject_reviewers=("pending1",),
+            silent_drop_reviewers=("silent1",),
             runs=[ci()],
         )
-        edits, card = self.assert_state(m, "waiting-on-reviewer", assigned=True)
-        assigned = {e[e.index("--add-reviewer") + 1] for e in edits if "--add-reviewer" in e}
-        self.assertEqual(assigned, {"ready1", "ready2"})
+        _, card = self.assert_state(m, "waiting-on-reviewer", assigned=True)
+        self.assertIn("@ready1", card)
+        self.assertIn("@ready2", card)
+        self.assertNotIn("@pending1", card)
+        self.assertNotIn("@silent1", card)
         self.assertNotIn("Routing Notice", card)
+
+    def test_ready_to_merge_assigns_merge_maintainer_and_clears_on_push(self):
+        toml_m = 'reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["rev1", "rev2"]\nmerge_maintainers = ["YihDu"]\n'
+        # 2/2 approvals -> assigns YihDu
+        m1 = self.execute(
+            event="review_bridge",
+            reviewers_toml=toml_m,
+            runs=[ci()],
+            reviews=[review("APPROVED", user="rev1"), review("APPROVED", user="rev2")],
+        )
+        edits1, _ = self.assert_state(m1, "ready-to-merge")
+        self.assertTrue(any("--add-assignee" in e and "YihDu" in e for e in edits1))
+
+        # New push resets approvals -> unassigns YihDu
+        m2 = self.execute(
+            event="pull_request_target",
+            reviewers_toml=toml_m,
+            queue=["ready-to-merge"],
+            assignees=("YihDu",),
+            runs=[ci(sha=OLD_HEAD)],
+            reviews=[review(sha=OLD_HEAD)],
+        )
+        edits2, _ = self.assert_state(m2, None)
+        self.assertTrue(any("--remove-assignee" in e and "YihDu" in e for e in edits2))
 
 
 if __name__ == "__main__":
