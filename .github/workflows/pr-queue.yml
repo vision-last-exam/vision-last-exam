@@ -1,18 +1,19 @@
 name: PR Queue & Reviewer Routing
 
 # Runs solely from the trusted base branch (never checks out untrusted PR code):
-# 1. When 'ci' finishes on a PR: flips queue label (waiting-on-author vs waiting-on-reviewer)
-#    and assigns a domain reviewer from .github/reviewers.toml once CI is green.
-# 2. On review events, reconcile the live head and CI before marking ready-to-merge.
-#    A review requesting changes still asks the author to act.
-# 3. Reconcile live CI/reviews on re-request, head updates and manual dispatch.
+# 1. On PR open/update/draft-change: auto-classifies category labels and clears
+#    stale queue labels on draft conversion.
+# 2. When 'ci' finishes on a PR: sets waiting-on-author vs waiting-on-reviewer
+#    and assigns up to 2 domain reviewers from .github/reviewers.toml once green.
+# 3. On review submission/dismissal (via isolated temp artifact): reconciles live
+#    head, CI, and eligible human approvals before marking ready-to-merge.
 
 on:
   workflow_run:
     workflows: ["ci", "Review Event Bridge"]
     types: [completed]
   pull_request_target:
-    types: [review_requested, synchronize]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft, review_requested]
   workflow_dispatch:
     inputs:
       pr_number:
@@ -26,7 +27,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: pr-queue-${{ inputs.pr_number || github.event.pull_request.number || github.event.workflow_run.head_sha }}
+  group: pr-queue-${{ github.event.inputs.pr_number || github.event.pull_request.number || github.event.workflow_run.head_sha }}
   cancel-in-progress: true
 
 jobs:
@@ -48,16 +49,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Download review-context artifact (if triggered by review)
+      - name: Download review-context artifact into isolated temp dir
         if: >-
           github.event_name == 'workflow_run' &&
           github.event.workflow_run.name == 'Review Event Bridge' &&
+          github.event.workflow_run.event == 'pull_request_review' &&
+          startsWith(github.event.workflow_run.path, '.github/workflows/review-trigger.yml') &&
           github.event.workflow_run.conclusion == 'success'
         uses: actions/download-artifact@v4
         with:
           name: review-context
           run-id: ${{ github.event.workflow_run.id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/review-meta
 
       - name: Route PR queue state & reviewer
         env:
@@ -72,7 +76,8 @@ jobs:
           PR_ACTION: ${{ github.event.action }}
           WF_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           WF_PRS_JSON: ${{ toJson(github.event.workflow_run.pull_requests) }}
-          TARGET_PR: ${{ github.event.pull_request.number || inputs.pr_number }}
+          TARGET_PR: ${{ github.event.pull_request.number || github.event.inputs.pr_number }}
+          REVIEW_META_DIR: ${{ runner.temp }}/review-meta
         run: |
           set -euo pipefail
 
@@ -94,13 +99,17 @@ jobs:
 
           if [ "$WF_NAME" = "Review Event Bridge" ] && [ "${WF_PATH%%@*}" = ".github/workflows/review-trigger.yml" ] && [ "$WF_EVENT" = "pull_request_review" ]; then
             CTX_FILE=""
-            [ -f context.json ] && CTX_FILE="context.json"
-            [ -z "$CTX_FILE" ] && [ -f review-meta/context.json ] && CTX_FILE="review-meta/context.json"
+            [ -f "${REVIEW_META_DIR}/context.json" ] && CTX_FILE="${REVIEW_META_DIR}/context.json"
+            [ -z "$CTX_FILE" ] && [ -f "context.json" ] && CTX_FILE="context.json"
             if [ -z "$CTX_FILE" ]; then
               echo "No review context artifact; skipping."
               exit 0
             fi
-            PR_NUM=$(jq -r '.pr_number' "$CTX_FILE")
+            PR_NUM=$(jq -r '.pr_number // empty' "$CTX_FILE")
+            if ! [[ "$PR_NUM" =~ ^[0-9]+$ ]]; then
+              echo "Invalid pr_number in review context; skipping."
+              exit 0
+            fi
             python3 .github/scripts/sync_pr_queue.py \
               --repo "$REPO" --pr "$PR_NUM" --event review_submitted
             exit 0
