@@ -4,6 +4,7 @@ import argparse
 import json
 import math
 import sys
+from decimal import Decimal
 from pathlib import Path
 
 SHOT_KEYS = [str(i) for i in range(1, 9)]
@@ -74,27 +75,31 @@ def main() -> int:
                     report["valid_format"] = True
                     report["pred_shots"] = {k: [parsed[k][0], parsed[k][1]] for k in SHOT_KEYS}
 
-                    per_dist = {}
+                    distances = {}
                     per_score = {}
                     for k in SHOT_KEYS:
                         px, py = parsed[k]
                         gx, gy = gt_shots[k]
-                        d = math.hypot(px - gx, py - gy)
-                        s = max(0.0, 1.0 - d / d_tol)
-                        per_dist[k] = round(d, 6)
+                        # Use decimal differences so exact threshold offsets stay inclusive.
+                        dx = Decimal(str(px)) - Decimal(str(gx))
+                        dy = Decimal(str(py)) - Decimal(str(gy))
+                        distances[k] = (dx * dx + dy * dy).sqrt()
+                        s = max(0.0, 1.0 - float(distances[k]) / d_tol)
                         per_score[k] = round(s, 6)
 
-                    dists = list(per_dist.values())
+                    # Round individual distances for display only, after deciding the reward.
+                    dists = distances.values()
                     scores = list(per_score.values())
                     mean_dist = sum(dists) / len(dists)
                     max_dist = max(dists)
                     cont_score = sum(scores) / len(scores)
-                    passed = (mean_dist <= mean_thresh) and (max_dist <= max_thresh)
+                    passed = (mean_dist <= Decimal(str(mean_thresh))
+                              and max_dist <= Decimal(str(max_thresh)))
 
-                    report["per_shot_dist"] = per_dist
+                    report["per_shot_dist"] = {k: round(float(d), 6) for k, d in distances.items()}
                     report["per_shot_score"] = per_score
-                    report["mean_dist"] = round(mean_dist, 6)
-                    report["max_dist"] = round(max_dist, 6)
+                    report["mean_dist"] = float(mean_dist)
+                    report["max_dist"] = float(max_dist)
                     report["continuous_score"] = round(cont_score, 6)
                     report["reward"] = 1 if passed else 0
                 else:
