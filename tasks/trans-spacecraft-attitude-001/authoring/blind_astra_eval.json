@@ -1,0 +1,57 @@
+{
+  "task_id": "trans-spacecraft-attitude-001",
+  "version": "0.1.0",
+  "evaluated_at_utc": "2026-12-26T14:03:45Z",
+  "model": "gpt-6.3-astra",
+  "provider": "codex",
+  "options": {
+    "reasoningEffort": "high"
+  },
+  "sterile_protocol": {
+    "exposed_files": [
+      "instruction.md",
+      "workspace/000.png .. workspace/053.png",
+      "workspace/calibration.json"
+    ],
+    "withheld_directories": [
+      "tests/",
+      "solution/",
+      "authoring/",
+      "task.toml",
+      "NOTICE"
+    ],
+    "network_access": "airgapped_prohibited"
+  },
+  "submission_sha256_info": {
+    "bytes": 11644,
+    "valid_schema": true
+  },
+  "verifier_result": {
+    "reward": 0,
+    "correct": 52,
+    "total": 54,
+    "profiles_correct": 54,
+    "failed_indices": [16, 22],
+    "peak_squared_error_on_matched_profiles": 137,
+    "worst_mse_on_matched_profiles": 65.77777777777777
+  },
+  "failed_frame_comparison_against_asset_only_reference_solver": {
+    "frame_016": {
+      "profile": 5,
+      "blind_astra_high_rms_px": 4.202,
+      "blind_astra_high_max_px": 7.0,
+      "asset_only_reference_rms_px": 3.288,
+      "asset_only_reference_max_px": 3.606,
+      "pass_limits_px": {"rms": 4.0, "max": 8.0}
+    },
+    "frame_022": {
+      "profile": 0,
+      "blind_astra_high_rms_px": 8.11,
+      "blind_astra_high_max_px": 11.705,
+      "asset_only_reference_rms_px": 3.44,
+      "asset_only_reference_max_px": 5.0,
+      "pass_limits_px": {"rms": 4.0, "max": 8.0}
+    }
+  },
+  "failure_mode_attribution": "The model correctly classified all 54/54 spacecraft mounting profiles across Satty, Cassini, and SOHO, and localized 52/54 frames within the 4.0 px RMS / 8.0 px max thresholds, but coupled cross-strip views using 2D in-plane affine warps (cv2.getRotationMatrix2D / warpAffine around a shared 2D rotation center) with heuristic out-of-plane tilt shrinkage (0.55x) rather than full 3D perspective-parallax silhouette alignment with visibility compensation. When partial 592x144 event readouts truncate one side of the spacecraft (655/1,052 landmarks off-strip), neglecting 3D perspective foreshortening and per-exposure tilt excursion amplified off-strip landmark extrapolation error on Frame 022 (Satty profile 0: 8.110 px RMS > 4.0 px, 11.705 px peak > 8.0 px) and Frame 016 (SOHO profile 5: 4.202 px RMS > 4.0 px)."
+}
