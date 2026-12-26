@@ -1,0 +1,6 @@
+Images and derived measurements adapted from HO-Cap: A Capture System and Dataset
+for 3D Reconstruction and Pose Tracking of Hand-Object Interaction, Jikai Wang,
+Qifan Zhang, Yu-Wei Chao, Bowen Wen, Xiaohu Guo and Yu Xiang (NeurIPS 2025).
+https://irvlutd.github.io/HOCap/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes include selection of time windows, temporal subsampling, fixed cropping and MP4 encoding. No endorsement is implied.
