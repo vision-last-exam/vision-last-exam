@@ -14,10 +14,10 @@ Write `/workspace/answer.json` with the exact schema:
 ```json
 {
   "damage_grades": {
-    "bldg_01": "destroyed",
-    "bldg_02": "no-damage",
+    "bldg_01": "<damage_grade>",
+    "bldg_02": "<damage_grade>",
     "...": "...",
-    "bldg_12": "minor-damage"
+    "bldg_12": "<damage_grade>"
   }
 }
 ```

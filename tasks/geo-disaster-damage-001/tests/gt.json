@@ -9,63 +9,63 @@
   "buildings": {
     "bldg_01": {
       "grade": "destroyed",
-      "disaster": "hurricane-matthew",
-      "stem": "hurricane-matthew_00000076"
+      "disaster": "hurricane-harvey",
+      "stem": "hurricane-harvey_00000062"
     },
     "bldg_02": {
+      "grade": "minor-damage",
+      "disaster": "hurricane-florence",
+      "stem": "hurricane-florence_00000076"
+    },
+    "bldg_03": {
+      "grade": "no-damage",
+      "disaster": "hurricane-florence",
+      "stem": "hurricane-florence_00000076"
+    },
+    "bldg_04": {
+      "grade": "major-damage",
+      "disaster": "hurricane-florence",
+      "stem": "hurricane-florence_00000076"
+    },
+    "bldg_05": {
       "grade": "no-damage",
       "disaster": "hurricane-michael",
       "stem": "hurricane-michael_00000398"
     },
-    "bldg_03": {
-      "grade": "major-damage",
-      "disaster": "hurricane-matthew",
-      "stem": "hurricane-matthew_00000112"
-    },
-    "bldg_04": {
-      "grade": "minor-damage",
-      "disaster": "hurricane-matthew",
-      "stem": "hurricane-matthew_00000076"
-    },
-    "bldg_05": {
+    "bldg_06": {
       "grade": "destroyed",
       "disaster": "hurricane-matthew",
-      "stem": "hurricane-matthew_00000112"
-    },
-    "bldg_06": {
-      "grade": "no-damage",
-      "disaster": "hurricane-florence",
-      "stem": "hurricane-florence_00000076"
+      "stem": "hurricane-matthew_00000076"
     },
     "bldg_07": {
       "grade": "major-damage",
-      "disaster": "hurricane-florence",
-      "stem": "hurricane-florence_00000076"
+      "disaster": "hurricane-matthew",
+      "stem": "hurricane-matthew_00000112"
     },
     "bldg_08": {
-      "grade": "minor-damage",
-      "disaster": "hurricane-florence",
-      "stem": "hurricane-florence_00000076"
+      "grade": "destroyed",
+      "disaster": "hurricane-matthew",
+      "stem": "hurricane-matthew_00000112"
     },
     "bldg_09": {
-      "grade": "destroyed",
-      "disaster": "hurricane-harvey",
-      "stem": "hurricane-harvey_00000062"
-    },
-    "bldg_10": {
       "grade": "no-damage",
       "disaster": "hurricane-michael",
       "stem": "hurricane-michael_00000398"
     },
-    "bldg_11": {
-      "grade": "major-damage",
-      "disaster": "hurricane-harvey",
-      "stem": "hurricane-harvey_00000062"
+    "bldg_10": {
+      "grade": "minor-damage",
+      "disaster": "hurricane-matthew",
+      "stem": "hurricane-matthew_00000076"
     },
-    "bldg_12": {
+    "bldg_11": {
       "grade": "minor-damage",
       "disaster": "hurricane-florence",
       "stem": "hurricane-florence_00000076"
+    },
+    "bldg_12": {
+      "grade": "major-damage",
+      "disaster": "hurricane-harvey",
+      "stem": "hurricane-harvey_00000062"
     }
   },
   "pass_min_exact": 12,

@@ -11,10 +11,10 @@ Write `/workspace/answer.json` with the exact schema:
 ```json
 {
   "diagnoses": {
-    "cxr_01": "viral_pneumonia",
-    "cxr_02": "bacterial_pneumonia",
+    "cxr_01": "<diagnosis>",
+    "cxr_02": "<diagnosis>",
     "...": "...",
-    "cxr_12": "normal"
+    "cxr_12": "<diagnosis>"
   }
 }
 ```
