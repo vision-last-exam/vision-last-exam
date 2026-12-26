@@ -1,0 +1,42 @@
+{
+  "agent": "Codex CLI",
+  "cli": "0.180.0-alpha.5.1",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "web_search": "disabled",
+  "network": "none",
+  "agent_timeout_sec": 5400,
+  "attempts": 1,
+  "solver_files": [
+    "input.mp4"
+  ],
+  "pilot_prompt": "The video /workspace/input.mp4 shows frames 1–64 of a 106-frame glass fracture. Predict the crack contacts along the bottom row at frame 106. Report counts in the four equal-width quarters from left to right. Assign each contiguous span once, by its midpoint.\n\nWrite /workspace/answer.json as `{\"counts\": [<int>, <int>, <int>, <int>]}`.",
+  "note": "The submitted prompt states the grading requirements explicitly. The pilot used the prompt above with the same input, ground truth and grading criteria.",
+  "submitted_answer": {
+    "counts": [
+      2,
+      3,
+      3,
+      3
+    ]
+  },
+  "verifier_report": {
+    "reward": 0,
+    "continuous_score": 0.25,
+    "absolute_errors": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "within_tolerance": 1,
+    "total": 4
+  },
+  "submission_sha256": {
+    "instruction.md": "d45a75ddf1e7ad32273410e573de0dd8446b8a4d364643f0111e4b4642754b9b",
+    "environment/assets/input.mp4": "a4e34086cfd5c4f204d7ee0d3f2f9bd06ed566a4bd145f8ace815689c949596b",
+    "tests/gt.json": "50a1ce71a9c188fe8635cb52f6c3b5aecb0d5f213dd47bcfa5b387935834b25e",
+    "tests/test.sh": "d14fbbf6cb1afd4ea8444575e453e9588e7d12e29565e7526636ca893107a1c8",
+    "tests/evaluate.py": "9eed9c8cb8c7727f918d67c0225edaf7f6639169b1dfaa21764b9db3b5dfe461"
+  }
+}
