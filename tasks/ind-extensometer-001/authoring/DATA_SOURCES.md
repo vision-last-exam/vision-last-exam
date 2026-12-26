@@ -1,0 +1,8 @@
+# Source and modifications
+TheRobotStudio / SO-ARM100, commit 141aea7bcac2744d92998e30268c413202a56f96.
+https://github.com/TheRobotStudio/SO-ARM100/blob/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO100/Follower_Specific/SO_5DOF_ARM100_Assembly.step
+
+
+The original CAD solids were tessellated, recolored to a common finish and orthographically rendered. The poses are shared with local assembly studies. Do not split related studies across training and evaluation. This task replaces fixed observations and single-spot placement with choosing a long-baseline pair on each physical component. The answer is open-ended. The geometry oracle uses stored visible ownership masks, erosion by an integer open disk and row extrema. Scoring separately computes nearest-background distances and convex hull diameters. The oracle alone is not a blind solve.
+
+Recheck from a scratch directory. Use the indicated public STEP as Follower.step and run mesh.py with CadQuery. Build draw.c as draw.dylib and recheck.cpp as recheck.so using shared library flags (e.g. cc -O2 -shared -fPIC -o draw.dylib /path/to/draw.c -lm and c++ -std=c++14 -O3 -shared -fPIC -o recheck.so /path/to/recheck.cpp). Run rebuild.py and recheck.py with their paths here, using NumPy, Pillow and SciPy. The first recomputes the rendered pixels and all masks by rasterization. The second tests all 1,572,864 samples by double-precision world-space ray intersections including the other twelve solids. Tessellation, antialiasing and platform libraries can affect byte-level reproducibility. The packaged PNGs and frozen sampled masks are normative.
