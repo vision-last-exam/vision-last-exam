@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-character-crop-001"
+version = "0.1.0"
+description = "Identify the depicted character from a close crop of one hand and the objects it holds"
+keywords = ["vle", "superhuman-vision", "character-identification", "visual-inference", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "user_provided"
+source_id = "image-sha256-157990b6e1d8d4395d55543af5085118a3268f1899c6720d2746026e979a8c00"
+source_license = "Contributor-supplied crop for VLE academic evaluation. Rights to the underlying artwork remain with its copyright holder."
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "366x1308"
+reward_rule = "Binary. Score 1 for one accepted name in the character field of a valid UTF-8 JSON object of at most 4096 bytes. Normalize Unicode compatibility forms, case and whitespace. All other responses score 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
