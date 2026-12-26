@@ -1,0 +1,245 @@
+{
+  "task_id": "ind-photometric-normals-001",
+  "coordinate_convention": {
+    "pixel_coords": "(x, y) are 0-indexed integer pixel coordinates in each object's cropped image: x is horizontal column (0 = left), y is vertical row (0 = top).",
+    "normal_frame": "Right-handed camera frame: +x points right (increasing x), +y points up (decreasing y), +z points toward the camera. A front-facing surface perpendicular to the optical axis has normal [0.0, 0.0, 1.0]."
+  },
+  "normal_queries": [
+    {
+      "query_id": "obj_01_p00",
+      "object_id": "obj_01",
+      "x": 191,
+      "y": 149
+    },
+    {
+      "query_id": "obj_01_p01",
+      "object_id": "obj_01",
+      "x": 105,
+      "y": 74
+    },
+    {
+      "query_id": "obj_01_p02",
+      "object_id": "obj_01",
+      "x": 300,
+      "y": 167
+    },
+    {
+      "query_id": "obj_01_p03",
+      "object_id": "obj_01",
+      "x": 104,
+      "y": 163
+    },
+    {
+      "query_id": "obj_01_p04",
+      "object_id": "obj_01",
+      "x": 238,
+      "y": 90
+    },
+    {
+      "query_id": "obj_01_p05",
+      "object_id": "obj_01",
+      "x": 239,
+      "y": 197
+    },
+    {
+      "query_id": "obj_01_p06",
+      "object_id": "obj_01",
+      "x": 166,
+      "y": 91
+    },
+    {
+      "query_id": "obj_01_p07",
+      "object_id": "obj_01",
+      "x": 153,
+      "y": 192
+    },
+    {
+      "query_id": "obj_01_p08",
+      "object_id": "obj_01",
+      "x": 251,
+      "y": 143
+    },
+    {
+      "query_id": "obj_01_p09",
+      "object_id": "obj_01",
+      "x": 144,
+      "y": 135
+    },
+    {
+      "query_id": "obj_02_p00",
+      "object_id": "obj_02",
+      "x": 116,
+      "y": 154
+    },
+    {
+      "query_id": "obj_02_p01",
+      "object_id": "obj_02",
+      "x": 196,
+      "y": 189
+    },
+    {
+      "query_id": "obj_02_p02",
+      "object_id": "obj_02",
+      "x": 158,
+      "y": 104
+    },
+    {
+      "query_id": "obj_02_p03",
+      "object_id": "obj_02",
+      "x": 141,
+      "y": 207
+    },
+    {
+      "query_id": "obj_02_p04",
+      "object_id": "obj_02",
+      "x": 98,
+      "y": 103
+    },
+    {
+      "query_id": "obj_02_p05",
+      "object_id": "obj_02",
+      "x": 77,
+      "y": 188
+    },
+    {
+      "query_id": "obj_02_p06",
+      "object_id": "obj_02",
+      "x": 128,
+      "y": 121
+    },
+    {
+      "query_id": "obj_02_p07",
+      "object_id": "obj_02",
+      "x": 82,
+      "y": 149
+    },
+    {
+      "query_id": "obj_02_p08",
+      "object_id": "obj_02",
+      "x": 113,
+      "y": 187
+    },
+    {
+      "query_id": "obj_02_p09",
+      "object_id": "obj_02",
+      "x": 164,
+      "y": 185
+    },
+    {
+      "query_id": "obj_03_p00",
+      "object_id": "obj_03",
+      "x": 166,
+      "y": 81
+    },
+    {
+      "query_id": "obj_03_p01",
+      "object_id": "obj_03",
+      "x": 135,
+      "y": 211
+    },
+    {
+      "query_id": "obj_03_p02",
+      "object_id": "obj_03",
+      "x": 91,
+      "y": 63
+    },
+    {
+      "query_id": "obj_03_p03",
+      "object_id": "obj_03",
+      "x": 207,
+      "y": 208
+    },
+    {
+      "query_id": "obj_03_p04",
+      "object_id": "obj_03",
+      "x": 229,
+      "y": 70
+    },
+    {
+      "query_id": "obj_03_p05",
+      "object_id": "obj_03",
+      "x": 126,
+      "y": 82
+    },
+    {
+      "query_id": "obj_03_p06",
+      "object_id": "obj_03",
+      "x": 199,
+      "y": 85
+    },
+    {
+      "query_id": "obj_03_p07",
+      "object_id": "obj_03",
+      "x": 179,
+      "y": 103
+    },
+    {
+      "query_id": "obj_03_p08",
+      "object_id": "obj_03",
+      "x": 146,
+      "y": 77
+    },
+    {
+      "query_id": "obj_03_p09",
+      "object_id": "obj_03",
+      "x": 110,
+      "y": 70
+    }
+  ],
+  "dihedral_queries": [
+    {
+      "pair_id": "obj_01_d00",
+      "object_id": "obj_01",
+      "query_a": "obj_01_p01",
+      "query_b": "obj_01_p02"
+    },
+    {
+      "pair_id": "obj_01_d01",
+      "object_id": "obj_01",
+      "query_a": "obj_01_p03",
+      "query_b": "obj_01_p04"
+    },
+    {
+      "pair_id": "obj_01_d02",
+      "object_id": "obj_01",
+      "query_a": "obj_01_p05",
+      "query_b": "obj_01_p06"
+    },
+    {
+      "pair_id": "obj_02_d00",
+      "object_id": "obj_02",
+      "query_a": "obj_02_p01",
+      "query_b": "obj_02_p02"
+    },
+    {
+      "pair_id": "obj_02_d01",
+      "object_id": "obj_02",
+      "query_a": "obj_02_p03",
+      "query_b": "obj_02_p04"
+    },
+    {
+      "pair_id": "obj_02_d02",
+      "object_id": "obj_02",
+      "query_a": "obj_02_p05",
+      "query_b": "obj_02_p06"
+    },
+    {
+      "pair_id": "obj_03_d00",
+      "object_id": "obj_03",
+      "query_a": "obj_03_p01",
+      "query_b": "obj_03_p02"
+    },
+    {
+      "pair_id": "obj_03_d01",
+      "object_id": "obj_03",
+      "query_a": "obj_03_p03",
+      "query_b": "obj_03_p04"
+    },
+    {
+      "pair_id": "obj_03_d02",
+      "object_id": "obj_03",
+      "query_a": "obj_03_p05",
+      "query_b": "obj_03_p06"
+    }
+  ]
+}

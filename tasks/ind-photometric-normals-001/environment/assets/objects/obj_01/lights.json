@@ -1,0 +1,355 @@
+{
+  "object_id": "obj_01",
+  "image_width": 424,
+  "image_height": 236,
+  "bit_depth": 16,
+  "projection": "orthographic",
+  "viewing_direction": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "coordinate_frame": {
+    "x": "+right (increasing image column index x)",
+    "y": "+up (decreasing image row index y)",
+    "z": "+toward_camera (out of the image plane)"
+  },
+  "lights": [
+    {
+      "light_id": "light_00",
+      "image": "images/light_00.png",
+      "direction": [
+        -0.0389006,
+        0.43680674,
+        0.89871387
+      ],
+      "intensity_rgb": [
+        1.2093,
+        1.4777,
+        1.977
+      ]
+    },
+    {
+      "light_id": "light_01",
+      "image": "images/light_01.png",
+      "direction": [
+        -0.1891979,
+        -0.42439528,
+        0.88549015
+      ],
+      "intensity_rgb": [
+        1.2312,
+        1.4997,
+        2.0299
+      ]
+    },
+    {
+      "light_id": "light_02",
+      "image": "images/light_02.png",
+      "direction": [
+        -0.19439382,
+        -0.04959842,
+        0.97966884
+      ],
+      "intensity_rgb": [
+        1.603,
+        1.9823,
+        2.8107
+      ]
+    },
+    {
+      "light_id": "light_03",
+      "image": "images/light_03.png",
+      "direction": [
+        -0.32220719,
+        -0.17570392,
+        0.93022076
+      ],
+      "intensity_rgb": [
+        1.1715,
+        1.4315,
+        1.9568
+      ]
+    },
+    {
+      "light_id": "light_04",
+      "image": "images/light_04.png",
+      "direction": [
+        -0.3159119,
+        0.0876033,
+        0.94473559
+      ],
+      "intensity_rgb": [
+        1.2054,
+        1.4731,
+        2.0108
+      ]
+    },
+    {
+      "light_id": "light_05",
+      "image": "images/light_05.png",
+      "direction": [
+        -0.28999703,
+        0.32929663,
+        0.89859081
+      ],
+      "intensity_rgb": [
+        0.9473,
+        1.1656,
+        1.6064
+      ]
+    },
+    {
+      "light_id": "light_06",
+      "image": "images/light_06.png",
+      "direction": [
+        -0.41531771,
+        -0.39251674,
+        0.820635
+      ],
+      "intensity_rgb": [
+        0.7688,
+        0.9383,
+        1.2338
+      ]
+    },
+    {
+      "light_id": "light_07",
+      "image": "images/light_07.png",
+      "direction": [
+        -0.43551534,
+        -0.03910138,
+        0.89933168
+      ],
+      "intensity_rgb": [
+        0.8575,
+        1.0518,
+        1.4377
+      ]
+    },
+    {
+      "light_id": "light_08",
+      "image": "images/light_08.png",
+      "direction": [
+        -0.51251623,
+        0.20180639,
+        0.83462644
+      ],
+      "intensity_rgb": [
+        0.6272,
+        0.7616,
+        1.0043
+      ]
+    },
+    {
+      "light_id": "light_09",
+      "image": "images/light_09.png",
+      "direction": [
+        -0.58881383,
+        -0.34820818,
+        0.72941713
+      ],
+      "intensity_rgb": [
+        0.4782,
+        0.5816,
+        0.7597
+      ]
+    },
+    {
+      "light_id": "light_10",
+      "image": "images/light_10.png",
+      "direction": [
+        -0.61399754,
+        -0.02839989,
+        0.78879684
+      ],
+      "intensity_rgb": [
+        0.5744,
+        0.6961,
+        0.9041
+      ]
+    },
+    {
+      "light_id": "light_11",
+      "image": "images/light_11.png",
+      "direction": [
+        -0.54950307,
+        0.38710216,
+        0.74040414
+      ],
+      "intensity_rgb": [
+        0.4466,
+        0.5372,
+        0.7071
+      ]
+    },
+    {
+      "light_id": "light_12",
+      "image": "images/light_12.png",
+      "direction": [
+        0.04509861,
+        -0.06179809,
+        0.99706926
+      ],
+      "intensity_rgb": [
+        0.9074,
+        1.1238,
+        1.5764
+      ]
+    },
+    {
+      "light_id": "light_13",
+      "image": "images/light_13.png",
+      "direction": [
+        0.03909866,
+        0.20649294,
+        0.97766659
+      ],
+      "intensity_rgb": [
+        0.828,
+        1.025,
+        1.4374
+      ]
+    },
+    {
+      "light_id": "light_14",
+      "image": "images/light_14.png",
+      "direction": [
+        0.17260197,
+        -0.42910491,
+        0.88661014
+      ],
+      "intensity_rgb": [
+        0.6526,
+        0.7984,
+        1.055
+      ]
+    },
+    {
+      "light_id": "light_15",
+      "image": "images/light_15.png",
+      "direction": [
+        0.18089626,
+        -0.19249602,
+        0.96448008
+      ],
+      "intensity_rgb": [
+        0.8094,
+        1.0016,
+        1.3778
+      ]
+    },
+    {
+      "light_id": "light_16",
+      "image": "images/light_16.png",
+      "direction": [
+        0.17730696,
+        0.07700302,
+        0.98113851
+      ],
+      "intensity_rgb": [
+        0.7426,
+        0.9184,
+        1.2485
+      ]
+    },
+    {
+      "light_id": "light_17",
+      "image": "images/light_17.png",
+      "direction": [
+        0.28240644,
+        0.32120732,
+        0.90392061
+      ],
+      "intensity_rgb": [
+        0.5507,
+        0.6719,
+        0.9202
+      ]
+    },
+    {
+      "light_id": "light_18",
+      "image": "images/light_18.png",
+      "direction": [
+        0.41218533,
+        -0.29338956,
+        0.86256931
+      ],
+      "intensity_rgb": [
+        0.4842,
+        0.5868,
+        0.7799
+      ]
+    },
+    {
+      "light_id": "light_19",
+      "image": "images/light_19.png",
+      "direction": [
+        0.42302092,
+        -0.04990247,
+        0.90474474
+      ],
+      "intensity_rgb": [
+        0.5514,
+        0.6729,
+        0.9065
+      ]
+    },
+    {
+      "light_id": "light_20",
+      "image": "images/light_20.png",
+      "direction": [
+        0.57402154,
+        -0.35801343,
+        0.73642763
+      ],
+      "intensity_rgb": [
+        0.3057,
+        0.3692,
+        0.4752
+      ]
+    },
+    {
+      "light_id": "light_21",
+      "image": "images/light_21.png",
+      "direction": [
+        0.60072512,
+        -0.15220636,
+        0.78483282
+      ],
+      "intensity_rgb": [
+        0.3677,
+        0.4482,
+        0.5822
+      ]
+    },
+    {
+      "light_id": "light_22",
+      "image": "images/light_22.png",
+      "direction": [
+        0.59929918,
+        0.0728999,
+        0.79719891
+      ],
+      "intensity_rgb": [
+        0.3595,
+        0.4372,
+        0.5684
+      ]
+    },
+    {
+      "light_id": "light_23",
+      "image": "images/light_23.png",
+      "direction": [
+        0.54649631,
+        0.37899744,
+        0.74679496
+      ],
+      "intensity_rgb": [
+        0.3021,
+        0.3622,
+        0.4774
+      ]
+    }
+  ]
+}

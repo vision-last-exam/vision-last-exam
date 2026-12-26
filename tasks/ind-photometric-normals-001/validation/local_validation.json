@@ -1,0 +1,212 @@
+{
+  "task_id": "ind-photometric-normals-001",
+  "harbor_version": "1.4",
+  "validated_at_utc": "2026-12-25T15:31:00Z",
+  "source": {
+    "dataset": "DiLiGenT Photometric Stereo Benchmark (Shi et al., IEEE TPAMI 2019)",
+    "url": "https://sites.google.com/site/photometricstereodata/single",
+    "archive": "DiLiGenT.zip",
+    "archive_sha256": "d13f54e1bcd3da9cc19e2ececc5ad1a768784448a7fbb9d4428dc64f86c3e9f9",
+    "objects_mapped": {
+      "obj_01": "pot1PNG",
+      "obj_02": "pot2PNG",
+      "obj_03": "gobletPNG"
+    },
+    "face_policy": "strict_zero_face",
+    "audio_removed": true
+  },
+  "assets": {
+    "total_files": 79,
+    "total_bytes": 19095502,
+    "total_mb": 19.096,
+    "limit_mb": 25.0,
+    "under_limit": true,
+    "per_object_mb": {
+      "obj_01": 7.713,
+      "obj_02": 5.082,
+      "obj_03": 6.296
+    }
+  },
+  "thresholds": {
+    "unit_norm_tol": 0.001,
+    "dihedral_consistency_tol_deg": 0.25,
+    "mean_angular_error_deg_max": 5.5,
+    "max_angular_error_deg_max": 12.0,
+    "mean_dihedral_error_deg_max": 6.0,
+    "max_dihedral_error_deg_max": 16.0
+  },
+  "random_guess_probability_upper_bound": "1.531e-50",
+  "reference_solver": {
+    "script": "solution/reference_solver.py",
+    "method": "Microfacet GGX + Lambertian half-vector BRDF with Cauchy robust nonlinear least squares",
+    "runtime_sec": 1.81,
+    "reward": 1,
+    "metrics": {
+      "num_normals": 30,
+      "mean_angular_error_deg": 2.8591,
+      "median_angular_error_deg": 2.0399,
+      "p90_angular_error_deg": 7.9159,
+      "max_angular_error_deg": 9.7728,
+      "num_dihedrals": 9,
+      "mean_dihedral_error_deg": 3.2791,
+      "median_dihedral_error_deg": 2.406,
+      "max_dihedral_error_deg": 8.7352,
+      "max_dihedral_consistency_error_deg": 4.8e-05
+    },
+    "per_object": {
+      "obj_01": {
+        "count": 10,
+        "mean_angular_error_deg": 1.6168,
+        "median_angular_error_deg": 1.7273,
+        "max_angular_error_deg": 2.5138
+      },
+      "obj_02": {
+        "count": 10,
+        "mean_angular_error_deg": 2.6899,
+        "median_angular_error_deg": 2.0349,
+        "max_angular_error_deg": 8.9592
+      },
+      "obj_03": {
+        "count": 10,
+        "mean_angular_error_deg": 4.2705,
+        "median_angular_error_deg": 2.7637,
+        "max_angular_error_deg": 9.7728
+      }
+    }
+  },
+  "baseline_comparison": {
+    "positive_reference_solve_sh": {
+      "reward": 1,
+      "mean_angular_error_deg": 2.8591,
+      "median_angular_error_deg": 2.0399,
+      "max_angular_error_deg": 9.7728,
+      "mean_dihedral_error_deg": 3.2791,
+      "max_dihedral_error_deg": 8.7352
+    },
+    "positive_alt_blinn_phong": {
+      "reward": 1,
+      "mean_angular_error_deg": 3.3029,
+      "median_angular_error_deg": 2.2813,
+      "max_angular_error_deg": 10.1003,
+      "mean_dihedral_error_deg": 4.0108,
+      "max_dihedral_error_deg": 13.9344
+    },
+    "neg_trimmed_lambertian_l2": {
+      "reward": 0,
+      "mean_angular_error_deg": 8.6478,
+      "median_angular_error_deg": 6.8193,
+      "max_angular_error_deg": 25.2237,
+      "mean_dihedral_error_deg": 7.7496,
+      "max_dihedral_error_deg": 35.7279
+    },
+    "neg_naive_lambertian_l2": {
+      "reward": 0,
+      "mean_angular_error_deg": 12.6759,
+      "median_angular_error_deg": 8.9122,
+      "max_angular_error_deg": 33.6293,
+      "mean_dihedral_error_deg": 10.1105,
+      "max_dihedral_error_deg": 51.3693
+    },
+    "neg_uncalibrated_l2": {
+      "reward": 0,
+      "mean_angular_error_deg": 20.7964,
+      "median_angular_error_deg": 19.6314,
+      "max_angular_error_deg": 40.5625,
+      "mean_dihedral_error_deg": 10.3263,
+      "max_dihedral_error_deg": 23.4458
+    },
+    "neg_constant_front_normal": {
+      "reward": 0,
+      "mean_angular_error_deg": 32.5817,
+      "median_angular_error_deg": 35.7484,
+      "max_angular_error_deg": 59.6347,
+      "mean_dihedral_error_deg": 57.5025,
+      "max_dihedral_error_deg": 95.4014
+    },
+    "neg_sign_flipped_y_convention": {
+      "reward": 0,
+      "mean_angular_error_deg": 39.5628,
+      "median_angular_error_deg": 27.2441,
+      "max_angular_error_deg": 115.9809,
+      "mean_dihedral_error_deg": 0.0,
+      "max_dihedral_error_deg": 0.0
+    }
+  },
+  "controls": {
+    "total": 14,
+    "passed": 14,
+    "all_passed": true,
+    "results": {
+      "positive_exact_gt": {
+        "expected_reward": 1,
+        "actual_reward": 1,
+        "passed": true
+      },
+      "positive_reference_solve_sh": {
+        "expected_reward": 1,
+        "actual_reward": 1,
+        "passed": true
+      },
+      "positive_alt_blinn_phong": {
+        "expected_reward": 1,
+        "actual_reward": 1,
+        "passed": true
+      },
+      "neg_constant_front_normal": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_sign_flipped_y_convention": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_naive_lambertian_l2": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_uncalibrated_l2": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_trimmed_lambertian_l2": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_permuted_query_ids": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_non_unit_vectors": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_nan_vector": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_duplicate_json_keys": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_inconsistent_dihedral": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      },
+      "neg_missing_answer_file": {
+        "expected_reward": 0,
+        "actual_reward": 0,
+        "passed": true
+      }
+    }
+  }
+}

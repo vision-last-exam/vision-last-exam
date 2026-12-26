@@ -1,0 +1,53 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-photometric-normals-001"
+version = "0.1.0"
+description = "Non-Lambertian calibrated multi-light photometric stereo 3D surface normal and pairwise dihedral-angle inversion across three real ceramic and metallic objects with 3D laser-scanned ground truth"
+keywords = [
+    "vle",
+    "superhuman-vision",
+    "industrial-engineering",
+    "photometric-stereo",
+    "non-lambertian",
+    "surface-normals",
+    "3d-metrology",
+    "inverse-rendering",
+    "super-decoding",
+    "D04",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "academic_benchmark"
+source_id = "DiLiGenT (Shi et al., IEEE TPAMI 2019): pot1PNG, pot2PNG, gobletPNG"
+source_url = "https://sites.google.com/site/photometricstereodata/single"
+source_license = "Academic-Research-With-Citation"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 75
+image_resolution = "424x236,302x237,341x265"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 30 queried unit surface normals satisfy mean angular error <= 5.5 deg and max angular error <= 12.0 deg, all 9 pairwise dihedral angles satisfy mean error <= 6.0 deg and max error <= 16.0 deg with normal-to-dihedral consistency <= 0.25 deg, and strict JSON schema checks pass"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,26 @@
+{
+  "protocol": "Strictly isolated airgapped blind trials (copy of environment/assets/ + instruction.md only; 30-58 min local cutoff; zero web, zero tests/solution access).",
+  "trials": [
+    {
+      "run": "run_1",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "timeout_31min",
+      "reward": 0
+    },
+    {
+      "run": "run_2",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "timeout_59min",
+      "reward": 0
+    }
+  ],
+  "pass_rate_primary": "0/2 (0.0%)",
+  "notes": "Both independent blind runs stalled in heavy non-Lambertian BRDF model exploration/optimization (>31-59 min) without converging to answer.json, whereas the GGX-IRLS and Blinn-Phong reference solvers pass in ~2s.",
+  "task_id": "ind-photometric-normals-001",
+  "frozen_hashes": {
+    "instruction.md": "cc4a06d5a5907e1753ac4390fb0bf4dce67145e877b35c5d11a66357000af006",
+    "tests/evaluate.py": "61c7be3b4cafe879deec096468f706bfe67a4ac751a5fbe0e42c79e1c30367c4",
+    "tests/gt.json": "0a65514b06f83bca824bc308b7f01e8ed9fb9039e4a7de63147cbfee09551dd1",
+    "task.toml": "ee9c702d5c1ce1364ad426c4619d6b30bbe263c19aa9b0965689b0900019b3f2"
+  }
+}
