@@ -1,0 +1,26 @@
+Attribution & License Notice for ind-modal-vibrometry-001
+=========================================================
+
+Source Dataset:
+  CAMELOT: Benchmark for Structural Health Monitoring
+  Zenodo Record: https://doi.org/10.5281/zenodo.10412857
+
+Original Creators & Companion Paper:
+  Gaetano Miraglia, Marco Civera, Pierpaolo Dragonetti, and Rosario Ceravolo.
+  Dataset: Miraglia, G., Civera, M., & Dragonetti, P. (2023). CAMELOT benchmark
+  for Structural Health Monitoring [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10412857
+  Article: Dragonetti, P., Civera, M., Miraglia, G., & Ceravolo, R. (2025).
+  "A Benchmark Dataset for the Validation of Phase-Based Motion Magnification-Based
+  Experimental Modal Analysis," Data, 10(4), 45. https://doi.org/10.3390/data10040045
+
+License:
+  Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for This Benchmark Task:
+  1. Cropped 5 laboratory Y-direction recordings (1280x720 -> 384x600 apparatus ROI
+     strictly isolating the aluminum frame with zero human faces) and extracted
+     20.0-second (500-frame, 25.0 fps) active free-decay segments excluding end slates.
+  2. Removed audio tracks and container metadata, anonymized filenames (`clip_01.mp4`
+     through `clip_05.mp4`), and derived ground-truth fundamental lateral modal
+     frequencies directly from the paired 200 Hz physical accelerometer workbooks.
