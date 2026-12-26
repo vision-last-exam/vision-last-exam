@@ -1,0 +1,26 @@
+{
+  "protocol": "Strictly isolated airgapped blind trials (copy of environment/assets/ + instruction.md only; 42-64 min local cutoff; zero web, zero tests/solution access).",
+  "trials": [
+    {
+      "run": "run_1",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "timeout_42min",
+      "reward": 0
+    },
+    {
+      "run": "run_2",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "timeout_64min",
+      "reward": 0
+    }
+  ],
+  "pass_rate_primary": "0/2 (0.0%)",
+  "notes": "Both independent blind runs exceeded 42-64 minutes in custom DIC optimization without completing answer.json, whereas the IC-GN affine DIC reference solver achieves 0.004 px MAE in ~1.2s.",
+  "task_id": "ind-dic-microstrain-001",
+  "frozen_hashes": {
+    "instruction.md": "9aed4af55d5b8f2ecc4ca6a26476f9defdcdf70e7d666f3e25ebdfc32a84164b",
+    "tests/evaluate.py": "d97aba14f3dd23b516521a6eb25390b35b61a6b8d5e4facdea3fa13267de34a6",
+    "tests/gt.json": "3a6e4f3d9fa99474d39f4952ff4774e82151b8a9af33f2dc1c876872e2141e16",
+    "task.toml": "6d9115d2adb7b90a00c718e8ee80e622a4c4bcdd6be69fc934cbfa59db4e058b"
+  }
+}

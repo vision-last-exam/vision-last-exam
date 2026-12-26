@@ -1,0 +1,220 @@
+{
+  "task_id": "ind-dic-microstrain-001",
+  "image_width_px": 512,
+  "image_height_px": 480,
+  "reference_image": "reference.png",
+  "cases": [
+    {
+      "case_id": "case_01",
+      "deformed_image": "case_01.png"
+    },
+    {
+      "case_id": "case_02",
+      "deformed_image": "case_02.png"
+    },
+    {
+      "case_id": "case_03",
+      "deformed_image": "case_03.png"
+    },
+    {
+      "case_id": "case_04",
+      "deformed_image": "case_04.png"
+    },
+    {
+      "case_id": "case_05",
+      "deformed_image": "case_05.png"
+    },
+    {
+      "case_id": "case_06",
+      "deformed_image": "case_06.png"
+    }
+  ],
+  "gauge_region": {
+    "x_min": 200,
+    "x_max": 320,
+    "y_min": 100,
+    "y_max": 380
+  },
+  "displacement_queries": [
+    {
+      "query_id": "q01",
+      "case_id": "case_01",
+      "x_px": 84,
+      "y_px": 108
+    },
+    {
+      "query_id": "q02",
+      "case_id": "case_01",
+      "x_px": 176,
+      "y_px": 204
+    },
+    {
+      "query_id": "q03",
+      "case_id": "case_01",
+      "x_px": 256,
+      "y_px": 240
+    },
+    {
+      "query_id": "q04",
+      "case_id": "case_01",
+      "x_px": 336,
+      "y_px": 292
+    },
+    {
+      "query_id": "q05",
+      "case_id": "case_01",
+      "x_px": 424,
+      "y_px": 384
+    },
+    {
+      "query_id": "q06",
+      "case_id": "case_02",
+      "x_px": 92,
+      "y_px": 136
+    },
+    {
+      "query_id": "q07",
+      "case_id": "case_02",
+      "x_px": 188,
+      "y_px": 288
+    },
+    {
+      "query_id": "q08",
+      "case_id": "case_02",
+      "x_px": 264,
+      "y_px": 176
+    },
+    {
+      "query_id": "q09",
+      "case_id": "case_02",
+      "x_px": 344,
+      "y_px": 356
+    },
+    {
+      "query_id": "q10",
+      "case_id": "case_02",
+      "x_px": 432,
+      "y_px": 224
+    },
+    {
+      "query_id": "q11",
+      "case_id": "case_03",
+      "x_px": 76,
+      "y_px": 364
+    },
+    {
+      "query_id": "q12",
+      "case_id": "case_03",
+      "x_px": 168,
+      "y_px": 148
+    },
+    {
+      "query_id": "q13",
+      "case_id": "case_03",
+      "x_px": 252,
+      "y_px": 312
+    },
+    {
+      "query_id": "q14",
+      "case_id": "case_03",
+      "x_px": 328,
+      "y_px": 188
+    },
+    {
+      "query_id": "q15",
+      "case_id": "case_03",
+      "x_px": 416,
+      "y_px": 120
+    },
+    {
+      "query_id": "q16",
+      "case_id": "case_04",
+      "x_px": 88,
+      "y_px": 252
+    },
+    {
+      "query_id": "q17",
+      "case_id": "case_04",
+      "x_px": 180,
+      "y_px": 388
+    },
+    {
+      "query_id": "q18",
+      "case_id": "case_04",
+      "x_px": 260,
+      "y_px": 128
+    },
+    {
+      "query_id": "q19",
+      "case_id": "case_04",
+      "x_px": 348,
+      "y_px": 232
+    },
+    {
+      "query_id": "q20",
+      "case_id": "case_04",
+      "x_px": 428,
+      "y_px": 344
+    },
+    {
+      "query_id": "q21",
+      "case_id": "case_05",
+      "x_px": 96,
+      "y_px": 184
+    },
+    {
+      "query_id": "q22",
+      "case_id": "case_05",
+      "x_px": 172,
+      "y_px": 324
+    },
+    {
+      "query_id": "q23",
+      "case_id": "case_05",
+      "x_px": 268,
+      "y_px": 276
+    },
+    {
+      "query_id": "q24",
+      "case_id": "case_05",
+      "x_px": 332,
+      "y_px": 124
+    },
+    {
+      "query_id": "q25",
+      "case_id": "case_05",
+      "x_px": 420,
+      "y_px": 396
+    },
+    {
+      "query_id": "q26",
+      "case_id": "case_06",
+      "x_px": 80,
+      "y_px": 316
+    },
+    {
+      "query_id": "q27",
+      "case_id": "case_06",
+      "x_px": 184,
+      "y_px": 116
+    },
+    {
+      "query_id": "q28",
+      "case_id": "case_06",
+      "x_px": 248,
+      "y_px": 372
+    },
+    {
+      "query_id": "q29",
+      "case_id": "case_06",
+      "x_px": 340,
+      "y_px": 260
+    },
+    {
+      "query_id": "q30",
+      "case_id": "case_06",
+      "x_px": 436,
+      "y_px": 168
+    }
+  ]
+}

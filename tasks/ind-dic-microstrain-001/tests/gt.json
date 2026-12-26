@@ -1,0 +1,299 @@
+{
+  "task_id": "ind-dic-microstrain-001",
+  "provenance": {
+    "source_title": "Synthetic image sequences for digital image correlation at large and localized strains with known displacement fields",
+    "source_author": "Christoph Hartmann, Technical University of Munich",
+    "source_doi": "10.5281/zenodo.25243272",
+    "source_url": "https://zenodo.org/records/25243272/files/fe_seed0.zip",
+    "source_license": "CC-BY-4.0",
+    "archive_name": "fe_seed0.zip",
+    "archive_sha256": "859891831259f317b017794a942951b51d14c22afcc2bb658036d82ef5cc1705",
+    "sequence_name": "fe_seed0",
+    "crop_origin_xy_px": [
+      500,
+      70
+    ],
+    "crop_size_wh_px": [
+      512,
+      480
+    ],
+    "reference_frame_index": 0,
+    "case_to_source_frame": {
+      "case_01": 62,
+      "case_02": 24,
+      "case_03": 76,
+      "case_04": 52,
+      "case_05": 70,
+      "case_06": 36
+    }
+  },
+  "gauge_region": {
+    "x_min": 200,
+    "x_max": 320,
+    "y_min": 100,
+    "y_max": 380
+  },
+  "tolerances": {
+    "disp_point_max_euclid_px": 0.2,
+    "disp_mae_euclid_px": 0.1,
+    "strain_comp_max_abs": {
+      "eps_xx": 0.0008,
+      "eps_yy": 0.0008,
+      "gamma_xy": 0.0012
+    },
+    "strain_mae_abs": 0.0005,
+    "exact_load_order_required": true
+  },
+  "displacements": {
+    "q01": {
+      "case_id": "case_01",
+      "x_px": 84,
+      "y_px": 108,
+      "u_px": 2.143564,
+      "v_px": 3.080533
+    },
+    "q02": {
+      "case_id": "case_01",
+      "x_px": 176,
+      "y_px": 204,
+      "u_px": 1.773588,
+      "v_px": 3.614872
+    },
+    "q03": {
+      "case_id": "case_01",
+      "x_px": 256,
+      "y_px": 240,
+      "u_px": 1.682785,
+      "v_px": 4.263415
+    },
+    "q04": {
+      "case_id": "case_01",
+      "x_px": 336,
+      "y_px": 292,
+      "u_px": 1.553287,
+      "v_px": 4.780112
+    },
+    "q05": {
+      "case_id": "case_01",
+      "x_px": 424,
+      "y_px": 384,
+      "u_px": 1.261968,
+      "v_px": 5.213349
+    },
+    "q06": {
+      "case_id": "case_02",
+      "x_px": 92,
+      "y_px": 136,
+      "u_px": 0.349776,
+      "v_px": 0.41374
+    },
+    "q07": {
+      "case_id": "case_02",
+      "x_px": 188,
+      "y_px": 288,
+      "u_px": 0.236667,
+      "v_px": 0.514372
+    },
+    "q08": {
+      "case_id": "case_02",
+      "x_px": 264,
+      "y_px": 176,
+      "u_px": 0.33411,
+      "v_px": 0.696282
+    },
+    "q09": {
+      "case_id": "case_02",
+      "x_px": 344,
+      "y_px": 356,
+      "u_px": 0.192112,
+      "v_px": 0.779661
+    },
+    "q10": {
+      "case_id": "case_02",
+      "x_px": 432,
+      "y_px": 224,
+      "u_px": 0.308663,
+      "v_px": 0.952797
+    },
+    "q11": {
+      "case_id": "case_03",
+      "x_px": 76,
+      "y_px": 364,
+      "u_px": 1.200128,
+      "v_px": 3.758861
+    },
+    "q12": {
+      "case_id": "case_03",
+      "x_px": 168,
+      "y_px": 148,
+      "u_px": 2.482863,
+      "v_px": 5.469736
+    },
+    "q13": {
+      "case_id": "case_03",
+      "x_px": 252,
+      "y_px": 312,
+      "u_px": 1.853316,
+      "v_px": 6.85399
+    },
+    "q14": {
+      "case_id": "case_03",
+      "x_px": 328,
+      "y_px": 188,
+      "u_px": 2.521791,
+      "v_px": 8.35168
+    },
+    "q15": {
+      "case_id": "case_03",
+      "x_px": 416,
+      "y_px": 120,
+      "u_px": 2.881337,
+      "v_px": 9.059912
+    },
+    "q16": {
+      "case_id": "case_04",
+      "x_px": 88,
+      "y_px": 252,
+      "u_px": 1.233565,
+      "v_px": 2.176671
+    },
+    "q17": {
+      "case_id": "case_04",
+      "x_px": 180,
+      "y_px": 388,
+      "u_px": 0.877801,
+      "v_px": 2.496781
+    },
+    "q18": {
+      "case_id": "case_04",
+      "x_px": 260,
+      "y_px": 128,
+      "u_px": 1.635421,
+      "v_px": 3.192212
+    },
+    "q19": {
+      "case_id": "case_04",
+      "x_px": 348,
+      "y_px": 232,
+      "u_px": 1.356641,
+      "v_px": 3.556235
+    },
+    "q20": {
+      "case_id": "case_04",
+      "x_px": 428,
+      "y_px": 344,
+      "u_px": 1.055885,
+      "v_px": 3.85737
+    },
+    "q21": {
+      "case_id": "case_05",
+      "x_px": 96,
+      "y_px": 184,
+      "u_px": 2.091908,
+      "v_px": 3.858889
+    },
+    "q22": {
+      "case_id": "case_05",
+      "x_px": 172,
+      "y_px": 324,
+      "u_px": 1.566137,
+      "v_px": 4.328983
+    },
+    "q23": {
+      "case_id": "case_05",
+      "x_px": 268,
+      "y_px": 276,
+      "u_px": 1.848179,
+      "v_px": 5.638829
+    },
+    "q24": {
+      "case_id": "case_05",
+      "x_px": 332,
+      "y_px": 124,
+      "u_px": 2.533243,
+      "v_px": 6.52949
+    },
+    "q25": {
+      "case_id": "case_05",
+      "x_px": 420,
+      "y_px": 396,
+      "u_px": 1.441873,
+      "v_px": 6.779845
+    },
+    "q26": {
+      "case_id": "case_06",
+      "x_px": 80,
+      "y_px": 316,
+      "u_px": 0.522906,
+      "v_px": 0.964544
+    },
+    "q27": {
+      "case_id": "case_06",
+      "x_px": 184,
+      "y_px": 116,
+      "u_px": 0.87641,
+      "v_px": 1.39966
+    },
+    "q28": {
+      "case_id": "case_06",
+      "x_px": 248,
+      "y_px": 372,
+      "u_px": 0.469703,
+      "v_px": 1.461223
+    },
+    "q29": {
+      "case_id": "case_06",
+      "x_px": 340,
+      "y_px": 260,
+      "u_px": 0.665736,
+      "v_px": 1.842383
+    },
+    "q30": {
+      "case_id": "case_06",
+      "x_px": 436,
+      "y_px": 168,
+      "u_px": 0.818291,
+      "v_px": 2.162205
+    }
+  },
+  "gauge_strains": {
+    "case_01": {
+      "eps_xx": 0.0004749,
+      "eps_yy": -0.0010352,
+      "gamma_xy": 0.0047745
+    },
+    "case_02": {
+      "eps_xx": 0.0001174,
+      "eps_yy": -0.0004,
+      "gamma_xy": 0.0010049
+    },
+    "case_03": {
+      "eps_xx": 0.0015264,
+      "eps_yy": -0.0021686,
+      "gamma_xy": 0.0144717
+    },
+    "case_04": {
+      "eps_xx": 0.0002281,
+      "eps_yy": -0.0008019,
+      "gamma_xy": 0.0026086
+    },
+    "case_05": {
+      "eps_xx": 0.0009284,
+      "eps_yy": -0.0015426,
+      "gamma_xy": 0.008143
+    },
+    "case_06": {
+      "eps_xx": 0.0001731,
+      "eps_yy": -0.0006507,
+      "gamma_xy": 0.001805
+    }
+  },
+  "ascending_load_order": [
+    "case_02",
+    "case_06",
+    "case_04",
+    "case_01",
+    "case_05",
+    "case_03"
+  ]
+}

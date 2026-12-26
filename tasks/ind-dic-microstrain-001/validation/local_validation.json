@@ -1,0 +1,233 @@
+{
+  "task_id": "ind-dic-microstrain-001",
+  "validated_at_utc": "2026-12-25T15:35:00Z",
+  "source_provenance": {
+    "doi": "10.5281/zenodo.25243272",
+    "archive_name": "fe_seed0.zip",
+    "archive_sha256": "859891831259f317b017794a942951b51d14c22afcc2bb658036d82ef5cc1705",
+    "license": "CC-BY-4.0",
+    "sha256_verified_against_zenodo_sha256sums": true
+  },
+  "task_toml_validation": {
+    "valid": true,
+    "schema_version": "1.4",
+    "name": "vle/ind-dic-microstrain-001"
+  },
+  "assets_summary": {
+    "file_count": 8,
+    "total_bytes": 959875,
+    "total_mb": 0.9599,
+    "under_25mb_limit": true,
+    "files": {
+      "case_01.png": {
+        "size_bytes": 136436,
+        "sha256": "c9b1c1e76d1c6953a68175c2d59191c1bc98af660d7901e62773552cb31f9dac",
+        "resolution": "512x480",
+        "mode": "L"
+      },
+      "case_02.png": {
+        "size_bytes": 136766,
+        "sha256": "1560cda32be1b0bb6dabe771822f1c9b9219a7e2fc079c5ef725d119ddc96757",
+        "resolution": "512x480",
+        "mode": "L"
+      },
+      "case_03.png": {
+        "size_bytes": 136251,
+        "sha256": "f4477486193c426ca87252bd4b43e54d6154cb064186355c3bb3f64a7caaeb53",
+        "resolution": "512x480",
+        "mode": "L"
+      },
+      "case_04.png": {
+        "size_bytes": 136584,
+        "sha256": "c69f3fcfc9e38e2232421f2e6fcdd334fef08c32ebc9a14dd165a5380fa3f2fb",
+        "resolution": "512x480",
+        "mode": "L"
+      },
+      "case_05.png": {
+        "size_bytes": 136379,
+        "sha256": "8fee9607d2d52a892ce493178527aac2b681cefe0cd0d957d3769e88e71260ea",
+        "resolution": "512x480",
+        "mode": "L"
+      },
+      "case_06.png": {
+        "size_bytes": 136737,
+        "sha256": "f0d20f7a2e951e4c94ae2c753ba7435aaf878ca68bded1e2a3b7f2c09ce164b7",
+        "resolution": "512x480",
+        "mode": "L"
+      },
+      "queries.json": {
+        "size_bytes": 3835,
+        "sha256": "589be73a5532d107d2c2b9b26c8713c1ae39ac761c3f73f07f34befd120f4265"
+      },
+      "reference.png": {
+        "size_bytes": 136887,
+        "sha256": "34fda2d6c2236aadd4f04a516d42d7312a4441a07696bc7a4386edd06c7bd46a",
+        "resolution": "512x480",
+        "mode": "L"
+      }
+    }
+  },
+  "reference_solver": {
+    "expected": 1,
+    "reward": 1,
+    "runtime_sec": 1.242,
+    "metrics": {
+      "disp_mae_euclid_px": 0.004252,
+      "disp_rmse_euclid_px": 0.004865,
+      "disp_max_euclid_px": 0.010303,
+      "disp_worst_query_id": "q15",
+      "strain_mae_abs": 1.18e-05,
+      "strain_rmse_abs": 2.02e-05,
+      "strain_comp_max_abs": {
+        "eps_xx": 1.06e-05,
+        "eps_yy": 1.96e-05,
+        "gamma_xy": 6.92e-05
+      },
+      "strain_comp_mae_abs": {
+        "eps_xx": 3.7e-06,
+        "eps_yy": 7.8e-06,
+        "gamma_xy": 2.38e-05
+      },
+      "load_order_exact": true,
+      "load_order_kendall_tau": 1.0
+    }
+  },
+  "alternative_subpixel_solver": {
+    "expected": 1,
+    "reward": 1,
+    "disp_mae_px": 0.053939,
+    "disp_max_px": 0.157238,
+    "strain_mae_abs": 0.0001708
+  },
+  "control_tests_summary": {
+    "total_tests": 13,
+    "all_passed": true,
+    "positive_controls_passed": 3,
+    "negative_controls_passed": 10,
+    "details": {
+      "exact_gt": {
+        "expected": 1,
+        "reward": 1,
+        "disp_mae_px": 0.0
+      },
+      "reference_solver": {
+        "expected": 1,
+        "reward": 1,
+        "runtime_sec": 1.242,
+        "metrics": {
+          "disp_mae_euclid_px": 0.004252,
+          "disp_rmse_euclid_px": 0.004865,
+          "disp_max_euclid_px": 0.010303,
+          "disp_worst_query_id": "q15",
+          "strain_mae_abs": 1.18e-05,
+          "strain_rmse_abs": 2.02e-05,
+          "strain_comp_max_abs": {
+            "eps_xx": 1.06e-05,
+            "eps_yy": 1.96e-05,
+            "gamma_xy": 6.92e-05
+          },
+          "strain_comp_mae_abs": {
+            "eps_xx": 3.7e-06,
+            "eps_yy": 7.8e-06,
+            "gamma_xy": 2.38e-05
+          },
+          "load_order_exact": true,
+          "load_order_kendall_tau": 1.0
+        }
+      },
+      "alt_zncc_parabolic": {
+        "expected": 1,
+        "reward": 1,
+        "disp_mae_px": 0.053939,
+        "disp_max_px": 0.157238,
+        "strain_mae_abs": 0.0001708
+      },
+      "neg_integer_only": {
+        "expected": 0,
+        "reward": 0,
+        "disp_mae_px": 0.412435,
+        "disp_max_px": 0.717173,
+        "strain_mae_abs": 0.0009213,
+        "failures": [
+          "Max displacement Euclidean error 0.717173 px (at q12) exceeds tolerance 0.2 px",
+          "Displacement Euclidean MAE 0.412435 px exceeds tolerance 0.1 px",
+          "Max |eps_yy| error 0.0008421 exceeds tolerance 0.0008",
+          "Max |gamma_xy| error 0.0055423 exceeds tolerance 0.0012",
+          "Overall strain MAE 0.0009213 exceeds tolerance 0.0005",
+          "ascending_load_order mismatch: got ['case_02', 'case_04', 'case_01', 'case_06', 'case_05', 'case_03'], expected ['case_02', 'case_06', 'case_04', 'case_01', 'case_05', 'case_03'] (Kendall tau=0.7333)"
+        ]
+      },
+      "neg_zero_baseline": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Max displacement Euclidean error 9.507056 px (at q15) exceeds tolerance 0.2 px",
+          "Displacement Euclidean MAE 3.855966 px exceeds tolerance 0.1 px",
+          "Max |eps_xx| error 0.0015264 exceeds tolerance 0.0008",
+          "Max |eps_yy| error 0.0021686 exceeds tolerance 0.0008",
+          "Max |gamma_xy| error 0.0144717 exceeds tolerance 0.0012",
+          "Overall strain MAE 0.0023808 exceeds tolerance 0.0005",
+          "ascending_load_order mismatch: got ['case_01', 'case_02', 'case_03', 'case_04', 'case_05', 'case_06'], expected ['case_02', 'case_06', 'case_04', 'case_01', 'case_05', 'case_03'] (Kendall tau=-0.0667)"
+        ]
+      },
+      "neg_wrong_sign": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Max displacement Euclidean error 19.014111 px (at q15) exceeds tolerance 0.2 px",
+          "Displacement Euclidean MAE 7.711932 px exceeds tolerance 0.1 px"
+        ]
+      },
+      "neg_tensor_shear": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Max |gamma_xy| error 0.0072359 exceeds tolerance 0.0012",
+          "Overall strain MAE 0.0009113 exceeds tolerance 0.0005"
+        ]
+      },
+      "neg_disp_oot_jitter": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Max displacement Euclidean error 0.250000 px (at q01) exceeds tolerance 0.2 px"
+        ]
+      },
+      "neg_strain_oot": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Max |gamma_xy| error 0.0015000 exceeds tolerance 0.0012"
+        ]
+      },
+      "neg_permuted_order": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "ascending_load_order mismatch: got ['case_06', 'case_02', 'case_04', 'case_01', 'case_05', 'case_03'], expected ['case_02', 'case_06', 'case_04', 'case_01', 'case_05', 'case_03'] (Kendall tau=0.8667)"
+        ]
+      },
+      "neg_duplicate_keys": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Invalid JSON: Duplicate JSON key detected: 'q01'"
+        ]
+      },
+      "neg_nan_value": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Invalid JSON: Non-standard JSON constant not allowed: 'NaN'"
+        ]
+      },
+      "neg_missing_file": {
+        "expected": 0,
+        "reward": 0,
+        "failures": [
+          "Missing answer file: /tmp/oacp-501/d35a704f/run-cyBdaP/vle_dic_ctrl_rthtiyu2/does_not_exist.json"
+        ]
+      }
+    }
+  }
+}

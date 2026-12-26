@@ -1,0 +1,52 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-dic-microstrain-001"
+version = "0.1.0"
+description = "Sub-pixel 2D Digital Image Correlation (DIC) metrology of micro-displacements, full 2D engineering strain tensors, and blind load-step ordering on six visually indistinguishable S355MC steel surface speckle states"
+keywords = [
+    "vle",
+    "superhuman-vision",
+    "industrial-engineering",
+    "digital-image-correlation",
+    "sub-pixel-metrology",
+    "micro-strain",
+    "solid-mechanics",
+    "micro-perception",
+    "D04",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.25243272:fe_seed0"
+source_url = "https://zenodo.org/records/25243272/files/fe_seed0.zip"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 7
+image_resolution = "512x480"
+reward_rule = "binary pass/fail {0, 1}: 1 iff strict JSON schema passes with no duplicate keys or non-finite values, all 30 queried speckle ROI displacement vectors achieve Euclidean error <= 0.20 px with overall MAE <= 0.10 px, all 6 blind cases achieve gauge-region engineering strain error <= 0.0008 (eps_xx, eps_yy) and <= 0.0012 (gamma_xy) with overall strain MAE <= 0.0005, and ascending_load_order exactly matches the true 6-case deformation sequence"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
