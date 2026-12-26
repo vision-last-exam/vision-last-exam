@@ -49,6 +49,11 @@ def main() -> int:
         return 0
 
     pred_map = {k.strip(): v.strip() for k, v in pred_raw.items()}
+    if len(pred_map) != len(pred_raw):
+        write_outputs(args.reward, args.report, 0, {
+            "pass": False, "error": "Duplicate assignment keys after whitespace normalization."
+        })
+        return 0
     if set(pred_map.keys()) != set(gt_map.keys()):
         write_outputs(args.reward, args.report, 0, {"pass": False, "error": f"'assignments' keys must match {sorted(gt_map.keys())}."})
         return 0
