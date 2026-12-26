@@ -1,0 +1,23 @@
+Third-party material in comm-arabic-concordance-001
+
+Manuscript images
+Bibliothèque universitaire des langues et civilisations (BULAC), Paris
+Aḥmad ibn Yaḥyá al-Wansharīsī, al-Miʿyār al-Muʿrib, 1786 copy
+MS.ARA.1943, scans 311387 and 311388
+https://bina.bulac.fr/s/bina/ark:/73193/b5x6qh
+https://bina.bulac.fr/iiif/2/150393/manifest
+Public Domain Mark 1.0
+https://creativecommons.org/publicdomain/mark/1.0/
+
+Transcription
+RASAM 2, GIS MOMM, DISTAM, Calfa and BULAC
+https://github.com/calfa-co/rasam-dataset/tree/c670eb6e6b3292899873d8b98c6575b8defce96f
+Apache License, Version 2.0 (full text in authoring/README.md)
+
+Changes
+The two main text blocks were cropped, converted to grayscale and
+encoded as JPEG. The second crop was resampled. The task derives
+line references for 14 queries from normalized PAGE XML transcriptions.
+The source XML files are not distributed with the task. The Public
+Domain Mark applies to the images, separately from the annotation
+license. See authoring/README.md for source links and crop coordinates.
