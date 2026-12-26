@@ -32,3 +32,5 @@ Example format:
   }
 }
 ```
+
+All five estimated speeds must be within 5% of their respective reference speeds, inclusive.

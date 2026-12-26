@@ -18,3 +18,5 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
 ```
 
 Each value must be a non-negative number representing the estimated speed in km/h at that timestamp.
+
+All five estimated speeds must be within 5% of their respective reference speeds, inclusive.

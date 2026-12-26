@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic verifier for trans-rail-speed-001."""
 import argparse
+from decimal import Decimal
 import json
 import math
 import sys
@@ -17,10 +18,13 @@ def score_rel_error(rel_err: float) -> float:
 
 
 def parse_nonneg_number(val):
-    if isinstance(val, bool) or not isinstance(val, (int, float)):
+    if isinstance(val, bool) or not isinstance(val, (int, float, Decimal)):
         return None
-    f = float(val)
-    if not math.isfinite(f) or f < 0.0:
+    try:
+        f = float(val)
+    except OverflowError:
+        return None
+    if not math.isfinite(f) or val < 0:
         return None
     return f
 
@@ -49,11 +53,12 @@ def main() -> int:
         "error": None,
     }
 
+    within_limits = []
     if not args.pred.exists():
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(args.pred.read_text(encoding="utf-8"), parse_float=Decimal)
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
@@ -81,6 +86,10 @@ def main() -> int:
                 for k in ordered_keys:
                     gt_v = gt_speeds[k]
                     pred_v = parsed[k]
+                    # Compare submitted decimals to the inclusive limits before display rounding.
+                    ref = Decimal(str(gt_v))
+                    tolerance = ref * Decimal("0.05")
+                    within_limits.append(ref - tolerance <= raw_map[k] <= ref + tolerance)
                     abs_err = abs(pred_v - gt_v)
                     rel_err = abs_err / gt_v
                     sc = score_rel_error(rel_err)
@@ -104,8 +113,7 @@ def main() -> int:
 
     # VLE_BINARY_PASS_GATE
     report["continuous_score"] = report["reward"]
-    _pts = report.get("per_timestamp") or {}
-    report["passed"] = bool(report.get("valid_format") and len(_pts) == len(ordered_keys) and all(v["rel_error"] <= 0.05 for v in _pts.values()))
+    report["passed"] = bool(report["valid_format"] and all(within_limits))
     report["reward"] = 1 if report["passed"] else 0
 
     args.reward.parent.mkdir(parents=True, exist_ok=True)
