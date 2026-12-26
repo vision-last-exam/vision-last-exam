@@ -1,0 +1,13 @@
+Third-Party Dataset Notice for trans-drone-3dtrack-001
+
+Source Dataset:
+  Title: DPJAIT DATASET - Multimodal Dataset for Indoor 3D Drone Tracking
+  Authors: Jakub Rosner, Tomasz Krzeszowski, Adam Switonski, Henryk Josinski, Wojciech Lindenheim-Locher, Michal Zielinski, Grzegorz Paleta, Marcin Paszkuta, Konrad Wojciechowski (Rzeszow University of Technology, Silesian University of Technology, Polish-Japanese Academy of Information Technology)
+  Platform: Zenodo
+  DOI / Identifier: 10.5281/zenodo.14748573
+  Reference Paper: Rosner et al., "Multimodal dataset for indoor 3D drone tracking challenge", Scientific Data, 2024
+  License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Modifications for Benchmark Packaging:
+  - Extracted a synchronized 300-frame (12.00 s at 25.0 fps) 4-UAV flight segment from `Real_Data/R12_D4` across the two front-facing wide-baseline corner cameras (`55260362` -> `cam_right.mp4`, `61016180` -> `cam_left.mp4`).
+  - Cropped both viewports to `1920 x 720` (`x in [0, 1920), y in [336, 1056)`) with shifted principal point `(cx, cy)` to ensure strict zero human presence (`strict_zero_face`), stripped audio and container metadata, and formatted Vicon-synchronized stereo camera matrices in `stereo_calibration.json`.
