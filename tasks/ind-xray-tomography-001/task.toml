@@ -1,0 +1,57 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-xray-tomography-001"
+version = "0.1.0"
+description = "Fan-beam X-ray computed tomography (CT) reconstruction and internal structural metrology from three blind, arbitrarily rotated 16-bit experimental laboratory sinograms without a precomputed system matrix."
+keywords = [
+    "vle",
+    "superhuman-vision",
+    "industrial-engineering",
+    "computed-tomography",
+    "x-ray-ct",
+    "fan-beam-fbp",
+    "inverse-radon",
+    "non-destructive-testing",
+    "super-decoding",
+    "D04",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.1254204;10.5281/zenodo.1254206;10.5281/zenodo.1254210"
+source_urls = [
+    "https://zenodo.org/records/1254204",
+    "https://zenodo.org/records/1254206",
+    "https://zenodo.org/records/1254210",
+]
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 3
+image_resolution = "2221x360,2282x400,2238x360"
+reward_rule = "Binary all-or-nothing reward {0, 1}: 1 iff strict JSON schema passes (no symlinks, oversized file, duplicate keys, or non-finite values) and all 49 physical CT metrology checks across all 3 blind rotated specimens pass simultaneously against high-resolution full-projection reference reconstructions (cross-verified with official FIPS ground-truth reconstructions): exact inclusion-cluster, interior-lobe, and major-cavity counts; exact attenuation-extremum cluster ranks; sub-millimeter to 1.2 mm Euclidean centroid and protrusion-tip accuracy; orientation and directed-azimuth accuracy within 3.0-4.0 deg; and cross-sectional area, distance, porosity, and linear attenuation coefficient accuracy."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
