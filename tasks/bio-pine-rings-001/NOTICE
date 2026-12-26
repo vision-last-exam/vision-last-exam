@@ -1,0 +1,12 @@
+UruDendro, a public dataset of 64 cross-section images and manual annual
+ring delineations of Pinus taeda L. (v1), by Henry Marichal, Diego Passarella,
+Christine Lucas, Veronica Casaravilla, Maria Noel Rocha Galli, Ambite Serrana,
+Ludmila Profumo and Gregory Randall.
+https://doi.org/10.5281/zenodo.15110647
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The L02b background-masked PNG is renamed without pixel changes. The task
+uses the supplied pith, selected boundary polygons from three annotations,
+four new probe coordinates and derived area and distance measurements.
+No endorsement is implied.

@@ -1,0 +1,23 @@
+{
+  "client": "Claude Code CLI 2.1.341 (high effort requested, no tools, one user turn, fresh conversation)",
+  "trials": [
+    {
+      "model": "claude-opus-5-6",
+      "stop": "end_turn",
+      "stream_starts": 1,
+      "response": "{\"order\":\"ADCB\",\"radii\":{\"A\":622,\"B\":629,\"C\":299,\"D\":399}}",
+      "report": {
+        "valid_format": true,
+        "correct_order": false,
+        "correct_radii": 1,
+        "reward": 0
+      }
+    }
+  ],
+  "sha256": {
+    "instruction.md": "d34e3455c70fde9440517b58a0a7fa4bbb2f9fb0cc346213399daadf18be8c2c",
+    "probes.json": "70af3c558f1803edbe204f0fed353702e95f9d9464b64b006135a40ecb564a1b",
+    "scan.png": "081d81333daedae4219f8d05c8ff0bd760841c3769217dfb98a0a087551b2c68"
+  },
+  "inline_note": "The file contents are provided inline below. You have no file system, tools or internet access. Return the contents of answer.json as your entire final answer, with your best estimates. No explanation or markdown."
+}
