@@ -1,0 +1,33 @@
+schema_version="1.4"
+artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
+[task]
+name="vle/comm-arabic-concordance-001"
+version="0.1.0"
+description="Recover a two-leaf concordance in a Maghrebi Arabic codex"
+keywords=["vle","real","D11","comm"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D11 Human Communication"
+capability="II. Hyper-Capacity"
+modality="multi_image"
+source_platform="BULAC BiNA / RASAM 2"
+source_id="MS.ARA.1943-311387-311388-c670eb6"
+source_license="PDM-1.0 images / Apache-2.0 annotations"
+face_policy="strict_zero_face"
+audio_removed=true
+image_count=2
+image_resolution="1550x2550..1573x2642"
+reward_rule="At most two missing or extra query-page-line associations over a 14-entry paired manuscript concordance."
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"
