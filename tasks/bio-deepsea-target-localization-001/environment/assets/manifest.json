@@ -1,0 +1,303 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "clips": [
+    {
+      "id": "A",
+      "scene": "benthic",
+      "frames": [
+        {
+          "id": "A00",
+          "image": "frames/A_00.jpg",
+          "elapsed_sec": 0.0
+        },
+        {
+          "id": "A01",
+          "image": "frames/A_01.jpg",
+          "elapsed_sec": 0.5
+        },
+        {
+          "id": "A02",
+          "image": "frames/A_02.jpg",
+          "elapsed_sec": 1.0
+        },
+        {
+          "id": "A03",
+          "image": "frames/A_03.jpg",
+          "elapsed_sec": 1.5
+        },
+        {
+          "id": "A04",
+          "image": "frames/A_04.jpg",
+          "elapsed_sec": 2.0
+        },
+        {
+          "id": "A05",
+          "image": "frames/A_05.jpg",
+          "elapsed_sec": 2.5
+        },
+        {
+          "id": "A06",
+          "image": "frames/A_06.jpg",
+          "elapsed_sec": 3.0
+        },
+        {
+          "id": "A07",
+          "image": "frames/A_07.jpg",
+          "elapsed_sec": 3.5
+        },
+        {
+          "id": "A08",
+          "image": "frames/A_08.jpg",
+          "elapsed_sec": 4.0
+        },
+        {
+          "id": "A09",
+          "image": "frames/A_09.jpg",
+          "elapsed_sec": 4.5
+        },
+        {
+          "id": "A10",
+          "image": "frames/A_10.jpg",
+          "elapsed_sec": 5.0
+        },
+        {
+          "id": "A11",
+          "image": "frames/A_11.jpg",
+          "elapsed_sec": 5.5
+        },
+        {
+          "id": "A12",
+          "image": "frames/A_12.jpg",
+          "elapsed_sec": 6.0
+        },
+        {
+          "id": "A13",
+          "image": "frames/A_13.jpg",
+          "elapsed_sec": 6.5
+        },
+        {
+          "id": "A14",
+          "image": "frames/A_14.jpg",
+          "elapsed_sec": 7.0
+        },
+        {
+          "id": "A15",
+          "image": "frames/A_15.jpg",
+          "elapsed_sec": 7.5
+        },
+        {
+          "id": "A16",
+          "image": "frames/A_16.jpg",
+          "elapsed_sec": 8.0
+        },
+        {
+          "id": "A17",
+          "image": "frames/A_17.jpg",
+          "elapsed_sec": 8.5
+        },
+        {
+          "id": "A18",
+          "image": "frames/A_18.jpg",
+          "elapsed_sec": 9.0
+        },
+        {
+          "id": "A19",
+          "image": "frames/A_19.jpg",
+          "elapsed_sec": 9.5
+        },
+        {
+          "id": "A20",
+          "image": "frames/A_20.jpg",
+          "elapsed_sec": 10.0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "scene": "benthic",
+      "frames": [
+        {
+          "id": "B00",
+          "image": "frames/B_00.jpg",
+          "elapsed_sec": 0.0
+        },
+        {
+          "id": "B01",
+          "image": "frames/B_01.jpg",
+          "elapsed_sec": 1.5
+        },
+        {
+          "id": "B02",
+          "image": "frames/B_02.jpg",
+          "elapsed_sec": 2.0
+        },
+        {
+          "id": "B03",
+          "image": "frames/B_03.jpg",
+          "elapsed_sec": 3.0
+        },
+        {
+          "id": "B04",
+          "image": "frames/B_04.jpg",
+          "elapsed_sec": 4.0
+        },
+        {
+          "id": "B05",
+          "image": "frames/B_05.jpg",
+          "elapsed_sec": 4.5
+        },
+        {
+          "id": "B06",
+          "image": "frames/B_06.jpg",
+          "elapsed_sec": 6.0
+        },
+        {
+          "id": "B07",
+          "image": "frames/B_07.jpg",
+          "elapsed_sec": 7.5
+        },
+        {
+          "id": "B08",
+          "image": "frames/B_08.jpg",
+          "elapsed_sec": 8.0
+        },
+        {
+          "id": "B09",
+          "image": "frames/B_09.jpg",
+          "elapsed_sec": 9.0
+        },
+        {
+          "id": "B10",
+          "image": "frames/B_10.jpg",
+          "elapsed_sec": 9.966666666666667
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "scene": "midwater",
+      "frames": [
+        {
+          "id": "C00",
+          "image": "frames/C_00.jpg",
+          "elapsed_sec": 0.0
+        },
+        {
+          "id": "C01",
+          "image": "frames/C_01.jpg",
+          "elapsed_sec": 0.25
+        },
+        {
+          "id": "C02",
+          "image": "frames/C_02.jpg",
+          "elapsed_sec": 0.5
+        },
+        {
+          "id": "C03",
+          "image": "frames/C_03.jpg",
+          "elapsed_sec": 0.75
+        },
+        {
+          "id": "C04",
+          "image": "frames/C_04.jpg",
+          "elapsed_sec": 1.0
+        },
+        {
+          "id": "C05",
+          "image": "frames/C_05.jpg",
+          "elapsed_sec": 1.25
+        },
+        {
+          "id": "C06",
+          "image": "frames/C_06.jpg",
+          "elapsed_sec": 1.5
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "scene": "midwater",
+      "frames": [
+        {
+          "id": "D00",
+          "image": "frames/D_00.jpg",
+          "elapsed_sec": 0.0
+        },
+        {
+          "id": "D01",
+          "image": "frames/D_01.jpg",
+          "elapsed_sec": 0.25
+        },
+        {
+          "id": "D02",
+          "image": "frames/D_02.jpg",
+          "elapsed_sec": 0.5
+        },
+        {
+          "id": "D03",
+          "image": "frames/D_03.jpg",
+          "elapsed_sec": 0.75
+        },
+        {
+          "id": "D04",
+          "image": "frames/D_04.jpg",
+          "elapsed_sec": 1.0
+        },
+        {
+          "id": "D05",
+          "image": "frames/D_05.jpg",
+          "elapsed_sec": 1.25
+        },
+        {
+          "id": "D06",
+          "image": "frames/D_06.jpg",
+          "elapsed_sec": 1.5
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "scene": "midwater",
+      "frames": [
+        {
+          "id": "E00",
+          "image": "frames/E_00.jpg",
+          "elapsed_sec": 0.0
+        },
+        {
+          "id": "E01",
+          "image": "frames/E_01.jpg",
+          "elapsed_sec": 0.25
+        },
+        {
+          "id": "E02",
+          "image": "frames/E_02.jpg",
+          "elapsed_sec": 0.5
+        },
+        {
+          "id": "E03",
+          "image": "frames/E_03.jpg",
+          "elapsed_sec": 0.75
+        },
+        {
+          "id": "E04",
+          "image": "frames/E_04.jpg",
+          "elapsed_sec": 1.0
+        },
+        {
+          "id": "E05",
+          "image": "frames/E_05.jpg",
+          "elapsed_sec": 1.25
+        },
+        {
+          "id": "E06",
+          "image": "frames/E_06.jpg",
+          "elapsed_sec": 1.5
+        }
+      ]
+    }
+  ]
+}

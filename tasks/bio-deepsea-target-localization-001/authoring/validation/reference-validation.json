@@ -1,0 +1,59 @@
+{
+  "validation_kind": "local image-only reference replay (Harbor container not launched)",
+  "runtime_sec": 11.219,
+  "reference_checks": 166,
+  "reference_reward": 1,
+  "visible_checks": 161,
+  "absent_checks": 5,
+  "minimum_visible_iou": 0.5357837006228352,
+  "max_center_fraction_of_allowed_tolerance": 0.8540563043478197,
+  "baselines": {
+    "global": {
+      "checks_passed": 2,
+      "reward": 0
+    },
+    "constant": {
+      "checks_passed": 1,
+      "reward": 0
+    }
+  },
+  "negative_controls": {
+    "wrong-localization": {
+      "checks_passed": 165,
+      "reward": 0
+    },
+    "missing-frame": {
+      "checks_passed": 165,
+      "reward": 0
+    },
+    "false-absent": {
+      "checks_passed": 165,
+      "reward": 0
+    },
+    "false-visible": {
+      "checks_passed": 165,
+      "reward": 0
+    },
+    "outside-image": {
+      "checks_passed": 165,
+      "reward": 0
+    },
+    "extra-root": {
+      "checks_passed": 0,
+      "reward": 0
+    },
+    "blank": {
+      "checks_passed": 0,
+      "reward": 0
+    }
+  },
+  "source_raw_annotation_hashes_verified": 2,
+  "source_frame_hashes_verified": 53,
+  "source_target_checks": 166,
+  "frozen_solver_input_files": 56,
+  "python": "3.10.1",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "opencv": "5.1.0",
+  "opencv_package": "5.1.0.95"
+}

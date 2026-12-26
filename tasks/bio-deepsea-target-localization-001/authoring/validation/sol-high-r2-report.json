@@ -1,0 +1,2536 @@
+{
+  "checks_total": 166,
+  "checks_passed": 163,
+  "reward": 0,
+  "schema_ok": true,
+  "measurements": [
+    {
+      "query": "AT01",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8283910335097607,
+      "center_error_xy": [
+        1.8750000000000355,
+        2.4550000000000125
+      ],
+      "center_tolerance_xy": [
+        10.0425,
+        12.0775
+      ]
+    },
+    {
+      "query": "AT01",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.867100727690541,
+      "center_error_xy": [
+        0.6900000000000546,
+        1.8699999999999832
+      ],
+      "center_tolerance_xy": [
+        11.25,
+        11.575
+      ]
+    },
+    {
+      "query": "AT01",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9368324699352446,
+      "center_error_xy": [
+        0.7199999999999633,
+        0.4250000000000149
+      ],
+      "center_tolerance_xy": [
+        11.285,
+        11.2175
+      ]
+    },
+    {
+      "query": "AT01",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.902201713583267,
+      "center_error_xy": [
+        1.5750000000000348,
+        0.8849999999999802
+      ],
+      "center_tolerance_xy": [
+        13.3175,
+        12.1825
+      ]
+    },
+    {
+      "query": "AT01",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9181250000000001,
+      "center_error_xy": [
+        0.8950000000000493,
+        0.5350000000000144
+      ],
+      "center_tolerance_xy": [
+        14.7875,
+        12.7125
+      ]
+    },
+    {
+      "query": "AT01",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7634135693254951,
+      "center_error_xy": [
+        5.53000000000004,
+        1.5850000000000186
+      ],
+      "center_tolerance_xy": [
+        15.9,
+        13.6775
+      ]
+    },
+    {
+      "query": "AT01",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8215489715328709,
+      "center_error_xy": [
+        3.6399999999999793,
+        1.3049999999999855
+      ],
+      "center_tolerance_xy": [
+        16.505,
+        13.9175
+      ]
+    },
+    {
+      "query": "AT02",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9188272637131162,
+      "center_error_xy": [
+        0.2599999999999909,
+        2.150000000000027
+      ],
+      "center_tolerance_xy": [
+        23.03,
+        16.535
+      ]
+    },
+    {
+      "query": "AT02",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7871620416319842,
+      "center_error_xy": [
+        5.7350000000000065,
+        2.9099999999999824
+      ],
+      "center_tolerance_xy": [
+        24.4725,
+        16.835
+      ]
+    },
+    {
+      "query": "AT02",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8610552430389047,
+      "center_error_xy": [
+        4.265000000000001,
+        0.8299999999999983
+      ],
+      "center_tolerance_xy": [
+        26.1175,
+        17.93
+      ]
+    },
+    {
+      "query": "AT02",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9520780431297651,
+      "center_error_xy": [
+        1.660000000000018,
+        0.3049999999999997
+      ],
+      "center_tolerance_xy": [
+        28.41,
+        18.6275
+      ]
+    },
+    {
+      "query": "AT02",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9581754689793642,
+      "center_error_xy": [
+        0.3300000000000196,
+        1.1999999999999744
+      ],
+      "center_tolerance_xy": [
+        31.325,
+        20.335
+      ]
+    },
+    {
+      "query": "AT02",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9082157006391544,
+      "center_error_xy": [
+        3.1049999999999898,
+        0.18999999999999062
+      ],
+      "center_tolerance_xy": [
+        34.1875,
+        20.535
+      ]
+    },
+    {
+      "query": "AT02",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9455141610185852,
+      "center_error_xy": [
+        2.8999999999999915,
+        0.6750000000000469
+      ],
+      "center_tolerance_xy": [
+        37.135,
+        20.3625
+      ]
+    },
+    {
+      "query": "AT03",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8171500630517023,
+      "center_error_xy": [
+        0.5,
+        1.5
+      ],
+      "center_tolerance_xy": [
+        15.0,
+        13.5
+      ]
+    },
+    {
+      "query": "AT03",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7758246527777778,
+      "center_error_xy": [
+        1.5,
+        1.5
+      ],
+      "center_tolerance_xy": [
+        16.25,
+        13.75
+      ]
+    },
+    {
+      "query": "AT03",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8706697459584296,
+      "center_error_xy": [
+        2.5,
+        2.0
+      ],
+      "center_tolerance_xy": [
+        17.0,
+        15.0
+      ]
+    },
+    {
+      "query": "AT03",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8194070080862533,
+      "center_error_xy": [
+        1.0,
+        1.5
+      ],
+      "center_tolerance_xy": [
+        20.25,
+        14.25
+      ]
+    },
+    {
+      "query": "AT03",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6765036537380551,
+      "center_error_xy": [
+        4.5,
+        1.0
+      ],
+      "center_tolerance_xy": [
+        21.5,
+        14.5
+      ]
+    },
+    {
+      "query": "AT03",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.711400651465798,
+      "center_error_xy": [
+        5.0,
+        0.5
+      ],
+      "center_tolerance_xy": [
+        24.25,
+        15.0
+      ]
+    },
+    {
+      "query": "AT03",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8355699957621133,
+      "center_error_xy": [
+        4.0,
+        1.5
+      ],
+      "center_tolerance_xy": [
+        24.5,
+        16.25
+      ]
+    },
+    {
+      "query": "AT04",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9080332987634637,
+      "center_error_xy": [
+        0.1800000000000992,
+        0.8650000000000233
+      ],
+      "center_tolerance_xy": [
+        26.355,
+        26.9925
+      ]
+    },
+    {
+      "query": "AT04",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7077081859317136,
+      "center_error_xy": [
+        10.379999999999939,
+        0.5549999999999713
+      ],
+      "center_tolerance_xy": [
+        28.595,
+        26.3225
+      ]
+    },
+    {
+      "query": "AT04",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7815436676972396,
+      "center_error_xy": [
+        3.3049999999999997,
+        5.914999999999949
+      ],
+      "center_tolerance_xy": [
+        31.9025,
+        26.7425
+      ]
+    },
+    {
+      "query": "AT04",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6965041109958475,
+      "center_error_xy": [
+        8.694999999999993,
+        13.194999999999965
+      ],
+      "center_tolerance_xy": [
+        35.4675,
+        26.5175
+      ]
+    },
+    {
+      "query": "AT04",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true
+    },
+    {
+      "query": "AT04",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true
+    },
+    {
+      "query": "AT04",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true
+    },
+    {
+      "query": "AT05",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9309853270870074,
+      "center_error_xy": [
+        0.12999999999995993,
+        1.5999999999999943
+      ],
+      "center_tolerance_xy": [
+        19.105,
+        20.25
+      ]
+    },
+    {
+      "query": "AT05",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8446956295364251,
+      "center_error_xy": [
+        5.140000000000001,
+        1.5200000000000031
+      ],
+      "center_tolerance_xy": [
+        20.68,
+        18.99
+      ]
+    },
+    {
+      "query": "AT05",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6477396171874371,
+      "center_error_xy": [
+        13.604999999999997,
+        3.4399999999999977
+      ],
+      "center_tolerance_xy": [
+        22.6975,
+        20.28
+      ]
+    },
+    {
+      "query": "AT05",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8853333333333333,
+      "center_error_xy": [
+        0.0,
+        3.5
+      ],
+      "center_tolerance_xy": [
+        24.0,
+        20.75
+      ]
+    },
+    {
+      "query": "AT05",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9473203998707405,
+      "center_error_xy": [
+        1.8149999999999977,
+        0.625
+      ],
+      "center_tolerance_xy": [
+        26.9075,
+        21.5625
+      ]
+    },
+    {
+      "query": "AT05",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7303113553113553,
+      "center_error_xy": [
+        2.5,
+        9.5
+      ],
+      "center_tolerance_xy": [
+        27.5,
+        21.75
+      ]
+    },
+    {
+      "query": "AT05",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.782236344827586,
+      "center_error_xy": [
+        0.09000000000000341,
+        11.174999999999997
+      ],
+      "center_tolerance_xy": [
+        30.705,
+        23.0875
+      ]
+    },
+    {
+      "query": "AT06",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8984919815059406,
+      "center_error_xy": [
+        0.775000000000027,
+        0.47499999999997655
+      ],
+      "center_tolerance_xy": [
+        9.9725,
+        12.245
+      ]
+    },
+    {
+      "query": "AT06",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8890311505828602,
+      "center_error_xy": [
+        0.11500000000011923,
+        1.9449999999999825
+      ],
+      "center_tolerance_xy": [
+        10.065,
+        12.3175
+      ]
+    },
+    {
+      "query": "AT06",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8755542134626373,
+      "center_error_xy": [
+        1.8099999999999454,
+        1.2400000000000446
+      ],
+      "center_tolerance_xy": [
+        10.5625,
+        12.27
+      ]
+    },
+    {
+      "query": "AT06",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9662763188318042,
+      "center_error_xy": [
+        0.23000000000007148,
+        0.31500000000004036
+      ],
+      "center_tolerance_xy": [
+        11.9075,
+        12.2425
+      ]
+    },
+    {
+      "query": "AT06",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8355750681629608,
+      "center_error_xy": [
+        2.6949999999999186,
+        1.899999999999956
+      ],
+      "center_tolerance_xy": [
+        12.3025,
+        13.1125
+      ]
+    },
+    {
+      "query": "AT06",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7896997084904379,
+      "center_error_xy": [
+        3.499999999999936,
+        2.6750000000000043
+      ],
+      "center_tolerance_xy": [
+        12.215,
+        12.84
+      ]
+    },
+    {
+      "query": "AT06",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8307181862320014,
+      "center_error_xy": [
+        2.410000000000199,
+        2.710000000000033
+      ],
+      "center_tolerance_xy": [
+        13.8775,
+        13.435
+      ]
+    },
+    {
+      "query": "AT07",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.5458200903858796,
+      "center_error_xy": [
+        5.420000000000044,
+        8.560000000000002
+      ],
+      "center_tolerance_xy": [
+        12.11,
+        20.795
+      ]
+    },
+    {
+      "query": "AT07",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8983814673756827,
+      "center_error_xy": [
+        2.049999999999958,
+        1.0450000000000017
+      ],
+      "center_tolerance_xy": [
+        11.94,
+        21.0225
+      ]
+    },
+    {
+      "query": "AT07",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8511819765818776,
+      "center_error_xy": [
+        0.9799999999999507,
+        3.3000000000000043
+      ],
+      "center_tolerance_xy": [
+        12.6,
+        21.505
+      ]
+    },
+    {
+      "query": "AT07",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9016330734699382,
+      "center_error_xy": [
+        1.5199999999999925,
+        1.0300000000000011
+      ],
+      "center_tolerance_xy": [
+        13.37,
+        21.905
+      ]
+    },
+    {
+      "query": "AT07",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8540164472903139,
+      "center_error_xy": [
+        4.449999999999953,
+        0.4200000000000159
+      ],
+      "center_tolerance_xy": [
+        14.425,
+        22.155
+      ]
+    },
+    {
+      "query": "AT07",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8069262667443206,
+      "center_error_xy": [
+        0.24499999999999034,
+        3.5999999999999943
+      ],
+      "center_tolerance_xy": [
+        15.0075,
+        23.08
+      ]
+    },
+    {
+      "query": "AT07",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.917281017421348,
+      "center_error_xy": [
+        1.4050000000000438,
+        2.030000000000001
+      ],
+      "center_tolerance_xy": [
+        15.7725,
+        23.83
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A03",
+      "pass": false,
+      "visibility_ok": true,
+      "iou": 0.4820121951219512,
+      "center_error_xy": [
+        10.0,
+        12.5
+      ],
+      "center_tolerance_xy": [
+        15.5,
+        12.75
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A06",
+      "pass": false,
+      "visibility_ok": true,
+      "iou": 0.4723336006415397,
+      "center_error_xy": [
+        8.5,
+        12.5
+      ],
+      "center_tolerance_xy": [
+        15.5,
+        14.25
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8904865002547111,
+      "center_error_xy": [
+        1.2250000000000014,
+        1.0899999999999714
+      ],
+      "center_tolerance_xy": [
+        17.3875,
+        14.28
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8824009798780762,
+      "center_error_xy": [
+        0.38500000000004064,
+        3.0050000000000168
+      ],
+      "center_tolerance_xy": [
+        18.8475,
+        15.7625
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8981793351799168,
+      "center_error_xy": [
+        1.440000000000019,
+        1.6850000000000023
+      ],
+      "center_tolerance_xy": [
+        20.77,
+        16.4675
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8641670480480333,
+      "center_error_xy": [
+        3.335000000000015,
+        2.509999999999998
+      ],
+      "center_tolerance_xy": [
+        23.2375,
+        18.755
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.810399322894439,
+      "center_error_xy": [
+        2.8399999999999963,
+        5.17999999999995
+      ],
+      "center_tolerance_xy": [
+        24.02,
+        18.75
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8519807269529963,
+      "center_error_xy": [
+        0.32000000000003226,
+        0.03499999999998238
+      ],
+      "center_tolerance_xy": [
+        6.385,
+        8.8975
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6980676776571466,
+      "center_error_xy": [
+        1.5950000000000006,
+        1.6249999999999822
+      ],
+      "center_tolerance_xy": [
+        5.9225,
+        8.1975
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7986187571373247,
+      "center_error_xy": [
+        0.36499999999997357,
+        0.9800000000000146
+      ],
+      "center_tolerance_xy": [
+        6.5425,
+        8.435
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9043968544106614,
+      "center_error_xy": [
+        0.09499999999995445,
+        0.7199999999999669
+      ],
+      "center_tolerance_xy": [
+        7.5225,
+        9.03
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A15",
+      "pass": false,
+      "visibility_ok": true,
+      "iou": 0.4983164983164983,
+      "center_error_xy": [
+        4.0,
+        8.5
+      ],
+      "center_tolerance_xy": [
+        8.0,
+        9.25
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6574792488405724,
+      "center_error_xy": [
+        1.5950000000000557,
+        6.5500000000000504
+      ],
+      "center_tolerance_xy": [
+        8.3275,
+        11.115
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.5545408895265427,
+      "center_error_xy": [
+        0.8850000000000406,
+        10.059999999999945
+      ],
+      "center_tolerance_xy": [
+        8.4025,
+        11.5
+      ]
+    },
+    {
+      "query": "AT10",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6832185076202513,
+      "center_error_xy": [
+        3.1850000000000236,
+        2.0799999999999983
+      ],
+      "center_tolerance_xy": [
+        5.605,
+        9.07
+      ]
+    },
+    {
+      "query": "AT10",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8714626635728088,
+      "center_error_xy": [
+        1.4500000000000774,
+        0.5899999999999785
+      ],
+      "center_tolerance_xy": [
+        6.7675,
+        10.3725
+      ]
+    },
+    {
+      "query": "AT10",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8796093685131626,
+      "center_error_xy": [
+        0.8099999999999721,
+        0.7300000000000395
+      ],
+      "center_tolerance_xy": [
+        7.14,
+        10.855
+      ]
+    },
+    {
+      "query": "AT10",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8702363637031918,
+      "center_error_xy": [
+        0.23499999999986798,
+        1.0799999999999486
+      ],
+      "center_tolerance_xy": [
+        7.6425,
+        12.2375
+      ]
+    },
+    {
+      "query": "AT10",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.870074302060676,
+      "center_error_xy": [
+        1.1749999999999545,
+        1.6850000000000591
+      ],
+      "center_tolerance_xy": [
+        8.25,
+        12.25
+      ]
+    },
+    {
+      "query": "AT10",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7705624851817302,
+      "center_error_xy": [
+        0.15999999999992198,
+        4.454999999999995
+      ],
+      "center_tolerance_xy": [
+        9.5875,
+        13.1625
+      ]
+    },
+    {
+      "query": "AT10",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6725390802611659,
+      "center_error_xy": [
+        1.2499999999999716,
+        9.499999999999996
+      ],
+      "center_tolerance_xy": [
+        9.235,
+        12.2475
+      ]
+    },
+    {
+      "query": "AT11",
+      "frame": "A03",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7172384395804235,
+      "center_error_xy": [
+        5.839999999999993,
+        0.09000000000001407
+      ],
+      "center_tolerance_xy": [
+        10.99,
+        6.01
+      ]
+    },
+    {
+      "query": "AT11",
+      "frame": "A06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7881673837619353,
+      "center_error_xy": [
+        3.4400000000000155,
+        0.5150000000000183
+      ],
+      "center_tolerance_xy": [
+        11.99,
+        6.7675
+      ]
+    },
+    {
+      "query": "AT11",
+      "frame": "A09",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7926911484380694,
+      "center_error_xy": [
+        3.819999999999993,
+        1.2000000000000135
+      ],
+      "center_tolerance_xy": [
+        11.625,
+        7.42
+      ]
+    },
+    {
+      "query": "AT11",
+      "frame": "A12",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9034321884455229,
+      "center_error_xy": [
+        0.5799999999999841,
+        1.2300000000000004
+      ],
+      "center_tolerance_xy": [
+        12.375,
+        7.865
+      ]
+    },
+    {
+      "query": "AT11",
+      "frame": "A15",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8018964667257531,
+      "center_error_xy": [
+        2.904999999999987,
+        1.3050000000000228
+      ],
+      "center_tolerance_xy": [
+        12.3525,
+        7.8525
+      ]
+    },
+    {
+      "query": "AT11",
+      "frame": "A18",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8119094913149653,
+      "center_error_xy": [
+        0.5750000000000242,
+        1.1649999999999494
+      ],
+      "center_tolerance_xy": [
+        13.7375,
+        10.1175
+      ]
+    },
+    {
+      "query": "AT11",
+      "frame": "A20",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.677161539046667,
+      "center_error_xy": [
+        1.754999999999999,
+        3.270000000000028
+      ],
+      "center_tolerance_xy": [
+        11.5925,
+        12.025
+      ]
+    },
+    {
+      "query": "BT01",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9031491370678352,
+      "center_error_xy": [
+        2.119999999999976,
+        0.2949999999999733
+      ],
+      "center_tolerance_xy": [
+        19.795,
+        17.6325
+      ]
+    },
+    {
+      "query": "BT01",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8271284693877564,
+      "center_error_xy": [
+        0.7750000000000341,
+        1.8599999999999852
+      ],
+      "center_tolerance_xy": [
+        22.3425,
+        18.14
+      ]
+    },
+    {
+      "query": "BT01",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9145513257051363,
+      "center_error_xy": [
+        2.749999999999993,
+        0.2650000000000077
+      ],
+      "center_tolerance_xy": [
+        27.44,
+        18.7625
+      ]
+    },
+    {
+      "query": "BT01",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8689961545988255,
+      "center_error_xy": [
+        6.605000000000004,
+        1.1650000000000489
+      ],
+      "center_tolerance_xy": [
+        31.6325,
+        17.5475
+      ]
+    },
+    {
+      "query": "BT01",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true
+    },
+    {
+      "query": "BT02",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9572539165894854,
+      "center_error_xy": [
+        0.33500000000000085,
+        0.7900000000000205
+      ],
+      "center_tolerance_xy": [
+        15.6675,
+        17.22
+      ]
+    },
+    {
+      "query": "BT02",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9716625294341724,
+      "center_error_xy": [
+        0.3600000000000634,
+        0.05500000000000682
+      ],
+      "center_tolerance_xy": [
+        17.285,
+        18.4075
+      ]
+    },
+    {
+      "query": "BT02",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7493311500974649,
+      "center_error_xy": [
+        5.694999999999915,
+        2.0899999999999963
+      ],
+      "center_tolerance_xy": [
+        18.9475,
+        19.02
+      ]
+    },
+    {
+      "query": "BT02",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7700265399320315,
+      "center_error_xy": [
+        7.625000000000085,
+        2.1350000000000193
+      ],
+      "center_tolerance_xy": [
+        21.8575,
+        20.7325
+      ]
+    },
+    {
+      "query": "BT02",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.648719047619047,
+      "center_error_xy": [
+        12.390000000000036,
+        4.774999999999956
+      ],
+      "center_tolerance_xy": [
+        23.09,
+        22.8625
+      ]
+    },
+    {
+      "query": "BT03",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8965464295215606,
+      "center_error_xy": [
+        0.850000000000037,
+        1.0150000000000148
+      ],
+      "center_tolerance_xy": [
+        8.555,
+        10.0775
+      ]
+    },
+    {
+      "query": "BT03",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8630896088659644,
+      "center_error_xy": [
+        0.8049999999999997,
+        1.7200000000000166
+      ],
+      "center_tolerance_xy": [
+        10.3475,
+        10.88
+      ]
+    },
+    {
+      "query": "BT03",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9140830805128368,
+      "center_error_xy": [
+        0.7899999999999956,
+        1.4199999999999982
+      ],
+      "center_tolerance_xy": [
+        12.17,
+        12.135
+      ]
+    },
+    {
+      "query": "BT03",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6819591397849463,
+      "center_error_xy": [
+        1.5099999999999554,
+        3.4549999999999628
+      ],
+      "center_tolerance_xy": [
+        12.73,
+        11.8325
+      ]
+    },
+    {
+      "query": "BT03",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8389818912042866,
+      "center_error_xy": [
+        1.0100000000000406,
+        2.9250000000000043
+      ],
+      "center_tolerance_xy": [
+        14.91,
+        13.0275
+      ]
+    },
+    {
+      "query": "BT04",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8647493123495752,
+      "center_error_xy": [
+        3.460000000000008,
+        1.4899999999999949
+      ],
+      "center_tolerance_xy": [
+        16.86,
+        17.165
+      ]
+    },
+    {
+      "query": "BT04",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8801838095238121,
+      "center_error_xy": [
+        2.0850000000001003,
+        1.8800000000000097
+      ],
+      "center_tolerance_xy": [
+        19.8475,
+        19.79
+      ]
+    },
+    {
+      "query": "BT04",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8622353594080349,
+      "center_error_xy": [
+        0.12500000000002842,
+        0.1300000000000523
+      ],
+      "center_tolerance_xy": [
+        20.4225,
+        19.97
+      ]
+    },
+    {
+      "query": "BT04",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8507202912621363,
+      "center_error_xy": [
+        3.2649999999999935,
+        1.4049999999999514
+      ],
+      "center_tolerance_xy": [
+        23.0025,
+        21.4275
+      ]
+    },
+    {
+      "query": "BT04",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7704957822696169,
+      "center_error_xy": [
+        4.809999999999945,
+        0.5650000000000333
+      ],
+      "center_tolerance_xy": [
+        26.25,
+        23.0525
+      ]
+    },
+    {
+      "query": "BT05",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8585365853658536,
+      "center_error_xy": [
+        1.5,
+        0.5
+      ],
+      "center_tolerance_xy": [
+        9.0,
+        11.0
+      ]
+    },
+    {
+      "query": "BT05",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7494077607689567,
+      "center_error_xy": [
+        4.250000000000018,
+        1.5749999999999744
+      ],
+      "center_tolerance_xy": [
+        10.76,
+        12.2275
+      ]
+    },
+    {
+      "query": "BT05",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9166183685061831,
+      "center_error_xy": [
+        1.2550000000000026,
+        0.9900000000000091
+      ],
+      "center_tolerance_xy": [
+        12.4025,
+        12.875
+      ]
+    },
+    {
+      "query": "BT05",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9050181735131836,
+      "center_error_xy": [
+        2.6349999999999945,
+        0.20499999999996277
+      ],
+      "center_tolerance_xy": [
+        14.2475,
+        13.4575
+      ]
+    },
+    {
+      "query": "BT05",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9077299427960108,
+      "center_error_xy": [
+        1.6649999999999991,
+        1.190000000000044
+      ],
+      "center_tolerance_xy": [
+        15.6375,
+        13.495
+      ]
+    },
+    {
+      "query": "BT06",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.5351172863541219,
+      "center_error_xy": [
+        20.250000000000014,
+        11.51000000000002
+      ],
+      "center_tolerance_xy": [
+        29.21,
+        21.83
+      ]
+    },
+    {
+      "query": "BT06",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9101283596899487,
+      "center_error_xy": [
+        2.0400000000000063,
+        0.6600000000000108
+      ],
+      "center_tolerance_xy": [
+        31.415,
+        23.805
+      ]
+    },
+    {
+      "query": "BT06",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9222570849402176,
+      "center_error_xy": [
+        2.450000000000003,
+        0.32499999999999574
+      ],
+      "center_tolerance_xy": [
+        35.68,
+        26.5275
+      ]
+    },
+    {
+      "query": "BT06",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8932545417639298,
+      "center_error_xy": [
+        0.4900000000000091,
+        0.020000000000038654
+      ],
+      "center_tolerance_xy": [
+        39.425,
+        27.905
+      ]
+    },
+    {
+      "query": "BT06",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8894749441049579,
+      "center_error_xy": [
+        5.4950000000000045,
+        0.36499999999994515
+      ],
+      "center_tolerance_xy": [
+        45.6875,
+        29.0975
+      ]
+    },
+    {
+      "query": "BT07",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.864252649077234,
+      "center_error_xy": [
+        0.5599999999998602,
+        0.7350000000000101
+      ],
+      "center_tolerance_xy": [
+        17.0175,
+        8.4975
+      ]
+    },
+    {
+      "query": "BT07",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6610260750656,
+      "center_error_xy": [
+        3.9649999999998258,
+        3.3800000000000487
+      ],
+      "center_tolerance_xy": [
+        18.55,
+        8.78
+      ]
+    },
+    {
+      "query": "BT07",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6465978721370469,
+      "center_error_xy": [
+        5.334999999999894,
+        6.054999999999961
+      ],
+      "center_tolerance_xy": [
+        22.955,
+        10.9425
+      ]
+    },
+    {
+      "query": "BT07",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.5279027306914709,
+      "center_error_xy": [
+        12.070000000000022,
+        6.129999999999985
+      ],
+      "center_tolerance_xy": [
+        24.705,
+        11.8075
+      ]
+    },
+    {
+      "query": "BT07",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.667752617870364,
+      "center_error_xy": [
+        13.569999999999915,
+        5.969999999999974
+      ],
+      "center_tolerance_xy": [
+        30.99,
+        14.595
+      ]
+    },
+    {
+      "query": "BT08",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7742537267080737,
+      "center_error_xy": [
+        1.3999999999999702,
+        0.02499999999999858
+      ],
+      "center_tolerance_xy": [
+        23.505,
+        19.8875
+      ]
+    },
+    {
+      "query": "BT08",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9365656908669223,
+      "center_error_xy": [
+        0.6849999999999525,
+        1.9149999999999636
+      ],
+      "center_tolerance_xy": [
+        26.9425,
+        21.0625
+      ]
+    },
+    {
+      "query": "BT08",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.756382423034125,
+      "center_error_xy": [
+        4.984999999999992,
+        0.7449999999999974
+      ],
+      "center_tolerance_xy": [
+        31.1775,
+        23.6825
+      ]
+    },
+    {
+      "query": "BT08",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8261458333333338,
+      "center_error_xy": [
+        1.6799999999999642,
+        3.4400000000000546
+      ],
+      "center_tolerance_xy": [
+        33.99,
+        22.75
+      ]
+    },
+    {
+      "query": "BT08",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true
+    },
+    {
+      "query": "BT09",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.94500124131242,
+      "center_error_xy": [
+        0.5299999999999798,
+        0.4850000000000101
+      ],
+      "center_tolerance_xy": [
+        20.19,
+        13.7825
+      ]
+    },
+    {
+      "query": "BT09",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8983382022471924,
+      "center_error_xy": [
+        0.06500000000004036,
+        1.5049999999999848
+      ],
+      "center_tolerance_xy": [
+        21.4925,
+        14.1825
+      ]
+    },
+    {
+      "query": "BT09",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.922154671242312,
+      "center_error_xy": [
+        2.2900000000000205,
+        0.3149999999999906
+      ],
+      "center_tolerance_xy": [
+        26.595,
+        16.2475
+      ]
+    },
+    {
+      "query": "BT09",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6707104071428688,
+      "center_error_xy": [
+        7.105000000000025,
+        9.339999999999954
+      ],
+      "center_tolerance_xy": [
+        27.2525,
+        14.895
+      ]
+    },
+    {
+      "query": "BT09",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7827972441479129,
+      "center_error_xy": [
+        5.154999999999944,
+        5.489999999999959
+      ],
+      "center_tolerance_xy": [
+        29.5475,
+        15.91
+      ]
+    },
+    {
+      "query": "BT10",
+      "frame": "B02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8530044279827312,
+      "center_error_xy": [
+        0.7849999999999184,
+        1.4699999999999882
+      ],
+      "center_tolerance_xy": [
+        13.2225,
+        10.63
+      ]
+    },
+    {
+      "query": "BT10",
+      "frame": "B04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8933856533897844,
+      "center_error_xy": [
+        1.4100000000000712,
+        1.095000000000006
+      ],
+      "center_tolerance_xy": [
+        14.495,
+        11.7075
+      ]
+    },
+    {
+      "query": "BT10",
+      "frame": "B06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8276651821862343,
+      "center_error_xy": [
+        1.6149999999998883,
+        0.22999999999997556
+      ],
+      "center_tolerance_xy": [
+        16.1225,
+        12.68
+      ]
+    },
+    {
+      "query": "BT10",
+      "frame": "B08",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6767165692007785,
+      "center_error_xy": [
+        3.760000000000012,
+        0.7800000000000189
+      ],
+      "center_tolerance_xy": [
+        16.885,
+        12.85
+      ]
+    },
+    {
+      "query": "BT10",
+      "frame": "B10",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7851594736842129,
+      "center_error_xy": [
+        2.839999999999975,
+        2.0900000000000034
+      ],
+      "center_tolerance_xy": [
+        17.53,
+        12.765
+      ]
+    },
+    {
+      "query": "CT01",
+      "frame": "C02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9246535214677843,
+      "center_error_xy": [
+        0.41999999999985427,
+        0.5050000000000558
+      ],
+      "center_tolerance_xy": [
+        7.505,
+        11.6575
+      ]
+    },
+    {
+      "query": "CT01",
+      "frame": "C04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9272441724870095,
+      "center_error_xy": [
+        0.34500000000003617,
+        0.4900000000000304
+      ],
+      "center_tolerance_xy": [
+        7.0575,
+        11.4575
+      ]
+    },
+    {
+      "query": "CT01",
+      "frame": "C06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8424700694773193,
+      "center_error_xy": [
+        1.2600000000000264,
+        2.1850000000000307
+      ],
+      "center_tolerance_xy": [
+        7.48,
+        11.765
+      ]
+    },
+    {
+      "query": "CT02",
+      "frame": "C02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9231443660716105,
+      "center_error_xy": [
+        0.5349999999999966,
+        0.36500000000000554
+      ],
+      "center_tolerance_xy": [
+        4.6525,
+        8.2475
+      ]
+    },
+    {
+      "query": "CT02",
+      "frame": "C04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6666666666666666,
+      "center_error_xy": [
+        2.5,
+        2.5
+      ],
+      "center_tolerance_xy": [
+        4.75,
+        8.5
+      ]
+    },
+    {
+      "query": "CT02",
+      "frame": "C06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9091351906301405,
+      "center_error_xy": [
+        0.34999999999999964,
+        0.974999999999973
+      ],
+      "center_tolerance_xy": [
+        4.6975,
+        8.2775
+      ]
+    },
+    {
+      "query": "CT03",
+      "frame": "C02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8828052671446117,
+      "center_error_xy": [
+        1.865000000000073,
+        0.7650000000000325
+      ],
+      "center_tolerance_xy": [
+        15.2775,
+        13.0375
+      ]
+    },
+    {
+      "query": "CT03",
+      "frame": "C04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7939030729524107,
+      "center_error_xy": [
+        1.4599999999999511,
+        0.6749999999999581
+      ],
+      "center_tolerance_xy": [
+        17.205,
+        14.8725
+      ]
+    },
+    {
+      "query": "CT03",
+      "frame": "C06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9096290431929382,
+      "center_error_xy": [
+        1.0450000000000301,
+        0.44500000000003226
+      ],
+      "center_tolerance_xy": [
+        17.025,
+        15.01
+      ]
+    },
+    {
+      "query": "CT04",
+      "frame": "C02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8444380695555923,
+      "center_error_xy": [
+        1.6549999999999407,
+        3.2550000000000026
+      ],
+      "center_tolerance_xy": [
+        9.17,
+        21.3025
+      ]
+    },
+    {
+      "query": "CT04",
+      "frame": "C04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.778936122432029,
+      "center_error_xy": [
+        3.140000000000022,
+        2.6299999999999955
+      ],
+      "center_tolerance_xy": [
+        8.5825,
+        21.86
+      ]
+    },
+    {
+      "query": "CT04",
+      "frame": "C06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8117376113816414,
+      "center_error_xy": [
+        1.9399999999997277,
+        0.865000000000002
+      ],
+      "center_tolerance_xy": [
+        9.5075,
+        21.5675
+      ]
+    },
+    {
+      "query": "CT05",
+      "frame": "C02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9628194713368754,
+      "center_error_xy": [
+        0.160000000000025,
+        0.8649999999999878
+      ],
+      "center_tolerance_xy": [
+        24.78,
+        15.3875
+      ]
+    },
+    {
+      "query": "CT05",
+      "frame": "C04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9556666400853513,
+      "center_error_xy": [
+        0.8799999999999528,
+        0.889999999999997
+      ],
+      "center_tolerance_xy": [
+        25.8975,
+        15.745
+      ]
+    },
+    {
+      "query": "CT05",
+      "frame": "C06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7512144825019003,
+      "center_error_xy": [
+        0.9949999999999335,
+        7.850000000000012
+      ],
+      "center_tolerance_xy": [
+        26.975,
+        15.5575
+      ]
+    },
+    {
+      "query": "DT01",
+      "frame": "D02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9328640017468007,
+      "center_error_xy": [
+        0.8899999999999935,
+        0.5750000000000881
+      ],
+      "center_tolerance_xy": [
+        16.185,
+        14.9775
+      ]
+    },
+    {
+      "query": "DT01",
+      "frame": "D04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7393754175186597,
+      "center_error_xy": [
+        4.555000000000028,
+        3.144999999999964
+      ],
+      "center_tolerance_xy": [
+        12.27,
+        11.1775
+      ]
+    },
+    {
+      "query": "DT01",
+      "frame": "D06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9204441824129059,
+      "center_error_xy": [
+        2.2200000000001623,
+        0.06499999999998707
+      ],
+      "center_tolerance_xy": [
+        14.2375,
+        13.0875
+      ]
+    },
+    {
+      "query": "DT02",
+      "frame": "D02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7441860465116279,
+      "center_error_xy": [
+        0.5,
+        1.0
+      ],
+      "center_tolerance_xy": [
+        4.75,
+        3.75
+      ]
+    },
+    {
+      "query": "DT02",
+      "frame": "D04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8421052631578947,
+      "center_error_xy": [
+        1.5,
+        0.0
+      ],
+      "center_tolerance_xy": [
+        4.75,
+        3.75
+      ]
+    },
+    {
+      "query": "DT02",
+      "frame": "D06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.5652173913043478,
+      "center_error_xy": [
+        1.5,
+        2.5
+      ],
+      "center_tolerance_xy": [
+        5.25,
+        4.0
+      ]
+    },
+    {
+      "query": "DT03",
+      "frame": "D02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6717319691264679,
+      "center_error_xy": [
+        3.7449999999999903,
+        0.5750000000000028
+      ],
+      "center_tolerance_xy": [
+        8.5075,
+        22.4125
+      ]
+    },
+    {
+      "query": "DT03",
+      "frame": "D04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9187468415943687,
+      "center_error_xy": [
+        0.5199999999998628,
+        0.38000000000000256
+      ],
+      "center_tolerance_xy": [
+        7.8775,
+        21.0525
+      ]
+    },
+    {
+      "query": "DT03",
+      "frame": "D06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9574175481292433,
+      "center_error_xy": [
+        0.06500000000000838,
+        1.6049999999999898
+      ],
+      "center_tolerance_xy": [
+        7.725,
+        20.6425
+      ]
+    },
+    {
+      "query": "DT04",
+      "frame": "D02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7490239633817937,
+      "center_error_xy": [
+        0.41499999999991743,
+        0.754999999999999
+      ],
+      "center_tolerance_xy": [
+        6.5875,
+        11.1275
+      ]
+    },
+    {
+      "query": "DT04",
+      "frame": "D04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9025864210739418,
+      "center_error_xy": [
+        0.7499999999999734,
+        0.14999999999998082
+      ],
+      "center_tolerance_xy": [
+        7.0475,
+        11.935
+      ]
+    },
+    {
+      "query": "DT04",
+      "frame": "D06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.523366142763325,
+      "center_error_xy": [
+        1.6399999999998727,
+        1.5400000000000205
+      ],
+      "center_tolerance_xy": [
+        6.0,
+        11.0
+      ]
+    },
+    {
+      "query": "ET01",
+      "frame": "E02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9290027011335857,
+      "center_error_xy": [
+        0.5749999999999993,
+        0.11499999999998778
+      ],
+      "center_tolerance_xy": [
+        7.2125,
+        19.5525
+      ]
+    },
+    {
+      "query": "ET01",
+      "frame": "E04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8827207430769695,
+      "center_error_xy": [
+        0.2800000000000722,
+        1.8399999999999892
+      ],
+      "center_tolerance_xy": [
+        6.82,
+        17.8825
+      ]
+    },
+    {
+      "query": "ET01",
+      "frame": "E06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.9107508936021085,
+      "center_error_xy": [
+        0.1849999999999543,
+        1.759999999999998
+      ],
+      "center_tolerance_xy": [
+        7.3175,
+        18.9875
+      ]
+    },
+    {
+      "query": "ET02",
+      "frame": "E02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.625,
+      "center_error_xy": [
+        0.0,
+        6.0
+      ],
+      "center_tolerance_xy": [
+        3.75,
+        6.5
+      ]
+    },
+    {
+      "query": "ET02",
+      "frame": "E04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7536231884057971,
+      "center_error_xy": [
+        1.5,
+        1.0
+      ],
+      "center_tolerance_xy": [
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "query": "ET02",
+      "frame": "E06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.6805555555555556,
+      "center_error_xy": [
+        0.5,
+        4.0
+      ],
+      "center_tolerance_xy": [
+        3.5,
+        6.0
+      ]
+    },
+    {
+      "query": "ET03",
+      "frame": "E02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8285586485531905,
+      "center_error_xy": [
+        1.5649999999998911,
+        0.7600000000000016
+      ],
+      "center_tolerance_xy": [
+        6.3475,
+        11.0575
+      ]
+    },
+    {
+      "query": "ET03",
+      "frame": "E04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8891096917682457,
+      "center_error_xy": [
+        0.3449999999999189,
+        0.005000000000016769
+      ],
+      "center_tolerance_xy": [
+        6.185,
+        11.45
+      ]
+    },
+    {
+      "query": "ET03",
+      "frame": "E06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7995272500223018,
+      "center_error_xy": [
+        1.074999999999827,
+        1.5549999999999855
+      ],
+      "center_tolerance_xy": [
+        6.8175,
+        11.84
+      ]
+    },
+    {
+      "query": "ET04",
+      "frame": "E02",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8682638453656435,
+      "center_error_xy": [
+        0.7300000000000395,
+        1.6950000000000927
+      ],
+      "center_tolerance_xy": [
+        12.3,
+        12.7725
+      ]
+    },
+    {
+      "query": "ET04",
+      "frame": "E04",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.7868281212658307,
+      "center_error_xy": [
+        2.8649999999999807,
+        2.745000000000015
+      ],
+      "center_tolerance_xy": [
+        12.3275,
+        13.13
+      ]
+    },
+    {
+      "query": "ET04",
+      "frame": "E06",
+      "pass": true,
+      "visibility_ok": true,
+      "iou": 0.8905029744894059,
+      "center_error_xy": [
+        1.234999999999964,
+        1.890000000000068
+      ],
+      "center_tolerance_xy": [
+        12.715,
+        13.92
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "query": "AT08",
+      "frame": "A03",
+      "pass": false,
+      "visibility_ok": true,
+      "iou": 0.4820121951219512,
+      "center_error_xy": [
+        10.0,
+        12.5
+      ],
+      "center_tolerance_xy": [
+        15.5,
+        12.75
+      ],
+      "expected": [
+        641.0,
+        367.0,
+        62.0,
+        51.0
+      ],
+      "actual": [
+        641.0,
+        365.0,
+        82.0,
+        80.0
+      ]
+    },
+    {
+      "query": "AT08",
+      "frame": "A06",
+      "pass": false,
+      "visibility_ok": true,
+      "iou": 0.4723336006415397,
+      "center_error_xy": [
+        8.5,
+        12.5
+      ],
+      "center_tolerance_xy": [
+        15.5,
+        14.25
+      ],
+      "expected": [
+        654.0,
+        443.0,
+        62.0,
+        57.0
+      ],
+      "actual": [
+        650.0,
+        441.0,
+        87.0,
+        86.0
+      ]
+    },
+    {
+      "query": "AT09",
+      "frame": "A15",
+      "pass": false,
+      "visibility_ok": true,
+      "iou": 0.4983164983164983,
+      "center_error_xy": [
+        4.0,
+        8.5
+      ],
+      "center_tolerance_xy": [
+        8.0,
+        9.25
+      ],
+      "expected": [
+        602.0,
+        739.0,
+        32.0,
+        37.0
+      ],
+      "actual": [
+        592.0,
+        722.0,
+        44.0,
+        54.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "validation": "Local independent reference and blinded model trials",
+  "reference": {
+    "checks_passed": 166,
+    "checks_total": 166,
+    "reward": 1
+  },
+  "model_protocol": "Three fresh independent contexts; identical input-only working directories. Solvers were instructed not to access external lookup, references, verifier, ground truth, previous responses or grading feedback. Each complete answer was graded only after its own run ended; no feedback was returned to any solver.",
+  "frozen_package_files_verified": 63,
+  "frozen_input_files_verified_per_trial": 56,
+  "runs": [
+    {
+      "run": 1,
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "checks_passed": 161,
+      "checks_total": 166,
+      "reward": 0,
+      "answer_sha256": "06c0a2cbebee9f2e8d1452e86171e509030b670b962a72b9c9fb69b362604b1e",
+      "report_sha256": "4afbf514e265963fd27131df9bd5e77fdff3c36b7e4dd6a845fd16f0ec34cbe7",
+      "reward_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "input_manifest_verified": true,
+      "schema_valid": true
+    },
+    {
+      "run": 2,
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "checks_passed": 163,
+      "checks_total": 166,
+      "reward": 0,
+      "answer_sha256": "8a23f95b362080db7734bf61b8df97feeb1ca3c9131aac94642b27daa478389c",
+      "report_sha256": "05a7b42c27e32c81b1e39b3a9da03c912c5c10d40df738bbf172910ea09d1481",
+      "reward_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "input_manifest_verified": true,
+      "schema_valid": true
+    },
+    {
+      "run": 3,
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "checks_passed": 163,
+      "checks_total": 166,
+      "reward": 0,
+      "answer_sha256": "ddfc8e170ae576b2e7467ec373c2340f54615d5f67c47258f2e59fce1c4103e0",
+      "report_sha256": "c93ecef52af92033b291f59e032e3ef31d01cd05f3b00eb92e21b620b75a6384",
+      "reward_sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "input_manifest_verified": true,
+      "schema_valid": true
+    }
+  ],
+  "observed_pass_rate": 0.0,
+  "harbor_oracle_command": "harbor trial start -p tasks/bio-deepsea-target-localization-001 -a oracle"
+}

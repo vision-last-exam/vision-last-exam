@@ -1,0 +1,151 @@
+{
+  "checks_total": 166,
+  "checks_passed": 0,
+  "reward": 0,
+  "schema_ok": false,
+  "measurements": [],
+  "errors": [
+    {
+      "schema": "Root must contain tracks only"
+    },
+    {
+      "schema": "query IDs missing or extra"
+    },
+    {
+      "query": "AT01",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT02",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT03",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT04",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT05",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT06",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT07",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT08",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT09",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT10",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "AT11",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT01",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT02",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT03",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT04",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT05",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT06",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT07",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT08",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT09",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "BT10",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "CT01",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "CT02",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "CT03",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "CT04",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "CT05",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "DT01",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "DT02",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "DT03",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "DT04",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "ET01",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "ET02",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "ET03",
+      "schema": "missing/nonobject mapping"
+    },
+    {
+      "query": "ET04",
+      "schema": "missing/nonobject mapping"
+    }
+  ]
+}

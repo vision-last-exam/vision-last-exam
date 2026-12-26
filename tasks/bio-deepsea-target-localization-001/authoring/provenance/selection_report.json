@@ -1,0 +1,151 @@
+[
+  {
+    "clip": "A",
+    "source_sequence": "BD",
+    "source_frames": [
+      1,
+      16,
+      31,
+      46,
+      61,
+      76,
+      91,
+      106,
+      121,
+      136,
+      151,
+      166,
+      181,
+      196,
+      211,
+      226,
+      241,
+      256,
+      271,
+      286,
+      301
+    ],
+    "source_target_indices": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      20
+    ],
+    "eligible_initial_tracks": 41,
+    "nonmargin_full_passes": 11,
+    "robust_full_passes": 11,
+    "source_eligible_exit_tracks": 19,
+    "selected_exit_tracks": 1,
+    "checks": 77,
+    "null_checks": 3
+  },
+  {
+    "clip": "B",
+    "source_sequence": "BD",
+    "source_frames": [
+      301,
+      346,
+      361,
+      391,
+      421,
+      436,
+      481,
+      526,
+      541,
+      571,
+      600
+    ],
+    "source_target_indices": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "eligible_initial_tracks": 31,
+    "nonmargin_full_passes": 12,
+    "robust_full_passes": 10,
+    "source_eligible_exit_tracks": 9,
+    "selected_exit_tracks": 2,
+    "checks": 50,
+    "null_checks": 2
+  },
+  {
+    "clip": "C",
+    "source_sequence": "MWD",
+    "source_frames": [
+      1,
+      16,
+      31,
+      46,
+      61,
+      76,
+      91
+    ],
+    "source_target_indices": [
+      2,
+      4,
+      6
+    ],
+    "eligible_initial_tracks": 14,
+    "nonmargin_full_passes": 5,
+    "robust_full_passes": 5,
+    "source_eligible_exit_tracks": 1,
+    "selected_exit_tracks": 0,
+    "checks": 15,
+    "null_checks": 0
+  },
+  {
+    "clip": "D",
+    "source_sequence": "MWD",
+    "source_frames": [
+      106,
+      121,
+      136,
+      151,
+      166,
+      181,
+      196
+    ],
+    "source_target_indices": [
+      2,
+      4,
+      6
+    ],
+    "eligible_initial_tracks": 13,
+    "nonmargin_full_passes": 4,
+    "robust_full_passes": 4,
+    "source_eligible_exit_tracks": 0,
+    "selected_exit_tracks": 0,
+    "checks": 12,
+    "null_checks": 0
+  },
+  {
+    "clip": "E",
+    "source_sequence": "MWD",
+    "source_frames": [
+      211,
+      226,
+      241,
+      256,
+      271,
+      286,
+      301
+    ],
+    "source_target_indices": [
+      2,
+      4,
+      6
+    ],
+    "eligible_initial_tracks": 18,
+    "nonmargin_full_passes": 5,
+    "robust_full_passes": 4,
+    "source_eligible_exit_tracks": 0,
+    "selected_exit_tracks": 0,
+    "checks": 12,
+    "null_checks": 0
+  }
+]
