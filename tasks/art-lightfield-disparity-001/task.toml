@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-lightfield-disparity-001"
+version = "0.1.0"
+description = "Reconstruct two shuffled 5x5 4D light-field sub-aperture camera arrays and invert signed sub-pixel disparity across 16 occluded and multi-layer query pixels"
+keywords = ["vle", "superhuman-vision", "light-field", "4d-epipolar", "subpixel-disparity", "occlusion", "multi-view", "D10", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "uni-konstanz-hci"
+source_id = "HCI-4D-LightField-v2-boxes-sideboard"
+source_license = "CC-BY-NC-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 50
+image_resolution = "384x384"
+reward_rule = "binary pass/fail {0, 1}: 1 iff both 5x5 camera arrays (25/25 views each) are reconstructed identically and all 16/16 query pixels match ground-truth signed disparity within +-0.10 px/step"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

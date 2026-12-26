@@ -1,0 +1,27 @@
+Attribution & License Notice for art-lightfield-disparity-001
+=============================================================
+
+Source Dataset:
+  HCI 4D Light Field Benchmark (v2.0 Training Scenes: `boxes` and `sideboard`)
+  URL: https://lightfield-analysis.uni-konstanz.de/
+
+Original Creators & Citation:
+  Katrin Honauer, Ole Johannsen, Daniel Kondermann, and Bastian Goldluecke,
+  "A Dataset and Evaluation Methodology for Depth Estimation on 4D Light Fields,"
+  Asian Conference on Computer Vision (ACCV), 2016.
+  University of Konstanz and Heidelberg Collaboratory for Image Processing (HCI),
+  Heidelberg University.
+
+License:
+  Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  (CC BY-NC-SA 4.0) — https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Modifications Made for This Benchmark Task:
+  1. Subsampled a 5x5 stride-2 sub-aperture array (25 of 81 views) from `boxes`
+     (`scene_A`) and `sideboard` (`scene_B`).
+  2. Applied a deterministic 384x384 spatial crop and 180-degree rotation (with
+     reversed camera indices preserving exact 4D epipolar geometry), stripped
+     container metadata, and permuted view filenames (`view_01.png`..`view_25.png`)
+     for blind non-commercial academic evaluation.
+  3. Adapted material under this task directory remains subject to CC BY-NC-SA 4.0
+     (non-commercial academic research use and ShareAlike terms).
