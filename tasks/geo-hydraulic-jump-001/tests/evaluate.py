@@ -2,10 +2,32 @@
 """Evaluator for geo-hydraulic-jump-001."""
 import argparse
 import json
+import math
+from decimal import Decimal
 from pathlib import Path
 
 import numpy as np
 from scipy.stats import kendalltau
+
+
+def finite_number(value):
+    # JSON decimals are parsed as Decimal, integers as int. Exclude bool.
+    try:
+        return type(value) in (int, Decimal) and math.isfinite(float(value))
+    except OverflowError:
+        return False
+
+
+def median_within_limit(estimates, references, field, threshold):
+    # With seven clips the median is at most the limit iff at least four
+    # values are in range. Compare to inclusive decimal bounds before rounding.
+    limit = Decimal(str(threshold))
+    hits = 0
+    for k, row in references.items():
+        ref = Decimal(str(row[field]))
+        if ref * (1 - limit) <= estimates[k][field] <= ref * (1 + limit):
+            hits += 1
+    return hits > len(references) // 2
 
 
 def main():
@@ -21,7 +43,7 @@ def main():
     gt_est = gt["estimates"]
 
     try:
-        pred = json.loads(Path(args.pred).read_text())
+        pred = json.loads(Path(args.pred).read_text(), parse_float=Decimal)
     except Exception as e:
         Path(args.reward).write_text("0\n")
         Path(args.report).write_text(json.dumps({"passed": False, "error": f"Invalid JSON: {e}"}, indent=2))
@@ -30,20 +52,26 @@ def main():
     pred_order = pred.get("froude_ascending_order", []) if isinstance(pred, dict) else []
     pred_est = pred.get("estimates", {}) if isinstance(pred, dict) else {}
 
-    valid_perm = isinstance(pred_order, list) and sorted([int(x) for x in pred_order if isinstance(x, (int, float, str)) and str(x).isdigit()]) == sorted(gt_order)
+    valid_perm = (
+        isinstance(pred_order, list)
+        and len(pred_order) == len(gt_order)
+        and all(type(x) is int for x in pred_order)
+        and sorted(pred_order) == sorted(gt_order)
+    )
     if valid_perm:
-        pred_int = [int(x) for x in pred_order]
         gt_rank = [gt_order.index(i) for i in sorted(gt_order)]
-        pr_rank = [pred_int.index(i) for i in sorted(gt_order)]
+        pr_rank = [pred_order.index(i) for i in sorted(gt_order)]
         tau = float(kendalltau(gt_rank, pr_rank).statistic)
     else:
         tau = -1.0
 
     fr_errs, ratio_errs = [], []
+    valid_estimates = isinstance(pred_est, dict) and pred_est.keys() == gt_est.keys()
     per_clip = {}
     for k, gval in gt_est.items():
-        pval = pred_est.get(str(k), pred_est.get(int(k))) if isinstance(pred_est, dict) else None
-        if isinstance(pval, dict) and isinstance(pval.get("froude_number"), (int, float)) and isinstance(pval.get("conjugate_depth_ratio"), (int, float)):
+        pval = pred_est.get(k) if isinstance(pred_est, dict) else None
+        if (isinstance(pval, dict) and pval.keys() == gval.keys()
+                and all(finite_number(x) for x in pval.values())):
             p_fr = float(pval["froude_number"])
             p_r = float(pval["conjugate_depth_ratio"])
             e_fr = abs(p_fr - gval["froude_number"]) / gval["froude_number"]
@@ -53,6 +81,7 @@ def main():
             per_clip[str(k)] = {"gt_fr1": gval["froude_number"], "pred_fr1": p_fr, "rel_err_fr1": round(e_fr, 4),
                                 "gt_ratio": gval["conjugate_depth_ratio"], "pred_ratio": p_r, "rel_err_ratio": round(e_r, 4)}
         else:
+            valid_estimates = False
             fr_errs.append(1.0)
             ratio_errs.append(1.0)
             per_clip[str(k)] = {"error": "missing_or_invalid"}
@@ -63,13 +92,15 @@ def main():
         valid_perm
         and pred_order == gt_order
         and tau >= float(gt.get("min_kendall_tau", 1.0))
-        and med_fr <= float(gt.get("max_median_rel_err_froude", 0.25))
-        and med_r <= float(gt.get("max_median_rel_err_ratio", 0.25))
+        and valid_estimates
+        and median_within_limit(pred_est, gt_est, "froude_number", gt.get("max_median_rel_err_froude", 0.25))
+        and median_within_limit(pred_est, gt_est, "conjugate_depth_ratio", gt.get("max_median_rel_err_ratio", 0.25))
     )
     Path(args.reward).write_text("1\n" if passed else "0\n")
     Path(args.report).write_text(json.dumps({
         "passed": passed,
         "valid_permutation": valid_perm,
+        "valid_estimates": valid_estimates,
         "kendall_tau": round(tau, 4),
         "median_rel_err_froude": round(med_fr, 4),
         "median_rel_err_ratio": round(med_r, 4),
