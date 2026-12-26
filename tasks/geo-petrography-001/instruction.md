@@ -1,0 +1,9 @@
+Map the mineral phases of two real rock sections. Each field A or B has four registered photographs, numbered 0 for plane-polarized light and 1, 2, 3 for crossed polarizers at stage angles 0, 30, 60 degrees. The specimen has already been aligned. Different grains of the same phase can look different or go dark at different angles.
+
+Each field has an aligned 8-bit grayscale PNG ending in _seeds. Nonzero values mark small squares inside known regions. Use 2 for pyroxene, 3 for plagioclase, 4 for alkali feldspar, 5 for quartz and 8 for hornblende. A has 2, 3, 4, 5 and B has 4, 5, 8. Zero in a seed image means unknown. Trace the extent of each marked phase. A continuous patch may contain several adjacent grains of the same mineral. Use texture, grain boundaries and changes across the four photographs.
+
+Sample the map at image coordinates (4*c+2,4*r+2) where c and r start at zero in the upper left and increase right and down respectively. Give a phase for each sample or 0 for other or unsure. Only interiors of marked connected regions are scored. Every scored region has a seed in the same 8-connected phase component, but there can be unscored areas including small grains. Samples closer than 8 original pixels to a different reference label or closer than 14 pixels to a seed square are ignored. All distances are Euclidean between pixel centers.
+
+Write /workspace/answer.json with keys A and B, each a list of 256 strings of 320 digits in row order using only that field's digits and 0. On scored samples, a 0 misses the correct phase. For each field compute each phase's intersection over union between the prediction and the reference, restricting both to the scored samples. Pass if each phase reaches 0.70 and the mean across the phases in each field reaches 0.85.
+
+Submit a single UTF-8 JSON file (at most 1 MiB) with unique object keys and finite numbers. Use exactly the stated schema. Object key order and whitespace do not matter.
