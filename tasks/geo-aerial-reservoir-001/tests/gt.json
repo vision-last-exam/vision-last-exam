@@ -1,0 +1,7 @@
+{
+  "city": ["中山", "中山市", "Zhongshan", "Zhongshan Shi", "Zhongshan City"],
+  "reservoir": [
+    "长江", "长江水库", "長江", "長江水庫",
+    "Changjiang", "Changjiang Shuiku", "Changjiang Reservoir"
+  ]
+}
