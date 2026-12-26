@@ -121,7 +121,13 @@ def load_frozen_v01() -> dict[str, dict]:
 
 def tracked_task_paths(task_id: str) -> list[str] | None:
     try:
-        lines = git_lines(["ls-tree", "-r", "--name-only", "HEAD", f"tasks/{task_id}"])
+        # NUL-delimited paths avoid Git C-quoting non-ASCII names, which would
+        # otherwise hide assets from both structural and completeness checks.
+        raw = subprocess.check_output(
+            ["git", "ls-tree", "-r", "-z", "--name-only", "HEAD", f"tasks/{task_id}"],
+            cwd=REPO_ROOT,
+        )
+        lines = [p for p in os.fsdecode(raw).split("\0") if p]
     except subprocess.CalledProcessError:
         return None
     if not lines:
@@ -244,6 +250,47 @@ def scan_image_file(
                 errors.append(f"{rel}: source_id {source_id!r} leaked in image metadata {tk}")
 
 
+def probe_av_file(ffprobe: str, path: Path, rel: str, errors: list[str]) -> dict | None:
+    try:
+        raw = subprocess.check_output(
+            [
+                ffprobe,
+                "-v",
+                "quiet",
+                "-print_format",
+                "json",
+                "-show_format",
+                "-show_streams",
+                str(path),
+            ],
+            text=True,
+        )
+        return json.loads(raw)
+    except Exception as exc:
+        errors.append(f"{rel}: ffprobe failed ({exc})")
+        return None
+
+
+def check_av_metadata(info: dict, rel: str, source_id: str, errors: list[str]) -> None:
+    """Apply the same anti-leakage rules to embedded and standalone media."""
+    all_tags: dict[str, str] = {}
+    for k, v in (info.get("format", {}).get("tags") or {}).items():
+        all_tags[f"format.{k}"] = str(v)
+    for idx, stream in enumerate(info.get("streams", [])):
+        for k, v in (stream.get("tags") or {}).items():
+            all_tags[f"stream[{idx}].{k}"] = str(v)
+
+    for tag_key, tag_val in all_tags.items():
+        low_k = tag_key.lower()
+        if "location" in low_k or "gps" in low_k:
+            errors.append(f"{rel}: GPS/location metadata present in {tag_key}")
+        if LEAK_PATTERNS.search(tag_val):
+            errors.append(f"{rel}: potential provenance leak in metadata {tag_key}={tag_val!r}")
+        if source_id and len(source_id) >= 6 and source_id.lower() not in {"synthetic", "original"}:
+            if source_id in tag_val:
+                errors.append(f"{rel}: source_id {source_id!r} leaked in metadata {tag_key}")
+
+
 def check_media_and_size(
     task_dir: Path,
     is_frozen_v01: bool,
@@ -292,23 +339,8 @@ def check_media_and_size(
 
     for vf in videos:
         rel_v = vf.relative_to(task_dir).as_posix()
-        try:
-            raw = subprocess.check_output(
-                [
-                    ffprobe,
-                    "-v",
-                    "quiet",
-                    "-print_format",
-                    "json",
-                    "-show_format",
-                    "-show_streams",
-                    str(vf),
-                ],
-                text=True,
-            )
-            info = json.loads(raw)
-        except Exception as exc:
-            errors.append(f"{rel_v}: ffprobe failed ({exc})")
+        info = probe_av_file(ffprobe, vf, rel_v, errors)
+        if info is None:
             continue
 
         streams = info.get("streams", [])
@@ -336,27 +368,24 @@ def check_media_and_size(
                 f"{rel_v}: silent_video / audio_removed=true must have 0 audio streams (found {len(audio_streams)})"
             )
 
-        all_tags: dict[str, str] = {}
-        for k, v in (info.get("format", {}).get("tags") or {}).items():
-            all_tags[f"format.{k}"] = str(v)
-        for idx, s in enumerate(streams):
-            for k, v in (s.get("tags") or {}).items():
-                all_tags[f"stream[{idx}].{k}"] = str(v)
+        check_av_metadata(info, rel_v, source_id, errors)
 
-        for tag_key, tag_val in all_tags.items():
-            low_k = tag_key.lower()
-            if "location" in low_k or "gps" in low_k:
-                errors.append(f"{rel_v}: GPS/location metadata present in {tag_key}")
-            if LEAK_PATTERNS.search(tag_val):
-                errors.append(
-                    f"{rel_v}: potential provenance leak in metadata {tag_key}={tag_val!r}"
-                )
-            if source_id and len(source_id) >= 6 and source_id.lower() not in {"synthetic", "original"}:
-                if source_id in tag_val:
-                    errors.append(f"{rel_v}: source_id {source_id!r} leaked in metadata {tag_key}")
+    total_standalone_audio_streams = 0
+    for af in standalone_audios:
+        rel_a = af.relative_to(task_dir).as_posix()
+        info = probe_av_file(ffprobe, af, rel_a, errors)
+        if info is None:
+            continue
+        audio_streams = [stream for stream in info.get("streams", []) if stream.get("codec_type") == "audio"]
+        total_standalone_audio_streams += len(audio_streams)
+        if not audio_streams:
+            errors.append(f"{rel_a}: contains no decodable audio stream")
+        if (modality == "silent_video" or audio_removed) and audio_streams:
+            errors.append(f"{rel_a}: silent_video / audio_removed=true must not contain standalone audio")
+        check_av_metadata(info, rel_a, source_id, errors)
 
-    if modality == "audio_visual" and videos and not standalone_audios and total_video_audio_streams == 0:
-        errors.append("modality='audio_visual' has neither embedded video audio streams nor standalone audio files")
+    if modality == "audio_visual" and videos and total_standalone_audio_streams + total_video_audio_streams == 0:
+        errors.append("modality='audio_visual' has neither embedded video audio streams nor valid standalone audio streams")
 
     # Cross-check task.toml declared resolution & duration on single-video tasks
     if len(videos) == 1 and not is_frozen_v01:
@@ -530,6 +559,7 @@ def validate_task(
     source_idx: dict[tuple[str, str], list[str]],
     bigram_idx: dict[str, set[str]],
     check_media: bool = True,
+    require_materialized_media: bool = False,
 ) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
@@ -550,6 +580,21 @@ def validate_task(
     disk_paths = collect_disk_paths(task_dir)
     git_paths = tracked_task_paths(task_id)
     all_paths = sorted(set(disk_paths) | set(git_paths or []))
+
+    # A sparse full-corpus pass intentionally omits unchanged media. A scoped
+    # PR or target check must not silently report success without inspecting
+    # every tracked asset in scope.
+    if check_media and require_materialized_media:
+        missing_assets = [
+            p for p in (git_paths or [])
+            if p.startswith("environment/assets/") and not (task_dir / p).is_file()
+        ]
+        if missing_assets:
+            errors.append(
+                f"{len(missing_assets)} tracked environment/assets file(s) not materialized "
+                f"(e.g. {missing_assets[0]}); run git sparse-checkout add "
+                f"'/tasks/{task_id}/environment/assets/**' before scoped media validation"
+            )
 
     for rel in all_paths:
         parts = rel.split("/")
@@ -903,6 +948,7 @@ def main() -> int:
             source_idx=source_idx,
             bigram_idx=bigram_idx,
             check_media=True,
+            require_materialized_media=bool(args.pr_base or args.task_dirs),
         )
         results.append((tdir.name, terrs, twarns))
         if terrs:

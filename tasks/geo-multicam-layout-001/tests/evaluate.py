@@ -15,6 +15,16 @@ def write_outputs(reward_path: Path, report_path: Path, reward: int, report: dic
     report_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 
 
+def unique_object_fields(pairs: list[tuple[str, object]]) -> dict:
+    """Reject duplicate literal JSON fields before the decoder drops them."""
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate JSON object key: {key!r}")
+        result[key] = value
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--gt", required=True, type=Path)
@@ -33,7 +43,7 @@ def main() -> int:
         return 0
 
     try:
-        pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+        pred_data = json.loads(args.pred.read_text(encoding="utf-8"), object_pairs_hook=unique_object_fields)
     except Exception as exc:
         write_outputs(args.reward, args.report, 0, {"pass": False, "error": f"Malformed JSON in {args.pred}: {exc}"})
         return 0
@@ -47,7 +57,15 @@ def main() -> int:
         write_outputs(args.reward, args.report, 0, {"pass": False, "error": "All keys and values in 'mapping' must be strings."})
         return 0
 
-    pred_map = {k.strip(): v.strip() for k, v in pred_raw.items()}
+    pred_map = {}
+    for k, v in pred_raw.items():
+        key = k.strip()
+        if key in pred_map:
+            write_outputs(args.reward, args.report, 0, {
+                "pass": False, "error": f"Duplicate normalized photo key: {key!r}."
+            })
+            return 0
+        pred_map[key] = v.strip()
     if set(pred_map.keys()) != expected_keys:
         write_outputs(args.reward, args.report, 0, {"pass": False, "error": f"'mapping' keys must match {sorted(expected_keys)}."})
         return 0

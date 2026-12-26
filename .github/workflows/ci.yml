@@ -54,7 +54,9 @@ jobs:
             for tid in $TARGETS; do
               if [ -d "tasks/$tid" ]; then
                 echo "Materializing assets for tasks/$tid..."
-                git sparse-checkout add "tasks/$tid/environment/assets"
+                # Re-include descendants explicitly: the earlier non-cone
+                # patterns exclude assets/* and assets/**, not just the directory.
+                git sparse-checkout add "/tasks/$tid/environment/assets/**"
               fi
             done
           fi
@@ -71,6 +73,7 @@ jobs:
       - name: Run validator unit tests & frozen README count check
         run: |
           python3 scripts/test_validate_tasks.py
+          python3 .github/scripts/test_sync_pr_queue.py
           python3 scripts/check_stats.py --verify-frozen
 
       - name: Run full registry & corpus check

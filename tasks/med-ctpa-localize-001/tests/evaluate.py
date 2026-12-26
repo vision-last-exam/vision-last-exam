@@ -56,11 +56,11 @@ def compare(marks,gt):
             continue
         n = r["last"]-r["first"]+1
         points = [marks[t] for t in range(r["first"],r["last"]+1) if t in marks]
-        predicted += len(points)/n
         if r["basis"] == "unmarked":
             if points:
                 unmarked.append(r["slice"])
             continue
+        predicted += len(points)/n
         positives += 1
         correct = sum(distance(p,r["points"]) <= r["radius_px"] for p in points)
         hits += correct/n

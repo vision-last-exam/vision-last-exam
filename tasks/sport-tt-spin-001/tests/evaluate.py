@@ -6,6 +6,15 @@ import sys
 from pathlib import Path
 
 
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key: {key!r}")
+        result[key] = value
+    return result
+
+
 def normalize_key(raw) -> str:
     s = str(raw).strip().lower()
     if s.startswith("serve"):
@@ -57,24 +66,36 @@ def main() -> int:
         report["error"] = f"prediction file not found: {args.pred}"
     else:
         try:
-            pred_data = json.loads(args.pred.read_text(encoding="utf-8"))
+            pred_data = json.loads(args.pred.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
         except Exception as e:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
 
         if isinstance(pred_data, dict) and isinstance(pred_data.get("serves"), dict):
             raw_serves = pred_data["serves"]
-            pred_serves = {normalize_key(k): normalize_label(v) for k, v in raw_serves.items()}
+            pred_serves = {}
+            duplicates = set()
+            for key, value in raw_serves.items():
+                canonical = normalize_key(key)
+                if canonical in pred_serves:
+                    duplicates.add(canonical)
+                else:
+                    pred_serves[canonical] = normalize_label(value)
             report["pred_serves"] = pred_serves
 
             missing = [k for k in expected_keys if k not in pred_serves]
+            unexpected = sorted(set(pred_serves) - set(expected_keys))
             invalid = {
                 k: pred_serves[k]
                 for k in expected_keys
                 if k in pred_serves and pred_serves[k] not in valid_labels
             }
-            if missing:
+            if duplicates:
+                report["error"] = f"duplicate normalized serve keys: {sorted(duplicates)}"
+            elif missing:
                 report["error"] = f"missing serve keys: {missing}"
+            elif unexpected:
+                report["error"] = f"unexpected serve keys: {unexpected}"
             elif invalid:
                 report["error"] = f"invalid labels: {invalid}; valid labels are {sorted(valid_labels)}"
             else:
@@ -99,8 +120,10 @@ def main() -> int:
     args.reward.parent.mkdir(parents=True, exist_ok=True)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.reward.write_text(f"{report['reward']}\n", encoding="utf-8")
-    args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False))
+    # Invalid labels may contain escaped lone surrogate code units accepted
+    # by json.loads. Escaping them in diagnostics keeps reward=0 writable.
+    args.report.write_text(json.dumps(report, ensure_ascii=True, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report, ensure_ascii=True))
     return 0
 
 

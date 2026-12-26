@@ -1,0 +1,235 @@
+"""Exercise the real queue workflow step against a synthetic GitHub API.
+
+No repository network, credentials, external mutation, or submitted task code
+is used. The fake gh executable records every attempted write.
+"""
+from __future__ import annotations
+
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+import textwrap
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+HEAD = "a" * 40
+OLD_HEAD = "b" * 40
+REPO = "example/vle"
+TASK = "bio-fixture-001"
+LABELS = [
+    "new-task", "task-fix", "infra", "waiting-on-author", "waiting-on-reviewer", "ready-to-merge"
+]
+FAKE_GH = r'''#!/usr/bin/env python3
+import json, os, sys
+from pathlib import Path
+p = Path(os.environ["FIXTURE"])
+fixture = json.loads(p.read_text())
+args = sys.argv[1:]
+def record(payload):
+    with open(os.environ["MUTATIONS"], "a") as f:
+        f.write(json.dumps({"args": args, "payload": payload}) + "\n")
+if args[0] == "api":
+    endpoint = args[1]
+    method = args[args.index("--method") + 1]
+    if method != "GET":
+        payload = json.load(sys.stdin)
+        record(payload)
+        print("{}")
+    elif endpoint.endswith("/labels?per_page=100"):
+        print(json.dumps([{"name": s} for s in fixture["labels"]]))
+    elif "/pulls?state=open&head=" in endpoint:
+        print(json.dumps(fixture.get("open_prs") or [fixture["pr"]]))
+    elif endpoint.endswith("/pulls/42"):
+        marker = p.with_suffix(".read")
+        if marker.exists() and fixture.get("advanced_head"):
+            pr = dict(fixture["pr"])
+            pr["head"] = dict(pr["head"], sha=fixture["advanced_head"])
+        else:
+            pr = fixture["pr"]
+        marker.touch()
+        print(json.dumps(pr))
+    elif endpoint.endswith("/pulls/42/files?per_page=100"):
+        print(json.dumps([{"filename": "tasks/bio-fixture-001/task.toml"}]))
+    elif "/actions/workflows/ci.yml/runs?" in endpoint:
+        print(json.dumps({"workflow_runs": fixture["runs"]}))
+    elif endpoint.endswith("/pulls/42/reviews?per_page=100"):
+        print(json.dumps(fixture["reviews"]))
+    elif "/contents/tasks/" in endpoint:
+        print("{}")
+    elif endpoint.endswith("/issues/42/comments?per_page=100"):
+        print("[]")
+    else:
+        raise SystemExit("Unexpected API endpoint: " + endpoint)
+elif args[:2] == ["pr", "edit"]:
+    record(None)
+elif args[:2] == ["pr", "list"]:
+    print("42")
+else:
+    raise SystemExit("Unexpected gh command: " + repr(args))
+'''
+
+
+def ci(conclusion="success", *, sha=HEAD, event="pull_request", status="completed", run_id=1,
+       repo="fork/vle", ref="task", associated=None, path=".github/workflows/ci.yml"):
+    return {
+        "id": run_id, "created_at": f"2026-12-25T01:{run_id:02d}:00Z",
+        "head_sha": sha, "event": event, "status": status, "conclusion": conclusion, "path": path,
+        "head_repository": {"full_name": repo}, "head_branch": ref,
+        "pull_requests": [] if associated is None else [{"number": associated}],
+        "html_url": f"https://example.invalid/runs/{run_id}",
+    }
+
+
+def review(state="APPROVED", sha=HEAD):
+    return {"user": {"login": "human", "type": "User"}, "state": state, "commit_id": sha}
+
+
+class QueueWorkflowTests(unittest.TestCase):
+    def execute(self, *, event="workflow_dispatch", wf_event="pull_request",
+                sha=HEAD, runs=(), reviews=(), queue=(), advanced_head=None,
+                review_state="approved", pr_action="synchronize", associated=(42,),
+                ambiguous=False, other_fork=False, wf_path=".github/workflows/ci.yml"):
+        workflow = (ROOT / ".github/workflows/pr-queue.yml").read_text()
+        # The routing step is the last step and its run block is shell source.
+        script = textwrap.dedent(workflow.split("- name: Route PR queue state & reviewer", 1)[1]
+                                .split("run: |\n", 1)[1])
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            scripts = root / ".github/scripts"
+            scripts.mkdir(parents=True)
+            shutil.copyfile(ROOT / ".github/scripts/sync_pr_queue.py", scripts / "sync_pr_queue.py")
+            (root / ".github/reviewers.toml").write_text('default = ["reviewer"]\n')
+            (root / "registry.json").write_text("{}")
+            (root / "context.json").write_text(json.dumps({"pr_number": 42, "review_state": review_state}))
+            fixture = {
+                "labels": LABELS,
+                "pr": {
+                    "number": 42, "state": "open", "user": {"login": "author"},
+                    "head": {"sha": HEAD, "repo": {"full_name": "fork/vle"}, "ref": "task"},
+                    "labels": [{"name": name} for name in ("new-task", *queue)],
+                    "requested_reviewers": [],
+                },
+                "runs": list(runs), "reviews": list(reviews), "advanced_head": advanced_head,
+            }
+            if ambiguous or other_fork:
+                extra = dict(fixture["pr"], number=43)
+                if other_fork:
+                    extra["head"] = dict(extra["head"], repo={"full_name": "other/vle"})
+                fixture["open_prs"] = [fixture["pr"], extra]
+            (root / "fixture.json").write_text(json.dumps(fixture))
+            gh = root / "gh"
+            gh.write_text(FAKE_GH)
+            gh.chmod(0o755)
+            env = {
+                **os.environ, "PATH": f"{root}{os.pathsep}{os.environ['PATH']}",
+                "FIXTURE": str(root / "fixture.json"), "MUTATIONS": str(root / "mutations.jsonl"),
+                "REPO": REPO, "EVENT_NAME": event, "WF_EVENT": wf_event, "WF_HEAD_SHA": sha,
+                "WF_NAME": "Review Event Bridge" if event == "review_bridge" else "ci",
+                "WF_PRS_JSON": json.dumps([{"number": p} for p in associated]), "TARGET_PR": "42",
+                "WF_HEAD_REPO": "fork/vle", "WF_HEAD_REF": "task", "WF_PATH": wf_path,
+                "PR_ACTION": pr_action,
+                # The original workflow consumes these claims without verifying the run.
+                "WF_CONCLUSION": str(runs[0].get("conclusion", "success") or "") if runs else "success",
+                "WF_RUN_URL": "https://example.invalid/stale",
+            }
+            if event == "review_bridge":
+                env.update(EVENT_NAME="workflow_run", WF_EVENT="pull_request_review", WF_PATH=".github/workflows/review-trigger.yml")
+            proc = subprocess.run(["bash", "-c", script], cwd=root, env=env,
+                                  capture_output=True, text=True, timeout=10)
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            out = root / "mutations.jsonl"
+            return [json.loads(line) for line in out.read_text().splitlines()] if out.exists() else []
+
+    def assert_state(self, mutations, label, *, assigned=False, card_optional=False):
+        edits = [m["args"] for m in mutations if m["args"][:2] == ["pr", "edit"]]
+        adds = [arg for e in edits if "--add-label" in e for arg in e[e.index("--add-label") + 1].split(",")]
+        self.assertEqual(set(adds) & set(LABELS[3:]), {label} if label else set())
+        self.assertEqual(any("--add-reviewer" in e for e in edits), assigned)
+        comments = [m["payload"]["body"] for m in mutations if m["payload"] and "body" in m["payload"]]
+        if card_optional and not comments:
+            return edits, ""
+        self.assertEqual(len(comments), 1)
+        self.assertIn(f"| **Queue State** | `{label or 'pending-ci'}` |", comments[0])
+        self.assertIn("`aaaaaaa`", comments[0])
+        if label is None:
+            self.assertIn("Pending", comments[0])
+            self.assertNotIn("Passed", comments[0])
+        return edits, comments[0]
+
+    def test_manual_sync_cannot_invent_success(self):
+        m = self.execute(reviews=[review()], queue=["ready-to-merge"])
+        edits, _ = self.assert_state(m, None)
+        self.assertTrue(any("--remove-label" in e and "ready-to-merge" in e for e in edits))
+
+    def test_action_required_is_pending_not_author_failure(self):
+        self.assert_state(self.execute(event="workflow_run", runs=[ci("action_required")]), None)
+
+    def test_cancelled_or_running_ci_is_pending(self):
+        for run in [ci("cancelled"), ci(None, status="in_progress")]:
+            with self.subTest(run=run):
+                self.assert_state(self.execute(runs=[ci(), dict(run, id=2, created_at="2026-12-25T02:00:00Z")]), None)
+
+    def test_stale_completion_does_not_write_new_head(self):
+        self.assertEqual(self.execute(event="workflow_run", sha=OLD_HEAD, runs=[ci(sha=OLD_HEAD)]), [])
+
+    def test_head_change_during_reconciliation_does_not_write(self):
+        self.assertEqual(self.execute(event="workflow_run", runs=[ci()], advanced_head=OLD_HEAD), [])
+
+    def test_non_pr_ci_events_do_not_route(self):
+        for event in ["push", "workflow_dispatch"]:
+            with self.subTest(event=event):
+                self.assertEqual(self.execute(event="workflow_run", wf_event=event, runs=[ci(event=event)]), [])
+                self.assert_state(self.execute(runs=[ci(event=event)]), None)
+
+    def test_wrong_head_or_fork_or_ref_cannot_qualify(self):
+        for run in [ci(sha=OLD_HEAD), ci(repo="other/vle"), ci(ref="wrong"), ci(associated=99), ci(path=".github/workflows/other.yml")]:
+            with self.subTest(run=run):
+                self.assert_state(self.execute(runs=[run]), None)
+
+    def test_green_fork_pr_assigns_reviewer(self):
+        self.assert_state(self.execute(event="workflow_run", runs=[ci()], associated=()),
+                          "waiting-on-reviewer", assigned=True)
+
+    def test_ambiguous_fork_pr_does_not_route(self):
+        self.assertEqual(self.execute(event="workflow_run", runs=[ci()], associated=(), ambiguous=True), [])
+        self.assert_state(self.execute(runs=[ci()], ambiguous=True), None)
+        self.assertEqual(self.execute(event="workflow_run", runs=[ci()], associated=(42,43)), [])
+
+    def test_same_sha_other_fork_not_ambiguous(self):
+        self.assert_state(self.execute(event="workflow_run", runs=[ci()], associated=(), other_fork=True),
+                          "waiting-on-reviewer", assigned=True)
+
+    def test_wrong_workflow_path_not_routed(self):
+        self.assertEqual(self.execute(event="workflow_run", runs=[ci()], wf_path=".github/workflows/other.yml"), [])
+
+    def test_green_exact_head_approval_is_ready(self):
+        self.assert_state(self.execute(event="review_bridge", runs=[ci()], reviews=[review()]), "ready-to-merge", card_optional=True)
+
+    def test_review_while_ci_fails_does_not_override_ci(self):
+        _, card = self.assert_state(self.execute(event="review_bridge", runs=[ci("failure")],
+                                                 reviews=[review()]), "waiting-on-author")
+        self.assertIn("Failed", card)
+
+    def test_old_approval_does_not_qualify_new_head(self):
+        self.assert_state(self.execute(event="workflow_run", runs=[ci()], reviews=[review(sha=OLD_HEAD)]),
+                          "waiting-on-reviewer", assigned=True)
+
+    def test_current_changes_requested_preserved(self):
+        self.assert_state(self.execute(event="review_bridge", runs=[ci()], reviews=[review("CHANGES_REQUESTED")],
+                                       review_state="changes_requested"), "waiting-on-author", card_optional=True)
+
+    def test_current_changes_requested_even_while_ci_pending(self):
+        self.assert_state(self.execute(event="review_bridge", reviews=[review("CHANGES_REQUESTED")],
+                                       review_state="changes_requested"), "waiting-on-author", card_optional=True)
+
+    def test_sync_on_push_clears_previous_ready_label(self):
+        edits, _ = self.assert_state(self.execute(event="pull_request_target", queue=["ready-to-merge"],
+                                                  runs=[ci(sha=OLD_HEAD)], reviews=[review(sha=OLD_HEAD)]), None)
+        self.assertTrue(any("--remove-label" in e and "ready-to-merge" in e for e in edits))
+
+
+if __name__ == "__main__":
+    unittest.main()

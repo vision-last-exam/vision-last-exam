@@ -12,7 +12,8 @@ Modeled on Terminal-Bench / Terminal-Bench-Science workflows:
                  reviewer from .github/reviewers.toml if none is assigned yet.
 - On human PR review submission:
     * changes_requested -> switches queue label to 'waiting-on-author'
-    * approved -> switches queue label to 'ready-to-merge'
+    * approved -> switches to 'ready-to-merge' only with successful current-head PR CI
+- Pending, cancelled or approval-required CI is untriaged, not an author failure.
 """
 
 from __future__ import annotations
@@ -25,6 +26,7 @@ import subprocess
 import sys
 import tomllib
 from pathlib import Path
+from urllib.parse import quote
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent
 REVIEWERS_CONFIG = REPO_ROOT / ".github" / "reviewers.toml"
@@ -101,13 +103,13 @@ def set_queue_state(
     repo: str,
     pr_number: int,
     current_labels: set[str],
-    target_state: str,
+    target_state: str | None,
     add_extra: list[str] | None = None,
     dry_run: bool = False,
 ) -> None:
-    assert target_state in QUEUE_LABELS
+    assert target_state is None or target_state in QUEUE_LABELS
     to_remove = [lbl for lbl in QUEUE_LABELS if lbl != target_state and lbl in current_labels]
-    to_add = [target_state] if target_state not in current_labels else []
+    to_add = [target_state] if target_state is not None and target_state not in current_labels else []
     for extra in add_extra or []:
         if extra not in current_labels and extra not in to_add:
             to_add.append(extra)
@@ -128,7 +130,71 @@ def set_queue_state(
             )
 
 
-def latest_human_review_state(repo: str, pr_number: int, pr_author: str) -> tuple[str | None, int]:
+def unique_open_pr(repo: str, sha: str, head_repo: str, head_ref: str) -> int | None:
+    """Find a unique open PR for a fork CI run without a PR association."""
+    if not sha or not head_repo or not head_ref or "/" not in head_repo:
+        return None
+    owner = head_repo.split("/", 1)[0]
+    head_query = quote(f"{owner}:{head_ref}", safe="")
+    prs = gh_api(f"repos/{repo}/pulls?state=open&head={head_query}&per_page=100") or []
+    if not isinstance(prs, list) or len(prs) >= 100:
+        # Do not infer uniqueness from a partial page.
+        return None
+    matches = [
+        p["number"] for p in prs
+        if p.get("state") == "open"
+        and (p.get("head") or {}).get("sha") == sha
+        and ((p.get("head") or {}).get("repo") or {}).get("full_name") == head_repo
+        and (p.get("head") or {}).get("ref") == head_ref
+    ]
+    return matches[0] if len(matches) == 1 else None
+
+
+def latest_pr_ci(repo: str, pr: dict) -> tuple[str | None, str]:
+    """Return the newest PR CI for this head, never a push or manual run.
+
+    GitHub leaves workflow_run.pull_requests empty for fork PRs, so match the
+    actual head repository/ref as well when the association is unavailable.
+    A completed action_required run has not evaluated the task yet.
+    """
+    head = pr.get("head") or {}
+    sha = head.get("sha")
+    head_repo = (head.get("repo") or {}).get("full_name")
+    head_ref = head.get("ref")
+    if not sha or not head_repo or not head_ref:
+        return None, ""
+    response = gh_api(
+        f"repos/{repo}/actions/workflows/ci.yml/runs?event=pull_request&head_sha={sha}&per_page=100"
+    )
+    runs = (response or {}).get("workflow_runs", [])
+    # With no GitHub association, SHA/ref/repository alone can still match
+    # multiple open PRs to different base branches. Fail closed in that case.
+    unique = None
+    if any(not run.get("pull_requests") for run in runs):
+        unique = unique_open_pr(repo, sha, head_repo, head_ref)
+    matches = [
+        run for run in runs
+        if run.get("event") == "pull_request"
+        and (run.get("path") or "").split("@", 1)[0] == ".github/workflows/ci.yml"
+        and run.get("head_sha") == sha
+        and (run.get("head_repository") or {}).get("full_name") == head_repo
+        and run.get("head_branch") == head_ref
+        and (
+            (not run.get("pull_requests") and unique == pr["number"])
+            or any(p.get("number") == pr["number"] for p in (run.get("pull_requests") or []))
+        )
+    ]
+    if not matches:
+        return None, ""
+    latest = max(matches, key=lambda run: (run.get("created_at", ""), run["id"]))
+    url = latest.get("html_url") or ""
+    conclusion = latest.get("conclusion") if latest.get("status") == "completed" else None
+    if conclusion not in {"success", "failure", "timed_out"}:
+        conclusion = None
+    return conclusion, url
+
+
+def latest_human_review_state(repo: str, pr_number: int, pr_author: str, head_sha: str) -> tuple[str | None, int]:
     reviews = gh_api(f"repos/{repo}/pulls/{pr_number}/reviews?per_page=100") or []
     latest_by_user: dict[str, str] = {}
     for r in reviews:  # type: ignore[union-attr]
@@ -137,8 +203,13 @@ def latest_human_review_state(repo: str, pr_number: int, pr_author: str) -> tupl
         state = r.get("state") or ""
         if not user or user.lower() == pr_author.lower() or utype == "Bot" or user.endswith("[bot]"):
             continue
-        if state in {"APPROVED", "CHANGES_REQUESTED"}:
-            latest_by_user[user] = state
+        if state in {"APPROVED", "CHANGES_REQUESTED", "DISMISSED"}:
+            # A review on an older commit must not qualify the new head, nor
+            # leave its previous approval active after a later dismissal.
+            if state == "DISMISSED" or r.get("commit_id") != head_sha:
+                latest_by_user.pop(user, None)
+            else:
+                latest_by_user[user] = state
     if not latest_by_user:
         return None, 0
     if "CHANGES_REQUESTED" in latest_by_user.values():
@@ -236,9 +307,7 @@ def handle_pr(
     repo: str,
     pr_number: int,
     event_kind: str,
-    ci_conclusion: str | None = None,
-    ci_run_url: str = "",
-    review_state: str | None = None,
+    ci_head_sha: str = "",
     dry_run: bool = False,
 ) -> None:
     pr = gh_api(f"repos/{repo}/pulls/{pr_number}")
@@ -248,6 +317,9 @@ def handle_pr(
 
     pr_author = (pr.get("user") or {}).get("login") or ""
     head_sha = (pr.get("head") or {}).get("sha") or ""
+    if event_kind == "ci_completed" and ci_head_sha and ci_head_sha != head_sha:
+        print(f"PR #{pr_number}: stale CI event for {ci_head_sha[:7]}; current head is {head_sha[:7]}, skipping.")
+        return
     current_labels = {lbl["name"] for lbl in (pr.get("labels") or [])}
     requested_reviewers = [u["login"] for u in (pr.get("requested_reviewers") or [])]
 
@@ -270,99 +342,86 @@ def handle_pr(
     is_new_task = all(tid not in frozen_ids for tid in touched_tasks) and ("task-fix" not in current_labels)
     extra_labels = ["new-task"] if is_new_task else []
 
-    if event_kind == "ci_completed":
-        if ci_conclusion != "success":
-            set_queue_state(
-                repo,
-                pr_number,
-                current_labels,
-                target_state="waiting-on-author",
-                add_extra=extra_labels,
-                dry_run=dry_run,
-            )
-            upsert_sticky_overview(
-                repo,
-                pr_number,
-                head_sha=head_sha,
-                touched_tasks=touched_tasks,
-                ci_conclusion=ci_conclusion,
-                ci_run_url=ci_run_url,
-                queue_state="waiting-on-author",
-                assigned_reviewer=requested_reviewers[0] if requested_reviewers else None,
-                dry_run=dry_run,
-            )
-            return
+    # Every trigger (including manual sync and review events) reconciles the
+    # live PR, not a claimed success in an event payload or an old review.
+    ci_conclusion, ci_run_url = latest_pr_ci(repo, pr)
+    chosen = requested_reviewers[0] if requested_reviewers else None
+    verdict, review_count = latest_human_review_state(repo, pr_number, pr_author, head_sha)
+    if ci_conclusion is None:
+        target = "waiting-on-author" if verdict == "CHANGES_REQUESTED" else None
+    elif ci_conclusion != "success":
+        target = "waiting-on-author"
+    else:
+        if event_kind == "review_requested":
+            target = "waiting-on-reviewer"
+        elif verdict == "APPROVED":
+            target = "ready-to-merge"
+        elif verdict == "CHANGES_REQUESTED":
+            target = "waiting-on-author"
+        else:
+            target = "waiting-on-reviewer"
 
-        verdict, review_count = latest_human_review_state(repo, pr_number, pr_author)
-        target = "ready-to-merge" if verdict == "APPROVED" else "waiting-on-reviewer"
-        set_queue_state(
-            repo,
-            pr_number,
-            current_labels,
-            target_state=target,
-            add_extra=extra_labels,
-            dry_run=dry_run,
-        )
+    # The head may have advanced while we fetched files, runs and reviews.
+    current = gh_api(f"repos/{repo}/pulls/{pr_number}")
+    if not isinstance(current, dict) or current.get("state") != "open" or (current.get("head") or {}).get("sha") != head_sha:
+        print(f"PR #{pr_number}: head changed during reconciliation; skipping.")
+        return
 
-        chosen = requested_reviewers[0] if requested_reviewers else None
-        if not requested_reviewers and review_count == 0 and len(touched_tasks) == 1:
-            chosen = pick_reviewer(touched_tasks[0], pr_author=pr_author, pr_number=pr_number)
-            if chosen:
-                print(f"PR #{pr_number}: CI green -> requesting review from @{chosen}")
-                if not dry_run:
-                    subprocess.run(
-                        ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-reviewer", chosen],
-                        check=False,
-                    )
-
-        upsert_sticky_overview(
-            repo,
-            pr_number,
-            head_sha=head_sha,
-            touched_tasks=touched_tasks,
-            ci_conclusion=ci_conclusion,
-            ci_run_url=ci_run_url,
-            queue_state=target,
-            assigned_reviewer=chosen,
-            dry_run=dry_run,
-        )
-
-    elif event_kind == "review_submitted":
-        norm = (review_state or "").upper()
-        if norm == "CHANGES_REQUESTED":
-            set_queue_state(repo, pr_number, current_labels, target_state="waiting-on-author", dry_run=dry_run)
-        elif norm == "APPROVED":
-            verdict, _ = latest_human_review_state(repo, pr_number, pr_author)
-            if verdict == "APPROVED":
-                set_queue_state(repo, pr_number, current_labels, target_state="ready-to-merge", dry_run=dry_run)
-
-    elif event_kind == "review_requested":
-        set_queue_state(repo, pr_number, current_labels, target_state="waiting-on-reviewer", dry_run=dry_run)
+    current_labels = {lbl["name"] for lbl in (current.get("labels") or [])}
+    requested_reviewers = [u["login"] for u in (current.get("requested_reviewers") or [])]
+    chosen = requested_reviewers[0] if requested_reviewers else None
+    set_queue_state(repo, pr_number, current_labels, target_state=target, add_extra=extra_labels, dry_run=dry_run)
+    if ci_conclusion == "success" and target == "waiting-on-reviewer" and not requested_reviewers and review_count == 0 and len(touched_tasks) == 1:
+        chosen = pick_reviewer(touched_tasks[0], pr_author=pr_author, pr_number=pr_number)
+        if chosen:
+            print(f"PR #{pr_number}: CI green -> requesting review from @{chosen}")
+            if not dry_run:
+                subprocess.run(
+                    ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-reviewer", chosen],
+                    check=False,
+                )
+    upsert_sticky_overview(
+        repo,
+        pr_number,
+        head_sha=head_sha,
+        touched_tasks=touched_tasks,
+        ci_conclusion=ci_conclusion,
+        ci_run_url=ci_run_url,
+        queue_state=target or "pending-ci",
+        assigned_reviewer=chosen,
+        dry_run=dry_run,
+    )
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Sync VLE PR queue labels and reviewer assignment.")
     ap.add_argument("--repo", required=True, help="owner/repo")
-    ap.add_argument("--pr", type=int, required=True, help="Pull request number")
+    ap.add_argument("--pr", type=int, help="Pull request number (omit for unique fork CI lookup)")
     ap.add_argument(
         "--event",
-        choices=["ci_completed", "review_submitted", "review_requested"],
+        choices=["ci_completed", "review_submitted", "review_requested", "reconcile"],
         required=True,
     )
-    ap.add_argument("--ci-conclusion", default="", help="Workflow run conclusion (success/failure)")
-    ap.add_argument("--ci-run-url", default="", help="URL of the completed CI workflow run")
-    ap.add_argument("--review-state", default="", help="Review state (approved/changes_requested)")
+    ap.add_argument("--ci-head-sha", default="", help="Head SHA from the triggering PR CI run")
+    ap.add_argument("--ci-head-repo", default="", help="Head repository from the triggering PR CI run")
+    ap.add_argument("--ci-head-ref", default="", help="Head branch from the triggering PR CI run")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
+
+    if args.pr is None:
+        if args.event != "ci_completed" or not (args.ci_head_sha and args.ci_head_repo and args.ci_head_ref):
+            ap.error("--pr is required except for a CI lookup with exact head SHA/repo/ref")
+        args.pr = unique_open_pr(args.repo, args.ci_head_sha, args.ci_head_repo, args.ci_head_ref)
+        if args.pr is None:
+            print("No unique open PR associated with this CI head; nothing to route.")
+            return 0
 
     ensure_labels_exist(args.repo, dry_run=args.dry_run)
     handle_pr(
         repo=args.repo,
         pr_number=args.pr,
         event_kind=args.event,
-        ci_conclusion=args.ci_conclusion,
-        ci_run_url=args.ci_run_url,
-        review_state=args.review_state,
+        ci_head_sha=args.ci_head_sha,
         dry_run=args.dry_run,
     )
     return 0

@@ -13,13 +13,13 @@ Write a JSON file to `/workspace/answer.json` matching this exact schema:
 {
   "froude_ascending_order": [1, 2, 3, 4, 5, 6, 7],
   "estimates": {
-    "1": {"froude_number": 2.71, "conjugate_depth_ratio": 3.37},
-    "2": {"froude_number": 3.10, "conjugate_depth_ratio": 3.91},
-    "3": {"froude_number": 3.34, "conjugate_depth_ratio": 4.25},
-    "4": {"froude_number": 3.83, "conjugate_depth_ratio": 4.94},
-    "5": {"froude_number": 5.10, "conjugate_depth_ratio": 6.73},
-    "6": {"froude_number": 8.50, "conjugate_depth_ratio": 11.53},
-    "7": {"froude_number": 10.00, "conjugate_depth_ratio": 13.65}
+    "1": {"froude_number": <number>, "conjugate_depth_ratio": <number>},
+    "2": {"froude_number": <number>, "conjugate_depth_ratio": <number>},
+    "3": {"froude_number": <number>, "conjugate_depth_ratio": <number>},
+    "4": {"froude_number": <number>, "conjugate_depth_ratio": <number>},
+    "5": {"froude_number": <number>, "conjugate_depth_ratio": <number>},
+    "6": {"froude_number": <number>, "conjugate_depth_ratio": <number>},
+    "7": {"froude_number": <number>, "conjugate_depth_ratio": <number>}
   }
 }
 ```

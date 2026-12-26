@@ -3,16 +3,16 @@ name: PR Queue & Reviewer Routing
 # Runs solely from the trusted base branch (never checks out untrusted PR code):
 # 1. When 'ci' finishes on a PR: flips queue label (waiting-on-author vs waiting-on-reviewer)
 #    and assigns a domain reviewer from .github/reviewers.toml once CI is green.
-# 2. When 'Review Event Bridge' finishes: flips queue label on Approve (ready-to-merge)
-#    or Request changes (waiting-on-author).
-# 3. When review is re-requested: switches back to waiting-on-reviewer.
+# 2. On review events, reconcile the live head and CI before marking ready-to-merge.
+#    A review requesting changes still asks the author to act.
+# 3. Reconcile live CI/reviews on re-request, head updates and manual dispatch.
 
 on:
   workflow_run:
     workflows: ["ci", "Review Event Bridge"]
     types: [completed]
   pull_request_target:
-    types: [review_requested]
+    types: [review_requested, synchronize]
   workflow_dispatch:
     inputs:
       pr_number:
@@ -65,8 +65,11 @@ jobs:
           REPO: ${{ github.repository }}
           EVENT_NAME: ${{ github.event_name }}
           WF_NAME: ${{ github.event.workflow_run.name }}
-          WF_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
-          WF_RUN_URL: ${{ github.event.workflow_run.html_url }}
+          WF_EVENT: ${{ github.event.workflow_run.event }}
+          WF_PATH: ${{ github.event.workflow_run.path }}
+          WF_HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
+          WF_HEAD_REF: ${{ github.event.workflow_run.head_branch }}
+          PR_ACTION: ${{ github.event.action }}
           WF_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           WF_PRS_JSON: ${{ toJson(github.event.workflow_run.pull_requests) }}
           TARGET_PR: ${{ github.event.pull_request.number || inputs.pr_number }}
@@ -74,18 +77,22 @@ jobs:
           set -euo pipefail
 
           if [ "$EVENT_NAME" = "pull_request_target" ]; then
+            ROUTE_EVENT=reconcile
+            if [ "$PR_ACTION" = "review_requested" ]; then
+              ROUTE_EVENT=review_requested
+            fi
             python3 .github/scripts/sync_pr_queue.py \
-              --repo "$REPO" --pr "$TARGET_PR" --event review_requested
+              --repo "$REPO" --pr "$TARGET_PR" --event "$ROUTE_EVENT"
             exit 0
           fi
 
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             python3 .github/scripts/sync_pr_queue.py \
-              --repo "$REPO" --pr "$TARGET_PR" --event ci_completed --ci-conclusion success
+              --repo "$REPO" --pr "$TARGET_PR" --event reconcile
             exit 0
           fi
 
-          if [ "$WF_NAME" = "Review Event Bridge" ]; then
+          if [ "$WF_NAME" = "Review Event Bridge" ] && [ "${WF_PATH%%@*}" = ".github/workflows/review-trigger.yml" ] && [ "$WF_EVENT" = "pull_request_review" ]; then
             CTX_FILE=""
             [ -f context.json ] && CTX_FILE="context.json"
             [ -z "$CTX_FILE" ] && [ -f review-meta/context.json ] && CTX_FILE="review-meta/context.json"
@@ -94,23 +101,30 @@ jobs:
               exit 0
             fi
             PR_NUM=$(jq -r '.pr_number' "$CTX_FILE")
-            R_STATE=$(jq -r '.review_state' "$CTX_FILE")
             python3 .github/scripts/sync_pr_queue.py \
-              --repo "$REPO" --pr "$PR_NUM" --event review_submitted --review-state "$R_STATE"
+              --repo "$REPO" --pr "$PR_NUM" --event review_submitted
             exit 0
           fi
 
-          # CI workflow_run path: resolve open PR matching head SHA
-          PR_NUM=$(echo "$WF_PRS_JSON" | jq -r '.[0].number // empty')
-          if [ -z "$PR_NUM" ]; then
-            PR_NUM=$(gh pr list --repo "$REPO" --state open --limit 200 --json number,headRefOid \
-              --jq ".[] | select(.headRefOid == \"$WF_HEAD_SHA\") | .number" | head -1)
-          fi
-          if [ -z "$PR_NUM" ]; then
-            echo "No open PR associated with commit $WF_HEAD_SHA; nothing to route."
+          # Push/manual CI is not PR CI; it may not run either task trial.
+          if [ "$WF_NAME" != "ci" ] || [ "${WF_PATH%%@*}" != ".github/workflows/ci.yml" ] || [ "$WF_EVENT" != "pull_request" ]; then
+            echo "Ignoring non-PR CI event ($WF_EVENT)."
             exit 0
           fi
 
-          python3 .github/scripts/sync_pr_queue.py \
-            --repo "$REPO" --pr "$PR_NUM" --event ci_completed \
-            --ci-conclusion "$WF_CONCLUSION" --ci-run-url "${WF_RUN_URL:-}"
+          # Use an explicit GitHub association where available. For forks
+          # GitHub often returns an empty list; the trusted script then checks
+          # for a unique open PR with the exact head SHA, repository and branch.
+          PR_COUNT=$(echo "$WF_PRS_JSON" | jq 'length')
+          if [ "$PR_COUNT" -eq 1 ]; then
+            PR_NUM=$(echo "$WF_PRS_JSON" | jq -r '.[0].number')
+            python3 .github/scripts/sync_pr_queue.py \
+              --repo "$REPO" --pr "$PR_NUM" --event ci_completed \
+              --ci-head-sha "$WF_HEAD_SHA"
+          elif [ "$PR_COUNT" -eq 0 ]; then
+            python3 .github/scripts/sync_pr_queue.py \
+              --repo "$REPO" --event ci_completed --ci-head-sha "$WF_HEAD_SHA" \
+              --ci-head-repo "$WF_HEAD_REPO" --ci-head-ref "$WF_HEAD_REF"
+          else
+            echo "Ambiguous PR associations for commit $WF_HEAD_SHA; nothing to route."
+          fi
