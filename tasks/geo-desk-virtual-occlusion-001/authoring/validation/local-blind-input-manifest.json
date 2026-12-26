@@ -1,0 +1,25 @@
+{
+  "solver_inputs": {
+    "instruction.md": "734a4d986352349dfa5a187efbd10dc570540766c32a5defaa05cd67db0ac04f",
+    "intrinsics.json": "ef3c60011cd985e729d720b7636d93c3b2b28ea3d7838b0ee000c8a3847edfae",
+    "queries.json": "f2e989f8c3957fe47d13b2e5b8d8b774473896d5db105953e50d128f4eea47b4",
+    "reference-marked.png": "17eeae4bfecde83d860b117fe0a8174b39bbb3091f4ee40e9a731bdca22ed4a7",
+    "reference.png": "f004dcb4783992927a0d9f5eeff23d281335dccdfc6e5784ea337ac3949643b3",
+    "view-1.png": "e6c4507787a4473fb6ebcc35d5556f0e9c0007bf63b55df71722ec5b27680c78",
+    "view-2.png": "7160f484379ce257f815b555df0cbff612b313c2e17544401a2084e1ab73e374",
+    "view-3.png": "da2d91ab5038564dc476f94af55ddbde492862bfe69a49067314e7880aa82dd0",
+    "view-4.png": "3c4bdf7c07e7ef563d8834fc427d462c7d9c3726fb9953a2d061753bd0993061",
+    "view-5.png": "0444a7d7ba79097263cd0b3aa9cbf7aaaf7a3027b2864e5b66fc817aef0a504c",
+    "view-6.png": "7aa82379fd8b35b57e3edcd663d6e9ebb616ce00d2d806752e9db501c4787dc6"
+  },
+  "verifier": {
+    "evaluate.py": "bf083549d7960a4429f8f3766d5f5fdbb5163ecb788336f912798dfae96f1966",
+    "evidence.json": "245bf8ed3ba332984eac7cecf5723adc8be059b86c51798e808704ad4fff1c48",
+    "gt.json": "49cc56f0ccb5d7b55a83e0e0dcc9bff8defdb01d6caecd791cbc92dd8c0c6e42",
+    "test.sh": "19acb9bd8a2382213c90c098ce84384afe68fae306983221637dbe46b54d87c1"
+  },
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "n": 3,
+  "qualification": "observed pass rate < 0.50"
+}

@@ -1,0 +1,37 @@
+{
+  "model": "GPT-6.1 Sol",
+  "effort": "High",
+  "protocol": "Three fresh independent local solver contexts, separate identical input-only copies, instructed to use only supplied images and calibration/queries, no web/no reference or verifier access, no scoring feedback; each completed answer evaluated once on the frozen scorer.",
+  "reference": {
+    "reward": 1,
+    "checks_passed": 360,
+    "checks_total": 360,
+    "method": "RGB-only calibrated SfM, bundle adjustment, and multiview photometric plane sweep; locally rerun"
+  },
+  "trials": [
+    {
+      "run": 1,
+      "reward": 0,
+      "checks_passed": 353,
+      "checks_total": 360,
+      "answer_sha256": "7a62443839b9063d1b779c7b3c1c9a63b08196b9a8fde6b7eded20d1c677d1c8"
+    },
+    {
+      "run": 2,
+      "reward": 0,
+      "checks_passed": 352,
+      "checks_total": 360,
+      "answer_sha256": "5868da2851d3d202f202ae1543d0c213ff06996a0cf1b87d687b0c9e2132527c"
+    },
+    {
+      "run": 3,
+      "reward": 0,
+      "checks_passed": 357,
+      "checks_total": 360,
+      "answer_sha256": "39dc2c79a013ed6eaba84967c2cb8030514f6bf6775f8d62d817357a9a274fe9"
+    }
+  ],
+  "observed_pass_rate": 0.0,
+  "negative_controls": 11,
+  "date": "2026-12-24"
+}

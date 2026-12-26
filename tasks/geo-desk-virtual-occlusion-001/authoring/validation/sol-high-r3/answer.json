@@ -1,0 +1,1010 @@
+{
+  "Q01": {
+    "pixel": [
+      542.601378,
+      135.437376
+    ],
+    "surface_depth": 0.989,
+    "clearance": -0.088913,
+    "surface_point": [
+      0.339478,
+      -0.32034,
+      1.010799
+    ],
+    "status": "occluded"
+  },
+  "Q02": {
+    "pixel": [
+      205.21664,
+      163.535953
+    ],
+    "surface_depth": 0.909116,
+    "clearance": -0.115463,
+    "surface_point": [
+      -0.206864,
+      -0.074207,
+      0.827038
+    ],
+    "status": "occluded"
+  },
+  "Q03": {
+    "pixel": [
+      484.912879,
+      199.547178
+    ],
+    "surface_depth": 0.89548,
+    "clearance": 0.182201,
+    "surface_point": [
+      0.239511,
+      -0.130117,
+      0.910493
+    ],
+    "status": "front"
+  },
+  "Q04": {
+    "pixel": [
+      471.11933,
+      269.528269
+    ],
+    "surface_depth": 0.812,
+    "clearance": -0.15907,
+    "surface_point": [
+      0.153331,
+      -0.063271,
+      0.85952
+    ],
+    "status": "occluded"
+  },
+  "Q05": {
+    "pixel": [
+      209.76567,
+      293.347558
+    ],
+    "surface_depth": 0.771842,
+    "clearance": -0.129544,
+    "surface_point": [
+      -0.210634,
+      0.034685,
+      0.846449
+    ],
+    "status": "occluded"
+  },
+  "Q06": {
+    "pixel": [
+      296.690855,
+      204.038823
+    ],
+    "surface_depth": 0.86565,
+    "clearance": -0.134676,
+    "surface_point": [
+      -0.155929,
+      -0.033653,
+      0.814413
+    ],
+    "status": "occluded"
+  },
+  "Q07": {
+    "pixel": [
+      369.444619,
+      345.419301
+    ],
+    "surface_depth": 0.727103,
+    "clearance": -0.118965,
+    "surface_point": [
+      -0.013615,
+      0.0521,
+      0.798041
+    ],
+    "status": "occluded"
+  },
+  "Q08": {
+    "pixel": [
+      538.844139,
+      313.463967
+    ],
+    "surface_depth": 0.789106,
+    "clearance": 0.179244,
+    "surface_point": [
+      0.246005,
+      -0.004726,
+      0.82334
+    ],
+    "status": "front"
+  },
+  "Q09": {
+    "pixel": [
+      526.118202,
+      227.441769
+    ],
+    "surface_depth": 0.877269,
+    "clearance": 0.175866,
+    "surface_point": [
+      0.264351,
+      -0.138772,
+      0.90931
+    ],
+    "status": "front"
+  },
+  "Q10": {
+    "pixel": [
+      475.245404,
+      252.374083
+    ],
+    "surface_depth": 0.852251,
+    "clearance": -0.158021,
+    "surface_point": [
+      0.218659,
+      -0.132577,
+      0.917736
+    ],
+    "status": "occluded"
+  },
+  "Q11": {
+    "pixel": [
+      393.773489,
+      333.455823
+    ],
+    "surface_depth": 0.715405,
+    "clearance": -0.139248,
+    "surface_point": [
+      0.114717,
+      0.015147,
+      0.802781
+    ],
+    "status": "occluded"
+  },
+  "Q12": {
+    "pixel": [
+      433.52599,
+      149.84871
+    ],
+    "surface_depth": 0.897038,
+    "clearance": 0.145836,
+    "surface_point": [
+      0.16644,
+      -0.162506,
+      0.909163
+    ],
+    "status": "front"
+  },
+  "Q13": {
+    "pixel": [
+      393.272517,
+      311.516445
+    ],
+    "surface_depth": 0.755063,
+    "clearance": -0.130267,
+    "surface_point": [
+      0.12622,
+      -0.010652,
+      0.841048
+    ],
+    "status": "occluded"
+  },
+  "Q14": {
+    "pixel": [
+      519.040576,
+      94.004594
+    ],
+    "surface_depth": 0.978,
+    "clearance": -0.107519,
+    "surface_point": [
+      0.367579,
+      -0.295521,
+      0.978
+    ],
+    "status": "occluded"
+  },
+  "Q15": {
+    "pixel": [
+      243.323424,
+      250.226144
+    ],
+    "surface_depth": 0.657198,
+    "clearance": -0.185729,
+    "surface_point": [
+      -0.158039,
+      -0.094992,
+      0.790433
+    ],
+    "status": "occluded"
+  },
+  "Q16": {
+    "pixel": [
+      214.736147,
+      189.823176
+    ],
+    "surface_depth": 0.787148,
+    "clearance": -0.19414,
+    "surface_point": [
+      -0.156271,
+      -0.098366,
+      0.787148
+    ],
+    "status": "occluded"
+  },
+  "Q17": {
+    "pixel": [
+      401.973762,
+      231.334005
+    ],
+    "surface_depth": 0.851684,
+    "clearance": 0.175624,
+    "surface_point": [
+      0.017916,
+      -0.000696,
+      0.843822
+    ],
+    "status": "front"
+  },
+  "Q18": {
+    "pixel": [
+      210.085669,
+      341.561438
+    ],
+    "surface_depth": 0.682149,
+    "clearance": 0.157855,
+    "surface_point": [
+      -0.130307,
+      0.03922,
+      0.821384
+    ],
+    "status": "front"
+  },
+  "Q19": {
+    "pixel": [
+      513.474344,
+      72.408463
+    ],
+    "surface_depth": 1.160613,
+    "clearance": 0.130679,
+    "surface_point": [
+      0.283225,
+      -0.415673,
+      1.211939
+    ],
+    "status": "front"
+  },
+  "Q20": {
+    "pixel": [
+      339.132556,
+      262.359594
+    ],
+    "surface_depth": 0.833221,
+    "clearance": 0.170914,
+    "surface_point": [
+      -0.072937,
+      0.056821,
+      0.799641
+    ],
+    "status": "front"
+  },
+  "Q21": {
+    "pixel": [
+      307.1608,
+      239.062375
+    ],
+    "surface_depth": 0.856771,
+    "clearance": -0.181987,
+    "surface_point": [
+      -0.002355,
+      0.0244,
+      0.823977
+    ],
+    "status": "occluded"
+  },
+  "Q22": {
+    "pixel": [
+      487.91287,
+      259.579943
+    ],
+    "surface_depth": 0.846758,
+    "clearance": 0.175685,
+    "surface_point": [
+      0.236762,
+      -0.122922,
+      0.908811
+    ],
+    "status": "front"
+  },
+  "Q23": {
+    "pixel": [
+      450.020085,
+      176.24097
+    ],
+    "surface_depth": 0.878,
+    "clearance": -0.204101,
+    "surface_point": [
+      0.201596,
+      -0.119724,
+      0.898127
+    ],
+    "status": "occluded"
+  },
+  "Q24": {
+    "pixel": [
+      244.359256,
+      231.243683
+    ],
+    "surface_depth": 0.925342,
+    "clearance": 0.236113,
+    "surface_point": [
+      -0.129901,
+      0.02885,
+      0.862533
+    ],
+    "status": "front"
+  },
+  "Q25": {
+    "pixel": [
+      469.640922,
+      279.512767
+    ],
+    "surface_depth": 0.796,
+    "clearance": 0.159762,
+    "surface_point": [
+      0.145372,
+      -0.048077,
+      0.844548
+    ],
+    "status": "front"
+  },
+  "Q26": {
+    "pixel": [
+      454.612055,
+      93.008161
+    ],
+    "surface_depth": 1.135722,
+    "clearance": 0.121832,
+    "surface_point": [
+      0.290333,
+      -0.346565,
+      1.135722
+    ],
+    "status": "front"
+  },
+  "Q27": {
+    "pixel": [
+      194.776966,
+      217.333231
+    ],
+    "surface_depth": 0.628743,
+    "clearance": -0.224058,
+    "surface_point": [
+      -0.160248,
+      -0.118471,
+      0.774284
+    ],
+    "status": "occluded"
+  },
+  "Q28": {
+    "pixel": [
+      519.222019,
+      216.200358
+    ],
+    "surface_depth": 0.867455,
+    "clearance": -0.161791,
+    "surface_point": [
+      0.282578,
+      -0.101992,
+      0.875243
+    ],
+    "status": "occluded"
+  },
+  "Q29": {
+    "pixel": [
+      231.66802,
+      295.261243
+    ],
+    "surface_depth": 0.7628,
+    "clearance": -0.154648,
+    "surface_point": [
+      -0.178621,
+      0.035375,
+      0.832668
+    ],
+    "status": "occluded"
+  },
+  "Q30": {
+    "pixel": [
+      262.548696,
+      262.601765
+    ],
+    "surface_depth": 0.721314,
+    "clearance": -0.121418,
+    "surface_point": [
+      -0.169587,
+      -0.052897,
+      0.814138
+    ],
+    "status": "occluded"
+  },
+  "Q31": {
+    "pixel": [
+      384.00104,
+      289.075266
+    ],
+    "surface_depth": 0.775182,
+    "clearance": 0.168221,
+    "surface_point": [
+      0.117745,
+      -0.040804,
+      0.863663
+    ],
+    "status": "front"
+  },
+  "Q32": {
+    "pixel": [
+      453.532847,
+      118.788358
+    ],
+    "surface_depth": 1.094115,
+    "clearance": 0.094028,
+    "surface_point": [
+      0.257919,
+      -0.312223,
+      1.113144
+    ],
+    "status": "front"
+  },
+  "Q33": {
+    "pixel": [
+      193.07834,
+      229.222255
+    ],
+    "surface_depth": 0.631888,
+    "clearance": -0.177628,
+    "surface_point": [
+      -0.161327,
+      -0.104149,
+      0.777635
+    ],
+    "status": "occluded"
+  },
+  "Q34": {
+    "pixel": [
+      578.460771,
+      129.004555
+    ],
+    "surface_depth": 0.84,
+    "clearance": -0.069852,
+    "surface_point": [
+      0.409291,
+      -0.198239,
+      0.84
+    ],
+    "status": "occluded"
+  },
+  "Q35": {
+    "pixel": [
+      294.922669,
+      178.047843
+    ],
+    "surface_depth": 0.843469,
+    "clearance": -0.201577,
+    "surface_point": [
+      -0.155323,
+      -0.073632,
+      0.792829
+    ],
+    "status": "occluded"
+  },
+  "Q36": {
+    "pixel": [
+      424.521259,
+      65.836038
+    ],
+    "surface_depth": 1.3,
+    "clearance": 0.167409,
+    "surface_point": [
+      0.258511,
+      -0.462965,
+      1.3
+    ],
+    "status": "front"
+  },
+  "Q37": {
+    "pixel": [
+      522.108598,
+      193.510027
+    ],
+    "surface_depth": 0.877937,
+    "clearance": 0.158087,
+    "surface_point": [
+      0.290994,
+      -0.140268,
+      0.885578
+    ],
+    "status": "front"
+  },
+  "Q38": {
+    "pixel": [
+      415.262939,
+      224.726416
+    ],
+    "surface_depth": 0.85442,
+    "clearance": -0.164739,
+    "surface_point": [
+      0.037443,
+      -0.013032,
+      0.852043
+    ],
+    "status": "occluded"
+  },
+  "Q39": {
+    "pixel": [
+      447.423577,
+      106.672675
+    ],
+    "surface_depth": 1.102417,
+    "clearance": 0.101667,
+    "surface_point": [
+      0.267365,
+      -0.308591,
+      1.102417
+    ],
+    "status": "front"
+  },
+  "Q40": {
+    "pixel": [
+      569.465445,
+      116.345824
+    ],
+    "surface_depth": 0.888,
+    "clearance": 0.158412,
+    "surface_point": [
+      0.265246,
+      -0.211768,
+      0.951286
+    ],
+    "status": "front"
+  },
+  "Q41": {
+    "pixel": [
+      538.926114,
+      356.157034
+    ],
+    "surface_depth": 0.693272,
+    "clearance": 0.142561,
+    "surface_point": [
+      0.292306,
+      0.026142,
+      0.741804
+    ],
+    "status": "front"
+  },
+  "Q42": {
+    "pixel": [
+      451.390806,
+      101.17412
+    ],
+    "surface_depth": 1.113574,
+    "clearance": 0.101526,
+    "surface_point": [
+      0.278176,
+      -0.322992,
+      1.113574
+    ],
+    "status": "front"
+  },
+  "Q43": {
+    "pixel": [
+      293.271254,
+      195.999593
+    ],
+    "surface_depth": 0.863938,
+    "clearance": -0.122988,
+    "surface_point": [
+      -0.161934,
+      -0.046347,
+      0.81147
+    ],
+    "status": "occluded"
+  },
+  "Q44": {
+    "pixel": [
+      489.55478,
+      262.432131
+    ],
+    "surface_depth": 0.808413,
+    "clearance": 0.159173,
+    "surface_point": [
+      0.281934,
+      -0.092275,
+      0.862636
+    ],
+    "status": "front"
+  },
+  "Q45": {
+    "pixel": [
+      263.851109,
+      177.279018
+    ],
+    "surface_depth": 0.890748,
+    "clearance": -0.11391,
+    "surface_point": [
+      -0.220978,
+      -0.076193,
+      0.824828
+    ],
+    "status": "occluded"
+  },
+  "Q46": {
+    "pixel": [
+      453.332697,
+      278.240825
+    ],
+    "surface_depth": 0.79905,
+    "clearance": 0.156245,
+    "surface_point": [
+      0.122603,
+      -0.048208,
+      0.850886
+    ],
+    "status": "front"
+  },
+  "Q47": {
+    "pixel": [
+      465.609148,
+      124.090228
+    ],
+    "surface_depth": 1.04,
+    "clearance": 0.088276,
+    "surface_point": [
+      0.206804,
+      -0.254328,
+      1.067322
+    ],
+    "status": "front"
+  },
+  "Q48": {
+    "pixel": [
+      493.530945,
+      149.514338
+    ],
+    "surface_depth": 1.088323,
+    "clearance": 0.097267,
+    "surface_point": [
+      0.341919,
+      -0.356693,
+      1.13308
+    ],
+    "status": "front"
+  },
+  "Q49": {
+    "pixel": [
+      520.586136,
+      394.018995
+    ],
+    "surface_depth": 0.67665,
+    "clearance": 0.135545,
+    "surface_point": [
+      0.21058,
+      0.049855,
+      0.741933
+    ],
+    "status": "front"
+  },
+  "Q50": {
+    "pixel": [
+      567.710474,
+      46.544748
+    ],
+    "surface_depth": 0.998,
+    "clearance": -0.115498,
+    "surface_point": [
+      0.464714,
+      -0.388888,
+      0.998
+    ],
+    "status": "occluded"
+  },
+  "Q51": {
+    "pixel": [
+      279.453874,
+      268.955143
+    ],
+    "surface_depth": 0.783364,
+    "clearance": -0.158046,
+    "surface_point": [
+      -0.035513,
+      -0.058376,
+      0.905171
+    ],
+    "status": "occluded"
+  },
+  "Q52": {
+    "pixel": [
+      460.262331,
+      156.613405
+    ],
+    "surface_depth": 0.992724,
+    "clearance": 0.244299,
+    "surface_point": [
+      0.234575,
+      -0.217949,
+      1.011685
+    ],
+    "status": "front"
+  },
+  "Q53": {
+    "pixel": [
+      238.966193,
+      222.197686
+    ],
+    "surface_depth": 0.738884,
+    "clearance": -0.152991,
+    "surface_point": [
+      -0.171531,
+      -0.071408,
+      0.81014
+    ],
+    "status": "occluded"
+  },
+  "Q54": {
+    "pixel": [
+      499.554027,
+      221.165233
+    ],
+    "surface_depth": 0.912,
+    "clearance": -0.134698,
+    "surface_point": [
+      0.280955,
+      -0.193125,
+      0.966356
+    ],
+    "status": "occluded"
+  },
+  "Q55": {
+    "pixel": [
+      317.96889,
+      226.284204
+    ],
+    "surface_depth": 0.872443,
+    "clearance": 0.196194,
+    "surface_point": [
+      0.007138,
+      -0.000291,
+      0.842681
+    ],
+    "status": "front"
+  },
+  "Q56": {
+    "pixel": [
+      511.107687,
+      252.265558
+    ],
+    "surface_depth": 0.855486,
+    "clearance": 0.169927,
+    "surface_point": [
+      0.275649,
+      -0.138895,
+      0.910253
+    ],
+    "status": "front"
+  },
+  "Q57": {
+    "pixel": [
+      260.334738,
+      244.705689
+    ],
+    "surface_depth": 0.705408,
+    "clearance": -0.159595,
+    "surface_point": [
+      -0.174804,
+      -0.07729,
+      0.798731
+    ],
+    "status": "occluded"
+  },
+  "Q58": {
+    "pixel": [
+      469.384351,
+      236.405226
+    ],
+    "surface_depth": 0.794658,
+    "clearance": 0.16861,
+    "surface_point": [
+      0.121106,
+      0.001673,
+      0.811434
+    ],
+    "status": "front"
+  },
+  "Q59": {
+    "pixel": [
+      459.778465,
+      248.764463
+    ],
+    "surface_depth": 0.780939,
+    "clearance": 0.164664,
+    "surface_point": [
+      0.108871,
+      0.02134,
+      0.793529
+    ],
+    "status": "front"
+  },
+  "Q60": {
+    "pixel": [
+      489.804903,
+      208.465679
+    ],
+    "surface_depth": 0.798702,
+    "clearance": -0.180723,
+    "surface_point": [
+      0.269308,
+      -0.066935,
+      0.833087
+    ],
+    "status": "occluded"
+  },
+  "Q61": {
+    "pixel": [
+      500.307999,
+      206.733081
+    ],
+    "surface_depth": 0.888383,
+    "clearance": -0.153826,
+    "surface_point": [
+      0.261901,
+      -0.118187,
+      0.899788
+    ],
+    "status": "occluded"
+  },
+  "Q62": {
+    "pixel": [
+      493.538024,
+      343.498682
+    ],
+    "surface_depth": 0.714,
+    "clearance": 0.125357,
+    "surface_point": [
+      0.18998,
+      -0.006166,
+      0.783398
+    ],
+    "status": "front"
+  },
+  "Q63": {
+    "pixel": [
+      336.048898,
+      285.955304
+    ],
+    "surface_depth": 0.781424,
+    "clearance": 0.170595,
+    "surface_point": [
+      0.049384,
+      -0.039423,
+      0.884766
+    ],
+    "status": "front"
+  },
+  "Q64": {
+    "pixel": [
+      438.774287,
+      371.503576
+    ],
+    "surface_depth": 0.698275,
+    "clearance": -0.132678,
+    "surface_point": [
+      0.115786,
+      0.037098,
+      0.781685
+    ],
+    "status": "occluded"
+  },
+  "Q65": {
+    "pixel": [
+      454.60178,
+      66.98988
+    ],
+    "surface_depth": 1.282,
+    "clearance": 0.173147,
+    "surface_point": [
+      0.327068,
+      -0.45314,
+      1.282
+    ],
+    "status": "front"
+  },
+  "Q66": {
+    "pixel": [
+      287.978537,
+      375.341428
+    ],
+    "surface_depth": 0.684219,
+    "clearance": -0.131673,
+    "surface_point": [
+      -0.081434,
+      0.061926,
+      0.804686
+    ],
+    "status": "occluded"
+  },
+  "Q67": {
+    "pixel": [
+      570.729652,
+      131.858607
+    ],
+    "surface_depth": 0.84,
+    "clearance": -0.143169,
+    "surface_point": [
+      0.397198,
+      -0.193835,
+      0.84
+    ],
+    "status": "occluded"
+  },
+  "Q68": {
+    "pixel": [
+      499.618926,
+      228.298467
+    ],
+    "surface_depth": 0.744,
+    "clearance": -0.109491,
+    "surface_point": [
+      0.159137,
+      -0.011143,
+      0.769277
+    ],
+    "status": "occluded"
+  },
+  "Q69": {
+    "pixel": [
+      393.619984,
+      335.632379
+    ],
+    "surface_depth": 0.740627,
+    "clearance": 0.145689,
+    "surface_point": [
+      0.022541,
+      0.03785,
+      0.806481
+    ],
+    "status": "front"
+  },
+  "Q70": {
+    "pixel": [
+      459.099244,
+      222.440194
+    ],
+    "surface_depth": 0.810413,
+    "clearance": 0.155538,
+    "surface_point": [
+      0.104679,
+      -0.019141,
+      0.824088
+    ],
+    "status": "front"
+  },
+  "Q71": {
+    "pixel": [
+      474.525841,
+      280.787619
+    ],
+    "surface_depth": 0.751,
+    "clearance": 0.130985,
+    "surface_point": [
+      0.164823,
+      -0.000638,
+      0.772024
+    ],
+    "status": "front"
+  },
+  "Q72": {
+    "pixel": [
+      528.866066,
+      182.371788
+    ],
+    "surface_depth": 0.774,
+    "clearance": -0.253028,
+    "surface_point": [
+      0.314843,
+      -0.110162,
+      0.819347
+    ],
+    "status": "occluded"
+  }
+}

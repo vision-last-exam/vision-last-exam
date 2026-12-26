@@ -1,0 +1,1 @@
+{"reward": 0, "summary": {"pixel": {"passed": 0, "total": 72, "max_error": null}, "surface_depth": {"passed": 0, "total": 72, "max_error": null}, "clearance": {"passed": 0, "total": 72, "max_error": null}, "surface_point": {"passed": 0, "total": 72, "max_error": null}, "status": {"passed": 0, "total": 72, "max_error": null}}, "checks": {}, "error": "wrong coordinate shape"}
