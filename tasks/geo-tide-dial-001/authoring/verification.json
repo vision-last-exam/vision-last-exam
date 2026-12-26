@@ -1,0 +1,174 @@
+{
+  "T1": {
+    "dots": 288,
+    "windows": [
+      4,
+      3
+    ],
+    "max_error_cm": 0.1455,
+    "min_per_dot_radial_margin_px": 5.9982,
+    "min_angular_clearance_after_2px_degrees": 2.847,
+    "signed_angular_steps_degrees": [
+      4.25,
+      -4.1,
+      -4.3,
+      4.0
+    ],
+    "arc_radii_px": [
+      [
+        180,
+        604
+      ],
+      [
+        172,
+        573
+      ],
+      [
+        163,
+        580
+      ],
+      [
+        190,
+        570
+      ]
+    ],
+    "shortcut_rejected": {
+      "sort_by_x": true,
+      "assume_clockwise": true,
+      "assume_outward_increases": true,
+      "force_crop_center": true,
+      "force_first_calibration": true,
+      "match_nearest_angle": true,
+      "copy_base_to_tight": true
+    }
+  },
+  "T2": {
+    "dots": 288,
+    "windows": [
+      4,
+      1
+    ],
+    "max_error_cm": 0.1651,
+    "min_per_dot_radial_margin_px": 5.1001,
+    "min_angular_clearance_after_2px_degrees": 2.908,
+    "signed_angular_steps_degrees": [
+      -4.2,
+      4.301,
+      4.05,
+      -4.15
+    ],
+    "arc_radii_px": [
+      [
+        168,
+        578
+      ],
+      [
+        154,
+        592
+      ],
+      [
+        194,
+        596
+      ],
+      [
+        169,
+        611
+      ]
+    ],
+    "shortcut_rejected": {
+      "sort_by_x": true,
+      "assume_clockwise": true,
+      "assume_outward_increases": true,
+      "force_crop_center": true,
+      "force_first_calibration": true,
+      "match_nearest_angle": true,
+      "copy_base_to_tight": true
+    }
+  },
+  "T3": {
+    "dots": 288,
+    "windows": [
+      3,
+      2
+    ],
+    "max_error_cm": 0.1787,
+    "min_per_dot_radial_margin_px": 3.7793,
+    "min_angular_clearance_after_2px_degrees": 2.894,
+    "signed_angular_steps_degrees": [
+      -4.05,
+      4.199,
+      -4.249,
+      4.1
+    ],
+    "arc_radii_px": [
+      [
+        193,
+        606
+      ],
+      [
+        161,
+        610
+      ],
+      [
+        168,
+        616
+      ],
+      [
+        168,
+        590
+      ]
+    ],
+    "shortcut_rejected": {
+      "sort_by_x": true,
+      "assume_clockwise": true,
+      "assume_outward_increases": true,
+      "force_crop_center": true,
+      "force_first_calibration": true,
+      "match_nearest_angle": true,
+      "copy_base_to_tight": true
+    }
+  },
+  "T4": {
+    "dots": 288,
+    "windows": [
+      3,
+      2
+    ],
+    "max_error_cm": 0.1845,
+    "min_per_dot_radial_margin_px": 4.4541,
+    "min_angular_clearance_after_2px_degrees": 2.845,
+    "signed_angular_steps_degrees": [
+      4.35,
+      -4.05,
+      4.15,
+      -4.3
+    ],
+    "arc_radii_px": [
+      [
+        174,
+        566
+      ],
+      [
+        172,
+        581
+      ],
+      [
+        188,
+        572
+      ],
+      [
+        166,
+        614
+      ]
+    ],
+    "shortcut_rejected": {
+      "sort_by_x": true,
+      "assume_clockwise": true,
+      "assume_outward_increases": true,
+      "force_crop_center": true,
+      "force_first_calibration": true,
+      "match_nearest_angle": true,
+      "copy_base_to_tight": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+Circular tide records (geo-tide-dial-001)
+
+Original artwork
+T1.png through T4.png in environment/assets/ are original simulated dial
+graphics by chenxz1111 (https://github.com/chenxz1111), licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Credit the creator, link to the license and indicate changes when sharing.
+The rendered labels use Pillow's built-in font. No font file is distributed.
+
+Data credit
+NOAA, National Ocean Service, Center for Operational Oceanographic Products
+and Services (CO-OPS), verified water levels, June 2019.
+https://api.tidesandcurrents.noaa.gov/api/prod/
+https://www.tidesandcurrents.noaa.gov/disclaimers.html
+
+The underlying NOAA observations are public-domain data in the United States.
+The artwork license covers only the original visual presentation. See
+authoring/source.json for the six station IDs, request URLs, extraction
+windows and checksums. The task samples verified six-minute observations
+every 30 minutes and plots heights relative to each station's local mean
+sea level. The signed differences are part of a fictional exhibit rule.
+
+These independently drawn charts are unofficial. NOAA has not endorsed this
+task. Do not use the graphics for navigation or operational decisions.
+
+The code, task configuration and documentation use the repository's MIT
+license (../../LICENSE).
