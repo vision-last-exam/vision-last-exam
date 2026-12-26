@@ -1,0 +1,27 @@
+Attribution & License Notice for phys-bos-plume-001
+===================================================
+
+Source Dataset:
+  Data for "Schlieren and BOS velocimetry of a round turbulent helium jet in air"
+  Zenodo Record: https://doi.org/10.5281/zenodo.6136052
+
+Original Creators & Reference Paper:
+  Gary Settles and Alex Liberzon (2022).
+  Dataset: "Data for 'Schlieren and BOS velocimetry of a round turbulent helium jet in air'" [Data set], Zenodo.
+  https://doi.org/10.5281/zenodo.6136052
+  Companion Paper: G. S. Settles and A. Liberzon, "Schlieren and BOS velocimetry
+  of a round turbulent helium jet in air," Optics and Lasers in Engineering,
+  vol. 156, 107104, 2022 (https://doi.org/10.1016/j.optlaseng.2022.107104).
+
+License:
+  Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for This Benchmark Task:
+  1. Extracted 8 nozzle-free 208x208 interior crops (each comprising 1 flow-off
+     tare exposure and 24 consecutive 6,000 fps exposures) across three downstream
+     axial stations and quiescent ambient outer regions from the Re_d = 5,890
+     (20210419-Run1) and Re_d = 11,300 (20210420-Run1) raw BOS sequences.
+  2. Jointly standardized per-burst grayscale mean/contrast to prevent intensity
+     leakage, applied discrete D4 cardinal rotations/flips, stripped file metadata,
+     and anonymized burst filenames (`burst_01` .. `burst_08`).
