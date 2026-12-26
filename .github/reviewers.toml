@@ -8,18 +8,24 @@
 reviewers_per_pr = 2
 required_approvals = 2
 
-default = ["bijiaxihh"]
+# Phase 1: auto-assign reviewers only for existing-task repairs (`task-fix`).
+# Add "new-task" here when ready to open the v0.2 new-task review queue.
+auto_assign_categories = ["task-fix"]
 
+# Shared reviewer pool (hashed evenly across all domains; edit this single line to add/remove reviewers)
+default = ["bijiaxihh", "joeyyhu", "Qiming-Zhu", "rosierao"]
+
+# Optional per-domain overrides (leave empty to route evenly via `default`)
 [domains]
-phys      = ["bijiaxihh"]  # D01 Physical Sciences
-med       = ["bijiaxihh"]  # D02 Clinical Medicine
-bio       = ["bijiaxihh"]  # D03 Life Sciences & Agri-Food
-ind       = ["bijiaxihh"]  # D04 Industrial Engineering
-geo       = ["bijiaxihh"]  # D05 Civil & Earth Sciences
-trans     = ["bijiaxihh"]  # D06 Transportation & Aerospace
-sport     = ["bijiaxihh"]  # D07 Competitive Sports
-game      = ["bijiaxihh"]  # D08 Games & Magic
-music     = ["bijiaxihh"]  # D09 Music & Acoustics
-art       = ["bijiaxihh"]  # D10 Arts & Media
-comm      = ["bijiaxihh"]  # D11 Human Communication
-forensics = ["bijiaxihh"]  # D12 Forensics & Authentication
+phys      = []  # D01 Physical Sciences
+med       = []  # D02 Clinical Medicine
+bio       = []  # D03 Life Sciences & Agri-Food
+ind       = []  # D04 Industrial Engineering
+geo       = []  # D05 Civil & Earth Sciences
+trans     = []  # D06 Transportation & Aerospace
+sport     = []  # D07 Competitive Sports
+game      = []  # D08 Games & Magic
+music     = []  # D09 Music & Acoustics
+art       = []  # D10 Arts & Media
+comm      = []  # D11 Human Communication
+forensics = []  # D12 Forensics & Authentication
