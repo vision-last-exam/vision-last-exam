@@ -1,0 +1,127 @@
+{
+  "gauge_x_cm": [
+    286.35,
+    276.85,
+    263.7,
+    251.95,
+    239.95,
+    227.55,
+    215.85,
+    203.55
+  ],
+  "world_cm_to_pixel": [
+    [
+      11.643596423,
+      21.190251631,
+      -4374.9235558
+    ],
+    [
+      -10.888137574,
+      0.21370261371,
+      3965.243016
+    ],
+    [
+      0.0048779052787,
+      -0.0019515458325,
+      1.0
+    ]
+  ],
+  "lens_mm": 12,
+  "pixel_pitch_um": 3.45,
+  "principal_point_px": [
+    1223.5,
+    1023.5
+  ],
+  "frame_rate_hz": 32,
+  "image_size_px": [
+    2448,
+    2048
+  ],
+  "strip_r_cm": [
+    120,
+    122,
+    124,
+    126,
+    128,
+    130,
+    132,
+    134,
+    136,
+    138,
+    140,
+    142,
+    144,
+    146,
+    148,
+    150,
+    152,
+    154,
+    156,
+    158
+  ],
+  "interval_midpoints": 10,
+  "block_side_px": 16,
+  "mosaic_rows": [
+    [
+      "p",
+      "q"
+    ],
+    [
+      "r",
+      "s"
+    ]
+  ],
+  "reference_definition": "atan2(q-r, s-p)",
+  "reference_frame_count": 482,
+  "reference_pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "reference_rad": [
+    0.328559935092926,
+    0.352108895778656,
+    0.3813355267047882,
+    0.4117335379123688,
+    0.44570741057395935,
+    0.4814453125,
+    0.5186222791671753
+  ],
+  "notes": {
+    "coordinates": "gauge_x_cm lists gauges 1 to 8 along the wave axis, in decreasing x. R is the transverse coordinate in cm. Actual gauge R values are unknown. For nearly unidirectional waves, use the same level across each constant-x section. The observation lines run from gauge 1 at the top toward gauge 8 at the lower left.",
+    "projection": "Use a pinhole camera without distortion. For a point on the still-water plane, multiply world_cm_to_pixel by the column (x, R, 1) to get (a, b, c). Then (u, v) = (a/c, b/c) in pixels from the top-left pixel center (0, 0), right and down. The table rounds endpoints to 0.1 px. Gauges 1 to 3 lie beyond the calibration board at x = 262 cm and require extrapolation.",
+    "mosaic": "mosaic_rows repeats every 2 by 2 pixels from the top left. Lowercase r is an intensity. Resizing the raw mosaic mixes channels. reference_definition is the signed double polarization angle in radians. For small slopes, a positive deviation from the reference means water level increases with x.",
+    "reference": "reference_rad gives an approximate zero-slope baseline for each interval in reference_pairs order, averaged over 482 separate frames from the same camera setup.",
+    "sampling": [
+      "Starting at the top left, average p, q, r and s separately in nonoverlapping 16 by 16 pixel blocks (64 samples per channel).",
+      "For each adjacent gauge pair, divide its x interval into 10 equal parts. Sample their midpoints at all 20 strip_r_cm positions (120 to 158 cm in 2 cm steps).",
+      "Project each point to (u, v). Bilinearly interpolate each channel on the block grid at ((u-7.5)/16, (v-7.5)/16), then evaluate atan2(q-r, s-p).",
+      "Take the arithmetic mean of the 200 angles per interval in each frame, then average those means over the reference frames."
+    ]
+  }
+}

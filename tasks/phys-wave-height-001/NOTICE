@@ -1,0 +1,13 @@
+Polarimetric images of mechanically generated water waves coupled with surface elevation measurements
+ScienceDB — https://doi.org/10.57760/sciencedb.13968
+Noam Ginio, Michael Lindenbaum, Barak Fishbain and Dan Liberzon, Technion, T-SAIL.
+Dataset paper — https://arxiv.org/abs/2410.22849
+Dataset license — Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+
+This educational example uses experiment 30, location A, 20 December 2023.
+Six consecutive TIFF files (source frames 1332 through 1337) were renamed without changing
+their contents. The station table, calibration, reference summaries and gauge-derived
+answer were prepared for this task. The camera pixel pitch is based on the
+Sony IMX250MZR sensor specification. The time alignment is an estimate.
+The task authors' choices and annotations do not imply endorsement by the data creators.
