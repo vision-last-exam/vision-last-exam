@@ -26,7 +26,7 @@ LIFT = 0.065                             # seconds to lift clear of the knob
 MAX_TURN = 70.0                          # degrees per grip
 R = 150.0                                # knob radius in pixels
 KNOBS = [(470.0, 640.0), (1450.0, 640.0)]
-MARK_R = 0.70 * R
+MARK_R, MARK_SIZE = 0.66 * R, 12.0       # a shallow notch in the knob's own colour
 SCALE = 0.5                              # hands are shaded at half resolution
 TILT = cv2.getPerspectiveTransform(
     np.float32([[0, 0], [W, 0], [W, H], [0, H]]),
@@ -48,6 +48,9 @@ def schedule(rng):
             goal = np.where(active, goal + rng.normal(0, 2.0, 2), pos)   # hand error, not cumulative
             grips.append({"t": t, "from": pos.copy(), "to": goal, "active": active,
                           "grip": rng.uniform(-28, 28, 2), "late": rng.uniform(0, 0.02, 2)})
+            for k in np.flatnonzero(active):         # of several comfortable grips, take the one hiding the mark most
+                tries = rng.uniform(-34, 34, 10)
+                grips[-1]["grip"][k] = max(tries, key=lambda g: hidden_share(k, pos[k], goal[k], g))
             pos = goal
             t += STROKE + REGRIP * rng.uniform(0.95, 1.2)
     return grips, t + 0.8
@@ -92,6 +95,21 @@ def state(grips, t, k):
         openness = smooth(min(t - before[0], after[0] - t) / LIFT)
         twist = before[1] + (after[1] - before[1]) * smooth((t - before[0]) / (after[0] - before[0]))
     return angle, twist * (1 - .75 * openness), openness
+
+
+def hidden_share(k, start, end, grip):
+    """Share of a turn during which the mark lies under the hand."""
+    hits, us = 0, np.linspace(0, 1, 7)
+    for u in us:
+        a = math.radians(start + (end - start) * u)
+        m = np.array([MARK_R * math.sin(a), -MARK_R * math.cos(a)])
+        for p, q, rp, rq in pose(k, grip + (end - start) * (u - .5), 0.0):
+            d = (q - p)[:2]
+            w = min(max(float((m - p[:2]) @ d / (d @ d)), 0), 1)
+            if np.linalg.norm(m - p[:2] - w * d) < rp + (rq - rp) * w - MARK_SIZE / 2:
+                hits += 1
+                break
+    return hits / len(us)
 
 
 # ---------------------------------------------------------------- drawing
@@ -209,7 +227,19 @@ def draw_knob(img, c, angle):
         cv2.line(img, fix(at(R * .90, angle + i * 12)), fix(at(R * .995, angle + i * 12)), (120, 126, 130), 5, cv2.LINE_AA, 4)
     cv2.circle(img, fix(c), int(R * .88 * 16), (206, 211, 214), -1, cv2.LINE_AA, 4)
     cv2.circle(img, fix((c[0] - 3, c[1] - 4)), int(R * .80 * 16), (218, 222, 225), -1, cv2.LINE_AA, 4)
-    cv2.circle(img, fix(at(MARK_R, angle)), int(17 * 16), (52, 60, 176), -1, cv2.LINE_AA, 4)
+    m = at(MARK_R, angle)
+    cv2.circle(img, fix((m[0] + 1.5, m[1] + 2)), int(MARK_SIZE * 16), (225, 229, 232), -1, cv2.LINE_AA, 4)
+    cv2.circle(img, fix(m), int(MARK_SIZE * 16), (203, 207, 210), -1, cv2.LINE_AA, 4)
+
+
+def camera(t):
+    """Perspective tilt plus slight handheld drift."""
+    x = 5 * math.sin(1.1 * t) + 3 * math.sin(2.9 * t + 1)
+    y = 4 * math.sin(.9 * t + 2) + 3 * math.sin(3.7 * t)
+    a = math.radians(.25 * math.sin(.7 * t + .5))
+    c, s = math.cos(a), math.sin(a)
+    cx, cy = W / 2, H / 2
+    return np.array([[c, -s, cx - c * cx + s * cy + x], [s, c, cy - s * cx - c * cy + y], [0, 0, 1]]) @ TILT
 
 
 BG = None
@@ -242,10 +272,10 @@ def frame(args):
             roi[:] = roi * (1 - .42 * sh) * (1 - m) + col[win] * m
             mx, my = c[0] + MARK_R * math.sin(math.radians(angle)), c[1] - MARK_R * math.cos(math.radians(angle))
             yy, xx = np.ogrid[:size, :size]
-            disc = (xx - (mx - x0)) ** 2 + (yy - (my - y0)) ** 2 < 17 ** 2
+            disc = (xx - (mx - x0)) ** 2 + (yy - (my - y0)) ** 2 < MARK_SIZE ** 2
             seen[k].append(1 - float(cover[disc].mean()))
         acc += img
-    img = cv2.warpPerspective(acc / SUB, TILT, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    img = cv2.warpPerspective(acc / SUB, camera(i / FPS), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
     noise = np.random.default_rng(1000 + i).normal(0, 2.6, (H // 2, W // 2, 3)).astype(np.float32)
     img += cv2.resize(noise, (W, H))
     return np.clip(img, 0, 255).astype(np.uint8), [float(np.mean(v)) for v in seen]
