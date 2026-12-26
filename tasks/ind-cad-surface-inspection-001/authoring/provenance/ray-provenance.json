@@ -1,0 +1,290 @@
+[
+  {
+    "id": "Q01",
+    "source_sensor_depth_mm": 702.7,
+    "target_cad_front_depth_mm": 743.4498159061607,
+    "target_cad_visibility_gap_mm": -6.243984466891561e-05
+  },
+  {
+    "id": "Q02",
+    "source_sensor_depth_mm": 715.7,
+    "target_cad_front_depth_mm": 732.61207835936,
+    "target_cad_visibility_gap_mm": 9.59921155754273e-05
+  },
+  {
+    "id": "Q03",
+    "source_sensor_depth_mm": 717.2,
+    "target_cad_front_depth_mm": 754.4553359671675,
+    "target_cad_visibility_gap_mm": -2.4833001020851952e-05
+  },
+  {
+    "id": "Q04",
+    "source_sensor_depth_mm": 702.7,
+    "target_cad_front_depth_mm": 761.891390424502,
+    "target_cad_visibility_gap_mm": -6.450950172620651e-05
+  },
+  {
+    "id": "Q05",
+    "source_sensor_depth_mm": 663.7,
+    "target_cad_front_depth_mm": 729.2882265733263,
+    "target_cad_visibility_gap_mm": -6.517551923934661e-06
+  },
+  {
+    "id": "Q06",
+    "source_sensor_depth_mm": 655.0,
+    "target_cad_front_depth_mm": 741.9795018234784,
+    "target_cad_visibility_gap_mm": 18.355733389097054
+  },
+  {
+    "id": "Q07",
+    "source_sensor_depth_mm": 655.0,
+    "target_cad_front_depth_mm": 738.4889214610772,
+    "target_cad_visibility_gap_mm": 20.47627914540942
+  },
+  {
+    "id": "Q08",
+    "source_sensor_depth_mm": 648.9000000000001,
+    "target_cad_front_depth_mm": 734.6251390721598,
+    "target_cad_visibility_gap_mm": 17.07765050059288
+  },
+  {
+    "id": "Q09",
+    "source_sensor_depth_mm": 655.0,
+    "target_cad_front_depth_mm": 723.7790718100621,
+    "target_cad_visibility_gap_mm": 0.00010449831563619227
+  },
+  {
+    "id": "Q10",
+    "source_sensor_depth_mm": 653.8000000000001,
+    "target_cad_front_depth_mm": 735.1435351646243,
+    "target_cad_visibility_gap_mm": 22.948529434639568
+  },
+  {
+    "id": "Q11",
+    "source_sensor_depth_mm": 648.9000000000001,
+    "target_cad_front_depth_mm": 730.1067704450851,
+    "target_cad_visibility_gap_mm": 24.334740045248623
+  },
+  {
+    "id": "Q12",
+    "source_sensor_depth_mm": 645.3000000000001,
+    "target_cad_front_depth_mm": 726.6656389095402,
+    "target_cad_visibility_gap_mm": 22.28931829125861
+  },
+  {
+    "id": "Q13",
+    "source_sensor_depth_mm": 749.6,
+    "target_cad_front_depth_mm": 678.7496727247724,
+    "target_cad_visibility_gap_mm": -7.49082531683598e-05
+  },
+  {
+    "id": "Q14",
+    "source_sensor_depth_mm": 749.6,
+    "target_cad_front_depth_mm": 702.6688199989773,
+    "target_cad_visibility_gap_mm": -2.818677558025229e-06
+  },
+  {
+    "id": "Q15",
+    "source_sensor_depth_mm": 752.9000000000001,
+    "target_cad_front_depth_mm": 654.0605756760666,
+    "target_cad_visibility_gap_mm": 17.822272947016017
+  },
+  {
+    "id": "Q16",
+    "source_sensor_depth_mm": 767.8000000000001,
+    "target_cad_front_depth_mm": 635.6781396565772,
+    "target_cad_visibility_gap_mm": 63.555675233367424
+  },
+  {
+    "id": "Q17",
+    "source_sensor_depth_mm": 748.0,
+    "target_cad_front_depth_mm": 718.6034915726058,
+    "target_cad_visibility_gap_mm": 2.261758015720261e-05
+  },
+  {
+    "id": "Q18",
+    "source_sensor_depth_mm": 764.4000000000001,
+    "target_cad_front_depth_mm": 666.9551886098579,
+    "target_cad_visibility_gap_mm": 56.88591014707538
+  },
+  {
+    "id": "Q19",
+    "source_sensor_depth_mm": 727.7,
+    "target_cad_front_depth_mm": 673.1129732416359,
+    "target_cad_visibility_gap_mm": 1.3541716725740116e-06
+  },
+  {
+    "id": "Q20",
+    "source_sensor_depth_mm": 732.3000000000001,
+    "target_cad_front_depth_mm": 667.3775146573244,
+    "target_cad_visibility_gap_mm": 15.714625243638807
+  },
+  {
+    "id": "Q21",
+    "source_sensor_depth_mm": 732.3000000000001,
+    "target_cad_front_depth_mm": 633.4242011899374,
+    "target_cad_visibility_gap_mm": 15.511714682485263
+  },
+  {
+    "id": "Q22",
+    "source_sensor_depth_mm": 729.2,
+    "target_cad_front_depth_mm": 687.5225912985252,
+    "target_cad_visibility_gap_mm": 3.148048199363984e-05
+  },
+  {
+    "id": "Q23",
+    "source_sensor_depth_mm": 718.6,
+    "target_cad_front_depth_mm": 645.5764565477151,
+    "target_cad_visibility_gap_mm": 22.33364685772642
+  },
+  {
+    "id": "Q24",
+    "source_sensor_depth_mm": 715.7,
+    "target_cad_front_depth_mm": 664.7927554419925,
+    "target_cad_visibility_gap_mm": 4.108224425181106e-05
+  },
+  {
+    "id": "Q25",
+    "source_sensor_depth_mm": 741.6,
+    "target_cad_front_depth_mm": 729.9254180667865,
+    "target_cad_visibility_gap_mm": 1.5875382587182685e-05
+  },
+  {
+    "id": "Q26",
+    "source_sensor_depth_mm": 733.8000000000001,
+    "target_cad_front_depth_mm": 738.6907896873315,
+    "target_cad_visibility_gap_mm": 5.649302363508468e-05
+  },
+  {
+    "id": "Q27",
+    "source_sensor_depth_mm": 732.3000000000001,
+    "target_cad_front_depth_mm": 735.68205573257,
+    "target_cad_visibility_gap_mm": 4.751358846988296e-05
+  },
+  {
+    "id": "Q28",
+    "source_sensor_depth_mm": 723.2,
+    "target_cad_front_depth_mm": 741.9206834145153,
+    "target_cad_visibility_gap_mm": 6.74111615808215e-05
+  },
+  {
+    "id": "Q29",
+    "source_sensor_depth_mm": 723.2,
+    "target_cad_front_depth_mm": 738.933114804909,
+    "target_cad_visibility_gap_mm": 6.093295667142229e-05
+  },
+  {
+    "id": "Q30",
+    "source_sensor_depth_mm": 707.0,
+    "target_cad_front_depth_mm": 740.5994912354763,
+    "target_cad_visibility_gap_mm": 38.86462522470026
+  },
+  {
+    "id": "Q31",
+    "source_sensor_depth_mm": 707.0,
+    "target_cad_front_depth_mm": 722.5506282451843,
+    "target_cad_visibility_gap_mm": 33.88700411983257
+  },
+  {
+    "id": "Q32",
+    "source_sensor_depth_mm": 705.5,
+    "target_cad_front_depth_mm": 721.8609333701966,
+    "target_cad_visibility_gap_mm": 47.56886717377836
+  },
+  {
+    "id": "Q33",
+    "source_sensor_depth_mm": 707.0,
+    "target_cad_front_depth_mm": 715.8092648933497,
+    "target_cad_visibility_gap_mm": 68.52245460988365
+  },
+  {
+    "id": "Q34",
+    "source_sensor_depth_mm": 708.4000000000001,
+    "target_cad_front_depth_mm": 707.4458409032985,
+    "target_cad_visibility_gap_mm": 66.19968551639272
+  },
+  {
+    "id": "Q35",
+    "source_sensor_depth_mm": 709.8000000000001,
+    "target_cad_front_depth_mm": 733.386050865035,
+    "target_cad_visibility_gap_mm": 15.127472542290434
+  },
+  {
+    "id": "Q36",
+    "source_sensor_depth_mm": 715.7,
+    "target_cad_front_depth_mm": 727.4196511043012,
+    "target_cad_visibility_gap_mm": 36.80024018172344
+  },
+  {
+    "id": "Q37",
+    "source_sensor_depth_mm": 724.6,
+    "target_cad_front_depth_mm": 746.4746655122102,
+    "target_cad_visibility_gap_mm": -3.0872300840201206e-06
+  },
+  {
+    "id": "Q38",
+    "source_sensor_depth_mm": 721.6,
+    "target_cad_front_depth_mm": 749.3229090872027,
+    "target_cad_visibility_gap_mm": -7.4906201916746795e-06
+  },
+  {
+    "id": "Q39",
+    "source_sensor_depth_mm": 723.2,
+    "target_cad_front_depth_mm": 726.8598204925838,
+    "target_cad_visibility_gap_mm": 15.230389622308508
+  },
+  {
+    "id": "Q40",
+    "source_sensor_depth_mm": 732.3000000000001,
+    "target_cad_front_depth_mm": 735.5075099618334,
+    "target_cad_visibility_gap_mm": 23.664278243374497
+  },
+  {
+    "id": "Q41",
+    "source_sensor_depth_mm": 707.0,
+    "target_cad_front_depth_mm": 720.7671002396198,
+    "target_cad_visibility_gap_mm": 22.18988046598224
+  },
+  {
+    "id": "Q42",
+    "source_sensor_depth_mm": 718.6,
+    "target_cad_front_depth_mm": 716.2412210061136,
+    "target_cad_visibility_gap_mm": 31.146139114385505
+  },
+  {
+    "id": "Q43",
+    "source_sensor_depth_mm": 729.2,
+    "target_cad_front_depth_mm": 710.5623992385051,
+    "target_cad_visibility_gap_mm": 17.37394392193903
+  },
+  {
+    "id": "Q44",
+    "source_sensor_depth_mm": 715.7,
+    "target_cad_front_depth_mm": 724.5163951757207,
+    "target_cad_visibility_gap_mm": 36.10011890717669
+  },
+  {
+    "id": "Q45",
+    "source_sensor_depth_mm": 721.6,
+    "target_cad_front_depth_mm": 710.4364177949666,
+    "target_cad_visibility_gap_mm": 44.11946523258189
+  },
+  {
+    "id": "Q46",
+    "source_sensor_depth_mm": 730.7,
+    "target_cad_front_depth_mm": 713.3993822829281,
+    "target_cad_visibility_gap_mm": 56.51795698558351
+  },
+  {
+    "id": "Q47",
+    "source_sensor_depth_mm": 730.7,
+    "target_cad_front_depth_mm": 716.5754735069818,
+    "target_cad_visibility_gap_mm": 18.796738471888148
+  },
+  {
+    "id": "Q48",
+    "source_sensor_depth_mm": 709.8000000000001,
+    "target_cad_front_depth_mm": 710.1186857190662,
+    "target_cad_visibility_gap_mm": 43.506757253977185
+  }
+]

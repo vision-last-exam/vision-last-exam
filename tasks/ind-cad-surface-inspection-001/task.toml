@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/answer.json", destination = "answer.json"}]
+[task]
+name = "vle/ind-cad-surface-inspection-001"
+version = "1.0.0"
+description = "Recover four metric poses and 48 surface ray correspondences, target projections, and CAD self-occlusions."
+keywords = ["vle", "computer vision", "rgb", "pose estimation", "calibration", "D04", "industrial"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "bop-benchmark/tless@5fd309a"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 8
+image_resolution = "source-resolution crops"
+reward_rule = "binary 1 iff all four pose and 48 metrology-ray checks pass; pose MSSD <= 10% diameter, with fixed physical ray tolerances and exact visibility"
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

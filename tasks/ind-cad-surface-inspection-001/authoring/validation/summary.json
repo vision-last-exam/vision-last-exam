@@ -1,0 +1,36 @@
+{
+  "model": "GPT-6.1 Sol",
+  "effort": "High",
+  "protocol": "Three independent fresh local solver contexts on the same host with separate input-only copies. Instructions restricted each to task-visible assets, no web, no ground truth/scorer/reference access or feedback. Frozen scorer applied to each complete actual answer.",
+  "reference": {
+    "reward": 1,
+    "correct": 52,
+    "total": 52,
+    "method": "RGB-only two-view calibration and CAD silhouette fit plus exact mesh first-hit raycasting"
+  },
+  "trials": [
+    {
+      "run": 1,
+      "reward": 1,
+      "correct": 52,
+      "total": 52,
+      "answer_sha256": "7b2de0197f4fb75d0a555ec8c3000f79b6a856dfdde03f66ba5d2273027f803d"
+    },
+    {
+      "run": 2,
+      "reward": 0,
+      "correct": 51,
+      "total": 52,
+      "answer_sha256": "643f793e498420bf88ffeafbae0009d006b89e837825311dea4921581c0b381e"
+    },
+    {
+      "run": 3,
+      "reward": 0,
+      "correct": 51,
+      "total": 52,
+      "answer_sha256": "7a1a3039a9aef4fca5617874a9ebd9bc9126330303fbfd79f7dce6ee3611d524"
+    }
+  ],
+  "observed_pass_rate": 0.3333333333333333,
+  "date": "2026-12-24"
+}

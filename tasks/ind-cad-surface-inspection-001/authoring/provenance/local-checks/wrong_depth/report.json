@@ -1,0 +1,508 @@
+{
+  "format_valid": true,
+  "correct": 51,
+  "total": 52,
+  "cases": {
+    "P01": {
+      "mssd_mm": 0.0,
+      "threshold_mm": 11.0982,
+      "pass": true
+    },
+    "P02": {
+      "mssd_mm": 0.0,
+      "threshold_mm": 11.0982,
+      "pass": true
+    },
+    "P04": {
+      "mssd_mm": 0.0,
+      "threshold_mm": 9.22527,
+      "pass": true
+    },
+    "P05": {
+      "mssd_mm": 0.0,
+      "threshold_mm": 9.22527,
+      "pass": true
+    },
+    "Q01": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.825442074485792,
+      "projection_consistency_px": 1.0345658394727079e-13,
+      "object_consistency_mm": 2.101111560424281e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q02": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 20.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.899091122600872,
+      "projection_consistency_px": 25.83358437046684,
+      "object_consistency_mm": 20.027541425511444,
+      "visibility_correct": true,
+      "pass": false
+    },
+    "Q03": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.598098658138719,
+      "projection_consistency_px": 7.553172887309252e-14,
+      "object_consistency_mm": 3.6224442614490324e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q04": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.585143966527845,
+      "projection_consistency_px": 1.257078424498142e-13,
+      "object_consistency_mm": 2.5166736164405882e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q05": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.17988117114332,
+      "projection_consistency_px": 1.0562977157717417e-13,
+      "object_consistency_mm": 1.7737246653331355e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q06": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.780521416445895,
+      "projection_consistency_px": 1.214175959108492e-13,
+      "object_consistency_mm": 4.1369790676012e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q07": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.809194263468163,
+      "projection_consistency_px": 4.2780337774645346e-14,
+      "object_consistency_mm": 4.1975217931109726e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q08": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.933994056778978,
+      "projection_consistency_px": 7.944109290391274e-14,
+      "object_consistency_mm": 4.238102708496476e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q09": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.271919043763162,
+      "projection_consistency_px": 1.4210854715202004e-13,
+      "object_consistency_mm": 2.1842058534996927e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q10": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.827810497153301,
+      "projection_consistency_px": 1.2710574864626038e-13,
+      "object_consistency_mm": 4.22846664258271e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q11": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.891174215944883,
+      "projection_consistency_px": 7.944109290391274e-14,
+      "object_consistency_mm": 4.209464641446319e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q12": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.980328528268291,
+      "projection_consistency_px": 8.526512829121202e-14,
+      "object_consistency_mm": 4.142254182137039e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q13": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.641808252719754,
+      "projection_consistency_px": 0.0008505153237212966,
+      "object_consistency_mm": 5.00572738262515e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q14": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.228485071071029,
+      "projection_consistency_px": 0.000807500163538018,
+      "object_consistency_mm": 4.8021500054829575e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q15": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.737609383479569,
+      "projection_consistency_px": 0.0008374993122675987,
+      "object_consistency_mm": 4.290269593415881e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q16": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.231732220338364,
+      "projection_consistency_px": 0.0007843518656861174,
+      "object_consistency_mm": 4.1735136923067346e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q17": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.97303399594777,
+      "projection_consistency_px": 0.0007507246369441551,
+      "object_consistency_mm": 3.198737046826597e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q18": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.831100300470386,
+      "projection_consistency_px": 0.0007278239831326323,
+      "object_consistency_mm": 3.403224880312524e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q19": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.817286472968048,
+      "projection_consistency_px": 0.0007686186154192875,
+      "object_consistency_mm": 1.1562391563506956e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q20": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.603812782348106,
+      "projection_consistency_px": 0.0007487846396915715,
+      "object_consistency_mm": 6.031239936277497e-06,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q21": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 10.233583111536463,
+      "projection_consistency_px": 0.0007900992113922062,
+      "object_consistency_mm": 1.4385195322700282e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q22": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.549745288581335,
+      "projection_consistency_px": 0.0007132956494457644,
+      "object_consistency_mm": 2.4126274529685486e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q23": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.934939313190219,
+      "projection_consistency_px": 0.0007129100735607534,
+      "object_consistency_mm": 4.002777504683705e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q24": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.98882883301878,
+      "projection_consistency_px": 0.0006906939603364095,
+      "object_consistency_mm": 5.046082678762008e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q25": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.99108346126035,
+      "projection_consistency_px": 7.594834388567033e-14,
+      "object_consistency_mm": 8.238916780949124e-06,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q26": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.85537730663266,
+      "projection_consistency_px": 2.005002536907691e-13,
+      "object_consistency_mm": 2.025723657127392e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q27": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.870241391629099,
+      "projection_consistency_px": 1.7171041084785901e-13,
+      "object_consistency_mm": 1.92843236783335e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q28": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.813772306396384,
+      "projection_consistency_px": 1.8528687647866062e-13,
+      "object_consistency_mm": 2.656707206525926e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q29": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.828162673371596,
+      "projection_consistency_px": 1.165376734978219e-13,
+      "object_consistency_mm": 2.571844855594101e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q30": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.596660475241745,
+      "projection_consistency_px": 1.2710574864626038e-13,
+      "object_consistency_mm": 4.970429251704496e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q31": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.695003834844238,
+      "projection_consistency_px": 6.28539212249071e-14,
+      "object_consistency_mm": 4.4901660551824985e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q32": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.641614115241321,
+      "projection_consistency_px": 7.140866117879973e-14,
+      "object_consistency_mm": 4.761414634359681e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q33": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.600351071438984,
+      "projection_consistency_px": 1.5631940186722204e-13,
+      "object_consistency_mm": 4.7379503489009926e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q34": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.662229115175146,
+      "projection_consistency_px": 1.6587787186393757e-13,
+      "object_consistency_mm": 4.3391603471665677e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q35": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.799941545359744,
+      "projection_consistency_px": 1.3481600519334532e-13,
+      "object_consistency_mm": 4.003507442152013e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q36": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.758386350295396,
+      "projection_consistency_px": 1.498891543130937e-13,
+      "object_consistency_mm": 3.590300384670691e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q37": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.790786286993022,
+      "projection_consistency_px": 0.0004228695656856625,
+      "object_consistency_mm": 6.538589777199291e-06,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q38": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.768252279117014,
+      "projection_consistency_px": 0.0004264139227790137,
+      "object_consistency_mm": 7.261450286233009e-06,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q39": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.81190544371855,
+      "projection_consistency_px": 0.000403653717989357,
+      "object_consistency_mm": 5.753608810819413e-06,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q40": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.785306205866577,
+      "projection_consistency_px": 0.00043504018130098506,
+      "object_consistency_mm": 8.094030360917923e-06,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q41": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.73095276210783,
+      "projection_consistency_px": 0.00037145684308059095,
+      "object_consistency_mm": 1.702407497723543e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q42": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.784408415565922,
+      "projection_consistency_px": 0.0003801033671054168,
+      "object_consistency_mm": 1.1375134871592356e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q43": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.996256635932404,
+      "projection_consistency_px": 0.0003453543021000089,
+      "object_consistency_mm": 1.2816068925520311e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q44": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.690874034080473,
+      "projection_consistency_px": 0.0003894713009059933,
+      "object_consistency_mm": 1.4585842109754626e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q45": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.794926185465794,
+      "projection_consistency_px": 0.0003577264427472005,
+      "object_consistency_mm": 1.7392343290612715e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q46": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.752033691729613,
+      "projection_consistency_px": 0.00039587110787781053,
+      "object_consistency_mm": 1.089381934471883e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q47": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 9.007706791520471,
+      "projection_consistency_px": 0.00032301091559297854,
+      "object_consistency_mm": 1.9092853319857655e-05,
+      "visibility_correct": true,
+      "pass": true
+    },
+    "Q48": {
+      "object_error_mm": 0.0,
+      "depth_error_mm": 0.0,
+      "target_error_px": 0.0,
+      "target_tolerance_px": 8.754211966224577,
+      "projection_consistency_px": 0.0003366122984360087,
+      "object_consistency_mm": 2.5737116879151513e-05,
+      "visibility_correct": true,
+      "pass": true
+    }
+  },
+  "reward": 0
+}

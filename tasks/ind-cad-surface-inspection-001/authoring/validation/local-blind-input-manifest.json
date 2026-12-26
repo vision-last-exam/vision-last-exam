@@ -1,0 +1,36 @@
+{
+  "solver_inputs": {
+    "assets/calibration.json": "35cc0af95d578138a26b50aaad68971b4eb9e058df5dc05c265648ad02d6373f",
+    "assets/P01/mask.png": "9f8b700bdb8497b09dd0505e75eed1c9660b6af8e6c135994d18c37ff3344f39",
+    "assets/P01/model.ply": "1580a530236dcada80606492865bb3a29195441c257e6472053ba6f97270554b",
+    "assets/P01/rgb.png": "fbe3d0194f41270c1f4be5a0e51770ee28d1c3028ff91b85fddd07bb97642cf1",
+    "assets/P02/mask.png": "8f571eeba65ad407b47b4e513d33e6fcccd670c2112fd414c53f75bf2c2114e0",
+    "assets/P02/model.ply": "1580a530236dcada80606492865bb3a29195441c257e6472053ba6f97270554b",
+    "assets/P02/rgb.png": "ebb96ecac2a3aed3389e9841dacb99909164be5969991aae65d94222116e7c81",
+    "assets/P04/mask.png": "68873854014dae964d6251319cef485744b1fde30f01015fc676ac09f9639337",
+    "assets/P04/model.ply": "b648a4f198a367a621b81284c15de0766cbbac214e54079c70d047bac3fe19f7",
+    "assets/P04/rgb.png": "80b64c932c2fe09886d179f3067e3487d8c661540bffb4a8dbe71cc0feb4d302",
+    "assets/P05/mask.png": "bf6398bb8e1cdb85bacd492b93277d33e4c3f28928f6000f9c79d7755e439fec",
+    "assets/P05/model.ply": "b648a4f198a367a621b81284c15de0766cbbac214e54079c70d047bac3fe19f7",
+    "assets/P05/rgb.png": "a0243c48cc68ca2a564f646b57c70a8282ed15eaeeb0d4ad45f654769512da4a",
+    "assets/queries.json": "45b24cfccaac534e224e217ffbf6168c4f79dc46f046a580fa1cec378e9911af",
+    "assets/rig.json": "fdd5f727af8c75b2d5394c5fb6e1bc215e9c1dcc48451669297b5835e987395b",
+    "instruction.md": "48edf5b8e26d2da9ab9e5c8c53ad72a85cb9a3dc621bb11d120144c18dbfb44e"
+  },
+  "verifier": {
+    "evaluate.py": "d28dfe0613e30f013f91284083f06f06ffe18705628891efd5b4ed2d13664caf",
+    "gt.json": "50244ec417c7fbea3e5f8b33009d2f315e6411126f294533ce5fc2a0b81be011",
+    "test.sh": "b40545f5b6c30a0a2e87c4afa22a3234142c3e6d50cfa214d5726b9013433825"
+  },
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "n": 3,
+  "qualification": "observed pass rate < 0.50",
+  "post_blind_instruction_encoding_normalization": {
+    "reason": "Harbor 0.31.0 CI could not decode the original GB18030 instruction.md as UTF-8. Converted encoding only; Unicode text and line endings preserved exactly.",
+    "historical_solver_input_sha256": "48edf5b8e26d2da9ab9e5c8c53ad72a85cb9a3dc621bb11d120144c18dbfb44e",
+    "current_utf8_instruction_sha256": "46813823c6ed5665b542cc30c03aebd1848c6098d9c6d3599c33e8f4ac9468af",
+    "roundtrip_gb18030_exact": true,
+    "blind_runs_are_historical": true
+  }
+}

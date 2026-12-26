@@ -1,0 +1,234 @@
+[
+  {
+    "name": "P01",
+    "object_id": 18,
+    "scene": "test_primesense/000019",
+    "frame": 364,
+    "instance_index": 6,
+    "visibility": 0.9851337958374629,
+    "original_camera": {
+      "cam_K": [
+        1075.65091572,
+        0.0,
+        374.06888344,
+        0.0,
+        1073.90347929,
+        314.72159802,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "cam_R_w2c": [
+        0.358995,
+        -0.933054,
+        0.0230696,
+        -0.351509,
+        -0.158059,
+        -0.922745,
+        0.864618,
+        0.323152,
+        -0.38472
+      ],
+      "cam_t_w2c": [
+        -10.7943,
+        -9.78444,
+        793.093
+      ],
+      "depth_scale": 0.1,
+      "elev": 25,
+      "mode": 0
+    },
+    "crop_xyxy": [
+      243,
+      231,
+      421,
+      384
+    ],
+    "source_members": {
+      "rgb": "test_primesense/000019/rgb/000364.png",
+      "depth": "test_primesense/000019/depth/000364.png",
+      "mask": "test_primesense/000019/mask_visib/000364_000006.png"
+    },
+    "source_sha256": {
+      "rgb": "bfd9e363ce2a19bfa555898541a3f2e7f374cdb185c77db01b407f0bbab56261",
+      "depth": "7f840dedd2e0cc52b396f5f845aa54bb407a3e821a7dd7f8feaf011b9cfb618f",
+      "mask": "74f30a6e10371b5ad07080d22ecead9eb2127e5936d00830a08bb78148ccd6ff"
+    },
+    "model_member": "models_eval/obj_000018.ply",
+    "model_sha256": "1580a530236dcada80606492865bb3a29195441c257e6472053ba6f97270554b"
+  },
+  {
+    "name": "P02",
+    "object_id": 18,
+    "scene": "test_primesense/000019",
+    "frame": 161,
+    "instance_index": 6,
+    "visibility": 0.9488316745997404,
+    "original_camera": {
+      "cam_K": [
+        1075.65091572,
+        0.0,
+        379.06888344,
+        0.0,
+        1073.90347929,
+        287.72159802,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "cam_R_w2c": [
+        0.995211,
+        -0.0970906,
+        0.0113522,
+        -0.0704262,
+        -0.792693,
+        -0.605539,
+        0.0677909,
+        0.601839,
+        -0.795735
+      ],
+      "cam_t_w2c": [
+        -13.7256,
+        1.98857,
+        789.475
+      ],
+      "depth_scale": 0.1,
+      "elev": 55,
+      "mode": 0
+    },
+    "crop_xyxy": [
+      124,
+      199,
+      292,
+      380
+    ],
+    "source_members": {
+      "rgb": "test_primesense/000019/rgb/000161.png",
+      "depth": "test_primesense/000019/depth/000161.png",
+      "mask": "test_primesense/000019/mask_visib/000161_000006.png"
+    },
+    "source_sha256": {
+      "rgb": "e3b2509a1a87bf81365b351e0cec34b6488e677c66b5b89a60a1020a15a86d16",
+      "depth": "ca7832dd96cdb72a7706105ccebe9334fc9fe77fe0701e2f22504c704ed67e43",
+      "mask": "944f8879c94f92ec5f1d7eeda83c54f5934a1fcb4184713a4fb70896c54a9b73"
+    },
+    "model_member": "models_eval/obj_000018.ply",
+    "model_sha256": "1580a530236dcada80606492865bb3a29195441c257e6472053ba6f97270554b"
+  },
+  {
+    "name": "P04",
+    "object_id": 21,
+    "scene": "test_primesense/000013",
+    "frame": 294,
+    "instance_index": 3,
+    "visibility": 0.9895936028042502,
+    "original_camera": {
+      "cam_K": [
+        1075.65091572,
+        0.0,
+        395.06888344,
+        0.0,
+        1073.90347929,
+        288.72159802,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "cam_R_w2c": [
+        0.85282,
+        0.521612,
+        0.0248841,
+        0.30205,
+        -0.453849,
+        -0.838324,
+        -0.425986,
+        0.722455,
+        -0.544604
+      ],
+      "cam_t_w2c": [
+        -26.0359,
+        6.9734,
+        792.089
+      ],
+      "depth_scale": 0.1,
+      "elev": 35,
+      "mode": 0
+    },
+    "crop_xyxy": [
+      422,
+      259,
+      560,
+      372
+    ],
+    "source_members": {
+      "rgb": "test_primesense/000013/rgb/000294.png",
+      "depth": "test_primesense/000013/depth/000294.png",
+      "mask": "test_primesense/000013/mask_visib/000294_000003.png"
+    },
+    "source_sha256": {
+      "rgb": "ed9b73da3749449b2466530d36bc231c0212f1527121e5733bd64deea44cadb2",
+      "depth": "7cdd2919138905f9340b06af6949b053f76e96f50ea00e2e0127e5cc4f7972fb",
+      "mask": "afcdb7aa68cbd1a5c4c549b1e98093841769ba8f4e63756e934386771d8c731b"
+    },
+    "model_member": "models_eval/obj_000021.ply",
+    "model_sha256": "b648a4f198a367a621b81284c15de0766cbbac214e54079c70d047bac3fe19f7"
+  },
+  {
+    "name": "P05",
+    "object_id": 21,
+    "scene": "test_primesense/000013",
+    "frame": 462,
+    "instance_index": 3,
+    "visibility": 0.9761746306402236,
+    "original_camera": {
+      "cam_K": [
+        1075.65091572,
+        0.0,
+        388.06888344,
+        0.0,
+        1073.90347929,
+        306.72159802,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "cam_R_w2c": [
+        -0.858708,
+        0.511744,
+        0.0271791,
+        0.090837,
+        0.204192,
+        -0.974707,
+        -0.50435,
+        -0.83452,
+        -0.221827
+      ],
+      "cam_t_w2c": [
+        -20.9499,
+        -3.11103,
+        803.641
+      ],
+      "depth_scale": 0.1,
+      "elev": 15,
+      "mode": 0
+    },
+    "crop_xyxy": [
+      154,
+      236,
+      311,
+      335
+    ],
+    "source_members": {
+      "rgb": "test_primesense/000013/rgb/000462.png",
+      "depth": "test_primesense/000013/depth/000462.png",
+      "mask": "test_primesense/000013/mask_visib/000462_000003.png"
+    },
+    "source_sha256": {
+      "rgb": "ec34ed016e5b993b5716a1ab513cfc2bb73398e64af0c2633f245a04fdef4953",
+      "depth": "d90a4ee6f6c2f934d6d7cdd2c026c112904e91b9dcdcbcf9bfd436afe4730e82",
+      "mask": "8a218eede39151091b2503e087d296f4434d9d70aa3ce0e5b3f107673b6b78de"
+    },
+    "model_member": "models_eval/obj_000021.ply",
+    "model_sha256": "b648a4f198a367a621b81284c15de0766cbbac214e54079c70d047bac3fe19f7"
+  }
+]
