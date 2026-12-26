@@ -2,6 +2,14 @@
 import argparse, json
 from pathlib import Path
 
+
+def unique_object(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("duplicate JSON field")
+    return obj
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gt", required=True)
@@ -20,7 +28,7 @@ def main():
         Path(args.report).write_text(json.dumps({"error": "missing answer.json", "reward": 0}, indent=2))
         return
     try:
-        pred = json.loads(pred_p.read_text(encoding="utf-8"))
+        pred = json.loads(pred_p.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
     except Exception as e:
         Path(args.reward).write_text("0\n")
         Path(args.report).write_text(json.dumps({"error": f"invalid json: {e}", "reward": 0}, indent=2))
@@ -34,14 +42,15 @@ def main():
 
     ok_n = 0; details = {}; used = set()
     for vid, exp in gmap.items():
-        got = str(pmap.get(vid, "")).strip()
+        raw = pmap.get(vid)
+        got = raw.strip() if isinstance(raw, str) else ""
         if got.endswith(".wav"): got = got[:-4]
         used.add(got)
         ok = (got == exp)
         if ok: ok_n += 1
         details[vid] = {"expected": exp, "got": got, "ok": ok}
 
-    is_bij = (len(used) == len(gmap))
+    is_bij = pmap.keys() == gmap.keys() and used == set(gmap.values())
     reward = 1 if (ok_n >= min_ok and is_bij) else 0
     Path(args.reward).write_text(f"{reward}\n")
     Path(args.report).write_text(json.dumps({"correct": ok_n, "total": len(gmap), "is_bijection": is_bij, "reward": reward, "details": details}, indent=2))
