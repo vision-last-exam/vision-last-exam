@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-multilattice-field-audit-001"
+version = "0.1.0"
+description = "Detect and index resolved Bragg observations in crowded real diffraction fields over four consecutive exposures."
+keywords = ["vle", "physics", "xray-diffraction", "crystallography", "bragg-indexing", "multilattice"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.5569344"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 96
+image_resolution = "72x72"
+reward_rule = "binary exact: all 24 field observation sets must match"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

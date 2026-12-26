@@ -1,0 +1,19 @@
+Audit a calibrated six-lattice Bragg diffraction rotation scan. Real detector photon counts from six separate experimental crystalline sweeps have been pixelwise superimposed and angularly rebinned. All 96 PNG files in /workspace are original, unaltered 72×72 raw-count detector regions, not simulated spot patterns. Each of the 24 fields covers the same detector region at four consecutive scan exposures, with real overlapping diffraction footprints and changing reflections.
+
+The ordered records in /workspace/fields.json identify each field, its global detector region origin (x,y), and the PNG file and zero-based scan exposure index for each of its four images. No target spot locations are marked. The supplied calibration.json contains the real panel and six-lattice calibration.
+
+For each image, identify all independently resolved strong Bragg spots satisfying the following common aperture photometry qualification. This defines the target measurement, so ambiguous marginal noise features are not requested:
+- Peak pixel center lies at least six pixels from all four image boundaries; the peak count is strictly between 150 and 65535, and is a maximum within its centered 5×5 neighborhood.
+- The local background B is the median intensity of the surrounding square annulus at Chebyshev radii 4 and 5 pixels from the maximum pixel.
+- Peak intensity minus B is at least 12 sqrt(max(B,1)).
+- The 5×5 square aperture centered on the maximum pixel has total intensity minus 25 B of at least 30 sqrt(max(25 B,1)).
+- The complete 11×11 background and peak neighborhood is valid.
+
+The qualifying peak identifies a Bragg observation. Measure its subpixel spatial position from the actual spot footprint; pixel centers in the detector coordinate system are at integer indices plus 0.5. Rectangular apertures near field boundaries are excluded as specified above. Distinct measured peaks may come from different crystalline lattices, even when their broader footprints overlap. Multiple exposures can measure the same physical Miller reflection; report that reflection once for each exposure in which its peak qualifies, not only once for the entire field.
+
+The instrument calibration contains beam_direction (pointing towards the source; its negative is the incident propagation direction), wavelength_A, origin_mm of the detector panel, fast_axis and slow_axis for increasing x and y, pixel_size_mm, laboratory rotation_axis, and oscillation_deg. Exposure f integrates scattering over the positive rotation angles f × oscillation_deg to (f+1) × oscillation_deg; the reflection angle is not necessarily the midpoint. A_at_scan_points contains 26 row-major matrices for each of six zero-based lattices. Matrix A[n] maps Miller indices (h,k,l) to the reciprocal vector in zero-rotation crystal coordinates before laboratory rotation for the scan angle. Interpolate between adjacent scan points for intermediate angles. The scattered and incident propagation vectors each have magnitude 1/wavelength_A (Å^−1), and their difference gives the reciprocal scattering vector in the laboratory frame. Each requested resolved strong spot has one source-supported lattice/Miller assignment over its actual frame interval.
+
+Recover every qualifying observation, assigning its lattice and three signed Miller indices. Write /workspace/answer.json as:
+{"fields":{"field_00":[[scan_frame,lattice_id,h,k,l], ...], "field_01":[...], ...}}
+
+The object must have exactly the 24 field IDs from fields.json. For each field, include a set of distinct five-integer tuples, with no duplicates; ordering of tuples is irrelevant. All qualifying observations in all fields must be reported, with no false observations. The reward is binary, requiring exact observation sets. All measurements and calibration needed for the task are provided.
