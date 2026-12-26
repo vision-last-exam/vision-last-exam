@@ -1,0 +1,107 @@
+{
+  "source": "NOAA NOS CO-OPS, observed water levels, June 2019, MSL, metric, GMT",
+  "sample_period_minutes": 30,
+  "stations": {
+    "9414290": {
+      "name": "San Francisco",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=VLE_task_research&begin_date=20190601&end_date=20190630&datum=MSL&station=9414290&time_zone=gmt&units=metric&format=json",
+      "sha256": "6f34bb800a782c8fd58a42f9684f9921ddb45cea3a432d72ed40bba26e4a09ed"
+    },
+    "8518750": {
+      "name": "The Battery",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=VLE_task_research&begin_date=20190601&end_date=20190630&datum=MSL&station=8518750&time_zone=gmt&units=metric&format=json",
+      "sha256": "94c2bb201c14fac24b37a812c1c0174c430a662af42b95704b03bcae56840714"
+    },
+    "8454000": {
+      "name": "Providence",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=VLE_task_research&begin_date=20190601&end_date=20190630&datum=MSL&station=8454000&time_zone=gmt&units=metric&format=json",
+      "sha256": "c825d5d3517a31af72c3adc7d90e550bec6f279b3eed1aa71ec2277df4cd17c4"
+    },
+    "9410170": {
+      "name": "San Diego",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=VLE_task_research&begin_date=20190601&end_date=20190630&datum=MSL&station=9410170&time_zone=gmt&units=metric&format=json",
+      "sha256": "e6f07df94e39bdb34e3621396c081546b5c004ba5da8ff114bc6cfdcc1d360be"
+    },
+    "8658120": {
+      "name": "Wilmington",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=VLE_task_research&begin_date=20190601&end_date=20190630&datum=MSL&station=8658120&time_zone=gmt&units=metric&format=json",
+      "sha256": "4b941e9cee891cd28f709f7bdba3219ce73677503d1c66de3a7e760fd18f5436"
+    },
+    "8724580": {
+      "name": "Key West",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&application=VLE_task_research&begin_date=20190601&end_date=20190630&datum=MSL&station=8724580&time_zone=gmt&units=metric&format=json",
+      "sha256": "eb49bbd9cc1b3f692485aa1557604f22012d6d72fee8f06c078cc5e52cba2b90"
+    }
+  },
+  "charts": {
+    "T1": {
+      "stations": [
+        "9414290",
+        "8454000",
+        "8518750",
+        "9410170"
+      ],
+      "start_utc": "2019-06-09T18:24:00Z",
+      "sample_offset": 2104,
+      "thresholds_mm": [
+        -350,
+        450,
+        -600,
+        -400
+      ],
+      "png_sha256": "6150c409399b3bec149b61fb1a9555d7a561774c27995d44812a6d7cc7ceb689"
+    },
+    "T2": {
+      "stations": [
+        "8518750",
+        "8454000",
+        "8658120",
+        "9414290"
+      ],
+      "start_utc": "2019-06-16T18:36:00Z",
+      "sample_offset": 3786,
+      "thresholds_mm": [
+        -400,
+        600,
+        -450,
+        -150
+      ],
+      "png_sha256": "dbc661cad5e893495a4baeeaefefed102239905e1e5a592cf9fad07d412d059c"
+    },
+    "T3": {
+      "stations": [
+        "8454000",
+        "8518750",
+        "9414290",
+        "8724580"
+      ],
+      "start_utc": "2019-06-03T00:12:00Z",
+      "sample_offset": 482,
+      "thresholds_mm": [
+        -400,
+        500,
+        -50,
+        300
+      ],
+      "png_sha256": "7e3de0abbd420aa0c45094a82830c13522e7ab39434449c1376b14fea4f07213"
+    },
+    "T4": {
+      "stations": [
+        "8518750",
+        "9410170",
+        "8724580",
+        "9414290"
+      ],
+      "start_utc": "2019-06-29T03:30:00Z",
+      "sample_offset": 6755,
+      "thresholds_mm": [
+        -100,
+        500,
+        100,
+        350
+      ],
+      "png_sha256": "5ef927bbb27ef207f43f2d8601dcec87ea2fc9b81c189f2628abd1cadb980ecd"
+    }
+  },
+  "levels_mm_sha256": "94f75a0faefe021ac463fead0d22b7dedebef7a3ecb28a15e45c9b14670afcfa"
+}

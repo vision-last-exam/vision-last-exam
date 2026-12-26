@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-tide-dial-001"
+version = "0.1.0"
+description = "Read calibrated circular tide plots, recover joint time windows and diagnose their boundaries under two settings."
+keywords = ["vle", "oceanography", "D05", "multi-image"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "NOAA_CO-OPS"
+source_id = "six-water-level-records-201906"
+source_license = "CC-BY-4.0 (original charts) and US public-domain NOAA CO-OPS observations. See NOTICE."
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 4
+image_resolution = "3000x3240"
+reward_rule = "Binary. All cases and all fields must be exactly correct. Object key order is ignored and duplicate keys are rejected."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
