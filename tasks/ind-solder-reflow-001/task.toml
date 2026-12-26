@@ -21,7 +21,7 @@ source_license = "YouTube-Standard-Academic-Research"
 face_policy = "strict_zero_face"
 audio_removed = true
 video_resolution = "640x360"
-video_fps = 30
+video_fps = 60
 video_duration_sec = 25
 reward_rule = "binary pass/fail {0, 1}: 1 iff all 10 of 10 macro soldering clips match both the exact component package type and IPC micro-soldering defect category"
 

@@ -1,4 +1,4 @@
-You are given **10 silent, high-magnification optical digital-microscope video clips** (`640×360`, `30 fps`, uniform duration `2.50 s` each, audio removed, microscope UI and captions cropped out) inspecting electronics solder joints across multiple IC packages and viewing angles:
+You are given **10 silent, high-magnification optical digital-microscope video clips** (`640×360`, `60 fps`, uniform duration `2.50 s` each, audio removed, microscope UI and captions cropped out) inspecting electronics solder joints across multiple IC packages and viewing angles:
 
 - `/workspace/joint_01.mp4` through `/workspace/joint_10.mp4`
 
