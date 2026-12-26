@@ -1,0 +1,35 @@
+{
+  "queries": {
+    "query_01": {
+      "matched_specimen": "specimen_E",
+      "rotation_cw_deg": 211.36
+    },
+    "query_02": {
+      "matched_specimen": "specimen_C",
+      "rotation_cw_deg": 339.81
+    },
+    "query_03": {
+      "matched_specimen": "specimen_G",
+      "rotation_cw_deg": 119.68
+    },
+    "query_04": {
+      "matched_specimen": "specimen_A",
+      "rotation_cw_deg": 307.45
+    },
+    "query_05": {
+      "matched_specimen": "specimen_F",
+      "rotation_cw_deg": 28.27
+    },
+    "query_06": {
+      "matched_specimen": "specimen_B",
+      "rotation_cw_deg": 248.34
+    },
+    "query_07": {
+      "matched_specimen": "specimen_D",
+      "rotation_cw_deg": 167.0
+    }
+  },
+  "tolerances": {
+    "rotation_circ_abs_deg": 6.0
+  }
+}

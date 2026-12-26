@@ -1,0 +1,11 @@
+Third-Party Dataset Attribution & License Notice
+================================================
+
+Task ID: vle/game-chessboard-woodgrain-001
+Dataset: SO-101 chess king moves (real) — Real-Camera Robotic Chessboard Wrist Views
+Upstream Host: https://huggingface.co/datasets/Kripi/so101-chess-king-moves-real
+Project Repository: https://github.com/Kripner/vla-chess ("VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess")
+License: Apache License 2.0 (Apache-2.0)
+
+Modifications:
+Fourteen 184x184 circularly masked interior chessboard X-junction patches (radius 86 px) were cropped from distinct wrist-camera video frames (with continuous in-plane rotations applied prior to circular masking and all metadata stripped) solely for academic visual perception benchmarking.

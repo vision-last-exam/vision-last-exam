@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-chessboard-woodgrain-001"
+version = "0.1.0"
+description = "Microscopic walnut-and-maple woodgrain pore attribution and 360-degree clockwise orientation recovery across 7 macro-isomorphic physical chessboard interior X-junctions"
+keywords = ["vle", "superhuman-vision", "chessboard", "woodgrain", "micro-texture", "bijection", "orientation-recovery", "D08", "games"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "Kripi/so101-chess-king-moves-real"
+source_license = "Apache-2.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 14
+image_resolution = "184x184"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 7/7 circular interior chessboard X-junction queries match their exact physical reference specimen bijectively and recover the continuous 360-degree clockwise rotation angle within <=6.0 deg"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
