@@ -13,7 +13,7 @@ required_approvals = 2
 auto_assign_categories = ["task-fix", "new-task"]
 
 # Shared reviewer pool (hashed evenly across all domains; edit this single line to add/remove reviewers)
-default = ["bijiaxihh", "joeyyhu", "Qiming-Zhu", "rosierao"]
+default = ["bijiaxihh", "joeyyhu", "Qiming-Zhu", "rosierao", "hongxing-pan"]
 
 # Maintainers auto-assigned as PR Assignee (triggers GitHub email notification) once a PR reaches `ready-to-merge`
 merge_maintainers = ["YihDu"]
