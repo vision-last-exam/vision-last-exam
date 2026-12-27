@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/med-hela-mitosis-001"
+version = "0.1.0"
+description = "Detect and localize all fifteen complete in-frame mitotic divisions without seeds across two unlabeled Differential Interference Contrast (DIC) live HeLa cancer cell microscopy recordings."
+keywords = ["vle", "medicine", "oncology", "microscopy", "dic", "mitosis detection", "cell division"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.15608194"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "512x512"
+video_fps = 10
+video_duration_sec = 17
+reward_rule = "Binary 1 iff in both DIC microscopy sequences every complete in-frame mitotic division is matched 1-to-1 with zero false positives and zero false negatives within +/- 3 frames and <= 36.0 pixels Euclidean distance; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
