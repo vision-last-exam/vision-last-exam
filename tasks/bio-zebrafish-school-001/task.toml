@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-zebrafish-school-001"
+version = "0.1.0"
+description = "Maintain exact individual identities for forty-four visually identical zebrafish across five overhead schooling clips containing thirty-eight close body-over-body crossings."
+keywords = ["vle", "biology", "zebrafish", "multi-object tracking", "identity preservation", "schooling"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.3885775"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "800x810"
+video_fps = 30
+video_duration_sec = 31
+reward_rule = "Binary 1 iff all 44 seeded zebrafish across all 5 overhead schooling clips are localized within 18.0 pixels Euclidean distance of their ground-truth final-frame body centroids with zero identity swaps; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
