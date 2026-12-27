@@ -1,0 +1,249 @@
+{
+  "reward": 0,
+  "valid": true,
+  "total_clips": 10,
+  "total_probes": 50,
+  "correct_probes": 24,
+  "perfect_clips": 2,
+  "per_clip": {
+    "clip_01": {
+      "correct": 5,
+      "total": 5,
+      "passed": true
+    },
+    "clip_02": {
+      "correct": 3,
+      "total": 5,
+      "passed": false
+    },
+    "clip_03": {
+      "correct": 4,
+      "total": 5,
+      "passed": false
+    },
+    "clip_04": {
+      "correct": 0,
+      "total": 5,
+      "passed": false
+    },
+    "clip_05": {
+      "correct": 5,
+      "total": 5,
+      "passed": true
+    },
+    "clip_06": {
+      "correct": 3,
+      "total": 5,
+      "passed": false
+    },
+    "clip_07": {
+      "correct": 0,
+      "total": 5,
+      "passed": false
+    },
+    "clip_08": {
+      "correct": 0,
+      "total": 5,
+      "passed": false
+    },
+    "clip_09": {
+      "correct": 3,
+      "total": 5,
+      "passed": false
+    },
+    "clip_10": {
+      "correct": 1,
+      "total": 5,
+      "passed": false
+    }
+  },
+  "per_class": {
+    "DIAG": {
+      "correct": 0,
+      "total": 5
+    },
+    "LAD": {
+      "correct": 5,
+      "total": 12
+    },
+    "LCX": {
+      "correct": 1,
+      "total": 6
+    },
+    "OM": {
+      "correct": 1,
+      "total": 7
+    },
+    "PDA": {
+      "correct": 3,
+      "total": 4
+    },
+    "PLB": {
+      "correct": 5,
+      "total": 7
+    },
+    "RCA_main": {
+      "correct": 9,
+      "total": 9
+    }
+  },
+  "mismatches": [
+    {
+      "clip": "clip_02",
+      "probe_id": "P03",
+      "predicted": "LAD",
+      "expected": "DIAG"
+    },
+    {
+      "clip": "clip_02",
+      "probe_id": "P05",
+      "predicted": "LCX",
+      "expected": "OM"
+    },
+    {
+      "clip": "clip_03",
+      "probe_id": "P03",
+      "predicted": "RCA_main",
+      "expected": "PLB"
+    },
+    {
+      "clip": "clip_04",
+      "probe_id": "P01",
+      "predicted": "LAD",
+      "expected": "LCX"
+    },
+    {
+      "clip": "clip_04",
+      "probe_id": "P02",
+      "predicted": "LCX",
+      "expected": "LAD"
+    },
+    {
+      "clip": "clip_04",
+      "probe_id": "P03",
+      "predicted": "LCX",
+      "expected": "LAD"
+    },
+    {
+      "clip": "clip_04",
+      "probe_id": "P04",
+      "predicted": "LCX",
+      "expected": "LAD"
+    },
+    {
+      "clip": "clip_04",
+      "probe_id": "P05",
+      "predicted": "DIAG",
+      "expected": "OM"
+    },
+    {
+      "clip": "clip_06",
+      "probe_id": "P02",
+      "predicted": "LAD",
+      "expected": "DIAG"
+    },
+    {
+      "clip": "clip_06",
+      "probe_id": "P05",
+      "predicted": "DIAG",
+      "expected": "OM"
+    },
+    {
+      "clip": "clip_07",
+      "probe_id": "P01",
+      "predicted": "LCX",
+      "expected": "LAD"
+    },
+    {
+      "clip": "clip_07",
+      "probe_id": "P02",
+      "predicted": "OM",
+      "expected": "DIAG"
+    },
+    {
+      "clip": "clip_07",
+      "probe_id": "P03",
+      "predicted": "DIAG",
+      "expected": "OM"
+    },
+    {
+      "clip": "clip_07",
+      "probe_id": "P04",
+      "predicted": "LAD",
+      "expected": "LCX"
+    },
+    {
+      "clip": "clip_07",
+      "probe_id": "P05",
+      "predicted": "LAD",
+      "expected": "LCX"
+    },
+    {
+      "clip": "clip_08",
+      "probe_id": "P01",
+      "predicted": "LAD",
+      "expected": "LCX"
+    },
+    {
+      "clip": "clip_08",
+      "probe_id": "P02",
+      "predicted": "DIAG",
+      "expected": "OM"
+    },
+    {
+      "clip": "clip_08",
+      "probe_id": "P03",
+      "predicted": "LCX",
+      "expected": "LAD"
+    },
+    {
+      "clip": "clip_08",
+      "probe_id": "P04",
+      "predicted": "DIAG",
+      "expected": "OM"
+    },
+    {
+      "clip": "clip_08",
+      "probe_id": "P05",
+      "predicted": "LCX",
+      "expected": "DIAG"
+    },
+    {
+      "clip": "clip_09",
+      "probe_id": "P03",
+      "predicted": "RCA_main",
+      "expected": "PDA"
+    },
+    {
+      "clip": "clip_09",
+      "probe_id": "P04",
+      "predicted": "PDA",
+      "expected": "PLB"
+    },
+    {
+      "clip": "clip_10",
+      "probe_id": "P01",
+      "predicted": "LCX",
+      "expected": "LAD"
+    },
+    {
+      "clip": "clip_10",
+      "probe_id": "P02",
+      "predicted": "LCX",
+      "expected": "LAD"
+    },
+    {
+      "clip": "clip_10",
+      "probe_id": "P03",
+      "predicted": "LCX",
+      "expected": "DIAG"
+    },
+    {
+      "clip": "clip_10",
+      "probe_id": "P05",
+      "predicted": "LAD",
+      "expected": "LCX"
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,357 @@
+{
+  "source": "CARDIAG test_split.txt (Zenodo 10.5281/zenodo.19958730, CC-BY-4.0)",
+  "selection_seed": 20260722,
+  "visibility_floor": {
+    "min_dist_other_class_px": 12.0,
+    "min_point_vs_median_annulus_12_22_contrast": 16.0,
+    "min_dsa_darkening": 18.0,
+    "min_edt_px": 1.6,
+    "trunk_edt_quantile": 0.65,
+    "min_candidates_per_required_class": 5
+  },
+  "screened_cases_in_test_split_order": [
+    {
+      "source_case_id": "342",
+      "side": "RCA",
+      "num_frames": 36,
+      "primary_angle_deg": 8.0,
+      "secondary_angle_deg": 25.6,
+      "cand_d12_med16_counts": {
+        "RCA_main": 151,
+        "PDA": 207,
+        "PLB": 216
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "042",
+      "side": "LCA",
+      "num_frames": 41,
+      "primary_angle_deg": -1.4,
+      "secondary_angle_deg": -39.8,
+      "cand_d12_med16_counts": {
+        "LAD": 103,
+        "DIAG": 20,
+        "LCX": 43,
+        "OM": 27
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "447",
+      "side": "RCA",
+      "num_frames": 47,
+      "primary_angle_deg": -30.7,
+      "secondary_angle_deg": -2.1,
+      "cand_d12_med16_counts": {
+        "RCA_main": 184,
+        "PDA": 62,
+        "PLB": 0
+      },
+      "status": "excluded",
+      "reason": "below_visibility_floor:{'RCA_main': 184, 'PDA': 62, 'PLB': 0}"
+    },
+    {
+      "source_case_id": "411",
+      "side": "RCA",
+      "num_frames": 42,
+      "primary_angle_deg": 34.2,
+      "secondary_angle_deg": -0.9,
+      "cand_d12_med16_counts": {
+        "RCA_main": 163,
+        "PDA": 23,
+        "PLB": 1
+      },
+      "status": "excluded",
+      "reason": "below_visibility_floor:{'RCA_main': 163, 'PDA': 23, 'PLB': 1}"
+    },
+    {
+      "source_case_id": "469",
+      "side": "LCA",
+      "num_frames": 58,
+      "primary_angle_deg": -2.8,
+      "secondary_angle_deg": 23.4,
+      "cand_d12_med16_counts": {
+        "LAD": 43,
+        "DIAG": 30,
+        "LCX": 12,
+        "OM": 8
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "122",
+      "side": "RCA",
+      "num_frames": 37,
+      "primary_angle_deg": 30.8,
+      "secondary_angle_deg": 0.4,
+      "cand_d12_med16_counts": {
+        "RCA_main": 276,
+        "PDA": 48,
+        "PLB": 28
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "570",
+      "side": "RCA",
+      "num_frames": 42,
+      "primary_angle_deg": 31.8,
+      "secondary_angle_deg": -6.5,
+      "cand_d12_med16_counts": {
+        "RCA_main": 94,
+        "PDA": 11,
+        "PLB": 158
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "402",
+      "side": "RCA",
+      "num_frames": 43,
+      "primary_angle_deg": 35.7,
+      "secondary_angle_deg": 5.7,
+      "cand_d12_med16_counts": {
+        "RCA_main": 126,
+        "PDA": 35,
+        "PLB": 3
+      },
+      "status": "excluded",
+      "reason": "below_visibility_floor:{'RCA_main': 126, 'PDA': 35, 'PLB': 3}"
+    },
+    {
+      "source_case_id": "005",
+      "side": "RCA",
+      "num_frames": 46,
+      "primary_angle_deg": 43.69,
+      "secondary_angle_deg": -5.17,
+      "cand_d12_med16_counts": {
+        "RCA_main": 121,
+        "PDA": 0,
+        "PLB": 125
+      },
+      "status": "excluded",
+      "reason": "below_visibility_floor:{'RCA_main': 121, 'PDA': 0, 'PLB': 125}"
+    },
+    {
+      "source_case_id": "171",
+      "side": "LCA",
+      "num_frames": 39,
+      "primary_angle_deg": -33.9,
+      "secondary_angle_deg": -22.4,
+      "cand_d12_med16_counts": {
+        "LAD": 144,
+        "DIAG": 29,
+        "LCX": 86,
+        "OM": 84
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "297",
+      "side": "LCA",
+      "num_frames": 47,
+      "primary_angle_deg": -38.7,
+      "secondary_angle_deg": -16.5,
+      "cand_d12_med16_counts": {
+        "LAD": 100,
+        "DIAG": 12,
+        "LCX": 70,
+        "OM": 17
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "366",
+      "side": "LCA",
+      "num_frames": 41,
+      "primary_angle_deg": -8.5,
+      "secondary_angle_deg": 25.0,
+      "cand_d12_med16_counts": {
+        "LAD": 150,
+        "DIAG": 162,
+        "LCX": 78,
+        "OM": 169
+      },
+      "status": "excluded",
+      "reason": "clinical_qc:Upstream CARDIAG 12a mask mislabels a LAD diagonal branch (bolus wash-in f=8->9 confirms origin off LAD trunk rather than LCx)."
+    },
+    {
+      "source_case_id": "323",
+      "side": "RCA",
+      "num_frames": 58,
+      "primary_angle_deg": -3.8,
+      "secondary_angle_deg": 26.5,
+      "cand_d12_med16_counts": {
+        "RCA_main": 73,
+        "PDA": 119,
+        "PLB": 4
+      },
+      "status": "excluded",
+      "reason": "below_visibility_floor:{'RCA_main': 73, 'PDA': 119, 'PLB': 4}"
+    },
+    {
+      "source_case_id": "245",
+      "side": "LCA",
+      "num_frames": 38,
+      "primary_angle_deg": 44.1,
+      "secondary_angle_deg": -28.0,
+      "cand_d12_med16_counts": {
+        "LAD": 122,
+        "DIAG": 46,
+        "LCX": 0,
+        "OM": 61
+      },
+      "status": "excluded",
+      "reason": "below_visibility_floor:{'LAD': 122, 'DIAG': 46, 'LCX': 0, 'OM': 61}"
+    },
+    {
+      "source_case_id": "335",
+      "side": "RCA",
+      "num_frames": 39,
+      "primary_angle_deg": 26.9,
+      "secondary_angle_deg": 6.4,
+      "cand_d12_med16_counts": {
+        "RCA_main": 151,
+        "PDA": 53,
+        "PLB": 189
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "590",
+      "side": "LCA",
+      "num_frames": 48,
+      "primary_angle_deg": 2.7,
+      "secondary_angle_deg": -42.8,
+      "cand_d12_med16_counts": {
+        "LAD": 54,
+        "DIAG": 60,
+        "LCX": 10,
+        "OM": 68
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "135",
+      "side": "LCA",
+      "num_frames": 48,
+      "primary_angle_deg": -1.9,
+      "secondary_angle_deg": -34.5,
+      "cand_d12_med16_counts": {
+        "LAD": 37,
+        "DIAG": 114,
+        "LCX": 148,
+        "OM": 0
+      },
+      "status": "excluded",
+      "reason": "below_visibility_floor:{'LAD': 37, 'DIAG': 114, 'LCX': 148, 'OM': 0}"
+    },
+    {
+      "source_case_id": "597",
+      "side": "LCA",
+      "num_frames": 37,
+      "primary_angle_deg": 4.9,
+      "secondary_angle_deg": -36.8,
+      "cand_d12_med16_counts": {
+        "LAD": 38,
+        "DIAG": 329,
+        "LCX": 46,
+        "OM": 17
+      },
+      "status": "selected",
+      "reason": "passed_all_criteria"
+    },
+    {
+      "source_case_id": "200",
+      "side": "LCA",
+      "num_frames": 39,
+      "primary_angle_deg": -41.5,
+      "secondary_angle_deg": -6.3,
+      "cand_d12_med16_counts": {
+        "LAD": 129,
+        "DIAG": 156,
+        "LCX": 46,
+        "OM": 8
+      },
+      "status": "reserve",
+      "reason": "quota_filled"
+    },
+    {
+      "source_case_id": "131",
+      "side": "LCA",
+      "num_frames": 41,
+      "primary_angle_deg": -5.7,
+      "secondary_angle_deg": -23.8,
+      "cand_d12_med16_counts": {
+        "LAD": 83,
+        "DIAG": 104,
+        "LCX": 47,
+        "OM": 154
+      },
+      "status": "excluded",
+      "reason": "duplicate_patient_id"
+    }
+  ],
+  "selected_clip_order": [
+    {
+      "clip_id": "clip_01",
+      "source_case_id": "342",
+      "side": "RCA"
+    },
+    {
+      "clip_id": "clip_02",
+      "source_case_id": "469",
+      "side": "LCA"
+    },
+    {
+      "clip_id": "clip_03",
+      "source_case_id": "335",
+      "side": "RCA"
+    },
+    {
+      "clip_id": "clip_04",
+      "source_case_id": "042",
+      "side": "LCA"
+    },
+    {
+      "clip_id": "clip_05",
+      "source_case_id": "570",
+      "side": "RCA"
+    },
+    {
+      "clip_id": "clip_06",
+      "source_case_id": "297",
+      "side": "LCA"
+    },
+    {
+      "clip_id": "clip_07",
+      "source_case_id": "597",
+      "side": "LCA"
+    },
+    {
+      "clip_id": "clip_08",
+      "source_case_id": "171",
+      "side": "LCA"
+    },
+    {
+      "clip_id": "clip_09",
+      "source_case_id": "122",
+      "side": "RCA"
+    },
+    {
+      "clip_id": "clip_10",
+      "source_case_id": "590",
+      "side": "LCA"
+    }
+  ]
+}

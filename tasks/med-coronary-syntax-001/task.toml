@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-coronary-syntax-001"
+version = "0.1.0"
+description = "Identify AHA/SYNTAX coronary arterial branches across ten multi-center dynamic X-ray cine coronary angiograms spanning diverse C-arm projections."
+keywords = ["vle", "clinical-medicine", "D02", "coronary-angiography", "syntax-anatomy", "fluoroscopy", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.19958730"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "512x512"
+video_fps = 15.0
+video_duration_sec = 2.83
+reward_rule = "binary pass/fail {0, 1}: exact AHA/SYNTAX coronary branch attribution (LAD, DIAG, LCX, OM, RCA_main, PDA, or PLB) for all 50 arterial landmarks across all 10 cine coronary angiograms"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

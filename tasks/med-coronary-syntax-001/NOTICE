@@ -1,0 +1,26 @@
+Third-Party Data Attribution and License Notice
+===============================================
+
+This task (med-coronary-syntax-001) derives silent coronary cine angiography
+recordings, calibrated C-arm projection metadata, and AHA/SYNTAX coronary
+branch ground-truth labels from:
+
+  CARDIAG: A Multi-Center Dataset and Benchmark for SYNTAX Segmentation of
+  Coronary Angiograms (2026)
+  Authors: Dominik Bernard Lau, Jerzy Szyjut, Hubert Malinowski, Adam Brzeski,
+           Tomasz Dziubich, Radoslaw Targonski, Tomasz Figatowski,
+           Natalia Marianna Zielinska
+  DOI:     https://doi.org/10.5281/zenodo.19958730
+  Paper:   Lau et al., "A Multi-Center Dataset and Benchmark for SYNTAX
+           Segmentation of Coronary Angiograms," WACV 2027
+           (arXiv:2607.22139)
+  License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+           https://creativecommons.org/licenses/by/4.0/
+
+Modifications:
+- Selected ten distinct-patient multi-center coronary cine angiograms strictly
+  from CARDIAG's official held-out test split (test_split.txt).
+- Encoded contiguous 512x512 grayscale cine fluoroscopy runs as silent H.264
+  MP4 videos with all container metadata and DICOM patient/center UIDs stripped.
+- Extracted 50 strictly zero-uncertainty interior arterial probe coordinates
+  mapped to seven bifurcation-delimited AHA/SYNTAX coronary branch classes.

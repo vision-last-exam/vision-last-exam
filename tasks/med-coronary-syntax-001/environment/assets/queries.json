@@ -1,0 +1,425 @@
+{
+  "fps": 15,
+  "coordinate_convention": "0-indexed frame inside each 512x512 silent cine fluoroscopy video; x = column [0, 511] left-to-right; y = row [0, 511] top-to-bottom. C-arm angles follow standard DICOM Positioner Primary Angle (+LAO / -RAO, degrees) and Positioner Secondary Angle (+Cranial / -Caudal, degrees).",
+  "classes": [
+    "LAD",
+    "DIAG",
+    "LCX",
+    "OM",
+    "RCA_main",
+    "PDA",
+    "PLB"
+  ],
+  "clips": {
+    "clip_01": {
+      "video_path": "clips/clip_01.mp4",
+      "num_frames": 36,
+      "width": 512,
+      "height": 512,
+      "query_frame": 17,
+      "c_arm": {
+        "primary_angle_deg": 8.0,
+        "secondary_angle_deg": 25.6,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1093.0,
+        "sod_mm": 775.9
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 310,
+          "y": 232
+        },
+        {
+          "probe_id": "P02",
+          "x": 119,
+          "y": 157
+        },
+        {
+          "probe_id": "P03",
+          "x": 59,
+          "y": 291
+        },
+        {
+          "probe_id": "P04",
+          "x": 82,
+          "y": 350
+        },
+        {
+          "probe_id": "P05",
+          "x": 329,
+          "y": 346
+        }
+      ]
+    },
+    "clip_02": {
+      "video_path": "clips/clip_02.mp4",
+      "num_frames": 58,
+      "width": 512,
+      "height": 512,
+      "query_frame": 16,
+      "c_arm": {
+        "primary_angle_deg": -2.8,
+        "secondary_angle_deg": 23.4,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1152.0,
+        "sod_mm": 815.6
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 211,
+          "y": 76
+        },
+        {
+          "probe_id": "P02",
+          "x": 261,
+          "y": 175
+        },
+        {
+          "probe_id": "P03",
+          "x": 214,
+          "y": 122
+        },
+        {
+          "probe_id": "P04",
+          "x": 285,
+          "y": 213
+        },
+        {
+          "probe_id": "P05",
+          "x": 258,
+          "y": 83
+        }
+      ]
+    },
+    "clip_03": {
+      "video_path": "clips/clip_03.mp4",
+      "num_frames": 39,
+      "width": 512,
+      "height": 512,
+      "query_frame": 17,
+      "c_arm": {
+        "primary_angle_deg": 26.9,
+        "secondary_angle_deg": 6.4,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1158.0,
+        "sod_mm": 908.2
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 316,
+          "y": 289
+        },
+        {
+          "probe_id": "P02",
+          "x": 150,
+          "y": 246
+        },
+        {
+          "probe_id": "P03",
+          "x": 232,
+          "y": 241
+        },
+        {
+          "probe_id": "P04",
+          "x": 42,
+          "y": 152
+        },
+        {
+          "probe_id": "P05",
+          "x": 126,
+          "y": 128
+        }
+      ]
+    },
+    "clip_04": {
+      "video_path": "clips/clip_04.mp4",
+      "num_frames": 41,
+      "width": 512,
+      "height": 512,
+      "query_frame": 16,
+      "c_arm": {
+        "primary_angle_deg": -1.4,
+        "secondary_angle_deg": -39.8,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1189.0,
+        "sod_mm": 841.6
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 176,
+          "y": 155
+        },
+        {
+          "probe_id": "P02",
+          "x": 189,
+          "y": 94
+        },
+        {
+          "probe_id": "P03",
+          "x": 383,
+          "y": 73
+        },
+        {
+          "probe_id": "P04",
+          "x": 427,
+          "y": 67
+        },
+        {
+          "probe_id": "P05",
+          "x": 237,
+          "y": 178
+        }
+      ]
+    },
+    "clip_05": {
+      "video_path": "clips/clip_05.mp4",
+      "num_frames": 42,
+      "width": 512,
+      "height": 512,
+      "query_frame": 20,
+      "c_arm": {
+        "primary_angle_deg": 31.8,
+        "secondary_angle_deg": -6.5,
+        "imager_pixel_spacing_mm": 0.368,
+        "sid_mm": 939.0,
+        "sod_mm": 729.0
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 374,
+          "y": 301
+        },
+        {
+          "probe_id": "P02",
+          "x": 285,
+          "y": 258
+        },
+        {
+          "probe_id": "P03",
+          "x": 95,
+          "y": 172
+        },
+        {
+          "probe_id": "P04",
+          "x": 318,
+          "y": 327
+        },
+        {
+          "probe_id": "P05",
+          "x": 133,
+          "y": 283
+        }
+      ]
+    },
+    "clip_06": {
+      "video_path": "clips/clip_06.mp4",
+      "num_frames": 47,
+      "width": 512,
+      "height": 512,
+      "query_frame": 25,
+      "c_arm": {
+        "primary_angle_deg": -38.7,
+        "secondary_angle_deg": -16.5,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1071.0,
+        "sod_mm": 773.3
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 334,
+          "y": 298
+        },
+        {
+          "probe_id": "P02",
+          "x": 292,
+          "y": 167
+        },
+        {
+          "probe_id": "P03",
+          "x": 179,
+          "y": 94
+        },
+        {
+          "probe_id": "P04",
+          "x": 347,
+          "y": 397
+        },
+        {
+          "probe_id": "P05",
+          "x": 159,
+          "y": 146
+        }
+      ]
+    },
+    "clip_07": {
+      "video_path": "clips/clip_07.mp4",
+      "num_frames": 37,
+      "width": 512,
+      "height": 512,
+      "query_frame": 21,
+      "c_arm": {
+        "primary_angle_deg": 4.9,
+        "secondary_angle_deg": -36.8,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1107.0,
+        "sod_mm": 707.7
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 421,
+          "y": 117
+        },
+        {
+          "probe_id": "P02",
+          "x": 308,
+          "y": 201
+        },
+        {
+          "probe_id": "P03",
+          "x": 244,
+          "y": 303
+        },
+        {
+          "probe_id": "P04",
+          "x": 181,
+          "y": 264
+        },
+        {
+          "probe_id": "P05",
+          "x": 202,
+          "y": 302
+        }
+      ]
+    },
+    "clip_08": {
+      "video_path": "clips/clip_08.mp4",
+      "num_frames": 39,
+      "width": 512,
+      "height": 512,
+      "query_frame": 18,
+      "c_arm": {
+        "primary_angle_deg": -33.9,
+        "secondary_angle_deg": -22.4,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1148.0,
+        "sod_mm": 889.9
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 164,
+          "y": 177
+        },
+        {
+          "probe_id": "P02",
+          "x": 221,
+          "y": 150
+        },
+        {
+          "probe_id": "P03",
+          "x": 272,
+          "y": 95
+        },
+        {
+          "probe_id": "P04",
+          "x": 262,
+          "y": 148
+        },
+        {
+          "probe_id": "P05",
+          "x": 371,
+          "y": 105
+        }
+      ]
+    },
+    "clip_09": {
+      "video_path": "clips/clip_09.mp4",
+      "num_frames": 37,
+      "width": 512,
+      "height": 512,
+      "query_frame": 20,
+      "c_arm": {
+        "primary_angle_deg": 30.8,
+        "secondary_angle_deg": 0.4,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1030.0,
+        "sod_mm": 738.6
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 335,
+          "y": 327
+        },
+        {
+          "probe_id": "P02",
+          "x": 242,
+          "y": 373
+        },
+        {
+          "probe_id": "P03",
+          "x": 314,
+          "y": 379
+        },
+        {
+          "probe_id": "P04",
+          "x": 438,
+          "y": 390
+        },
+        {
+          "probe_id": "P05",
+          "x": 401,
+          "y": 356
+        }
+      ]
+    },
+    "clip_10": {
+      "video_path": "clips/clip_10.mp4",
+      "num_frames": 48,
+      "width": 512,
+      "height": 512,
+      "query_frame": 18,
+      "c_arm": {
+        "primary_angle_deg": 2.7,
+        "secondary_angle_deg": -42.8,
+        "imager_pixel_spacing_mm": 0.27887,
+        "sid_mm": 1200.0,
+        "sod_mm": 878.8
+      },
+      "probes": [
+        {
+          "probe_id": "P01",
+          "x": 177,
+          "y": 117
+        },
+        {
+          "probe_id": "P02",
+          "x": 224,
+          "y": 69
+        },
+        {
+          "probe_id": "P03",
+          "x": 329,
+          "y": 51
+        },
+        {
+          "probe_id": "P04",
+          "x": 433,
+          "y": 339
+        },
+        {
+          "probe_id": "P05",
+          "x": 173,
+          "y": 218
+        }
+      ]
+    }
+  }
+}

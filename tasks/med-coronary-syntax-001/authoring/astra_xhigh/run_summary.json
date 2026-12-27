@@ -1,0 +1,103 @@
+{
+  "task_id": "med-coronary-syntax-001",
+  "harness": "harbor 0.31.0 (codex agent, docker sandbox)",
+  "model": "GPT-6.3 Astra (reasoning_effort=xhigh)",
+  "web_search": "disabled (0 web search tool calls)",
+  "runtime_sec": 4526,
+  "exceptions": 0,
+  "trajectory_steps": 159,
+  "viewed_images_count": 113,
+  "input_tokens": 12780282,
+  "cached_tokens": 12621859,
+  "output_tokens": 54542,
+  "schema_valid": true,
+  "reward": 0,
+  "correct_probes": 24,
+  "total_probes": 50,
+  "probe_accuracy": 0.48,
+  "perfect_clips": 2,
+  "total_clips": 10,
+  "side_errors": 0,
+  "per_clip": {
+    "clip_01": {
+      "correct": 5,
+      "total": 5,
+      "passed": true
+    },
+    "clip_02": {
+      "correct": 3,
+      "total": 5,
+      "passed": false
+    },
+    "clip_03": {
+      "correct": 4,
+      "total": 5,
+      "passed": false
+    },
+    "clip_04": {
+      "correct": 0,
+      "total": 5,
+      "passed": false
+    },
+    "clip_05": {
+      "correct": 5,
+      "total": 5,
+      "passed": true
+    },
+    "clip_06": {
+      "correct": 3,
+      "total": 5,
+      "passed": false
+    },
+    "clip_07": {
+      "correct": 0,
+      "total": 5,
+      "passed": false
+    },
+    "clip_08": {
+      "correct": 0,
+      "total": 5,
+      "passed": false
+    },
+    "clip_09": {
+      "correct": 3,
+      "total": 5,
+      "passed": false
+    },
+    "clip_10": {
+      "correct": 1,
+      "total": 5,
+      "passed": false
+    }
+  },
+  "per_class": {
+    "DIAG": {
+      "correct": 0,
+      "total": 5
+    },
+    "LAD": {
+      "correct": 5,
+      "total": 12
+    },
+    "LCX": {
+      "correct": 1,
+      "total": 6
+    },
+    "OM": {
+      "correct": 1,
+      "total": 7
+    },
+    "PDA": {
+      "correct": 3,
+      "total": 4
+    },
+    "PLB": {
+      "correct": 5,
+      "total": 7
+    },
+    "RCA_main": {
+      "correct": 9,
+      "total": 9
+    }
+  }
+}
