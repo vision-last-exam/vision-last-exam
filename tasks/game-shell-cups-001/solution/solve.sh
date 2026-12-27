@@ -19,23 +19,22 @@ def solve_clip(mp4_path: Path) -> str:
             break
         frames.append(im)
     cap.release()
-    assert len(frames) >= 30, f"Too few frames decoded from {mp4_path}"
     table_lum = float(cv2.cvtColor(frames[0][350:440, 200:440], cv2.COLOR_BGR2GRAY).mean())
     is_dark = table_lum < 105.0
-    y_min = 232 if is_dark else 208  # strictly below the blue tray on both tabletops!
+    y_min = 232 if is_dark else 180
 
-    def detect_crimson(im: np.ndarray):
+    def detect_crimson(im: np.ndarray, min_area: int = 30):
         roi = im[y_min:465, 50:590]
         hsv = cv2.cvtColor(roi, cv2.COLOR_BGR2HSV)
-        mask = (((hsv[:, :, 0] <= 8) | (hsv[:, :, 0] >= 168)) & (hsv[:, :, 1] >= 120) & (hsv[:, :, 2] >= 65)).astype(np.uint8)
+        mask = (((hsv[:, :, 0] <= 7) | (hsv[:, :, 0] >= 170)) & (hsv[:, :, 1] >= 125) & (hsv[:, :, 2] >= 70)).astype(np.uint8)
         mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
-        if mask.sum() < 25:
+        if mask.sum() < min_area:
             return None
         num, _, stats, ctrs = cv2.connectedComponentsWithStats(mask)
         best = None
         for k in range(1, num):
             a = stats[k, cv2.CC_STAT_AREA]
-            if 25 <= a <= 1800 and (best is None or a > best[2]):
+            if min_area <= a <= 1500 and (best is None or a > best[2]):
                 best = (float(ctrs[k][0] + 50), float(ctrs[k][1] + y_min), int(a))
         return best
 
@@ -70,24 +69,23 @@ def solve_clip(mp4_path: Path) -> str:
                 cups.append((float(ctrs[k][0] + 40), float(ctrs[k][1] + y_min), int(a)))
         return cups
 
-    # Scan every frame (step=1) for reliable crimson ball cover detection across any codec build
-    red_vis = [detect_crimson(im) for im in frames]
+    red_vis = [(fi, detect_crimson(frames[fi], 30)) for fi in range(0, len(frames), 3)]
     hide_fi, last_ball = None, None
-    for fi in range(len(frames) - 45):
-        if red_vis[fi] is not None:
-            last_ball = red_vis[fi]
-            if all(red_vis[j] is None for j in range(fi + 1, min(len(frames), fi + 50))):
-                hide_fi = fi
+    for idx in range(len(red_vis) - 16):
+        if red_vis[idx][1] is not None:
+            last_ball = red_vis[idx][1]
+            if all(red_vis[j][1] is None for j in range(idx + 1, min(len(red_vis), idx + 18))):
+                hide_fi = red_vis[idx][0]
                 break
-    if hide_fi is None:
-        # Fallback: last frame where crimson ball is visible
-        vis_idxs = [fi for fi, r in enumerate(red_vis) if r is not None]
-        assert vis_idxs, f"No crimson ball detected in {mp4_path.name}"
-        hide_fi = vis_idxs[-1]
-        last_ball = red_vis[hide_fi]
+    # Safe fallback if codec rounding shifted step-3 boundary
+    if hide_fi is None or last_ball is None:
+        all_r = [(fi, detect_crimson(frames[fi], 18)) for fi in range(len(frames))]
+        hits = [(fi, b) for fi, b in all_r if b is not None]
+        assert hits, f"No ball found in {mp4_path.name}"
+        hide_fi, last_ball = hits[-1]
     bx0, by0, _ = last_ball
 
-    # Initialize the 3 cups from first frame with >=3 cups (selecting the 3 largest-y table cups)
+    # Strictly select exactly 3 cups (lowest-y / foreground table cups, excluding upper tray)
     c0 = None
     for fi in range(min(30, len(frames))):
         det0 = detect_cups(frames[fi])
