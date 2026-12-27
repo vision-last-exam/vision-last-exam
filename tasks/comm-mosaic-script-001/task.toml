@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/comm-mosaic-script-001"
+version = "0.2.0"
+description = "Recover three independent handwritten lines from pixelated images without language hints."
+keywords = ["vle", "comm", "handwriting", "pixelation", "transcription"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Original capture"
+source_id = "three-handwritten-lines"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 3
+image_resolution = "1200x384 (A, B), 2592x384 (C)"
+reward_rule = "Binary. All three lines must match after NFC, casefold, NFC and removal of whitespace and Unicode punctuation. Exact strings scored separately."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 6144
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

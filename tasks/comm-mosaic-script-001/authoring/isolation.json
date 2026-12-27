@@ -1,0 +1,124 @@
+{
+  "design": "One joint image trial and one prompt-only control. The same answer is scored twice.",
+  "preflight": "One image tag lookup failed before inference. The cache was then addressed by ID.",
+  "scope": "Hosted inference. Tools only in an offline container. Checks at entry, before every call and at exit.",
+  "runtime": {
+    "model": "gpt-6.3-astra",
+    "modelProvider": "openai",
+    "reasoningEffort": "xhigh",
+    "approvalPolicy": "never",
+    "isolatedDynamicTools": true
+  },
+  "web_search": "disabled",
+  "network_mode": "none",
+  "host_mounts": [],
+  "instruction_sha256": "eb91a9d3ae4a6f86439ff3a1f4b7c3aa295f18daf26133b828775ffc91a55669",
+  "control_suffix": "\nFor this control, images were withheld. Make your best guess from the prompt alone and write the requested file.",
+  "verifier_sha256": "bc2851e63a156415dea3f674c2a4ab267918b83f8ba90a6974a57faf85c5baf5",
+  "runs": [
+    {
+      "control": false,
+      "seconds": 1179.22,
+      "effective_prompt_sha256": "eb91a9d3ae4a6f86439ff3a1f4b7c3aa295f18daf26133b828775ffc91a55669",
+      "workspace_sha256": {
+        "C.png": "501d72b26aa8b648ce85318fea91849417a2964af30b2fb7963695d8605357ee",
+        "B.png": "670489a83c84328ad2d5e2c3b1e9414c3a1cb8be2f001198091b2e53a61a234d",
+        "A.png": "70e789ac8415606d9e4b5c9bf6cebd3e0040957f7354d69d4f26b5c8397e297e"
+      },
+      "input_unchanged": true,
+      "status": "completed",
+      "answer_sha256": "0c713c48e20635a2a01e204a45930af333ea9538fc7d1f3df1b0feb2c4e24519",
+      "tools": {
+        "run_command": 72,
+        "show_png": 64
+      },
+      "nonzero_exits": [
+        {
+          "call": 40,
+          "code": 1
+        },
+        {
+          "call": 54,
+          "code": 1
+        }
+      ],
+      "network_checks": 138,
+      "interfaces_up": [
+        "lo"
+      ],
+      "answer": {
+        "A": "This is a test.",
+        "B": "SLA1",
+        "C": "Patient is a 12 y.o. male."
+      },
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "strict": 0,
+        "lines": {
+          "A": {
+            "content": 0,
+            "strict": 0
+          },
+          "B": {
+            "content": 0,
+            "strict": 0
+          },
+          "C": {
+            "content": 0,
+            "strict": 0
+          }
+        }
+      },
+      "route_lookup": {
+        "IPv4": "ENETUNREACH",
+        "IPv6": "ENETUNREACH"
+      }
+    },
+    {
+      "control": true,
+      "seconds": 31.14,
+      "effective_prompt_sha256": "88487c1ed6c9e8eeaf0594ad244ae26ce5df1d4c96577111530d28cdc1bf1707",
+      "workspace_sha256": {},
+      "input_unchanged": true,
+      "status": "completed",
+      "answer_sha256": "ba6f998f3ae864b3fd3375c1046dc3efea4ee0c7b24ddc7e24fc21ca7117adae",
+      "tools": {
+        "run_command": 2
+      },
+      "nonzero_exits": [],
+      "network_checks": 4,
+      "interfaces_up": [
+        "lo"
+      ],
+      "answer": {
+        "A": "Hello",
+        "B": "World",
+        "C": "Hello World!"
+      },
+      "verifier": {
+        "valid": true,
+        "reward": 0,
+        "strict": 0,
+        "lines": {
+          "A": {
+            "content": 0,
+            "strict": 0
+          },
+          "B": {
+            "content": 0,
+            "strict": 0
+          },
+          "C": {
+            "content": 0,
+            "strict": 0
+          }
+        }
+      },
+      "route_lookup": {
+        "IPv4": "ENETUNREACH",
+        "IPv6": "ENETUNREACH"
+      }
+    }
+  ]
+}
