@@ -14,18 +14,20 @@ if not FFMPEG:
     FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 
-def decode_ffmpeg(mp4_path: Path) -> list[np.ndarray]:
-    """Deterministic software H.264 -> bgr24 decoding identical across Linux/macOS."""
+def decode_h264_bitexact(mp4_path: Path) -> list[np.ndarray]:
+    """Decode bit-exact ITU-T H.264 YUV420p (zero libswscale matrix drift) and convert via pinned OpenCV."""
     raw = subprocess.run(
-        [FFMPEG, "-v", "error", "-i", str(mp4_path), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
+        [FFMPEG, "-v", "error", "-i", str(mp4_path), "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"],
         capture_output=True, check=True,
     ).stdout
-    n = len(raw) // (480 * 640 * 3)
-    return list(np.frombuffer(raw, dtype=np.uint8).reshape(n, 480, 640, 3))
+    fsz = 480 * 640 * 3 // 2
+    n = len(raw) // fsz
+    yuvs = np.frombuffer(raw, dtype=np.uint8).reshape(n, 480 * 3 // 2, 640)
+    return [cv2.cvtColor(y, cv2.COLOR_YUV2BGR_I420) for y in yuvs]
 
 
 def solve_clip(mp4_path: Path) -> str:
-    frames = decode_ffmpeg(mp4_path)
+    frames = decode_h264_bitexact(mp4_path)
     table_lum = float(cv2.cvtColor(frames[0][350:440, 200:440], cv2.COLOR_BGR2GRAY).mean())
     is_dark = table_lum < 105.0
     y_min = 232 if is_dark else 180
