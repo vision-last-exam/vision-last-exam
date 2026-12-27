@@ -581,7 +581,8 @@ def handle_pr(
         if event_kind == "review_requested" and verdict != "APPROVED":
             target = "waiting-on-reviewer"
         elif verdict == "APPROVED":
-            target = "ready-to-merge"
+            # Keep qualified borderline new-task PRs out of ready-to-merge for comparative v0.2 curation.
+            target = None if "v0.2-borderline" in current_labels else "ready-to-merge"
         elif verdict == "CHANGES_REQUESTED":
             target = "waiting-on-author"
         else:
@@ -669,7 +670,14 @@ def handle_pr(
         category_label=category_label,
         ci_conclusion=ci_conclusion,
         ci_run_url=ci_run_url,
-        queue_state=target or "pending-ci",
+        queue_state=(
+            target
+            or (
+                "v0.2-borderline"
+                if (verdict == "APPROVED" and "v0.2-borderline" in current_labels)
+                else "pending-ci"
+            )
+        ),
         assigned_reviewers=display_reviewers,
         approval_count=approval_count,
         required_approvals=required_approvals,

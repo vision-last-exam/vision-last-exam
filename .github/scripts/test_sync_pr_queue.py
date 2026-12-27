@@ -439,5 +439,24 @@ class QueueWorkflowTests(unittest.TestCase):
         self.assertIn("| **Merge Target** | `main`", card_fix)
 
 
+    def test_v02_borderline_2_of_2_does_not_enter_ready_to_merge(self):
+        toml_m = 'reviewers_per_pr = 2\nrequired_approvals = 2\nauto_assign_categories = ["task-fix", "new-task"]\ndefault = ["rev1", "rev2"]\nmerge_maintainers = ["YihDu"]\n'
+        m = self.execute(
+            event="review_bridge",
+            initial_labels=("new-task", "v0.2-borderline"),
+            queue=["waiting-on-reviewer"],
+            reviewers_toml=toml_m,
+            runs=[ci()],
+            reviews=[review("APPROVED", user="rev1"), review("APPROVED", user="rev2")],
+        )
+        edits = [x["args"] for x in m if x["args"][:2] == ["pr", "edit"]]
+        self.assertTrue(any("--remove-label" in e and "waiting-on-reviewer" in e for e in edits))
+        self.assertFalse(any("--add-label" in e and "ready-to-merge" in e for e in edits))
+        self.assertFalse(any("--add-assignee" in e and "YihDu" in e for e in edits))
+        card = [x["payload"]["body"] for x in m if x.get("payload") and "body" in x["payload"]][0]
+        self.assertIn("`v0.2-borderline`", card)
+        self.assertIn("`2 / 2`", card)
+
+
 if __name__ == "__main__":
     unittest.main()
