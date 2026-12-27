@@ -1,0 +1,17 @@
+CoastCam-SeaState few-shot sea-state classification — attribution and notice
+
+Authors: Hanyue Shen, Yonghui Shi, Tianze Guan, Youya Wang, Raju Datla, Mahmoud Ayyad — all Stevens Institute of Technology. Corresponding authors: Hanyue Shen <hshen14@stevens.edu>, Mahmoud Ayyad <mayyad@stevens.edu>, Raju Datla <rdatla@stevens.edu>.
+
+Images:
+- U.S. Geological Survey (USGS) CoastCam, Unalakleet, Alaska, camera c1 still frames.
+- From the publicly released CoastCam-SeaState v1 dataset (released test and train splits); imagery originates from the USGS Remote Sensing Coastal Change (RSCC) Simple Data Distribution Service, USGS DOI 10.5066/P9M3NYWI.
+- Image courtesy of the U.S. Geological Survey. USGS-authored or produced data and information are considered to be in the U.S. public domain and are freely redistributable with proper metadata and source attribution (RSCC FAQ, accessed 2026-12-27; authoring/evidence/USGS_RSCC_LICENSE_FAQ.md). Attribution does not imply USGS endorsement of this task or its results.
+
+Ground truth:
+- WMO sea-state category (WMO2=SMOOTH, WMO3=SLIGHT, WMO4=MODERATE) from significant wave height Hs measured by the nearby USGS wave buoy (Waves_unk_nc / Waves_unk_26_nc), as released in CoastCam-SeaState v1 metadata. U.S. Government wave records are public-domain physical measurements. Selection/provenance details: authoring/PROVENANCE.md and authoring/evidence/answer_key_and_provenance.csv.
+
+Processing:
+- Label-blind deterministic crop of burned-in timestamp/technical strips (top32 and bottom40 px of2048x1536 originals; proportional otherwise), LANCZOS resize to1024 px wide, JPEG quality88, EXIF/GPS/metadata stripped, neutral exemplar/query filenames, hash-shuffled query order.
+- No semantic image edits. Query images contain no labels; labelled exemplar images are intentionally disclosed in instruction.md.
+
+The task uses released public scientific imagery. Evaluation is airgapped; the task and its scoring do not access the network.

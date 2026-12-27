@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "b2bf9a1f-e265-47a6-9cb4-2cf7294ddcbb",
+    "started_at": "2026-12-27T07:36:43.120691",
+    "updated_at": "2026-12-27T07:36:55.761645",
+    "finished_at": "2026-12-27T07:36:55.761645",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "geo-coastcam-seastate-fewshot-00__3MWQ7Sy"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

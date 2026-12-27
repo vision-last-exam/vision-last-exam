@@ -1,0 +1,38 @@
+[ WARN:0@1.214] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+1/33 E1 exemplar/SMOOTH: person=0 haar_hits=0 objclasses={'boat': 4, 'bird': 18, 'bench': 2}
+2/33 E2 exemplar/SMOOTH: person=0 haar_hits=0 objclasses={'bird': 200, 'boat': 9, 'baseball bat': 1, 'bench': 1, 'airplane': 2, 'train': 1, 'cow': 2}
+PERSON HITS E3 [{'class': 'person', 'conf': 0.0769, 'xyxy': [1653.7, 704.3, 1663.1, 720.1], 'tile': [2, 0]}]
+3/33 E3 exemplar/SMOOTH: person=1 haar_hits=0 objclasses={'bird': 325, 'boat': 3, 'bench': 3, 'person': 1}
+4/33 E4 exemplar/SLIGHT: person=0 haar_hits=0 objclasses={'boat': 5, 'bird': 24, 'airplane': 2}
+5/33 E5 exemplar/SLIGHT: person=0 haar_hits=0 objclasses={'tv': 9, 'cow': 44, 'bird': 60, 'boat': 3, 'bench': 4, 'suitcase': 1, 'skis': 1}
+6/33 E6 exemplar/SLIGHT: person=0 haar_hits=0 objclasses={'cow': 70, 'boat': 5, 'bird': 28, 'bench': 4}
+7/33 E7 exemplar/MODERATE: person=0 haar_hits=0 objclasses={'boat': 12, 'bird': 10, 'surfboard': 1, 'airplane': 3, 'sheep': 13, 'baseball bat': 1, 'bench': 2, 'cow': 1}
+8/33 E8 exemplar/MODERATE: person=0 haar_hits=0 objclasses={'boat': 3, 'bird': 68, 'bench': 3, 'cow': 20, 'surfboard': 2, 'train': 1}
+9/33 E9 exemplar/MODERATE: person=0 haar_hits=0 objclasses={'boat': 5, 'bird': 6, 'surfboard': 2, 'baseball bat': 1, 'bench': 1, 'sheep': 2}
+10/33 Q01 query/MODERATE: person=0 haar_hits=0 objclasses={'boat': 4, 'airplane': 3, 'bird': 14, 'bench': 1, 'baseball bat': 1}
+11/33 Q02 query/SMOOTH: person=0 haar_hits=0 objclasses={'bird': 66, 'bench': 5, 'boat': 2, 'cow': 5}
+12/33 Q03 query/SMOOTH: person=0 haar_hits=0 objclasses={'bird': 96, 'boat': 3, 'tv': 2, 'bench': 3, 'traffic light': 1, 'cow': 41}
+13/33 Q04 query/MODERATE: person=0 haar_hits=0 objclasses={'boat': 3, 'bird': 13, 'bench': 1, 'cat': 2}
+14/33 Q05 query/SMOOTH: person=0 haar_hits=0 objclasses={'bird': 100, 'boat': 5, 'cow': 3, 'bench': 1}
+15/33 Q06 query/MODERATE: person=0 haar_hits=0 objclasses={'boat': 3, 'surfboard': 1, 'bird': 1, 'airplane': 2}
+PERSON HITS Q07 [{'class': 'person', 'conf': 0.1288, 'xyxy': [880.7, 901.8, 899.8, 947.1], 'tile': [0, 1]}, {'class': 'person', 'conf': 0.2483, 'xyxy': [1311.1, 786.6, 1321.1, 801.8], 'tile': [1, 1]}, {'class': 'person', 'conf': 0.1558, 'xyxy': [880.9, 901.4, 899.9, 948.6], 'tile': [1, 1]}, {'class': 'person', 'conf': 0.1309, 'xyxy': [1310.7, 786.4, 1322.0, 802.4], 'tile': [2, 1]}]
+16/33 Q07 query/SMOOTH: person=4 haar_hits=0 objclasses={'bird': 36, 'boat': 6, 'person': 4, 'baseball bat': 1, 'airplane': 2, 'cow': 8, 'bench': 1, 'elephant': 1, 'sheep': 2}
+17/33 Q08 query/MODERATE: person=0 haar_hits=0 objclasses={'bird': 94, 'boat': 4, 'bench': 1}
+18/33 Q09 query/SMOOTH: person=0 haar_hits=0 objclasses={'bird': 10, 'airplane': 5, 'boat': 4, 'cow': 18, 'baseball bat': 1, 'sheep': 3, 'elephant': 7, 'bench': 1}
+19/33 Q10 query/SMOOTH: person=0 haar_hits=0 objclasses={'bench': 4, 'boat': 5, 'bird': 17, 'tv': 1, 'cow': 2}
+20/33 Q11 query/MODERATE: person=0 haar_hits=0 objclasses={'boat': 2, 'bench': 1, 'airplane': 1, 'bird': 3}
+21/33 Q12 query/SLIGHT: person=0 haar_hits=0 objclasses={'bench': 5, 'boat': 3, 'bird': 9, 'cow': 16, 'train': 1}
+22/33 Q13 query/MODERATE: person=0 haar_hits=0 objclasses={'boat': 7, 'bird': 5, 'baseball bat': 1, 'bench': 1, 'airplane': 2}
+23/33 Q14 query/SLIGHT: person=0 haar_hits=0 objclasses={'boat': 6, 'bird': 12, 'bench': 1, 'sheep': 1}
+24/33 Q15 query/SLIGHT: person=0 haar_hits=0 objclasses={'boat': 4, 'bird': 11, 'sheep': 2, 'surfboard': 1, 'airplane': 10, 'bench': 2}
+25/33 Q16 query/SLIGHT: person=0 haar_hits=0 objclasses={'boat': 10, 'bird': 38, 'airplane': 1, 'surfboard': 2, 'frisbee': 2, 'bench': 2, 'cow': 7, 'train': 2}
+26/33 Q17 query/MODERATE: person=0 haar_hits=3 objclasses={'boat': 5, 'bird': 87, 'bench': 1, 'train': 1}
+PERSON HITS Q18 [{'class': 'person', 'conf': 0.0548, 'xyxy': [605.0, 544.9, 727.0, 632.9]}]
+27/33 Q18 query/SLIGHT: person=1 haar_hits=0 objclasses={'boat': 7, 'bench': 8, 'bird': 18, 'cow': 33, 'person': 1, 'bear': 1, 'airplane': 1, 'elephant': 1, 'sheep': 2, 'horse': 1}
+28/33 Q19 query/SMOOTH: person=0 haar_hits=0 objclasses={'cow': 42, 'boat': 3, 'baseball bat': 2, 'bird': 2, 'sheep': 4, 'bench': 1, 'train': 2}
+29/33 Q20 query/MODERATE: person=0 haar_hits=0 objclasses={'boat': 2, 'truck': 1, 'bench': 2, 'train': 1}
+30/33 Q21 query/SLIGHT: person=0 haar_hits=0 objclasses={'boat': 3, 'bird': 4, 'surfboard': 1, 'airplane': 5, 'baseball bat': 1, 'bench': 3, 'sheep': 1, 'train': 2}
+31/33 Q22 query/SLIGHT: person=0 haar_hits=0 objclasses={'boat': 4, 'bird': 2, 'truck': 1, 'surfboard': 1, 'bench': 1, 'airplane': 1, 'train': 1}
+32/33 Q23 query/SLIGHT: person=0 haar_hits=0 objclasses={'boat': 6, 'bench': 3, 'bird': 2, 'baseball bat': 1, 'elephant': 3, 'cow': 6, 'airplane': 2, 'train': 2, 'sheep': 2}
+33/33 Q24 query/SMOOTH: person=0 haar_hits=0 objclasses={'boat': 9, 'bird': 9, 'airplane': 1, 'baseball bat': 1, 'bench': 1, 'sheep': 4}
+DONE persons 3 file /tmp/hshen14_vle_coastcam/privacy_audit/privacy_detections.json

@@ -1,0 +1,34 @@
+{
+  "claude_opus_5_5_run": {
+    "accuracy": 0.8333333333333334,
+    "macro_recall": 0.8333333333333333,
+    "per_class_recall": {
+      "RIPPLED": 1.0,
+      "SMOOTH": 0.6666666666666666,
+      "SLIGHT": 0.6666666666666666,
+      "MODERATE": 1.0
+    },
+    "n": 24,
+    "n_correct": 20,
+    "n_invalid": 0,
+    "ordinal_mae": 0.16666666666666666,
+    "errors_ge2_steps": 0,
+    "binary_pass": 0
+  },
+  "gpt_6_astra_run": {
+    "accuracy": 0.7083333333333334,
+    "macro_recall": 0.7083333333333333,
+    "per_class_recall": {
+      "RIPPLED": 0.6666666666666666,
+      "SMOOTH": 0.5,
+      "SLIGHT": 0.6666666666666666,
+      "MODERATE": 1.0
+    },
+    "n": 24,
+    "n_correct": 17,
+    "n_invalid": 0,
+    "ordinal_mae": 0.2916666666666667,
+    "errors_ge2_steps": 0,
+    "binary_pass": 0
+  }
+}

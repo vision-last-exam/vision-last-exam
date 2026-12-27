@@ -1,0 +1,367 @@
+{
+  "variant": "C",
+  "note": "Automated diagnostic only; public released Unalakleet c1 frames; no human gate",
+  "frozen_prompt": {
+    "variant": "3 unbuffered WMO grades",
+    "reads": "3 exemplars/class + terse Hs/visual definitions; no explicit scoring summary"
+  },
+  "runs": {
+    "claude_opus_5_5_frozen_prompt_run1": {
+      "file": "reader_claude_c_output.txt",
+      "prompt_version": "frozen_diagnostic_prompt",
+      "accuracy": 0.7916666666666666,
+      "n_correct": 19,
+      "macro_recall": 0.7916666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.5,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "binary_pass": 0,
+      "wrong": [
+        {
+          "query": "Q02",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q05",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q10",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q12",
+          "truth": "SLIGHT",
+          "pred": "MODERATE"
+        },
+        {
+          "query": "Q19",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        }
+      ]
+    },
+    "claude_opus_5_5_frozen_prompt_run2": {
+      "file": "reader_claude_c_rep2_output.txt",
+      "prompt_version": "frozen_diagnostic_prompt",
+      "accuracy": 0.7916666666666666,
+      "n_correct": 19,
+      "macro_recall": 0.7916666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.5,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "binary_pass": 0,
+      "wrong": [
+        {
+          "query": "Q02",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q05",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q10",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q18",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        },
+        {
+          "query": "Q19",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        }
+      ]
+    },
+    "gpt_6_astra_frozen_prompt_run1": {
+      "file": "reader_codex_c_output.txt",
+      "prompt_version": "frozen_diagnostic_prompt",
+      "accuracy": 0.75,
+      "n_correct": 18,
+      "macro_recall": 0.75,
+      "per_class_recall": {
+        "SMOOTH": 0.625,
+        "SLIGHT": 0.625,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "binary_pass": 0,
+      "wrong": [
+        {
+          "query": "Q02",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q05",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q10",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q12",
+          "truth": "SLIGHT",
+          "pred": "MODERATE"
+        },
+        {
+          "query": "Q18",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        },
+        {
+          "query": "Q23",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        }
+      ]
+    },
+    "gpt_6_astra_frozen_prompt_run2": {
+      "file": "reader_codex_c_rep2_output.txt",
+      "prompt_version": "frozen_diagnostic_prompt",
+      "accuracy": 0.75,
+      "n_correct": 18,
+      "macro_recall": 0.75,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.625,
+        "MODERATE": 0.875
+      },
+      "errors_ge2_steps": 0,
+      "binary_pass": 0,
+      "wrong": [
+        {
+          "query": "Q01",
+          "truth": "MODERATE",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q05",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q10",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q12",
+          "truth": "SLIGHT",
+          "pred": "MODERATE"
+        },
+        {
+          "query": "Q18",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        },
+        {
+          "query": "Q23",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        }
+      ]
+    },
+    "gpt_6_astra_final_instruction_run": {
+      "file": "reader_codex_final_instr_output.txt",
+      "prompt_version": "final_instruction",
+      "accuracy": 0.75,
+      "n_correct": 18,
+      "macro_recall": 0.75,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.625,
+        "MODERATE": 0.875
+      },
+      "errors_ge2_steps": 0,
+      "binary_pass": 0,
+      "wrong": [
+        {
+          "query": "Q01",
+          "truth": "MODERATE",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q05",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q10",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q18",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        },
+        {
+          "query": "Q22",
+          "truth": "SLIGHT",
+          "pred": "MODERATE"
+        },
+        {
+          "query": "Q23",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        }
+      ]
+    },
+    "claude_opus_5_5_final_instruction_run1_pc": {
+      "file": "reader_claude_final_instr_output.txt",
+      "prompt_version": "final_instruction",
+      "accuracy": 0.875,
+      "n_correct": 21,
+      "macro_recall": 0.875,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "binary_pass": 1,
+      "wrong": [
+        {
+          "query": "Q02",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q05",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q18",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        }
+      ]
+    },
+    "claude_opus_5_5_final_instruction_run2_pc": {
+      "file": "reader_claude_final_instr_rep2_output.txt",
+      "prompt_version": "final_instruction",
+      "accuracy": 0.7916666666666666,
+      "n_correct": 19,
+      "macro_recall": 0.7916666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.5,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "binary_pass": 0,
+      "wrong": [
+        {
+          "query": "Q02",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q05",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q10",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        },
+        {
+          "query": "Q18",
+          "truth": "SLIGHT",
+          "pred": "SMOOTH"
+        },
+        {
+          "query": "Q19",
+          "truth": "SMOOTH",
+          "pred": "SLIGHT"
+        }
+      ]
+    }
+  },
+  "trained_baseline": {
+    "primary": "deit3_small_ens3",
+    "accuracy": 0.875,
+    "macro_recall": 0.875,
+    "per_class_recall": {
+      "SMOOTH": 1.0,
+      "SLIGHT": 0.75,
+      "MODERATE": 0.875
+    },
+    "binary_pass": 1,
+    "family_seed_acc": {
+      "deit3_base": [
+        0.9166666666666666,
+        0.875,
+        0.875
+      ],
+      "deit3_small": [
+        0.9583333333333334,
+        0.875,
+        0.875
+      ],
+      "googlenet": [
+        0.8333333333333334,
+        0.875,
+        0.875
+      ],
+      "mobilenetv2": [
+        0.875,
+        0.7916666666666666,
+        0.875
+      ],
+      "musenet_scratch": [
+        0.8333333333333334,
+        0.875,
+        0.9166666666666666
+      ],
+      "nasnet_large": [
+        0.875,
+        0.8333333333333334,
+        0.875
+      ],
+      "nasnetamobile_scratch": [
+        0.875,
+        0.75,
+        0.7916666666666666
+      ],
+      "resnet101": [
+        0.9166666666666666,
+        0.8333333333333334,
+        0.875
+      ],
+      "vit_b32": [
+        0.9166666666666666,
+        0.7916666666666666,
+        0.875
+      ]
+    },
+    "random": {
+      "B": 20000,
+      "mean_accuracy": 0.3338041666666667,
+      "mean_macro_recall": 0.3338041666666667,
+      "empirical_pass_rate": 0.0
+    },
+    "model": "frozen existing checkpoints; saved test softmax probs; argmax over allowed WMO2-4; no refit"
+  }
+}

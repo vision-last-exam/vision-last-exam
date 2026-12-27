@@ -1,0 +1,183 @@
+{
+  "note": "Relaxed-threshold D/E ablations, historical only; not final F exact scorer",
+  "D_no_numeric_hints": {
+    "claude_claude_D_run1.txt": {
+      "accuracy": 0.75,
+      "macro_recall": 0.75,
+      "per_class_recall": {
+        "SMOOTH": 0.5,
+        "SLIGHT": 0.75,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    },
+    "claude_claude_D_run2.txt": {
+      "accuracy": 0.7916666666666666,
+      "macro_recall": 0.7916666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.625,
+        "SLIGHT": 0.75,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    },
+    "claude_claude_D_run3.txt": {
+      "accuracy": 0.7916666666666666,
+      "macro_recall": 0.7916666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.625,
+        "SLIGHT": 0.75,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    },
+    "claude_claude_D_run4.txt": {
+      "accuracy": 0.7916666666666666,
+      "macro_recall": 0.7916666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.5,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    },
+    "gpt_gpt_D_run1.txt": {
+      "accuracy": 0.5,
+      "macro_recall": 0.5,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.25,
+        "MODERATE": 0.5
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    },
+    "gpt_gpt_D_run2.txt": {
+      "accuracy": 0.7916666666666666,
+      "macro_recall": 0.7916666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.75,
+        "MODERATE": 0.875
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    },
+    "gpt_gpt_D_run3.txt": {
+      "accuracy": 0.8333333333333334,
+      "macro_recall": 0.8333333333333334,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.75,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    },
+    "gpt_gpt_D_run4.txt": {
+      "accuracy": 0.7083333333333334,
+      "macro_recall": 0.7083333333333334,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.5,
+        "MODERATE": 0.875
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    }
+  },
+  "E_compact_numeric_relaxed_threshold": {
+    "claude_claude_E_run1.txt": {
+      "accuracy": 0.8333333333333334,
+      "macro_recall": 0.8333333333333334,
+      "per_class_recall": {
+        "SMOOTH": 0.625,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    },
+    "claude_claude_E_run2.txt": {
+      "accuracy": 0.8333333333333334,
+      "macro_recall": 0.8333333333333334,
+      "per_class_recall": {
+        "SMOOTH": 0.875,
+        "SLIGHT": 0.75,
+        "MODERATE": 0.875
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    },
+    "claude_claude_E_run3.txt": {
+      "accuracy": 0.8333333333333334,
+      "macro_recall": 0.8333333333333334,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.75,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    },
+    "claude_claude_E_run4.txt": {
+      "accuracy": 0.9166666666666666,
+      "macro_recall": 0.9166666666666666,
+      "per_class_recall": {
+        "SMOOTH": 0.875,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    },
+    "gpt_gpt_E_run1.txt": {
+      "accuracy": 0.8333333333333334,
+      "macro_recall": 0.8333333333333334,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.75,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    },
+    "gpt_gpt_E_run2.txt": {
+      "accuracy": 0.75,
+      "macro_recall": 0.75,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.625,
+        "MODERATE": 0.875
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 0
+    },
+    "gpt_gpt_E_run3.txt": {
+      "accuracy": 0.8333333333333334,
+      "macro_recall": 0.8333333333333334,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.75,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    },
+    "gpt_gpt_E_run4.txt": {
+      "accuracy": 0.875,
+      "macro_recall": 0.875,
+      "per_class_recall": {
+        "SMOOTH": 0.75,
+        "SLIGHT": 0.875,
+        "MODERATE": 1.0
+      },
+      "errors_ge2_steps": 0,
+      "old_relaxed_binary_pass": 1
+    }
+  }
+}

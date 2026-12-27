@@ -1,0 +1,34 @@
+{
+  "answers": {
+    "Q01": "MODERATE",
+    "Q02": "SMOOTH",
+    "Q03": "SMOOTH",
+    "Q04": "MODERATE",
+    "Q05": "SMOOTH",
+    "Q06": "MODERATE",
+    "Q07": "SMOOTH",
+    "Q08": "MODERATE",
+    "Q09": "SMOOTH",
+    "Q10": "SMOOTH",
+    "Q11": "MODERATE",
+    "Q12": "SLIGHT",
+    "Q13": "MODERATE",
+    "Q14": "SLIGHT",
+    "Q15": "SLIGHT",
+    "Q16": "SLIGHT",
+    "Q17": "MODERATE",
+    "Q18": "SLIGHT",
+    "Q19": "SMOOTH",
+    "Q20": "MODERATE",
+    "Q21": "SLIGHT",
+    "Q22": "SLIGHT",
+    "Q23": "SLIGHT",
+    "Q24": "SMOOTH"
+  },
+  "accepted_labels": [
+    "SMOOTH",
+    "SLIGHT",
+    "MODERATE"
+  ],
+  "scoring": "exact_all_24"
+}

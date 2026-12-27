@@ -1,0 +1,5 @@
+﻿Found all3 GPT sessions. Each has local_images 33, toolcalls [], message7, reasoning counts.
+- 01a2b775-a304-7001-8860-138160bab211 local_images=33 toolcalls=[] counts message=7 reasoning=17
+- 01a2b775-a304-7dc2-8dc8-2d7b1dfcc6db local_images=33 toolcalls=[] counts message=7 reasoning=10
+- 01a2b775-a304-76a1-b083-8cf7ea622ef7 local_images=33 toolcalls=[] counts message=7 reasoning=12
+No function_call/custom_tool_call/web_search_call events. Codex CLI read-only sandbox.

@@ -1,0 +1,45 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-coastcam-seastate-fewshot-001"
+version = "0.1.0"
+description = "Few-shot sea-state grade classification of 24 unbuffered fixed-camera CoastCam photos into three buoy-Hs-derived grades (SMOOTH, SLIGHT, MODERATE)."
+keywords = ["vle", "coastcam", "sea-state", "ocean-optics", "fine-grained-classification", "few-shot", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "USGS-CoastCam"
+source_id = "USGS CoastCam Unalakleet c1; CoastCam-SeaState v1 released metadata; USGS RSCC DOI 10.5066/P9M3NYWI"
+source_license = "CC0-1.0"
+author_names = ["Hanyue Shen", "Yonghui Shi", "Tianze Guan", "Youya Wang", "Raju Datla", "Mahmoud Ayyad"]
+corresponding_authors = ["Hanyue Shen", "Mahmoud Ayyad", "Raju Datla"]
+author_affiliations = ["Stevens Institute of Technology"]
+ai_usage_disclosure = "This submission is prepared with the assistance of DeepSeek Harness (DeepSeek Flash coding agent), Anthropic Claude Code (Claude Opus 5.5 and Claude Opus 5.6), and OpenAI Codex (GPT-6 Astra and GPT-6.3 Astra)."
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 33
+image_resolution = "1024x732"
+reward_rule = "binary pass/fail {0, 1}: 1 iff answer.json is valid JSON with exactly the keys 'answers' -> Q01..Q24 and all 24 values are exact uppercase labels (SMOOTH, SLIGHT or MODERATE) matching the objective WMO-grade ground truth; any error, missing/extra key, wrong type, duplicate key or invalid JSON awards 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
