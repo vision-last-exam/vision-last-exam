@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-satellite-track-001"
+version = "0.2.0"
+description = "Match eight oblique satellite clips to three surveys, track forty tiny traffic signatures through moving gaps, and recover ground kinematics, closest pairs and regional speed orders."
+keywords = ["vle", "satellite video", "remote sensing", "image registration", "microtargets", "occlusion", "D05"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.24377322"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "288x256"
+video_fps = 12.5
+video_duration_sec = 64.64
+reward_rule = "Binary: all 200 image fixes within 2.5 px, all 40 sampled paths within 4 m, net displacements within 2.5 m, circular headings within 5 degrees, and exact region IDs, parities, closest pairs and descending regional speed orders."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
