@@ -1,0 +1,359 @@
+{
+  "image_size": [
+    512,
+    512
+  ],
+  "smallest_point_margin_px": 15.0,
+  "wingspan_ratio_abs_tol": 0.25,
+  "wingspan_ratio_rel_tol": 0.15,
+  "tiles": {
+    "tile_01": {
+      "aircraft_count": 6,
+      "swept_wing_count": 0,
+      "has_four_engine": true,
+      "smallest_aircraft_boxes": [
+        [
+          426.22,
+          90.09,
+          24.95,
+          22.7
+        ],
+        [
+          456.94,
+          122.23,
+          25.16,
+          21.3
+        ]
+      ],
+      "wingspan_ratio": 2.6977,
+      "min_wingspan_m": 11.47,
+      "max_wingspan_m": 30.95
+    },
+    "tile_02": {
+      "aircraft_count": 4,
+      "swept_wing_count": 0,
+      "has_four_engine": true,
+      "smallest_aircraft_boxes": [
+        [
+          483.85,
+          412.94,
+          20.8,
+          29.82
+        ]
+      ],
+      "wingspan_ratio": 3.4801,
+      "min_wingspan_m": 10.76,
+      "max_wingspan_m": 37.46
+    },
+    "tile_03": {
+      "aircraft_count": 7,
+      "swept_wing_count": 5,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          115.75,
+          164.61,
+          43.77,
+          34.87
+        ],
+        [
+          168.99,
+          177.12,
+          40.93,
+          38.47
+        ],
+        [
+          274.06,
+          384.13,
+          43.39,
+          38.75
+        ]
+      ],
+      "wingspan_ratio": 1.8917,
+      "min_wingspan_m": 14.81,
+      "max_wingspan_m": 28.01
+    },
+    "tile_04": {
+      "aircraft_count": 4,
+      "swept_wing_count": 0,
+      "has_four_engine": true,
+      "smallest_aircraft_boxes": [
+        [
+          163.59,
+          25.32,
+          56.34,
+          73.14
+        ],
+        [
+          200.85,
+          169.61,
+          60.16,
+          62.45
+        ],
+        [
+          295.36,
+          249.02,
+          59.4,
+          61.54
+        ]
+      ],
+      "wingspan_ratio": 1.2353,
+      "min_wingspan_m": 30.93,
+      "max_wingspan_m": 38.2
+    },
+    "tile_05": {
+      "aircraft_count": 6,
+      "swept_wing_count": 1,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          246.29,
+          441.1,
+          20.84,
+          22.34
+        ],
+        [
+          344.86,
+          90.75,
+          21.97,
+          26.85
+        ],
+        [
+          357.44,
+          442.98,
+          22.72,
+          21.59
+        ],
+        [
+          403.07,
+          122.3,
+          22.53,
+          22.91
+        ]
+      ],
+      "wingspan_ratio": 3.0795,
+      "min_wingspan_m": 9.04,
+      "max_wingspan_m": 27.83
+    },
+    "tile_06": {
+      "aircraft_count": 5,
+      "swept_wing_count": 2,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          30.04,
+          124.27,
+          98.15,
+          67.11
+        ],
+        [
+          16.08,
+          396.79,
+          128.41,
+          77.78
+        ],
+        [
+          19.37,
+          206.12,
+          127.63,
+          79.14
+        ],
+        [
+          177.26,
+          86.64,
+          115.99,
+          109.78
+        ]
+      ],
+      "wingspan_ratio": 1.2495,
+      "min_wingspan_m": 27.99,
+      "max_wingspan_m": 34.97
+    },
+    "tile_07": {
+      "aircraft_count": 8,
+      "swept_wing_count": 4,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          222.18,
+          265.35,
+          56.52,
+          31.96
+        ]
+      ],
+      "wingspan_ratio": 2.2378,
+      "min_wingspan_m": 12.2,
+      "max_wingspan_m": 27.31
+    },
+    "tile_08": {
+      "aircraft_count": 11,
+      "swept_wing_count": 4,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          154.04,
+          124.53,
+          24.67,
+          19.25
+        ]
+      ],
+      "wingspan_ratio": 3.2434,
+      "min_wingspan_m": 7.17,
+      "max_wingspan_m": 23.25
+    },
+    "tile_09": {
+      "aircraft_count": 6,
+      "swept_wing_count": 3,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          78.93,
+          262.05,
+          46.37,
+          28.22
+        ]
+      ],
+      "wingspan_ratio": 2.0131,
+      "min_wingspan_m": 14.2,
+      "max_wingspan_m": 28.59
+    },
+    "tile_10": {
+      "aircraft_count": 3,
+      "swept_wing_count": 2,
+      "has_four_engine": true,
+      "smallest_aircraft_boxes": [
+        [
+          280.25,
+          323.99,
+          25.95,
+          27.9
+        ]
+      ],
+      "wingspan_ratio": 3.8855,
+      "min_wingspan_m": 11.33,
+      "max_wingspan_m": 44.01
+    },
+    "tile_11": {
+      "aircraft_count": 8,
+      "swept_wing_count": 1,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          257.69,
+          130.07,
+          59.45,
+          21.15
+        ],
+        [
+          274.52,
+          149.33,
+          46.82,
+          25.25
+        ],
+        [
+          301.98,
+          191.31,
+          33.88,
+          25.46
+        ],
+        [
+          359.01,
+          191.62,
+          25.36,
+          36.4
+        ],
+        [
+          372.68,
+          200.78,
+          26.83,
+          32.09
+        ]
+      ],
+      "wingspan_ratio": 1.5484,
+      "min_wingspan_m": 7.04,
+      "max_wingspan_m": 10.9
+    },
+    "tile_12": {
+      "aircraft_count": 6,
+      "swept_wing_count": 1,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          245.05,
+          110.79,
+          16.7,
+          15.8
+        ]
+      ],
+      "wingspan_ratio": 1.8625,
+      "min_wingspan_m": 6.85,
+      "max_wingspan_m": 12.75
+    },
+    "tile_13": {
+      "aircraft_count": 12,
+      "swept_wing_count": 9,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          188.38,
+          170.08,
+          58.06,
+          46.13
+        ]
+      ],
+      "wingspan_ratio": 1.3912,
+      "min_wingspan_m": 13.87,
+      "max_wingspan_m": 19.29
+    },
+    "tile_14": {
+      "aircraft_count": 4,
+      "swept_wing_count": 0,
+      "has_four_engine": true,
+      "smallest_aircraft_boxes": [
+        [
+          297.38,
+          204.59,
+          59.05,
+          25.85
+        ]
+      ],
+      "wingspan_ratio": 3.6517,
+      "min_wingspan_m": 9.96,
+      "max_wingspan_m": 36.36
+    },
+    "tile_15": {
+      "aircraft_count": 15,
+      "swept_wing_count": 1,
+      "has_four_engine": false,
+      "smallest_aircraft_boxes": [
+        [
+          234.45,
+          206.96,
+          28.27,
+          28.37
+        ],
+        [
+          237.46,
+          173.93,
+          24.19,
+          26.14
+        ],
+        [
+          344.97,
+          225.91,
+          23.42,
+          25.16
+        ],
+        [
+          460.68,
+          405.36,
+          27.4,
+          27.2
+        ]
+      ],
+      "wingspan_ratio": 1.8199,
+      "min_wingspan_m": 8.84,
+      "max_wingspan_m": 16.1
+    }
+  }
+}

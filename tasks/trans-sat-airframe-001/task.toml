@@ -1,0 +1,51 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-sat-airframe-001"
+version = "0.1.0"
+description = "Orbital satellite airfield micro-metrology and multi-engine airframe inspection across 15 distinct real WorldView-3 (30 cm/px) airport tiles (105 unclipped aircraft) from RarePlanes."
+keywords = [
+  "vle",
+  "satellite-imagery",
+  "remote-sensing",
+  "aerospace",
+  "aircraft-inspection",
+  "micro-perception",
+  "metrology",
+  "rareplanes",
+  "trans",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 20
+image_resolution = "512x512 (15 WorldView-3 airfield tiles), 256x256 (4 reference exemplars), 1024x286 (reference overview)"
+source_platform = "huggingface"
+source_id = "dronefreak/RarePlanes"
+source_license = "CC-BY-SA-4.0"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 15/15 airfield tiles pass all 5 checks (exact aircraft_count, exact swept_wing_count, exact has_four_engine, smallest_aircraft_point within <=15 px of a minimum-wingspan aircraft box, and wingspan_ratio within max(0.25, 15% relative error))."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

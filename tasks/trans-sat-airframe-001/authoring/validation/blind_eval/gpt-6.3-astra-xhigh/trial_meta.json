@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.3-astra-azure",
+  "reasoning_effort": "xhigh",
+  "api": "responses",
+  "task_id": "trans-sat-airframe-001",
+  "airgapped": true,
+  "max_turns": 28,
+  "turns_used": 28,
+  "elapsed_sec": 658.9,
+  "prompt_tokens": 1030847,
+  "completion_tokens": 15727,
+  "reasoning_tokens": 11520,
+  "has_answer_file": true,
+  "reward": 0,
+  "summary": {
+    "checks_passed": 64,
+    "checks_total": 75,
+    "tiles_exact": 7,
+    "tiles_total": 15,
+    "aircraft_count_exact": 14,
+    "swept_wing_count_exact": 9,
+    "has_four_engine_exact": 15,
+    "smallest_point_hits": 14,
+    "wingspan_ratio_hits": 12,
+    "all_passed": false
+  },
+  "error": null
+}

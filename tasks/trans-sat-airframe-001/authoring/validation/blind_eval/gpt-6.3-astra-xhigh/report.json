@@ -1,0 +1,168 @@
+{
+  "reward": 0,
+  "error": null,
+  "summary": {
+    "checks_passed": 64,
+    "checks_total": 75,
+    "tiles_exact": 7,
+    "tiles_total": 15,
+    "aircraft_count_exact": 14,
+    "swept_wing_count_exact": 9,
+    "has_four_engine_exact": 15,
+    "smallest_point_hits": 14,
+    "wingspan_ratio_hits": 12,
+    "all_passed": false
+  },
+  "tiles": {
+    "tile_01": {
+      "passed": true,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.082
+    },
+    "tile_02": {
+      "passed": true,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.05
+    },
+    "tile_03": {
+      "passed": true,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.128
+    },
+    "tile_04": {
+      "passed": true,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.005
+    },
+    "tile_05": {
+      "passed": true,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.001
+    },
+    "tile_06": {
+      "passed": false,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": false,
+      "wingspan_ratio_abs_err": 0.31
+    },
+    "tile_07": {
+      "passed": false,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": false,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.298
+    },
+    "tile_08": {
+      "passed": false,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": false,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": false,
+      "wingspan_ratio_abs_err": 0.697
+    },
+    "tile_09": {
+      "passed": false,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": false,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.037
+    },
+    "tile_10": {
+      "passed": true,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.045
+    },
+    "tile_11": {
+      "passed": false,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": false,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.222
+    },
+    "tile_12": {
+      "passed": false,
+      "aircraft_count_ok": false,
+      "swept_wing_count_ok": false,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.153
+    },
+    "tile_13": {
+      "passed": false,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": false,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.069
+    },
+    "tile_14": {
+      "passed": false,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": false,
+      "smallest_point_dist_px": 69.56,
+      "wingspan_ratio_ok": false,
+      "wingspan_ratio_abs_err": 0.872
+    },
+    "tile_15": {
+      "passed": true,
+      "aircraft_count_ok": true,
+      "swept_wing_count_ok": true,
+      "has_four_engine_ok": true,
+      "smallest_point_ok": true,
+      "smallest_point_dist_px": 0.0,
+      "wingspan_ratio_ok": true,
+      "wingspan_ratio_abs_err": 0.0
+    }
+  }
+}

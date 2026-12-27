@@ -1,0 +1,132 @@
+{
+  "passed": 18,
+  "total": 18,
+  "cases": [
+    {
+      "case": "oracle_valid",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "missing_file",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "empty_file",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "invalid_json",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "duplicate_top_key",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "duplicate_tile_key",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "whitespace_key_collision",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "extra_tile_key",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "missing_tile_key",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "bool_as_int_count",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "float_as_int_count",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "int_as_bool_4eng",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "nan_wingspan_ratio",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "oob_point_negative",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "point_exact_15px_inclusive_pass",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "point_15_01px_fail",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "ratio_exact_boundary_pass",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "ratio_just_outside_fail",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    }
+  ]
+}

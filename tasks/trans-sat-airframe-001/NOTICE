@@ -1,0 +1,17 @@
+Third-Party Dataset Attribution & License Notice
+================================================
+
+Task: vle/trans-sat-airframe-001
+
+Source Dataset: RarePlanes (Real WorldView-3 Tiled Satellite Imagery & Aircraft Annotations)
+Creators: CosmiQ Works (IQT Labs) & AI.Reverie; Maxar Technologies WorldView-3 pan-sharpened RGB imagery
+Reference Publication: Shermeyer et al., "RarePlanes: Synthetic Data Takes Flight", WACV 2021
+Canonical Distribution: AWS Open Data (`s3://rareplanes-public`) and Hugging Face mirror (`dronefreak/RarePlanes`)
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+Modifications:
+- Selected 15 distinct-airport 512x512 pan-sharpened RGB tiles where 100% of annotated aircraft are complete and unclipped (`truncated == 0`, `partialDec == 1.0`), plus 4 single-aircraft 256x256 zoomed morphological reference crops from disjoint tiles.
+- Stripped all GeoTIFF/EXIF/tEXt metadata, airport location names, and original scene identifiers from bundled PNG files and renamed tiles sequentially (`tile_01.png` .. `tile_15.png`) in randomized order.
+- Derived ground truth directly from RarePlanes' expert-verified physical aviation attributes (`wing_type`, `num_engines`, `wingspan`, `bbox`).
+- Because RarePlanes is distributed under CC-BY-SA-4.0, derivative media assets in `environment/assets/` are redistributed under CC-BY-SA-4.0.
