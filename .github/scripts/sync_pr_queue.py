@@ -442,6 +442,20 @@ def upsert_sticky_overview(
     else:
         lines.append(f"| **Touched Tasks ({len(touched_tasks)})** | `{', '.join(touched_tasks)}` ⚠️ (1 PR = 1 Task required) |")
 
+    if category_label == "task-fix":
+        lines.append("| **Merge Target** | `main` (`v0.1.x` frozen-baseline repair) |")
+    elif category_label == "new-task":
+        lines.append("| **Merge Target** | `v0.2` (switch PR base to `v0.2` before merge) |")
+
+    lines.extend(
+        [
+            "",
+            f"> **Reviewers:** Criteria in [`docs/TASK_DESIGN.md`](https://github.com/{repo}/blob/main/docs/TASK_DESIGN.md) "
+            f"([中文](https://github.com/{repo}/blob/main/docs/TASK_DESIGN_zh.md)) · "
+            f"Local agent skill: [`.agents/skills/vle-review-pr/SKILL.md`](https://github.com/{repo}/blob/main/.agents/skills/vle-review-pr/SKILL.md)",
+        ]
+    )
+
     body = "\n".join(lines) + "\n"
 
     comments = gh_api(f"repos/{repo}/issues/{pr_number}/comments?per_page=100", paginate=True) or []
@@ -487,6 +501,16 @@ def handle_pr(
             set_queue_state(repo, pr_number, current_labels, target_state=None, dry_run=dry_run)
         else:
             print(f"PR #{pr_number} is a draft; skipping queue routing until marked ready.")
+        return
+
+    if "design-todo" in current_labels:
+        hold_assignees = {u["login"] for u in (pr.get("assignees") or []) if u.get("login")}
+        sync_merge_assignees(repo, pr_number, pr_author, hold_assignees, target_state=None, dry_run=dry_run)
+        if any(lbl in current_labels for lbl in QUEUE_LABELS):
+            print(f"PR #{pr_number} is held under design-todo; clearing stale queue labels.")
+            set_queue_state(repo, pr_number, current_labels, target_state=None, dry_run=dry_run)
+        else:
+            print(f"PR #{pr_number} is held under design-todo; skipping reviewer routing.")
         return
 
     head_sha = (pr.get("head") or {}).get("sha") or ""

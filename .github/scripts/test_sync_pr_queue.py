@@ -407,6 +407,37 @@ class QueueWorkflowTests(unittest.TestCase):
         edits2, _ = self.assert_state(m2, None)
         self.assertTrue(any("--remove-assignee" in e and "YihDu" in e for e in edits2))
 
+    def test_design_todo_label_skips_reviewer_routing_and_clears_stale_queue(self):
+        toml_m = 'reviewers_per_pr = 2\nrequired_approvals = 2\nauto_assign_categories = ["task-fix", "new-task"]\ndefault = ["rev1", "rev2"]\nmerge_maintainers = ["YihDu"]\n'
+        reg = {"releases": {"v0.1": {"tasks": {TASK: {"git_tree": "1234567"}}}}}
+        m = self.execute(
+            event="workflow_run",
+            initial_labels=("design-todo", "task-fix"),
+            queue=["waiting-on-reviewer"],
+            assignees=("tongxuluo", "bijiaxihh", "YihDu"),
+            registry_obj=reg,
+            reviewers_toml=toml_m,
+            runs=[ci()],
+        )
+        edits = [x["args"] for x in m if x["args"][:2] == ["pr", "edit"]]
+        self.assertTrue(any("--remove-label" in e and "waiting-on-reviewer" in e for e in edits))
+        self.assertTrue(any("--remove-assignee" in e and "YihDu" in e for e in edits))
+        self.assertFalse(any("--remove-assignee" in e and "tongxuluo" in e for e in edits))
+        self.assertFalse(any("--remove-assignee" in e and "bijiaxihh" in e for e in edits))
+        api_writes = [x["args"] for x in m if x["args"][0] == "api" and "requested_reviewers" in x["args"][1]]
+        self.assertEqual(api_writes, [])
+
+    def test_sticky_card_shows_merge_target_for_task_fix_and_new_task(self):
+        m_new = self.execute(event="workflow_run", runs=[ci()])
+        _, card_new = self.assert_state(m_new, "waiting-on-reviewer", assigned=True)
+        self.assertIn("| **Merge Target** | `v0.2`", card_new)
+        self.assertIn("docs/TASK_DESIGN.md", card_new)
+
+        reg = {"releases": {"v0.1": {"tasks": {TASK: {"git_tree": "1234567"}}}}}
+        m_fix = self.execute(event="workflow_run", initial_labels=(), registry_obj=reg, runs=[ci()])
+        _, card_fix = self.assert_state(m_fix, "waiting-on-reviewer", assigned=True)
+        self.assertIn("| **Merge Target** | `main`", card_fix)
+
 
 if __name__ == "__main__":
     unittest.main()

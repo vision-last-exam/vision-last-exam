@@ -3,27 +3,27 @@ name: vle-review-pr
 description: >-
   Use this skill when reviewing, auditing, or triaging a task Pull Request in
   vision-last-exam (e.g., "审一下 PR #8", "review PR 9", or checking a contributed
-  Harbor 1.4 task before merge).
+  Harbor 1.4 task or task-fix PR before merge).
 ---
 
 # VLE Task PR Review Runbook
 
 Follow these steps when reviewing Pull Request `#<PR_NUMBER>` in `vision-last-exam`. Do **not** merge, approve, or post GitHub comments unless explicitly instructed by the maintainer after reading your report.
 
-> **Scope note:** This skill currently assists with **non-design engineering checks** (PR scope, code safety, schema/format, and common `evaluate.py` edge-case bugs). If a PR touches **task design or principle-level issues** (grading semantics, prompt/calibration ambiguity, or dataset/ground-truth disputes), flag it for **human-eye inspection** and hold it as a TODO for core-team decision instead of approving/merging.
+> **Scope & human-in-the-loop rule:** This skill supports two review modes—**`task-fix`** (engineering & frozen-baseline integrity) and **`new-task`** (engineering + structured 4-dimension pre-screen against [docs/TASK_DESIGN.md](../../../docs/TASK_DESIGN.md)). For **`new-task`** PRs or any PR touching grading semantics, media, or ground truth, the agent only pre-screens: **final verification of raw media, physical solvability, and genuine difficulty always requires human-eye inspection** by the reviewer.
 
 ## Step 1: Inspect PR Scope & Queue Policy
 
 ```bash
-gh pr view <PR_NUMBER> --repo vision-last-exam/vision-last-exam --json number,title,headRefOid,labels,reviews,statusCheckRollup
+gh pr view <PR_NUMBER> --repo vision-last-exam/vision-last-exam --json number,title,headRefOid,labels,reviews,statusCheckRollup,body
 gh pr diff <PR_NUMBER> --repo vision-last-exam/vision-last-exam --name-only
 ```
 
 Check:
 - **New task (`new-task`):** modifies only one new `tasks/<task-id>/` directory (`1 PR = 1 Task`) and no outer repo files.
-- **Existing task repair (`task-fix`):** modifies only existing `v0.1` task directories in [registry.json](../../../registry.json) (same-class multi-task batching is allowed; mixing new tasks and frozen tasks is not). Confirm it preserves ground truth, media, and intended `v0.1` grading semantics.
+- **Existing task repair (`task-fix`):** modifies only existing `v0.1` task directories in [registry.json](../../../registry.json) (same-class multi-task batching is allowed; mixing new tasks and frozen tasks is not).
 - **Directory whitelist:** uses only `task.toml`, `instruction.md`, optional `NOTICE`, `environment/`, `solution/`, `tests/`, and optional `authoring/`.
-- **Two-reviewer gate:** note whether CI is green on the current head SHA and how many of the 2 required approvals (`2 / 2`) are already present.
+- **Two-reviewer gate:** note whether CI is green on the current head SHA and how many eligible approvals (`k / 2`) exist on that commit.
 
 ## Step 2: Check Out & Run Static Validator
 
@@ -37,22 +37,43 @@ python3 scripts/validate_tasks.py --pr-base origin/main
 
 See [validate_tasks.py](../../../scripts/validate_tasks.py) for the 30 MiB Git cap (`stage_large_assets.py` for `> 30 MiB`), `task.toml` schema, `Dockerfile` portability, offline binary `{0, 1}` rules, and `ffprobe` / EXIF anti-leak checks.
 
-## Step 3: Human-Level Alignment, Difficulty & Anti-Cheat Audit
+## Step 3: Code Safety & Verifier Robustness (Both Modes)
 
 Read `task.toml`, `instruction.md`, `environment/Dockerfile`, `solution/solve.sh`, `tests/test.sh`, `tests/evaluate.py`, and any `authoring/` files in full before running containers:
 
-1. **Code safety:** Confirm no network, credential, or host-escape commands exist in `Dockerfile`, `solve.sh`, `test.sh`, or `evaluate.py`. Exception: `environment/Dockerfile` may fetch `> 30 MiB` task media at image build time from `https://huggingface.co/datasets/vision-last-exam/vle-assets/resolve/<40-char-sha>/tasks/<task-id>/...` when verified by `sha256sum -c -`.
-2. **Instruction <-> Verifier alignment & edge-case checks:**
-   - Every JSON key, type, unit, coordinate frame, completeness/bijection rule, and tolerance enforced in `tests/evaluate.py` must be stated in `instruction.md` with no leaked ground-truth numbers in examples.
-   - `reward.txt` must be strictly `{0, 1}` (no `reward.json`); malformed JSON or wrong types must exit `0` with `reward = 0`.
-   - Check for common grading bugs: rounding before threshold comparison, inclusive boundary (`<=` / `>=`) float flips, accepting incomplete items, duplicate JSON keys, whitespace-trimmed key collisions, or extra entries breaking 1-to-1 bijections.
-3. **Solvability, anti-shortcut, non-saturation & provenance:**
-   - Verify the task is physically/mathematically solvable under airgapped execution (`web_search = 0`).
-   - Check that `tests/gt.*` has no exploitable label-order pattern and a blind text-only baseline scores `0` (random-guess pass rate `< 1%`).
-   - For new tasks, check that failure evidence on `>= 2` frontier multimodal models is provided (confirming non-saturation and genuine visual failure rather than prompt ambiguity).
-   - Verify `[metadata]` provenance/license, `face_policy`, and that `/workspace/` filenames and payloads do not leak answers.
+1. **Code safety:** Confirm no network, credential, or host-escape commands exist in `Dockerfile`, `solve.sh`, `test.sh`, or `evaluate.py`. Exception: `environment/Dockerfile` may fetch `> 30 MiB` media at image build time from `https://huggingface.co/datasets/vision-last-exam/vle-assets/resolve/<40-char-sha>/tasks/<task-id>/...` when verified by `sha256sum -c -`.
+2. **Instruction <-> Verifier alignment:** Every JSON key, type, unit, coordinate frame, completeness/bijection rule, and tolerance enforced in `tests/evaluate.py` must match `instruction.md` verbatim, with synthetic placeholders (never real GT values) in prompt examples.
+3. **Strict binary `{0, 1}` & 4 mandatory edge-case checks:**
+   - Must write `reward.txt` (`0` or `1`, never `reward.json`).
+   - **Bijection completeness:** 1-to-1 mappings check exact key-set equality and distinct values (no ignored extra keys).
+   - **Key uniqueness:** Reject duplicate JSON keys and whitespace-stripped key collisions (no order-dependent rewards).
+   - **Inclusive boundary precision:** No pre-threshold `round()` or float drift flipping exact inclusive (`<=` / `>=`) boundary hits.
+   - **Crash-free malformed handling:** Missing/empty files, bad JSON, missing fields, wrong types, and `null`/`NaN`/`Inf` exit `0` with `reward = 0`.
 
-## Step 4: Containerized Harbor Oracle & Nop Check
+## Step 4: Mode-Specific Audit
+
+### 4A. `task-fix` Mode (Frozen `v0.1` Baseline)
+
+- Confirm the PR preserves frozen `v0.1` `environment/assets/`, `tests/gt*`, and intended grading/difficulty semantics.
+- Verify minimal reproduction / regression coverage confirms the reported defect is fixed without breaking valid solutions or introducing leaks.
+- If the PR alters ground truth, replaces media, rewrites matching/scoring semantics, or raises a solvability/design dispute, do **not** recommend `APPROVE`—return **`HOLD FOR V0.2`** for core-team triage.
+
+### 4B. `new-task` Mode (4-Dimension Pre-Screen via [docs/TASK_DESIGN.md](../../../docs/TASK_DESIGN.md))
+
+1. **Positioning & Originality (§1):**
+   - Check `[metadata].domain` (matches real-world discipline, not recording device) and `[metadata].capability` (`Micro-Perception` vs `Hyper-Capacity` vs `Super-Decoding`—watch for common misclassifications into I/II that are actually III).
+   - Search `registry.json` and `tasks/` for same-domain tasks to flag near-duplicate variants lacking a qualitative change in visual bottleneck or physical inference mechanism.
+2. **Difficulty Threshold (§2):**
+   - Check against the 5 disallowed human-difficulty patterns (explicit frame-step state collapse, routine static vision, prior/complexity shortcuts, pseudo hyper-capacity, off-the-shelf classical CV).
+   - Verify airgapped (`web_search = 0`) failure logs and attribution on `>= 1` flagship model (`Claude Opus 5.6 xhigh` or `GPT-6.3 Astra xhigh`) confirming visual/reasoning failure rather than prompt ambiguity or timeouts.
+3. **Theoretical Solvability & Objective GT (§3):**
+   - Audit the PR's 3–4 sentence **`Solvability Reason`** for all 3 elements: (a) decisive frames/regions/bands, (b) extraction & derivation chain, (c) uniqueness and why tolerance exceeds observation error. Flag vague claims or the 4 unsolvable physical anti-patterns.
+   - Verify GT provenance (`source_platform`, `source_id`, `source_license`, `face_policy`) originates from objective measurements/records, not subjective estimates or LLM pseudo-labels.
+4. **Anti-Cheat & Low Random Baseline (§4):**
+   - Confirm media/filename/EXIF sanitization, truly shuffled multi-item label order (blind text-only baseline = `0`), and discrete random-guess pass probability `< 5%`.
+5. **Mandatory Human-Eye Handoff:** List the specific frames, clips, physical cues, and difficulty checks the human reviewer must inspect directly in the media before approving.
+
+## Step 5: Containerized Harbor Oracle & Nop Check
 
 If CI's `harbor-oracle` job has not already passed on the current head SHA (or if re-verifying locally):
 
@@ -61,10 +82,11 @@ harbor run -p "tasks/<task-id>" --agent oracle --env docker   # must score 1.0
 harbor run -p "tasks/<task-id>" --agent nop --env docker      # must score 0.0
 ```
 
-## Step 5: Concise Output Format (<= 12 lines)
+## Step 6: Concise Output Format (<= 14 lines)
 
 Return only:
-1. **Verdict:** `APPROVE` / `REQUEST CHANGES` / `SPLIT OR REJECT`
-2. **Gate Results:** `validate_tasks.py` + `harbor oracle/nop` + current approval count (`k / 2`)
-3. **Blocking Issues** (`file:line`): exact schema, license, leak, solvability, or instruction-verifier mismatch items
-4. **Draft Reply:** short, direct comment ready for the maintainer to paste on GitHub
+1. **Mode & Verdict:** `[task-fix | new-task]` — `APPROVE` / `REQUEST CHANGES` / `HOLD FOR V0.2` / `SPLIT OR REJECT`
+2. **Gate Results:** `validate_tasks.py` + `harbor oracle/nop` + current approvals (`k / 2`)
+3. **Blocking Issues** (`file:line`): exact scope, safety, verifier edge-case, leak, or `TASK_DESIGN.md` failures
+4. **Human-Eye Checks:** *(new-task or borderline fix)* exact media/physics/difficulty items the reviewer must inspect directly
+5. **Draft Reply:** short, direct GitHub comment ready for the reviewer to paste
