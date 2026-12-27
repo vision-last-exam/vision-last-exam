@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/sport-tennis-bounces-001"
+version = "0.1.0"
+description = "Detect and localize every tennis ball court bounce (exact frame index and pixel impact coordinates) across eight real stationary-camera professional tennis broadcast rallies while rejecting racket strikes, net motion, and player distractors."
+keywords = ["vle", "competitive sports", "tennis", "ball tracking", "bounce detection", "micro-perception", "ballistics"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "oweng/tracknet_preprocessd_data"
+source_license = "MIT"
+face_policy = "public_broadcast_exception"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 30.0
+video_duration_sec = 34.5
+reward_rule = "Binary 1 iff across all 8 rallies every court bounce (24 total) is matched 1-to-1 with zero false positives, zero false negatives, |frame_pred - frame_gt| <= 3 frames, and Euclidean distance <= 32.0 pixels; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
