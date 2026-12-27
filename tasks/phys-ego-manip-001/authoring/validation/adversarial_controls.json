@@ -1,0 +1,125 @@
+{
+  "total": 17,
+  "passed": 17,
+  "cases": [
+    {
+      "case": "exact_gt_oracle",
+      "exit_code": 0,
+      "reward": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "case": "missing_file",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "empty_file",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "malformed_json",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "extra_top_key",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "missing_clip",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "swapped_ranking",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "dup_ranking",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "wrong_moved_objects",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "dup_moved_objects",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "tortuosity_lt_1",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "rot_gt_180",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "bool_in_numeric",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "duplicate_json_key",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "whitespace_padded_key",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "nan_constant",
+      "exit_code": 0,
+      "reward": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "case": "exact_inclusive_boundary",
+      "exit_code": 0,
+      "reward": 1,
+      "expected": 1,
+      "pass": true
+    }
+  ]
+}

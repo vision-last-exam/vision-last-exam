@@ -1,0 +1,260 @@
+{
+  "clips": {
+    "clip_01": {
+      "video": "clips/clip_01.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "cellphone",
+        "holder_black",
+        "keyboard",
+        "mouse",
+        "whiteboard_eraser",
+        "whiteboard_marker"
+      ],
+      "primary_target": "whiteboard_eraser"
+    },
+    "clip_02": {
+      "video": "clips/clip_02.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "can_parmesan",
+        "can_tomato_sauce",
+        "carton_milk",
+        "carton_oj",
+        "flask",
+        "holder_gray"
+      ],
+      "primary_target": "flask"
+    },
+    "clip_03": {
+      "video": "clips/clip_03.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "bottle_bbq",
+        "can_parmesan",
+        "dvd_remote",
+        "keyboard",
+        "mouse",
+        "mug_white"
+      ],
+      "primary_target": "dvd_remote"
+    },
+    "clip_04": {
+      "video": "clips/clip_04.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "cellphone",
+        "coffee_pot",
+        "mug_white",
+        "puzzle_toy",
+        "whiteboard_eraser",
+        "whiteboard_marker"
+      ],
+      "primary_target": "puzzle_toy"
+    },
+    "clip_05": {
+      "video": "clips/clip_05.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "cellphone",
+        "holder_black",
+        "keyboard",
+        "mouse",
+        "whiteboard_eraser",
+        "whiteboard_marker"
+      ],
+      "primary_target": "keyboard"
+    },
+    "clip_06": {
+      "video": "clips/clip_06.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "cellphone",
+        "coffee_pot",
+        "keyboard",
+        "mouse",
+        "mug_white",
+        "puzzle_toy"
+      ],
+      "primary_target": "mug_white"
+    },
+    "clip_07": {
+      "video": "clips/clip_07.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "cellphone",
+        "coffee_pot",
+        "keyboard",
+        "mouse",
+        "mug_white",
+        "puzzle_toy"
+      ],
+      "primary_target": "cellphone"
+    },
+    "clip_08": {
+      "video": "clips/clip_08.mp4",
+      "fps": 15,
+      "num_frames": 75,
+      "checkpoint_frames": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        74
+      ],
+      "present_objects": [
+        "cellphone",
+        "holder_black",
+        "keyboard",
+        "mouse",
+        "whiteboard_eraser",
+        "whiteboard_marker"
+      ],
+      "primary_target": "keyboard"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "objects": {
+    "carton_milk": {
+      "reference_crop": "references/carton_milk.jpg"
+    },
+    "carton_oj": {
+      "reference_crop": "references/carton_oj.jpg"
+    },
+    "cellphone": {
+      "reference_crop": "references/cellphone.jpg"
+    },
+    "coffee_pot": {
+      "reference_crop": "references/coffee_pot.jpg"
+    },
+    "dvd_remote": {
+      "reference_crop": "references/dvd_remote.jpg"
+    },
+    "flask": {
+      "reference_crop": "references/flask.jpg"
+    },
+    "holder_black": {
+      "reference_crop": "references/holder_black.jpg"
+    },
+    "holder_gray": {
+      "reference_crop": "references/holder_gray.jpg"
+    },
+    "keyboard": {
+      "reference_crop": "references/keyboard.jpg"
+    },
+    "mouse": {
+      "reference_crop": "references/mouse.jpg"
+    },
+    "mug_white": {
+      "reference_crop": "references/mug_white.jpg"
+    },
+    "puzzle_toy": {
+      "reference_crop": "references/puzzle_toy.jpg"
+    },
+    "whiteboard_eraser": {
+      "reference_crop": "references/whiteboard_eraser.jpg"
+    },
+    "whiteboard_marker": {
+      "reference_crop": "references/whiteboard_marker.jpg"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-ego-manip-001"
+version = "0.1.0"
+description = "Scale-invariant egocentric 3D rigid-body manipulation kinematics across 8 silent HOT3D videos (moving-vs-stationary object classification, full-trajectory 3D path tortuosity, geodesic 3D self-rotation, and tortuosity ranking) against OptiTrack motion-capture ground truth."
+keywords = [
+  "vle",
+  "egocentric-video",
+  "3d-kinematics",
+  "tortuosity",
+  "rigid-rotation",
+  "object-manipulation",
+  "hot3d",
+  "phys",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x640"
+video_fps = 15
+video_duration_sec = 5.0
+source_platform = "huggingface"
+source_id = "bop-benchmark/hot3d"
+source_license = "CC-BY-SA-4.0"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 25 checks pass across 8 clips (8 exact moved_objects sets, 8 path_tortuosity_ratio within max(0.15, 15%), 8 net_rotation_deg <= 15.0 deg, plus exact 8-clip ascending tortuosity_ranking)."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+network_mode = "public"
+workdir = "/workspace"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

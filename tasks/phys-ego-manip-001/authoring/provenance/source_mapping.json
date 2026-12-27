@@ -1,0 +1,37 @@
+{
+  "seed": 20261231,
+  "clips": {
+    "clip_01": {
+      "hot3d_clip": "clip-001852",
+      "target": "whiteboard_eraser"
+    },
+    "clip_02": {
+      "hot3d_clip": "clip-002232",
+      "target": "flask"
+    },
+    "clip_03": {
+      "hot3d_clip": "clip-002533",
+      "target": "dvd_remote"
+    },
+    "clip_04": {
+      "hot3d_clip": "clip-002685",
+      "target": "puzzle_toy"
+    },
+    "clip_05": {
+      "hot3d_clip": "clip-001855",
+      "target": "keyboard"
+    },
+    "clip_06": {
+      "hot3d_clip": "clip-002534",
+      "target": "mug_white"
+    },
+    "clip_07": {
+      "hot3d_clip": "clip-002535",
+      "target": "cellphone"
+    },
+    "clip_08": {
+      "hot3d_clip": "clip-001850",
+      "target": "keyboard"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "clips": {
+    "clip_01": {
+      "moved_objects": ["whiteboard_eraser"],
+      "path_tortuosity_ratio": 3.10,
+      "net_rotation_deg": 22.0
+    },
+    "clip_02": {
+      "moved_objects": ["flask", "holder_gray"],
+      "path_tortuosity_ratio": 1.85,
+      "net_rotation_deg": 28.0
+    },
+    "clip_03": {
+      "moved_objects": ["dvd_remote"],
+      "path_tortuosity_ratio": 2.50,
+      "net_rotation_deg": 100.0
+    },
+    "clip_04": {
+      "moved_objects": ["puzzle_toy"],
+      "path_tortuosity_ratio": 1.50,
+      "net_rotation_deg": 90.0
+    },
+    "clip_05": {
+      "moved_objects": ["holder_black", "keyboard", "whiteboard_eraser"],
+      "path_tortuosity_ratio": 1.35,
+      "net_rotation_deg": 12.0
+    },
+    "clip_06": {
+      "moved_objects": ["mug_white"],
+      "path_tortuosity_ratio": 2.05,
+      "net_rotation_deg": 70.0
+    },
+    "clip_07": {
+      "moved_objects": ["cellphone"],
+      "path_tortuosity_ratio": 2.25,
+      "net_rotation_deg": 80.0
+    },
+    "clip_08": {
+      "moved_objects": ["keyboard"],
+      "path_tortuosity_ratio": 1.65,
+      "net_rotation_deg": 25.0
+    }
+  },
+  "tortuosity_ranking": ["clip_05", "clip_04", "clip_08", "clip_02", "clip_06", "clip_07", "clip_03", "clip_01"]
+}

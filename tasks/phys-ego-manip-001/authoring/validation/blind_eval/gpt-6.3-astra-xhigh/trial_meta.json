@@ -1,0 +1,24 @@
+{
+  "model": "gpt-6.3-astra-azure",
+  "reasoning_effort": "xhigh",
+  "api": "responses",
+  "task_id": "phys-ego-manip-v3",
+  "airgapped": true,
+  "max_turns": 24,
+  "turns_used": 24,
+  "elapsed_sec": 1399.3,
+  "prompt_tokens": 874381,
+  "completion_tokens": 25380,
+  "reasoning_tokens": 13659,
+  "has_answer_file": true,
+  "reward": 0,
+  "summary": {
+    "passed": 21,
+    "total": 25,
+    "all_passed": false,
+    "tortuosity_ranking_pass": false,
+    "max_tortuosity_rel_err": 0.5398,
+    "max_net_rotation_err_deg": 6.7636
+  },
+  "error": null
+}

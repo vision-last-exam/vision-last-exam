@@ -1,0 +1,78 @@
+{
+  "reward": 0,
+  "error": null,
+  "summary": {
+    "passed": 21,
+    "total": 25,
+    "all_passed": false,
+    "tortuosity_ranking_pass": false,
+    "max_tortuosity_rel_err": 0.5398,
+    "max_net_rotation_err_deg": 6.7636
+  },
+  "clips": {
+    "clip_01": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.9757,
+      "tortuosity_limit": 1.3311,
+      "tortuosity_pass": true,
+      "net_rotation_err_deg": 5.5315,
+      "net_rotation_pass": true
+    },
+    "clip_02": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 3.0263,
+      "tortuosity_limit": 1.478,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 6.7636,
+      "net_rotation_pass": true
+    },
+    "clip_03": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.1808,
+      "tortuosity_limit": 0.1964,
+      "tortuosity_pass": true,
+      "net_rotation_err_deg": 4.1647,
+      "net_rotation_pass": true
+    },
+    "clip_04": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.2532,
+      "tortuosity_limit": 0.2883,
+      "tortuosity_pass": true,
+      "net_rotation_err_deg": 4.4538,
+      "net_rotation_pass": true
+    },
+    "clip_05": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.4189,
+      "tortuosity_limit": 0.1532,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 4.035,
+      "net_rotation_pass": true
+    },
+    "clip_06": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.2872,
+      "tortuosity_limit": 0.4895,
+      "tortuosity_pass": true,
+      "net_rotation_err_deg": 0.7008,
+      "net_rotation_pass": true
+    },
+    "clip_07": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.1295,
+      "tortuosity_limit": 0.256,
+      "tortuosity_pass": true,
+      "net_rotation_err_deg": 0.3642,
+      "net_rotation_pass": true
+    },
+    "clip_08": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 1.2165,
+      "tortuosity_limit": 0.338,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 6.3407,
+      "net_rotation_pass": true
+    }
+  }
+}

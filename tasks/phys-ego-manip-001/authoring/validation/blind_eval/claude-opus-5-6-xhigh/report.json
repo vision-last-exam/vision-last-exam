@@ -1,0 +1,78 @@
+{
+  "reward": 0,
+  "error": null,
+  "summary": {
+    "passed": 9,
+    "total": 25,
+    "all_passed": false,
+    "tortuosity_ranking_pass": false,
+    "max_tortuosity_rel_err": 0.9096,
+    "max_net_rotation_err_deg": 85.4358
+  },
+  "clips": {
+    "clip_01": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 5.7737,
+      "tortuosity_limit": 1.3311,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 77.5315,
+      "net_rotation_pass": false
+    },
+    "clip_02": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 8.0033,
+      "tortuosity_limit": 1.478,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 22.7636,
+      "net_rotation_pass": false
+    },
+    "clip_03": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 1.1908,
+      "tortuosity_limit": 0.1964,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 6.1647,
+      "net_rotation_pass": true
+    },
+    "clip_04": {
+      "moved_objects_pass": false,
+      "tortuosity_err": 0.4222,
+      "tortuosity_limit": 0.2883,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 46.2462,
+      "net_rotation_pass": false
+    },
+    "clip_05": {
+      "moved_objects_pass": false,
+      "tortuosity_err": 0.3289,
+      "tortuosity_limit": 0.1532,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 5.935,
+      "net_rotation_pass": true
+    },
+    "clip_06": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 1.2132,
+      "tortuosity_limit": 0.4895,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 49.7008,
+      "net_rotation_pass": false
+    },
+    "clip_07": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.5435,
+      "tortuosity_limit": 0.256,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 85.4358,
+      "net_rotation_pass": false
+    },
+    "clip_08": {
+      "moved_objects_pass": true,
+      "tortuosity_err": 0.6035,
+      "tortuosity_limit": 0.338,
+      "tortuosity_pass": false,
+      "net_rotation_err_deg": 2.9407,
+      "net_rotation_pass": true
+    }
+  }
+}

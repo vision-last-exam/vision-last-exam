@@ -1,0 +1,11 @@
+Third-Party Data Attribution
+
+Source dataset: HOT3D / HOT3D-Clips (Meta Project Aria egocentric RGB recordings with OptiTrack infrared motion-capture 6DoF ground truth).
+Authors: Prithviraj Banerjee, Sindi Shkodrani, Pierre Moulon, Shreyas Hampali, Shangchen Han, Fan Zhang, Linguang Zhang, Jade Fountain, Edward Miller, Selen Basol, Richard Newcombe, Robert Wang, Jakob Engel, Tomas Hodan (CVPR 2025).
+Source URL: https://huggingface.co/datasets/bop-benchmark/hot3d (https://facebookresearch.github.io/hot3d/)
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0) for RGB sequence frames and object 6DoF annotations (HOT3D Dataset License Agreement).
+
+Modifications made for Vision's Last Exam (VLE):
+- Selected 8 diverse first-person tabletop manipulation clips (`train_aria`) containing strictly zero human faces and asymmetric target objects (`whiteboard_eraser`, `flask`, `dvd_remote`, `puzzle_toy`, `keyboard`, `mug_white`, `cellphone`).
+- Undistorted raw Project Aria FISHEYE624 RGB frames (`214-1`) to upright 640x640 pinhole projection (fx=fy=340.0, cx=cy=319.5), subsampled uniformly to 15 FPS (75 frames = 5.00 s per clip), anonymized clip order deterministically, and encoded as silent H.264 MP4 videos with 0 audio streams and stripped metadata.
+- Ground-truth moving-vs-stationary sets, 16-checkpoint world-frame 3D path tortuosity ratios, and geodesic 3D rigid-body rotations were computed directly from OptiTrack millimeter motion-capture poses (`T_world_from_object`).
