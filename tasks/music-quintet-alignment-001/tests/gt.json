@@ -1,0 +1,337 @@
+{
+  "task_id": "music-quintet-alignment-001",
+  "matches": {
+    "score_01": "clip_23",
+    "score_02": "clip_12",
+    "score_03": "clip_14",
+    "score_04": "clip_24",
+    "score_05": "clip_21",
+    "score_06": "clip_19",
+    "score_07": "clip_09",
+    "score_08": "clip_17",
+    "score_09": "clip_03",
+    "score_10": "clip_10",
+    "score_11": "clip_26",
+    "score_12": "clip_25",
+    "score_13": "clip_29",
+    "score_14": "clip_27",
+    "score_15": "clip_05",
+    "score_16": "clip_08",
+    "score_17": "clip_06",
+    "score_18": "clip_18",
+    "score_19": "clip_01",
+    "score_20": "clip_11",
+    "score_21": "clip_07",
+    "score_22": "clip_13",
+    "score_23": "clip_15",
+    "score_24": "clip_22",
+    "score_25": "clip_04",
+    "score_26": "clip_16",
+    "score_27": "clip_02",
+    "score_28": "clip_28",
+    "score_29": "clip_30",
+    "score_30": "clip_20"
+  },
+  "provenance": [
+    {
+      "score_id": "score_01",
+      "clip_id": "clip_23",
+      "system": 9,
+      "measures": [
+        58,
+        64
+      ],
+      "duration_sec": 5.609
+    },
+    {
+      "score_id": "score_02",
+      "clip_id": "clip_12",
+      "system": 22,
+      "measures": [
+        137,
+        142
+      ],
+      "duration_sec": 5.943
+    },
+    {
+      "score_id": "score_03",
+      "clip_id": "clip_14",
+      "system": 16,
+      "measures": [
+        105,
+        110
+      ],
+      "duration_sec": 5.793
+    },
+    {
+      "score_id": "score_04",
+      "clip_id": "clip_24",
+      "system": 28,
+      "measures": [
+        168,
+        174
+      ],
+      "duration_sec": 6.595
+    },
+    {
+      "score_id": "score_05",
+      "clip_id": "clip_21",
+      "system": 4,
+      "measures": [
+        25,
+        31
+      ],
+      "duration_sec": 6.265
+    },
+    {
+      "score_id": "score_06",
+      "clip_id": "clip_19",
+      "system": 18,
+      "measures": [
+        118,
+        120
+      ],
+      "duration_sec": 2.734
+    },
+    {
+      "score_id": "score_07",
+      "clip_id": "clip_09",
+      "system": 21,
+      "measures": [
+        131,
+        136
+      ],
+      "duration_sec": 5.93
+    },
+    {
+      "score_id": "score_08",
+      "clip_id": "clip_17",
+      "system": 10,
+      "measures": [
+        65,
+        71
+      ],
+      "duration_sec": 6.418
+    },
+    {
+      "score_id": "score_09",
+      "clip_id": "clip_03",
+      "system": 33,
+      "measures": [
+        192,
+        198
+      ],
+      "duration_sec": 5.899
+    },
+    {
+      "score_id": "score_10",
+      "clip_id": "clip_10",
+      "system": 31,
+      "measures": [
+        186,
+        188
+      ],
+      "duration_sec": 2.82
+    },
+    {
+      "score_id": "score_11",
+      "clip_id": "clip_26",
+      "system": 6,
+      "measures": [
+        38,
+        42
+      ],
+      "duration_sec": 4.646
+    },
+    {
+      "score_id": "score_12",
+      "clip_id": "clip_25",
+      "system": 2,
+      "measures": [
+        8,
+        15
+      ],
+      "duration_sec": 7.15
+    },
+    {
+      "score_id": "score_13",
+      "clip_id": "clip_29",
+      "system": 11,
+      "measures": [
+        72,
+        77
+      ],
+      "duration_sec": 5.507
+    },
+    {
+      "score_id": "score_14",
+      "clip_id": "clip_27",
+      "system": 26,
+      "measures": [
+        156,
+        161
+      ],
+      "duration_sec": 5.734
+    },
+    {
+      "score_id": "score_15",
+      "clip_id": "clip_05",
+      "system": 12,
+      "measures": [
+        78,
+        82
+      ],
+      "duration_sec": 4.679
+    },
+    {
+      "score_id": "score_16",
+      "clip_id": "clip_08",
+      "system": 7,
+      "measures": [
+        43,
+        50
+      ],
+      "duration_sec": 7.481
+    },
+    {
+      "score_id": "score_17",
+      "clip_id": "clip_06",
+      "system": 3,
+      "measures": [
+        16,
+        24
+      ],
+      "duration_sec": 6.743
+    },
+    {
+      "score_id": "score_18",
+      "clip_id": "clip_18",
+      "system": 32,
+      "measures": [
+        189,
+        191
+      ],
+      "duration_sec": 2.874
+    },
+    {
+      "score_id": "score_19",
+      "clip_id": "clip_01",
+      "system": 41,
+      "measures": [
+        234,
+        236
+      ],
+      "duration_sec": 4.071
+    },
+    {
+      "score_id": "score_20",
+      "clip_id": "clip_11",
+      "system": 30,
+      "measures": [
+        181,
+        185
+      ],
+      "duration_sec": 4.947
+    },
+    {
+      "score_id": "score_21",
+      "clip_id": "clip_07",
+      "system": 13,
+      "measures": [
+        83,
+        89
+      ],
+      "duration_sec": 6.419
+    },
+    {
+      "score_id": "score_22",
+      "clip_id": "clip_13",
+      "system": 8,
+      "measures": [
+        51,
+        57
+      ],
+      "duration_sec": 6.756
+    },
+    {
+      "score_id": "score_23",
+      "clip_id": "clip_15",
+      "system": 25,
+      "measures": [
+        149,
+        155
+      ],
+      "duration_sec": 5.887
+    },
+    {
+      "score_id": "score_24",
+      "clip_id": "clip_22",
+      "system": 29,
+      "measures": [
+        175,
+        180
+      ],
+      "duration_sec": 6.06
+    },
+    {
+      "score_id": "score_25",
+      "clip_id": "clip_04",
+      "system": 40,
+      "measures": [
+        232,
+        233
+      ],
+      "duration_sec": 1.922
+    },
+    {
+      "score_id": "score_26",
+      "clip_id": "clip_16",
+      "system": 19,
+      "measures": [
+        121,
+        123
+      ],
+      "duration_sec": 2.747
+    },
+    {
+      "score_id": "score_27",
+      "clip_id": "clip_02",
+      "system": 5,
+      "measures": [
+        32,
+        37
+      ],
+      "duration_sec": 5.6
+    },
+    {
+      "score_id": "score_28",
+      "clip_id": "clip_28",
+      "system": 20,
+      "measures": [
+        124,
+        130
+      ],
+      "duration_sec": 5.836
+    },
+    {
+      "score_id": "score_29",
+      "clip_id": "clip_30",
+      "system": 17,
+      "measures": [
+        111,
+        117
+      ],
+      "duration_sec": 6.826
+    },
+    {
+      "score_id": "score_30",
+      "clip_id": "clip_20",
+      "system": 27,
+      "measures": [
+        162,
+        167
+      ],
+      "duration_sec": 5.703
+    }
+  ]
+}
