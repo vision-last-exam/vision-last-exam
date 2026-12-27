@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-laser-meltpool-001"
+version = "0.1.0"
+description = "Diagnose six industrial laser wire directed-energy deposition (L-DED) thermal melt-pool regimes across 24 independent held-out high-speed SWIR recordings using one labeled reference recording per regime."
+keywords = ["vle", "industrial engineering", "swir thermography", "laser deposition", "melt pool", "defect diagnosis"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.19591106"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "320x384"
+video_fps = 30
+video_duration_sec = 32
+reward_rule = "Binary 1 iff all 24 held-out SWIR melt-pool deposition recordings are classified into their exact ground-truth process regime (24/24, 100% accuracy); otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

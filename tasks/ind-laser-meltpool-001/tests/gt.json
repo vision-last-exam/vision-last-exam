@@ -1,0 +1,239 @@
+{
+  "task_id": "ind-laser-meltpool-001",
+  "allowed_labels": [
+    "stable_deposition",
+    "spot_overheating",
+    "lateral_collision",
+    "lack_of_fusion",
+    "wire_misalignment",
+    "low_power_high_spot"
+  ],
+  "clips": {
+    "run_01": "wire_misalignment",
+    "run_02": "spot_overheating",
+    "run_03": "lack_of_fusion",
+    "run_04": "low_power_high_spot",
+    "run_05": "lack_of_fusion",
+    "run_06": "low_power_high_spot",
+    "run_07": "lateral_collision",
+    "run_08": "stable_deposition",
+    "run_09": "lateral_collision",
+    "run_10": "lateral_collision",
+    "run_11": "low_power_high_spot",
+    "run_12": "wire_misalignment",
+    "run_13": "stable_deposition",
+    "run_14": "lateral_collision",
+    "run_15": "low_power_high_spot",
+    "run_16": "lack_of_fusion",
+    "run_17": "lack_of_fusion",
+    "run_18": "lack_of_fusion",
+    "run_19": "lack_of_fusion",
+    "run_20": "low_power_high_spot",
+    "run_21": "lateral_collision",
+    "run_22": "stable_deposition",
+    "run_23": "lateral_collision",
+    "run_24": "lack_of_fusion"
+  },
+  "reference_runs": {
+    "stable_deposition": {
+      "raw_class": "GOOD",
+      "run_idx": 0,
+      "src_frames": 633
+    },
+    "spot_overheating": {
+      "raw_class": "ERROR_I",
+      "run_idx": 1,
+      "src_frames": 140
+    },
+    "lateral_collision": {
+      "raw_class": "ERROR_II",
+      "run_idx": 1,
+      "src_frames": 106
+    },
+    "lack_of_fusion": {
+      "raw_class": "ERROR_III",
+      "run_idx": 1,
+      "src_frames": 150
+    },
+    "wire_misalignment": {
+      "raw_class": "ERROR_IV",
+      "run_idx": 2,
+      "src_frames": 384
+    },
+    "low_power_high_spot": {
+      "raw_class": "ERROR_V",
+      "run_idx": 3,
+      "src_frames": 41
+    }
+  },
+  "provenance": [
+    {
+      "clip_id": "run_01",
+      "label": "wire_misalignment",
+      "raw_class": "ERROR_IV",
+      "run_idx": 1,
+      "src_frames": 682
+    },
+    {
+      "clip_id": "run_02",
+      "label": "spot_overheating",
+      "raw_class": "ERROR_I",
+      "run_idx": 2,
+      "src_frames": 61
+    },
+    {
+      "clip_id": "run_03",
+      "label": "lack_of_fusion",
+      "raw_class": "ERROR_III",
+      "run_idx": 5,
+      "src_frames": 96
+    },
+    {
+      "clip_id": "run_04",
+      "label": "low_power_high_spot",
+      "raw_class": "ERROR_V",
+      "run_idx": 6,
+      "src_frames": 35
+    },
+    {
+      "clip_id": "run_05",
+      "label": "lack_of_fusion",
+      "raw_class": "ERROR_III",
+      "run_idx": 0,
+      "src_frames": 124
+    },
+    {
+      "clip_id": "run_06",
+      "label": "low_power_high_spot",
+      "raw_class": "ERROR_V",
+      "run_idx": 5,
+      "src_frames": 45
+    },
+    {
+      "clip_id": "run_07",
+      "label": "lateral_collision",
+      "raw_class": "ERROR_II",
+      "run_idx": 6,
+      "src_frames": 107
+    },
+    {
+      "clip_id": "run_08",
+      "label": "stable_deposition",
+      "raw_class": "GOOD",
+      "run_idx": 2,
+      "src_frames": 459
+    },
+    {
+      "clip_id": "run_09",
+      "label": "lateral_collision",
+      "raw_class": "ERROR_II",
+      "run_idx": 2,
+      "src_frames": 40
+    },
+    {
+      "clip_id": "run_10",
+      "label": "lateral_collision",
+      "raw_class": "ERROR_II",
+      "run_idx": 3,
+      "src_frames": 61
+    },
+    {
+      "clip_id": "run_11",
+      "label": "low_power_high_spot",
+      "raw_class": "ERROR_V",
+      "run_idx": 0,
+      "src_frames": 51
+    },
+    {
+      "clip_id": "run_12",
+      "label": "wire_misalignment",
+      "raw_class": "ERROR_IV",
+      "run_idx": 0,
+      "src_frames": 238
+    },
+    {
+      "clip_id": "run_13",
+      "label": "stable_deposition",
+      "raw_class": "GOOD",
+      "run_idx": 3,
+      "src_frames": 634
+    },
+    {
+      "clip_id": "run_14",
+      "label": "lateral_collision",
+      "raw_class": "ERROR_II",
+      "run_idx": 0,
+      "src_frames": 157
+    },
+    {
+      "clip_id": "run_15",
+      "label": "low_power_high_spot",
+      "raw_class": "ERROR_V",
+      "run_idx": 7,
+      "src_frames": 44
+    },
+    {
+      "clip_id": "run_16",
+      "label": "lack_of_fusion",
+      "raw_class": "ERROR_III",
+      "run_idx": 7,
+      "src_frames": 77
+    },
+    {
+      "clip_id": "run_17",
+      "label": "lack_of_fusion",
+      "raw_class": "ERROR_III",
+      "run_idx": 3,
+      "src_frames": 513
+    },
+    {
+      "clip_id": "run_18",
+      "label": "lack_of_fusion",
+      "raw_class": "ERROR_III",
+      "run_idx": 2,
+      "src_frames": 66
+    },
+    {
+      "clip_id": "run_19",
+      "label": "lack_of_fusion",
+      "raw_class": "ERROR_III",
+      "run_idx": 6,
+      "src_frames": 276
+    },
+    {
+      "clip_id": "run_20",
+      "label": "low_power_high_spot",
+      "raw_class": "ERROR_V",
+      "run_idx": 4,
+      "src_frames": 38
+    },
+    {
+      "clip_id": "run_21",
+      "label": "lateral_collision",
+      "raw_class": "ERROR_II",
+      "run_idx": 7,
+      "src_frames": 430
+    },
+    {
+      "clip_id": "run_22",
+      "label": "stable_deposition",
+      "raw_class": "GOOD",
+      "run_idx": 1,
+      "src_frames": 729
+    },
+    {
+      "clip_id": "run_23",
+      "label": "lateral_collision",
+      "raw_class": "ERROR_II",
+      "run_idx": 4,
+      "src_frames": 98
+    },
+    {
+      "clip_id": "run_24",
+      "label": "lack_of_fusion",
+      "raw_class": "ERROR_III",
+      "run_idx": 4,
+      "src_frames": 264
+    }
+  ]
+}
