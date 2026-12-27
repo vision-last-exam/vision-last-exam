@@ -279,13 +279,29 @@ If you use Vision's Last Exam (VLE) in your research, please cite:
 
 ## Contributing
 
-**Vision's Last Exam** is maintained as a **continuous, community-driven benchmark** and welcomes long-term task contributions from researchers and domain experts:
+**Vision's Last Exam** welcomes community contributions of new tasks (`[Task]`), fixes to existing tasks (`[Fix]`), domain reviews, and evaluation tooling.
 
-- **New Tasks via Pull Requests, Task Feedback via Issues:** New tasks follow the standard Harbor 1.4 directory contract (`tasks/<domain>-<task>-<nnn>/`) with objective ground truth, deterministic binary `{0, 1}` verification, and a verified `oracle` solution. To report a bug, grading issue, or takedown request on an existing task, please [open an issue](https://github.com/vision-last-exam/vision-last-exam/issues/new). New task submissions must follow `1 PR = 1 Task`; for mechanical verifier or metadata fixes across existing tasks, please batch changes of the same defect class into a **single `task-fix` Issue / PR** rather than opening separate per-task Issues or PRs.
-- **Release Policy:** Release `v0.1` (**122 tasks**) is frozen as a stable evaluation baseline. Approved community task PRs are merged continuously into the repository and promoted into versioned releases (`v0.2+`) with batched leaderboard evaluations.
-- **Attribution & Co-Authorship Rules:** Contributors whose tasks ship in an official release are credited in the release notes and repository citation, and substantial contributors are eligible for **paper and release co-authorship**.
+### Paper Co-Authorship & Public Attribution
 
-> **Coming Soon:** Detailed **PR submission guidelines (`CONTRIBUTING.md`)**, automated task validation checks, the **`v0.2+` release roadmap**, and **co-authorship criteria** will be published shortly. Feel free to join our [Community](#community) in the meantime to discuss task ideas.
+- **Paper authorship cutoff:** High-quality contributions submitted before **January 10, 2027, 12:00 PM (UTC+8)** that pass review, merge into `main`, and ship in the official release count toward paper co-authorship (placeholder drafts do not qualify).
+- **Co-author eligibility (via any track):**
+  - **New tasks:** Reach **`>= 3.0` points (at least 3 diverse, independent tasks)** — `1.0` pt per independent task, `0.25` pt per same-source variant capped globally at `1.5` pts per source, split equally for co-authored tasks.
+  - **Domain experts & track contributors:** If you bring deep domain expertise or would like to systematically contribute to a specific domain, track, review effort, or core evaluation infrastructure, please reach out via [Issues](https://github.com/vision-last-exam/vision-last-exam/issues/new/choose) or our community channels below to discuss collaboration and authorship.
+- **Post-cutoff contributions:** Valid contributions submitted after **January 10, 2027, 12:00 PM (UTC+8)** remain welcome and are credited on **GitHub (README `Open-Source Contributors`, Release Notes, `CITATION.cff`) and the public blog**, without inclusion in paper authorship.
+- **Quality curation:** Points and paper co-authorship apply to high-quality tasks directly authored by the contributor, merged into `main` through `2 / 2` review, and included in the final official release.
+
+### How to Participate & Full Guides
+
+- **New Tasks (`[Task]`):** Submit `1 PR = 1 Task` meeting the 4 design criteria (positioning & originality, beyond human limits & frontier-unsolved, closed `Solvability Reason`, anti-cheat & verifier rigor); approved new tasks merge into the `v0.2` pre-release branch first and promote into `main` upon release curation.
+- **Existing Task Fixes (`[Fix]`):** Batch same-class `v0.1.x` fixes into one PR without altering frozen `v0.1` media or ground truth; open an [Issue](https://github.com/vision-last-exam/vision-last-exam/issues/new/choose) for `v0.2` solvability or calibration proposals.
+- **Full documentation:** [Submission, Engineering & Attribution Guide](docs/CONTRIBUTING.md) ([中文](docs/CONTRIBUTING_zh.md)) · [Task Design & Acceptance Criteria](docs/TASK_DESIGN.md) ([中文](docs/TASK_DESIGN_zh.md)) · [Coding Agent Rules](AGENTS.md)
+
+## Authors & Contributors
+
+- **Project Leads:** [Tongxu Luo](https://github.com/tongxuluo), [Jiaxi Bi](https://github.com/bijiaxihh), [Rongsheng Wang](https://github.com/WangRongsheng), [Ke Ji](https://github.com/1KE-JI), [Fan Bu](https://github.com/ciwei6107563), [Yihang Du](https://github.com/YihDu)
+- **Core Contributors (Alphabetized):** Zhe Cao, Yuxin Chen, Jingyuan Hu, Zilong Huang, Tianjie Ju, Ziran Li, Aiden Lin, Siqi Rao, Jiaming Wang, Minghao Wu, Longtai Xie, Fei Xiong, Chenming Xu, Ziang Ye, Ruijie Zhang, Zijing Zhang, Guo Zhu, Qiming Zhu, Wenting Zou
+- **Open-Source Contributors:** [@2018cx](https://github.com/2018cx), [@DjangoJungle](https://github.com/DjangoJungle), [@jweihe](https://github.com/jweihe) _(updated as PRs merge)_
+- **Corresponding Authors:** Xierui Song, David Tang, Benyou Wang
 
 ## Community
 
@@ -308,4 +324,4 @@ Join our WeChat developer group (Chinese):
 
 Everyone is welcome to discuss anything about large models, share industry insights, and exchange open-source projects. 🈲 **No advertising, recruiting, or promotion** — for community collaborations, events, or other promotional content, please DM the group owner or an admin for approval first.
 
-👏 We keep tasks **open for long-term community contribution** — frequent contributors can apply to become a **co-author**.
+👏 We keep tasks **open for long-term community contribution** — see [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) for submission guidelines and authorship details.

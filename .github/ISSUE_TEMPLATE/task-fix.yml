@@ -1,0 +1,40 @@
+name: Existing Task Fix / Audit
+description: Report a verifier bug, prompt mismatch, or solvability issue on an existing task
+title: "[Fix] <task-id>: <short summary>"
+labels: ["task-fix"]
+body:
+  - type: input
+    id: task_ids
+    attributes:
+      label: Task ID(s)
+      description: Group same-class findings into one Issue instead of one per task.
+      placeholder: e.g. geo-hydraulic-jump-001
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Verifier crash / bad-input handling (v0.1.x)
+        - Schema / boundary / metadata bug (v0.1.x)
+        - Prompt-grader mismatch or leaked example (v0.1.x)
+        - Solvability / calibration / redesign (v0.2)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Problem & Reproduction
+      description: Minimal repro command, observed vs. expected result.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: Verified locally (not an unverified agent scan)
+          required: true
+        - label: Planning to open a companion `task-fix` PR
+          required: false
