@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/forensics-scientific-copymove-001"
+version = "0.1.0"
+description = "Forensically authenticate 30 real scientific microscopy, electron-microscopy, histopathology, and Western-blot figures, distinguishing authentic images from subtle single-pair copy-move image manipulations and localizing both duplicated region centers in pixel coordinates."
+keywords = ["vle", "forensics", "copy-move forgery", "scientific integrity", "microscopy", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "Emulated-Inc/copymove"
+source_license = "CC-BY-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "512x512 to 1024x1024"
+reward_rule = "Binary 1 iff all 30 scientific figures are classified identically to ground truth (forged vs authentic, 0 FP, 0 FN) AND for every forged figure the two reported region centers match the two distinct ground-truth copy-move components 1-to-1 within <= 35.0 px of each component centroid and inside its 10 px-padded bounding box; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

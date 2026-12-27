@@ -1,0 +1,576 @@
+{
+  "centroid_tol_px": 35.0,
+  "mask_pad_px": 10,
+  "figures": {
+    "fig_01": {
+      "forged": false,
+      "width": 512,
+      "height": 568
+    },
+    "fig_02": {
+      "forged": true,
+      "width": 823,
+      "height": 512,
+      "components": [
+        {
+          "centroid": [
+            353.37,
+            135.44
+          ],
+          "bbox": [
+            285,
+            66,
+            421,
+            206
+          ],
+          "area_px": 13784
+        },
+        {
+          "centroid": [
+            466.9,
+            398.88
+          ],
+          "bbox": [
+            396,
+            327,
+            537,
+            472
+          ],
+          "area_px": 14688
+        }
+      ]
+    },
+    "fig_03": {
+      "forged": false,
+      "width": 512,
+      "height": 515
+    },
+    "fig_04": {
+      "forged": true,
+      "width": 512,
+      "height": 512,
+      "components": [
+        {
+          "centroid": [
+            340.13,
+            263.3
+          ],
+          "bbox": [
+            270,
+            221,
+            402,
+            308
+          ],
+          "area_px": 5961
+        },
+        {
+          "centroid": [
+            366.19,
+            91.96
+          ],
+          "bbox": [
+            294,
+            48,
+            430,
+            138
+          ],
+          "area_px": 6359
+        }
+      ]
+    },
+    "fig_05": {
+      "forged": true,
+      "width": 696,
+      "height": 520,
+      "components": [
+        {
+          "centroid": [
+            485.17,
+            239.25
+          ],
+          "bbox": [
+            440,
+            187,
+            533,
+            286
+          ],
+          "area_px": 3030
+        },
+        {
+          "centroid": [
+            517.54,
+            91.67
+          ],
+          "bbox": [
+            474,
+            41,
+            564,
+            137
+          ],
+          "area_px": 2781
+        }
+      ]
+    },
+    "fig_06": {
+      "forged": true,
+      "width": 634,
+      "height": 512,
+      "components": [
+        {
+          "centroid": [
+            435.6,
+            61.09
+          ],
+          "bbox": [
+            378,
+            0,
+            503,
+            139
+          ],
+          "area_px": 11741
+        },
+        {
+          "centroid": [
+            490.22,
+            359.6
+          ],
+          "bbox": [
+            426,
+            285,
+            565,
+            447
+          ],
+          "area_px": 14647
+        }
+      ]
+    },
+    "fig_07": {
+      "forged": true,
+      "width": 711,
+      "height": 535,
+      "components": [
+        {
+          "centroid": [
+            307.35,
+            192.75
+          ],
+          "bbox": [
+            278,
+            165,
+            338,
+            222
+          ],
+          "area_px": 2655
+        },
+        {
+          "centroid": [
+            518.36,
+            248.25
+          ],
+          "bbox": [
+            489,
+            220,
+            549,
+            278
+          ],
+          "area_px": 2715
+        }
+      ]
+    },
+    "fig_08": {
+      "forged": true,
+      "width": 560,
+      "height": 711,
+      "components": [
+        {
+          "centroid": [
+            53.0,
+            435.0
+          ],
+          "bbox": [
+            0,
+            402,
+            107,
+            469
+          ],
+          "area_px": 7169
+        },
+        {
+          "centroid": [
+            498.0,
+            673.0
+          ],
+          "bbox": [
+            448,
+            643,
+            549,
+            704
+          ],
+          "area_px": 6161
+        }
+      ]
+    },
+    "fig_09": {
+      "forged": true,
+      "width": 512,
+      "height": 515,
+      "components": [
+        {
+          "centroid": [
+            120.88,
+            70.42
+          ],
+          "bbox": [
+            76,
+            1,
+            166,
+            138
+          ],
+          "area_px": 8169
+        },
+        {
+          "centroid": [
+            202.87,
+            129.82
+          ],
+          "bbox": [
+            161,
+            65,
+            245,
+            193
+          ],
+          "area_px": 7082
+        }
+      ]
+    },
+    "fig_10": {
+      "forged": false,
+      "width": 696,
+      "height": 520
+    },
+    "fig_11": {
+      "forged": false,
+      "width": 512,
+      "height": 512
+    },
+    "fig_12": {
+      "forged": true,
+      "width": 1024,
+      "height": 1024,
+      "components": [
+        {
+          "centroid": [
+            62.14,
+            156.94
+          ],
+          "bbox": [
+            23,
+            111,
+            102,
+            215
+          ],
+          "area_px": 5541
+        },
+        {
+          "centroid": [
+            750.14,
+            565.94
+          ],
+          "bbox": [
+            711,
+            520,
+            790,
+            624
+          ],
+          "area_px": 5541
+        }
+      ]
+    },
+    "fig_13": {
+      "forged": false,
+      "width": 512,
+      "height": 512
+    },
+    "fig_14": {
+      "forged": true,
+      "width": 512,
+      "height": 512,
+      "components": [
+        {
+          "centroid": [
+            348.46,
+            84.72
+          ],
+          "bbox": [
+            290,
+            20,
+            412,
+            151
+          ],
+          "area_px": 12682
+        },
+        {
+          "centroid": [
+            441.66,
+            336.17
+          ],
+          "bbox": [
+            374,
+            276,
+            510,
+            400
+          ],
+          "area_px": 13686
+        }
+      ]
+    },
+    "fig_15": {
+      "forged": true,
+      "width": 512,
+      "height": 528,
+      "components": [
+        {
+          "centroid": [
+            139.37,
+            264.17
+          ],
+          "bbox": [
+            90,
+            215,
+            191,
+            314
+          ],
+          "area_px": 7563
+        },
+        {
+          "centroid": [
+            223.72,
+            385.17
+          ],
+          "bbox": [
+            171,
+            333,
+            277,
+            439
+          ],
+          "area_px": 8746
+        }
+      ]
+    },
+    "fig_16": {
+      "forged": false,
+      "width": 657,
+      "height": 597
+    },
+    "fig_17": {
+      "forged": false,
+      "width": 696,
+      "height": 520
+    },
+    "fig_18": {
+      "forged": true,
+      "width": 512,
+      "height": 621,
+      "components": [
+        {
+          "centroid": [
+            102.48,
+            155.21
+          ],
+          "bbox": [
+            69,
+            112,
+            137,
+            200
+          ],
+          "area_px": 4752
+        },
+        {
+          "centroid": [
+            205.01,
+            194.67
+          ],
+          "bbox": [
+            172,
+            152,
+            239,
+            239
+          ],
+          "area_px": 4677
+        }
+      ]
+    },
+    "fig_19": {
+      "forged": false,
+      "width": 696,
+      "height": 520
+    },
+    "fig_20": {
+      "forged": true,
+      "width": 515,
+      "height": 512,
+      "components": [
+        {
+          "centroid": [
+            158.73,
+            401.16
+          ],
+          "bbox": [
+            124,
+            366,
+            195,
+            436
+          ],
+          "area_px": 3939
+        },
+        {
+          "centroid": [
+            231.39,
+            327.31
+          ],
+          "bbox": [
+            194,
+            290,
+            270,
+            365
+          ],
+          "area_px": 4485
+        }
+      ]
+    },
+    "fig_21": {
+      "forged": false,
+      "width": 512,
+      "height": 512
+    },
+    "fig_22": {
+      "forged": false,
+      "width": 696,
+      "height": 512
+    },
+    "fig_23": {
+      "forged": false,
+      "width": 1024,
+      "height": 1024
+    },
+    "fig_24": {
+      "forged": false,
+      "width": 512,
+      "height": 513
+    },
+    "fig_25": {
+      "forged": false,
+      "width": 514,
+      "height": 512
+    },
+    "fig_26": {
+      "forged": true,
+      "width": 591,
+      "height": 512,
+      "components": [
+        {
+          "centroid": [
+            296.62,
+            245.46
+          ],
+          "bbox": [
+            202,
+            192,
+            395,
+            303
+          ],
+          "area_px": 14517
+        },
+        {
+          "centroid": [
+            297.26,
+            122.99
+          ],
+          "bbox": [
+            209,
+            73,
+            389,
+            177
+          ],
+          "area_px": 12701
+        }
+      ]
+    },
+    "fig_27": {
+      "forged": false,
+      "width": 655,
+      "height": 504
+    },
+    "fig_28": {
+      "forged": false,
+      "width": 661,
+      "height": 512
+    },
+    "fig_29": {
+      "forged": true,
+      "width": 696,
+      "height": 520,
+      "components": [
+        {
+          "centroid": [
+            371.09,
+            107.99
+          ],
+          "bbox": [
+            318,
+            48,
+            426,
+            175
+          ],
+          "area_px": 4288
+        },
+        {
+          "centroid": [
+            474.61,
+            326.3
+          ],
+          "bbox": [
+            412,
+            284,
+            525,
+            370
+          ],
+          "area_px": 3714
+        }
+      ]
+    },
+    "fig_30": {
+      "forged": true,
+      "width": 733,
+      "height": 512,
+      "components": [
+        {
+          "centroid": [
+            256.6,
+            69.68
+          ],
+          "bbox": [
+            210,
+            23,
+            305,
+            115
+          ],
+          "area_px": 6750
+        },
+        {
+          "centroid": [
+            412.1,
+            311.7
+          ],
+          "bbox": [
+            366,
+            265,
+            460,
+            357
+          ],
+          "area_px": 6658
+        }
+      ]
+    }
+  }
+}

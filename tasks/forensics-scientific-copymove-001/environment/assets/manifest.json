@@ -1,0 +1,184 @@
+{
+  "figures": [
+    {
+      "figure_id": "fig_01",
+      "file": "figures/fig_01.png",
+      "width": 512,
+      "height": 568
+    },
+    {
+      "figure_id": "fig_02",
+      "file": "figures/fig_02.png",
+      "width": 823,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_03",
+      "file": "figures/fig_03.png",
+      "width": 512,
+      "height": 515
+    },
+    {
+      "figure_id": "fig_04",
+      "file": "figures/fig_04.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_05",
+      "file": "figures/fig_05.png",
+      "width": 696,
+      "height": 520
+    },
+    {
+      "figure_id": "fig_06",
+      "file": "figures/fig_06.png",
+      "width": 634,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_07",
+      "file": "figures/fig_07.png",
+      "width": 711,
+      "height": 535
+    },
+    {
+      "figure_id": "fig_08",
+      "file": "figures/fig_08.png",
+      "width": 560,
+      "height": 711
+    },
+    {
+      "figure_id": "fig_09",
+      "file": "figures/fig_09.png",
+      "width": 512,
+      "height": 515
+    },
+    {
+      "figure_id": "fig_10",
+      "file": "figures/fig_10.png",
+      "width": 696,
+      "height": 520
+    },
+    {
+      "figure_id": "fig_11",
+      "file": "figures/fig_11.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_12",
+      "file": "figures/fig_12.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "figure_id": "fig_13",
+      "file": "figures/fig_13.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_14",
+      "file": "figures/fig_14.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_15",
+      "file": "figures/fig_15.png",
+      "width": 512,
+      "height": 528
+    },
+    {
+      "figure_id": "fig_16",
+      "file": "figures/fig_16.png",
+      "width": 657,
+      "height": 597
+    },
+    {
+      "figure_id": "fig_17",
+      "file": "figures/fig_17.png",
+      "width": 696,
+      "height": 520
+    },
+    {
+      "figure_id": "fig_18",
+      "file": "figures/fig_18.png",
+      "width": 512,
+      "height": 621
+    },
+    {
+      "figure_id": "fig_19",
+      "file": "figures/fig_19.png",
+      "width": 696,
+      "height": 520
+    },
+    {
+      "figure_id": "fig_20",
+      "file": "figures/fig_20.png",
+      "width": 515,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_21",
+      "file": "figures/fig_21.png",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_22",
+      "file": "figures/fig_22.png",
+      "width": 696,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_23",
+      "file": "figures/fig_23.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "figure_id": "fig_24",
+      "file": "figures/fig_24.png",
+      "width": 512,
+      "height": 513
+    },
+    {
+      "figure_id": "fig_25",
+      "file": "figures/fig_25.png",
+      "width": 514,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_26",
+      "file": "figures/fig_26.png",
+      "width": 591,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_27",
+      "file": "figures/fig_27.png",
+      "width": 655,
+      "height": 504
+    },
+    {
+      "figure_id": "fig_28",
+      "file": "figures/fig_28.png",
+      "width": 661,
+      "height": 512
+    },
+    {
+      "figure_id": "fig_29",
+      "file": "figures/fig_29.png",
+      "width": 696,
+      "height": 520
+    },
+    {
+      "figure_id": "fig_30",
+      "file": "figures/fig_30.png",
+      "width": 733,
+      "height": 512
+    }
+  ]
+}
