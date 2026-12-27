@@ -1,0 +1,23 @@
+name: Takedown Request / Infrastructure Issue
+description: Request copyright or privacy removal, or report a CI / validator / tooling issue
+title: "[Infra/Takedown] <short summary>"
+labels: ["infra"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Category
+      options:
+        - Copyright / Privacy Takedown Request
+        - CI / GitHub Actions / Reviewer Routing
+        - Validator / Helper Scripts (validate_tasks.py, stage_large_assets.py)
+        - Documentation / Governance
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For takedowns, list the task ID(s) and rights/privacy details. For infra bugs, include workflow run URL or repro steps.
+    validations:
+      required: true
