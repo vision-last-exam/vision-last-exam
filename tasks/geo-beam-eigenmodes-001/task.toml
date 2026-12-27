@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-beam-eigenmodes-001"
+version = "0.1.0"
+description = "Recover the first four structural bending eigenmodes (natural frequencies, all 14 asymmetric bending nodal-point pixel rows, and 40-station full-field deflection mode shapes) of a vibrating aluminium beam from 500 arbitrarily timed sub-pixel (~0.01–0.02 px) still photographs and a synchronized single-point dynamic reference record."
+keywords = ["vle", "structural dynamics", "modal analysis", "eigenmodes", "sub-pixel vision", "civil engineering", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "23355303"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 500
+image_resolution = "65x905"
+reward_rule = "Binary 1 iff all 4 flexural bending modes (mode_1..mode_4) match ground truth within <= 3.0 Hz in frequency, exact nodal count (2, 3, 4, 5) with every nodal row within <= 16.0 px, and Modal Assurance Criterion MAC >= 0.88 over the 40 beam stations; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
