@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-convection-overturn-001"
+version = "0.1.0"
+description = "Measure initial dense-layer volume, convective breakthrough time, and arrested double-diffusive terrace volume across thirteen bottom-heated stratified laboratory beaker experiments."
+keywords = ["vle", "physics", "fluid dynamics", "convection", "thermodynamics", "phase change"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.15192184"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "448x368"
+video_fps = 5
+video_duration_sec = 813
+reward_rule = "Binary 1 iff all 13 laboratory runs match initial_ml (within 35 mL), overturn_s (within 40 s), exact terrace_formed boolean, and terrace_ml (within 55 mL when true, null when false); otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
