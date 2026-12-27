@@ -19,22 +19,23 @@ def solve_clip(mp4_path: Path) -> str:
             break
         frames.append(im)
     cap.release()
+    assert len(frames) >= 30, f"Too few frames decoded from {mp4_path}"
     table_lum = float(cv2.cvtColor(frames[0][350:440, 200:440], cv2.COLOR_BGR2GRAY).mean())
     is_dark = table_lum < 105.0
-    y_min = 232 if is_dark else 180
+    y_min = 232 if is_dark else 208  # strictly below the blue tray on both tabletops!
 
     def detect_crimson(im: np.ndarray):
         roi = im[y_min:465, 50:590]
         hsv = cv2.cvtColor(roi, cv2.COLOR_BGR2HSV)
-        mask = (((hsv[:, :, 0] <= 7) | (hsv[:, :, 0] >= 170)) & (hsv[:, :, 1] >= 125) & (hsv[:, :, 2] >= 70)).astype(np.uint8)
+        mask = (((hsv[:, :, 0] <= 8) | (hsv[:, :, 0] >= 168)) & (hsv[:, :, 1] >= 120) & (hsv[:, :, 2] >= 65)).astype(np.uint8)
         mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
-        if mask.sum() < 30:
+        if mask.sum() < 25:
             return None
         num, _, stats, ctrs = cv2.connectedComponentsWithStats(mask)
         best = None
         for k in range(1, num):
             a = stats[k, cv2.CC_STAT_AREA]
-            if 30 <= a <= 1500 and (best is None or a > best[2]):
+            if 25 <= a <= 1800 and (best is None or a > best[2]):
                 best = (float(ctrs[k][0] + 50), float(ctrs[k][1] + y_min), int(a))
         return best
 
@@ -54,28 +55,47 @@ def solve_clip(mp4_path: Path) -> str:
             if is_dark and (w > 102 or a > 3400):
                 ys, xs = np.where(lbl == k)
                 pts = np.stack([xs, ys], axis=1).astype(np.float32)
-                mu = pts.mean(axis=0)
-                _, vecs = np.linalg.eigh(np.cov((pts - mu).T))
-                proj = (pts - mu) @ vecs[:, -1]
-                if (proj < 0).sum() > 100 and (proj >= 0).sum() > 100:
-                    c1 = pts[proj < 0].mean(axis=0)
-                    c2 = pts[proj >= 0].mean(axis=0)
-                    cups.append((float(c1[0] + 40), float(c1[1] + y_min), int(a // 2)))
-                    cups.append((float(c2[0] + 40), float(c2[1] + y_min), int(a // 2)))
+                if len(pts) >= 200:
+                    mu = pts.mean(axis=0)
+                    cov = np.cov((pts - mu).T)
+                    if np.all(np.isfinite(cov)):
+                        _, vecs = np.linalg.eigh(cov)
+                        proj = (pts - mu) @ vecs[:, -1]
+                        if (proj < 0).sum() > 80 and (proj >= 0).sum() > 80:
+                            c1 = pts[proj < 0].mean(axis=0)
+                            c2 = pts[proj >= 0].mean(axis=0)
+                            cups.append((float(c1[0] + 40), float(c1[1] + y_min), int(a // 2)))
+                            cups.append((float(c2[0] + 40), float(c2[1] + y_min), int(a // 2)))
             elif 18 <= w <= 145 and 18 <= h <= 145 and a <= 9000:
                 cups.append((float(ctrs[k][0] + 40), float(ctrs[k][1] + y_min), int(a)))
         return cups
 
-    red_vis = [(fi, detect_crimson(frames[fi])) for fi in range(0, len(frames), 3)]
+    # Scan every frame (step=1) for reliable crimson ball cover detection across any codec build
+    red_vis = [detect_crimson(im) for im in frames]
     hide_fi, last_ball = None, None
-    for idx in range(len(red_vis) - 16):
-        if red_vis[idx][1] is not None:
-            last_ball = red_vis[idx][1]
-            if all(red_vis[j][1] is None for j in range(idx + 1, min(len(red_vis), idx + 18))):
-                hide_fi = red_vis[idx][0]
+    for fi in range(len(frames) - 45):
+        if red_vis[fi] is not None:
+            last_ball = red_vis[fi]
+            if all(red_vis[j] is None for j in range(fi + 1, min(len(frames), fi + 50))):
+                hide_fi = fi
                 break
+    if hide_fi is None:
+        # Fallback: last frame where crimson ball is visible
+        vis_idxs = [fi for fi, r in enumerate(red_vis) if r is not None]
+        assert vis_idxs, f"No crimson ball detected in {mp4_path.name}"
+        hide_fi = vis_idxs[-1]
+        last_ball = red_vis[hide_fi]
     bx0, by0, _ = last_ball
-    c0 = sorted(detect_cups(frames[0]), key=lambda c: c[0])
+
+    # Initialize the 3 cups from first frame with >=3 cups (selecting the 3 largest-y table cups)
+    c0 = None
+    for fi in range(min(30, len(frames))):
+        det0 = detect_cups(frames[fi])
+        if len(det0) >= 3:
+            c0 = sorted(sorted(det0, key=lambda c: -c[1])[:3], key=lambda c: c[0])
+            break
+    assert c0 is not None and len(c0) == 3, f"Could not initialize 3 cups in {mp4_path.name}"
+
     pos = np.array([[c[0], c[1]] for c in c0], dtype=np.float64)
     vel = np.zeros((3, 2), dtype=np.float64)
     miss = [0, 0, 0]
@@ -113,6 +133,8 @@ def solve_clip(mp4_path: Path) -> str:
                 vel[k] *= 0.85
         if fi == hide_fi:
             ball_cup_id = int(np.argmin([np.linalg.norm(pos[k] - [bx0, by0]) for k in range(3)]))
+    if ball_cup_id is None:
+        ball_cup_id = int(np.argmin([np.linalg.norm(pos[k] - [bx0, by0]) for k in range(3)]))
     return ["left", "center", "right"][int(np.argsort(pos[:, 0]).tolist().index(ball_cup_id))]
 
 
