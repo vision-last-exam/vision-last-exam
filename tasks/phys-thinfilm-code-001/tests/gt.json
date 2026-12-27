@@ -1,0 +1,12 @@
+{
+  "task": "vle/phys-thinfilm-code-001",
+  "code": "417305",
+  "thicknesses_nm": {
+    "pad_1": 132.0,
+    "pad_2": 108.0,
+    "pad_3": 156.0,
+    "pad_4": 124.0,
+    "pad_5": 100.0,
+    "pad_6": 140.0
+  }
+}
