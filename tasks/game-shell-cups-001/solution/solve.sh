@@ -1,24 +1,31 @@
 #!/usr/bin/env bash
 set -euo pipefail
 exec "${VLE_PYTHON:-python3}" - <<'PY'
-import json, os
+import json, os, shutil, subprocess
 from pathlib import Path
 import cv2
 import numpy as np
 from scipy.optimize import linear_sum_assignment
 
 WS = Path(os.environ.get("VLE_WORKSPACE_DIR", "/workspace"))
+FFMPEG = os.environ.get("VLE_FFMPEG") or shutil.which("ffmpeg")
+if not FFMPEG:
+    import imageio_ffmpeg
+    FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def decode_ffmpeg(mp4_path: Path) -> list[np.ndarray]:
+    """Deterministic software H.264 -> bgr24 decoding identical across Linux/macOS."""
+    raw = subprocess.run(
+        [FFMPEG, "-v", "error", "-i", str(mp4_path), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
+        capture_output=True, check=True,
+    ).stdout
+    n = len(raw) // (480 * 640 * 3)
+    return list(np.frombuffer(raw, dtype=np.uint8).reshape(n, 480, 640, 3))
 
 
 def solve_clip(mp4_path: Path) -> str:
-    cap = cv2.VideoCapture(str(mp4_path))
-    frames = []
-    while True:
-        ok, im = cap.read()
-        if not ok:
-            break
-        frames.append(im)
-    cap.release()
+    frames = decode_ffmpeg(mp4_path)
     table_lum = float(cv2.cvtColor(frames[0][350:440, 200:440], cv2.COLOR_BGR2GRAY).mean())
     is_dark = table_lum < 105.0
     y_min = 232 if is_dark else 180
@@ -77,23 +84,18 @@ def solve_clip(mp4_path: Path) -> str:
             if all(red_vis[j][1] is None for j in range(idx + 1, min(len(red_vis), idx + 18))):
                 hide_fi = red_vis[idx][0]
                 break
-    # Safe fallback if codec rounding shifted step-3 boundary
     if hide_fi is None or last_ball is None:
         all_r = [(fi, detect_crimson(frames[fi], 18)) for fi in range(len(frames))]
         hits = [(fi, b) for fi, b in all_r if b is not None]
-        assert hits, f"No ball found in {mp4_path.name}"
         hide_fi, last_ball = hits[-1]
     bx0, by0, _ = last_ball
 
-    # Strictly select exactly 3 cups (lowest-y / foreground table cups, excluding upper tray)
     c0 = None
     for fi in range(min(30, len(frames))):
         det0 = detect_cups(frames[fi])
         if len(det0) >= 3:
             c0 = sorted(sorted(det0, key=lambda c: -c[1])[:3], key=lambda c: c[0])
             break
-    assert c0 is not None and len(c0) == 3, f"Could not initialize 3 cups in {mp4_path.name}"
-
     pos = np.array([[c[0], c[1]] for c in c0], dtype=np.float64)
     vel = np.zeros((3, 2), dtype=np.float64)
     miss = [0, 0, 0]
