@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-shell-cups-001"
+version = "0.1.0"
+description = "Track a concealed red ball across thirty real-world multi-swap three-cup shell-game shuffling videos (spanning white and dark tabletops with rapid hand-occluded crossings) and identify the ball's final cup slot (left, center, or right) in every game."
+keywords = ["vle", "games", "magic", "shell game", "cup and ball", "occlusion tracking", "object permanence", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "Xense/Cup_Ball_Tracking_1028"
+source_license = "Apache-2.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x480"
+video_fps = 30
+video_duration_sec = 329
+reward_rule = "Binary 1 iff the final resting cup slot (left, center, or right) containing the hidden red ball is predicted with 100% accuracy across all 30 multi-swap shell-game videos (30/30); otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

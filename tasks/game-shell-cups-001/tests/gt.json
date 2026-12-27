@@ -1,0 +1,282 @@
+{
+  "task_id": "game-shell-cups-001",
+  "allowed_slots": [
+    "left",
+    "center",
+    "right"
+  ],
+  "games": {
+    "game_01": "left",
+    "game_02": "left",
+    "game_03": "left",
+    "game_04": "center",
+    "game_05": "right",
+    "game_06": "center",
+    "game_07": "center",
+    "game_08": "left",
+    "game_09": "right",
+    "game_10": "left",
+    "game_11": "center",
+    "game_12": "left",
+    "game_13": "center",
+    "game_14": "center",
+    "game_15": "center",
+    "game_16": "center",
+    "game_17": "right",
+    "game_18": "left",
+    "game_19": "right",
+    "game_20": "left",
+    "game_21": "right",
+    "game_22": "right",
+    "game_23": "center",
+    "game_24": "left",
+    "game_25": "center",
+    "game_26": "right",
+    "game_27": "right",
+    "game_28": "right",
+    "game_29": "right",
+    "game_30": "left"
+  },
+  "provenance": [
+    {
+      "clip_id": "game_01",
+      "episode_index": 75,
+      "table": "white",
+      "num_frames": 302,
+      "swaps": 3,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_02",
+      "episode_index": 16,
+      "table": "white",
+      "num_frames": 372,
+      "swaps": 3,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_03",
+      "episode_index": 163,
+      "table": "black",
+      "num_frames": 471,
+      "swaps": 5,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_04",
+      "episode_index": 145,
+      "table": "black",
+      "num_frames": 446,
+      "swaps": 2,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_05",
+      "episode_index": 143,
+      "table": "black",
+      "num_frames": 343,
+      "swaps": 6,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_06",
+      "episode_index": 146,
+      "table": "black",
+      "num_frames": 351,
+      "swaps": 4,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_07",
+      "episode_index": 119,
+      "table": "black",
+      "num_frames": 274,
+      "swaps": 14,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_08",
+      "episode_index": 8,
+      "table": "white",
+      "num_frames": 249,
+      "swaps": 3,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_09",
+      "episode_index": 26,
+      "table": "white",
+      "num_frames": 399,
+      "swaps": 4,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_10",
+      "episode_index": 118,
+      "table": "black",
+      "num_frames": 314,
+      "swaps": 9,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_11",
+      "episode_index": 168,
+      "table": "black",
+      "num_frames": 361,
+      "swaps": 12,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_12",
+      "episode_index": 144,
+      "table": "black",
+      "num_frames": 334,
+      "swaps": 4,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_13",
+      "episode_index": 89,
+      "table": "black",
+      "num_frames": 303,
+      "swaps": 3,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_14",
+      "episode_index": 120,
+      "table": "black",
+      "num_frames": 335,
+      "swaps": 11,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_15",
+      "episode_index": 30,
+      "table": "white",
+      "num_frames": 269,
+      "swaps": 3,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_16",
+      "episode_index": 161,
+      "table": "black",
+      "num_frames": 383,
+      "swaps": 7,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_17",
+      "episode_index": 23,
+      "table": "white",
+      "num_frames": 252,
+      "swaps": 4,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_18",
+      "episode_index": 138,
+      "table": "black",
+      "num_frames": 279,
+      "swaps": 2,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_19",
+      "episode_index": 117,
+      "table": "black",
+      "num_frames": 295,
+      "swaps": 9,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_20",
+      "episode_index": 34,
+      "table": "white",
+      "num_frames": 282,
+      "swaps": 3,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_21",
+      "episode_index": 121,
+      "table": "black",
+      "num_frames": 327,
+      "swaps": 18,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_22",
+      "episode_index": 147,
+      "table": "black",
+      "num_frames": 334,
+      "swaps": 6,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_23",
+      "episode_index": 98,
+      "table": "black",
+      "num_frames": 372,
+      "swaps": 10,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_24",
+      "episode_index": 24,
+      "table": "white",
+      "num_frames": 323,
+      "swaps": 4,
+      "gt_slot": "left"
+    },
+    {
+      "clip_id": "game_25",
+      "episode_index": 142,
+      "table": "black",
+      "num_frames": 315,
+      "swaps": 2,
+      "gt_slot": "center"
+    },
+    {
+      "clip_id": "game_26",
+      "episode_index": 90,
+      "table": "black",
+      "num_frames": 386,
+      "swaps": 2,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_27",
+      "episode_index": 91,
+      "table": "black",
+      "num_frames": 253,
+      "swaps": 3,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_28",
+      "episode_index": 151,
+      "table": "black",
+      "num_frames": 348,
+      "swaps": 9,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_29",
+      "episode_index": 104,
+      "table": "black",
+      "num_frames": 301,
+      "swaps": 6,
+      "gt_slot": "right"
+    },
+    {
+      "clip_id": "game_30",
+      "episode_index": 55,
+      "table": "white",
+      "num_frames": 309,
+      "swaps": 3,
+      "gt_slot": "left"
+    }
+  ]
+}
