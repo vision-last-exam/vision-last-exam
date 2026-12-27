@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-granular-shear-001"
+version = "0.1.0"
+description = "Track thirty-six seeded identical soft hydrogel disks undergoing large non-affine plastic shear rearrangements across three cyclic-shear granular-layer experiment videos (~528 packed disks per frame) without neighbor swaps."
+keywords = ["vle", "physical sciences", "granular matter", "soft matter", "cyclic shear", "plastic rearrangement", "multi-object tracking", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "22654502"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x440"
+video_fps = 30.0
+video_duration_sec = 36.7
+reward_rule = "Binary 1 iff across all 3 cyclic shear videos every seeded granular disk (36 total) is tracked to within <= 4.5 pixels Euclidean distance of its exact final-frame center (< half a particle radius, zero neighbor swaps); otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
