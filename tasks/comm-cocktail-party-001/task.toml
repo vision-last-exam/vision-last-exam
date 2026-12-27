@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-cocktail-party-001"
+version = "0.1.0"
+description = "Attribute forty six-word English instructions to speakers across ten four-way mono mixtures using synchronized mouth movements."
+keywords = ["vle", "comm", "audio-visual", "overlapping-speech", "speaker-attribution", "transcription"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.3625687"
+source_license = "CC-BY-4.0"
+face_policy = "public_speech_exception"
+audio_removed = false
+video_resolution = "672x384"
+video_fps = 25
+video_duration_sec = 3.0
+reward_rule = "Binary. All 40 six-word transcripts must match their clip and panel exactly after case, punctuation and whitespace normalization."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 6144
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

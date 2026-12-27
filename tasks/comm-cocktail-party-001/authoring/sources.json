@@ -1,0 +1,372 @@
+{
+  "clip01": {
+    "panels": {
+      "TL": {
+        "path": "s1/swbo9s.mpg",
+        "sha256": "f4e3c0942af52f3697687f5219a7442b8567f705797cf21c93a3520e9da53c97",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "TR": {
+        "path": "s3/bbir6p.mpg",
+        "sha256": "9aa340ea5fc9fad54aa28f12d78d209e4764508f83f7158e21d88c662305ca91",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "BL": {
+        "path": "s2/pwbyza.mpg",
+        "sha256": "e7b26ce71b5d8dac1c6f1368b4c1f59ba405e710f8cbb997e4621917e72aa53e",
+        "center": [
+          176,
+          204
+        ]
+      },
+      "BR": {
+        "path": "s4/sgwj1n.mpg",
+        "sha256": "f5c803b5d719f84ed008188b4a5b42046f5bf2ec8187e7e3f8efe66f0bf40653",
+        "center": [
+          168,
+          216
+        ]
+      }
+    },
+    "sha256": "8d80599cdd05030a697b81013fd7a7f2816f12ab04a5b8c6c5e2b0146e014ed1"
+  },
+  "clip02": {
+    "panels": {
+      "TL": {
+        "path": "s4/sbwu2s.mpg",
+        "sha256": "591c0b307797f106f439e13ff054b5a26d832979713f87a109123fd23f591265",
+        "center": [
+          168,
+          216
+        ]
+      },
+      "TR": {
+        "path": "s3/lbby1s.mpg",
+        "sha256": "3f5804448abb7e6153cf972da7c1fd1adb15f6650b1d8e61913bf695868290d3",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "BL": {
+        "path": "s1/sgii5a.mpg",
+        "sha256": "d3111dce67ba274f54ca20bca3f3fbfaa2962bc5e140130e94f464c7afbdd4c8",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "BR": {
+        "path": "s2/pgwy7n.mpg",
+        "sha256": "46ed4f6eee470fccba17bea05bbcef8a2517030158aad8ca7873028e4a73e720",
+        "center": [
+          176,
+          204
+        ]
+      }
+    },
+    "sha256": "e2c0997597451c566de24c3173dff93744b4ec491a9698d4697400b71478490b"
+  },
+  "clip03": {
+    "panels": {
+      "TL": {
+        "path": "s3/briz5s.mpg",
+        "sha256": "b34d3587104d229ed84a4be3c2189b4976b392cb1f53d5b3ceb48bcb25e14a51",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "TR": {
+        "path": "s2/bgah2a.mpg",
+        "sha256": "77cf639d3d27190ddf3440b04ddf3c92cea198d30754b3abae8206f61b0c4bf8",
+        "center": [
+          176,
+          204
+        ]
+      },
+      "BL": {
+        "path": "s4/pgbq7n.mpg",
+        "sha256": "51a3984b77bbcc28d7fed54d350d5e02aeda55eaa28da235150ae25e8dd77800",
+        "center": [
+          168,
+          216
+        ]
+      },
+      "BR": {
+        "path": "s1/pwbq4n.mpg",
+        "sha256": "be88f964383ec2c6d61baf97956a7b34bffea8814eabe620be43c898fa5ba385",
+        "center": [
+          157,
+          209
+        ]
+      }
+    },
+    "sha256": "9d3ada031709742e580abb0246203a5724543d47bd1920fad5b09dce14a0c500"
+  },
+  "clip04": {
+    "panels": {
+      "TL": {
+        "path": "s3/sgwx1s.mpg",
+        "sha256": "de2c7f40b8ec2694e57fdc7e4012dc29588f5184a9c346e66e979b709de26598",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "TR": {
+        "path": "s1/lbaq6p.mpg",
+        "sha256": "9734b649234de2946b9feefba9066c0617ecb5bea4d143ce223de5aef71be373",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "BL": {
+        "path": "s2/prbx2s.mpg",
+        "sha256": "cea72393ba95b17fd034ec50c2b3131b0ab48ae214975462f047b0d3240d3a10",
+        "center": [
+          176,
+          204
+        ]
+      },
+      "BR": {
+        "path": "s4/lgizzs.mpg",
+        "sha256": "649106b435c8aa1996710b98011c30ad8c133b0c5c50d388c47f08a0f51ac25a",
+        "center": [
+          168,
+          216
+        ]
+      }
+    },
+    "sha256": "bd3c2a3a10e256117953ab02e02fb81146dfba072e08c4beb6d6f353d0fe6dce"
+  },
+  "clip05": {
+    "panels": {
+      "TL": {
+        "path": "s3/lbaq2n.mpg",
+        "sha256": "d20ad7424875729a14eea2b85bd6d84770943c4f434511e0d6e64081ecbe03e7",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "TR": {
+        "path": "s4/pgbrza.mpg",
+        "sha256": "ee1bb7bcef23a243543e634a338cde47ce773127020097524c520327916a5bf2",
+        "center": [
+          168,
+          216
+        ]
+      },
+      "BL": {
+        "path": "s1/briz6n.mpg",
+        "sha256": "c157cc415e4a4d7353f64f90a38152c26b082ea46e2a0ca354d9f35645e3869b",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "BR": {
+        "path": "s2/lgiz1n.mpg",
+        "sha256": "737b5061b1701220404398159b4363197e6ebbfb5b62d0631e03f28a789d077c",
+        "center": [
+          176,
+          204
+        ]
+      }
+    },
+    "sha256": "22e9f01c41fe6dce9ed88b00d3f3501cf7e193eecfbfa4f1e6327d2c17675595"
+  },
+  "clip06": {
+    "panels": {
+      "TL": {
+        "path": "s1/sgwx4p.mpg",
+        "sha256": "8eaa17a217e9b941d1b0d97dc0dd715f98217a0320d0531283861c7331a704c4",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "TR": {
+        "path": "s2/sbbuzs.mpg",
+        "sha256": "ce4174d450a3c9528c739506bd0ba0143424a3f00c86e878f6743f2b2a1ce547",
+        "center": [
+          176,
+          204
+        ]
+      },
+      "BL": {
+        "path": "s3/sgwj4p.mpg",
+        "sha256": "a73ec15318f3e81c1adea0bab24dfc10773096c84ba41473b767a0dbe4ec0045",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "BR": {
+        "path": "s4/lbby1p.mpg",
+        "sha256": "e305700ff6230fa2aae7770dbb89d07c7df1cd4d505747269f291318c7ba39a5",
+        "center": [
+          168,
+          216
+        ]
+      }
+    },
+    "sha256": "ef90da62085fdccdf8d340cded9ae95a08c1e3fa5b4dea8ba1155f5eb7af1667"
+  },
+  "clip07": {
+    "panels": {
+      "TL": {
+        "path": "s4/sgai5p.mpg",
+        "sha256": "50bcbc6766669e179814a815a62965804578dca42931ad36a50161ae4484179e",
+        "center": [
+          168,
+          216
+        ]
+      },
+      "TR": {
+        "path": "s1/pgik1a.mpg",
+        "sha256": "9077bbd678ce3ec1a97237e816e478ce48387490c886223b6daa898e771370da",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "BL": {
+        "path": "s3/sgio4n.mpg",
+        "sha256": "40fbb8a1c9144e1be7cd63f60f9618649381ca62d830670eb07bd4fb19adec5b",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "BR": {
+        "path": "s2/sgbj2a.mpg",
+        "sha256": "5ed8e05e90d532fbf9d51a1727bde32f4fffb951ae330cae09fa9a3fc69e762b",
+        "center": [
+          176,
+          204
+        ]
+      }
+    },
+    "sha256": "380397695fa7ad8f092200e52126318656464139bde65c0e0f7b942d6b695a67"
+  },
+  "clip08": {
+    "panels": {
+      "TL": {
+        "path": "s4/bbbmza.mpg",
+        "sha256": "d6746d2c8b059d2f9b3c1c26cab55847839d832f0ce05aded5c78c104372b2ac",
+        "center": [
+          168,
+          216
+        ]
+      },
+      "TR": {
+        "path": "s1/swih6n.mpg",
+        "sha256": "677312baf65667f098670da6e217b511a8027a50d2ca8c03e290f3998f2e9693",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "BL": {
+        "path": "s2/lbby1n.mpg",
+        "sha256": "2a2a69daea52d4563eaca00b0169316b4ec44ab75cbe46589bdd95b010f43bab",
+        "center": [
+          176,
+          204
+        ]
+      },
+      "BR": {
+        "path": "s3/lgbf9a.mpg",
+        "sha256": "5527085bcf2aada944e546aa41ff6548a8b627b703d0abcf53776e2d3f8d7c8a",
+        "center": [
+          181,
+          207
+        ]
+      }
+    },
+    "sha256": "2112082a7b1b7369f82eaa72c83ee1ad050ba7a3b89ed7a290daf1f1b9da9819"
+  },
+  "clip09": {
+    "panels": {
+      "TL": {
+        "path": "s1/bgbu2n.mpg",
+        "sha256": "12cd1236c521435eed92a1196a2dcfe2feae4dbd9cdfbf5aea2691dd4a457ad5",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "TR": {
+        "path": "s3/bwwuzp.mpg",
+        "sha256": "5674ea2785bfb0602e5ed7052e1110d7b0726b59f616479661d130a4f85a2aa8",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "BL": {
+        "path": "s4/lwar6a.mpg",
+        "sha256": "0b7d70963b4aa285d7d1cc4c9cdae3744b81e5575f9e48411fddc097caf474c2",
+        "center": [
+          168,
+          216
+        ]
+      },
+      "BR": {
+        "path": "s2/pgwk9n.mpg",
+        "sha256": "23bb804d8a02c3fd1d98c054b0a61ec66fabac0210fb77c2c9a78c49fd841d06",
+        "center": [
+          176,
+          204
+        ]
+      }
+    },
+    "sha256": "915336227ad715228c8092409f7b002cb42e0a66a5e53a1ff8311841f239ea50"
+  },
+  "clip10": {
+    "panels": {
+      "TL": {
+        "path": "s1/sgii2n.mpg",
+        "sha256": "15e27c724dde1843456c8a0beac3092e207bd8e574c2436c3977fbc88753e134",
+        "center": [
+          157,
+          209
+        ]
+      },
+      "TR": {
+        "path": "s4/lbwk6s.mpg",
+        "sha256": "2c195940c2e082a2162f179b69c4e3b538bac3e80c7ea6d0c02edfa938264b8c",
+        "center": [
+          168,
+          216
+        ]
+      },
+      "BL": {
+        "path": "s3/prbj4p.mpg",
+        "sha256": "5cf3c4ea23f8a5cd4fdd25ee353b65447cd1340bb9c6df08c78eb34cdb67fcc0",
+        "center": [
+          181,
+          207
+        ]
+      },
+      "BR": {
+        "path": "s2/prbx1n.mpg",
+        "sha256": "3cf9c63125faadb267b7dc79b99da9680e21c358a2d30481227b1dfdf8069860",
+        "center": [
+          176,
+          204
+        ]
+      }
+    },
+    "sha256": "3710186d42323a831121fc5fd58bedbccf6f954fc4a81840308cee4cb7d6e9bd"
+  }
+}
