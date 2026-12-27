@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-flock-tracking-001"
+version = "0.1.0"
+description = "Track 29 seeded individual sheep across four nadir-view drone recordings of a densely packed 45-to-47-animal flock streaming through a pasture corridor, reporting exact final-frame positions without identity swaps onto touching flockmates."
+keywords = ["vle", "biology", "collective motion", "livestock", "multi-object tracking", "drone video", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "12094356"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "720x540"
+video_fps = 9.0
+video_duration_sec = 26.1
+reward_rule = "Binary 1 iff across all 4 drone flock clips every seeded sheep (29 total) is tracked to the final frame within <= 24.0 px of its MOT ground-truth centroid AND inside its 8 px-padded ground-truth bounding box; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
