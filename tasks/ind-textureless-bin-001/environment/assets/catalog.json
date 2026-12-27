@@ -1,0 +1,278 @@
+{
+  "overview_sheets": [
+    "references/catalog_overview_1.jpg",
+    "references/catalog_overview_2.jpg"
+  ],
+  "parts": {
+    "part_01": {
+      "reference_sheet": "references/part_01.jpg",
+      "bbox_mm": [
+        78.3,
+        57.6,
+        56.6
+      ],
+      "diameter_mm": 86.0
+    },
+    "part_02": {
+      "reference_sheet": "references/part_02.jpg",
+      "bbox_mm": [
+        47.8,
+        47.8,
+        61.7
+      ],
+      "diameter_mm": 65.3
+    },
+    "part_03": {
+      "reference_sheet": "references/part_03.jpg",
+      "bbox_mm": [
+        76.9,
+        79.0,
+        43
+      ],
+      "diameter_mm": 92.3
+    },
+    "part_04": {
+      "reference_sheet": "references/part_04.jpg",
+      "bbox_mm": [
+        66.3,
+        48.2,
+        55.3
+      ],
+      "diameter_mm": 76.6
+    },
+    "part_05": {
+      "reference_sheet": "references/part_05.jpg",
+      "bbox_mm": [
+        55.3,
+        55.3,
+        47
+      ],
+      "diameter_mm": 69.2
+    },
+    "part_06": {
+      "reference_sheet": "references/part_06.jpg",
+      "bbox_mm": [
+        186.1,
+        105.3,
+        60.0
+      ],
+      "diameter_mm": 217.2
+    },
+    "part_07": {
+      "reference_sheet": "references/part_07.jpg",
+      "bbox_mm": [
+        108.5,
+        108.5,
+        56
+      ],
+      "diameter_mm": 152.5
+    },
+    "part_08": {
+      "reference_sheet": "references/part_08.jpg",
+      "bbox_mm": [
+        80,
+        80,
+        50.6
+      ],
+      "diameter_mm": 88.8
+    },
+    "part_09": {
+      "reference_sheet": "references/part_09.jpg",
+      "bbox_mm": [
+        44.1,
+        44.1,
+        65.1
+      ],
+      "diameter_mm": 71.9
+    },
+    "part_10": {
+      "reference_sheet": "references/part_10.jpg",
+      "bbox_mm": [
+        107.8,
+        107.8,
+        60.1
+      ],
+      "diameter_mm": 112.8
+    },
+    "part_11": {
+      "reference_sheet": "references/part_11.jpg",
+      "bbox_mm": [
+        83,
+        75.5,
+        47
+      ],
+      "diameter_mm": 98.9
+    },
+    "part_12": {
+      "reference_sheet": "references/part_12.jpg",
+      "bbox_mm": [
+        40.0,
+        40.0,
+        46
+      ],
+      "diameter_mm": 58.1
+    },
+    "part_13": {
+      "reference_sheet": "references/part_13.jpg",
+      "bbox_mm": [
+        137.9,
+        73.5,
+        52.1
+      ],
+      "diameter_mm": 142.6
+    },
+    "part_14": {
+      "reference_sheet": "references/part_14.jpg",
+      "bbox_mm": [
+        89.4,
+        50,
+        55.5
+      ],
+      "diameter_mm": 108.3
+    },
+    "part_15": {
+      "reference_sheet": "references/part_15.jpg",
+      "bbox_mm": [
+        98.7,
+        98.7,
+        63.8
+      ],
+      "diameter_mm": 111.0
+    },
+    "part_16": {
+      "reference_sheet": "references/part_16.jpg",
+      "bbox_mm": [
+        96,
+        61.5,
+        60.8
+      ],
+      "diameter_mm": 108.8
+    },
+    "part_17": {
+      "reference_sheet": "references/part_17.jpg",
+      "bbox_mm": [
+        40.0,
+        40.0,
+        78
+      ],
+      "diameter_mm": 80.7
+    },
+    "part_18": {
+      "reference_sheet": "references/part_18.jpg",
+      "bbox_mm": [
+        95,
+        53.5,
+        59
+      ],
+      "diameter_mm": 108.7
+    },
+    "part_19": {
+      "reference_sheet": "references/part_19.jpg",
+      "bbox_mm": [
+        150,
+        89.4,
+        61.5
+      ],
+      "diameter_mm": 178.6
+    },
+    "part_20": {
+      "reference_sheet": "references/part_20.jpg",
+      "bbox_mm": [
+        80.7,
+        42.0,
+        63.5
+      ],
+      "diameter_mm": 90.2
+    },
+    "part_21": {
+      "reference_sheet": "references/part_21.jpg",
+      "bbox_mm": [
+        65.5,
+        76.5,
+        47
+      ],
+      "diameter_mm": 89.1
+    },
+    "part_22": {
+      "reference_sheet": "references/part_22.jpg",
+      "bbox_mm": [
+        43.3,
+        43.3,
+        61.7
+      ],
+      "diameter_mm": 66.2
+    },
+    "part_23": {
+      "reference_sheet": "references/part_23.jpg",
+      "bbox_mm": [
+        99.5,
+        99.5,
+        48.4
+      ],
+      "diameter_mm": 124.8
+    },
+    "part_24": {
+      "reference_sheet": "references/part_24.jpg",
+      "bbox_mm": [
+        44.5,
+        44.6,
+        55
+      ],
+      "diameter_mm": 68.6
+    },
+    "part_25": {
+      "reference_sheet": "references/part_25.jpg",
+      "bbox_mm": [
+        35.0,
+        35.0,
+        61.2
+      ],
+      "diameter_mm": 63.5
+    },
+    "part_26": {
+      "reference_sheet": "references/part_26.jpg",
+      "bbox_mm": [
+        76.9,
+        79.0,
+        44.0
+      ],
+      "diameter_mm": 92.3
+    },
+    "part_27": {
+      "reference_sheet": "references/part_27.jpg",
+      "bbox_mm": [
+        43.0,
+        43.0,
+        80.6
+      ],
+      "diameter_mm": 84.7
+    },
+    "part_28": {
+      "reference_sheet": "references/part_28.jpg",
+      "bbox_mm": [
+        113,
+        78,
+        56.8
+      ],
+      "diameter_mm": 134.2
+    },
+    "part_29": {
+      "reference_sheet": "references/part_29.jpg",
+      "bbox_mm": [
+        121.2,
+        78.5,
+        62.7
+      ],
+      "diameter_mm": 144.5
+    },
+    "part_30": {
+      "reference_sheet": "references/part_30.jpg",
+      "bbox_mm": [
+        96,
+        61.5,
+        60.8
+      ],
+      "diameter_mm": 108.8
+    }
+  }
+}

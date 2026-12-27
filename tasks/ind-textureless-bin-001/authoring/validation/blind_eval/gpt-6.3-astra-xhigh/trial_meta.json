@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6.3-astra-azure",
+  "reasoning_effort": "xhigh",
+  "api": "responses",
+  "task_id": "ind-textureless-bin-001-full",
+  "airgapped": true,
+  "max_turns": 26,
+  "turns_used": 26,
+  "elapsed_sec": 659.3,
+  "prompt_tokens": 568519,
+  "completion_tokens": 14455,
+  "reasoning_tokens": 11925,
+  "has_answer_file": true,
+  "reward": 0,
+  "summary": {
+    "exact_bins": 12,
+    "total_bins": 16,
+    "total_l1_count_error": 7,
+    "all_passed": false
+  },
+  "error": null
+}
