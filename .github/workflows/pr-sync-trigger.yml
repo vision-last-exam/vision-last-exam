@@ -1,0 +1,35 @@
+name: PR Event Bridge
+
+# Captures PR lifecycle events (open, push, draft toggle, review request) as a
+# read-only artifact so pr-queue.yml can reconcile queue labels and assignees
+# via workflow_run without relying on pull_request_target (which GitHub disables
+# by default on public repositories).
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft, review_requested]
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Write PR lifecycle metadata
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_ACTION: ${{ github.event.action }}
+        run: |
+          mkdir -p pr-meta
+          jq -n \
+            --arg pr "$PR_NUMBER" \
+            --arg action "$PR_ACTION" \
+            '{pr_number: ($pr | tonumber), action: $action}' \
+            > pr-meta/context.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pr-context
+          path: pr-meta/context.json
+          retention-days: 1
