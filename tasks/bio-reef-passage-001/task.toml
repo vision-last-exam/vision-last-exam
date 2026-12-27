@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-reef-passage-001"
+version = "0.1.0"
+description = "Reconstruct a four-gate fish passage log from a single underwater camera, including short returns and changes of order"
+keywords = ["vle", "fish passage", "underwater observatory", "individual identity", "residence time"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.20701225"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1920x1080"
+video_fps = 29.97002997003
+video_duration_sec = 70.103367
+reward_rule = "Binary 1 iff the complete chronological log has the correct fish, direction and gate at every event, each frame within 3 and each visit duration within 4 frames. Otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
