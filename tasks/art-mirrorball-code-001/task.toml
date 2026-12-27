@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-mirrorball-code-001"
+version = "0.1.0"
+description = "Specular chrome-sphere environment-map unwrapping: recover a compressed six-character display code visible only in the reflection near the sphere limb"
+keywords = ["vle", "superhuman-vision", "mirror-ball", "environment-unwrap", "catoptric-geometry", "reflection", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "synthetic_optics"
+source_id = "mirrorball_reflection_code_001"
+source_license = "Original-Synthetic-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 2
+image_resolution = "1600x1200"
+reward_rule = "binary pass/fail {0, 1}: 1 iff the six-character code exactly matches ground truth (uppercase, whitespace removed)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
