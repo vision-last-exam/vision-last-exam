@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-waggle-runs-001"
+version = "0.1.0"
+description = "Separate simultaneous honey bee waggle runs and recover each dancer's full interval, position and direction from a crowded comb."
+keywords = ["vle", "bio", "animal behavior", "temporal localization", "motion tracking"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.21529070"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 60
+video_duration_sec = 70
+reward_rule = "Binary 1 iff every clip has a one-to-one match of all and only the runs active at frame 300, within 20 frames at each end, 18 pixels at the midpoint and 18 degrees in directed heading; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
