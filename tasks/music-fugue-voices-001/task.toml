@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/music-fugue-voices-001"
+version = "0.1.0"
+description = "Determine the exact active-voice instrumentation bitmask (playing vs resting for violin 1, violin 2, viola, and cello) across 32 shuffled 2-second live audio-visual excerpts of a four-voice string quartet fugue."
+keywords = ["vle", "music", "acoustics", "audio-visual", "string quartet", "fugue", "voice activity", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "II. Hyper-Capacity"
+modality = "audio_visual"
+source_platform = "dryad"
+source_id = "10.5061/dryad.ng3r749"
+source_license = "CC0-1.0"
+face_policy = "public_video_exception"
+audio_removed = false
+video_resolution = "640x360"
+video_fps = 30.0
+video_duration_sec = 64.0
+reward_rule = "Binary 1 iff across all 32 audio-visual clips every musician's active/resting boolean state (128 total decisions) matches the isolated studio-stem ground truth exactly; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

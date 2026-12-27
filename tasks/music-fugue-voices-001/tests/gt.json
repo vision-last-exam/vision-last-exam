@@ -1,0 +1,203 @@
+{
+  "task_id": "music-fugue-voices-001",
+  "players": [
+    "violin_1",
+    "violin_2",
+    "viola",
+    "cello"
+  ],
+  "segments": {
+    "seg_01": {
+      "violin_1": false,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_02": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": false
+    },
+    "seg_03": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_04": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": false,
+      "cello": true
+    },
+    "seg_05": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": false,
+      "cello": true
+    },
+    "seg_06": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_07": {
+      "violin_1": false,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_08": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_09": {
+      "violin_1": true,
+      "violin_2": false,
+      "viola": true,
+      "cello": true
+    },
+    "seg_10": {
+      "violin_1": true,
+      "violin_2": false,
+      "viola": true,
+      "cello": true
+    },
+    "seg_11": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": false
+    },
+    "seg_12": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_13": {
+      "violin_1": false,
+      "violin_2": true,
+      "viola": false,
+      "cello": false
+    },
+    "seg_14": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": false,
+      "cello": true
+    },
+    "seg_15": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_16": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": false,
+      "cello": false
+    },
+    "seg_17": {
+      "violin_1": true,
+      "violin_2": false,
+      "viola": true,
+      "cello": true
+    },
+    "seg_18": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_19": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_20": {
+      "violin_1": true,
+      "violin_2": false,
+      "viola": true,
+      "cello": true
+    },
+    "seg_21": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_22": {
+      "violin_1": true,
+      "violin_2": false,
+      "viola": true,
+      "cello": true
+    },
+    "seg_23": {
+      "violin_1": false,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_24": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_25": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_26": {
+      "violin_1": false,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    },
+    "seg_27": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": false
+    },
+    "seg_28": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": false,
+      "cello": true
+    },
+    "seg_29": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": false
+    },
+    "seg_30": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": false
+    },
+    "seg_31": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": false,
+      "cello": true
+    },
+    "seg_32": {
+      "violin_1": true,
+      "violin_2": true,
+      "viola": true,
+      "cello": true
+    }
+  }
+}
