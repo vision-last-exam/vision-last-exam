@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/trans-expressway-flux-001"
+version = "0.1.0"
+description = "Detect and link all 43 unseeded motor-vehicle two-gate passages (entry frame, exit frame, and exit lane position) across six fixed-overpass divided-expressway traffic surveillance recordings."
+keywords = ["vle", "transportation", "traffic monitoring", "expressway", "vehicle tracking", "flux counting", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "abhineet123/ua_detrac"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "960x540"
+video_fps = 25.0
+video_duration_sec = 52.8
+reward_rule = "Binary 1 iff across all 6 expressway clips every unseeded two-gate vehicle passage (43 total) is matched 1-to-1 with zero false positives, zero false negatives, |entry_pred - entry_gt| <= 5 frames, |exit_pred - exit_gt| <= 5 frames, and exit_center distance <= 65.0 px; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
