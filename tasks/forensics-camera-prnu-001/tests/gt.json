@@ -1,0 +1,39 @@
+{
+  "task_id": "forensics-camera-prnu-001",
+  "allowed_cameras": [
+    "cam_01",
+    "cam_02",
+    "cam_03",
+    "cam_04",
+    "cam_05",
+    "cam_06",
+    "cam_07",
+    "cam_08",
+    "cam_09",
+    "cam_10",
+    "cam_11",
+    "cam_12",
+    "cam_13",
+    "cam_14",
+    "cam_15",
+    "cam_16"
+  ],
+  "attributions": {
+    "probe_01": "cam_10",
+    "probe_02": "cam_15",
+    "probe_03": "cam_03",
+    "probe_04": "cam_14",
+    "probe_05": "cam_06",
+    "probe_06": "cam_12",
+    "probe_07": "cam_13",
+    "probe_08": "cam_01",
+    "probe_09": "cam_05",
+    "probe_10": "cam_04",
+    "probe_11": "cam_09",
+    "probe_12": "cam_11",
+    "probe_13": "cam_08",
+    "probe_14": "cam_02",
+    "probe_15": "cam_07",
+    "probe_16": "cam_16"
+  }
+}
