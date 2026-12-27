@@ -6,6 +6,14 @@ Run from a trusted checkout with ffmpeg and NumPy installed. Example:
     VLE_WORKSPACE_DIR=/tmp/check VLE_LOG_DIR=/tmp/check \
         bash tasks/forensics-foley-mismatch-001/tests/test.sh
 
+Tile sensitivity control (use a separate output directory for each arm):
+    python3 scripts/audit_audio_only.py geo-tile-hollow-001 --output /tmp/tile-raw
+    python3 scripts/audit_audio_only.py geo-tile-hollow-001 --normalize-peak --output /tmp/tile-peak
+
+For tiles only, --normalize-peak divides the entire decoded mono stream by
+its absolute peak before windowing. This cancels common positive gain in
+exact arithmetic. It does not undo local gain, clipping or resampling.
+
 Each run takes one hypothesis and writes a candidate answer and measurements
 to a new directory. No grading or access to solutions, task metadata or labels.
 These are exploratory diagnostics for fixed assets. Never fail CI based on a
@@ -31,6 +39,16 @@ def read_audio(source, align):
     if not len(samples) or not np.isfinite(samples).all():
         raise ValueError("Expected a finite, nonempty audio stream")
     return samples
+
+
+def normalize_peak(samples):
+    """Return new samples and the divisor, including peaks outside the windows."""
+    if not samples.size or not np.isfinite(samples).all():
+        raise ValueError("Expected a finite, nonempty audio stream")
+    peak = float(np.max(np.abs(samples)))
+    if peak == 0:
+        raise ValueError("Cannot normalize a silent stream")
+    return samples / peak, peak
 
 
 def spectrum(x):
@@ -102,7 +120,11 @@ def tiles(clips):
         rows.append({"group": group, "bass": float(p[:2000].sum()),
                      "centroid_hz": freq, "duty": duty})
     # This fixed-instance heuristic is sensitive to sample rate and gain.
-    # The 16 kHz resampling control misclassified one of the ten clips.
+    # Absolute block power changes with gain. At 28/280 active blocks
+    # the strict duty cut switches branches. Odd groups round down below.
+    # Direct 16 kHz mono s16 export missed one clip. On FFmpeg 7.1.6
+    # this also changes stereo downmix gain vs float output. Resampling
+    # the already-decoded mono signal to 16 kHz and back retained 10/10.
     hollow = set()
     for group in range(3):
         ids = [i for i, row in enumerate(rows) if row["group"] == group]
@@ -142,12 +164,21 @@ def main():
     parser.add_argument("--output", type=Path, required=True, help="New output directory")
     parser.add_argument("--rotate", type=int, default=0, help="Rotate clips left to check clip indexing only")
     parser.add_argument("--align-pts", action="store_true", help="Honor audio timestamp gaps")
+    parser.add_argument("--normalize-peak", action="store_true",
+                        help="Tile control only: use unit peak over the whole decoded stream")
     args = parser.parse_args()
+    if args.normalize_peak and args.task != "geo-tile-hollow-001":
+        parser.error("--normalize-peak is only available for geo-tile-hollow-001")
     source = args.source or Path("tasks") / args.task / "environment/assets/input.mp4"
-    answer, rows = run(args.task, read_audio(source, args.align_pts), args.rotate)
+    samples = read_audio(source, args.align_pts)
+    if args.normalize_peak:
+        samples, peak = normalize_peak(samples)
+    answer, rows = run(args.task, samples, args.rotate)
     args.output.mkdir(parents=True, exist_ok=False)
     info = {"task": args.task, "rotate": args.rotate, "align_pts": args.align_pts,
             "measurements": rows}
+    if args.normalize_peak:
+        info.update(normalization="stream_peak", input_peak=peak)
     for name, data in (("answer", answer), ("audio_probe", info)):
         (args.output / f"{name}.json").write_text(
             json.dumps(data, allow_nan=False, indent=2) + "\n", encoding="utf-8")
