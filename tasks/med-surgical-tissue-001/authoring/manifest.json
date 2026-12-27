@@ -1,0 +1,65 @@
+[
+  {
+    "clip_id": "clip_01",
+    "source_seq": "06_seq02",
+    "n_frames": 46,
+    "n_points": 10,
+    "max_disp_px": 282.4,
+    "oracle_max_err_px": 10.83,
+    "min_assignment_margin_px": 99.7
+  },
+  {
+    "clip_id": "clip_02",
+    "source_seq": "02_seq21",
+    "n_frames": 114,
+    "n_points": 4,
+    "max_disp_px": 190.2,
+    "oracle_max_err_px": 8.53,
+    "min_assignment_margin_px": 103.6
+  },
+  {
+    "clip_id": "clip_03",
+    "source_seq": "09_seq32",
+    "n_frames": 59,
+    "n_points": 1,
+    "max_disp_px": 100.5,
+    "oracle_max_err_px": 3.37,
+    "min_assignment_margin_px": null
+  },
+  {
+    "clip_id": "clip_04",
+    "source_seq": "05_seq42",
+    "n_frames": 65,
+    "n_points": 4,
+    "max_disp_px": 226.7,
+    "oracle_max_err_px": 2.91,
+    "min_assignment_margin_px": 150.0
+  },
+  {
+    "clip_id": "clip_05",
+    "source_seq": "09_seq38",
+    "n_frames": 92,
+    "n_points": 4,
+    "max_disp_px": 287.9,
+    "oracle_max_err_px": 11.97,
+    "min_assignment_margin_px": 87.3
+  },
+  {
+    "clip_id": "clip_06",
+    "source_seq": "06_seq28",
+    "n_frames": 80,
+    "n_points": 12,
+    "max_disp_px": 232.8,
+    "oracle_max_err_px": 14.54,
+    "min_assignment_margin_px": 11.4
+  },
+  {
+    "clip_id": "clip_07",
+    "source_seq": "02_seq16",
+    "n_frames": 95,
+    "n_points": 2,
+    "max_disp_px": 36.0,
+    "oracle_max_err_px": 4.43,
+    "min_assignment_margin_px": 127.0
+  }
+]

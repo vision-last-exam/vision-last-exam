@@ -1,0 +1,23 @@
+Source Dataset Notice
+=====================
+
+Media in `environment/assets/clips/` is derived from:
+
+  Surgical Tattoos in Infrared 2025 Challenge Dataset (STIR Challenge 2025).
+  Zenodo record 20191078: https://doi.org/10.5281/zenodo.20191078
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Derivations applied:
+- Seven left-camera endoscopic visible-light manipulation sequences (`06/seq02`, `02/seq21`,
+  `09/seq32`, `05/seq42`, `09/seq38`, `06/seq28`, `02/seq16`) re-encoded silently (`-an`,
+  stripped metadata) in shuffled order as `clips/clip_01.mp4` through `clips/clip_07.mp4`.
+- Start coordinates (`seeds.json`) and final-frame target coordinates (`tests/gt.json`) are
+  derived from the paired near-infrared indocyanine green (ICG) fluorescence segmentation
+  masks (`icgstartseg.png`, `icgendseg.png`).
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+----------------------------------------------------------
+You are free to share and adapt the material for any purpose, even commercially,
+provided appropriate credit is given, a link to the license is provided, and changes
+are indicated. Full license text:
+https://creativecommons.org/licenses/by/4.0/legalcode
