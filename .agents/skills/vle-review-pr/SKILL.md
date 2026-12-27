@@ -82,11 +82,16 @@ harbor run -p "tasks/<task-id>" --agent oracle --env docker   # must score 1.0
 harbor run -p "tasks/<task-id>" --agent nop --env docker      # must score 0.0
 ```
 
-## Step 6: Concise Output Format (<= 14 lines)
+## Step 6: Concise Output Format (<= 16 lines)
 
 Return only:
-1. **Mode & Verdict:** `[task-fix | new-task]` — `APPROVE` / `REQUEST CHANGES` / `HOLD FOR V0.2` / `SPLIT OR REJECT`
+1. **Mode & Verdict:**
+   - **`task-fix`:** `APPROVE` / `REQUEST CHANGES` / `HOLD FOR V0.2` (triggers `design-todo`)
+   - **`new-task` (3-tier curation):**
+     - `[Strong Accept]` (`Approve`) — high-originality, hard, clean task recommended for direct merge to `v0.2`
+     - `[Borderline]` (`Approve` + add `v0.2-borderline` label) — passes all 4 criteria with no defects, but held in the `v0.2` shortlist for comparative selection before release
+     - `[Needs Fix]` or `[Reject]` (`Request changes`) — missing evidence/bugs to fix, or near-duplicate/unsolvable/too easy
 2. **Gate Results:** `validate_tasks.py` + `harbor oracle/nop` + current approvals (`k / 2`)
 3. **Blocking Issues** (`file:line`): exact scope, safety, verifier edge-case, leak, or `TASK_DESIGN.md` failures
 4. **Human-Eye Checks:** *(new-task or borderline fix)* exact media/physics/difficulty items the reviewer must inspect directly
-5. **Draft Reply:** short, direct GitHub comment ready for the reviewer to paste
+5. **Draft Reply:** short, direct GitHub comment starting with `[Strong Accept]` / `[Borderline]` / `[Needs Fix]` / `[Reject]` (for new tasks) ready to paste
