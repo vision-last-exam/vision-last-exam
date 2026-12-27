@@ -1,0 +1,507 @@
+[
+  {
+    "cell_id": "C01",
+    "src_cid": 3384,
+    "seed_xy": [
+      538,
+      208
+    ],
+    "area0": 571,
+    "fate": "extrude",
+    "event_frame": 48,
+    "division_angle_deg": null,
+    "event_xy": [
+      552.0,
+      252.8
+    ],
+    "final_xy": null
+  },
+  {
+    "cell_id": "C02",
+    "src_cid": 3177,
+    "seed_xy": [
+      572,
+      134
+    ],
+    "area0": 552,
+    "fate": "extrude",
+    "event_frame": 32,
+    "division_angle_deg": null,
+    "event_xy": [
+      586.7,
+      179.7
+    ],
+    "final_xy": null
+  },
+  {
+    "cell_id": "C03",
+    "src_cid": 3050,
+    "seed_xy": [
+      182,
+      80
+    ],
+    "area0": 683,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      200.6,
+      80.8
+    ]
+  },
+  {
+    "cell_id": "C04",
+    "src_cid": 3179,
+    "seed_xy": [
+      335,
+      135
+    ],
+    "area0": 1085,
+    "fate": "divide",
+    "event_frame": 41,
+    "division_angle_deg": 179.77,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C05",
+    "src_cid": 3055,
+    "seed_xy": [
+      281,
+      87
+    ],
+    "area0": 797,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      307.5,
+      92.4
+    ]
+  },
+  {
+    "cell_id": "C06",
+    "src_cid": 3240,
+    "seed_xy": [
+      361,
+      158
+    ],
+    "area0": 658,
+    "fate": "divide",
+    "event_frame": 43,
+    "division_angle_deg": 104.78,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C07",
+    "src_cid": 3473,
+    "seed_xy": [
+      534,
+      252
+    ],
+    "area0": 1024,
+    "fate": "divide",
+    "event_frame": 5,
+    "division_angle_deg": 41.63,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C08",
+    "src_cid": 3151,
+    "seed_xy": [
+      438,
+      125
+    ],
+    "area0": 890,
+    "fate": "divide",
+    "event_frame": 51,
+    "division_angle_deg": 111.94,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C09",
+    "src_cid": 3100,
+    "seed_xy": [
+      336,
+      106
+    ],
+    "area0": 788,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      367.1,
+      133.4
+    ]
+  },
+  {
+    "cell_id": "C10",
+    "src_cid": 3017,
+    "seed_xy": [
+      370,
+      74
+    ],
+    "area0": 679,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      406.9,
+      83.7
+    ]
+  },
+  {
+    "cell_id": "C11",
+    "src_cid": 3116,
+    "seed_xy": [
+      401,
+      109
+    ],
+    "area0": 664,
+    "fate": "divide",
+    "event_frame": 43,
+    "division_angle_deg": 87.23,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C12",
+    "src_cid": 3004,
+    "seed_xy": [
+      154,
+      71
+    ],
+    "area0": 656,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      173.2,
+      70.8
+    ]
+  },
+  {
+    "cell_id": "C13",
+    "src_cid": 3771,
+    "seed_xy": [
+      629,
+      358
+    ],
+    "area0": 458,
+    "fate": "extrude",
+    "event_frame": 33,
+    "division_angle_deg": null,
+    "event_xy": [
+      639.5,
+      396.1
+    ],
+    "final_xy": null
+  },
+  {
+    "cell_id": "C14",
+    "src_cid": 3570,
+    "seed_xy": [
+      383,
+      274
+    ],
+    "area0": 481,
+    "fate": "divide",
+    "event_frame": 52,
+    "division_angle_deg": 62.54,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C15",
+    "src_cid": 3086,
+    "seed_xy": [
+      158,
+      98
+    ],
+    "area0": 719,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      179.4,
+      101.2
+    ]
+  },
+  {
+    "cell_id": "C16",
+    "src_cid": 3120,
+    "seed_xy": [
+      533,
+      105
+    ],
+    "area0": 548,
+    "fate": "extrude",
+    "event_frame": 26,
+    "division_angle_deg": null,
+    "event_xy": [
+      554.3,
+      127.2
+    ],
+    "final_xy": null
+  },
+  {
+    "cell_id": "C17",
+    "src_cid": 3375,
+    "seed_xy": [
+      172,
+      208
+    ],
+    "area0": 833,
+    "fate": "divide",
+    "event_frame": 51,
+    "division_angle_deg": 175.17,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C18",
+    "src_cid": 3397,
+    "seed_xy": [
+      570,
+      218
+    ],
+    "area0": 941,
+    "fate": "divide",
+    "event_frame": 8,
+    "division_angle_deg": 39.01,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C19",
+    "src_cid": 3441,
+    "seed_xy": [
+      618,
+      232
+    ],
+    "area0": 713,
+    "fate": "divide",
+    "event_frame": 6,
+    "division_angle_deg": 82.88,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C20",
+    "src_cid": 3560,
+    "seed_xy": [
+      596,
+      276
+    ],
+    "area0": 620,
+    "fate": "extrude",
+    "event_frame": 22,
+    "division_angle_deg": null,
+    "event_xy": [
+      605.6,
+      302.2
+    ],
+    "final_xy": null
+  },
+  {
+    "cell_id": "C21",
+    "src_cid": 3080,
+    "seed_xy": [
+      457,
+      95
+    ],
+    "area0": 562,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      498.5,
+      112.3
+    ]
+  },
+  {
+    "cell_id": "C22",
+    "src_cid": 3081,
+    "seed_xy": [
+      510,
+      93
+    ],
+    "area0": 394,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      539.0,
+      117.7
+    ]
+  },
+  {
+    "cell_id": "C23",
+    "src_cid": 3376,
+    "seed_xy": [
+      597,
+      208
+    ],
+    "area0": 727,
+    "fate": "divide",
+    "event_frame": 13,
+    "division_angle_deg": 54.53,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C24",
+    "src_cid": 3057,
+    "seed_xy": [
+      83,
+      84
+    ],
+    "area0": 603,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      99.0,
+      79.2
+    ]
+  },
+  {
+    "cell_id": "C25",
+    "src_cid": 3563,
+    "seed_xy": [
+      520,
+      283
+    ],
+    "area0": 1133,
+    "fate": "divide",
+    "event_frame": 17,
+    "division_angle_deg": 75.36,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C26",
+    "src_cid": 3463,
+    "seed_xy": [
+      594,
+      239
+    ],
+    "area0": 635,
+    "fate": "divide",
+    "event_frame": 33,
+    "division_angle_deg": 87.12,
+    "event_xy": null,
+    "final_xy": null
+  },
+  {
+    "cell_id": "C27",
+    "src_cid": 3190,
+    "seed_xy": [
+      620,
+      135
+    ],
+    "area0": 425,
+    "fate": "extrude",
+    "event_frame": 52,
+    "division_angle_deg": null,
+    "event_xy": [
+      623.9,
+      183.1
+    ],
+    "final_xy": null
+  },
+  {
+    "cell_id": "C28",
+    "src_cid": 3351,
+    "seed_xy": [
+      516,
+      191
+    ],
+    "area0": 341,
+    "fate": "extrude",
+    "event_frame": 32,
+    "division_angle_deg": null,
+    "event_xy": [
+      534.3,
+      222.8
+    ],
+    "final_xy": null
+  },
+  {
+    "cell_id": "C29",
+    "src_cid": 3049,
+    "seed_xy": [
+      111,
+      85
+    ],
+    "area0": 770,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      125.2,
+      86.1
+    ]
+  },
+  {
+    "cell_id": "C30",
+    "src_cid": 3045,
+    "seed_xy": [
+      348,
+      82
+    ],
+    "area0": 708,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      377.5,
+      97.3
+    ]
+  },
+  {
+    "cell_id": "C31",
+    "src_cid": 3101,
+    "seed_xy": [
+      373,
+      104
+    ],
+    "area0": 826,
+    "fate": "persist",
+    "event_frame": null,
+    "division_angle_deg": null,
+    "event_xy": null,
+    "final_xy": [
+      398.3,
+      124.2
+    ]
+  },
+  {
+    "cell_id": "C32",
+    "src_cid": 3694,
+    "seed_xy": [
+      573,
+      327
+    ],
+    "area0": 640,
+    "fate": "divide",
+    "event_frame": 12,
+    "division_angle_deg": 77.21,
+    "event_xy": null,
+    "final_xy": null
+  }
+]

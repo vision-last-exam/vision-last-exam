@@ -1,0 +1,24 @@
+Source Dataset Notice
+=====================
+
+Media in `environment/assets/` is derived from:
+
+  Epithelium movies with curated segmentation and tracks - Dataset for EpiCure
+  (Institut Pasteur, Zenodo record 20607705).
+  DOI: https://doi.org/10.5281/zenodo.20607705
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Derivations applied:
+- Sixty-frame 700x700 spatial crop (frames 0..59, y=1150..1850, x=1150..1850) of the
+  Drosophila notum E-cadherin live confocal microscopy movie (`notumMovie/Ecad.tif`),
+  normalized per frame and encoded silently (`-an`, stripped metadata) as `notum.mp4`.
+- Seed coordinates (`seeds.json`) and curated three-way cell fate ground truth
+  (`tests/gt.json`) are derived directly from the published expert-curated segmentation
+  labels (`Ecad_labels.tif`) and division lineage graph (`Ecad_epidata.pkl`).
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+----------------------------------------------------------
+You are free to share and adapt the material for any purpose, even commercially,
+provided appropriate credit is given, a link to the license is provided, and changes
+are indicated. Full license text:
+https://creativecommons.org/licenses/by/4.0/legalcode

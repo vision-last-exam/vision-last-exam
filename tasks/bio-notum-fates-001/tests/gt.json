@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "n_frames": 60,
+  "tolerances": {
+    "divide_frame": 2,
+    "division_angle_deg": 15.0,
+    "extrude_frame": 3,
+    "extrude_xy_px": 12.0,
+    "final_xy_px": 12.0
+  },
+  "cells": {
+    "C01": {
+      "fate": "extrude",
+      "event_frame": 48,
+      "division_angle_deg": null,
+      "event_xy": [
+        552.0,
+        252.8
+      ],
+      "final_xy": null
+    },
+    "C02": {
+      "fate": "extrude",
+      "event_frame": 32,
+      "division_angle_deg": null,
+      "event_xy": [
+        586.7,
+        179.7
+      ],
+      "final_xy": null
+    },
+    "C03": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        200.6,
+        80.8
+      ]
+    },
+    "C04": {
+      "fate": "divide",
+      "event_frame": 41,
+      "division_angle_deg": 179.77,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C05": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        307.5,
+        92.4
+      ]
+    },
+    "C06": {
+      "fate": "divide",
+      "event_frame": 43,
+      "division_angle_deg": 104.78,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C07": {
+      "fate": "divide",
+      "event_frame": 5,
+      "division_angle_deg": 41.63,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C08": {
+      "fate": "divide",
+      "event_frame": 51,
+      "division_angle_deg": 111.94,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C09": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        367.1,
+        133.4
+      ]
+    },
+    "C10": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        406.9,
+        83.7
+      ]
+    },
+    "C11": {
+      "fate": "divide",
+      "event_frame": 43,
+      "division_angle_deg": 87.23,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C12": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        173.2,
+        70.8
+      ]
+    },
+    "C13": {
+      "fate": "extrude",
+      "event_frame": 33,
+      "division_angle_deg": null,
+      "event_xy": [
+        639.5,
+        396.1
+      ],
+      "final_xy": null
+    },
+    "C14": {
+      "fate": "divide",
+      "event_frame": 52,
+      "division_angle_deg": 62.54,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C15": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        179.4,
+        101.2
+      ]
+    },
+    "C16": {
+      "fate": "extrude",
+      "event_frame": 26,
+      "division_angle_deg": null,
+      "event_xy": [
+        554.3,
+        127.2
+      ],
+      "final_xy": null
+    },
+    "C17": {
+      "fate": "divide",
+      "event_frame": 51,
+      "division_angle_deg": 175.17,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C18": {
+      "fate": "divide",
+      "event_frame": 8,
+      "division_angle_deg": 39.01,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C19": {
+      "fate": "divide",
+      "event_frame": 6,
+      "division_angle_deg": 82.88,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C20": {
+      "fate": "extrude",
+      "event_frame": 22,
+      "division_angle_deg": null,
+      "event_xy": [
+        605.6,
+        302.2
+      ],
+      "final_xy": null
+    },
+    "C21": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        498.5,
+        112.3
+      ]
+    },
+    "C22": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        539.0,
+        117.7
+      ]
+    },
+    "C23": {
+      "fate": "divide",
+      "event_frame": 13,
+      "division_angle_deg": 54.53,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C24": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        99.0,
+        79.2
+      ]
+    },
+    "C25": {
+      "fate": "divide",
+      "event_frame": 17,
+      "division_angle_deg": 75.36,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C26": {
+      "fate": "divide",
+      "event_frame": 33,
+      "division_angle_deg": 87.12,
+      "event_xy": null,
+      "final_xy": null
+    },
+    "C27": {
+      "fate": "extrude",
+      "event_frame": 52,
+      "division_angle_deg": null,
+      "event_xy": [
+        623.9,
+        183.1
+      ],
+      "final_xy": null
+    },
+    "C28": {
+      "fate": "extrude",
+      "event_frame": 32,
+      "division_angle_deg": null,
+      "event_xy": [
+        534.3,
+        222.8
+      ],
+      "final_xy": null
+    },
+    "C29": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        125.2,
+        86.1
+      ]
+    },
+    "C30": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        377.5,
+        97.3
+      ]
+    },
+    "C31": {
+      "fate": "persist",
+      "event_frame": null,
+      "division_angle_deg": null,
+      "event_xy": null,
+      "final_xy": [
+        398.3,
+        124.2
+      ]
+    },
+    "C32": {
+      "fate": "divide",
+      "event_frame": 12,
+      "division_angle_deg": 77.21,
+      "event_xy": null,
+      "final_xy": null
+    }
+  }
+}

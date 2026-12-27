@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-notum-fates-001"
+version = "0.1.0"
+description = "Track thirty-two seeded cells across sixty live confocal frames of a flowing confluent Drosophila notum epithelium, classifying mitotic division, apoptotic extrusion, and persistence while recovering event timing, division axis, and displaced coordinates."
+keywords = ["vle", "biology", "microscopy", "mitosis", "extrusion", "epithelium", "cell fate"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.20607705"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "700x700"
+video_fps = 6
+video_duration_sec = 10
+reward_rule = "Binary 1 iff all 32 seeded cells match exact three-way fate (divide, extrude, persist) within 2 frames and 15 deg for divisions, 3 frames and 12 px for extrusions, and 12 px final centroid distance for persisting cells; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
