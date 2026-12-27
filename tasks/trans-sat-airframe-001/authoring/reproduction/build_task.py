@@ -4,9 +4,11 @@
 Usage:
     python3 build_task.py --rareplanes-dir /path/to/rareplanes --out-dir /path/to/task_out
 
-Expected layout inside --rareplanes-dir (downloaded from `dronefreak/RarePlanes` on Hugging Face):
+Expected layout inside --rareplanes-dir (downloaded from `dronefreak/RarePlanes` on Hugging Face;
+either the repository root with `data/` or the `data/` directory itself):
     annotations/train.json, annotations/valid.json, annotations/test.json
     images/train/*.png, images/valid/*.png, images/test/*.png
+    (or data/annotations/*.json and data/images/<split>/*.png)
 """
 import argparse
 import json
@@ -27,6 +29,8 @@ def main():
     for split in ("train", "valid", "test"):
         ann_file = args.rareplanes_dir / "annotations" / f"{split}.json"
         if not ann_file.exists():
+            ann_file = args.rareplanes_dir / "data" / "annotations" / f"{split}.json"
+        if not ann_file.exists():
             ann_file = args.rareplanes_dir / f"{split}.json"
         if not ann_file.exists():
             continue
@@ -46,6 +50,8 @@ def main():
         split = item["split"]
         fn = item["file"]
         src_img = args.rareplanes_dir / "images" / split / fn
+        if not src_img.exists():
+            src_img = args.rareplanes_dir / "data" / "images" / split / fn
         if not src_img.exists():
             src_img = args.rareplanes_dir / "curated_pool" / fn
         im = cv2.imread(str(src_img))
@@ -79,8 +85,7 @@ def main():
         "wingspan_ratio_abs_tol": 0.25,
         "wingspan_ratio_rel_tol": 0.15,
         "tiles": gt_tiles,
-    }, indent=2) + "
-", encoding="utf-8")
+    }, indent=2) + "\n", encoding="utf-8")
     print(f"Reproduced {len(gt_tiles)} tiles into {args.out_dir}")
 
 

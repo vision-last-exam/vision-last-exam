@@ -1,6 +1,6 @@
 {
-  "passed": 18,
-  "total": 18,
+  "passed": 29,
+  "total": 29,
   "cases": [
     {
       "case": "oracle_valid",
@@ -123,6 +123,83 @@
     },
     {
       "case": "ratio_just_outside_fail",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "tile_08_exact_85pct_pass",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "tile_08_exact_115pct_pass",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "tile_08_just_below_85pct_fail",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "tile_08_just_above_115pct_fail",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "tile_08_point_right_edge_exact_15px_pass",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "tile_08_point_right_edge_outside_fail",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "tile_08_point_pythagorean_exact_15px_pass",
+      "expected_reward": 1,
+      "actual_reward": 1,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "oversized_int_wingspan_ratio",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "oversized_int_point_coord",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "oversized_int_aircraft_count",
+      "expected_reward": 0,
+      "actual_reward": 0,
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "case": "oversized_float_exponent_wingspan_ratio",
       "expected_reward": 0,
       "actual_reward": 0,
       "exit_code": 0,
