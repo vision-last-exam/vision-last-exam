@@ -7,9 +7,6 @@ from pathlib import Path
 import stat
 
 
-MAX_BYTES = 1024 * 1024
-
-
 class InvalidAnswer(ValueError):
     """Messages are fixed strings, never supplied IDs or reference values."""
 
@@ -57,11 +54,13 @@ def load(path):
     with open(path, "rb", opener=open_input) as file:
         if not stat.S_ISREG(os.fstat(file.fileno()).st_mode):
             raise InvalidAnswer("Expected a regular file.")
-        raw = file.read(MAX_BYTES + 1)
-    if len(raw) > MAX_BYTES:
-        raise InvalidAnswer("File exceeds 1 MiB.")
+        raw = file.read()
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        raise InvalidAnswer("Invalid UTF-8 JSON.") from None
     data = json.loads(
-        raw.decode("utf-8"),
+        text,
         object_pairs_hook=unique_object,
         parse_int=reject_number,
         parse_float=reject_number,

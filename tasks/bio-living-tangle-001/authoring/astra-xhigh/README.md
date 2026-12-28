@@ -1,6 +1,6 @@
 # Frontier self-evaluation
 
-GPT-6.3 Astra (`gpt-6.3-astra`, xhigh) received **reward 1** on the unchanged task. The [Harbor verifier report](report.json) records a valid submission with all 36 clips, 121 pairs and 67 singletons correct. The oracle scored 1 and the empty control scored 0.
+GPT-6.3 Astra (`gpt-6.3-astra`, xhigh) received **reward 1** on the original submission (`ab40ccf`). The [Harbor verifier report](report.json) records a valid submission with all 36 clips, 121 pairs and 67 singletons correct. The oracle scored 1 and the empty control scored 0. The subsequent revision clarified the source of the marks, removed the answer size limit and made UTF-8 error handling explicit. The images, coordinates and reference partition are unchanged. The model was not rerun.
 
 ## Conditions
 

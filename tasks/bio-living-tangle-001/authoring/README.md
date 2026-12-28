@@ -8,9 +8,24 @@ Track the image patches around each mark in both directions from frame 05 throug
 
 D03 Life Sciences & Agri-Food, II. Hyper-Capacity, ordered multi-image input. The primary challenge is resolving the ownership of many indistinguishable moving strands which overlap in projection. A probe is a location inside a body, and two probes on that body may be separated by multiple contacts. Individual bodies may also have only one mark or no marks.
 
-The materials are from Alonso and Kirkegaard, [experimental archive](https://zenodo.org/records/8093305), CC BY 4.0. See the [publication](https://doi.org/10.1038/s42003-023-05098-1) and [attribution and license](../NOTICE). Only `labeled_data.zip` was used. There are no synthetic frames, generated images, model predictions or recovered head/tail labels. The reference is the research group's manual delineation of each individual at frame 05. There is no claim of a separate physical identity sensor or of hand annotation at every time step.
+Alonso and Kirkegaard published the experimental evaluation set in [Zenodo 8093305, v1.0](https://zenodo.org/records/8093305) under [CC BY 4.0](../NOTICE). They manually traced individual centerlines for the quantitative evaluation in [Fig. 4 of their study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10356847/#Fig4). The archive specifies that `labeled_data/labels.json` applies to frame 05. We use only `labeled_data.zip` (57,460,548 bytes, Zenodo MD5 `100fe44d8b5d5d6864f4f995ffe817e4`).
+
+### How to recover every group from the source
+
+The quantity graded is **which marks came from the same recorded centerline**. The sampler retained the source array index when it generated each mark, before the multi-frame screening step. The source key is the pair `(section, spline_index)` in `labels.json`. Indices are local to a section. Screening could exclude groups but could never reassign a mark to another centerline.
+
+1. [replay_marks.py](replay_marks.py) checks the archive SHA-256 and repeats the original sampling in sorted section order with NumPy seed 963. It visits excluded sections too, recovering the initial 767 marks in 43 sections. It needs neither the original selection log nor the grading file to compute memberships.
+2. For each clip, [sections.json](sections.json) selects the source section. Each published coordinate matches exactly one sampled integer coordinate there. [marks.csv](marks.csv) gives the full record for all 309 marks. Entry `splines[spline_index]` uses zero-based indexing. Interpolate its vertices linearly at `sample_index / 120` of total arc length, measured from the first vertex, and round each coordinate to the nearest pixel.
+3. Group by source key within the clip. Two retained marks give a pair and one gives a singleton. The replay also checks that every retained group contains all the original candidates from that centerline. It reconstructs 121 pairs and 67 singletons across 36 clips before comparing with [gt.json](../tests/gt.json).
+4. As a separate check, [verify_source.py](verify_source.py) compares all 396 PNGs byte for byte and projects each point onto every original polyline in its section. The nearest line agrees with the generating index for all 309 marks. The image-only replay below checks whether the grouping can be recovered without access to either record.
+
+For example, C07 P04 and P07 come from samples 36 and 106 of entry 12. In C36 the same two local IDs come from entries 1 and 13. This difference is recorded at generation time even though the two pixel distances are identical.
+
+The record establishes sample origin exactly. The underlying centerlines are human tracings and can contain errors at crossings. Neither geometric projection nor agreement between image methods independently measures physical identity. The task requires no persistent identity across frames.
 
 [sections.json](sections.json) identifies the unmodified source frames for each renamed clip. The 36 crops cover 22 recording/time combinations from 4 recordings, so they are not 36 independent experiments. The original publication addresses dense spline detection. Here the output is a partition of sparse marks into pairs and singletons. In `bio-cell-tracking-001` and [PR 317](https://github.com/vision-last-exam/vision-last-exam/pull/317), the solver follows known individuals through time. [PR 345](https://github.com/vision-last-exam/vision-last-exam/pull/345) asks for vessel roots and path lengths from fundus photographs. In Living tangles, the solver uses motion before and after a contact to decide how many different individuals the marks represent at a single instant.
+
+All 396 PNGs have distinct SHA-256 digests. For the 26 pairs of crops with overlapping time windows in the same recording, the source `origins` differ by at least 284 pixels along at least one axis. Each crop is 256 pixels wide and high. These checks rule out duplicate files and overlapping crop boxes at the recorded origins. They do not establish biological independence.
 
 ## Construction and exclusions
 
@@ -62,16 +77,18 @@ At frame 05, 41 positive links lack an unbranched medial path at two or more cut
 
 ## Offline reproduction
 
-Use Python 3.11 without optimization. The source check uses only the standard library. The full audit also uses NumPy, SciPy, Pillow and scikit-image. The local audit used versions 1.24.2, 1.14.0, 10.2.0 and 0.20.0 respectively. The task image needs only the dependencies of the reciprocal tracer.
+Use Python 3.11 without optimization. The projection check and verifier test use only the standard library. The sampler replay used NumPy 1.26.4, SciPy 1.14.0 and Pillow 10.2.0. The full image audit also uses scikit-image 0.20.0. The task image needs only the dependencies of the reciprocal tracer.
 
 Run from the task root. Supply a new output directory outside the task.
 
 ```bash
-python -I -B authoring/verify_source.py /path/to/labeled_data.zip
-python -I -B authoring/audit.py environment/assets /path/to/new-directory
+python -I -B authoring/replay_marks.py /path/to/labeled_data.zip --output /tmp/source-replay
+python -I -B authoring/verify_source.py /path/to/labeled_data.zip --output /tmp/source-replay/projections.json
+python -I -B authoring/audit.py environment/assets /tmp/image-replay
+python -I -B authoring/test_verifier.py
 ```
 
-The first command verifies the bytes of every image and reconstructs memberships from the nearest segments of the original polylines before comparing them with the grading reference. The second reads only the task inputs and the analysis code. It emits a new partition and certificate. Compare those JSON values with `tests/gt.json` and `authoring/certificate.json` after the run.
+Use fresh output directories for the sampler and image runs. The sampler checks its reconstructed CSV and partition against the committed files. The projection check emits per-mark indices and distances. The image run reads only task inputs and analysis code. Compare its `answer.json` and `certificate.json` with `tests/gt.json` and `authoring/certificate.json`. The last command tests the verifier in a temporary directory.
 
 ## Frontier self-evaluation and AI assistance
 
