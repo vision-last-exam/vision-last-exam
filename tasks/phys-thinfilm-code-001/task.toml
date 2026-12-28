@@ -12,7 +12,7 @@ keywords = ["vle", "micro-perception", "thin-film", "interference", "physics", "
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
-domain = "D10 Physical Sciences & Engineering"
+domain = "D01 Physical Sciences"
 capability = "I. Micro-Perception"
 modality = "multi_image"
 source_platform = "zenodo.org"

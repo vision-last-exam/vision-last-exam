@@ -12,7 +12,7 @@ Follow the quantitative method used for this dataset:
 
 - Read the pixel's 8-bit sRGB colour.
 - Convert sRGB (IEC 61966-2-1, D65 white point) to CIELAB.
-- For each model row, compute the Euclidean distance using **only the a\* and b\* coordinates** (ignore L\*).
+- For each model row, compute the Euclidean distance using **only the a* and b* coordinates** (ignore L*).
 - Choose the row with the minimum distance; its row index is the estimated thickness in nm.
 
 Write `/workspace/answer.json`:
