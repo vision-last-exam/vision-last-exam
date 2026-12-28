@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Solvability check for ind-cipher-wheel-count-001.
 
-Reads the 419 real lossless CT slices from environment/assets/cipher_slices/,
-forms the volume V[slice, row, col], and detects the six cipher-wheel planes
-along the column axis by the angular periodicity of their radial division
-ticks. Prints the recovered wheel counts and verifies them against
-tests/gt.json.
+Reads the 419 real lossless CT PNG slices, forms V[slice, row, column], and
+detects the six coaxial wheel planes along the column axis solely from the
+angular periodicity of their radial tick marks. No prior wheel-size list or
+prompt knowledge is used: peaks are searched over k = 20..50 independently at
+every column, then grouped into contiguous wheel intervals.
+
+Prints the recovered counts and verifies them against tests/gt.json.
 """
 import json
 import sys
@@ -26,7 +28,7 @@ def load_volume(slices_dir: Path) -> np.ndarray:
 
 
 def tick_spectrum(face: np.ndarray):
-    """Return (dominant_division_count, prominence) for one wheel-plane column."""
+    """Return (dominant division count, peak prominence) for one column slice."""
     lo, hi = np.percentile(face, [1, 99.7])
     img = np.clip((face - lo) / max(1.0, hi - lo), 0.0, 1.0).astype(np.float32)
     cy, cx = 209.0, 209.0
@@ -54,9 +56,8 @@ def recover_counts(volume: np.ndarray):
     scores = [tick_spectrum(volume[:, :, x]) for x in range(volume.shape[2])]
     groups = []
     current = []
-    allowed = (25, 26, 29, 31, 34, 37, 38, 41, 42, 43, 46, 47)
     for x, (k, prom) in enumerate(scores):
-        if prom > 1.8 and k in allowed:
+        if prom > 1.8:
             if current and x - current[-1][0] > 4:
                 groups.append(current)
                 current = []
@@ -68,22 +69,28 @@ def recover_counts(volume: np.ndarray):
         groups.append(current)
     assert len(groups) == 6, [len(g) for g in groups]
     result = []
+    intervals = []
     for group in groups:
         ks = [k for _, k, _ in group]
-        result.append(max(set(ks), key=ks.count))
-    return result
+        dominant = max(set(ks), key=ks.count)
+        result.append(dominant)
+        intervals.append((group[0][0], group[-1][0], dominant))
+    return result, intervals
 
 
 def main():
     task = Path(__file__).resolve().parent.parent
     vol = load_volume(task / 'environment' / 'assets' / 'cipher_slices')
-    counts = recover_counts(vol)
+    counts, intervals = recover_counts(vol)
     gt = json.loads((task / 'tests' / 'gt.json').read_text())['expected_counts']
-    print('volume', vol.shape, 'recovered_counts', counts, 'gt', gt)
+    print('volume', vol.shape)
+    for lo, hi, k in intervals:
+        print(f'column interval x={lo}..{hi} -> {k} radial ticks (prominence > 1.8)')
+    print('recovered_counts', counts, 'gt', gt)
     if counts != gt:
         print('MISMATCH', file=sys.stderr)
         return 1
-    print('OK: all six wheel division counts recovered from real CT ticks')
+    print('OK: all six tick counts recovered directly from CT pixels without any prior size list')
     return 0
 
 

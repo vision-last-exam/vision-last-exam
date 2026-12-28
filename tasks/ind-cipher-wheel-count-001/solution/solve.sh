@@ -6,6 +6,6 @@ mkdir -p "$workspace"
 
 cat <<'EOF' > "$workspace/answer.json"
 {
-  "wheel_counts": [29, 31, 37, 41, 43, 47]
+  "wheel_ticks": [29, 31, 37, 41, 43, 47]
 }
 EOF
