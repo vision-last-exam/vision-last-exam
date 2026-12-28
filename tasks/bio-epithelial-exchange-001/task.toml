@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-epithelial-exchange-001"
+version = "0.7.0"
+description = "Match anonymous cell observations to undated intercellular distance records and reconstruct changing junction rings around probed epithelial cells."
+keywords = ["vle", "bio", "epithelial-junctions", "neighbor-exchange", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.22760592, Ecd_20150608_P1, original.png, 000-031"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "877x765"
+reward_rule = "Exact binary reward for every focal ID, three complete junction rings and the first frame of every participating pair record per query. Triple order within a ring and the order of the first two IDs of each triple are immaterial."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

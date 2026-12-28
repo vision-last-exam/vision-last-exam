@@ -1,0 +1,970 @@
+{
+  "Q01": {
+    "raw_id": 8802756,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          4,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          2,
+          1
+        ],
+        "size": 8
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          2
+        ],
+        "size": 8
+      },
+      {
+        "minimum_chain": [
+          3,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          2,
+          2
+        ],
+        "size": 7
+      }
+    ]
+  },
+  "Q02": {
+    "raw_id": 8405154,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          3,
+          5
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          2
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q03": {
+    "raw_id": 8987525,
+    "windows": [
+      {
+        "minimum_chain": [
+          2,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          2
+        ],
+        "size": 5
+      }
+    ]
+  },
+  "Q04": {
+    "raw_id": 12888853,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          2,
+          3
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 7
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 7
+      }
+    ]
+  },
+  "Q05": {
+    "raw_id": 7555513,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          4,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          2,
+          1
+        ],
+        "size": 7
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 7
+      }
+    ]
+  },
+  "Q06": {
+    "raw_id": 3845369,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          5,
+          5,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          3,
+          5
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 5
+      }
+    ]
+  },
+  "Q07": {
+    "raw_id": 5326843,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          4,
+          5
+        ],
+        "minimum_separators": [
+          2,
+          3,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          4,
+          3,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q08": {
+    "raw_id": 4318933,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          5,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          2
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          3,
+          2
+        ],
+        "size": 5
+      }
+    ]
+  },
+  "Q09": {
+    "raw_id": 785740,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          4,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          2,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          2
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          4,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q10": {
+    "raw_id": 12805661,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          2
+        ],
+        "size": 8
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 7
+      },
+      {
+        "minimum_chain": [
+          4,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 7
+      }
+    ]
+  },
+  "Q11": {
+    "raw_id": 7997163,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          4,
+          2
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 4
+      },
+      {
+        "minimum_chain": [
+          3,
+          2,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          2
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          4,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          3,
+          3
+        ],
+        "size": 5
+      }
+    ]
+  },
+  "Q12": {
+    "raw_id": 2197614,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          2
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          3,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          2
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          2
+        ],
+        "size": 5
+      }
+    ]
+  },
+  "Q13": {
+    "raw_id": 15227543,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 7
+      },
+      {
+        "minimum_chain": [
+          5,
+          5,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          2
+        ],
+        "size": 7
+      },
+      {
+        "minimum_chain": [
+          5,
+          4,
+          5
+        ],
+        "minimum_separators": [
+          3,
+          2,
+          2
+        ],
+        "size": 7
+      }
+    ]
+  },
+  "Q14": {
+    "raw_id": 14918646,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 8
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 8
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q15": {
+    "raw_id": 4792278,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 7
+      },
+      {
+        "minimum_chain": [
+          3,
+          2,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 7
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 8
+      }
+    ]
+  },
+  "Q16": {
+    "raw_id": 12795388,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q17": {
+    "raw_id": 14706474,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          4,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          2,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q18": {
+    "raw_id": 15362068,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          5,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          3
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          4,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          2
+        ],
+        "size": 5
+      }
+    ]
+  },
+  "Q19": {
+    "raw_id": 3862242,
+    "windows": [
+      {
+        "minimum_chain": [
+          3,
+          2,
+          4
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          2,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q20": {
+    "raw_id": 266846,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          2,
+          1,
+          2
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 4
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 4
+      }
+    ]
+  },
+  "Q21": {
+    "raw_id": 3728901,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          1
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          2,
+          3,
+          3
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  },
+  "Q22": {
+    "raw_id": 4765021,
+    "windows": [
+      {
+        "minimum_chain": [
+          4,
+          4,
+          4
+        ],
+        "minimum_separators": [
+          2,
+          2,
+          2
+        ],
+        "size": 5
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      },
+      {
+        "minimum_chain": [
+          3,
+          3,
+          2
+        ],
+        "minimum_separators": [
+          1,
+          1,
+          1
+        ],
+        "size": 6
+      }
+    ]
+  }
+}
