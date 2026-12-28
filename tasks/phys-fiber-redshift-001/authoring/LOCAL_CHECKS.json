@@ -1,0 +1,147 @@
+{
+  "base": "c956c4bebc4076f16bf666d3d976d71d2decc42e",
+  "validator_errors": 0,
+  "environment": "Harbor 0.31.0, Docker 29.10.2, Linux arm64",
+  "scope": "Pre-packaging runs; checksums cover the submitted files outside authoring. Only a trailing blank line in NOTICE was removed after these runs; no input, solution or verifier changed.",
+  "trials": [
+    {
+      "agent": "oracle",
+      "trial_id": "736fb826-1f60-490b-bbb2-35e17e0fe6c2",
+      "started_at": "2026-12-28T05:35:02.518519Z",
+      "finished_at": "2026-12-28T05:35:18.635643Z",
+      "reward": 1.0,
+      "exception": null
+    },
+    {
+      "agent": "nop",
+      "trial_id": "c66041e7-195b-4ae7-9b0e-c327c8957829",
+      "started_at": "2026-12-28T05:35:23.195016Z",
+      "finished_at": "2026-12-28T05:35:35.794193Z",
+      "reward": 0.0,
+      "exception": null
+    },
+    {
+      "agent": "ide-blind",
+      "trial_id": "a5faa635-3a3c-450b-93c5-c7b6e0e8d4fb",
+      "started_at": "2026-12-28T05:35:02.517403Z",
+      "finished_at": "2026-12-28T05:37:00.815807Z",
+      "reward": 1.0,
+      "exception": null
+    }
+  ],
+  "blind": {
+    "model": "GPT-6.3 Astra (inherited IDE model; effort unverified)",
+    "network": "none",
+    "web_policy": "no search tool in adapter; external IDE tools prohibited by protocol",
+    "prompt_sha256": "6b9a6029954f2556212d3532f28335dc8bacfbf6698dafc458e66d8be2226fc4",
+    "public_files": 16,
+    "command_count_excluding_submit": 15,
+    "answer_sha256": "5fb5a79cb93cc9ab3cbbe24cd1c678f1c8450d959efa99d817236c8960716953",
+    "reward": 1.0,
+    "replay_reward": 1.0
+  },
+  "checks": {
+    "control": {
+      "exit": 0,
+      "reward": "1",
+      "report": true
+    },
+    "absent": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "empty": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "utf8": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "syntax": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "null": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "list": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "blank": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "extra": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "missing_member": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "wrong_type": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "duplicate": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "space_alias": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "nan": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "inf": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    }
+  },
+  "runtime_sha256": {
+    "NOTICE": "8430b389f9757cdf5cebc971c728dd4fd1042b31a35e6bff949c59138d7d2b96",
+    "environment/Dockerfile": "e3817505f45326484a7637f41d06622b6f391796de95a6ebfc50582d2c87a3db",
+    "environment/assets/A_b_arc.png": "2181869cacb0cb6766338f8482527aa6d6308edbccf42d3558c57202a8fa209b",
+    "environment/assets/A_b_sky.png": "f2c129cfe2f6e5321bf746be2b51ef4ac08c212f793b5dceb4c80c59e0424989",
+    "environment/assets/A_r_arc.png": "d99e660d9eaf79dd72db573090c55d28cc640a63bbaa22be2e92fbf5a4b20ce2",
+    "environment/assets/A_r_sky.png": "88f035321405344a572a674831663bb3b9b33e856beb905298fae735761bd504",
+    "environment/assets/B_b_arc.png": "1579a8924a9e16e7e768cfaf6c5aaaf4841a2758f2053c5bb0b6ab728cc20554",
+    "environment/assets/B_b_sky.png": "b8800f2a267a2ef8937de6da66a632ec757affd799b8a0a6674607c572367d4f",
+    "environment/assets/B_r_arc.png": "bcdb539f5a6eff0cd2a717d0a34776456b3d04a606be88e58716b6e42e3022d9",
+    "environment/assets/B_r_sky.png": "6ec7fa8c7a80874855d195d0b49a026104b10ad0878b17fa89bccacd9d332a86",
+    "environment/assets/C_b_arc.png": "0c4d0f682d3791d3f44ee08264e7e6ba59490d287be8e7eee6fba0ae15471ad0",
+    "environment/assets/C_b_sky.png": "7e661bb8ccd084fa56c656eed311ce97e298b8252b0c4b8ced8e79ae2a43f6d7",
+    "environment/assets/C_r_arc.png": "5de621694952f5132cd313f1574f12e8e0bd1f4fcf254eb485dbb1d783cb1945",
+    "environment/assets/C_r_sky.png": "7c691ab5017c1ed3ee25142c4c7dfba09b416a821c6fc8214420bccb9e95ee92",
+    "environment/assets/D_b_arc.png": "9a7f243451af0be4145dc5cf2f97e37a865eb4b1c61d65e2a925b86bf722ba1f",
+    "environment/assets/D_b_sky.png": "d0252d6ed9bb39e26fb61bb37fd0174337abdc022c6aa6ca252ba2ade5a9a841",
+    "environment/assets/D_r_arc.png": "8d63b6b946f75e7f9903a805293dd5ac1aa6279f6307e2e5f30ce927142c556f",
+    "environment/assets/D_r_sky.png": "aecec085be80e28a135d450db66b7558e66fd02316a4531c69598a4baa7791f1",
+    "instruction.md": "6b9a6029954f2556212d3532f28335dc8bacfbf6698dafc458e66d8be2226fc4",
+    "solution/invert.py": "9abd8e48b9f46ff43b51084a7734247a6f169bbc9e88df69a08333a120ec3c06",
+    "solution/solve.sh": "9432090d32513b0270df4df3284d420c558edf98a0a9251e4101bf69bfba905c",
+    "task.toml": "310f665c6494baf6d83de80be717ac5d479a8ca4552332820c9b9340acd4b4f3",
+    "tests/evaluate.py": "eddbb1ff09c97962a5b06786e7c94f16fa51c6adfc9fb252c4fed381d95a3865",
+    "tests/gt.json": "bd16326f7a666a98d76ff918ef8e6c7faa6dc2615ee577430d3bdd94931a7776",
+    "tests/test.sh": "2801015014f912d1e00e748f3db9f99824be3ca7acccd4a6410ba0136fcda838"
+  }
+}

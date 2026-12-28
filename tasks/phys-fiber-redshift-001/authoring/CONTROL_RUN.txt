@@ -1,0 +1,20 @@
+Linux-7.0.0-48-generic-aarch64-with-glibc2.41 2.2.6 1.15.3 11.2.1
+16 PNGs, IHDR/IDAT/IEND only, 24158319 bytes
+nop=0 oracle=1; max |dz|=0.00028273963507165 median=0.00007371543300611
+25 malformed/wrong inputs and 6 precision checks passed
+text only: prior midpoint: 0/24, reward=0
+cyclic fiber reassignment: 0/24, reward=0
+smallest separated peak gap=1.74301 on B22; runner z=0.33645
+minimum gap outside acceptance=0.25368 on C05
+stellar winners=11; 43/66 individual central samples below one local scale in magnitude
+emission: 15/24, reward=0
+absorption: 12/24, reward=0
+blue: 20/24, reward=0
+red: 12/24, reward=0
+scrambled: 0/24, reward=0
+strongest-is-OIII: 2/24, reward=0
+straight: 12/24, reward=0
+linear: 0/24, reward=0
+unmasked: 18/24, reward=0
+raw: 13/24, reward=0
+12-bit: 24/24, reward=1

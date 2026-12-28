@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-fiber-redshift-001"
+version = "0.1.0"
+description = "Recover galaxy redshifts from two-arm fiber spectrograph CCD exposures and comparison-lamp images."
+keywords = ["vle", "D01", "phys", "optical-spectroscopy", "redshift", "wavelength-calibration"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+audio_removed = true
+image_count = 16
+image_resolution = "216x3840"
+source_platform = "Dark Energy Spectroscopic Instrument public data archive"
+source_id = "DESI DR1 iron, 20210507, b0 and r0, exposures 87539 and 87599"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+reward_rule = "1 iff the exact 24-key object contains only finite numeric redshifts and every absolute error is at most 0.00060; otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"
