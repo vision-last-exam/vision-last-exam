@@ -17,16 +17,7 @@ Determine the exact 1-to-1 correspondence between every sheet-music system (`sco
 
 Write your final answer to `/workspace/answer.json` as strict UTF-8 JSON containing **only** the top-level key `"matches"`, mapping each score ID (`"score_01"` through `"score_30"`) to its unique matching clip ID (`"clip_01"` through `"clip_30"`). Every clip ID must appear **exactly once** (valid bijection). Reject duplicate or whitespace-colliding keys, `NaN`, and `Infinity`.
 
-Illustrative schema example (placeholder values only):
-
-```json
-{
-  "matches": {
-    "score_01": "clip_17",
-    "score_02": "clip_04"
-  }
-}
-```
+Use a regular file no larger than 1 MiB. Use file stems as IDs: no paths or extensions.
 
 ## Scoring
 
