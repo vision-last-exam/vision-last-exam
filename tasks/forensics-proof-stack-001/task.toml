@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/forensics-proof-stack-001"
+version = "1.0.0"
+description = "Recover the loading history of four-plane transmission proofs from microscopic differences among repeated printed figures, with no unmixed exemplars."
+keywords = ["vle", "forensics", "typography", "parallax", "transmission", "document examination"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Internet Archive"
+source_id = "handbookofmathem00abra, leaves 0161 and 0163-0165; controlled oblique proof composites"
+source_license = "Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 20
+image_resolution = "96x534"
+reward_rule = "Binary: exactly all 20 ordered film histories, with strict JSON object schema."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,17 @@
+sha256:5b9c9bb1f1c306dd0ac521a911031aed06e8ac07272f58008824beccd831bb5e
+Linux-7.0.0-48-generic-aarch64-with-glibc2.41 2.2.6 1.15.3 11.2.1
+nop=0, oracle=1, reordered=1, rejected malformed/wrong: 51
+text-only cyclic design=0
+three independent bijections placements 32 /60, histories 2 /20
+six links, local placements 30 /60, histories 9 /20
+without pair exclusion, modal LP placements 38 /60, histories 9 /20
+unwhitened, modal LP placements 27 /60, histories 4 /20
+mirrored illumination placements 0 /60, histories 0 /20
+shuffled proof labels placements 4 /60, histories 0 /20
+mean type with fresh noise placements 0 /60, histories 0 /20
+full: true 21.797782, other <= 21.528261, gap >= 0.269521
+top: true 20.284346, other <= 20.199856, gap >= 0.084489
+bottom: true 21.980075, other <= 21.782564, gap >= 0.197511
+zero+point: true 21.662921, other <= 21.455953, gap >= 0.206968
+nine: true 21.314970, other <= 21.202158, gap >= 0.112812
+one code noise: true 21.293792, other <= 21.040625, gap >= 0.253166
