@@ -7,22 +7,22 @@ artifacts = [
 [task]
 name = "vle/art-musicbox-pins-001"
 version = "0.1.0"
-description = "Brass music-box cylinder pin decoding: back-project bright pin studs from two opposite pinhole views onto the cylinder surface, quantize to comb-tooth and 48-slot angular time coordinates, and order the earliest six notes"
-keywords = ["vle", "superhuman-vision", "music-box", "cylinder-geometry", "ray-backprojection", "mechanical-music", "art"]
+description = "Real jeweled music box medallion: localize every white hemispherical cabochon inside the raised oval border with pixel centers"
+keywords = ["vle", "micro-perception", "cabochon", "jewelry", "music-box", "museum", "art", "localization"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D10 Arts & Media"
-capability = "III. Super-Decoding"
-modality = "multi_image"
-source_platform = "synthetic_mechanics"
-source_id = "musicbox_pin_cylinder_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+capability = "I. Micro-Perception"
+modality = "single_image"
+source_platform = "clevelandart.org"
+source_id = "1925.758"
+source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 2
-image_resolution = "1600x1200"
-reward_rule = "binary pass/fail {0, 1}: 1 iff the submitted six-character hexadecimal code exactly matches ground truth (uppercase, whitespace removed)"
+image_count = 1
+image_resolution = "1020x440"
+reward_rule = "binary pass/fail {0, 1}: 1 iff count is integer 7 and seven unique predicted centers match the seven GT cabochon centers one-to-one within 15 px; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
