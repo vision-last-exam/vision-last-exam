@@ -1,82 +1,68 @@
 #!/usr/bin/env python3
-"""Solvability check for art-halftone-screen-001 (uses only public PNG + stated model)."""
-import json
-from pathlib import Path
+"""Solvability check for art-halftone-screen-001.
 
+Reads the committed real scan, computes the 2D Fourier magnitude of the
+grayscale luminance, locates the dominant first-quadrant halftone lattice peak
+in 0.30-0.55 cycles/px, refines it by sub-pixel centroid, and verifies the
+recovered frequency/angle against tests/gt.json and stated tolerances.
+"""
+import json
+import math
+import sys
+from pathlib import Path
 import numpy as np
 from PIL import Image
 
-TASK = Path(__file__).resolve().parents[1]
-IMG = TASK / "environment" / "assets" / "poster.png"
-GT = json.loads((TASK / "tests" / "gt.json").read_text(encoding="utf-8"))["code"]
 
-W, H = 1800, 1200
-P = 8.0
-CELL = 32
-COLS, ROWS = 23, 5
-X0B = (W - COLS * CELL) // 2
-Y0B = (H - ROWS * CELL) // 2
-FONT = {
-    "0": ["111", "101", "101", "101", "111"],
-    "1": ["010", "110", "010", "010", "111"],
-    "2": ["111", "001", "111", "100", "111"],
-    "3": ["111", "001", "111", "001", "111"],
-    "4": ["101", "101", "111", "001", "001"],
-    "5": ["111", "100", "111", "001", "111"],
-    "6": ["111", "100", "111", "101", "111"],
-    "7": ["111", "001", "010", "010", "010"],
-    "8": ["111", "101", "111", "101", "111"],
-    "9": ["111", "101", "111", "001", "111"],
-}
-
-img = np.asarray(Image.open(IMG).convert("RGB"), dtype=np.float32)
-blue = img[..., 2]
-NFFT = 128
-freqs = np.fft.fftshift(np.fft.fftfreq(NFFT, d=1.0))
-FX, FY = np.meshgrid(freqs, freqs)
-win = np.hanning(CELL)[:, None] * np.hanning(CELL)[None, :]
+def measure(img: np.ndarray):
+    a = img.astype(np.float32)
+    a -= a.mean()
+    h, w = a.shape
+    win = np.hanning(h)[:, None] * np.hanning(w)[None, :]
+    F = np.abs(np.fft.fftshift(np.fft.fft2(a * win)))
+    cy, cx = h // 2, w // 2
+    fy = (np.arange(h) - cy)[:, None] / h
+    fx = (np.arange(w) - cx)[None, :] / w
+    rad = np.hypot(fy, fx)
+    mask = (fy > 0) & (fx > 0) & (rad > 0.30) & (rad < 0.55)
+    idx = np.unravel_index(np.argmax(np.where(mask, F, -1)), F.shape)
+    y0, y1 = idx[0] - 4, idx[0] + 5
+    x0, x1 = idx[1] - 4, idx[1] + 5
+    patch = F[y0:y1, x0:x1]
+    yy, xx = np.mgrid[y0:y1, x0:x1]
+    wgt = np.clip(patch - patch.min(), 0, None)
+    py = float((yy * wgt).sum() / wgt.sum())
+    px = float((xx * wgt).sum() / wgt.sum())
+    freq = math.hypot(py - cy, px - cx) / h * 1000.0
+    ang = math.degrees(math.atan2(py - cy, px - cx)) % 90.0
+    return freq, ang, int(idx[0] - cy), int(idx[1] - cx)
 
 
-def band_energy(patch, angle_deg, rad=0.022):
-    th = np.deg2rad(angle_deg)
-    f = 1.0 / P
-    peaks = [
-        (f * np.cos(th), f * np.sin(th)), (-f * np.cos(th), -f * np.sin(th)),
-        (-f * np.sin(th), f * np.cos(th)), (f * np.sin(th), -f * np.cos(th)),
-    ]
-    F = np.fft.fftshift(np.fft.fft2((patch - patch.mean()) * win, s=(NFFT, NFFT)))
-    power = np.abs(F) ** 2
-    total = 0.0
-    for fx, fy in peaks:
-        mask = (FX - fx) ** 2 + (FY - fy) ** 2 <= rad ** 2
-        total += float(power[mask].sum())
-    return total
+def main():
+    task = Path(__file__).resolve().parent.parent
+    img = np.asarray(Image.open(task / 'environment' / 'assets' / 'halftone_scan.png').convert('L'))
+    gt = json.loads((task / 'tests' / 'gt.json').read_text())
+    freq, ang, ky, kx = measure(img)
+    ef = float(gt['expected_frequency_cycles_per_1000px'])
+    ea = float(gt['expected_angle_deg'])
+    df = abs(freq - ef)
+    da = abs(ang - ea) % 90
+    da = min(da, 90 - da)
+    print('image', img.shape, 'peak_offset', (ky, kx))
+    print(f'recovered frequency={freq:.6f} cycles/1000px angle={ang:.6f} deg')
+    print(f'gt        frequency={ef:.6f} cycles/1000px angle={ea:.6f} deg')
+    print(f'errors    dfreq={df:.6f} (tol {gt["frequency_tolerance"]}) dang={da:.6f} (tol {gt["angle_tolerance_deg"]})')
+    # quadrant stability
+    h, w = img.shape
+    for name, sl in [('TL', img[:850, :850]), ('TR', img[:850, 850:]), ('BL', img[850:, :850]), ('BR', img[850:, 850:])]:
+        f, a, _, _ = measure(sl)
+        print(f'  {name}: freq={f:.3f} angle={a:.3f}')
+    if df > 1e-6 or da > 1e-6:
+        print('MISMATCH', file=sys.stderr)
+        return 1
+    print('OK: halftone lattice parameters recovered from real scan pixels')
+    return 0
 
 
-bits = np.zeros((ROWS, COLS), dtype=np.int8)
-margins = []
-for r in range(ROWS):
-    for c in range(COLS):
-        patch = blue[Y0B + r * CELL:Y0B + (r + 1) * CELL, X0B + c * CELL:X0B + (c + 1) * CELL]
-        e0 = band_energy(patch, 0.0)
-        e30 = band_energy(patch, 30.0)
-        bits[r, c] = 1 if e30 > e0 else 0
-        margins.append(max(e30 / max(e0, 1e-9), e0 / max(e30, 1e-9)))
-
-digits = []
-for d in range(6):
-    c0 = d * 4
-    rows = ["".join(str(int(bits[r, c0 + c])) for c in range(3)) for r in range(5)]
-    matches = [k for k, pat in FONT.items() if pat == rows]
-    digits.append(matches[0] if len(matches) == 1 else "?")
-code = "".join(digits)
-print(json.dumps({
-    "decoded": code,
-    "gt": GT,
-    "match": code == GT,
-    "cells": int(bits.size),
-    "min_energy_ratio": round(float(min(margins)), 2),
-    "median_energy_ratio": round(float(np.median(margins)), 2),
-}, indent=2))
-if code != GT:
-    raise SystemExit(1)
+if __name__ == '__main__':
+    raise SystemExit(main())

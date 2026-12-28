@@ -1,0 +1,10 @@
+The input image `environment/assets/halftone_scan.png` is a 1700 x 1700 pixel crop (original scan coordinates x=350..2050, y=1400..3100) of a real museum photographic print:
+
+  Auguste Bert (French, active early 20th century)
+  Vaslav Nijinsky in Scheherazade, 1913
+  Halftone photogravure, image 19.3 x 13.5 cm; paper 20.5 x 14.4 cm
+  Cleveland Museum of Art, accession 2019.43, Sundry Art - Photography Fund
+  https://clevelandart.org/art/2019.43
+  Open Access status: CC0 (public-domain dedication)
+
+The crop was taken from the museum's public 2362 x 3400 print JPEG and converted losslessly to PNG; pixel values in the crop are unchanged. The crop excludes the sitter's face. No synthetic pixels, generated imagery, or LLM pseudo-labels were used.
