@@ -12,7 +12,7 @@ All 49 exposures are real photographs. For each exposure, the original 1920 × 1
 
 ## Run the checks
 
-From the task root, the following commands use the included excerpts and public panels. The first reconstructs the reference before reading the grading key. The second replays the pilot horizontal coordinates under several interpolation rules.
+From the task root, the following commands use the included excerpts and public panels. The first reconstructs the reference before reading the grading key. The second replays the pilot horizontal coordinates under several interpolation rules. For the 49 frame matches and the check against all candidate switch boxes, see the [synchronized video audit](../gps_sync/README.md).
 
 ```sh
 python -I -B authoring/validation/replay.py
@@ -35,6 +35,53 @@ With Python 3.11.8, NumPy 1.26.4, SciPy 1.14.0 and Pillow 10.2.0 linked to zlib 
 2. For each route, fit the two published rail centerlines as horizontal position versus scanline using shape-preserving cubic Hermite interpolation (PCHIP). At repeated scanlines, retain the last published control. Find the first intersection of the two inner centerlines when moving away from the near switch marker. Subtract the upper panel's crop origin and round to the nearest pixel.
 3. At each frozen survey row, evaluate both rails of the left route and then both rails of the right route. The inner two reverse their horizontal order across the crossing. The 49 camera-side and 36 farther sections all have four supported trajectories. Thirteen farther sections were omitted because of uncertain support, snow or nearby trackwork.
 4. Check the rail spacing, the marker in the restored near panel and alternative interpolation rules. The smallest adjacent spacing was 20.29 px. Relative to PCHIP, the largest horizontal change under the three pretrial checks was 4.50 px. The largest crossing shift after linear interpolation was 3.61 px. The allowed errors are 8 px horizontally and 4 px in crossing distance, both inclusive. The contrast check searches within six pixels of each known rail over a nine-row band. Its maximum ridge or trough shift of 5 px is conditional on that neighborhood.
+
+## How the limits compare with image measurements
+
+Use the [worked solution](derivation.md) as the practical benchmark for the pass limits. It reads the public panels and reaches a maximum Euclidean error of √13 = 3.60555 px on 49 crossings and a maximum horizontal error of 7 px on 340 rail centers. The inclusive limits of 4 px and 8 px leave 0.39445 px and 1 px of headroom, respectively. These margins describe this solution on these images. [Trial history](../astra-xhigh/README.md) records the versions evaluated.
+
+The reference coordinates are integer pixel centers. PCHIP gives continuous positions, which are rounded once when building the key. The verifier compares the submitted coordinates directly with this fixed key, preserving decimal precision. Rounding an individual reference coordinate can move it by up to 0.5 px, or up to √0.5 px in two dimensions. That quantization is only one contribution to measurement uncertainty.
+
+Run the following check from the task root. It recomputes the solution from the panels and compares existing readings. It makes no model calls.
+
+```sh
+python -I -B authoring/validation/observation_error.py
+```
+
+### Crossing uncertainty
+
+The X is inferred from visible rail segments on either side of a physical gap. Its position depends on how each inner rail is traced. The worked solution combines two local fits with a visual mark. Against the integer key, its median, 95th percentile and maximum distances are 1.414, 2.931 and 3.606 px. All 49 are within 4 px.
+
+To isolate sensitivity to lateral tracing error, translate each inner PCHIP curve horizontally by either +d or −d and intersect the two displaced curves locally. The four sign combinations per image cover both a shared shift and opposing shifts. Each row below uses 49 × 4 = 196 cases. The second column measures motion from the original continuous intersection. The third includes the effect of using the rounded grading key.
+
+| d per rail (px) | Largest motion (px) | Largest distance to key (px) | Outside 4 px |
+| ---: | ---: | ---: | ---: |
+| 0.5 | 0.82633 | 1.29970 | 0 |
+| 1.0 | 1.68148 | 2.05782 | 0 |
+| 1.5 | 2.57173 | 2.90366 | 0 |
+| 2.0 | 3.46133 | 3.79322 | 0 |
+| 2.5 | 4.35036 | 4.68220 | 10 |
+
+The 4 px limit covers all tested shifts through 2 px per rail, including pixel quantization. At 2.5 px some cases fail. The sweep tests a specific error model. Changes in local slope, selecting a guard rail and larger errors in snow remain possible. The image-based solution provides the direct evidence of attainable accuracy. The perturbation sizes are scenarios, not measured error bounds.
+
+### Rail-center uncertainty
+
+The [archived readings](rail_readings.csv) contain four estimates per coordinate, indexed by photo, scanline and route role. The first used local profiles and a projected-gauge adjustment. The second used the enlarged ruler in the worked solution. The third adjusted manual marks using local ridges. The fourth used a separate enlarged ruler reading. They share the same crossing estimates and count as four rail measurements only. The script checks that the second column of estimates matches the executable solution everywhere.
+
+| Reading | Median absolute error (px) | 95th percentile (px) | Maximum (px) | Within 8 px |
+| --- | ---: | ---: | ---: | ---: |
+| Profile | 1.0 | 3.0 | 9.0 | 339/340 |
+| Ruler used in solution | 1.0 | 4.0 | 7.0 | 340/340 |
+| Ridge | 0.9 | 3.7 | 13.1 | 338/340 |
+| Repeat ruler | 1.0 | 3.0 | 8.0 | 340/340 |
+
+The 8 px limit covers both complete ruler readings. The profile and ridge methods miss the left route's right rail in F09 at row 184. The ridge method also misses that rail in F49 at row 153. These observations show where localization is difficult. They do not establish a population error rate.
+
+At the 85 measured sections, the minimum separation after rounding is 20 px. Two adjacent acceptance intervals span 8 px on each side and still leave at least 4 px between them. A route swap therefore cannot be hidden by the tolerance. For discrete choices, each lower view must be used once. The [assignment check](panels.py) measures the cost increase for the best alternative pairing and orientation. [Site checks](../gps_sync/README.md) address nearby switches separately.
+
+### A boundary case
+
+For F34 the continuous PCHIP intersection is (202.11121, 70.33616). The stored pixel center is (202, 70). The [current submission](../astra-xhigh/current/answer.json) at (201.1, 74.1) is 4.19762 px from the key and 3.89731 px from the continuous point. With continuous crossing references all 49 of its crossings would pass. This is a sensitivity check on an archived answer. The reported score uses the same integer key for all photographs.
 
 ## Sensitivity of the earlier pilot failure
 

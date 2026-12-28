@@ -2,7 +2,7 @@
 
 ## Reunite the panels
 
-Compare the 24 scanlines on either side of the omitted strip. In [pair.py](pair.py), extend local edges toward the middle of the gap and correlate the resulting signatures over translations and both orientations. Check the incoming rails farther down the lower panel to distinguish reflections in snowy scenes. Maximize the joint score under a one-to-one assignment. The nine-setting cost experiment in authoring is a separate check.
+Compare the 24 scanlines on either side of the omitted strip. In [pair.py](../../solution/pair.py), extend local edges toward the middle of the gap and correlate the resulting signatures over translations and both orientations. Check the incoming rails farther down the lower panel to distinguish reflections in snowy scenes. Maximize the joint score under a one-to-one assignment. The nine-setting cost experiment in authoring is a separate check.
 
 ## Recognize the same split on another pass
 
@@ -34,14 +34,23 @@ F08 and F36 are especially easy to merge into one yard. Restore N01 for F36 and 
 
 At the tip, locate the movable blade inside each fixed stock rail. Trace the widening gap out from the free tip and compare several seasons before assigning a side. For example, N32 shows a clear gap on the right. N15 shows a gap on the left. Both are already in forward orientation.
 
-Trace the running rails through the crossing, excluding short guard rails. On enlarged F views mark the inner rails on two rows straddling the gap. Fit the visible ridges using both [quadratic curves](crossing.py) and [local tangents](tangent.py). Average the two intersections, then average that point with a visual reading of the gap and round to the nearest pixel.
+Trace the running rails through the crossing, excluding short guard rails. On enlarged F views mark the inner rails on two rows straddling the gap. Fit the visible ridges using both [quadratic curves](../../solution/crossing.py) and [local tangents](../../solution/tangent.py). Average the two intersections, then average that point with a visual reading of the gap and round to the nearest pixel.
 
-Read the four rail centers on a magnified ruler at each requested row. Follow each route above and below the row, using the projected track widths to check the reading. For example, F38 has [33, 72, 136, 171] at row 129 and [103, 164, 135, 193] at row 171. The middle coordinates reverse their horizontal order. The [independent readings](rail_reading.py) retain the route order. To inspect the marks, run the following command from the task root.
+Read the four rail centers on a magnified ruler at each requested row. Follow each route above and below the row, using the projected track widths to check the reading. For example, F38 has [33, 72, 136, 171] at row 129 and [103, 164, 135, 193] at row 171. The middle coordinates reverse their horizontal order. The [independent readings](../../solution/rail_reading.py) retain the route order. To inspect the marks, run the following command from the task root.
 
 ```sh
 python -I -B solution/rail_reading.py environment/assets /tmp/turnout-rulers
 ```
 
-## Scope
+## Which measurements are recorded in the solution?
 
-The solution combines image processing and recorded visual observations specific to the public images. The landmark groups, gap sides, crossing marks and ruler readings are embedded in the code. The executable reads only the 98 supplied images and rows.json as task data. It uses no published survey controls or grader files. The ruler measurements come from one independent reading, without reconciliation against another reader. The separate grading key uses published annotations and PCHIP interpolation.
+The solution preserves the observations needed to reproduce a worked answer on these particular images. A reviewer can repeat the readings using the landmarks above and the ruler command. The executable performs the pairing and local fits each time it runs.
+
+| File | Recorded from the supplied panels | Computed at runtime |
+| --- | --- | --- |
+| [pair.py](../../solution/pair.py) | The 17 groups, gap sides and comments naming the cues to inspect | One-to-one matching and orientation of the 49 near panels |
+| [crossing.py](../../solution/crossing.py) and [tangent.py](../../solution/tangent.py) | Approximate inner-rail positions above and below each X, plus contrast polarity | Image-based curve and tangent fits |
+| [solve.py](../../solution/solve.py) | One visual gap mark per photograph | Weighted combination of the two fits and the mark |
+| [rail_reading.py](../../solution/rail_reading.py) | All 340 ruler readings in route order | Row lookup and optional overlays for inspection |
+
+The solution reads only the public images and rows.json as task data. Its fixed observations make the measurement process repeatable on this set. A new set would require new readings. The [grading key](README.md) comes from separate published annotations. For example, in F34 the visual mark is (202, 73), the combined result is (202, 72) and the scoring reference is (202, 70). The [measurement audit](README.md#rail-center-uncertainty) compares the recorded rail readings with three other estimates.

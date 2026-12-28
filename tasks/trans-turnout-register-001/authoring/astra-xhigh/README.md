@@ -11,6 +11,8 @@ Both runs used **gpt-6.3-astra** at **xhigh** in fresh Codex sessions. Harbor 0.
 
 The current run completed with a valid answer after 1,163 seconds of active time with no retries. The only miss was the crossing in [F34](../../environment/assets/F34.png). The submitted point (201.1, 74.1) differs from the rounded reference (202, 70) by (−0.9, 4.1) pixels. Its squared distance is 17.62, above the inclusive limit of 16. The crossing is the projected intersection across a physical gap. The model correctly measured every requested rail position, including the rows in this photograph.
 
+The [measurement audit](../validation/README.md#a-boundary-case) also compares the same submission with the continuous PCHIP intersection before reference rounding. Its F34 error would be 3.89731 px and all 49 crossings would pass. The recorded result therefore depends on the pixel-center convention.
+
 This result is sensitive to how the centerlines are interpolated. Using the same published control points and the functions in [replay.py](../validation/replay.py), PCHIP, Steffen and the limited-slope cubic give (202, 70) for F34. Straight segments give (202, 71), which would put this reading inside the tolerance. The grading reference uses PCHIP throughout. A single near miss gives no estimate of the model's success rate.
 
 ## Chronology and replay
