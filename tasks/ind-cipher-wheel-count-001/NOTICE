@@ -1,0 +1,11 @@
+The CT data in `environment/assets/cipher_slices/` are reconstructed CT slice images from:
+
+  Deutsches Museum, Munich — 3D-Cipher project (3D-CT digitalisation of historical cipher machines)
+  Object: Hagelin CD-57, Inv.-No. 2017-387
+  Zenodo record: https://doi.org/10.5281/zenodo.8095544
+  Project page: https://digital.deutsches-museum.de/en/projects/3d-cipher
+  CT acquisition: Fraunhofer Development Center X-ray Technology EZRT / Fraunhofer IIS
+  Dataset readme license: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  (The Zenodo record metadata lists CC-BY-4.0; this task redistributes the pixel data under the dataset readme's CC-BY-SA-4.0 terms.)
+
+The source archive `2017-387_ROI_cipher_discs.dcm.zip` was converted slice-by-slice to lossless 16-bit PNG (`slice_0000.png`–`slice_0418.png`) without changing any pixel values, and renamed into `environment/assets/cipher_slices/`. No synthetic data, no generated imagery, and no LLM pseudo-labels were used.

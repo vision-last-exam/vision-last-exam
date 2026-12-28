@@ -1,0 +1,5 @@
+{
+  "task": "vle/ind-cipher-wheel-count-001",
+  "expected_counts": [29, 31, 37, 41, 43, 47],
+  "allowed_wheel_counts": [25, 26, 29, 31, 34, 37, 38, 41, 42, 43, 46, 47]
+}
