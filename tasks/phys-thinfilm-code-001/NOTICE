@@ -1,0 +1,10 @@
+The input micrograph and interference model come from a real open dataset:
+
+  Data for "The Emergence of Photonic Crystalline Order and Time-Series Dynamics in NaCl Droplet Deposition"
+  Grzegorz S. Zmija, Grzegorz Cios, Benedykt R. Jany (Jagiellonian University / AGH University of Krakow)
+  Zenodo record 20085570, DOI 10.5281/zenodo.20085570
+  License: CC-BY-4.0
+
+bf_interference.png is a lossless crop (x=256..1280, y=256..1280) of the dataset's
+Processed-BF-p5S1central.tif; NaCl-Ge-Model.txt is the dataset's original model file.
+No synthetic pixels, overlays, or resampling. No faces are present.

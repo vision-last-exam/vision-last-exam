@@ -1,72 +1,38 @@
 #!/usr/bin/env python3
-"""Independent recovery check for phys-thinfilm-code-001.
-
-Reads the six public images, calibrates exposure from the bare-silicon border,
-fits each pad's SiO2 thickness with the thin-film reflectance model, and prints
-the decoded 6-digit code. Confirms the task is solvable from the supplied media.
-"""
+"""Solvability check for phys-thinfilm-code-001: recover GT from asset+model only."""
+import json
+from pathlib import Path
 import numpy as np
 from PIL import Image
-from pathlib import Path
 
-TASK = Path(__file__).resolve().parent.parent
-ASSETS = TASK / "environment" / "assets"
-ANGLES_DEG = [0, 10, 20, 30, 40, 50]
-CENTERS = [(160 + i * 140, 384) for i in range(6)]
-LAM = np.linspace(400.0, 700.0, 61)
-N_FILM, N_SUB = 1.46, 3.9
-
-
-def gauss(c, w):
-    return np.exp(-0.5 * ((LAM - c) / w) ** 2)
-
-
-SENS = np.stack([gauss(610, 38), gauss(545, 42), gauss(465, 35)], axis=1)
-WSUM = SENS.sum(axis=0)
-
-
-def refl(h, theta):
-    h = np.asarray(h, dtype=float)
-    sin_t = np.sin(theta) / N_FILM
-    cos_t = np.sqrt(1.0 - sin_t ** 2)
-    r01 = (1.0 - N_FILM) / (1.0 + N_FILM)
-    r12 = (N_FILM - N_SUB) / (N_FILM + N_SUB)
-    beta = 2.0 * np.pi * N_FILM * h[..., None] * cos_t / LAM
-    e = np.exp(2j * beta)
-    r = (r01 + r12 * e) / (1.0 + r01 * r12 * e)
-    return ((np.abs(r) ** 2) @ SENS) / WSUM
-
-
-def srgb_decode(x):
-    x = np.asarray(x, dtype=float)
-    return np.where(x <= 0.04045, x / 12.92, ((x + 0.055) / 1.055) ** 2.4)
-
+def rgb2lab(rgb):
+    a = rgb.astype(np.float64) / 255.0
+    a = np.where(a > 0.04045, ((a + 0.055) / 1.055) ** 2.4, a / 12.92)
+    M = np.array([[0.412453, 0.357580, 0.180423],
+                  [0.212671, 0.715160, 0.072169],
+                  [0.019334, 0.119193, 0.950227]])
+    xyz = (a @ M.T) / np.array([0.95047, 1.0, 1.08883])
+    f = np.where(xyz > 0.008856, np.cbrt(xyz), 7.787 * xyz + 16.0 / 116.0)
+    return np.stack([116 * f[..., 1] - 16, 500 * (f[..., 0] - f[..., 1]), 200 * (f[..., 1] - f[..., 2])], -1)
 
 def main():
-    imgs = [np.asarray(Image.open(ASSETS / f"film_{a:02d}deg.png")).astype(np.float64) / 255.0 for a in ANGLES_DEG]
-    border = imgs[0][2:14, 50:970].reshape(-1, 3)
-    lin = srgb_decode(border).mean(0)
-    r0 = refl(np.array(0.0), np.deg2rad(0))
-    gain = float((lin / r0).mean())
+    root = Path(__file__).resolve().parent.parent
+    gt = json.loads((root / 'tests' / 'gt.json').read_text())
+    img = np.array(Image.open(root / 'environment' / 'assets' / 'bf_interference.png').convert('RGB'))
+    model = np.loadtxt(root / 'environment' / 'assets' / 'NaCl-Ge-Model.txt')
+    assert img.shape == (1024, 1024, 3) and model.shape == (401, 3)
+    model_ab = rgb2lab(model.astype(np.uint8))[:, 1:3]
+    pred = []
+    for (x, y), expected in zip(gt['coords'], gt['thickness_nm']):
+        lab = rgb2lab(img[y, x].reshape(1, 1, 3))[0, 0]
+        d = np.sqrt(((model_ab - lab[1:3]) ** 2).sum(axis=1))
+        idx = int(np.argmin(d))
+        pred.append(idx)
+        print(f'pixel ({x},{y}) RGB={tuple(int(v) for v in img[y,x])} -> {idx} nm (GT {expected})')
+    print('predicted:', pred, 'GT:', gt['thickness_nm'], 'tolerance:', gt['tolerance_nm'])
+    assert pred == gt['thickness_nm'], pred
+    print('OK: thickness values recover exactly from committed real image + model')
+    return 0
 
-    hs = np.arange(60.0, 240.0, 0.1)
-    pred = np.array([refl(hs, np.deg2rad(a)) for a in ANGLES_DEG])  # 6,N,3
-    pred = (pred * gain).transpose(1, 0, 2)
-
-    digits = []
-    for i, (cx, cy) in enumerate(CENTERS):
-        obs = []
-        for k, a in enumerate(ANGLES_DEG):
-            patch = imgs[k][cy - 18:cy + 18, cx - 18:cx + 18].reshape(-1, 3).mean(0)
-            obs.append(srgb_decode(patch))
-        obs = np.array(obs)
-        err = ((pred - obs[None, :, :]) ** 2).sum(axis=(1, 2))
-        h_best = float(hs[int(err.argmin())])
-        digit = int(round((h_best - 100.0) / 8.0))
-        print(f"pad {i+1}: thickness={h_best:.1f} nm -> digit {digit}")
-        digits.append(digit)
-    print("decoded code:", "".join(map(str, digits)))
-
-
-if __name__ == "__main__":
-    main()
+if __name__ == '__main__':
+    raise SystemExit(main())

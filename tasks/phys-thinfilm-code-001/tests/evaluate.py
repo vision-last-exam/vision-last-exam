@@ -1,80 +1,76 @@
 #!/usr/bin/env python3
-"""Deterministic offline verifier for phys-thinfilm-code-001."""
+"""Strict deterministic verifier for phys-thinfilm-code-001."""
 import argparse
 import json
 import math
-import stat
+import sys
 from pathlib import Path
 
+TASK = "vle/phys-thinfilm-code-001"
 
-def unique_keys(pairs):
-    obj = {}
-    for key, value in pairs:
-        if key in obj:
-            raise ValueError("duplicate JSON key")
-        obj[key] = value
-    return obj
-
+def unique_object_fields(pairs):
+    out = {}
+    for k, v in pairs:
+        if k in out:
+            raise ValueError(f"duplicate JSON object key: {k!r}")
+        out[k] = v
+    return out
 
 def reject_constant(token):
-    raise ValueError(f"non-finite JSON constant: {token}")
+    raise ValueError(f"non-finite JSON constant not allowed: {token}")
 
+def write_outputs(rp: Path, rep: Path, reward: int, report: dict):
+    rp.write_text(f"{int(reward)}\n", encoding="utf-8")
+    report["reward"] = float(reward)
+    rep.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--gt", required=True, type=Path)
-    parser.add_argument("--pred", required=True, type=Path)
-    parser.add_argument("--reward", required=True, type=Path)
-    parser.add_argument("--report", required=True, type=Path)
-    args = parser.parse_args()
-
-    gt_data = json.loads(args.gt.read_text(encoding="utf-8"))
-    gt_code = str(gt_data["code"]).strip()
-    report = {
-        "task": "vle/phys-thinfilm-code-001",
-        "gt_code": gt_code,
-        "pred_code": None,
-        "valid_format": False,
-        "exact_match": False,
-        "continuous_score": 0.0,
-        "reward": 0,
-        "error": None,
-    }
-
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--gt", required=True, type=Path)
+    ap.add_argument("--pred", required=True, type=Path)
+    ap.add_argument("--reward", required=True, type=Path)
+    ap.add_argument("--report", required=True, type=Path)
+    args = ap.parse_args()
+    gt = json.loads(args.gt.read_text(encoding="utf-8"))
+    ref = [float(v) for v in gt["thickness_nm"]]
+    tol = float(gt["tolerance_nm"])
+    report = {"task": TASK, "valid_format": False, "matched": 0, "reward": 0.0, "error": None}
+    reward = 0
+    if not args.pred.exists() or not args.pred.is_file():
+        report["error"] = "prediction file missing"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
     try:
-        st = args.pred.lstat()
-        if not stat.S_ISREG(st.st_mode):
-            raise ValueError("prediction is not a regular file")
-        if st.st_size > 16384:
-            raise ValueError("prediction exceeds 16 KiB")
-        raw = args.pred.read_bytes().decode("utf-8-sig")
-        pred_data = json.loads(
-            raw,
-            object_pairs_hook=unique_keys,
-            parse_constant=reject_constant,
-        )
-        if type(pred_data) is not dict or set(pred_data.keys()) != {"code"}:
-            raise ValueError("JSON must be an object with exactly the key 'code'")
-        pred_raw = pred_data["code"]
-        if not isinstance(pred_raw, str):
-            raise ValueError("'code' must be a string")
-        pred_code = pred_raw.strip()
-        report["pred_code"] = pred_code
+        raw = args.pred.read_text(encoding="utf-8")
+        if not raw.strip():
+            raise ValueError("empty prediction")
+        pred = json.loads(raw, object_pairs_hook=unique_object_fields, parse_constant=reject_constant)
+        if not isinstance(pred, dict) or set(pred.keys()) != {"thickness_nm"}:
+            raise ValueError("top-level keys must be exactly thickness_nm")
+        vals = pred["thickness_nm"]
+        if not isinstance(vals, list) or len(vals) != len(ref):
+            raise ValueError("thickness_nm must be a list of three numbers")
+        out = []
+        for v in vals:
+            if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v):
+                raise ValueError("thickness_nm entries must be finite numbers")
+            out.append(float(v))
+        for i, (p, q) in enumerate(zip(out, ref)):
+            if abs(p - q) > tol:
+                raise ValueError(f"pixel {i+1} thickness differs by more than {tol} nm")
         report["valid_format"] = True
-        matches = sum(1 for a, b in zip(gt_code, pred_code) if a == b)
-        report["continuous_score"] = round(matches / max(1, len(gt_code)), 6)
-        report["exact_match"] = (pred_code == gt_code)
-        report["reward"] = 1 if report["exact_match"] else 0
-    except Exception as exc:  # malformed input must still exit 0 with reward 0
-        report["error"] = str(exc)[:200]
-
-    args.reward.parent.mkdir(parents=True, exist_ok=True)
-    args.report.parent.mkdir(parents=True, exist_ok=True)
-    args.reward.write_text(f"{report['reward']}\n", encoding="utf-8")
-    args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False))
+        report["matched"] = len(ref)
+        report["reward"] = 1.0
+        reward = 1
+    except Exception as exc:
+        report["error"] = str(exc)[:240]
+    report["reward"] = float(reward)
+    write_outputs(args.reward, args.report, reward, report)
     return 0
 
-
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        sys.exit(main())
+    except Exception as exc:
+        print(f"evaluate.py internal error: {exc}", file=sys.stderr)
+        sys.exit(2)

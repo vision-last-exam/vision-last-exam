@@ -7,22 +7,22 @@ artifacts = [
 [task]
 name = "vle/phys-thinfilm-code-001"
 version = "0.1.0"
-description = "Thin-film interference thickness metrology: recover a six-digit code from 8 nm oxide pad thickness steps across six white-light viewing angles"
-keywords = ["vle", "superhuman-vision", "thin-film-interference", "oxide-metrology", "color-inversion", "micro-perception", "phys"]
+description = "Real NaCl-on-Ge bright-field micrograph: recover thin-film thickness at three pixels by CIELAB a,b nearest-colour fitting to the provided interference model"
+keywords = ["vle", "micro-perception", "thin-film", "interference", "physics", "microscopy", "quantitative"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
-domain = "D01 Physical Sciences"
+domain = "D10 Physical Sciences & Engineering"
 capability = "I. Micro-Perception"
 modality = "multi_image"
-source_platform = "synthetic_optics"
-source_id = "thinfilm_interference_pads_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+source_platform = "zenodo.org"
+source_id = "10.5281/zenodo.20085570"
+source_license = "CC-BY-4.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 6
-image_resolution = "1024x768"
-reward_rule = "binary pass/fail {0, 1}: 1 iff the six-digit code exactly matches ground truth"
+image_count = 1
+image_resolution = "1024x1024"
+reward_rule = "binary pass/fail {0, 1}: 1 iff thickness_nm is a list of three finite values matching [182,273,359] within ±8 nm; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
