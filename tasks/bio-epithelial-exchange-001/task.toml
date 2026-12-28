@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-epithelial-exchange-001"
-version = "0.7.0"
+version = "1.0.0"
 description = "Match anonymous cell observations to undated intercellular distance records and reconstruct changing junction rings around probed epithelial cells."
 keywords = ["vle", "bio", "epithelial-junctions", "neighbor-exchange", "hyper-capacity"]
 

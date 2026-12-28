@@ -1,4 +1,4 @@
-# Local frontier self-evaluation, task 0.7.0
+# Local frontier self-evaluation for the first submission
 
 **Reward 1.0, 22 of 22 queries correct.** The trial took 24 minutes 36 seconds, including setup and grading, and logged 87 tool calls. It finished without errors or retries. Regrading the submitted file confirmed all 22 focal identities, 66 rings, 392 triples and the start frames for all 303 participating cells. The contestant flagged uncertainty about Q02, Q09 and Q10 after submitting. All three were correct.
 
@@ -12,4 +12,4 @@ The model used the built-in Codex service. An adapter relayed its shell and imag
 
 ## Design history
 
-Six earlier versions were solved in separate fresh trials. The initial quartet reconstruction used ultra effort. The xhigh trials solved full junction rings with a dense index, sparse dated points, undated absolute positions, anonymous points with signed displacements, then anonymous points with 15 squared step lengths per cell. Those measurements each belonged to a single trajectory. In this version, identifying either cell and dating the fragment both depend on finding its partner. The original imagery and the 22 regions have stayed fixed. None of the earlier results is a trial on these inputs.
+Six development prototypes were solved in separate fresh trials. The initial quartet reconstruction used ultra effort. The xhigh trials solved full junction rings with a dense index, sparse dated points, undated absolute positions, anonymous points with signed displacements, then anonymous points with 15 squared step lengths per cell. Those measurements each belonged to a single trajectory. In the submitted task, identifying either cell and dating the fragment both depend on finding its partner. The original imagery and the 22 regions have stayed fixed. None of the earlier results is a trial on these inputs.
