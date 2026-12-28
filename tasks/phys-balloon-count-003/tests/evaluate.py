@@ -50,6 +50,9 @@ def location(name):
                  "demonstrator's", "individual's", "man's", "woman's", "one", "other"}
     while words and words[0] in modifiers:
         words.pop(0)
+    # Match the British term only as a complete destination.
+    if words == ["bottle", "top"]:
+        return "bottle cap"
     return " ".join(words)
 
 
