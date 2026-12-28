@@ -1,3 +1,7 @@
 {
-  "code": "583127"
+  "task": "vle/art-optical-soundtrack-001",
+  "count": 8,
+  "x_coords": [370, 501, 608, 661, 767, 846, 929, 1001],
+  "scanline_y": 900,
+  "tolerance_px": 18
 }

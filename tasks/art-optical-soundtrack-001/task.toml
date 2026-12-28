@@ -7,22 +7,22 @@ artifacts = [
 [task]
 name = "vle/art-optical-soundtrack-001"
 version = "0.1.0"
-description = "35mm variable-area optical soundtrack decoding: recover a six-digit archival code from tone bursts recorded as a transparent/opaque waveform boundary on a synthetic film scan"
-keywords = ["vle", "superhuman-vision", "optical-soundtrack", "film-archival", "variable-area", "signal-decoding", "art"]
+description = "Real Ugandan lyre photograph: count its strings and measure their x-intersections along a specified horizontal scanline"
+keywords = ["vle", "micro-perception", "lyre", "strings", "measurement", "museum", "art", "music"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D10 Arts & Media"
-capability = "III. Super-Decoding"
+capability = "I. Micro-Perception"
 modality = "multi_image"
-source_platform = "synthetic_film"
-source_id = "optical_soundtrack_tones_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+source_platform = "clevelandart.org"
+source_id = "1929.346"
+source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
 image_count = 1
-image_resolution = "3200x1000"
-reward_rule = "binary pass/fail {0, 1}: 1 iff the submitted six-digit string exactly matches ground truth after whitespace removal"
+image_resolution = "1600x1600"
+reward_rule = "binary pass/fail {0, 1}: 1 iff count is integer 8 and eight sorted x_coords match the eight GT string intersections at y=900 one-to-one within 18 px; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
