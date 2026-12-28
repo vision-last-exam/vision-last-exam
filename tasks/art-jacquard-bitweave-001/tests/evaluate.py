@@ -26,7 +26,7 @@ def reject_constant(token):
 def norm(s):
     if not isinstance(s, str):
         raise ValueError("expected string")
-    t = "".join(ch.upper() if ch.isalnum() or ch.isspace() else " " for ch in s)
+    t = "".join(ch.upper() if ch.isalnum() or ch.isspace() else "" for ch in s)
     return " ".join(t.split())
 
 
