@@ -1,3 +1,5 @@
 {
-  "code": "H6D2N9"
+  "task": "vle/art-bokeh-deconv-001",
+  "repeat_dx": 1640,
+  "tolerance_px": 25
 }

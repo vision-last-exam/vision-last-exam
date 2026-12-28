@@ -7,22 +7,22 @@ artifacts = [
 [task]
 name = "vle/art-bokeh-deconv-001"
 version = "0.1.0"
-description = "Polygonal-aperture bokeh deconvolution: recover a six-character code from a heavily defocused lightbox sign using two known regular-polygon point-spread functions"
-keywords = ["vle", "superhuman-vision", "bokeh", "deconvolution", "aperture-psf", "computational-photography", "art"]
+description = "Real 1883 jacquard textile scan: measure the horizontal pattern-repeat period in pixels between adjacent identical motifs"
+keywords = ["vle", "micro-perception", "jacquard", "textile", "pattern-repeat", "measurement", "museum", "art"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D10 Arts & Media"
-capability = "III. Super-Decoding"
+capability = "I. Micro-Perception"
 modality = "multi_image"
-source_platform = "synthetic_photography"
-source_id = "defocused_lightbox_psf_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+source_platform = "clevelandart.org"
+source_id = "1953.329"
+source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 2
-image_resolution = "1600x1200"
-reward_rule = "binary pass/fail {0, 1}: 1 iff the submitted six-character code exactly matches ground truth (uppercase, whitespace removed)"
+image_count = 1
+image_resolution = "3400x2341"
+reward_rule = "binary pass/fail {0, 1}: 1 iff repeat_dx is a finite number within 25 px of 1640; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200

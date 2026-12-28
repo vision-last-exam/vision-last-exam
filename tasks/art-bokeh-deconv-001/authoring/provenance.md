@@ -1,0 +1,5 @@
+# Provenance — art-bokeh-deconv-001
+
+- **Source:** Cleveland Museum of Art Open Access, accession 1953.329, *Violet and Columbine*, 1883, wool and mohair jacquard-loom woven weft-faced twill double cloth, CC0. Public print JPEG 3400 x 2341.
+- **Asset:** `environment/assets/textile.png` is a lossless 3400 x 2341 conversion of the real museum print JPEG; metadata stripped; no resampling, overlay, or synthetic content. Replaces the earlier synthetic bokeh/deconvolution draft; no synthetic media remain.
+- **GT:** horizontal pattern repeat period = 1640 px. Two identical large lotus motifs in the same row are centered at approximately (914, 1155) and (2554, 1138), giving dx = 1640 px (dy ≈ -17 px from slight cloth/scan distortion). Template matching of a 260 x 260 patch centered on the first motif finds the second copy with correlation 0.595 at exactly dx=1640. This is a direct geometric measurement of the real textile repeat; tolerance ±25 px allows for scan/weave irregularity. Solvability evidence: `authoring/evidence/repeat_overlay.jpg` and `authoring/solvability_check.py`.
