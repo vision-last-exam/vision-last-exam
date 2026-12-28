@@ -1,0 +1,6 @@
+# Provenance — art-crt-scan-mosaic-001
+
+- **Source:** Cleveland Museum of Art Open Access, accession 2009.349, *Chronophotograph of a Flying Heron*, c. 1883-87, gelatin silver print, CC0. Public print JPEG 3400 x 1355.
+- **Asset:** `environment/assets/chronophotograph.png` is a lossless 3000 x 940 crop (x=40..3040, y=180..1120) of the real plate; no resampling or synthetic edits. This replaces the earlier synthetic CRT scan-band mosaic draft; no synthetic media remain.
+- **Ground truth:** 11 distinct bird exposures are visible on the dark plate. Each exposure is a separate light silhouette, including the partial silhouette at the left edge; a dust speck near the top is not a bird. Centers are silhouette/bbox centers of the 11 exposures at threshold-based segmentation (stable across 95-105 grayscale thresholds; exact center choice varies by only a few pixels). The tolerance of ±60 px is smaller than half the minimum inter-exposure spacing (~220 px), so one-to-one matching is unique and cannot swap adjacent exposures.
+- **Solvability check:** `authoring/solvability_check.py` enumerates the 11 bright silhouette components at multiple thresholds and verifies separation and proximity to GT; evidence overlay is `authoring/evidence/heron_exposures.jpg`.

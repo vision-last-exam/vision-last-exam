@@ -7,23 +7,22 @@ artifacts = [
 [task]
 name = "vle/art-crt-scan-mosaic-001"
 version = "0.1.0"
-description = "CRT rolling-scan temporal mosaic: reconstruct a 640x480 title card from 48-row scan bands captured by a 500 fps global-shutter camera with barrel distortion and recover the six-character archive code"
-keywords = ["vle", "superhuman-vision", "crt", "rolling-scan", "temporal-mosaic", "barrel-distortion", "art"]
+description = "Real historical chronophotograph: count and locate every successive flying-heron exposure, including faint and edge-cropped silhouettes"
+keywords = ["vle", "micro-perception", "chronophotograph", "temporal-mosaic", "motion", "museum", "art", "localization"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D10 Arts & Media"
-capability = "III. Super-Decoding"
-modality = "silent_video"
-source_platform = "synthetic_video"
-source_id = "crt_scanline_mosaic_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "clevelandart.org"
+source_id = "2009.349"
+source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-video_resolution = "800x600"
-video_fps = 500
-video_duration_sec = 0.5
-reward_rule = "binary pass/fail {0, 1}: 1 iff the submitted six-character code exactly matches ground truth (uppercase, whitespace removed)"
+image_count = 1
+image_resolution = "3000x940"
+reward_rule = "binary pass/fail {0, 1}: 1 iff count is integer 11 and eleven predicted centers match the eleven GT exposure centers one-to-one (left-to-right) within 60 px; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
