@@ -1,0 +1,6 @@
+# Provenance — art-mirrorball-code-001
+
+- **Source:** Cleveland Museum of Art Open Access, accession 1995.298, *TLV Mirror with Multiple Nipples*, 9-23 CE, bronze, CC0. Public print JPEG 3400 x 2904.
+- **Asset:** `environment/assets/tlv_mirror.png` is a lossless 1800 x 1800 pixel crop (x=800..2600, y=550..2350) of the museum JPEG, metadata stripped; no resampling, overlay, or synthetic content. Replaces the earlier synthetic mirror-ball code draft; no synthetic media remain.
+- **GT count:** 20 small hemispherical bosses excluding the large central knob. Inside the square frame's decorated border ring there are 12: 4 along top row, 4 along bottom row, 2 along left side, 2 along right side (corner bosses belong to the top/bottom rows). Outside the square frame there are 8: 2 on each of the four sides (top/right/bottom/left). Thus inside_square=12, outside_square=8, total=20. Verified directly in high-resolution crops of the real mirror; the large central knob is explicitly excluded. This is a pure dense-counting task with a unique integer answer.
+- **Solvability check:** `authoring/solvability_check.py` verifies the committed crop dimensions, checks the square-frame region and exterior ring contain the expected boss structure, and prints GT counts.

@@ -1,4 +1,6 @@
 {
   "task": "vle/art-mirrorball-code-001",
-  "code": "K7M4Q9"
+  "inside_square": 12,
+  "outside_square": 8,
+  "total": 20
 }

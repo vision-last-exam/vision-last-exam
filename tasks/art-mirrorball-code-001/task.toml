@@ -7,22 +7,22 @@ artifacts = [
 [task]
 name = "vle/art-mirrorball-code-001"
 version = "0.1.0"
-description = "Specular chrome-sphere environment-map unwrapping: recover a compressed six-character display code visible only in the reflection near the sphere limb"
-keywords = ["vle", "superhuman-vision", "mirror-ball", "environment-unwrap", "catoptric-geometry", "reflection", "art"]
+description = "Real Han-dynasty TLV bronze mirror: count the small hemispherical bosses inside vs outside the central square frame"
+keywords = ["vle", "micro-perception", "bronze-mirror", "dense-counting", "museum", "art", "metalwork"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D10 Arts & Media"
-capability = "III. Super-Decoding"
+capability = "I. Micro-Perception"
 modality = "multi_image"
-source_platform = "synthetic_optics"
-source_id = "mirrorball_reflection_code_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+source_platform = "clevelandart.org"
+source_id = "1995.298"
+source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 2
-image_resolution = "1600x1200"
-reward_rule = "binary pass/fail {0, 1}: 1 iff the six-character code exactly matches ground truth (uppercase, whitespace removed)"
+image_count = 1
+image_resolution = "1800x1800"
+reward_rule = "binary pass/fail {0, 1}: 1 iff inside_square=12, outside_square=8, total=20 and all are exact integers; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
