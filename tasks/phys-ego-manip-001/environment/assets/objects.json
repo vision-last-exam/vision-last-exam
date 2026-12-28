@@ -1,5 +1,14 @@
 {
   "objects": {
+    "bottle_bbq": {
+      "reference_crop": "references/bottle_bbq.jpg"
+    },
+    "can_parmesan": {
+      "reference_crop": "references/can_parmesan.jpg"
+    },
+    "can_tomato_sauce": {
+      "reference_crop": "references/can_tomato_sauce.jpg"
+    },
     "carton_milk": {
       "reference_crop": "references/carton_milk.jpg"
     },
