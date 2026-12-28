@@ -1,0 +1,45 @@
+{
+  "task_id": "med-gastric-pocus-001",
+  "valid": true,
+  "reward": 0,
+  "correct_cases": 11,
+  "total_cases": 15,
+  "accuracy": 0.7333333333333333,
+  "per_class": {
+    "clear_fluid": {
+      "correct": 5,
+      "total": 6
+    },
+    "fasted": {
+      "correct": 2,
+      "total": 5
+    },
+    "solid_meal": {
+      "correct": 4,
+      "total": 4
+    }
+  },
+  "mismatches": [
+    {
+      "case_id": "case_01",
+      "gt": "fasted",
+      "pred": "solid_meal"
+    },
+    {
+      "case_id": "case_02",
+      "gt": "fasted",
+      "pred": "solid_meal"
+    },
+    {
+      "case_id": "case_04",
+      "gt": "fasted",
+      "pred": "solid_meal"
+    },
+    {
+      "case_id": "case_10",
+      "gt": "clear_fluid",
+      "pred": "solid_meal"
+    }
+  ],
+  "error": null
+}

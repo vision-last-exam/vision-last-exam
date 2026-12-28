@@ -1,0 +1,56 @@
+{
+  "task_id": "med-gastric-pocus-001",
+  "harness": "harbor 0.31.0 (codex agent, docker sandbox)",
+  "model": "GPT-6.3 Astra (reasoning_effort=xhigh)",
+  "web_search": "disabled (0 web search tool calls)",
+  "runtime_sec": 1287,
+  "exceptions": 0,
+  "trajectory_steps": 115,
+  "exec_calls": 216,
+  "viewed_images_count": 156,
+  "input_tokens": 7190922,
+  "cached_tokens": 7081715,
+  "output_tokens": 20756,
+  "reasoning_tokens": 11929,
+  "schema_valid": true,
+  "reward": 0,
+  "correct_cases": 11,
+  "total_cases": 15,
+  "accuracy": 0.7333,
+  "per_class": {
+    "fasted": {
+      "correct": 2,
+      "total": 5
+    },
+    "clear_fluid": {
+      "correct": 5,
+      "total": 6
+    },
+    "solid_meal": {
+      "correct": 4,
+      "total": 4
+    }
+  },
+  "mismatches": [
+    {
+      "case_id": "case_01",
+      "gt": "fasted",
+      "pred": "solid_meal"
+    },
+    {
+      "case_id": "case_02",
+      "gt": "fasted",
+      "pred": "solid_meal"
+    },
+    {
+      "case_id": "case_04",
+      "gt": "fasted",
+      "pred": "solid_meal"
+    },
+    {
+      "case_id": "case_10",
+      "gt": "clear_fluid",
+      "pred": "solid_meal"
+    }
+  ]
+}

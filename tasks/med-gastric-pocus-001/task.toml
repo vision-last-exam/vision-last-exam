@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-gastric-pocus-001"
+version = "0.1.0"
+description = "Decode perioperative gastric content state (fasted, clear fluid, or solid meal) across fifteen independent dual-view supine and right lateral decubitus point-of-care ultrasound cine loops."
+keywords = ["vle", "clinical-medicine", "D02", "gastric-ultrasound", "pocus", "anesthesiology", "aspiration-risk", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "physionet"
+source_id = "10.13026/xpj0-mv11"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "896x368"
+video_fps = 12.0
+video_duration_sec = 5.0
+reward_rule = "binary pass/fail {0, 1}: exact perioperative gastric content state classification (fasted, clear_fluid, or solid_meal) across all 15 independent dual-view supine and right lateral decubitus POCUS cine loops"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,28 @@
+Third-Party Data Attribution Notice for med-gastric-pocus-001
+=============================================================
+
+Source Dataset:
+  Title:   Point-of-Care Gastric Ultrasound in Healthy Volunteers: Cine Loops
+           and Still Images Across Four Controlled Gastric Content States (v1.0.0)
+  Authors: Barry Singleton and Tom Wall (2026)
+  Host:    PhysioNet (RRID:SCR_007345)
+  DOI:     https://doi.org/10.13026/xpj0-mv11
+  URL:     https://physionet.org/content/gastric-ultrasound/1.0.0/
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+           https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made:
+  Fifteen independent volunteer examinations (one physiological gastric content
+  state per volunteer: S1 fasted, S2 clear fluid, or S3 early solid meal) were
+  composed into synchronized side-by-side dual-view grayscale H.264 MP4 cine
+  loops pairing the supine acquisition (left panel, 448x368) with the right
+  lateral decubitus acquisition (right panel, 448x368) at 12.0 fps over 5.00 s
+  (60 frames, SAR 1:1), all-intra 1-frame-VBV strict constant bitrate 2200 kbps
+  (byte-identical 1,376,856 bytes per clip), with all audio streams and
+  container metadata stripped. Original sector crops contain no text overlays,
+  vendor logos, timestamps, or identifiable human faces.
+
+Citation:
+  Singleton, B., & Wall, T. (2026). Point-of-Care Gastric Ultrasound in Healthy
+  Volunteers: Cine Loops and Still Images Across Four Controlled Gastric Content
+  States (version 1.0.0). PhysioNet. https://doi.org/10.13026/xpj0-mv11

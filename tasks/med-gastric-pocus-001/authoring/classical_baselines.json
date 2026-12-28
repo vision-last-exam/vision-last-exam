@@ -1,0 +1,298 @@
+{
+  "task_id": "med-gastric-pocus-001",
+  "num_baselines": 32,
+  "num_passing_reward_1": 0,
+  "max_accuracy": 0.7333,
+  "max_correct": 11,
+  "total_cases": 15,
+  "baselines": [
+    {
+      "baseline": "01_blind_majority_clear_fluid",
+      "category": "blind_prior",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "02_blind_all_fasted",
+      "category": "blind_prior",
+      "correct": 5,
+      "total": 15,
+      "accuracy": 0.3333,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "03_blind_all_solid_meal",
+      "category": "blind_prior",
+      "correct": 4,
+      "total": 15,
+      "accuracy": 0.2667,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "04_blind_cyclic_pattern",
+      "category": "blind_prior",
+      "correct": 8,
+      "total": 15,
+      "accuracy": 0.5333,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "05_blind_uniform_random",
+      "category": "blind_prior",
+      "correct": 8,
+      "total": 15,
+      "accuracy": 0.5333,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "06_cbr_filesize_loo_logreg",
+      "category": "metadata_shortcut",
+      "correct": 4,
+      "total": 15,
+      "accuracy": 0.2667,
+      "reward": 0,
+      "note": "byte range [1376856, 1376856]"
+    },
+    {
+      "baseline": "07_blind_polar_shadow_fluid_physics",
+      "category": "ultrasound_physics",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "08_blind_deep_shadow_quantile",
+      "category": "ultrasound_physics",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "09_blind_mean_intensity_quantile",
+      "category": "ultrasound_physics",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "10_blind_rld_supine_fluid_shift",
+      "category": "ultrasound_physics",
+      "correct": 5,
+      "total": 15,
+      "accuracy": 0.3333,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "11_unsupervised_kmeans_polar_physics",
+      "category": "unsupervised_ub",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": "oracle 3! label permutation upper bound"
+    },
+    {
+      "baseline": "12_unsupervised_kmeans_full_features",
+      "category": "unsupervised_ub",
+      "correct": 8,
+      "total": 15,
+      "accuracy": 0.5333,
+      "reward": 0,
+      "note": "oracle 3! label permutation upper bound"
+    },
+    {
+      "baseline": "13_unsupervised_agglom_full_features",
+      "category": "unsupervised_ub",
+      "correct": 9,
+      "total": 15,
+      "accuracy": 0.6,
+      "reward": 0,
+      "note": "oracle 3! label permutation upper bound"
+    },
+    {
+      "baseline": "14_unsupervised_gmm_polar_physics",
+      "category": "unsupervised_ub",
+      "correct": 8,
+      "total": 15,
+      "accuracy": 0.5333,
+      "reward": 0,
+      "note": "oracle 3! label permutation upper bound"
+    },
+    {
+      "baseline": "15_unsupervised_kmeans_super_hog",
+      "category": "unsupervised_ub",
+      "correct": 8,
+      "total": 15,
+      "accuracy": 0.5333,
+      "reward": 0,
+      "note": "oracle 3! label permutation upper bound"
+    },
+    {
+      "baseline": "16_loo_logreg_polar_physics",
+      "category": "supervised_loo_ml",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "17_loo_rf_polar_physics",
+      "category": "supervised_loo_ml",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "18_loo_gnb_polar_physics",
+      "category": "supervised_loo_ml",
+      "correct": 9,
+      "total": 15,
+      "accuracy": 0.6,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "19_loo_rbfsvm_speckle_texture",
+      "category": "supervised_loo_ml",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "20_loo_rf_optical_flow_motion",
+      "category": "supervised_loo_ml",
+      "correct": 8,
+      "total": 15,
+      "accuracy": 0.5333,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "21_loo_logreg_full_paired",
+      "category": "supervised_loo_ml",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "22_loo_rbfsvm_full_paired",
+      "category": "supervised_loo_ml",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "23_loo_rf_full_paired",
+      "category": "supervised_loo_ml",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "24_loo_gbdt_super_all_hog",
+      "category": "supervised_loo_ml",
+      "correct": 5,
+      "total": 15,
+      "accuracy": 0.3333,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "25_loo_extratrees_super_all_hog",
+      "category": "supervised_loo_ml",
+      "correct": 5,
+      "total": 15,
+      "accuracy": 0.3333,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "26_loo_mlp_full_paired",
+      "category": "supervised_loo_ml",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "27_loo_pca_lda_super_all_hog",
+      "category": "supervised_loo_ml",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "28_loo_knn5_full_paired",
+      "category": "supervised_loo_ml",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": ""
+    },
+    {
+      "baseline": "29_bitstream_pkt_size_loo_gbdt",
+      "category": "bitstream_forensics",
+      "correct": 2,
+      "total": 15,
+      "accuracy": 0.1333,
+      "reward": 0,
+      "note": "unique_bytes=1, unique_pkt_std=1"
+    },
+    {
+      "baseline": "30_bitstream_pkt_std_plus_rld_motion_2stage",
+      "category": "two_stage_attack",
+      "correct": 11,
+      "total": 15,
+      "accuracy": 0.7333,
+      "reward": 0,
+      "note": "reproduces inter-frame CBR bitstream + Cartesian ant_std attack (neutralized by all-intra CBR)"
+    },
+    {
+      "baseline": "31_pixel_shadow_plus_rld_cart_std_2stage",
+      "category": "two_stage_attack",
+      "correct": 7,
+      "total": 15,
+      "accuracy": 0.4667,
+      "reward": 0,
+      "note": "pure pixel polar-shadow KMeans(2) + RLD Cartesian ant_std KMeans(2)"
+    },
+    {
+      "baseline": "32_pixel_entropy_plus_polar_std_2stage",
+      "category": "two_stage_attack",
+      "correct": 6,
+      "total": 15,
+      "accuracy": 0.4,
+      "reward": 0,
+      "note": "pure pixel frame-entropy KMeans(2) + RLD polar anterior temporal-std KMeans(2)"
+    }
+  ]
+}

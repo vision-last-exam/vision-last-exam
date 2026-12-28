@@ -1,0 +1,19 @@
+{
+  "cases": {
+    "case_01": "solid_meal",
+    "case_02": "solid_meal",
+    "case_03": "clear_fluid",
+    "case_04": "solid_meal",
+    "case_05": "clear_fluid",
+    "case_06": "clear_fluid",
+    "case_07": "solid_meal",
+    "case_08": "clear_fluid",
+    "case_09": "fasted",
+    "case_10": "solid_meal",
+    "case_11": "clear_fluid",
+    "case_12": "solid_meal",
+    "case_13": "fasted",
+    "case_14": "solid_meal",
+    "case_15": "solid_meal"
+  }
+}

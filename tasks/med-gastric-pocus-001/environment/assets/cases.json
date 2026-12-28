@@ -1,0 +1,355 @@
+{
+  "task_id": "med-gastric-pocus-001",
+  "allowed_states": [
+    "fasted",
+    "clear_fluid",
+    "solid_meal"
+  ],
+  "cases": [
+    {
+      "case_id": "case_01",
+      "video_path": "cases/case_01.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_02",
+      "video_path": "cases/case_02.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_03",
+      "video_path": "cases/case_03.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_04",
+      "video_path": "cases/case_04.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_05",
+      "video_path": "cases/case_05.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_06",
+      "video_path": "cases/case_06.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_07",
+      "video_path": "cases/case_07.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_08",
+      "video_path": "cases/case_08.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_09",
+      "video_path": "cases/case_09.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_10",
+      "video_path": "cases/case_10.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_11",
+      "video_path": "cases/case_11.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_12",
+      "video_path": "cases/case_12.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_13",
+      "video_path": "cases/case_13.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_14",
+      "video_path": "cases/case_14.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    },
+    {
+      "case_id": "case_15",
+      "video_path": "cases/case_15.mp4",
+      "layout": {
+        "width": 896,
+        "height": 368,
+        "fps": 12.0,
+        "num_frames": 60,
+        "duration_sec": 5.0,
+        "left_panel_x": [
+          0,
+          447
+        ],
+        "left_panel_view": "supine",
+        "right_panel_x": [
+          448,
+          895
+        ],
+        "right_panel_view": "right_lateral_decubitus",
+        "imaging_depth_mm": 166,
+        "transducer": "curvilinear abdominal B-mode (C 1-8A)"
+      }
+    }
+  ]
+}

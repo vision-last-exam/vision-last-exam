@@ -1,0 +1,413 @@
+{
+  "task_id": "med-gastric-pocus-001",
+  "source_dataset": {
+    "title": "Point-of-Care Gastric Ultrasound in Healthy Volunteers: Cine Loops and Still Images Across Four Controlled Gastric Content States",
+    "authors": "Barry Singleton and Tom Wall",
+    "year": 2026,
+    "version": "1.0.0",
+    "platform": "physionet",
+    "doi": "10.13026/xpj0-mv11",
+    "url": "https://physionet.org/content/gastric-ultrasound/1.0.0/",
+    "license": "CC-BY-4.0"
+  },
+  "selection_protocol": {
+    "stage_1_volunteer_level_audit": "Model-blind clinical acoustic-window audit across all 30 volunteers on I2 Supine+RLD cines across all 3 canonical ASA/Perlas perioperative states (S1 fasted, S2 clear_fluid, S3 solid_early) performed BEFORE state assignment to ensure zero volunteer-to-class selection confounder. S4 (solid_late, 60-120 min) was excluded a priori because the source README notes variable physiologic emptying. 15 volunteers passed strict 3-state standalone diagnostic-window criteria; 15 were excluded for gas shadowing, deep attenuation, adjacent gallbladder confounding, or physiologic fluid emptying.",
+    "stage_2_seeded_assignment": "Deterministic numpy Generator(PCG64) seed=20260501 assigned exactly 1 exam per distinct diagnostic volunteer (0 repeated subjects across all 15 cases) from a non-uniform class pool (5 fasted, 6 clear_fluid, 4 solid_meal) and independently shuffled case_01..case_15 ordering.",
+    "encoding_anti_shortcut": "All 15 dual-view clips (Left 448x368 = Supine, Right 448x368 = Right Lateral Decubitus) encoded at uniform 896x368 grayscale (SAR=1:1), 12.0 fps, 60 frames (5.00 s), strict all-intra 1-frame-VBV H.264 CBR 2200 kbps (-g 1 -keyint_min 1 -bf 0, vbv-bufsize=184, nal-hrd=cbr) so all 15 files share identical byte counts and identical packet-size distributions (0 bits file-size or bitstream leakage), with all audio and container metadata stripped."
+  },
+  "random_seed": 20260501,
+  "volunteer_audit_all_30": [
+    {
+      "subject_id": "11nw12",
+      "status": "excluded",
+      "reason": "S2 clear-fluid antrum partially emptied / low intraluminal contrast in RLD"
+    },
+    {
+      "subject_id": "2r68rd",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; clear liver/aorta landmarks and distinct Perlas appearances"
+    },
+    {
+      "subject_id": "3atfgw",
+      "status": "excluded",
+      "reason": "Adjacent anechoic gallbladder in S1 RLD and minimal residual clear fluid in S2 RLD"
+    },
+    {
+      "subject_id": "79obxr",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; classic collapsed S1, starry-night fluid S2, frosted-glass shadow S3"
+    },
+    {
+      "subject_id": "79vbpq",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; textbook Perlas gravitational fluid shift and solid shadowing"
+    },
+    {
+      "subject_id": "8i4e5v",
+      "status": "excluded",
+      "reason": "Fasting S1 RLD contains a swallowed anterior gas pocket casting a vertical acoustic shadow mimicking solid content standalone"
+    },
+    {
+      "subject_id": "9nw7zk",
+      "status": "excluded",
+      "reason": "S3 solid-meal Supine view lacks clear frosted-glass anterior shadowing standalone"
+    },
+    {
+      "subject_id": "aj1msi",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; clear empty S1 over aorta, anechoic fluid S2, solid frosted-glass S3"
+    },
+    {
+      "subject_id": "c03uxo",
+      "status": "excluded",
+      "reason": "S2 clear fluid largely emptied from antrum by scan time; minimal S1/S2 visual separation"
+    },
+    {
+      "subject_id": "cz8lv8",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; collapsed S1, oval fluid lumen with intact aorta in S2, solid dome S3"
+    },
+    {
+      "subject_id": "d8g3jt",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; textbook supine-to-RLD gravitational fluid pooling in S2"
+    },
+    {
+      "subject_id": "d8npvl",
+      "status": "excluded",
+      "reason": "Prominent swallowed intraluminal air in S2 clear-fluid acquisition mimicking echogenic solid interface"
+    },
+    {
+      "subject_id": "ezt7ln",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; crisp target S1, black fluid lumen S2, massive frosted-glass S3"
+    },
+    {
+      "subject_id": "fb3btb",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; collapsed S1, large oval fluid S2, frosted-glass shadow S3"
+    },
+    {
+      "subject_id": "g6aoxt",
+      "status": "excluded",
+      "reason": "Echogenic luminal mucus/mucosal folds in S2 clear-fluid RLD reduce standalone anechoic water clarity"
+    },
+    {
+      "subject_id": "g9s2hy",
+      "status": "excluded",
+      "reason": "High-attenuation deep acoustic window with poorly delineated antral borders in S1 and S2"
+    },
+    {
+      "subject_id": "gjms3i",
+      "status": "excluded",
+      "reason": "Broad intraluminal gas shadow in S1 RLD confounding fasting-vs-solid acoustic appearance"
+    },
+    {
+      "subject_id": "ikp34z",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; target S1, distinct dark fluid oval S2 in RLD, solid frosted-glass S3"
+    },
+    {
+      "subject_id": "ixerrv",
+      "status": "excluded",
+      "reason": "Minimal visual difference in antral distension and echogenicity between S1 and S2 in RLD"
+    },
+    {
+      "subject_id": "k1s61j",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; flat S1, fluid lumen with posterior acoustic enhancement S2, solid S3"
+    },
+    {
+      "subject_id": "l3t7lu",
+      "status": "excluded",
+      "reason": "Pervasive anterior gas acoustic shadowing in S1 obscuring the gastric antrum"
+    },
+    {
+      "subject_id": "nq99a8",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; collapsed S1, round black fluid + posterior enhancement S2, solid S3"
+    },
+    {
+      "subject_id": "o939lt",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; tiny oval S1, enlarging fluid lumen S2, dense echogenic solid bolus S3"
+    },
+    {
+      "subject_id": "ogxjyv",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; small S1, large black fluid lumen + enhancement S2, solid dome S3"
+    },
+    {
+      "subject_id": "pmq8x2",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; flat S1, round black fluid lumen + enhancement S2, solid dome S3"
+    },
+    {
+      "subject_id": "snqqb0",
+      "status": "included",
+      "reason": "Diagnostic epigastric window across all 3 states; flat S1, giant black starry-night fluid sac S2, solid dome S3"
+    },
+    {
+      "subject_id": "vaalqh",
+      "status": "excluded",
+      "reason": "Adjacent bowel/gastric gas shadow bordering S2 clear-fluid lumen"
+    },
+    {
+      "subject_id": "x24khy",
+      "status": "excluded",
+      "reason": "S2 clear-fluid antrum largely emptied by scan time"
+    },
+    {
+      "subject_id": "xv4dgq",
+      "status": "excluded",
+      "reason": "Deep attenuated window with anterior acoustic shadowing in both S1 and S3"
+    },
+    {
+      "subject_id": "ybmjiw",
+      "status": "excluded",
+      "reason": "Dense anterior gas shadow in S1 overlapping with S3 solid shadowing"
+    }
+  ],
+  "selected_cases": [
+    {
+      "case_id": "case_01",
+      "subject_id": "nq99a8",
+      "state_code": "S1",
+      "gastric_state": "fasted",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "0.9",
+      "rld_mi": "0.9",
+      "supine_file": "images/nq99a8/nq99a8_s1_p1_i2.mp4",
+      "supine_sha256": "be3685441de9a003d917d742d4f55b29cefd236a30996c07f8d4ba0dbc92e6b5",
+      "rld_file": "images/nq99a8/nq99a8_s1_p2_i2.mp4",
+      "rld_sha256": "a4a72eed644976996109938ae05fd9a3c5e808c4a2c17e8ea68f143ebd43b4ca",
+      "encoded_video": "cases/case_01.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_02",
+      "subject_id": "cz8lv8",
+      "state_code": "S1",
+      "gastric_state": "fasted",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.3",
+      "rld_mi": "1.4",
+      "supine_file": "images/cz8lv8/cz8lv8_s1_p1_i2.mp4",
+      "supine_sha256": "4cd39c0220644d6bc55014c359c3639f14a68144b131052b32c1c245979a1248",
+      "rld_file": "images/cz8lv8/cz8lv8_s1_p2_i2.mp4",
+      "rld_sha256": "17229728e710051a928b20fbb91c6e04697d311ba29376fc06c685aead078705",
+      "encoded_video": "cases/case_02.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_03",
+      "subject_id": "o939lt",
+      "state_code": "S2",
+      "gastric_state": "clear_fluid",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.3",
+      "rld_mi": "1.3",
+      "supine_file": "images/o939lt/o939lt_s2_p1_i2.mp4",
+      "supine_sha256": "a6e822cc122d6e84a323d69bbd1f46f97e57f8ac21ba8cd933f1b407c248e5c5",
+      "rld_file": "images/o939lt/o939lt_s2_p2_i2.mp4",
+      "rld_sha256": "7c3693a420f751b47232956cddde1eb3c389cbb8fd6a6990d901cd56aaaf098d",
+      "encoded_video": "cases/case_03.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_04",
+      "subject_id": "79obxr",
+      "state_code": "S1",
+      "gastric_state": "fasted",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.4",
+      "rld_mi": "1.4",
+      "supine_file": "images/79obxr/79obxr_s1_p1_i2.mp4",
+      "supine_sha256": "3828dea305d6b862d95ca601db82fa14f9c0b782367b09e8b92866de69d06b70",
+      "rld_file": "images/79obxr/79obxr_s1_p2_i2.mp4",
+      "rld_sha256": "4896bde6b250c361ef1d49dfadf3cd5c8ea333ba5e3925638f5e6d036f622050",
+      "encoded_video": "cases/case_04.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_05",
+      "subject_id": "snqqb0",
+      "state_code": "S2",
+      "gastric_state": "clear_fluid",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.4",
+      "rld_mi": "1.4",
+      "supine_file": "images/snqqb0/snqqb0_s2_p1_i2.mp4",
+      "supine_sha256": "a5b609abe3760c0e42cad01dfc76d26bcc086860c54d82926abad9d1a95f5f16",
+      "rld_file": "images/snqqb0/snqqb0_s2_p2_i2.mp4",
+      "rld_sha256": "02a7d91c4987469f0c1a4db59957621b70fddcaed63dc175de6827b68d18263c",
+      "encoded_video": "cases/case_05.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_06",
+      "subject_id": "ogxjyv",
+      "state_code": "S2",
+      "gastric_state": "clear_fluid",
+      "supine_gain": "automatic",
+      "rld_gain": "automatic",
+      "supine_mi": "1.3",
+      "rld_mi": "0.9",
+      "supine_file": "images/ogxjyv/ogxjyv_s2_p1_i2.mp4",
+      "supine_sha256": "d100bdd23d23328eae36f1073c0b7243d99f4a01e559310aa0c10bf737d29bcf",
+      "rld_file": "images/ogxjyv/ogxjyv_s2_p2_i2.mp4",
+      "rld_sha256": "7936bb403ab9cfb1140da01eaac3e48107800e40a80bcf65e6890d2c0bb27a9f",
+      "encoded_video": "cases/case_06.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_07",
+      "subject_id": "d8g3jt",
+      "state_code": "S3",
+      "gastric_state": "solid_meal",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.3",
+      "rld_mi": "1.3",
+      "supine_file": "images/d8g3jt/d8g3jt_s3_p1_i2.mp4",
+      "supine_sha256": "090872000e886d621e480e1f26fe0cb0f56888e3e6c77698db5f4693daffe8a7",
+      "rld_file": "images/d8g3jt/d8g3jt_s3_p2_i2.mp4",
+      "rld_sha256": "38d682ab0b54b838b21a8c8e519acc2e58611e51e7139f274740343fcf7fff33",
+      "encoded_video": "cases/case_07.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_08",
+      "subject_id": "fb3btb",
+      "state_code": "S2",
+      "gastric_state": "clear_fluid",
+      "supine_gain": "automatic",
+      "rld_gain": "automatic",
+      "supine_mi": "1.3",
+      "rld_mi": "1.3",
+      "supine_file": "images/fb3btb/fb3btb_s2_p1_i2.mp4",
+      "supine_sha256": "97dc641f9d33050fab87cda39292d1449a9e362b692d5bbc00c773d037750cef",
+      "rld_file": "images/fb3btb/fb3btb_s2_p2_i2.mp4",
+      "rld_sha256": "a8d9f11b3092c928a24689d8406bf7b689eeb46fba39cf674737fdad594906e2",
+      "encoded_video": "cases/case_08.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_09",
+      "subject_id": "79vbpq",
+      "state_code": "S1",
+      "gastric_state": "fasted",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.4",
+      "rld_mi": "0.9",
+      "supine_file": "images/79vbpq/79vbpq_s1_p1_i2.mp4",
+      "supine_sha256": "2edb8a0ee795b97ef5a4bb1f91a6a16142bef2caca5cbb6ceaeeab24e4edcb70",
+      "rld_file": "images/79vbpq/79vbpq_s1_p2_i2.mp4",
+      "rld_sha256": "2e4946ce440442b0ccdb3e716723306e9ae1b3d9433c276dd39b8e148f5d049f",
+      "encoded_video": "cases/case_09.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_10",
+      "subject_id": "k1s61j",
+      "state_code": "S2",
+      "gastric_state": "clear_fluid",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.4",
+      "rld_mi": "1.4",
+      "supine_file": "images/k1s61j/k1s61j_s2_p1_i2.mp4",
+      "supine_sha256": "d6c9df81f83ab3f8c1a53e9ecb66d4f9833f8fd05e71d83d2305e43d3b70f1c8",
+      "rld_file": "images/k1s61j/k1s61j_s2_p2_i2.mp4",
+      "rld_sha256": "0d6e1fe42cd12494d8d74b7393c2e4e3f0c516a82db3505d67257ae566f927fe",
+      "encoded_video": "cases/case_10.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_11",
+      "subject_id": "ikp34z",
+      "state_code": "S2",
+      "gastric_state": "clear_fluid",
+      "supine_gain": "automatic",
+      "rld_gain": "automatic",
+      "supine_mi": "0.9",
+      "rld_mi": "0.9",
+      "supine_file": "images/ikp34z/ikp34z_s2_p1_i2.mp4",
+      "supine_sha256": "cbd9da1be2f154df3afc096c25ad1d630cc09b7946b188ccc26b271a94f47b24",
+      "rld_file": "images/ikp34z/ikp34z_s2_p2_i2.mp4",
+      "rld_sha256": "4deabfa4ef94ef3d68b51745464ba5e912acb9eec10a883ccb5b2c14c757ca7b",
+      "encoded_video": "cases/case_11.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_12",
+      "subject_id": "aj1msi",
+      "state_code": "S3",
+      "gastric_state": "solid_meal",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.3",
+      "rld_mi": "1.3",
+      "supine_file": "images/aj1msi/aj1msi_s3_p1_i2.mp4",
+      "supine_sha256": "e76ef508c9ee4c7ca5d9274900ad4e2e8a6ebb9a30de18330af1d5d0cda63b07",
+      "rld_file": "images/aj1msi/aj1msi_s3_p2_i2.mp4",
+      "rld_sha256": "055e31d7ac416b09785369264a75c1c47eb24d971e7668a21698309df5a7cb6b",
+      "encoded_video": "cases/case_12.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_13",
+      "subject_id": "pmq8x2",
+      "state_code": "S1",
+      "gastric_state": "fasted",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.3",
+      "rld_mi": "1.1",
+      "supine_file": "images/pmq8x2/pmq8x2_s1_p1_i2.mp4",
+      "supine_sha256": "da2de6c12e3e7f1ee8b6fbb057b3a80250a4465d5b00245f204d19801538fbfc",
+      "rld_file": "images/pmq8x2/pmq8x2_s1_p2_i2.mp4",
+      "rld_sha256": "d6903fc68f37a2d95cccb2105f23411f9b167ad78359754f4329a0c10b938446",
+      "encoded_video": "cases/case_13.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_14",
+      "subject_id": "2r68rd",
+      "state_code": "S3",
+      "gastric_state": "solid_meal",
+      "supine_gain": "preset",
+      "rld_gain": "preset",
+      "supine_mi": "1.4",
+      "rld_mi": "1.3",
+      "supine_file": "images/2r68rd/2r68rd_s3_p1_i2.mp4",
+      "supine_sha256": "2f09d5f8fbfafe3f708aad87470299fb1771a95b2874a7bbd292df74e14165c2",
+      "rld_file": "images/2r68rd/2r68rd_s3_p2_i2.mp4",
+      "rld_sha256": "7fee4c95b349bcae8f3b07e2703c9f4c6dbb3ea9c818fed4c27c915994650e15",
+      "encoded_video": "cases/case_14.mp4",
+      "encoded_bytes": 1376856
+    },
+    {
+      "case_id": "case_15",
+      "subject_id": "ezt7ln",
+      "state_code": "S3",
+      "gastric_state": "solid_meal",
+      "supine_gain": "automatic",
+      "rld_gain": "automatic",
+      "supine_mi": "0.9",
+      "rld_mi": "0.9",
+      "supine_file": "images/ezt7ln/ezt7ln_s3_p1_i2.mp4",
+      "supine_sha256": "c0950de65725f26edde96dd8136b4cfa33210919a30733f1cbc9a6ce15e9cfdb",
+      "rld_file": "images/ezt7ln/ezt7ln_s3_p2_i2.mp4",
+      "rld_sha256": "2e5cbabad0568fa969839ebecd8fd77283b100bcfb7f3b734b25dd17bbdde32b",
+      "encoded_video": "cases/case_15.mp4",
+      "encoded_bytes": 1376856
+    }
+  ]
+}
