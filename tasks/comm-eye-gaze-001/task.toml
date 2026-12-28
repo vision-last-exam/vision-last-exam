@@ -4,8 +4,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 [task]
 name = "vle/comm-eye-gaze-001"
 version = "0.1.0"
-description = "Decode continuous 2D visual gaze target coordinates (azimuth and elevation in degrees) across 36 held-out infrared video-oculography eye images from 12 labeled calibration fixations under head-translation jitter using sub-pixel Pupil-Center Corneal-Reflection (PCCR) optics."
-keywords = ["vle", "eye tracking", "gaze estimation", "video-oculography", "PCCR", "human communication", "AAC", "super-decoding"]
+description = "Estimate fixation targets in degrees for 36 infrared single-eye images from 12 calibration examples. Image crops have different origins."
+keywords = ["vle", "eye tracking", "gaze estimation", "video-oculography", "human communication", "super-decoding"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
