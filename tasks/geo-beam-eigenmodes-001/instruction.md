@@ -24,34 +24,7 @@ For each mode (`mode_1` through `mode_4`), report:
 
 ## Output Format
 
-Write `/workspace/answer.json` with the exact structure:
-
-```json
-{
-  "modes": {
-    "mode_1": {
-      "freq_hz": 100.0,
-      "nodes_y": [200.0, 650.0],
-      "mode_shape": [0.25, 0.21, "... (40 finite numbers total)"]
-    },
-    "mode_2": {
-      "freq_hz": 250.0,
-      "nodes_y": [150.0, 450.0, 750.0],
-      "mode_shape": ["... (40 finite numbers)"]
-    },
-    "mode_3": {
-      "freq_hz": 450.0,
-      "nodes_y": [100.0, 320.0, 560.0, 780.0],
-      "mode_shape": ["... (40 finite numbers)"]
-    },
-    "mode_4": {
-      "freq_hz": 700.0,
-      "nodes_y": [90.0, 270.0, 450.0, 630.0, 810.0],
-      "mode_shape": ["... (40 finite numbers)"]
-    }
-  }
-}
-```
+Write `/workspace/answer.json` as a regular UTF-8 JSON file no larger than 1 MiB. The shape of the answer is specified below. No partial credit or extra fields.
 
 Rules:
 - Top-level JSON object must contain only the key `"modes"`, mapping exact keys `"mode_1"`, `"mode_2"`, `"mode_3"`, `"mode_4"`.

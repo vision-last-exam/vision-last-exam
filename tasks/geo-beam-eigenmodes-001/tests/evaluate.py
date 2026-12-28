@@ -36,7 +36,12 @@ def strict_json_loads(raw: str) -> object:
 
 
 def is_finite_num(v: object) -> bool:
-    return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(float(v))
+    if type(v) not in (int, float):
+        return False
+    try:
+        return math.isfinite(v)
+    except OverflowError:
+        return False
 
 
 def evaluate(sub_path: Path, gt_path: Path) -> dict:
@@ -98,11 +103,14 @@ def evaluate(sub_path: Path, gt_path: Path) -> dict:
             return fail(f"{mname}: 'mode_shape' must be a list of exact {n_stations} finite numbers")
         vp = [float(x) for x in ms]
         vg = [float(x) for x in gm["mode_shape"]]
-        np2 = sum(x * x for x in vp)
-        ng2 = sum(x * x for x in vg)
-        if np2 <= 1e-18:
+        # Normalize before squaring: the MAC is invariant to any nonzero scale.
+        scale = max(map(abs, vp))
+        if scale == 0:
             return fail(f"{mname}: 'mode_shape' must have non-zero norm")
-        dot = sum(a * b for a, b in zip(vp, vg))
+        vp = [x / scale for x in vp]
+        np2 = math.fsum(x * x for x in vp)
+        ng2 = math.fsum(x * x for x in vg)
+        dot = math.fsum(a * b for a, b in zip(vp, vg))
         mac = (dot * dot) / (np2 * ng2)
 
         df = abs(f_pred - float(gm["freq_hz"]))
