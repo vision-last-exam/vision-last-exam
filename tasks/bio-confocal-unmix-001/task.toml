@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-confocal-unmix-001"
+version = "0.1.0"
+description = "Recover the depth and three-band spectrum of peak confocal voxels through competing oblique maximum-intensity projections."
+keywords = ["vle", "bio", "D03", "confocal", "fluorescence", "spectral-unmixing", "occlusion"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "GitLab / scikit-image data"
+source_id = "scikit-image/data@2cdc5ce89b334d28f06a58c9f0ca21aa6992a5ba:kidney-tissue-fluorescence.tif"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 24
+image_resolution = "512x512"
+reward_rule = "1 iff all 24 peak acquisition planes are exact and all 72 integer band values are within 24 counts inclusive with valid schema; otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

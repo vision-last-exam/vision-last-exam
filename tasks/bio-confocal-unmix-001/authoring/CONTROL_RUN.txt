@@ -1,0 +1,5 @@
+sha256:40a931ed9e3ad31790d95fc70a42e81e2ca36b693d38b790e74836f5848723f1
+Linux-7.0.0-48-generic-aarch64-with-glibc2.41 2.2.6 1.15.3 11.2.1
+44 native verifier cases passed
+{'oracle': {'reward': 1, 'valid': True, 'correct_sites': 24}, 'depth': {'reward': 0, 'valid': True, 'correct_sites': 23}, 'text_only': {'reward': 0, 'valid': True, 'correct_sites': 0, 'correct_depths': 0}, 'erased': {'reward': 0, 'valid': True, 'correct_sites': 0, 'correct_depths': 0, 'certified': 0}, 'spatial_shuffle': {'reward': 0, 'valid': True, 'correct_sites': 0, 'correct_depths': 4, 'certified': 6}, 'min_lstsq': {'reward': 0, 'valid': True, 'correct_sites': 0, 'correct_depths': 6}, 'known_depth_lstsq': {'reward': 0, 'valid': True, 'correct_sites': 0, 'correct_depths': 24}, 'upper_only': {'reward': 0, 'valid': True, 'correct_sites': 0, 'correct_depths': 12, 'certified': 0}, 'same_mixture': {'reward': 0, 'valid': True, 'correct_sites': 14, 'correct_depths': 18, 'certified': 1}}
+min gap 77.4286 max span 15.0 max error 6 occluded 387

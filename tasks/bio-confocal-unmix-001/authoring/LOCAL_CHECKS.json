@@ -1,0 +1,152 @@
+{
+  "base": "7f8e6a68ac63ca2a1c0e9ce0fb5d94fe5c06546a",
+  "environment": "Harbor 0.31.0 / Docker, Linux arm64",
+  "trial_scope": "Before addition of these author records; no solver or verifier changes.",
+  "trials": [
+    {
+      "agent": "oracle",
+      "id": "1e21706a-c0e7-4527-a7f1-7f3c6d11d56c",
+      "start": "2026-12-28T06:18:19.059146Z",
+      "finish": "2026-12-28T06:18:36.859091Z",
+      "reward": 1.0
+    },
+    {
+      "agent": "nop",
+      "id": "28726007-5ece-41b1-ad20-698518967048",
+      "start": "2026-12-28T06:18:43.612243Z",
+      "finish": "2026-12-28T06:19:00.664636Z",
+      "reward": 0.0
+    },
+    {
+      "agent": "ide-blind",
+      "id": "7a3de0b6-a46b-4024-9dc5-bb0b1ff25d31",
+      "start": "2026-12-28T06:18:19.055067Z",
+      "finish": "2026-12-28T06:19:19.244223Z",
+      "reward": 1.0
+    }
+  ],
+  "black_box": {
+    "control": {
+      "exit": 0,
+      "reward": "1",
+      "report": true
+    },
+    "absent": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "empty": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "utf8": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "syntax": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "null": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "list": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "blank": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "extra": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "missing_member": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "wrong_type": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "duplicate": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "space_alias": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "nan": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "inf": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    }
+  },
+  "blind": {
+    "model": "GPT-6.3 Astra (inherited IDE model; effort unverified)",
+    "network": "none",
+    "web_policy": "no search tool in adapter; external IDE tools prohibited by protocol",
+    "reward": 1.0,
+    "replay_reward": 1.0,
+    "prompt_sha256": "ed7dad43296a1fc59d407e359cb8700e024128732fb434fdb4bba1b9457a8be3",
+    "public_files": 25,
+    "command_count_excluding_submit": 6,
+    "answer_sha256": "f5e07ccfff07bc72082488897d632116ba579f01731868099ddcb60e1badd50e"
+  },
+  "runtime_sha256": {
+    "instruction.md": "ed7dad43296a1fc59d407e359cb8700e024128732fb434fdb4bba1b9457a8be3",
+    "NOTICE": "0dcac3c508b5329fadac476ac60fb8deb1fc20f580f51f0883d6a307b82de10a",
+    "task.toml": "0e2a3cff1159f7bb096b97e369cb1a36f37b984eba14462026516b1be18d0c5c",
+    "tests/gt.json": "822e69417d555a17c9409ef141bd568acf4e6bb262a607bfba555d65c8673d19",
+    "tests/evaluate.py": "81e738993d5602b247887f803a09f9e8fb8cc88ff8e8e2469260efc8fa06cd70",
+    "tests/test.sh": "855e75508d46eaa511e0c7ce3113d37a61b0e98953482f89283dadbba636fa5e",
+    "solution/solve.sh": "d4638b79d93a6ccc65b415d4ca8c058c23b4b509a48630b955a10108e29aa061",
+    "solution/invert.py": "94d92ed28bb23720515ea75bd99f5cbeb6ebd7cbf7e378c9203fa5200311f611",
+    "environment/Dockerfile": "6a50b71eb0bcfe66d48929a9c18b7eba548c9b885598a1d4d952ff63a34b239b",
+    "environment/assets/view_14.png": "31d6d6755bc7603b05efb4285bcb728ec4d9fe0db7081805d50ea77236786499",
+    "environment/assets/view_15.png": "28883b6b70cf3ab7e7a093c67f795c0993fbb7d1057ad4a1d8e5b77572e14c97",
+    "environment/assets/view_01.png": "88cca44790517e32f7c21394b6768a2edf186834e2a23ecdc16ed6beddf7557c",
+    "environment/assets/view_17.png": "8279d67c2a7bae13c85100d9ad20921c116c466d208140ebe8a53ef7645aec9d",
+    "environment/assets/view_03.png": "402c68c67109c30a5493f5e7a805c2bfad33c9763ce930a6735e783fee940b3c",
+    "environment/assets/view_02.png": "73151ab3cf876cc59e8bb98bc2d1ce8603c2fbd4c99c13aa1ab577acab7296d8",
+    "environment/assets/view_16.png": "ab7f635ffcde00f21759b0f500520c3d9f7f463c634d30602f82a447bea513e0",
+    "environment/assets/view_12.png": "b0375b96d403f59dd5d84a5e87f2d259feb0e782c42da9b4e81a2d08796fc77d",
+    "environment/assets/view_06.png": "35bf8fd33e91b45d52b2250f8e9e47f1d7d22788d662cc0901172c2c5a3701d7",
+    "environment/assets/view_07.png": "ee329e975e72d58b97717816a6ff725a8dfc51135a69c4c6ee2c043a80738d6b",
+    "environment/assets/view_13.png": "0f8c63902f403c5106b9e202c1d1030bd645f8d70b3e07cbcca0b1b7a99a5739",
+    "environment/assets/view_05.png": "eed078dab9d5c4e700ad0f62acfac9012f33bf41de17614d17a8e84d3febef6f",
+    "environment/assets/view_11.png": "a1c9a5b95632dd8c5256818f732706f5bb6b6fa835ab776a4387cc07e0b9b2cc",
+    "environment/assets/view_10.png": "23c0d6bc70ea571f65eb072cd824836bcfe83c62c1884a0bc0cb378ee8e2c4fc",
+    "environment/assets/view_04.png": "722ee285711770fae3483761f26d8d000f7ede872ac6e749d709b409ed32d803",
+    "environment/assets/view_21.png": "1aed07d6f783859edd3dec151a0c63468ea943023e95a92b05b62ae308b0e898",
+    "environment/assets/view_09.png": "08e4963915a1c3e6109e7f6d8a667091de630a5bf2256299835e9b046a0bff51",
+    "environment/assets/view_08.png": "b0e179fdb3289737e783d4c82f169019019c4de8f2c9caff30a7ad1a6a51f34c",
+    "environment/assets/view_20.png": "ba02754b6afba0e51e4a63f10cfce39698521500dd7bcb5136664bbdee44a500",
+    "environment/assets/view_22.png": "23fe7efdd9d86ee28f7c722149d6ea117ea905d6ade8ccb3a64b40ac80777b5b",
+    "environment/assets/scan.json": "6c9b61e3af4f05ba34c3d13782f99c7166f1664287313b5eac703e0ba0f52e3b",
+    "environment/assets/view_23.png": "935b4325d28a378288727dafdebebb01bb688a2b6daa6f15289b11f417c3fb97",
+    "environment/assets/view_18.png": "299604760a3a210748df19daf6d29ea5b5ffe0f6ed87697fa40173a0c52b3949",
+    "environment/assets/view_24.png": "3a28be915e36bb6def323cc6aa23312549ffe4668f04c2c3161a69f57762fa36",
+    "environment/assets/view_19.png": "ba9ed538c0e8728f341431133790412e199979396ececb20313a52730de00f21"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "checks": {
+    "nop": {
+      "reward": 0,
+      "valid": false
+    },
+    "oracle": {
+      "reward": 1,
+      "valid": true,
+      "correct_sites": 24
+    },
+    "empty": {
+      "reward": 0,
+      "valid": false
+    },
+    "truncated": {
+      "reward": 0,
+      "valid": false
+    },
+    "encoding": {
+      "reward": 0,
+      "valid": false
+    },
+    "null": {
+      "reward": 0,
+      "valid": false
+    },
+    "scalar": {
+      "reward": 0,
+      "valid": false
+    },
+    "list": {
+      "reward": 0,
+      "valid": false
+    },
+    "empty_object": {
+      "reward": 0,
+      "valid": false
+    },
+    "duplicate": {
+      "reward": 0,
+      "valid": false
+    },
+    "escaped_duplicate": {
+      "reward": 0,
+      "valid": false
+    },
+    "whitespace": {
+      "reward": 0,
+      "valid": false
+    },
+    "collision": {
+      "reward": 0,
+      "valid": false
+    },
+    "extra": {
+      "reward": 0,
+      "valid": false
+    },
+    "missing": {
+      "reward": 0,
+      "valid": false
+    },
+    "nested_duplicate": {
+      "reward": 0,
+      "valid": false
+    },
+    "nested_padding": {
+      "reward": 0,
+      "valid": false
+    },
+    "null_row": {
+      "reward": 0,
+      "valid": false
+    },
+    "short": {
+      "reward": 0,
+      "valid": false
+    },
+    "long": {
+      "reward": 0,
+      "valid": false
+    },
+    "object_row": {
+      "reward": 0,
+      "valid": false
+    },
+    "bool": {
+      "reward": 0,
+      "valid": false
+    },
+    "float": {
+      "reward": 0,
+      "valid": false
+    },
+    "string": {
+      "reward": 0,
+      "valid": false
+    },
+    "negative": {
+      "reward": 0,
+      "valid": false
+    },
+    "high": {
+      "reward": 0,
+      "valid": false
+    },
+    "null_value": {
+      "reward": 0,
+      "valid": false
+    },
+    "nan": {
+      "reward": 0,
+      "valid": false
+    },
+    "inf": {
+      "reward": 0,
+      "valid": false
+    },
+    "negative_inf": {
+      "reward": 0,
+      "valid": false
+    },
+    "exponent": {
+      "reward": 0,
+      "valid": false
+    },
+    "depth": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 23
+    },
+    "band_range": {
+      "reward": 0,
+      "valid": false
+    },
+    "boundary_-25": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 23
+    },
+    "boundary_-24": {
+      "reward": 1,
+      "valid": true,
+      "correct_sites": 24
+    },
+    "boundary_24": {
+      "reward": 1,
+      "valid": true,
+      "correct_sites": 24
+    },
+    "boundary_25": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 23
+    },
+    "text_only": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 0,
+      "correct_depths": 0
+    },
+    "erased": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 0,
+      "correct_depths": 0,
+      "certified": 0
+    },
+    "spatial_shuffle": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 0,
+      "correct_depths": 4,
+      "certified": 6
+    },
+    "min_lstsq": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 0,
+      "correct_depths": 6
+    },
+    "known_depth_lstsq": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 0,
+      "correct_depths": 24
+    },
+    "upper_only": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 0,
+      "correct_depths": 12,
+      "certified": 0
+    },
+    "same_mixture": {
+      "reward": 0,
+      "valid": true,
+      "correct_sites": 14,
+      "correct_depths": 18,
+      "certified": 1
+    }
+  },
+  "guarded_certificates": {
+    "P01": {
+      "total_gap": 414.5714,
+      "max_band_span": 13.0,
+      "forced_mixtures": 3,
+      "occluded_views": 15,
+      "max_error": 1
+    },
+    "P02": {
+      "total_gap": 90.0,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 20,
+      "max_error": 6
+    },
+    "P03": {
+      "total_gap": 135.1429,
+      "max_band_span": 7.6667,
+      "forced_mixtures": 3,
+      "occluded_views": 11,
+      "max_error": 3
+    },
+    "P04": {
+      "total_gap": 205.4286,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 18,
+      "max_error": 2
+    },
+    "P05": {
+      "total_gap": 116.381,
+      "max_band_span": 3.0476,
+      "forced_mixtures": 4,
+      "occluded_views": 18,
+      "max_error": 1
+    },
+    "P06": {
+      "total_gap": 104.7143,
+      "max_band_span": 11.0,
+      "forced_mixtures": 3,
+      "occluded_views": 15,
+      "max_error": 2
+    },
+    "P07": {
+      "total_gap": 154.0714,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 19,
+      "max_error": 1
+    },
+    "P08": {
+      "total_gap": 490.6429,
+      "max_band_span": 13.0,
+      "forced_mixtures": 3,
+      "occluded_views": 16,
+      "max_error": 2
+    },
+    "P09": {
+      "total_gap": 94.0238,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 18,
+      "max_error": 1
+    },
+    "P10": {
+      "total_gap": 93.4286,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 16,
+      "max_error": 4
+    },
+    "P11": {
+      "total_gap": 95.1429,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 18,
+      "max_error": 1
+    },
+    "P12": {
+      "total_gap": 874.0714,
+      "max_band_span": 10.3333,
+      "forced_mixtures": 3,
+      "occluded_views": 13,
+      "max_error": 2
+    },
+    "P13": {
+      "total_gap": 174.6429,
+      "max_band_span": 7.8571,
+      "forced_mixtures": 3,
+      "occluded_views": 19,
+      "max_error": 2
+    },
+    "P14": {
+      "total_gap": 83.7619,
+      "max_band_span": 11.0,
+      "forced_mixtures": 3,
+      "occluded_views": 17,
+      "max_error": 3
+    },
+    "P15": {
+      "total_gap": 213.3095,
+      "max_band_span": 10.3333,
+      "forced_mixtures": 3,
+      "occluded_views": 15,
+      "max_error": 2
+    },
+    "P16": {
+      "total_gap": 105.0714,
+      "max_band_span": 4.7143,
+      "forced_mixtures": 3,
+      "occluded_views": 12,
+      "max_error": 0
+    },
+    "P17": {
+      "total_gap": 175.4048,
+      "max_band_span": 13.0,
+      "forced_mixtures": 3,
+      "occluded_views": 16,
+      "max_error": 1
+    },
+    "P18": {
+      "total_gap": 162.5714,
+      "max_band_span": 13.7619,
+      "forced_mixtures": 3,
+      "occluded_views": 15,
+      "max_error": 4
+    },
+    "P19": {
+      "total_gap": 77.4286,
+      "max_band_span": 13.7619,
+      "forced_mixtures": 3,
+      "occluded_views": 18,
+      "max_error": 5
+    },
+    "P20": {
+      "total_gap": 104.2857,
+      "max_band_span": 13.7619,
+      "forced_mixtures": 3,
+      "occluded_views": 17,
+      "max_error": 3
+    },
+    "P21": {
+      "total_gap": 170.0714,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 19,
+      "max_error": 4
+    },
+    "P22": {
+      "total_gap": 143.1429,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 12,
+      "max_error": 3
+    },
+    "P23": {
+      "total_gap": 83.1429,
+      "max_band_span": 9.0,
+      "forced_mixtures": 3,
+      "occluded_views": 16,
+      "max_error": 3
+    },
+    "P24": {
+      "total_gap": 109.5,
+      "max_band_span": 15.0,
+      "forced_mixtures": 3,
+      "occluded_views": 14,
+      "max_error": 2
+    }
+  }
+}
