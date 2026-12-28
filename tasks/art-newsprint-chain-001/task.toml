@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-newsprint-chain-001"
+version = "0.1.0"
+description = "Cross-page historical newspaper article-continuation reconstruction: from three consecutive 1900 Fraktur newspaper pages and 31 shuffled candidate article polygons, recover every ordered two-region chain that continues an article across a column or page break"
+keywords = ["vle", "hyper-capacity", "historical-newspaper", "document-layout", "article-continuation", "fraktur", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo.org"
+source_id = "10.5281/zenodo.20265989"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 3
+image_resolution = "variable"
+reward_rule = "binary pass/fail {0, 1}: 1 iff the submitted chains are exactly the set of ground-truth ordered two-region article-continuation pairs, with every region ID used at most once, only valid region IDs, exact schema, and no extra keys"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

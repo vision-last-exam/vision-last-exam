@@ -1,0 +1,13 @@
+This task uses digitized historical newspaper page images and human article-separation annotations from:
+
+  Staatsbibliothek zu Berlin – Preußischer Kulturbesitz (2026).
+  Reading Order Article Coherence Dataset. Zenodo.
+  DOI: 10.5281/zenodo.20265989
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Source page identifiers in the ZEFYS newspaper collection:
+  SNP27646518-19000123-2-1-0-0  (Berliner Tageblatt und Handels-Zeitung, 23 January 1900, page 1)
+  SNP27646518-19000123-2-2-0-0  (page 2)
+  SNP27646518-19000123-2-3-0-0  (page 3)
+
+Modifications: the three IIIF JPEG page scans were decoded and stored as PNG without changing pixel content; the human W3C article polygons and reciprocal continuation links were converted into the anonymous candidate-region manifest `regions.json` and the verifier ground truth `tests/gt.json`. One thematic two-part link was omitted from the candidate set to keep every graded continuation an explicit running-text or unheaded column-top continuation. The original annotations are available at the DOI above.

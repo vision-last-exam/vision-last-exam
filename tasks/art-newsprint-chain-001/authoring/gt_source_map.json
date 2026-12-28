@@ -1,0 +1,288 @@
+{
+  "source_issue": "SNP27646518-19000123",
+  "source_pages": [
+    "https://content.staatsbibliothek-berlin.de/zefys/SNP27646518-19000123-2-1-0-0/full/full/0/default.jpg",
+    "https://content.staatsbibliothek-berlin.de/zefys/SNP27646518-19000123-2-2-0-0/full/full/0/default.jpg",
+    "https://content.staatsbibliothek-berlin.de/zefys/SNP27646518-19000123-2-3-0-0/full/full/0/default.jpg"
+  ],
+  "excluded_ambiguous_pair": [
+    "427b4447",
+    "aa06601b"
+  ],
+  "id_map": {
+    "R01": {
+      "source_annotation_id": "5157ba2b-d91c-4f8b-8c94-777aef6d6d16",
+      "page": "page_02.png",
+      "source_tag": "article_head",
+      "links": [
+        "next_part:d6fe1be9-afa7-4273-b031-487e39f5cd5c"
+      ]
+    },
+    "R02": {
+      "source_annotation_id": "89855051-655c-4bda-a3e8-f7cd7c0ad1e0",
+      "page": "page_02.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R03": {
+      "source_annotation_id": "92f4e4ef-4e26-4d3f-8d3b-7cbc663d0dc4",
+      "page": "page_03.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R04": {
+      "source_annotation_id": "d6fe1be9-afa7-4273-b031-487e39f5cd5c",
+      "page": "page_02.png",
+      "source_tag": "article_tail",
+      "links": [
+        "prev_part:5157ba2b-d91c-4f8b-8c94-777aef6d6d16"
+      ]
+    },
+    "R05": {
+      "source_annotation_id": "a80b2d57-5386-4342-8588-530ee4462179",
+      "page": "page_03.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R06": {
+      "source_annotation_id": "f729180b-3807-4546-a9de-6a94d3688415",
+      "page": "page_01.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R07": {
+      "source_annotation_id": "1e360c07-67df-441f-b229-5bb8ac57508c",
+      "page": "page_02.png",
+      "source_tag": "article_tail",
+      "links": [
+        "prev_part:7d05c56a-4045-4954-a516-4935d10d248f"
+      ]
+    },
+    "R08": {
+      "source_annotation_id": "8f4c0301-65c3-4325-9f2c-c8ba042d5491",
+      "page": "page_03.png",
+      "source_tag": "article_head",
+      "links": [
+        "next_part:b53ecbc6-ab84-4c6f-9976-ce2602504084"
+      ]
+    },
+    "R09": {
+      "source_annotation_id": "20e9464d-2b04-4c1b-b28c-ff39f05971dd",
+      "page": "page_01.png",
+      "source_tag": "article_tail",
+      "links": [
+        "prev_part:cfd7b290-f1c3-4f9a-b683-7e0668a60df2"
+      ]
+    },
+    "R10": {
+      "source_annotation_id": "c76c7d3d-3acf-4b2b-af1c-bd8463a78caa",
+      "page": "page_01.png",
+      "source_tag": "article_head",
+      "links": [
+        "next_part:361b95fa-481e-4dd7-96b5-93f9249fa8cc"
+      ]
+    },
+    "R11": {
+      "source_annotation_id": "b53ecbc6-ab84-4c6f-9976-ce2602504084",
+      "page": "page_03.png",
+      "source_tag": "article_tail",
+      "links": [
+        "prev_part:8f4c0301-65c3-4325-9f2c-c8ba042d5491"
+      ]
+    },
+    "R12": {
+      "source_annotation_id": "9b09a799-ba89-4c5e-90a4-95946ed072d8",
+      "page": "page_02.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R13": {
+      "source_annotation_id": "7d05c56a-4045-4954-a516-4935d10d248f",
+      "page": "page_02.png",
+      "source_tag": "article_head",
+      "links": [
+        "next_part:1e360c07-67df-441f-b229-5bb8ac57508c"
+      ]
+    },
+    "R14": {
+      "source_annotation_id": "7d01f174-be7d-4f16-b63d-9d82b396b873",
+      "page": "page_03.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R15": {
+      "source_annotation_id": "2f545e6b-a831-4f73-9d06-346b70d540b1",
+      "page": "page_01.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R16": {
+      "source_annotation_id": "03e95193-7f6d-4e2d-96bf-e733119275e2",
+      "page": "page_01.png",
+      "source_tag": "article_head",
+      "links": [
+        "next_part:cf75a92f-2aba-4877-979b-a09b04a25438"
+      ]
+    },
+    "R17": {
+      "source_annotation_id": "50a240ff-7809-4bc7-a699-510d5ee57268",
+      "page": "page_02.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R18": {
+      "source_annotation_id": "6c5ee047-7416-423b-93a9-4b76a2cacdf3",
+      "page": "page_02.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R19": {
+      "source_annotation_id": "361b95fa-481e-4dd7-96b5-93f9249fa8cc",
+      "page": "page_02.png",
+      "source_tag": "article_tail",
+      "links": [
+        "prev_part:c76c7d3d-3acf-4b2b-af1c-bd8463a78caa"
+      ]
+    },
+    "R20": {
+      "source_annotation_id": "6f885f04-c338-4193-9f56-4cef726f45a3",
+      "page": "page_03.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R21": {
+      "source_annotation_id": "6f6e1553-6523-460b-a26e-bfe4e1f80fef",
+      "page": "page_01.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R22": {
+      "source_annotation_id": "13e212ff-48f8-4862-bb4a-14c345340769",
+      "page": "page_03.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R23": {
+      "source_annotation_id": "9acbf958-0b20-49cb-9ea9-8ec631c4f899",
+      "page": "page_03.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R24": {
+      "source_annotation_id": "6d24a6d2-fb8a-444d-b22e-2a5dd86b11ac",
+      "page": "page_03.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R25": {
+      "source_annotation_id": "623a72cb-91a9-4fdb-bc8e-546a4f18e057",
+      "page": "page_02.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R26": {
+      "source_annotation_id": "dcbc169e-f4b1-45b6-845f-680196ab457a",
+      "page": "page_02.png",
+      "source_tag": "article_tail",
+      "links": [
+        "prev_part:8559a334-e9ad-4feb-b376-9d73f01e4a8a"
+      ]
+    },
+    "R27": {
+      "source_annotation_id": "cfd7b290-f1c3-4f9a-b683-7e0668a60df2",
+      "page": "page_01.png",
+      "source_tag": "article_head",
+      "links": [
+        "next_part:20e9464d-2b04-4c1b-b28c-ff39f05971dd"
+      ]
+    },
+    "R28": {
+      "source_annotation_id": "8559a334-e9ad-4feb-b376-9d73f01e4a8a",
+      "page": "page_02.png",
+      "source_tag": "article_head",
+      "links": [
+        "next_part:dcbc169e-f4b1-45b6-845f-680196ab457a"
+      ]
+    },
+    "R29": {
+      "source_annotation_id": "cf75a92f-2aba-4877-979b-a09b04a25438",
+      "page": "page_02.png",
+      "source_tag": "article_tail",
+      "links": [
+        "prev_part:03e95193-7f6d-4e2d-96bf-e733119275e2"
+      ]
+    },
+    "R30": {
+      "source_annotation_id": "5a156bf5-30f5-4fe0-ab0d-a4f0013035d4",
+      "page": "page_02.png",
+      "source_tag": "article",
+      "links": []
+    },
+    "R31": {
+      "source_annotation_id": "1e201954-24a4-4940-b14b-630804a4a8a5",
+      "page": "page_02.png",
+      "source_tag": "article",
+      "links": []
+    }
+  },
+  "expected_chains_source_ids": [
+    [
+      "cfd7b290-f1c3-4f9a-b683-7e0668a60df2",
+      "20e9464d-2b04-4c1b-b28c-ff39f05971dd"
+    ],
+    [
+      "c76c7d3d-3acf-4b2b-af1c-bd8463a78caa",
+      "361b95fa-481e-4dd7-96b5-93f9249fa8cc"
+    ],
+    [
+      "03e95193-7f6d-4e2d-96bf-e733119275e2",
+      "cf75a92f-2aba-4877-979b-a09b04a25438"
+    ],
+    [
+      "5157ba2b-d91c-4f8b-8c94-777aef6d6d16",
+      "d6fe1be9-afa7-4273-b031-487e39f5cd5c"
+    ],
+    [
+      "7d05c56a-4045-4954-a516-4935d10d248f",
+      "1e360c07-67df-441f-b229-5bb8ac57508c"
+    ],
+    [
+      "8559a334-e9ad-4feb-b376-9d73f01e4a8a",
+      "dcbc169e-f4b1-45b6-845f-680196ab457a"
+    ],
+    [
+      "8f4c0301-65c3-4325-9f2c-c8ba042d5491",
+      "b53ecbc6-ab84-4c6f-9976-ce2602504084"
+    ]
+  ],
+  "expected_chains_region_ids": [
+    [
+      "R01",
+      "R04"
+    ],
+    [
+      "R08",
+      "R11"
+    ],
+    [
+      "R10",
+      "R19"
+    ],
+    [
+      "R13",
+      "R07"
+    ],
+    [
+      "R16",
+      "R29"
+    ],
+    [
+      "R27",
+      "R09"
+    ],
+    [
+      "R28",
+      "R26"
+    ]
+  ]
+}
