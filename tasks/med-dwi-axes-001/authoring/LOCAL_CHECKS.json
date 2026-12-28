@@ -1,0 +1,195 @@
+{
+  "base": "c956c4bebc4076f16bf666d3d976d71d2decc42e",
+  "validator_errors": 0,
+  "environment": "Harbor 0.31.0, Docker 29.10.2, Linux arm64",
+  "scope": "Pre-packaging runs; checksums cover the runtime, not this author-only evidence.",
+  "trials": [
+    {
+      "agent": "oracle",
+      "trial_id": "2dcc5005-7e82-439e-8262-e3e0282dfc95",
+      "started_at": "2026-12-28T05:31:54.395550Z",
+      "finished_at": "2026-12-28T05:32:16.277532Z",
+      "reward": 1.0,
+      "exception": null
+    },
+    {
+      "agent": "nop",
+      "trial_id": "8b67727a-c563-4817-bd7c-816229688a8e",
+      "started_at": "2026-12-28T05:32:21.484316Z",
+      "finished_at": "2026-12-28T05:32:34.215358Z",
+      "reward": 0.0,
+      "exception": null
+    },
+    {
+      "agent": "ide-blind",
+      "trial_id": "c9251d1d-8fda-4ae9-ad43-8ad4f2a354d9",
+      "started_at": "2026-12-28T05:31:54.448567Z",
+      "finished_at": "2026-12-28T05:33:29.806266Z",
+      "reward": 1.0,
+      "exception": null
+    }
+  ],
+  "blind": {
+    "model": "GPT-6.3 Astra (inherited IDE model; effort unverified)",
+    "network": "none",
+    "web_policy": "no search tool in adapter; external IDE tools prohibited by protocol",
+    "prompt_sha256": "89774b88ff2d2a6ab5e2d2d21f70fe2a6afe2a45d0cb92f1bada40e8e59d5980",
+    "public_files": 64,
+    "command_count_excluding_submit": 10,
+    "answer_sha256": "c541c7cd297707758eeff2b44cb5711d9d4c1df303d7df1e27b015f3bd829930",
+    "reward": 1.0,
+    "replay_reward": 1.0
+  },
+  "checks": {
+    "control": {
+      "exit": 0,
+      "reward": "1",
+      "report": true
+    },
+    "absent": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "empty": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "utf8": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "syntax": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "null": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "list": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "blank": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "extra": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "missing_member": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "wrong_type": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "duplicate": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "space_alias": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "nan": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "inf": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    }
+  },
+  "runtime_sha256": {
+    "NOTICE": "3e5226fdf52b954ce1258e440315030dee203a84f430efe5a00f9b7da5a6a5b9",
+    "environment/Dockerfile": "6a50b71eb0bcfe66d48929a9c18b7eba548c9b885598a1d4d952ff63a34b239b",
+    "environment/assets/c1.png": "289bd7ed5d703da767021b494534a80a504102f8b9c461044189072364a289b4",
+    "environment/assets/c2.png": "0652f00f4f5e13a138afa75dd018231992547d8c9cb129a3b1238ed9c6fcf812",
+    "environment/assets/c3.png": "0f6329895079bf70d97c5df0f74aaf0c6742b9377fe78a4f48fe16353de9c043",
+    "environment/assets/q01.png": "505f074a4ca676eecb05e2ac68a71e32beb036c7c06eb063210f62dce164405b",
+    "environment/assets/q02.png": "4acb414fb1425c459b86134701174deb81fb3c22e62b7429491f2b245dc5fc7d",
+    "environment/assets/q03.png": "40024ffc24714ca661b49ee9d9c38779c17b4438e7414e9e3f573c3bcb448fa0",
+    "environment/assets/q04.png": "64f698327b2a9ca4fd73dabb7d7c6897f4cd35215ec82c4eada90be878f72eba",
+    "environment/assets/q05.png": "f7fb50ab4a5fc5732ac2ce957f13ce0a4586de159daa7ad4958bd36485247b16",
+    "environment/assets/q06.png": "9ba8b07a23c8e7fac1c93c3815fe508dfaf2704735f8e8b346cc2e0b1c05c9ee",
+    "environment/assets/q07.png": "bbce870cd931ea904c7094e89b51d578bc8f7cb8ee589bb2cc88888fcf696b03",
+    "environment/assets/q08.png": "093b9570286ee41317d3635a0649859abcba15a81a31e702bb8ecbb587152eb3",
+    "environment/assets/q09.png": "357171dd0960e3ff560142e704187ea5dc1b9ca7cb3982477df8992d685a7b42",
+    "environment/assets/q10.png": "f68cbf46be5f0d437e20fcab73c21c12a093e4cc9a04ac1b198e88acbac50bae",
+    "environment/assets/q11.png": "e7399f83339a5d9a73570fa90d0cbd7df9832a53b30ef35c31c72b3f7cc76837",
+    "environment/assets/q12.png": "c16f374d7fd5a766cd23a36fbb90146597dfb0d59ef8c0a31ef9dcb4bf9a0b38",
+    "environment/assets/q13.png": "e9a272419e4bf80f30504a511b78644d0a435996d9acb8a936eaa822e9359e77",
+    "environment/assets/q14.png": "b71975adc7ed3a1006f9729c91149d5c10d20513925f10b31ebdfba54c6c949e",
+    "environment/assets/q15.png": "1426963b5d23628e83d7e7582c523608ced1eda91982864d4fd489389e487223",
+    "environment/assets/q16.png": "0b6d85a3fec960a096dd28b7cf6b6a4a6ff7ae7a253208de43af8aba0aaf249c",
+    "environment/assets/q17.png": "39a19b8353eeffa455bf2fdb6401ca6385c53de4752b163d3c882d6eddc91adb",
+    "environment/assets/q18.png": "2cd2cd467114f740b0f816d76942ff5d6e8a0d3381febf020c6c5b3cc1fd3965",
+    "environment/assets/q19.png": "ca2b29fede3f894d97421ad646dca654e61f0b2109f4c53d7815bc20a6b0fc80",
+    "environment/assets/q20.png": "4c46fd8326ccb4314cfeb03df07bef10634614c2a8e93514ce2105ef657ade5f",
+    "environment/assets/q21.png": "39bfc04bd57dea9e3432ca373f321747f24e2690866a9c1ff65d9b5bd38bbf3d",
+    "environment/assets/q22.png": "d4832fbcc5f00e2306a294897787cb29f62bca2af8725571ebdf9608d7bb6ffd",
+    "environment/assets/q23.png": "e7ae57a6ccd8f9a2b5fe945da81a288c8044f5bb058d64fd80c81d13a7a78c33",
+    "environment/assets/q24.png": "a853fbda9605adfaf5bbdae611a61fd0779ab36a8c5c9ad29d8c6d3e435e1d1a",
+    "environment/assets/q25.png": "40dce782a85ec74d2002137da1c246697e3504ae090ce48f493a12ee6a6a4bdd",
+    "environment/assets/q26.png": "885e726db6ee8b8607e348c2d37a0d875eef484cd0c282aff81df4f7bfca8679",
+    "environment/assets/q27.png": "350fb4b60a97521adac671a82d7e8d18ba5495facd0d9144afc0cd93b6c0f1a0",
+    "environment/assets/q28.png": "5f18bd25c7657e584d0a0850b494c6b2857ed2b218214f2b4e5906919ab89384",
+    "environment/assets/q29.png": "1fba1133e950bc362ed88ad100da6461f125842cf9b9628c0f78893f5bb2dd62",
+    "environment/assets/q30.png": "e7d3c2d20d1f6bb6c9d90a3577a58a786c81969fac00db3544fb6f86508a0b5c",
+    "environment/assets/q31.png": "47ffcbb7e09218a1ff2c05668f23aad1d087809d4470b20ce02a60204ce76505",
+    "environment/assets/q32.png": "5cc8aa44117dcd7093f9bc5ced866969525940d9c3113416cf3da8af6c7afb6d",
+    "environment/assets/q33.png": "f2cdf51eb17d0391dac8afa63754fb7559e87ef8004fcbc979b45e7bcff1bcec",
+    "environment/assets/q34.png": "4a9790cd32870298fdb7baef9815ff0ec0bc30930345cae32bc8ea16002b6b76",
+    "environment/assets/q35.png": "fa60aa032d090152e051194ddc9fd603b6cf13acef61abb9c1446f2c9afb3d0c",
+    "environment/assets/q36.png": "30f9a19f86c7c589314dcab865412f993c0167e641a66b06ad770adc182bc1ed",
+    "environment/assets/q37.png": "003dd4a727f411671575ccb7e5ac51c67494e0573687b6c2d2ea04a2cfd2b0d7",
+    "environment/assets/q38.png": "7c16df29a5bc1bf3ef225dbf788abb44a4cbfb8a865c53ee7b67ed6efb97c460",
+    "environment/assets/q39.png": "a454919bba9c4bcfb93c37cb280786e93798a27f480c133c29cad43850b3599f",
+    "environment/assets/q40.png": "1024c924680daf99a6af7321f994ce9cfbb3082c611d634ea99879dc039c6a97",
+    "environment/assets/q41.png": "aaad564ca47a7711f4c7a86d83bbdb8da8610db3005375194789ff3c562b5faf",
+    "environment/assets/q42.png": "a2ef5123dbf4faf90461a83f6c4f9add156ba77e35447e3aa94f1cf22abf340f",
+    "environment/assets/q43.png": "00ab24a558f2690b70b21470fa05531f914eea13b3d522b504e60330f82afdc9",
+    "environment/assets/q44.png": "4f15fb2017a9cfb95c494245e428e0b424d0b1a04909d55f55cc6c457743cf14",
+    "environment/assets/q45.png": "b453a6c1079d01fa3e77e49816cd8ae6aebac0249cdb0780aef3684a9573893d",
+    "environment/assets/q46.png": "7ce429523881e4540b7818f841508df1ed54da7b9f209f9a441eab11dd1e8fc4",
+    "environment/assets/q47.png": "5f870bafc920d90473f2e40b6cba00561588d563aef51a05c3393ac62d52ee72",
+    "environment/assets/q48.png": "107751235e9f7be3a3eda4632029fd0c895e10f45011681bef32429abc8d80e0",
+    "environment/assets/q49.png": "4db6a52df0136f1ccf40d18d37a35d2c03ad3a0c45f197ea2ade54bd9db12eaa",
+    "environment/assets/q50.png": "8888efa6548c941635eaf502a72d662cbcf66d3ec71663b95890c61e23253bc7",
+    "environment/assets/q51.png": "f45e184eacc498c6d2a298759c102f5a725298d3a2b288721dcf0cb6cbf4ad7e",
+    "environment/assets/q52.png": "537cbae48fb8b95820bef425ae28886b3053236666c3c04eb73549446aca995e",
+    "environment/assets/q53.png": "691bff8df0108ad39f22c3b92c9df6f732906c125131336b4c7983bbf4f032c7",
+    "environment/assets/q54.png": "fd02460d799209cd612aeeb2c566446f0d8379b21c807cb1f1b2db750809aeac",
+    "environment/assets/q55.png": "2fe95a60039c8c80530f5454357431bfc1d7a81a2bf1a549aa71e2dda9632fbe",
+    "environment/assets/q56.png": "c7df2b22079981669ece865fed231cd9d0c327af984fdc5c20783f7c3f42ca8a",
+    "environment/assets/q57.png": "c6e6f85a81e051e43699dc58610cbf6eb2e97bf60af974b05e429c12e74119d3",
+    "environment/assets/q58.png": "cee27849c560da480b62fee31cdbe6be238245c2e9ab99f903e7f4cf5b7e84df",
+    "environment/assets/q59.png": "411b33e162744c5aab7a32d2226d6cff8f85f1380c2f1a20c0c40087aac100ad",
+    "environment/assets/q60.png": "47f95268f1c5a0f8d76e9328063b9dc541a568d2cc44080227446ad9c2425275",
+    "environment/assets/q61.png": "2b572ff170ff00984e9b533999e8b966cb531021c73537b0de1f39247c69643a",
+    "instruction.md": "89774b88ff2d2a6ab5e2d2d21f70fe2a6afe2a45d0cb92f1bada40e8e59d5980",
+    "solution/solve.py": "38edcf7195c178fa8777fa8dfa40ea9d6ef66db83b67fd1ff8f13a6742d55695",
+    "solution/solve.sh": "a3361e6511469dba3ddc570cdb104794329d625bcb45bd14fd8dbcf5229d3b94",
+    "task.toml": "a78dd11c262044b34f0d3420f73b8c7a482860c0840d88b950e657107bbd3395",
+    "tests/evaluate.py": "149a26eb32880bfe6b19900f540c4dc05cdb2e01a729b401a81d2978cae72222",
+    "tests/gt.json": "25cf095ec95b9d5a246f64e70b092514403e4c1aaa9fa53c49673dd603575893",
+    "tests/test.sh": "2dffc2347960061de75efa608f06105cce1152f8b674af3a0e1ae33618a2fe9e"
+  }
+}

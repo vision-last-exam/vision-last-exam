@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/med-dwi-axes-001"
+version = "0.1.0"
+description = "Recover 61 missing diffusion MRI gradient axes from single-shell brain images and three calibrated axes."
+keywords = ["diffusion-mri", "gradient-table", "quality-control", "inverse-problem", "medical-imaging"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "OpenNeuro"
+source_id = "doi:10.18112/openneuro.ds000114.v1.0.2 (sub-02, ses-test, dwi)"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 64
+image_resolution = "288x256"
+reward_rule = "Binary: 1 iff all 61 integer axis estimates are valid and within arctan(1/10) radians of the recorded axes up to sign, inclusively."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

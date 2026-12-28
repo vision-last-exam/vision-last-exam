@@ -1,0 +1,69 @@
+Linux-7.0.0-48-generic-aarch64-with-glibc2.41 2.2.6 1.15.3 11.2.1
+nop 0
+oracle 1
+exact 1
+antipodal 1
+tan=999/10000 1
+tan=1000/10000 1
+tan=1001/10000 0
+range=1000000 1
+range=1000001 0
+empty 0
+broken 0
+bad utf8 0
+wrong object 0
+missing 0
+extra 0
+duplicate 0
+escaped duplicate 0
+padded collision 0
+padded only 0
+swapped 0
+repeated axis 0
+zero 0
+short 0
+long 0
+null 0
+nesting 0
+boolean 0
+string 0
+decimal 0
+exponent 0
+NaN 0
+Infinity 0
+negative infinity 0
+huge integer 0
+PNG count/bytes: 64 6186905
+min axis separation, abs(det calibration): 14.332635255101685 0.7999799001456822
+calibration Gram: [[ 1.      -0.4042   0.40804]
+ [-0.4042   1.      -0.40443]
+ [ 0.40804 -0.40443  1.     ]]
+quartic rank/condition: 15 8.066808225603959
+text-only uniform hemisphere: 1/61, reward 0, median/p95/max [58.6064 87.8018 89.6741] deg
+privileged: true set in lexicographic order: 1/61, reward 0, median/p95/max [61.0627 87.7545 89.6221] deg
+raw range: 0.0 979.0
+raw log PCA + joint fit: 4/61, reward 0, median/p95/max [14.0975 29.987  43.729 ] deg
+smoothed interior without registration: 55/61, reward 0, median/p95/max [3.1617 6.0879 7.6059] deg
+nearest calibration by cosine: 0/61, reward 0, median/p95/max [34.379  55.29   62.1355] deg
+three-probe linear projector regression: 6/61, reward 0, median/p95/max [18.4148 40.9008 48.3271] deg
+whitened three-probe phase retrieval: 37/61, reward 0, median/p95/max [ 4.281  37.1809 73.8051] deg
+eig5/eig6: 5.742093975651835
+whitened residuals: [0.29101 0.29101 0.29101 0.29101 2.43009 2.43009 2.44082 2.46375 2.46697
+ 2.46836 2.47362 2.47422 2.48057 2.48802 2.49839 2.51011 2.51164 2.5124
+ 2.52807 2.53306 2.85759 2.85772 2.86143 2.86189 2.86571 2.89441 2.89682
+ 2.92121 2.94344 2.94344 2.95347 2.98433]
+sign-fit norms: [0.04892 0.71834 0.75524 0.76591]
+joint fit: 61/61, reward 1, median/p95/max [1.7261 3.0588 3.6691] deg
+max error at: q28
+runner-up sign fit: 5/61, reward 0, median/p95/max [49.7839 83.5102 87.7658] deg
+cyclic query reassignment: 0/61, reward 0, median/p95/max [64.9557 88.0953 89.9793] deg
+independent voxel shuffle: 0/61, reward 0, median/p95/max [61.9585 84.823  88.6456] deg
+query reorder + undo 0: 61/61, reward 1, median/p95/max [1.7261 3.0588 3.6691] deg
+query reorder + undo 1: 61/61, reward 1, median/p95/max [1.7261 3.0588 3.6691] deg
+query reorder + undo 2: 61/61, reward 1, median/p95/max [1.7261 3.0588 3.6691] deg
+omit interior slab 0: 61/61, reward 1, median/p95/max [1.6609 3.3807 3.8639] deg
+omit interior slab 1: 61/61, reward 1, median/p95/max [1.8968 3.5206 4.3082] deg
+omit interior slab 2: 61/61, reward 1, median/p95/max [1.9178 3.2116 4.042 ] deg
+omit interior slab 3: 61/61, reward 1, median/p95/max [1.6248 2.7994 4.0812] deg
+omit interior slab 4: 61/61, reward 1, median/p95/max [1.8852 3.2856 3.6714] deg
+closest pair: median abs modeled log change / residual difference 0.02313659308746227 0.048818656455012516
