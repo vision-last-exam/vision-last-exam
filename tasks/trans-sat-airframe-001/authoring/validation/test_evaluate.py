@@ -22,6 +22,7 @@ EVAL_PY = TASK_DIR / "tests" / "evaluate.py"
 GT_JSON = TASK_DIR / "tests" / "gt.json"
 SOLVE_SH = TASK_DIR / "solution" / "solve.sh"
 BUILD_PY = TASK_DIR / "authoring" / "reproduction" / "build_task.py"
+SCALES_JSON = TASK_DIR / "environment" / "assets" / "tile_scales.json"
 CONTROLS_JSON = Path(__file__).resolve().parent / "adversarial_controls.json"
 
 
@@ -131,7 +132,7 @@ def _build_cases(oracle: dict, gt: dict) -> list[tuple[str, str | None, int]]:
     t8_box = [_to_decimal(c) for c in gt["tiles"]["tile_08"]["smallest_aircraft_boxes"][0]]
     t8_lo, t8_hi, _ = _ratio_bounds(gt, "tile_08")
     t8_right_15 = t8_box[0] + t8_box[2] + margin
-    t8_mid_y = Decimal("130.0")
+    t8_mid_y = t8_box[1] + t8_box[3] / Decimal(2)
     t8_pyth_pt = [t8_box[0] - Decimal(9), t8_box[1] - Decimal(12)]
 
     huge_int_literal = "1" + ("0" * 400)
@@ -235,6 +236,19 @@ class EvaluateRegressionTests(unittest.TestCase):
     def test_build_task_py_syntax_valid(self):
         source = BUILD_PY.read_text(encoding="utf-8")
         ast.parse(source, filename=str(BUILD_PY))
+
+    def test_tile_scales_json_valid(self):
+        scales = json.loads(SCALES_JSON.read_text(encoding="utf-8"))
+        self.assertIn("tiles", scales)
+        expected = sorted(self.gt["tiles"].keys())
+        self.assertEqual(sorted(scales["tiles"].keys()), expected)
+        for tid in expected:
+            entry = scales["tiles"][tid]
+            self.assertEqual(set(entry.keys()), {"m_per_px_x", "m_per_px_y"})
+            sx, sy = entry["m_per_px_x"], entry["m_per_px_y"]
+            self.assertIsInstance(sx, (int, float))
+            self.assertIsInstance(sy, (int, float))
+            self.assertTrue(0.05 < sx < 2.0 and 0.05 < sy < 2.0)
 
 
 def _write_controls_json() -> int:

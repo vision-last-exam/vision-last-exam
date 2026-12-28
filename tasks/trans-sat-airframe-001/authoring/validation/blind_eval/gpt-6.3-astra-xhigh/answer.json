@@ -5,10 +5,10 @@
       "swept_wing_count": 0,
       "has_four_engine": true,
       "smallest_aircraft_point": [
-        468,
+        467,
         134
       ],
-      "wingspan_ratio": 2.78
+      "wingspan_ratio": 2.87
     },
     "tile_02": {
       "aircraft_count": 4,
@@ -18,7 +18,7 @@
         496,
         428
       ],
-      "wingspan_ratio": 3.53
+      "wingspan_ratio": 3.59
     },
     "tile_03": {
       "aircraft_count": 7,
@@ -26,17 +26,17 @@
       "has_four_engine": false,
       "smallest_aircraft_point": [
         187,
-        196
+        195
       ],
-      "wingspan_ratio": 2.02
+      "wingspan_ratio": 1.98
     },
     "tile_04": {
       "aircraft_count": 4,
       "swept_wing_count": 0,
       "has_four_engine": true,
       "smallest_aircraft_point": [
-        231,
-        199
+        195,
+        62
       ],
       "wingspan_ratio": 1.24
     },
@@ -45,50 +45,50 @@
       "swept_wing_count": 1,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        258,
+        257,
         451
       ],
-      "wingspan_ratio": 3.08
+      "wingspan_ratio": 3.19
     },
     "tile_06": {
-      "aircraft_count": 5,
+      "aircraft_count": 6,
       "swept_wing_count": 2,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        85,
-        438
+        50,
+        292
       ],
-      "wingspan_ratio": 1.56
+      "wingspan_ratio": 1.62
     },
     "tile_07": {
       "aircraft_count": 8,
-      "swept_wing_count": 5,
+      "swept_wing_count": 6,
       "has_four_engine": false,
       "smallest_aircraft_point": [
         250,
-        281
+        280
       ],
-      "wingspan_ratio": 1.94
+      "wingspan_ratio": 1.97
     },
     "tile_08": {
-      "aircraft_count": 11,
-      "swept_wing_count": 5,
+      "aircraft_count": 7,
+      "swept_wing_count": 3,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        167,
-        134
+        98,
+        432
       ],
-      "wingspan_ratio": 3.94
+      "wingspan_ratio": 2.1
     },
     "tile_09": {
       "aircraft_count": 6,
-      "swept_wing_count": 4,
+      "swept_wing_count": 2,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        102,
-        276
+        303,
+        178
       ],
-      "wingspan_ratio": 2.05
+      "wingspan_ratio": 1.82
     },
     "tile_10": {
       "aircraft_count": 3,
@@ -96,39 +96,39 @@
       "has_four_engine": true,
       "smallest_aircraft_point": [
         290,
-        337
+        336
       ],
-      "wingspan_ratio": 3.93
+      "wingspan_ratio": 3.84
     },
     "tile_11": {
-      "aircraft_count": 8,
-      "swept_wing_count": 0,
+      "aircraft_count": 7,
+      "swept_wing_count": 4,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        290,
-        142
+        347,
+        266
       ],
-      "wingspan_ratio": 1.77
+      "wingspan_ratio": 1.81
     },
     "tile_12": {
-      "aircraft_count": 5,
+      "aircraft_count": 6,
       "swept_wing_count": 0,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        251,
-        117
+        306,
+        96
       ],
-      "wingspan_ratio": 1.71
+      "wingspan_ratio": 1.96
     },
     "tile_13": {
-      "aircraft_count": 12,
-      "swept_wing_count": 7,
+      "aircraft_count": 7,
+      "swept_wing_count": 5,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        217,
-        191
+        190,
+        149
       ],
-      "wingspan_ratio": 1.46
+      "wingspan_ratio": 1.96
     },
     "tile_14": {
       "aircraft_count": 4,
@@ -136,9 +136,9 @@
       "has_four_engine": true,
       "smallest_aircraft_point": [
         339,
-        300
+        298
       ],
-      "wingspan_ratio": 2.78
+      "wingspan_ratio": 3.52
     },
     "tile_15": {
       "aircraft_count": 15,
@@ -148,7 +148,7 @@
         354,
         238
       ],
-      "wingspan_ratio": 1.82
+      "wingspan_ratio": 1.76
     }
   }
 }

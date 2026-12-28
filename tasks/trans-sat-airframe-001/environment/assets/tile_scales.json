@@ -1,0 +1,65 @@
+{
+  "description": "Per-axis ground sample distance (meters per pixel) for each 512x512 EPSG:4326 satellite tile. Compute physical wingtip-to-wingtip wingspan in meters as hypot((x2 - x1) * m_per_px_x, (y2 - y1) * m_per_px_y).",
+  "tiles": {
+    "tile_01": {
+      "m_per_px_x": 0.327291,
+      "m_per_px_y": 0.375409
+    },
+    "tile_02": {
+      "m_per_px_x": 0.351474,
+      "m_per_px_y": 0.351681
+    },
+    "tile_03": {
+      "m_per_px_x": 0.332962,
+      "m_per_px_y": 0.37393
+    },
+    "tile_04": {
+      "m_per_px_x": 0.360122,
+      "m_per_px_y": 0.371567
+    },
+    "tile_05": {
+      "m_per_px_x": 0.322265,
+      "m_per_px_y": 0.360331
+    },
+    "tile_06": {
+      "m_per_px_x": 0.247324,
+      "m_per_px_y": 0.371596
+    },
+    "tile_07": {
+      "m_per_px_x": 0.34278,
+      "m_per_px_y": 0.381569
+    },
+    "tile_08": {
+      "m_per_px_x": 0.259396,
+      "m_per_px_y": 0.32557
+    },
+    "tile_09": {
+      "m_per_px_x": 0.267796,
+      "m_per_px_y": 0.382678
+    },
+    "tile_10": {
+      "m_per_px_x": 0.316542,
+      "m_per_px_y": 0.350004
+    },
+    "tile_11": {
+      "m_per_px_x": 0.242458,
+      "m_per_px_y": 0.330101
+    },
+    "tile_12": {
+      "m_per_px_x": 0.316908,
+      "m_per_px_y": 0.38468
+    },
+    "tile_13": {
+      "m_per_px_x": 0.307178,
+      "m_per_px_y": 0.384838
+    },
+    "tile_14": {
+      "m_per_px_x": 0.162818,
+      "m_per_px_y": 0.382083
+    },
+    "tile_15": {
+      "m_per_px_x": 0.31599,
+      "m_per_px_y": 0.351341
+    }
+  }
+}

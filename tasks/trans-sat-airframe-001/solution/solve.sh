@@ -10,8 +10,8 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
       "swept_wing_count": 0,
       "has_four_engine": true,
       "smallest_aircraft_point": [
-        469.5,
-        132.9
+        438.7,
+        101.4
       ],
       "wingspan_ratio": 2.698
     },
@@ -20,8 +20,8 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
       "swept_wing_count": 0,
       "has_four_engine": true,
       "smallest_aircraft_point": [
-        494.3,
-        427.8
+        494.2,
+        427.9
       ],
       "wingspan_ratio": 3.48
     },
@@ -30,8 +30,8 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
       "swept_wing_count": 5,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        189.5,
-        196.3
+        137.6,
+        182.0
       ],
       "wingspan_ratio": 1.892
     },
@@ -40,8 +40,8 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
       "swept_wing_count": 0,
       "has_four_engine": true,
       "smallest_aircraft_point": [
-        325.1,
-        279.8
+        191.8,
+        61.9
       ],
       "wingspan_ratio": 1.235
     },
@@ -56,14 +56,14 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
       "wingspan_ratio": 3.079
     },
     "tile_06": {
-      "aircraft_count": 5,
+      "aircraft_count": 6,
       "swept_wing_count": 2,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        79.1,
-        157.8
+        49.1,
+        296.4
       ],
-      "wingspan_ratio": 1.25
+      "wingspan_ratio": 1.683
     },
     "tile_07": {
       "aircraft_count": 8,
@@ -76,24 +76,24 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
       "wingspan_ratio": 2.238
     },
     "tile_08": {
-      "aircraft_count": 11,
-      "swept_wing_count": 4,
-      "has_four_engine": false,
-      "smallest_aircraft_point": [
-        166.4,
-        134.2
-      ],
-      "wingspan_ratio": 3.243
-    },
-    "tile_09": {
-      "aircraft_count": 6,
+      "aircraft_count": 7,
       "swept_wing_count": 3,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        102.1,
-        276.2
+        101.4,
+        431.8
       ],
-      "wingspan_ratio": 2.013
+      "wingspan_ratio": 2.209
+    },
+    "tile_09": {
+      "aircraft_count": 6,
+      "swept_wing_count": 2,
+      "has_four_engine": false,
+      "smallest_aircraft_point": [
+        233.4,
+        421.0
+      ],
+      "wingspan_ratio": 1.802
     },
     "tile_10": {
       "aircraft_count": 3,
@@ -103,37 +103,37 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
         293.2,
         337.9
       ],
-      "wingspan_ratio": 3.886
+      "wingspan_ratio": 3.885
     },
     "tile_11": {
-      "aircraft_count": 8,
-      "swept_wing_count": 1,
+      "aircraft_count": 7,
+      "swept_wing_count": 4,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        287.4,
-        140.6
+        343.0,
+        267.4
       ],
-      "wingspan_ratio": 1.548
+      "wingspan_ratio": 2.107
     },
     "tile_12": {
       "aircraft_count": 6,
       "swept_wing_count": 1,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        253.4,
-        118.7
+        270.8,
+        127.2
       ],
-      "wingspan_ratio": 1.862
+      "wingspan_ratio": 2.134
     },
     "tile_13": {
-      "aircraft_count": 12,
-      "swept_wing_count": 9,
+      "aircraft_count": 7,
+      "swept_wing_count": 5,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        217.4,
-        193.1
+        191.6,
+        149.5
       ],
-      "wingspan_ratio": 1.391
+      "wingspan_ratio": 2.07
     },
     "tile_14": {
       "aircraft_count": 4,
@@ -150,8 +150,8 @@ cat <<'JSON_EOF' > "$WORKSPACE_DIR/answer.json"
       "swept_wing_count": 1,
       "has_four_engine": false,
       "smallest_aircraft_point": [
-        356.7,
-        238.5
+        248.6,
+        221.1
       ],
       "wingspan_ratio": 1.82
     }

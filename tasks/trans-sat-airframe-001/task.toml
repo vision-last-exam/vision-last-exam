@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/trans-sat-airframe-001"
 version = "0.1.0"
-description = "Orbital satellite airfield micro-metrology and multi-engine airframe inspection across 15 distinct real WorldView-3 (30 cm/px) airport tiles (105 unclipped aircraft) from RarePlanes."
+description = "Orbital satellite airfield micro-metrology and multi-engine airframe inspection across 15 distinct real WorldView-3 (~30 cm/px, with per-axis EPSG:4326 scales) airport tiles (96 unclipped aircraft) from RarePlanes."
 keywords = [
   "vle",
   "satellite-imagery",
