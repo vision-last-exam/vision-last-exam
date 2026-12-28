@@ -1,0 +1,4413 @@
+{
+  "counts": {
+    "clips": 36,
+    "points": 309,
+    "pairs": 121,
+    "singles": 67,
+    "hypotheses": 1326,
+    "within_reach": 483,
+    "other_near": 362,
+    "single_comparisons": 55,
+    "single_near": 7,
+    "unique_clips": 36,
+    "no_clear_mid": 41,
+    "needs_time_one_method": 13,
+    "needs_time_both_methods": 5
+  },
+  "baselines": {
+    "all_single": {
+      "correct_clips": 0,
+      "correct_edges": 0,
+      "extra_edges": 0
+    },
+    "nearest": {
+      "correct_clips": 10,
+      "correct_edges": 51,
+      "extra_edges": 45
+    },
+    "mid_ridge": {
+      "correct_clips": 26,
+      "correct_edges": 113,
+      "extra_edges": 4
+    },
+    "mid_medial": {
+      "correct_clips": 25,
+      "correct_edges": 111,
+      "extra_edges": 9
+    }
+  },
+  "details": {
+    "C01": {
+      "links": [
+        {
+          "pair": [
+            "P02",
+            "P03"
+          ],
+          "reciprocal": [
+            "05",
+            "06"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P05",
+            "P06"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "00",
+            "01",
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "00",
+            "01",
+            "03",
+            "04",
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P01",
+            "P04"
+          ],
+          "span_px": 102.801,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P01",
+            "P07"
+          ],
+          "span_px": 47.043,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P04",
+            "P07"
+          ],
+          "span_px": 81.394,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 3
+      }
+    },
+    "C02": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P02"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P05"
+          ],
+          "reciprocal": [
+            "05",
+            "06"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P06",
+            "P08"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P04",
+            "P07"
+          ],
+          "span_px": 38.471,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 2
+      }
+    },
+    "C03": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P05"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P06"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P03",
+            "P04"
+          ],
+          "span_px": 50.804,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C04": {
+      "links": [
+        {
+          "pair": [
+            "P02",
+            "P03"
+          ],
+          "reciprocal": [
+            "00",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "00",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "03",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P05",
+            "P08"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "06"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04"
+          ]
+        },
+        {
+          "pair": [
+            "P07",
+            "P09"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "09"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "09"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P01",
+            "P04"
+          ],
+          "span_px": 48.6,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P01",
+            "P06"
+          ],
+          "span_px": 60.745,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P04",
+            "P06"
+          ],
+          "span_px": 33.287,
+          "separate": [
+            "04",
+            "05",
+            "06"
+          ]
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C05": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P06"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P05"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P02",
+            "P03"
+          ],
+          "span_px": 114.948,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C06": {
+      "links": [
+        {
+          "pair": [
+            "P02",
+            "P06"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P08"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P07"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P01",
+            "P05"
+          ],
+          "span_px": 36.715,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P01",
+            "P09"
+          ],
+          "span_px": 104.738,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P05",
+            "P09"
+          ],
+          "span_px": 102.694,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C07": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P11"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "03",
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P03",
+            "P09"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P07"
+          ],
+          "reciprocal": [
+            "05",
+            "06"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P05",
+            "P10"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P06",
+            "P12"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P02",
+            "P08"
+          ],
+          "span_px": 59.405,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C08": {
+      "links": [
+        {
+          "pair": [
+            "P03",
+            "P06"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P05"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "unbranched_joint": [
+            "08",
+            "09",
+            "10"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P01",
+            "P02"
+          ],
+          "span_px": 107.671,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C09": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P05"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "09"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "02"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P06"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "08"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P07"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C10": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P08"
+          ],
+          "reciprocal": [
+            "04",
+            "06"
+          ],
+          "medial": [
+            "03",
+            "04"
+          ],
+          "joint": [
+            "04"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P02",
+            "P07"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P04"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P05",
+            "P06"
+          ],
+          "span_px": 55.543,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C11": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P06"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P05"
+          ],
+          "reciprocal": [
+            "01",
+            "02",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "unbranched_joint": [
+            "09"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P02",
+            "P03"
+          ],
+          "span_px": 42.485,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 2
+      }
+    },
+    "C12": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P02"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P08"
+          ],
+          "reciprocal": [
+            "05",
+            "07",
+            "08",
+            "09"
+          ],
+          "medial": [
+            "05",
+            "08"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P04",
+            "P06"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P05",
+            "P07"
+          ],
+          "reciprocal": [
+            "05",
+            "06"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P10",
+            "P11"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C13": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P08"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P10"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P11"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "04",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "07",
+            "08",
+            "09"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P04",
+            "P13"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P05",
+            "P07"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "pair": [
+            "P06",
+            "P15"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "pair": [
+            "P09",
+            "P14"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C14": {
+      "links": [
+        {
+          "pair": [
+            "P02",
+            "P05"
+          ],
+          "reciprocal": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P04"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C15": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P09"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "07"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05",
+            "07"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P03",
+            "P05"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P04",
+            "P10"
+          ],
+          "reciprocal": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P06",
+            "P08"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "10"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P02",
+            "P07"
+          ],
+          "span_px": 48.549,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C16": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P05"
+          ],
+          "reciprocal": [
+            "03",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "unbranched_joint": [
+            "06",
+            "07",
+            "08",
+            "09"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P04"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C17": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P07"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P02",
+            "P06"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P05"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C18": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P03"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P04"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06",
+            "07"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C19": {
+      "links": [
+        {
+          "pair": [
+            "P02",
+            "P04"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P05"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C20": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P04"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P03"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P05",
+            "P06"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P07",
+            "P08"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C21": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P06"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "03",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P02",
+            "P05"
+          ],
+          "reciprocal": [
+            "00",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P03",
+            "P04"
+          ],
+          "span_px": 41.11,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C22": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P04"
+          ],
+          "reciprocal": [
+            "06",
+            "07"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "06"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P02",
+            "P09"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P05",
+            "P07"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P03",
+            "P06"
+          ],
+          "span_px": 48.27,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P03",
+            "P08"
+          ],
+          "span_px": 38.949,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P06",
+            "P08"
+          ],
+          "span_px": 75.186,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C23": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P04"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "unbranched_joint": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P03"
+          ],
+          "reciprocal": [
+            "02",
+            "05"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": []
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C24": {
+      "links": [
+        {
+          "pair": [
+            "P03",
+            "P05"
+          ],
+          "reciprocal": [
+            "03",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P04",
+            "P06"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": []
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P01",
+            "P02"
+          ],
+          "span_px": 83.385,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P01",
+            "P07"
+          ],
+          "span_px": 143.736,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P02",
+            "P07"
+          ],
+          "span_px": 105.019,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C25": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P11"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P05"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P07"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P09",
+            "P12"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "08"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P03",
+            "P06"
+          ],
+          "span_px": 55.154,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P03",
+            "P08"
+          ],
+          "span_px": 103.044,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P03",
+            "P10"
+          ],
+          "span_px": 66.272,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P06",
+            "P08"
+          ],
+          "span_px": 95.016,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P06",
+            "P10"
+          ],
+          "span_px": 72.622,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P08",
+            "P10"
+          ],
+          "span_px": 38.079,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 2
+      }
+    },
+    "C26": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P08"
+          ],
+          "reciprocal": [
+            "05",
+            "06"
+          ],
+          "medial": [
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P09"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P12"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P05",
+            "P10"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "05",
+            "08"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P02",
+            "P06"
+          ],
+          "span_px": 81.566,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P02",
+            "P07"
+          ],
+          "span_px": 47.854,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P02",
+            "P11"
+          ],
+          "span_px": 27.514,
+          "separate": [
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "points": [
+            "P06",
+            "P07"
+          ],
+          "span_px": 122.642,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P06",
+            "P11"
+          ],
+          "span_px": 59.481,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P07",
+            "P11"
+          ],
+          "span_px": 75.186,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C27": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P07"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P12"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P06"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P05"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P08",
+            "P09"
+          ],
+          "reciprocal": [
+            "00",
+            "02",
+            "04",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "00",
+            "04",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P10",
+            "P11"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C28": {
+      "links": [
+        {
+          "pair": [
+            "P02",
+            "P03"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P06"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "06"
+          ],
+          "joint": [
+            "04"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P05",
+            "P09"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "08"
+          ],
+          "medial": [
+            "04",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P07",
+            "P08"
+          ],
+          "reciprocal": [
+            "05",
+            "06"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": []
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P01",
+            "P10"
+          ],
+          "span_px": 28.425,
+          "separate": [
+            "04",
+            "05"
+          ]
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C29": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P13"
+          ],
+          "reciprocal": [
+            "03",
+            "04"
+          ],
+          "medial": [
+            "02",
+            "03",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "03"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P02",
+            "P09"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P07"
+          ],
+          "reciprocal": [
+            "05",
+            "09"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "10"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P05",
+            "P10"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "pair": [
+            "P06",
+            "P12"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "00",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P08",
+            "P11"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C30": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P09"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P08"
+          ],
+          "reciprocal": [
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "06"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P03",
+            "P05"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P07"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C31": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P10"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P06"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "08",
+            "10"
+          ],
+          "unbranched_joint": [
+            "04",
+            "10"
+          ]
+        },
+        {
+          "pair": [
+            "P05",
+            "P09"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P07",
+            "P11"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07",
+            "09"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P08",
+            "P12"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "unbranched_joint": []
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P03",
+            "P04"
+          ],
+          "span_px": 63.64,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C32": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P08"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P09"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "05",
+            "06"
+          ],
+          "joint": [
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P10"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "pair": [
+            "P06",
+            "P07"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "03",
+            "05"
+          ],
+          "joint": [
+            "03",
+            "05"
+          ],
+          "unbranched_joint": []
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P02",
+            "P05"
+          ],
+          "span_px": 53.935,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 2
+      }
+    },
+    "C33": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P02"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "08"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P06"
+          ],
+          "reciprocal": [
+            "05",
+            "06"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05"
+          ],
+          "unbranched_joint": [
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P05"
+          ],
+          "reciprocal": [
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "06",
+            "07",
+            "08"
+          ],
+          "unbranched_joint": [
+            "08"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C34": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P11"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "pair": [
+            "P02",
+            "P07"
+          ],
+          "reciprocal": [
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P04",
+            "P12"
+          ],
+          "reciprocal": [
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P05",
+            "P06"
+          ],
+          "reciprocal": [
+            "03",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "03",
+            "05"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P08",
+            "P10"
+          ],
+          "reciprocal": [
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "joint": [
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": [
+            "05",
+            "06",
+            "07"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P03",
+            "P09"
+          ],
+          "span_px": 55.543,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C35": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P02"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "08",
+            "09",
+            "10"
+          ],
+          "joint": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P03",
+            "P05"
+          ],
+          "reciprocal": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10"
+          ],
+          "medial": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "10"
+          ],
+          "joint": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "10"
+          ],
+          "unbranched_joint": [
+            "00",
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "10"
+          ]
+        }
+      ],
+      "single_checks": [],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    },
+    "C36": {
+      "links": [
+        {
+          "pair": [
+            "P01",
+            "P03"
+          ],
+          "reciprocal": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06"
+          ],
+          "unbranched_joint": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "pair": [
+            "P05",
+            "P08"
+          ],
+          "reciprocal": [
+            "02",
+            "03",
+            "04",
+            "05"
+          ],
+          "medial": [
+            "03",
+            "04",
+            "05"
+          ],
+          "joint": [
+            "03",
+            "04",
+            "05"
+          ],
+          "unbranched_joint": [
+            "03",
+            "04",
+            "05"
+          ]
+        },
+        {
+          "pair": [
+            "P10",
+            "P13"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "medial": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "joint": [
+            "04",
+            "05",
+            "06",
+            "07"
+          ],
+          "unbranched_joint": []
+        },
+        {
+          "pair": [
+            "P11",
+            "P12"
+          ],
+          "reciprocal": [
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ],
+          "medial": [
+            "04",
+            "07"
+          ],
+          "joint": [
+            "04"
+          ],
+          "unbranched_joint": [
+            "04"
+          ]
+        }
+      ],
+      "single_checks": [
+        {
+          "points": [
+            "P02",
+            "P04"
+          ],
+          "span_px": 49.497,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P02",
+            "P06"
+          ],
+          "span_px": 69.051,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P02",
+            "P07"
+          ],
+          "span_px": 58.856,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P02",
+            "P09"
+          ],
+          "span_px": 32.14,
+          "separate": [
+            "05",
+            "06",
+            "07",
+            "08"
+          ]
+        },
+        {
+          "points": [
+            "P02",
+            "P14"
+          ],
+          "span_px": 37.202,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P04",
+            "P06"
+          ],
+          "span_px": 19.647,
+          "separate": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "points": [
+            "P04",
+            "P07"
+          ],
+          "span_px": 19.235,
+          "separate": [
+            "03",
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "points": [
+            "P04",
+            "P09"
+          ],
+          "span_px": 52.355,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P04",
+            "P14"
+          ],
+          "span_px": 45.804,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P06",
+            "P07"
+          ],
+          "span_px": 24.166,
+          "separate": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "points": [
+            "P06",
+            "P09"
+          ],
+          "span_px": 68.007,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P06",
+            "P14"
+          ],
+          "span_px": 62.29,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P07",
+            "P09"
+          ],
+          "span_px": 69.203,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P07",
+            "P14"
+          ],
+          "span_px": 41.183,
+          "separate": "beyond span"
+        },
+        {
+          "points": [
+            "P09",
+            "P14"
+          ],
+          "span_px": 64.846,
+          "separate": "beyond span"
+        }
+      ],
+      "feasible_partitions": 1,
+      "enumeration": {
+        "two_frames_either_detector": 1,
+        "one_frame_per_detector": 1,
+        "one_frame_one_detector_control": 1
+      }
+    }
+  }
+}
