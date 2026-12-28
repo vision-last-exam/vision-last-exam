@@ -1,0 +1,1 @@
+Cell Tracking Challenge, DIC-C2DH-HeLa. https://doi.org/10.5281/zenodo.15608194 . Source mirror: https://huggingface.co/datasets/mralbu/cell-tracking-challenge-2d . CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Changes: reordered, grayscale-normalized and encoded as two silent time-lapses; events derived from instance masks.

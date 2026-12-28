@@ -39,7 +39,10 @@ def is_strict_int(v: object) -> bool:
 def is_strict_finite_num(v: object) -> bool:
     if isinstance(v, bool) or not isinstance(v, (int, float)):
         return False
-    return math.isfinite(float(v))
+    try:
+        return math.isfinite(v)
+    except OverflowError:
+        return False
 
 
 def load_strict_json(path: Path) -> object:
