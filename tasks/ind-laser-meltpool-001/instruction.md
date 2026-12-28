@@ -23,16 +23,7 @@ Classify every held-out video (`run_01` through `run_24`) into its exact industr
 
 Write your final answer to `/workspace/answer.json` as strict UTF-8 JSON containing **only** the top-level key `"clips"`, mapping every clip ID (`"run_01"` through `"run_24"`) to its exact string regime label. Reject duplicate or whitespace-colliding keys, `NaN`, and `Infinity`.
 
-Illustrative schema example (placeholder values only):
-
-```json
-{
-  "clips": {
-    "run_01": "stable_deposition",
-    "run_02": "lack_of_fusion"
-  }
-}
-```
+Use a regular file no larger than 1 MiB. Values are case-sensitive strings. Do not infer the labels from an assumed class balance.
 
 ## Scoring
 
