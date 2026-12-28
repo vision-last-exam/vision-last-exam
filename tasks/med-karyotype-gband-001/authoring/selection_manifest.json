@@ -1,0 +1,1423 @@
+{
+  "task_id": "med-karyotype-gband-001",
+  "source_dataset": {
+    "name": "An Open Dataset of Annotated Metaphase Cell Images for Chromosome Identification (CIL:54816)",
+    "authors": "Chien-Hsing Lu, Chih-En Kuo, Jenn-Jhy Tseng et al.",
+    "publication": "Nature Scientific Data (2023), DOI: 10.1038/s41597-023-02003-7",
+    "repository_doi": "10.7295/W9CIL54816",
+    "license": "CC-BY-3.0",
+    "split_used": "official test.txt (1,250 held-out spreads; train.txt untouched)"
+  },
+  "pre_registered_funnel": {
+    "step_0_official_test_split": 1250,
+    "step_1_valid_xml_parsed": 1244,
+    "step_2a_exact_diploid_46XX_or_46XY_xml_counts": 1160,
+    "step_2a_sex_breakdown": {
+      "46,XX": 557,
+      "46,XY": 603
+    },
+    "step_2b_excluding_abnormality_csvs": 1154,
+    "step_2b_sex_breakdown": {
+      "46,XX": 557,
+      "46,XY": 597
+    },
+    "step_3_resolution_ge_700_and_dispersion_iso4_ge_8_ov_le_36": 36,
+    "step_4_unique_patient_deduplication": 35,
+    "step_4_sex_breakdown": {
+      "46,XX": 11,
+      "46,XY": 24
+    },
+    "step_5_visual_qc_and_sex_balance_included_unique_patients": 10,
+    "step_5_excluded_unique_patients_logged": 25,
+    "step_5_patient_reconciliation": "10 included + 25 excluded = 35 unique patients (zero duplicate patient prefixes); for patient 10320 (entered via 103202), higher-clarity sibling 103203 was selected.",
+    "cytovision_disclosure": "Spreads with major multi-chromosome white paste panels (automated paste_flag=True or multi-panel visual seams) were excluded. Three included spreads (spread_01, spread_04, spread_05) retain minor localized hospital CytoVision workstation nucleus-crop / edge-erase seams present in the raw published CIL:54816 micrographs (including a nucleus-eraser margin adjacent to spread_01/P05:chr7); none alter chromosome magnification, centromeric index, or Giemsa banding.",
+    "model_peeking": "NONE \u2014 all spread and probe selections were frozen deterministically (seed=20261229/20261231) solely from acquisition/optical/isolation criteria prior to running any frontier model."
+  },
+  "total_spreads": 10,
+  "sex_balance": {
+    "46,XX": 5,
+    "46,XY": 5
+  },
+  "total_probes": 60,
+  "classes_covered": 24,
+  "class_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 4,
+    "6": 2,
+    "7": 4,
+    "8": 2,
+    "9": 2,
+    "10": 1,
+    "11": 4,
+    "12": 3,
+    "13": 3,
+    "14": 3,
+    "15": 3,
+    "16": 4,
+    "17": 5,
+    "18": 3,
+    "19": 2,
+    "20": 2,
+    "21": 2,
+    "22": 1,
+    "X": 3,
+    "Y": 2
+  },
+  "total_asset_png_bytes": 2311135,
+  "total_asset_png_mib": 2.2,
+  "included_spreads": [
+    {
+      "spread_id": "spread_01",
+      "cil54816_image_id": "1050203",
+      "cil54816_patient_prefix": "105020",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XX",
+      "width": 1025,
+      "height": 955,
+      "png_bytes": 151278,
+      "png_sha256": "73786cfd660d744468fcb9ee9c86e2d7335b9a0c9476c28ecabb70e5c6a2ea11",
+      "probes": {
+        "P01": {
+          "x": 734,
+          "y": 694,
+          "label": "9",
+          "bbox": [
+            687,
+            660,
+            790,
+            708
+          ],
+          "area_px": 1525,
+          "intensity_std": 30.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 827,
+          "y": 523,
+          "label": "X",
+          "bbox": [
+            796,
+            479,
+            874,
+            570
+          ],
+          "area_px": 1711,
+          "intensity_std": 28.3,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 507,
+          "y": 679,
+          "label": "13",
+          "bbox": [
+            468,
+            664,
+            558,
+            702
+          ],
+          "area_px": 1082,
+          "intensity_std": 32.7,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 954,
+          "y": 696,
+          "label": "22",
+          "bbox": [
+            925,
+            677,
+            981,
+            714
+          ],
+          "area_px": 712,
+          "intensity_std": 27.3,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 809,
+          "y": 889,
+          "label": "7",
+          "bbox": [
+            756,
+            842,
+            865,
+            903
+          ],
+          "area_px": 1796,
+          "intensity_std": 32.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 952,
+          "y": 918,
+          "label": "5",
+          "bbox": [
+            904,
+            882,
+            1019,
+            950
+          ],
+          "area_px": 2101,
+          "intensity_std": 29.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "raw CIL:54816 CytoVision nucleus-eraser cutout margin adjacent to P05 (chr7, ~11-17 px away); does not alter chromosome magnification or G-banding"
+    },
+    {
+      "spread_id": "spread_02",
+      "cil54816_image_id": "1053741",
+      "cil54816_patient_prefix": "105374",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XY",
+      "width": 1258,
+      "height": 771,
+      "png_bytes": 200139,
+      "png_sha256": "5538822e578df28f88b2f35fe6e0a8a79110074e99e258111a92b04b42c4b498",
+      "probes": {
+        "P01": {
+          "x": 566,
+          "y": 685,
+          "label": "16",
+          "bbox": [
+            538,
+            651,
+            589,
+            719
+          ],
+          "area_px": 937,
+          "intensity_std": 29.1,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 893,
+          "y": 359,
+          "label": "13",
+          "bbox": [
+            859,
+            335,
+            926,
+            379
+          ],
+          "area_px": 1026,
+          "intensity_std": 26.6,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 178,
+          "y": 610,
+          "label": "17",
+          "bbox": [
+            143,
+            586,
+            199,
+            649
+          ],
+          "area_px": 1001,
+          "intensity_std": 26.0,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 349,
+          "y": 473,
+          "label": "12",
+          "bbox": [
+            323,
+            429,
+            372,
+            519
+          ],
+          "area_px": 1473,
+          "intensity_std": 25.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 756,
+          "y": 695,
+          "label": "11",
+          "bbox": [
+            706,
+            673,
+            812,
+            718
+          ],
+          "area_px": 1683,
+          "intensity_std": 26.3,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 302,
+          "y": 249,
+          "label": "14",
+          "bbox": [
+            281,
+            210,
+            334,
+            276
+          ],
+          "area_px": 1045,
+          "intensity_std": 28.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "no visible CytoVision cutout/paste seam on background contrast stretch"
+    },
+    {
+      "spread_id": "spread_03",
+      "cil54816_image_id": "104803",
+      "cil54816_patient_prefix": "10480",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XY",
+      "width": 942,
+      "height": 834,
+      "png_bytes": 355711,
+      "png_sha256": "d42eb96b191eb530325987829c62d503875d471f71c9dc06ca986fa4c776b3af",
+      "probes": {
+        "P01": {
+          "x": 326,
+          "y": 786,
+          "label": "17",
+          "bbox": [
+            302,
+            752,
+            356,
+            817
+          ],
+          "area_px": 873,
+          "intensity_std": 23.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 739,
+          "y": 387,
+          "label": "6",
+          "bbox": [
+            678,
+            377,
+            798,
+            412
+          ],
+          "area_px": 1567,
+          "intensity_std": 21.5,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 424,
+          "y": 172,
+          "label": "21",
+          "bbox": [
+            409,
+            158,
+            446,
+            193
+          ],
+          "area_px": 342,
+          "intensity_std": 34.7,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 721,
+          "y": 180,
+          "label": "17",
+          "bbox": [
+            701,
+            155,
+            742,
+            214
+          ],
+          "area_px": 766,
+          "intensity_std": 27.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 364,
+          "y": 176,
+          "label": "14",
+          "bbox": [
+            338,
+            141,
+            384,
+            211
+          ],
+          "area_px": 890,
+          "intensity_std": 31.6,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 692,
+          "y": 73,
+          "label": "1",
+          "bbox": [
+            609,
+            30,
+            774,
+            88
+          ],
+          "area_px": 2444,
+          "intensity_std": 28.0,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "no visible CytoVision cutout/paste seam on background contrast stretch"
+    },
+    {
+      "spread_id": "spread_04",
+      "cil54816_image_id": "1050163",
+      "cil54816_patient_prefix": "105016",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XY",
+      "width": 821,
+      "height": 1019,
+      "png_bytes": 331559,
+      "png_sha256": "1662dc34bed639f4ebadd1b5d1deaafc89646e3c5d8efe85506524116969222f",
+      "probes": {
+        "P01": {
+          "x": 593,
+          "y": 411,
+          "label": "15",
+          "bbox": [
+            550,
+            390,
+            630,
+            430
+          ],
+          "area_px": 1246,
+          "intensity_std": 24.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 160,
+          "y": 583,
+          "label": "9",
+          "bbox": [
+            117,
+            544,
+            188,
+            633
+          ],
+          "area_px": 1490,
+          "intensity_std": 30.4,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 324,
+          "y": 161,
+          "label": "X",
+          "bbox": [
+            275,
+            137,
+            380,
+            176
+          ],
+          "area_px": 1786,
+          "intensity_std": 28.7,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 457,
+          "y": 964,
+          "label": "5",
+          "bbox": [
+            399,
+            915,
+            501,
+            1008
+          ],
+          "area_px": 2314,
+          "intensity_std": 31.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 384,
+          "y": 271,
+          "label": "4",
+          "bbox": [
+            324,
+            247,
+            459,
+            294
+          ],
+          "area_px": 2133,
+          "intensity_std": 30.5,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 177,
+          "y": 814,
+          "label": "13",
+          "bbox": [
+            137,
+            792,
+            217,
+            849
+          ],
+          "area_px": 1289,
+          "intensity_std": 29.0,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "raw CIL:54816 minor CytoVision crop seam around an unprobed lower-right G-group chromosome; none of P01..P06 affected"
+    },
+    {
+      "spread_id": "spread_05",
+      "cil54816_image_id": "104262",
+      "cil54816_patient_prefix": "10426",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XY",
+      "width": 999,
+      "height": 880,
+      "png_bytes": 298674,
+      "png_sha256": "73268e31becfc990ef9c6a76a6736eb94e29671ea9a748199afa59fa6f128dba",
+      "probes": {
+        "P01": {
+          "x": 646,
+          "y": 184,
+          "label": "8",
+          "bbox": [
+            620,
+            145,
+            663,
+            230
+          ],
+          "area_px": 1190,
+          "intensity_std": 25.1,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 880,
+          "y": 372,
+          "label": "16",
+          "bbox": [
+            848,
+            355,
+            910,
+            395
+          ],
+          "area_px": 698,
+          "intensity_std": 30.4,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 333,
+          "y": 403,
+          "label": "12",
+          "bbox": [
+            296,
+            374,
+            372,
+            432
+          ],
+          "area_px": 1123,
+          "intensity_std": 27.9,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 107,
+          "y": 382,
+          "label": "15",
+          "bbox": [
+            68,
+            360,
+            144,
+            397
+          ],
+          "area_px": 960,
+          "intensity_std": 25.9,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 365,
+          "y": 462,
+          "label": "Y",
+          "bbox": [
+            345,
+            448,
+            391,
+            476
+          ],
+          "area_px": 539,
+          "intensity_std": 25.5,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 68,
+          "y": 80,
+          "label": "16",
+          "bbox": [
+            45,
+            42,
+            88,
+            106
+          ],
+          "area_px": 872,
+          "intensity_std": 30.4,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "raw CIL:54816 diagonal CytoVision nucleus-edge trim seam in the lower-right corner; none of P01..P06 affected"
+    },
+    {
+      "spread_id": "spread_06",
+      "cil54816_image_id": "1053701",
+      "cil54816_patient_prefix": "105370",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XX",
+      "width": 992,
+      "height": 810,
+      "png_bytes": 133230,
+      "png_sha256": "8e204f9397b35119a391a5393492db6ebfc5a57c48f88ed282fe5d9e850e8163",
+      "probes": {
+        "P01": {
+          "x": 192,
+          "y": 328,
+          "label": "17",
+          "bbox": [
+            154,
+            301,
+            207,
+            364
+          ],
+          "area_px": 793,
+          "intensity_std": 29.0,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 185,
+          "y": 633,
+          "label": "4",
+          "bbox": [
+            117,
+            602,
+            235,
+            698
+          ],
+          "area_px": 1817,
+          "intensity_std": 29.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 52,
+          "y": 373,
+          "label": "11",
+          "bbox": [
+            25,
+            313,
+            69,
+            425
+          ],
+          "area_px": 1372,
+          "intensity_std": 29.5,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 110,
+          "y": 472,
+          "label": "7",
+          "bbox": [
+            53,
+            437,
+            149,
+            534
+          ],
+          "area_px": 1699,
+          "intensity_std": 29.7,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 713,
+          "y": 95,
+          "label": "18",
+          "bbox": [
+            681,
+            65,
+            745,
+            112
+          ],
+          "area_px": 861,
+          "intensity_std": 24.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 195,
+          "y": 133,
+          "label": "3",
+          "bbox": [
+            171,
+            59,
+            263,
+            159
+          ],
+          "area_px": 2195,
+          "intensity_std": 28.1,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "no visible CytoVision cutout/paste seam on background contrast stretch"
+    },
+    {
+      "spread_id": "spread_07",
+      "cil54816_image_id": "1050532",
+      "cil54816_patient_prefix": "105053",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XX",
+      "width": 841,
+      "height": 806,
+      "png_bytes": 160058,
+      "png_sha256": "fd744a06d87ef25ded30578822144f00747439cf0413db145c7b105011799a0a",
+      "probes": {
+        "P01": {
+          "x": 171,
+          "y": 67,
+          "label": "8",
+          "bbox": [
+            127,
+            48,
+            209,
+            90
+          ],
+          "area_px": 1490,
+          "intensity_std": 23.3,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 483,
+          "y": 643,
+          "label": "5",
+          "bbox": [
+            440,
+            625,
+            529,
+            656
+          ],
+          "area_px": 1374,
+          "intensity_std": 25.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 647,
+          "y": 378,
+          "label": "18",
+          "bbox": [
+            623,
+            357,
+            673,
+            399
+          ],
+          "area_px": 782,
+          "intensity_std": 26.1,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 263,
+          "y": 705,
+          "label": "6",
+          "bbox": [
+            249,
+            659,
+            278,
+            748
+          ],
+          "area_px": 1432,
+          "intensity_std": 25.9,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 649,
+          "y": 56,
+          "label": "15",
+          "bbox": [
+            620,
+            27,
+            680,
+            82
+          ],
+          "area_px": 1031,
+          "intensity_std": 22.3,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 407,
+          "y": 625,
+          "label": "18",
+          "bbox": [
+            389,
+            603,
+            427,
+            649
+          ],
+          "area_px": 690,
+          "intensity_std": 24.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "no visible CytoVision cutout/paste seam on background contrast stretch"
+    },
+    {
+      "spread_id": "spread_08",
+      "cil54816_image_id": "103191",
+      "cil54816_patient_prefix": "10319",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XX",
+      "width": 921,
+      "height": 902,
+      "png_bytes": 237767,
+      "png_sha256": "1e722f465a5555f1e9fce1455accd18734454938120c90fa2636b6865e94b183",
+      "probes": {
+        "P01": {
+          "x": 154,
+          "y": 787,
+          "label": "X",
+          "bbox": [
+            124,
+            739,
+            198,
+            812
+          ],
+          "area_px": 1715,
+          "intensity_std": 31.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 483,
+          "y": 735,
+          "label": "12",
+          "bbox": [
+            459,
+            707,
+            504,
+            781
+          ],
+          "area_px": 1283,
+          "intensity_std": 39.1,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 397,
+          "y": 685,
+          "label": "11",
+          "bbox": [
+            356,
+            665,
+            448,
+            713
+          ],
+          "area_px": 1274,
+          "intensity_std": 37.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 433,
+          "y": 42,
+          "label": "19",
+          "bbox": [
+            413,
+            12,
+            451,
+            74
+          ],
+          "area_px": 809,
+          "intensity_std": 33.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 235,
+          "y": 298,
+          "label": "7",
+          "bbox": [
+            196,
+            263,
+            280,
+            333
+          ],
+          "area_px": 1603,
+          "intensity_std": 35.0,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 466,
+          "y": 213,
+          "label": "2",
+          "bbox": [
+            406,
+            150,
+            531,
+            271
+          ],
+          "area_px": 2604,
+          "intensity_std": 33.1,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "no visible CytoVision cutout/paste seam on background contrast stretch"
+    },
+    {
+      "spread_id": "spread_09",
+      "cil54816_image_id": "103203",
+      "cil54816_patient_prefix": "10320",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XY",
+      "width": 906,
+      "height": 761,
+      "png_bytes": 212430,
+      "png_sha256": "e7b06435cebe3ef5b4e744acc0baf4903ff14619c875ab9fae28b60981ee1faa",
+      "probes": {
+        "P01": {
+          "x": 56,
+          "y": 665,
+          "label": "Y",
+          "bbox": [
+            42,
+            642,
+            72,
+            698
+          ],
+          "area_px": 836,
+          "intensity_std": 25.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 876,
+          "y": 365,
+          "label": "16",
+          "bbox": [
+            850,
+            329,
+            894,
+            398
+          ],
+          "area_px": 1149,
+          "intensity_std": 31.4,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 575,
+          "y": 316,
+          "label": "20",
+          "bbox": [
+            557,
+            292,
+            591,
+            344
+          ],
+          "area_px": 737,
+          "intensity_std": 28.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 177,
+          "y": 703,
+          "label": "5",
+          "bbox": [
+            122,
+            658,
+            238,
+            723
+          ],
+          "area_px": 2060,
+          "intensity_std": 30.5,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 447,
+          "y": 395,
+          "label": "10",
+          "bbox": [
+            405,
+            382,
+            497,
+            420
+          ],
+          "area_px": 1515,
+          "intensity_std": 28.8,
+          "clearance_8px": false,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 520,
+          "y": 459,
+          "label": "21",
+          "bbox": [
+            499,
+            441,
+            541,
+            482
+          ],
+          "area_px": 533,
+          "intensity_std": 36.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "no visible CytoVision cutout/paste seam on background contrast stretch",
+      "patient_sibling_selection_note": "patient 10320 entered the 35-patient Stage-1 pool via sibling spread 103202 (iso_margin4=8, ov=26); sibling spread 103203 (906x761, ov=24, iso_margin4=6, iso_margin2=12) was selected as the single spread for patient 10320 for sharper G-banding and cleaner background, preserving strict 1-spread-per-patient uniqueness."
+    },
+    {
+      "spread_id": "spread_10",
+      "cil54816_image_id": "104961",
+      "cil54816_patient_prefix": "10496",
+      "split": "official_test.txt",
+      "karyotype_sex": "46,XX",
+      "width": 940,
+      "height": 741,
+      "png_bytes": 230289,
+      "png_sha256": "9f19bd6110d01658604ea90c06c3c7a5b1b41ad6c87b2f5a11a797e3b9622465",
+      "probes": {
+        "P01": {
+          "x": 728,
+          "y": 555,
+          "label": "14",
+          "bbox": [
+            681,
+            531,
+            770,
+            582
+          ],
+          "area_px": 1024,
+          "intensity_std": 28.7,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P02": {
+          "x": 76,
+          "y": 489,
+          "label": "11",
+          "bbox": [
+            26,
+            452,
+            124,
+            532
+          ],
+          "area_px": 1746,
+          "intensity_std": 27.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P03": {
+          "x": 492,
+          "y": 451,
+          "label": "17",
+          "bbox": [
+            471,
+            422,
+            514,
+            494
+          ],
+          "area_px": 815,
+          "intensity_std": 23.8,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P04": {
+          "x": 831,
+          "y": 128,
+          "label": "20",
+          "bbox": [
+            811,
+            101,
+            853,
+            157
+          ],
+          "area_px": 709,
+          "intensity_std": 25.2,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P05": {
+          "x": 694,
+          "y": 487,
+          "label": "7",
+          "bbox": [
+            659,
+            432,
+            756,
+            506
+          ],
+          "area_px": 1468,
+          "intensity_std": 30.4,
+          "clearance_8px": true,
+          "clearance_6px": true
+        },
+        "P06": {
+          "x": 613,
+          "y": 327,
+          "label": "19",
+          "bbox": [
+            596,
+            299,
+            631,
+            358
+          ],
+          "area_px": 611,
+          "intensity_std": 28.6,
+          "clearance_8px": true,
+          "clearance_6px": true
+        }
+      },
+      "raw_cytovision_workstation_note": "no visible CytoVision cutout/paste seam on background contrast stretch"
+    }
+  ],
+  "screened_but_excluded_stage2_candidates": [
+    {
+      "cil54816_image_id": "1054221",
+      "patient_prefix": "105422",
+      "sex": "46,XX",
+      "resolution": "1243x971",
+      "iso_margin4": 14,
+      "bbox_overlaps": 27,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 8.1,
+      "chrom_std": 32.4,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1052371",
+      "patient_prefix": "105237",
+      "sex": "46,XX",
+      "resolution": "1245x926",
+      "iso_margin4": 13,
+      "bbox_overlaps": 32,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 9.5,
+      "chrom_std": 33.2,
+      "automated_paste_flag": true,
+      "reason": "excluded_stage2_major_cytovision_paste_polygon_detected"
+    },
+    {
+      "cil54816_image_id": "1050511",
+      "patient_prefix": "105051",
+      "sex": "46,XX",
+      "resolution": "977x947",
+      "iso_margin4": 12,
+      "bbox_overlaps": 35,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 7.2,
+      "chrom_std": 30.0,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "104831",
+      "patient_prefix": "10483",
+      "sex": "46,XX",
+      "resolution": "1119x998",
+      "iso_margin4": 10,
+      "bbox_overlaps": 32,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 7.4,
+      "chrom_std": 30.3,
+      "automated_paste_flag": true,
+      "reason": "excluded_stage2_major_cytovision_paste_polygon_detected"
+    },
+    {
+      "cil54816_image_id": "1053183",
+      "patient_prefix": "105318",
+      "sex": "46,XX",
+      "resolution": "1034x1011",
+      "iso_margin4": 10,
+      "bbox_overlaps": 32,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 7.4,
+      "chrom_std": 28.5,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "104922",
+      "patient_prefix": "10492",
+      "sex": "46,XX",
+      "resolution": "780x719",
+      "iso_margin4": 8,
+      "bbox_overlaps": 28,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 6.5,
+      "chrom_std": 33.0,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1050632",
+      "patient_prefix": "105063",
+      "sex": "46,XY",
+      "resolution": "1266x924",
+      "iso_margin4": 20,
+      "bbox_overlaps": 14,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 8.3,
+      "chrom_std": 32.1,
+      "automated_paste_flag": true,
+      "reason": "excluded_stage2_major_cytovision_paste_polygon_detected"
+    },
+    {
+      "cil54816_image_id": "1051551",
+      "patient_prefix": "105155",
+      "sex": "46,XY",
+      "resolution": "1342x1005",
+      "iso_margin4": 20,
+      "bbox_overlaps": 24,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 8.0,
+      "chrom_std": 31.9,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1052701",
+      "patient_prefix": "105270",
+      "sex": "46,XY",
+      "resolution": "1203x953",
+      "iso_margin4": 15,
+      "bbox_overlaps": 24,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 8.7,
+      "chrom_std": 29.7,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "104191",
+      "patient_prefix": "10419",
+      "sex": "46,XY",
+      "resolution": "1360x1024",
+      "iso_margin4": 15,
+      "bbox_overlaps": 28,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 9.1,
+      "chrom_std": 32.2,
+      "automated_paste_flag": true,
+      "reason": "excluded_stage2_major_cytovision_paste_polygon_detected"
+    },
+    {
+      "cil54816_image_id": "1050691",
+      "patient_prefix": "105069",
+      "sex": "46,XY",
+      "resolution": "900x794",
+      "iso_margin4": 14,
+      "bbox_overlaps": 20,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 6.3,
+      "chrom_std": 29.0,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1050471",
+      "patient_prefix": "105047",
+      "sex": "46,XY",
+      "resolution": "1217x1008",
+      "iso_margin4": 13,
+      "bbox_overlaps": 28,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 7.8,
+      "chrom_std": 32.8,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1050324",
+      "patient_prefix": "105032",
+      "sex": "46,XY",
+      "resolution": "732x933",
+      "iso_margin4": 11,
+      "bbox_overlaps": 21,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 6.7,
+      "chrom_std": 26.8,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1052511",
+      "patient_prefix": "105251",
+      "sex": "46,XY",
+      "resolution": "1186x876",
+      "iso_margin4": 11,
+      "bbox_overlaps": 25,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 8.0,
+      "chrom_std": 31.5,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1050212_1",
+      "patient_prefix": "105021",
+      "sex": "46,XY",
+      "resolution": "758x865",
+      "iso_margin4": 9,
+      "bbox_overlaps": 21,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 7.7,
+      "chrom_std": 32.6,
+      "automated_paste_flag": true,
+      "reason": "excluded_stage2_major_cytovision_paste_polygon_detected"
+    },
+    {
+      "cil54816_image_id": "1050342",
+      "patient_prefix": "105034",
+      "sex": "46,XY",
+      "resolution": "908x878",
+      "iso_margin4": 9,
+      "bbox_overlaps": 31,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 8.1,
+      "chrom_std": 30.2,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "104143",
+      "patient_prefix": "10414",
+      "sex": "46,XY",
+      "resolution": "1056x1019",
+      "iso_margin4": 8,
+      "bbox_overlaps": 25,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 7.8,
+      "chrom_std": 33.4,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "1050173",
+      "patient_prefix": "105017",
+      "sex": "46,XY",
+      "resolution": "848x1015",
+      "iso_margin4": 8,
+      "bbox_overlaps": 29,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 10.2,
+      "chrom_std": 36.5,
+      "automated_paste_flag": true,
+      "reason": "excluded_stage2_major_cytovision_paste_polygon_detected"
+    },
+    {
+      "cil54816_image_id": "1051011",
+      "patient_prefix": "105101",
+      "sex": "46,XY",
+      "resolution": "717x983",
+      "iso_margin4": 8,
+      "bbox_overlaps": 31,
+      "stage2_visually_screened": true,
+      "chrom_sharpness": 7.6,
+      "chrom_std": 20.3,
+      "automated_paste_flag": false,
+      "reason": "excluded_stage2_visual_qc_heavy_paste_or_nucleus_clutter_or_lower_sharpness_rank"
+    },
+    {
+      "cil54816_image_id": "104572",
+      "patient_prefix": "10457",
+      "sex": "46,XY",
+      "resolution": "1064x983",
+      "iso_margin4": 8,
+      "bbox_overlaps": 32,
+      "stage2_visually_screened": false,
+      "reason": "excluded_stage2_below_top18_46XY_dispersion_cap"
+    },
+    {
+      "cil54816_image_id": "1050353",
+      "patient_prefix": "105035",
+      "sex": "46,XY",
+      "resolution": "1060x752",
+      "iso_margin4": 8,
+      "bbox_overlaps": 33,
+      "stage2_visually_screened": false,
+      "reason": "excluded_stage2_below_top18_46XY_dispersion_cap"
+    },
+    {
+      "cil54816_image_id": "104693",
+      "patient_prefix": "10469",
+      "sex": "46,XY",
+      "resolution": "1360x1024",
+      "iso_margin4": 8,
+      "bbox_overlaps": 34,
+      "stage2_visually_screened": false,
+      "reason": "excluded_stage2_below_top18_46XY_dispersion_cap"
+    },
+    {
+      "cil54816_image_id": "1050591",
+      "patient_prefix": "105059",
+      "sex": "46,XY",
+      "resolution": "844x709",
+      "iso_margin4": 8,
+      "bbox_overlaps": 35,
+      "stage2_visually_screened": false,
+      "reason": "excluded_stage2_below_top18_46XY_dispersion_cap"
+    },
+    {
+      "cil54816_image_id": "104074",
+      "patient_prefix": "10407",
+      "sex": "46,XY",
+      "resolution": "1076x966",
+      "iso_margin4": 8,
+      "bbox_overlaps": 36,
+      "stage2_visually_screened": false,
+      "reason": "excluded_stage2_below_top18_46XY_dispersion_cap"
+    },
+    {
+      "cil54816_image_id": "1050013",
+      "patient_prefix": "105001",
+      "sex": "46,XY",
+      "resolution": "944x784",
+      "iso_margin4": 8,
+      "bbox_overlaps": 36,
+      "stage2_visually_screened": false,
+      "reason": "excluded_stage2_below_top18_46XY_dispersion_cap"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "total_probes": 60,
+  "feature_dim": 66,
+  "attacks": [
+    {
+      "attack": "blind_text_mode_prior",
+      "correct": 5,
+      "total": 60,
+      "accuracy": 0.0833,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "airgapped_zeroshot_iscn_morphometry",
+      "correct": 10,
+      "total": 60,
+      "accuracy": 0.1667,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "airgapped_zeroshot_iscn_ideogram_1d_banding",
+      "correct": 12,
+      "total": 60,
+      "accuracy": 0.2,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "lopo_logistic_regression",
+      "correct": 20,
+      "total": 60,
+      "accuracy": 0.3333,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "lopo_rbf_svm",
+      "correct": 17,
+      "total": 60,
+      "accuracy": 0.2833,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "lopo_knn_3",
+      "correct": 16,
+      "total": 60,
+      "accuracy": 0.2667,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "lopo_random_forest_400",
+      "correct": 18,
+      "total": 60,
+      "accuracy": 0.3,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "lopo_extra_trees_400",
+      "correct": 23,
+      "total": 60,
+      "accuracy": 0.3833,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "lopo_mlp_128_64",
+      "correct": 14,
+      "total": 60,
+      "accuracy": 0.2333,
+      "perfect_spreads": 0,
+      "reward": 0
+    },
+    {
+      "attack": "lopo_1d_geodesic_banding_flip_invariant_1nn",
+      "correct": 22,
+      "total": 60,
+      "accuracy": 0.3667,
+      "perfect_spreads": 0,
+      "reward": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+Third-Party Dataset Attribution and License Notice
+
+This task uses 10 clinical prenatal human G-banded metaphase spread images
+(and their board-certified cytogeneticist 24-class chromosome annotations)
+drawn exclusively from the official held-out test split (`test.txt`) of:
+
+  Dataset:  An Open Dataset of Annotated Metaphase Cell Images for
+            Chromosome Identification (Cell Image Library Accession CIL:54816)
+  Authors:  Chien-Hsing Lu, Chih-En Kuo, Jenn-Jhy Tseng, et al.
+            (Prenatal Cytogenetics Laboratory, Taichung Veterans General Hospital)
+  Citation: Tseng, J.-J., Lu, C.-H., Kuo, C.-E., et al. (2023).
+            "An open dataset of annotated metaphase cell images for chromosome
+            identification." Scientific Data, 10, 104.
+            DOI: https://doi.org/10.1038/s41597-023-02003-7
+  Record:   https://www.cellimagelibrary.org/images/54816
+            DOI: https://doi.org/10.7295/W9CIL54816
+  License:  Creative Commons Attribution 3.0 Unported (CC-BY-3.0)
+            https://creativecommons.org/licenses/by/3.0/legalcode
+
+Modifications made for this benchmark task:
+- Selected 10 complete normal diploid metaphase spreads (5 x 46,XX and 5 x 46,XY)
+  from 10 distinct patient prefixes in the official `test.txt` split using
+  pre-registered optical resolution, visual banding clarity, and chromosome-
+  isolation criteria (retaining raw CIL:54816 hospital CytoVision capture
+  pixels without synthetic alteration; three spreads retain minor localized
+  CytoVision workstation nucleus-crop/edge-erase seams present in the raw
+  archive).
+- Re-encoded each grayscale spread to lossless 8-bit PNG (`spread_01.png` ..
+  `spread_10.png`) with all EXIF/JFIF/container metadata stripped and shuffled
+  identifiers.
+- Computed 6 interior chromatin probe coordinates (`P01`..`P06`) per spread on
+  isolated non-overlapping chromosomes; ground-truth 24-class ISCN labels are
+  stored exclusively in `tests/gt.json`.

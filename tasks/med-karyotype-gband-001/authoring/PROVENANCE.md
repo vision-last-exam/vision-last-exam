@@ -1,0 +1,30 @@
+# Provenance & Pre-Registered Curation Record — `med-karyotype-gband-001`
+
+## 1. Source Dataset & License
+
+- **Dataset:** *An Open Dataset of Annotated Metaphase Cell Images for Chromosome Identification* (Cell Image Library Accession `CIL:54816`)
+- **Authors:** Chien-Hsing Lu, Chih-En Kuo, Jenn-Jhy Tseng, et al. (Prenatal Cytogenetics Laboratory, Taichung Veterans General Hospital, Taiwan)
+- **Publication:** Tseng, J.-J., Lu, C.-H., Kuo, C.-E., et al. (2023), *Scientific Data* 10, 104 (`DOI: 10.1038/s41597-023-02003-7`)
+- **Repository Record:** `https://www.cellimagelibrary.org/images/54816` (`DOI: 10.7295/W9CIL54816`)
+- **License:** Creative Commons Attribution 3.0 Unported (`CC-BY-3.0`, `https://creativecommons.org/licenses/by/3.0/legalcode`)
+- **Ground Truth Standard:** Board-certified clinical cytogeneticists annotated every chromosome across each prenatal G-banded metaphase spread into the 24 standard ISCN human chromosome classes (`1`–`22`, `X`, `Y`; Denver groups `A`–`G` and sex chromosomes).
+
+## 2. Official Held-Out Split & Pre-Registered Selection Funnel
+
+All 10 spreads are drawn **exclusively** from the dataset's official held-out `test.txt` split (`1,250` spreads across `502` patient prefixes; `train.txt` is completely untouched). Selection was executed deterministically prior to evaluating any frontier model (full reconciled audit log of all 35 unique patients in `authoring/selection_manifest.json`):
+
+1. **Official held-out `test.txt`:** `1,250` entries (`1,244` valid XML annotations).
+2. **Exact diploid karyotype counts (`step_2a`):** `1,160` spreads (`603` `46,XY`, `557` `46,XX`) with exact 46-chromosome diploid XML counts (`2` per autosome `1`–`22` plus `XX` or `XY`).
+3. **Abnormality exclusion (`step_2b`):** `1,154` normal diploid spreads (`597` `46,XY`, `557` `46,XX`) after excluding `6` spreads listed in `number_abnormalities.csv` / `structural_abnormalities.csv` despite having 46 XML boxes.
+4. **Optical resolution & dispersion floor (`step_3`):** `36` spreads meeting minimum image dimension `>= 700 px`, `<= 36` total pairwise axis-aligned bounding-box overlaps across the 46-chromosome spread, and `>= 8` isolated chromosomes (zero bounding-box overlap with `>= 4 px` margin).
+5. **Strict patient-level independence (`step_4`):** Deduplicated to 1 spread per unique patient prefix (`35` unique patients: `11` `46,XX`, `24` `46,XY`).
+6. **Visual QC, workstation-seam screening & sex balance (`step_5`: `10` included + `25` excluded = `35` unique patients):** Selected `5 × 46,XX` and `5 × 46,XY` high-sharpness clinical spreads across 10 distinct prenatal patients, excluding spreads with major multi-chromosome white CytoVision paste panels (`automated_paste_flag = true` or multi-panel visual seams) or heavy interphase-nucleus clutter. For patient `10320` (entered via `103202`, `iso_margin4 = 8`, `ov = 26`), higher-clarity sibling spread `103203` (`906×761`, `ov = 24`, `iso_margin4 = 6`, `iso_margin2 = 12`) was selected as the sole representative for patient `10320`, preserving strict 1-spread-per-patient independence (`10` included + `25` excluded = `35` unique patients, zero duplicate patient prefixes).
+   - **Raw CytoVision Workstation Seam Disclosure:** All 10 spreads retain raw published `CIL:54816` hospital capture pixels without synthetic editing. Seven spreads (`spread_02`, `spread_03`, `spread_06`, `spread_07`, `spread_08`, `spread_09`, `spread_10`) show zero visible workstation cutout seams even under aggressive background contrast stretching; three spreads retain minor localized hospital CytoVision workstation nucleus-crop / edge-erase seams present directly in the raw `CIL:54816` archive: (a) `spread_01` has a nucleus-eraser cutout margin `~11–17 px` adjacent to queried probe `P05` (`chr7`), (b) `spread_04` has a small lower-right crop around an unprobed G-group chromosome, and (c) `spread_05` has a diagonal nucleus-edge trim seam in the lower-right corner. None of these raw hospital workstation margins distort chromosome magnification, centromeric index, or Giemsa banding.
+7. **Probe coordinate placement (`6` isolated chromosomes/spread = `60` probes total):** Computed interior chromatin coordinates `(x, y)` at the geodesic 50% medial-axis spine midpoint (snapped to the local foreground distance-transform maximum within `3 px`) on strictly non-overlapping single-component chromosomes (`60/60` strictly non-overlapping with `>= 11 px` chromosome-to-chromosome clearance under Otsu thresholding; under the `2×2`-opened `min(215, bg - 28)` morphological selection mask with `area >= 80 px` neighbor filter, `59/60` clear `>= 8 px` and `60/60` clear `>= 6 px`; on `spread_04/P06:chr13`, Otsu clearance to the adjacent interphase nucleus is `19.1 px`, while at `thr = 215` without opening its faint acrocentric satellite halo sits `5.39 px` from the nucleus border). Deterministic balanced selection (`seed = 20261229`) guarantees full 24/24 class coverage (`1`–`22`, `X`, `Y`) and includes homologous pairs within three spreads (`spread_03`: `2×chr17`, `spread_05`: `2×chr16`, `spread_07`: `2×chr18`) to prevent distinct-label elimination shortcuts. Spread IDs (`spread_01`..`spread_10`) and probe IDs (`P01`..`P06`) were shuffled (`seed = 20261231`).
+
+## 3. Media Hygiene & Anti-Leakage Verification
+
+- Every spread image (`environment/assets/spreads/spread_01.png` .. `spread_10.png`) was reconstructed from decoded 8-bit grayscale pixel arrays as lossless 8-bit PNG (`2.20 MiB` total for all 10 spreads, `2.21 MiB` total assets `<= 30 MiB` Git cap).
+- Zero EXIF, XMP, IPTC, GPS, PNG `tEXt`/`iTXt`/`zTXt`, patient IDs, or source IDs remain (`exiftool` and PNG chunk audit confirm `IHDR`/`IDAT`/`IEND` chunks only).
+- `face_policy = "strict_zero_face"` (microscopic human chromosomes only; zero faces, text, or PHI). `audio_removed = true` (`0` audio streams).
+- `environment/assets/queries.json` exposes only `/workspace/spreads/spread_XX.png`, image `(width, height)`, and integer probe points `{"x", "y"}` — never bounding boxes, sex complements, patient IDs, or ground-truth labels.

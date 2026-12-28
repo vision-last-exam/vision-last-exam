@@ -1,0 +1,518 @@
+{
+  "reward": 0,
+  "valid": true,
+  "total_spreads": 10,
+  "total_probes": 60,
+  "correct_probes": 10,
+  "denver_group_correct": 26,
+  "perfect_spreads": 0,
+  "per_spread": {
+    "spread_01": {
+      "correct": 2,
+      "group_correct": 3,
+      "total": 6,
+      "exact": false
+    },
+    "spread_02": {
+      "correct": 0,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    },
+    "spread_03": {
+      "correct": 2,
+      "group_correct": 3,
+      "total": 6,
+      "exact": false
+    },
+    "spread_04": {
+      "correct": 1,
+      "group_correct": 3,
+      "total": 6,
+      "exact": false
+    },
+    "spread_05": {
+      "correct": 1,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    },
+    "spread_06": {
+      "correct": 3,
+      "group_correct": 5,
+      "total": 6,
+      "exact": false
+    },
+    "spread_07": {
+      "correct": 0,
+      "group_correct": 0,
+      "total": 6,
+      "exact": false
+    },
+    "spread_08": {
+      "correct": 1,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    },
+    "spread_09": {
+      "correct": 0,
+      "group_correct": 4,
+      "total": 6,
+      "exact": false
+    },
+    "spread_10": {
+      "correct": 0,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    }
+  },
+  "per_group": {
+    "A": {
+      "correct": 3,
+      "group_correct": 3,
+      "total": 3
+    },
+    "B": {
+      "correct": 1,
+      "group_correct": 3,
+      "total": 6
+    },
+    "C": {
+      "correct": 4,
+      "group_correct": 12,
+      "total": 18
+    },
+    "D": {
+      "correct": 1,
+      "group_correct": 4,
+      "total": 9
+    },
+    "E": {
+      "correct": 1,
+      "group_correct": 3,
+      "total": 12
+    },
+    "F": {
+      "correct": 0,
+      "group_correct": 0,
+      "total": 4
+    },
+    "G": {
+      "correct": 0,
+      "group_correct": 1,
+      "total": 3
+    },
+    "Sex": {
+      "correct": 0,
+      "group_correct": 0,
+      "total": 5
+    }
+  },
+  "mismatches": [
+    {
+      "spread": "spread_01",
+      "probe": "P02",
+      "expected": "X",
+      "predicted": "11",
+      "expected_group": "Sex",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_01",
+      "probe": "P04",
+      "expected": "22",
+      "predicted": "20",
+      "expected_group": "G",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_01",
+      "probe": "P05",
+      "expected": "7",
+      "predicted": "6",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_01",
+      "probe": "P06",
+      "expected": "5",
+      "predicted": "7",
+      "expected_group": "B",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_02",
+      "probe": "P01",
+      "expected": "16",
+      "predicted": "13",
+      "expected_group": "E",
+      "predicted_group": "D"
+    },
+    {
+      "spread": "spread_02",
+      "probe": "P02",
+      "expected": "13",
+      "predicted": "17",
+      "expected_group": "D",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_02",
+      "probe": "P03",
+      "expected": "17",
+      "predicted": "14",
+      "expected_group": "E",
+      "predicted_group": "D"
+    },
+    {
+      "spread": "spread_02",
+      "probe": "P04",
+      "expected": "12",
+      "predicted": "16",
+      "expected_group": "C",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_02",
+      "probe": "P05",
+      "expected": "11",
+      "predicted": "7",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_02",
+      "probe": "P06",
+      "expected": "14",
+      "predicted": "15",
+      "expected_group": "D",
+      "predicted_group": "D"
+    },
+    {
+      "spread": "spread_03",
+      "probe": "P02",
+      "expected": "6",
+      "predicted": "X",
+      "expected_group": "C",
+      "predicted_group": "Sex"
+    },
+    {
+      "spread": "spread_03",
+      "probe": "P03",
+      "expected": "21",
+      "predicted": "Y",
+      "expected_group": "G",
+      "predicted_group": "Sex"
+    },
+    {
+      "spread": "spread_03",
+      "probe": "P04",
+      "expected": "17",
+      "predicted": "22",
+      "expected_group": "E",
+      "predicted_group": "G"
+    },
+    {
+      "spread": "spread_03",
+      "probe": "P05",
+      "expected": "14",
+      "predicted": "15",
+      "expected_group": "D",
+      "predicted_group": "D"
+    },
+    {
+      "spread": "spread_04",
+      "probe": "P01",
+      "expected": "15",
+      "predicted": "17",
+      "expected_group": "D",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_04",
+      "probe": "P03",
+      "expected": "X",
+      "predicted": "12",
+      "expected_group": "Sex",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_04",
+      "probe": "P04",
+      "expected": "5",
+      "predicted": "6",
+      "expected_group": "B",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_04",
+      "probe": "P05",
+      "expected": "4",
+      "predicted": "5",
+      "expected_group": "B",
+      "predicted_group": "B"
+    },
+    {
+      "spread": "spread_04",
+      "probe": "P06",
+      "expected": "13",
+      "predicted": "15",
+      "expected_group": "D",
+      "predicted_group": "D"
+    },
+    {
+      "spread": "spread_05",
+      "probe": "P01",
+      "expected": "8",
+      "predicted": "10",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_05",
+      "probe": "P02",
+      "expected": "16",
+      "predicted": "19",
+      "expected_group": "E",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_05",
+      "probe": "P04",
+      "expected": "15",
+      "predicted": "16",
+      "expected_group": "D",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_05",
+      "probe": "P05",
+      "expected": "Y",
+      "predicted": "21",
+      "expected_group": "Sex",
+      "predicted_group": "G"
+    },
+    {
+      "spread": "spread_05",
+      "probe": "P06",
+      "expected": "16",
+      "predicted": "20",
+      "expected_group": "E",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_06",
+      "probe": "P01",
+      "expected": "17",
+      "predicted": "18",
+      "expected_group": "E",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_06",
+      "probe": "P03",
+      "expected": "11",
+      "predicted": "8",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_06",
+      "probe": "P05",
+      "expected": "18",
+      "predicted": "20",
+      "expected_group": "E",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_07",
+      "probe": "P01",
+      "expected": "8",
+      "predicted": "14",
+      "expected_group": "C",
+      "predicted_group": "D"
+    },
+    {
+      "spread": "spread_07",
+      "probe": "P02",
+      "expected": "5",
+      "predicted": "X",
+      "expected_group": "B",
+      "predicted_group": "Sex"
+    },
+    {
+      "spread": "spread_07",
+      "probe": "P03",
+      "expected": "18",
+      "predicted": "20",
+      "expected_group": "E",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_07",
+      "probe": "P04",
+      "expected": "6",
+      "predicted": "15",
+      "expected_group": "C",
+      "predicted_group": "D"
+    },
+    {
+      "spread": "spread_07",
+      "probe": "P05",
+      "expected": "15",
+      "predicted": "20",
+      "expected_group": "D",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_07",
+      "probe": "P06",
+      "expected": "18",
+      "predicted": "Y",
+      "expected_group": "E",
+      "predicted_group": "Sex"
+    },
+    {
+      "spread": "spread_08",
+      "probe": "P01",
+      "expected": "X",
+      "predicted": "12",
+      "expected_group": "Sex",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_08",
+      "probe": "P02",
+      "expected": "12",
+      "predicted": "17",
+      "expected_group": "C",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_08",
+      "probe": "P03",
+      "expected": "11",
+      "predicted": "16",
+      "expected_group": "C",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_08",
+      "probe": "P04",
+      "expected": "19",
+      "predicted": "21",
+      "expected_group": "F",
+      "predicted_group": "G"
+    },
+    {
+      "spread": "spread_08",
+      "probe": "P05",
+      "expected": "7",
+      "predicted": "10",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_09",
+      "probe": "P01",
+      "expected": "Y",
+      "predicted": "20",
+      "expected_group": "Sex",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_09",
+      "probe": "P02",
+      "expected": "16",
+      "predicted": "17",
+      "expected_group": "E",
+      "predicted_group": "E"
+    },
+    {
+      "spread": "spread_09",
+      "probe": "P03",
+      "expected": "20",
+      "predicted": "21",
+      "expected_group": "F",
+      "predicted_group": "G"
+    },
+    {
+      "spread": "spread_09",
+      "probe": "P04",
+      "expected": "5",
+      "predicted": "4",
+      "expected_group": "B",
+      "predicted_group": "B"
+    },
+    {
+      "spread": "spread_09",
+      "probe": "P05",
+      "expected": "10",
+      "predicted": "12",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_09",
+      "probe": "P06",
+      "expected": "21",
+      "predicted": "22",
+      "expected_group": "G",
+      "predicted_group": "G"
+    },
+    {
+      "spread": "spread_10",
+      "probe": "P01",
+      "expected": "14",
+      "predicted": "12",
+      "expected_group": "D",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_10",
+      "probe": "P02",
+      "expected": "11",
+      "predicted": "10",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_10",
+      "probe": "P03",
+      "expected": "17",
+      "predicted": "19",
+      "expected_group": "E",
+      "predicted_group": "F"
+    },
+    {
+      "spread": "spread_10",
+      "probe": "P04",
+      "expected": "20",
+      "predicted": "21",
+      "expected_group": "F",
+      "predicted_group": "G"
+    },
+    {
+      "spread": "spread_10",
+      "probe": "P05",
+      "expected": "7",
+      "predicted": "6",
+      "expected_group": "C",
+      "predicted_group": "C"
+    },
+    {
+      "spread": "spread_10",
+      "probe": "P06",
+      "expected": "19",
+      "predicted": "21",
+      "expected_group": "F",
+      "predicted_group": "G"
+    }
+  ],
+  "error": null,
+  "accuracy": 0.1667,
+  "denver_group_accuracy": 0.4333
+}

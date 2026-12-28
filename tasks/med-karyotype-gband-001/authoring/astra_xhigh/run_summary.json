@@ -1,0 +1,141 @@
+{
+  "task_id": "med-karyotype-gband-001",
+  "model": "GPT-6.3 Astra",
+  "reasoning_effort": "xhigh",
+  "agent_harness": "harbor==0.31.0 (codex / docker)",
+  "airgapped": true,
+  "web_search_enabled": false,
+  "web_search_calls": 0,
+  "exceptions": 0,
+  "duration_sec": 3045.8,
+  "item_counts": {
+    "reasoning": 214,
+    "agent_message": 3,
+    "command_execution": 62,
+    "tool_call": 197
+  },
+  "tool_call_counts": {
+    "exec": 133,
+    "view_image": 64
+  },
+  "usage": {
+    "input_tokens": 17019269,
+    "cached_input_tokens": 16789372,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96116,
+    "reasoning_output_tokens": 75662
+  },
+  "valid_schema": true,
+  "reward": 0,
+  "correct_probes": 10,
+  "total_probes": 60,
+  "accuracy": 0.1667,
+  "denver_group_correct": 26,
+  "denver_group_accuracy": 0.4333,
+  "perfect_spreads": 0,
+  "total_spreads": 10,
+  "per_group": {
+    "A": {
+      "correct": 3,
+      "group_correct": 3,
+      "total": 3
+    },
+    "B": {
+      "correct": 1,
+      "group_correct": 3,
+      "total": 6
+    },
+    "C": {
+      "correct": 4,
+      "group_correct": 12,
+      "total": 18
+    },
+    "D": {
+      "correct": 1,
+      "group_correct": 4,
+      "total": 9
+    },
+    "E": {
+      "correct": 1,
+      "group_correct": 3,
+      "total": 12
+    },
+    "F": {
+      "correct": 0,
+      "group_correct": 0,
+      "total": 4
+    },
+    "G": {
+      "correct": 0,
+      "group_correct": 1,
+      "total": 3
+    },
+    "Sex": {
+      "correct": 0,
+      "group_correct": 0,
+      "total": 5
+    }
+  },
+  "per_spread": {
+    "spread_01": {
+      "correct": 2,
+      "group_correct": 3,
+      "total": 6,
+      "exact": false
+    },
+    "spread_02": {
+      "correct": 0,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    },
+    "spread_03": {
+      "correct": 2,
+      "group_correct": 3,
+      "total": 6,
+      "exact": false
+    },
+    "spread_04": {
+      "correct": 1,
+      "group_correct": 3,
+      "total": 6,
+      "exact": false
+    },
+    "spread_05": {
+      "correct": 1,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    },
+    "spread_06": {
+      "correct": 3,
+      "group_correct": 5,
+      "total": 6,
+      "exact": false
+    },
+    "spread_07": {
+      "correct": 0,
+      "group_correct": 0,
+      "total": 6,
+      "exact": false
+    },
+    "spread_08": {
+      "correct": 1,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    },
+    "spread_09": {
+      "correct": 0,
+      "group_correct": 4,
+      "total": 6,
+      "exact": false
+    },
+    "spread_10": {
+      "correct": 0,
+      "group_correct": 2,
+      "total": 6,
+      "exact": false
+    }
+  }
+}
