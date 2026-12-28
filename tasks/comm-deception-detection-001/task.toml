@@ -1,0 +1,51 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-deception-detection-001"
+version = "0.1.0"
+description = "Predict how eight first-person stories were classified in a game from the speakers' recorded speech and facial expressions."
+keywords = ["vle", "superhuman-vision", "audio-visual", "deception-detection", "storytelling", "comm"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "internet_archive"
+source_id = "jsc2017m000769_Two_Truths_and_a_Lie"
+source_license = "NASA Media Usage Guidelines (educational and informational use)"
+source_credits = """
+NASA Johnson Space Center, Two Truths and a Lie, 2017 astronaut candidate class.
+https://archive.org/details/jsc2017m000769_Two_Truths_and_a_Lie
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+Eight excerpts cropped, resized, reordered and encoded with silent numbered title cards.
+The speakers' original audio is retained. Other claims, guesses and reveals are omitted.
+NASA has not reviewed or endorsed this evaluation and is not responsible for model outputs.
+This educational use conveys no rights to third-party material, NASA insignia or commercial use of likenesses.
+"""
+face_policy = "public_video_exception"
+audio_removed = false
+video_resolution = "1280x720"
+video_fps = 60
+video_duration_sec = 45.95
+reward_rule = "Binary pass/fail {0, 1}. Score 1 only for all eight exact lowercase labels with each required play key present once and no extra keys."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
