@@ -22,7 +22,7 @@ face_policy = "strict_zero_face"
 audio_removed = true
 image_count = 419
 image_resolution = "417x191"
-reward_rule = "binary pass/fail {0, 1}: 1 iff wheel_counts is a JSON array of exactly six integers equal, in order, to the six ground-truth division counts; strict schema, malformed input exits 0 with reward 0"
+reward_rule = "binary pass/fail {0, 1}: 1 iff wheel_ticks is a JSON array of exactly six integers equal, in order, to the six ground-truth division counts; strict schema, malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
