@@ -1,0 +1,9 @@
+The two input PNG crops are derived from a real museum object:
+
+  Louisiana Purchase Exposition St. Louis 1904, c. 1900-1925 (silk, jacquard weave)
+  Cleveland Museum of Art, accession 1988.1050
+  https://clevelandart.org/art/1988.1050
+  Open Access status: CC0
+
+Crops were taken from the museum's public 1834 x 3400 print JPEG:
+top_inscription.png = x 100..1730, y 120..820; bottom_inscription.png = x 500..1740, y 3050..3310; original pixels preserved, no synthetic edits. No faces are present in the crops.

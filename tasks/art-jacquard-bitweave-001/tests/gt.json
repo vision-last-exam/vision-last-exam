@@ -1,3 +1,11 @@
 {
-  "code": "729451"
+  "task": "vle/art-jacquard-bitweave-001",
+  "fields": {
+    "exposition": "LOUISIANA PURCHASE EXPOSITION",
+    "city": "ST LOUIS",
+    "year": 1904,
+    "feature": "FESTIVAL HALL CENTRAL CASCADES",
+    "manufacturer": "ANDERSON BROS",
+    "manufacturer_location": "PATERSON NJ"
+  }
 }

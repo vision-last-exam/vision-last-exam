@@ -7,22 +7,22 @@ artifacts = [
 [task]
 name = "vle/art-jacquard-bitweave-001"
 version = "0.1.0"
-description = "Jacquard weave structure decoding: classify warp-faced versus weft-faced 3x3-thread cells in a plain-weave fabric to read a 6-digit binary-coded-decimal registry code"
-keywords = ["vle", "superhuman-vision", "jacquard", "textile", "weave-structure", "bcd", "art"]
+description = "Real jacquard-woven silk souvenir: decode the woven exposition title, feature names, and manufacturer credit from two lossless crops of a museum textile scan"
+keywords = ["vle", "micro-perception", "jacquard", "woven-text", "textile", "museum", "art"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D10 Arts & Media"
 capability = "I. Micro-Perception"
 modality = "multi_image"
-source_platform = "synthetic_textile"
-source_id = "jacquard_bcd_weave_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+source_platform = "clevelandart.org"
+source_id = "1988.1050"
+source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 1
-image_resolution = "1800x1200"
-reward_rule = "binary pass/fail {0, 1}: 1 iff the submitted six-digit string exactly matches ground truth after whitespace removal"
+image_count = 2
+image_resolution = "1630x700,1240x260"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all six normalized inscription fields match ground truth and year is integer 1904; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
