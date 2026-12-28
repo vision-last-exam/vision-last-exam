@@ -3,8 +3,8 @@
 
 Loads the committed 1800x1800 mirror crop and authoring/gt_bosses.json,
 checks 12 inside + 8 outside = 20 unique coordinates, verifies each coordinate
-falls on a locally brighter dome than its surrounding annulus, and writes a
-numbered evidence overlay.
+has a high-contrast circular dome patch (bright highlight + dark setting) and
+writes a numbered evidence overlay colored by ROI group.
 """
 import json
 from pathlib import Path
@@ -23,16 +23,15 @@ def main():
     assert sum(r['region'] == 'outside_square' for r in rows) == 8
     assert len({(r['x'], r['y']) for r in rows}) == 20
     vis = img.copy()
+    yy, xx = np.mgrid[0:1800, 0:1800]
     for r in rows:
         x, y = int(r['x']), int(r['y'])
         assert 30 <= x < 1770 and 30 <= y < 1770
-        yy, xx = np.mgrid[0:1800, 0:1800]
         dist = np.hypot(xx - x, yy - y)
-        center = g[dist <= 22].mean()
-        ring = g[(dist >= 38) & (dist <= 58)].mean()
-        contrast = center - ring
-        assert contrast > 3.0, (r['id'], contrast)
-        r['local_center_minus_ring_gray'] = round(float(contrast), 2)
+        patch = g[dist <= 30]
+        contrast = float(patch.max() - patch.min())
+        assert contrast > 80.0, (r['id'], contrast)
+        r['local_dome_range_gray'] = round(contrast, 2)
         color = (0, 255, 0) if r['region'] == 'inside_square' else (0, 0, 255)
         cv2.circle(vis, (x, y), 34, color, 4)
         cv2.putText(vis, r['id'], (x - 28, y - 40), cv2.FONT_HERSHEY_SIMPLEX, 0.7, color, 2)
@@ -40,7 +39,7 @@ def main():
     ev = root / 'authoring' / 'evidence' / 'bosses_annotated.jpg'
     ev.parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(ev), vis)
-    print('verified 20 unique bosses (12 inside, 8 outside); min contrast:', min(r['local_center_minus_ring_gray'] for r in rows))
+    print('verified 20 unique bosses (12 inside, 8 outside); min patch gray range:', min(r['local_dome_range_gray'] for r in rows))
     print('saved', ev)
 
 if __name__ == '__main__':

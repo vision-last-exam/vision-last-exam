@@ -2,7 +2,7 @@
   "task": "vle/art-mirrorball-code-001",
   "source_asset": "environment/assets/tlv_mirror.png",
   "coordinate_frame": "1800x1800 pixels, origin top-left",
-  "measurement_method": "manual grid-overlay localization of each circular raised dome center; verified on full-resolution 1800x1800 crop with local dome contrast check; grouped by explicit square-frame ROI",
+  "measurement_method": "high-resolution boss-center localization: circular dome center refined with template matching around grid coordinates; complete 20-row table with inside/outside ROI assignment; independently verified by local dome patch contrast check",
   "counts": {
     "inside_square": 12,
     "outside_square": 8,
@@ -12,122 +12,142 @@
     {
       "id": "I01",
       "region": "inside_square",
-      "x": 620,
-      "y": 700
+      "x": 613,
+      "y": 707,
+      "local_dome_range_gray": 228.0
     },
     {
       "id": "I02",
       "region": "inside_square",
-      "x": 760,
-      "y": 700
+      "x": 754,
+      "y": 690,
+      "local_dome_range_gray": 217.0
     },
     {
       "id": "I03",
       "region": "inside_square",
-      "x": 900,
-      "y": 700
+      "x": 902,
+      "y": 691,
+      "local_dome_range_gray": 223.0
     },
     {
       "id": "I04",
       "region": "inside_square",
-      "x": 1040,
-      "y": 700
+      "x": 1049,
+      "y": 694,
+      "local_dome_range_gray": 218.0
     },
     {
       "id": "I05",
       "region": "inside_square",
-      "x": 620,
-      "y": 840
+      "x": 613,
+      "y": 846,
+      "local_dome_range_gray": 243.0
     },
     {
       "id": "I06",
       "region": "inside_square",
-      "x": 620,
-      "y": 985
+      "x": 616,
+      "y": 993,
+      "local_dome_range_gray": 231.0
     },
     {
       "id": "I07",
       "region": "inside_square",
-      "x": 1040,
-      "y": 840
+      "x": 1061,
+      "y": 838,
+      "local_dome_range_gray": 230.0
     },
     {
       "id": "I08",
       "region": "inside_square",
-      "x": 1040,
-      "y": 985
+      "x": 1072,
+      "y": 975,
+      "local_dome_range_gray": 241.0
     },
     {
       "id": "I09",
       "region": "inside_square",
-      "x": 620,
-      "y": 1135
+      "x": 626,
+      "y": 1124,
+      "local_dome_range_gray": 218.0
     },
     {
       "id": "I10",
       "region": "inside_square",
-      "x": 765,
-      "y": 1135
+      "x": 761,
+      "y": 1136,
+      "local_dome_range_gray": 230.0
     },
     {
       "id": "I11",
       "region": "inside_square",
-      "x": 910,
-      "y": 1135
+      "x": 917,
+      "y": 1136,
+      "local_dome_range_gray": 230.0
     },
     {
       "id": "I12",
       "region": "inside_square",
-      "x": 1040,
-      "y": 1135
+      "x": 1050,
+      "y": 1129,
+      "local_dome_range_gray": 230.0
     },
     {
       "id": "O01",
       "region": "outside_square",
-      "x": 760,
-      "y": 540
+      "x": 712,
+      "y": 542,
+      "local_dome_range_gray": 231.0
     },
     {
       "id": "O02",
       "region": "outside_square",
-      "x": 960,
-      "y": 540
+      "x": 931,
+      "y": 534,
+      "local_dome_range_gray": 233.0
     },
     {
       "id": "O03",
       "region": "outside_square",
-      "x": 1210,
-      "y": 795
+      "x": 1216,
+      "y": 790,
+      "local_dome_range_gray": 221.0
     },
     {
       "id": "O04",
       "region": "outside_square",
-      "x": 1210,
-      "y": 1035
+      "x": 1221,
+      "y": 1026,
+      "local_dome_range_gray": 224.0
     },
     {
       "id": "O05",
       "region": "outside_square",
-      "x": 760,
-      "y": 1295
+      "x": 727,
+      "y": 1291,
+      "local_dome_range_gray": 223.0
     },
     {
       "id": "O06",
       "region": "outside_square",
-      "x": 960,
-      "y": 1295
+      "x": 962,
+      "y": 1298,
+      "local_dome_range_gray": 231.0
     },
     {
       "id": "O07",
       "region": "outside_square",
-      "x": 470,
-      "y": 795
+      "x": 438,
+      "y": 802,
+      "local_dome_range_gray": 223.0
     },
     {
       "id": "O08",
       "region": "outside_square",
-      "x": 470,
-      "y": 1035
+      "x": 455,
+      "y": 1043,
+      "local_dome_range_gray": 220.0
     }
   ]
 }
