@@ -124,6 +124,9 @@ def main() -> int:
             pred_raw = pred_data["transcript"]
             pred_std = normalize_ja(pred_raw)
             pred_kana = to_kana_reading(pred_raw)
+            # Accept the reviewed existential spelling only for this full reading (#197).
+            if gt_kana.count("がある") == 1 and pred_kana == gt_kana.replace("がある", "が在る", 1):
+                pred_kana = gt_kana
             report["pred_transcript"] = pred_raw
             report["pred_normalized"] = pred_std
             report["pred_kana"] = pred_kana
