@@ -1,0 +1,224 @@
+{
+  "image_width": 400,
+  "image_height": 260,
+  "calibration": [
+    {
+      "calib_id": "cal_01",
+      "file": "calib/cal_01.png",
+      "azimuth_deg": 10.01,
+      "elevation_deg": -8.1
+    },
+    {
+      "calib_id": "cal_02",
+      "file": "calib/cal_02.png",
+      "azimuth_deg": -20.0,
+      "elevation_deg": 16.21
+    },
+    {
+      "calib_id": "cal_03",
+      "file": "calib/cal_03.png",
+      "azimuth_deg": 0.0,
+      "elevation_deg": 0.0
+    },
+    {
+      "calib_id": "cal_04",
+      "file": "calib/cal_04.png",
+      "azimuth_deg": -10.01,
+      "elevation_deg": 8.1
+    },
+    {
+      "calib_id": "cal_05",
+      "file": "calib/cal_05.png",
+      "azimuth_deg": 0.0,
+      "elevation_deg": -16.21
+    },
+    {
+      "calib_id": "cal_06",
+      "file": "calib/cal_06.png",
+      "azimuth_deg": -18.0,
+      "elevation_deg": -14.58
+    },
+    {
+      "calib_id": "cal_07",
+      "file": "calib/cal_07.png",
+      "azimuth_deg": 18.0,
+      "elevation_deg": 14.58
+    },
+    {
+      "calib_id": "cal_08",
+      "file": "calib/cal_08.png",
+      "azimuth_deg": 18.0,
+      "elevation_deg": -1.61
+    },
+    {
+      "calib_id": "cal_09",
+      "file": "calib/cal_09.png",
+      "azimuth_deg": 20.0,
+      "elevation_deg": -16.21
+    },
+    {
+      "calib_id": "cal_10",
+      "file": "calib/cal_10.png",
+      "azimuth_deg": -18.0,
+      "elevation_deg": 1.61
+    },
+    {
+      "calib_id": "cal_11",
+      "file": "calib/cal_11.png",
+      "azimuth_deg": -10.01,
+      "elevation_deg": -8.1
+    },
+    {
+      "calib_id": "cal_12",
+      "file": "calib/cal_12.png",
+      "azimuth_deg": 0.0,
+      "elevation_deg": 16.21
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q_01",
+      "file": "queries/q_01.png"
+    },
+    {
+      "query_id": "q_02",
+      "file": "queries/q_02.png"
+    },
+    {
+      "query_id": "q_03",
+      "file": "queries/q_03.png"
+    },
+    {
+      "query_id": "q_04",
+      "file": "queries/q_04.png"
+    },
+    {
+      "query_id": "q_05",
+      "file": "queries/q_05.png"
+    },
+    {
+      "query_id": "q_06",
+      "file": "queries/q_06.png"
+    },
+    {
+      "query_id": "q_07",
+      "file": "queries/q_07.png"
+    },
+    {
+      "query_id": "q_08",
+      "file": "queries/q_08.png"
+    },
+    {
+      "query_id": "q_09",
+      "file": "queries/q_09.png"
+    },
+    {
+      "query_id": "q_10",
+      "file": "queries/q_10.png"
+    },
+    {
+      "query_id": "q_11",
+      "file": "queries/q_11.png"
+    },
+    {
+      "query_id": "q_12",
+      "file": "queries/q_12.png"
+    },
+    {
+      "query_id": "q_13",
+      "file": "queries/q_13.png"
+    },
+    {
+      "query_id": "q_14",
+      "file": "queries/q_14.png"
+    },
+    {
+      "query_id": "q_15",
+      "file": "queries/q_15.png"
+    },
+    {
+      "query_id": "q_16",
+      "file": "queries/q_16.png"
+    },
+    {
+      "query_id": "q_17",
+      "file": "queries/q_17.png"
+    },
+    {
+      "query_id": "q_18",
+      "file": "queries/q_18.png"
+    },
+    {
+      "query_id": "q_19",
+      "file": "queries/q_19.png"
+    },
+    {
+      "query_id": "q_20",
+      "file": "queries/q_20.png"
+    },
+    {
+      "query_id": "q_21",
+      "file": "queries/q_21.png"
+    },
+    {
+      "query_id": "q_22",
+      "file": "queries/q_22.png"
+    },
+    {
+      "query_id": "q_23",
+      "file": "queries/q_23.png"
+    },
+    {
+      "query_id": "q_24",
+      "file": "queries/q_24.png"
+    },
+    {
+      "query_id": "q_25",
+      "file": "queries/q_25.png"
+    },
+    {
+      "query_id": "q_26",
+      "file": "queries/q_26.png"
+    },
+    {
+      "query_id": "q_27",
+      "file": "queries/q_27.png"
+    },
+    {
+      "query_id": "q_28",
+      "file": "queries/q_28.png"
+    },
+    {
+      "query_id": "q_29",
+      "file": "queries/q_29.png"
+    },
+    {
+      "query_id": "q_30",
+      "file": "queries/q_30.png"
+    },
+    {
+      "query_id": "q_31",
+      "file": "queries/q_31.png"
+    },
+    {
+      "query_id": "q_32",
+      "file": "queries/q_32.png"
+    },
+    {
+      "query_id": "q_33",
+      "file": "queries/q_33.png"
+    },
+    {
+      "query_id": "q_34",
+      "file": "queries/q_34.png"
+    },
+    {
+      "query_id": "q_35",
+      "file": "queries/q_35.png"
+    },
+    {
+      "query_id": "q_36",
+      "file": "queries/q_36.png"
+    }
+  ]
+}

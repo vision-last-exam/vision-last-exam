@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/comm-eye-gaze-001"
+version = "0.1.0"
+description = "Decode continuous 2D visual gaze target coordinates (azimuth and elevation in degrees) across 36 held-out infrared video-oculography eye images from 12 labeled calibration fixations under head-translation jitter using sub-pixel Pupil-Center Corneal-Reflection (PCCR) optics."
+keywords = ["vle", "eye tracking", "gaze estimation", "video-oculography", "PCCR", "human communication", "AAC", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "13852050"
+source_license = "CC-BY-4.0"
+face_policy = "face_required_physiological"
+audio_removed = true
+image_count = 48
+image_resolution = "400x260"
+reward_rule = "Binary 1 iff all 36 held-out eye-gaze fixations (q_01..q_36) are decoded within <= 2.5 degrees Euclidean visual angle of ground truth AND mean error across all 36 fixations is <= 1.25 degrees; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
