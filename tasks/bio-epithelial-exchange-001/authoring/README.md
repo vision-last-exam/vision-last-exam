@@ -8,6 +8,23 @@ A time-lapse movie comes with two unlinked tables. Each of 544 cells has one ano
 
 Follow the anonymous marks forward and backward using moving fluorescent ridges and dark interiors. The possible integer displacement vectors between two cells are constrained by the sum of their squared components. Compare these vectors with image-derived relative positions and motion at each potential start, then match the records so that each mark is used once. For each focal cell, follow the shared boundary of each pair of consecutive neighbors to its other junction and verify it in three frames per window.
 
+### Why exact grading is justified
+
+The grader compares cell IDs, junction triples and integer record starts. Pixel coordinates are intermediate estimates. A start is the index of the first of three recorded distances, so the time between exposures introduces no rounding uncertainty in the requested answer. The solver never has to date a biological transition between frames.
+
+**Localization error.** After inference, `identity_audit.py` compares each estimated position with the unrounded centroids of all 2,014 persistent cells in the corrected maps for that frame. Across 2,511 distinct cell-frame observations in the query windows, even the largest error was smaller than the shortest distance to a competing centroid in each reconstruction.
+
+| Reconstruction | Largest distance to correct centroid (px) | Smallest distance to another centroid (px) | Smallest within-observation lead (px) |
+|---|---:|---:|---:|
+| Reference | 3.48 | 3.96 | 2.88 |
+| Marker watershed | 3.45 | 4.31 | 3.58 |
+
+The last column subtracts the distance to the correct centroid from the distance to the nearest competitor **for the same observation**, then takes the minimum. These measurements check identity after matching. They do not set a pixel tolerance or establish which cells touch.
+
+**Faint boundaries.** A short membrane can be hard to distinguish from a single junction in one image. The corrected maps show the same ring throughout each three-frame window, with all checked paths at least three pixels long in at least two frames per window. In the watershed reconstruction, 1,935 of the 1,960 adjacency checks had support in all three images and the other 25 in two. This counts five checks per triple, including repeated edges. Both reconstructions recovered all 66 complete rings from the public inputs.
+
+**Record starts.** The reference score has a unique optimum over ordered pairs and all 30 possible starts when each point is used once. Five elimination passes on the corrected tracks independently fix the same 272 records. Both reconstructions recovered all 22 focal IDs and the exact start for each of the 303 participants. These checks support exact matching for this movie and the selected windows.
+
 ## Why the extra endpoint matters
 
 The [original cell-tracking task](https://github.com/vision-last-exam/vision-last-exam/tree/main/tasks/bio-cell-tracking-001) asks for points in six cell bodies. [PR 253](https://github.com/vision-last-exam/vision-last-exam/pull/253) includes division, extrusion and net edge changes across an observation gap. Here 13 focal cells change their direct neighbors, **six retain their direct neighbors while a far endpoint changes**, and three remain stable. In one case the entire local graph returns to its initial state. A difference of endpoint graphs misses this event. An accurate assignment of all cell centers still leaves the membrane graph undetermined.
@@ -90,8 +107,6 @@ One more control retains the integer-vector score but replaces segmented centers
 | Separate tracking, assignment and marker watershed | 22/22 | 66/66 | 22/22 | 1 |
 
 With true markers for every persistent cell at every frame, correct starts and focal identities, watershed with Gaussian smoothing of 0, 0.8 and 1.3 pixels recovers 65, 66 and 63 rings. This privileged control checks whether a membrane can be read once all tracks are known. A uniform guess for just one focal ID among 544 succeeds with probability 1/544. Scoring requires every probe to be correct, up to the stated ordering symmetries.
-
-Across the 2,511 distinct participating cell observations in the windows, both methods' predicted locations are closest to the corresponding published centroid among all 2,014 persistent cells. The smallest leads over another centroid are 2.88 and 3.58 pixels. In the second program each of the five required adjacencies per triple has support in at least two frames. Of 1,960 checks, 1,935 have support in all three and 25 in two. These include repeated edges.
 
 ## Reproduction
 

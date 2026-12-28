@@ -44,15 +44,19 @@ def compare(source,out):
         answer=np.load(out/method/'assignment.npy')
         index_by_name={n:int(y) for row,z in zip(meta['pairs'],answer) for n,y in zip(row['ids'],z[:2])}
         paths=paths[:,[index_by_name[n] for n in keys]]
-        gaps=[]
+        distances=[]
         for frame,names in locations.items():
             if not names:continue
             lookup=cKDTree([maps[frame][0][i] for i in persistent])
             points=paths[frame,[keys.index(n) for n in names]]
             d,i=lookup.query(points,k=2)
             assert all(persistent[j]==raw[n] for n,j in zip(names,i[:,0]))
-            gaps.extend(d[:,1]-d[:,0])
-        report[method]=dict(observations=len(gaps),minimum_gap=float(min(gaps)))
+            distances.append(d)
+        correct,other=np.concatenate(distances).T
+        report[method]=dict(observations=len(correct),
+                            maximum_error_px=float(correct.max()),
+                            nearest_competitor_px=float(other.min()),
+                            minimum_gap=float((other-correct).min()))
     audit=read(out/'secondary/diagnostics.json')
     counts=Counter(v[0] for row in audit.values() for window in row['rings']
                    for entry in window for v in entry['support'])
