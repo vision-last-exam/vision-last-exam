@@ -3,8 +3,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/sport-peloton-tracking-001"
-version = "0.1.0"
-description = "Track 14 seeded cyclists simultaneously over a full 20-second (501-frame, 0.85–1.35 lap) nadir-drone mass-cycling peloton race through hard building shadows, cast bicycle shadows, and wheel-to-wheel overtakes, reporting exact mid-race and final positions."
+version = "0.2.0"
+description = "Locate the same 14 seeded cyclists in a controlled mass-cycling experiment at two checkpoints, despite building shadows and close overtakes."
 keywords = ["vle", "sports", "cycling", "peloton", "multi-object tracking", "drone video", "hyper-capacity"]
 
 [metadata]
@@ -19,8 +19,8 @@ face_policy = "strict_zero_face"
 audio_removed = true
 video_resolution = "960x540"
 video_fps = 25.0
-video_duration_sec = 20.0
-reward_rule = "Binary 1 iff all 14 seeded cyclists match their ETH Zürich ground-truth positions at BOTH frame 250 (mid_center) AND frame 500 (final_center) within <= 25.0 px (28/28 checkpoints); otherwise 0."
+video_duration_sec = 20.04
+reward_rule = "Binary 1 iff all 14 seeded cyclists at both frame 250 (mid_center) and frame 500 (final_center) are within 22.0 px Euclidean distance (inclusive) of their own BikeZ-ETH reference center AND strictly closer to their own reference center than to any other seeded rider's reference center at that checkpoint (28/28 checkpoints, pairwise disjoint regions); otherwise 0."
 
 [agent]
 timeout_sec = 5400

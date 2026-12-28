@@ -1,0 +1,2 @@
+ETH Zürich, BikeZ-ETH controlled mass cycling dataset. https://doi.org/10.5281/zenodo.18098714 . Changes: extracted a 501-frame nadir excerpt, resized and encoded without audio. Provided initial locations for 14 riders and projected trajectory coordinates onto the resized frames.
+Creative Commons Attribution 4.0 International. https://creativecommons.org/licenses/by/4.0/
