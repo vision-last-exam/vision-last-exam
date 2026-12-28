@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-seismic-array-001"
+version = "0.1.0"
+description = "Recover station geometry and earthquake backazimuths from anonymous multi-station seismograms with unordered survey controls."
+keywords = ["vle", "geo", "D05", "seismology", "array-calibration", "teleseisms", "inverse-problem"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+audio_removed = true
+image_count = 19
+image_resolution = "2100x1649"
+face_policy = "strict_zero_face"
+source_platform = "USGS Northern California Seismic Network via NCEDC; USGS ComCat"
+source_id = "10.7914/SN/NC:HHZ:2024-06..2025-12; 19 events in authoring/records.json"
+source_license = "Public-Domain-US-Government (17 USC 105)"
+reward_rule = "Binary: all 8 survey ties exact, both coordinates of each of 9 other stations within 12 km per axis, all 19 circular bearing errors <= 6 degrees, strict JSON schema."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,150 @@
+{
+  "base": "c956c4bebc4076f16bf666d3d976d71d2decc42e",
+  "validator_errors": 0,
+  "environment": "Harbor 0.31.0, Docker 29.10.2, Linux arm64",
+  "scope": "Pre-packaging runs; checksums cover the runtime, not this author-only evidence.",
+  "trials": [
+    {
+      "agent": "oracle",
+      "trial_id": "ee647ca3-daa2-45be-8f38-227a2192f668",
+      "started_at": "2026-12-28T05:31:54.355780Z",
+      "finished_at": "2026-12-28T05:32:13.908352Z",
+      "reward": 1.0,
+      "exception": null
+    },
+    {
+      "agent": "nop",
+      "trial_id": "f10885a7-8224-4f7f-9df6-29a05e87f89b",
+      "started_at": "2026-12-28T05:32:19.246922Z",
+      "finished_at": "2026-12-28T05:32:32.225176Z",
+      "reward": 0.0,
+      "exception": null
+    },
+    {
+      "agent": "ide-blind",
+      "trial_id": "9d60b2c8-b73a-426a-9b25-6d92b2e4ed06",
+      "started_at": "2026-12-28T05:31:54.301461Z",
+      "finished_at": "2026-12-28T05:33:55.122324Z",
+      "reward": 1.0,
+      "exception": null
+    }
+  ],
+  "blind": {
+    "model": "GPT-6.3 Astra (inherited IDE model; effort unverified)",
+    "network": "none",
+    "web_policy": "no search tool in adapter; external IDE tools prohibited by protocol",
+    "prompt_sha256": "353ade3550119f81977dd399bcc54b1b11a1a9e5be66232a59766555b3ef045f",
+    "public_files": 19,
+    "command_count_excluding_submit": 16,
+    "answer_sha256": "f57d2651a8bc6e9612dd2778b0b3e02ca8d5a71185aeb7fee434989fb4792460",
+    "reward": 1.0,
+    "replay_reward": 1.0
+  },
+  "checks": {
+    "control": {
+      "exit": 0,
+      "reward": "1",
+      "report": true
+    },
+    "absent": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "empty": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "utf8": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "syntax": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "null": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "list": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "blank": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "extra": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "missing_member": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "wrong_type": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "duplicate": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "space_alias": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "nan": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    },
+    "inf": {
+      "exit": 0,
+      "reward": "0",
+      "report": true
+    }
+  },
+  "runtime_sha256": {
+    "NOTICE": "29fdec5f2652a31939432523d8cd61dae29d9e97236028d6340c37b6c8275ce2",
+    "environment/Dockerfile": "6a50b71eb0bcfe66d48929a9c18b7eba548c9b885598a1d4d952ff63a34b239b",
+    "environment/assets/panel01.png": "54437c56c9afcbc5c5082cc61124104ea100a9e8c87aaefc48fa71a30ae86411",
+    "environment/assets/panel02.png": "59d8cf21002dc0a0ae3a157b2cc4f4bbebb0138d24b8c5012d48a4c0e61c8c54",
+    "environment/assets/panel03.png": "402fef139fba22fa7974fe12aad3bc9a3888238bd1f052560aa8a9e5a62ac233",
+    "environment/assets/panel04.png": "705b22049296629f4eef2698230ca241e15e06317829b413b0f77fe4d12b1ff5",
+    "environment/assets/panel05.png": "78463adf0c16933c829a1ef554ebc24ef52c27a38132503a683c2c56ed35b06a",
+    "environment/assets/panel06.png": "01d30fe6000a348b124aaa60f194a563b27caafcc9cb16e05e1a69e04ab0b388",
+    "environment/assets/panel07.png": "45baf4491b28cb493276169271a2a4e2432a29e53a68dceed3fdbd11fee7cab6",
+    "environment/assets/panel08.png": "6de1c9937e2a6aef9ead00655392807fb9ffc1b291f19f4c5ffd6f1ed431b1ec",
+    "environment/assets/panel09.png": "8ed6143eb3fd9a809addae79b9b8717cc2e2e8eac6b38ceab2634d5505cae099",
+    "environment/assets/panel10.png": "153e1b63965ff531a167be773445d921eecdf9785458b44ec0ba4651878c3413",
+    "environment/assets/panel11.png": "590d1421cb307e792d756adb3a2de7deaf324618ea0a4c1ecda94280679bc8d7",
+    "environment/assets/panel12.png": "2dbc12ed8272399327dc16c1fb04961316b1ecc212d4d0d7e9029c27203bad1a",
+    "environment/assets/panel13.png": "b79f5cbd9b0666dbeaa377d96520753bee48312661d3a3226ee4272db90f0a8f",
+    "environment/assets/panel14.png": "bc2531f6d3400095b61b18862c0849d394f8586156e48dee7cc16c26992059d4",
+    "environment/assets/panel15.png": "609bac3e61ac4a0e922e1f80c554f82657eaf8d93623eed36e261b184a8892cd",
+    "environment/assets/panel16.png": "c8698685ae0ac2dfda74be85b3588abbedf79135b956ef02469630b8fbb2842e",
+    "environment/assets/panel17.png": "260fb2154d75f5a9bf27a37e804f27ae8757da6a6e82c8bab559ea80d1da31a7",
+    "environment/assets/panel18.png": "db050c61aa0834db3bb289012e1c1b035196d2021d1ee0d08080a8794687cdb1",
+    "environment/assets/panel19.png": "bedf6eccea9319cdf3c56fe3b226938d50fea7194b61dbd10b49798f3f4fb973",
+    "instruction.md": "353ade3550119f81977dd399bcc54b1b11a1a9e5be66232a59766555b3ef045f",
+    "solution/invert.py": "eff4ecc1cfa5fb49249c406091033facaff04ad024cde7ff03f9abe1a79b31f4",
+    "solution/solve.sh": "c329f6f8d714e48f1483f98a693b957b683d222b7189c35944bbce70dba66e47",
+    "task.toml": "8c13ff90c0eeac5ee1af67af8e7359ed9a1dcc4052473f1ef10a9f0d9a2fccad",
+    "tests/evaluate.py": "722677940627175ed239e114791bde7bde4eeb65ad4c2deeddef84cf9f199b55",
+    "tests/gt.json": "89d5e294590f35777bd4cb61cad39bcb693fcace812f1b4e8de61c69e0f62864",
+    "tests/test.sh": "4c6267ff116b630ded34cfd1c85a16179a28b97d7f8cb55b4743b80b66bc07dd"
+  }
+}

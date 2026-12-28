@@ -1,0 +1,44 @@
+Sources
+
+USGS Menlo Park (1966). USGS Northern California Seismic Network.
+International Federation of Digital Seismograph Networks. Network NC.
+https://doi.org/10.7914/SN/NC
+
+NCEDC (2014), Northern California Earthquake Data Center. UC Berkeley
+Seismological Laboratory. Dataset. doi:10.7932/NCEDC.
+Waveform data, metadata, or data products for this study were accessed
+through the Northern California Earthquake Data Center (NCEDC),
+doi:10.7932/NCEDC.
+
+U.S. Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat),
+https://doi.org/10.5066/F7MS3QZH. Only USGS ("us") earthquake origins used.
+Exact records and retrieval addresses are listed in authoring/.
+
+Rights
+
+Public domain in the United States. This task uses federal instrumental
+observations from the USGS-operated NC network and factual station and
+earthquake parameters. No website artwork, maps, text, logos, or records
+from the archive's other network operators are reproduced. There is no
+separate software or content license attached to the federal records.
+
+17 U.S.C. 105(a), https://www.law.cornell.edu/uscode/text/17/105 :
+"Copyright protection under this title is not available for any work of
+the United States Government, but the United States Government is not
+precluded from receiving and holding copyrights transferred to it by
+assignment, bequest, or otherwise."
+
+U.S. Department of the Interior, https://www.doi.gov/copyright :
+"Generally, materials produced by federal agencies are in the public
+domain and may be reproduced without permission. However, not all
+materials appearing on this web site are in the public domain. Some
+materials have been donated or obtained from individuals or organizations
+and may be subject to restrictions on use."
+
+Changes
+
+The contributor selected time windows and channels, detrended, filtered,
+resampled, scaled and reordered seismograms, drew new trace panels and
+converted geographic coordinates to local distances and bearings. This
+benchmark and its derived graphics are not USGS or NCEDC products and
+do not imply endorsement.
