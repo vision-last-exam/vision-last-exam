@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/answer.json", destination = "answer.json"}]
+
+[task]
+name = "vle/ind-sensor-weave-001"
+version = "0.2.0"
+description = "Reconstruct the address map of a deinterleaved camera sensor from aliased raw planes"
+keywords = ["vle", "vision", "sensor", "industrial", "sampling"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "raw.pixls.us"
+source_id = "1178 / Fujifilm X-T20"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 144
+image_resolution = "240x240"
+reward_rule = "All 141 lane addresses, both row directions and all integer tile offsets must be exact."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"

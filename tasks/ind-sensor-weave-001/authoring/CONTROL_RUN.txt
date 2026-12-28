@@ -1,0 +1,15 @@
+sha256:4b0ef946e9a1eada6b5661a3a59490141bb6e1d896e3dc439fbdc08e9d7fcf90
+Linux-7.0.0-48-generic-aarch64-with-glibc2.41 2.2.6 1.15.3 11.2.1
+Address audit, native Oracle=1 and Nop=0 passed.
+78 invalid inputs returned 0 with normal exit; all 14 endpoints present.
+{'band': 'R', 'n': 31, 'cost': 6.821217492485384, 'second_gap': 5.687780206408386, 'independent_misses': 0}
+{'band': 'G', 'n': 79, 'cost': 27.730196037934505, 'second_gap': 1.3065429838239595, 'independent_misses': 20}
+{'band': 'B', 'n': 31, 'cost': 8.238102631689397, 'second_gap': 4.718204746670525, 'independent_misses': 0}
+full 141 /141; reward 1
+text only 0 /141; reward 0
+independent per-lane fits 121 /141; reward 0
+one delay per lane 12 /141; reward 0
+shifted labels 0 /141; reward 0
+band 0.025..0.165 141 /141; reward 1
+band 0.035..0.19 141 /141; reward 1
+discard 3 low bits 141 /141; reward 1
