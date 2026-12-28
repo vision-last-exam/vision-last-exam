@@ -1,0 +1,133 @@
+{
+  "task": "vle/art-mirrorball-code-001",
+  "source_asset": "environment/assets/tlv_mirror.png",
+  "coordinate_frame": "1800x1800 pixels, origin top-left",
+  "measurement_method": "manual grid-overlay localization of each circular raised dome center; verified on full-resolution 1800x1800 crop with local dome contrast check; grouped by explicit square-frame ROI",
+  "counts": {
+    "inside_square": 12,
+    "outside_square": 8,
+    "total": 20
+  },
+  "bosses": [
+    {
+      "id": "I01",
+      "region": "inside_square",
+      "x": 620,
+      "y": 700
+    },
+    {
+      "id": "I02",
+      "region": "inside_square",
+      "x": 760,
+      "y": 700
+    },
+    {
+      "id": "I03",
+      "region": "inside_square",
+      "x": 900,
+      "y": 700
+    },
+    {
+      "id": "I04",
+      "region": "inside_square",
+      "x": 1040,
+      "y": 700
+    },
+    {
+      "id": "I05",
+      "region": "inside_square",
+      "x": 620,
+      "y": 840
+    },
+    {
+      "id": "I06",
+      "region": "inside_square",
+      "x": 620,
+      "y": 985
+    },
+    {
+      "id": "I07",
+      "region": "inside_square",
+      "x": 1040,
+      "y": 840
+    },
+    {
+      "id": "I08",
+      "region": "inside_square",
+      "x": 1040,
+      "y": 985
+    },
+    {
+      "id": "I09",
+      "region": "inside_square",
+      "x": 620,
+      "y": 1135
+    },
+    {
+      "id": "I10",
+      "region": "inside_square",
+      "x": 765,
+      "y": 1135
+    },
+    {
+      "id": "I11",
+      "region": "inside_square",
+      "x": 910,
+      "y": 1135
+    },
+    {
+      "id": "I12",
+      "region": "inside_square",
+      "x": 1040,
+      "y": 1135
+    },
+    {
+      "id": "O01",
+      "region": "outside_square",
+      "x": 760,
+      "y": 540
+    },
+    {
+      "id": "O02",
+      "region": "outside_square",
+      "x": 960,
+      "y": 540
+    },
+    {
+      "id": "O03",
+      "region": "outside_square",
+      "x": 1210,
+      "y": 795
+    },
+    {
+      "id": "O04",
+      "region": "outside_square",
+      "x": 1210,
+      "y": 1035
+    },
+    {
+      "id": "O05",
+      "region": "outside_square",
+      "x": 760,
+      "y": 1295
+    },
+    {
+      "id": "O06",
+      "region": "outside_square",
+      "x": 960,
+      "y": 1295
+    },
+    {
+      "id": "O07",
+      "region": "outside_square",
+      "x": 470,
+      "y": 795
+    },
+    {
+      "id": "O08",
+      "region": "outside_square",
+      "x": 470,
+      "y": 1035
+    }
+  ]
+}
