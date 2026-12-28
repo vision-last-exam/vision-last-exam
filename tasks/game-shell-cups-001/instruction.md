@@ -17,16 +17,7 @@ For every game (`game_01` through `game_30`), determine which of the three final
 
 Write your final answer to `/workspace/answer.json` as strict UTF-8 JSON containing **only** the top-level key `"games"`, mapping every game ID (`"game_01"` through `"game_30"`) to its exact string slot label (`"left"`, `"center"`, or `"right"`). Reject duplicate or whitespace-colliding keys, `NaN`, and `Infinity`.
 
-Illustrative schema example (placeholder values only):
-
-```json
-{
-  "games": {
-    "game_01": "center",
-    "game_02": "left"
-  }
-}
-```
+Use a regular file no larger than 1 MiB. Values are case-sensitive strings. Do not append file extensions to the game IDs.
 
 ## Scoring
 
