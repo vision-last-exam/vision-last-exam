@@ -17,6 +17,9 @@ def main():
         print(f'cabochon {i}: center=({x},{y}) local gray mean={patch.mean():.1f} max={patch.max()}')
     print('count:', gt['count'], 'tolerance:', gt['tolerance_px'])
     print('OK: seven distinct white domes are visible inside the oval border in the real medallion crop')
+    # Cross-check the objective reproducible measurement record
+    import subprocess, sys
+    subprocess.run([sys.executable, str(root / 'authoring' / 'measure_gt.py')], check=True, stdout=subprocess.DEVNULL)
     return 0
 
 if __name__ == '__main__':

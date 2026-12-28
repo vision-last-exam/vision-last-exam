@@ -1,0 +1,135 @@
+{
+  "task": "vle/art-musicbox-pins-001",
+  "method": "HSV V>160 & S<50; ellipse ROI center=(520,230) axes=(450,175); open 7x7; close 5x5; components area>600; 8-connectivity; centroid; sorted by x",
+  "component_count": 7,
+  "centers": [
+    [
+      230,
+      254
+    ],
+    [
+      343,
+      154
+    ],
+    [
+      477,
+      278
+    ],
+    [
+      526,
+      170
+    ],
+    [
+      563,
+      93
+    ],
+    [
+      708,
+      225
+    ],
+    [
+      836,
+      143
+    ]
+  ],
+  "components": [
+    {
+      "centroid_xy": [
+        230,
+        254
+      ],
+      "bbox_xywh": [
+        206,
+        235,
+        50,
+        41
+      ],
+      "area_px": 1450,
+      "circularity": 0.7744
+    },
+    {
+      "centroid_xy": [
+        343,
+        154
+      ],
+      "bbox_xywh": [
+        320,
+        139,
+        47,
+        33
+      ],
+      "area_px": 1098,
+      "circularity": 0.7451
+    },
+    {
+      "centroid_xy": [
+        477,
+        278
+      ],
+      "bbox_xywh": [
+        450,
+        256,
+        54,
+        44
+      ],
+      "area_px": 1795,
+      "circularity": 0.852
+    },
+    {
+      "centroid_xy": [
+        526,
+        170
+      ],
+      "bbox_xywh": [
+        491,
+        148,
+        65,
+        45
+      ],
+      "area_px": 2210,
+      "circularity": 0.7867
+    },
+    {
+      "centroid_xy": [
+        563,
+        93
+      ],
+      "bbox_xywh": [
+        540,
+        76,
+        47,
+        35
+      ],
+      "area_px": 1271,
+      "circularity": 0.8564
+    },
+    {
+      "centroid_xy": [
+        708,
+        225
+      ],
+      "bbox_xywh": [
+        682,
+        208,
+        51,
+        38
+      ],
+      "area_px": 1480,
+      "circularity": 0.8268
+    },
+    {
+      "centroid_xy": [
+        836,
+        143
+      ],
+      "bbox_xywh": [
+        818,
+        129,
+        40,
+        27
+      ],
+      "area_px": 735,
+      "circularity": 0.6734
+    }
+  ]
+}
