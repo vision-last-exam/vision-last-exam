@@ -1,0 +1,38 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "ephemeral": true,
+  "tools": [
+    "bash",
+    "image"
+  ],
+  "prior_calls": 0,
+  "web_search": false,
+  "status": "completed",
+  "clock": {
+    "limit_seconds": 7200,
+    "active_seconds": 1163.094,
+    "excluded_seconds": 0.0,
+    "retries": 0,
+    "tool_calls": 116
+  },
+  "tool_counts": {
+    "exec": 46,
+    "image": 70
+  },
+  "container": {
+    "harbor": "0.31.0",
+    "internal": true,
+    "gateway_mode": "isolated",
+    "members": 1,
+    "mounts": [],
+    "cpus": 4.0,
+    "memory_bytes": 8589934592,
+    "image_count": 98,
+    "bytes": 4964192,
+    "file_count": 99
+  },
+  "crossing_limit_px": 4,
+  "rail_limit_px": 8,
+  "reward": 0
+}

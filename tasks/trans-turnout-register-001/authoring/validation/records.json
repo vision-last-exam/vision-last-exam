@@ -1,0 +1,1361 @@
+{
+  "F01.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000108.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000108.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 108,
+    "season": 1,
+    "crop_xyxy": [
+      714,
+      338,
+      1144,
+      563
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      176,
+      215
+    ],
+    "near_crop": [
+      661,
+      580,
+      1093,
+      878
+    ],
+    "near": "N36.png",
+    "flip": false
+  },
+  "F02.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_004305.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_004305.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 4305,
+    "season": 4,
+    "crop_xyxy": [
+      780,
+      344,
+      1210,
+      569
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      170,
+      216
+    ],
+    "near_crop": [
+      793,
+      586,
+      1225,
+      884
+    ],
+    "near": "N47.png",
+    "flip": true
+  },
+  "F03.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_007111.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_007111.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 7111,
+    "season": 3,
+    "crop_xyxy": [
+      750,
+      442,
+      1180,
+      667
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      105,
+      162
+    ],
+    "near_crop": [
+      777,
+      684,
+      1209,
+      982
+    ],
+    "near": "N08.png",
+    "flip": false
+  },
+  "F04.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_004555.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_004555.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 4555,
+    "season": 4,
+    "crop_xyxy": [
+      768,
+      399,
+      1198,
+      624
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      109,
+      175
+    ],
+    "near_crop": [
+      799,
+      641,
+      1231,
+      939
+    ],
+    "near": "N18.png",
+    "flip": true
+  },
+  "F05.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_004305.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_004305.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 4305,
+    "season": 3,
+    "crop_xyxy": [
+      786,
+      353,
+      1216,
+      578
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      166,
+      207
+    ],
+    "near_crop": [
+      793,
+      595,
+      1225,
+      893
+    ],
+    "near": "N34.png",
+    "flip": true
+  },
+  "F06.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_006471.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_006471.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 6471,
+    "season": 2,
+    "crop_xyxy": [
+      762,
+      433,
+      1192,
+      658
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      96,
+      149
+    ],
+    "near_crop": [
+      811,
+      675,
+      1243,
+      973
+    ],
+    "near": "N42.png",
+    "flip": true
+  },
+  "F07.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_000675.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_000675.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 675,
+    "season": 2,
+    "crop_xyxy": [
+      621,
+      356,
+      1051,
+      581
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "2",
+    "rows": [
+      164,
+      203
+    ],
+    "near_crop": [
+      627,
+      598,
+      1059,
+      896
+    ],
+    "near": "N44.png",
+    "flip": true
+  },
+  "F08.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000244.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000244.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 244,
+    "season": 1,
+    "crop_xyxy": [
+      682,
+      440,
+      1112,
+      665
+    ],
+    "switch": "1",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      184
+    ],
+    "near_crop": [
+      664,
+      682,
+      1096,
+      980
+    ],
+    "near": "N40.png",
+    "flip": false
+  },
+  "F09.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000675.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000675.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 675,
+    "season": 1,
+    "crop_xyxy": [
+      653,
+      360,
+      1083,
+      585
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "2",
+    "rows": [
+      184,
+      207
+    ],
+    "near_crop": [
+      655,
+      602,
+      1087,
+      900
+    ],
+    "near": "N12.png",
+    "flip": true
+  },
+  "F10.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_000362.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_000362.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 362,
+    "season": 3,
+    "crop_xyxy": [
+      798,
+      509,
+      1228,
+      734
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      62,
+      137
+    ],
+    "near_crop": [
+      805,
+      751,
+      1237,
+      1049
+    ],
+    "near": "N31.png",
+    "flip": true
+  },
+  "F11.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_002005.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_002005.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 2005,
+    "season": 3,
+    "crop_xyxy": [
+      802,
+      413,
+      1232,
+      638
+    ],
+    "switch": "1",
+    "ego": "0",
+    "alternate": "3",
+    "rows": [
+      123,
+      168
+    ],
+    "near_crop": [
+      766,
+      655,
+      1198,
+      953
+    ],
+    "near": "N27.png",
+    "flip": false
+  },
+  "F12.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_003810.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_003810.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 3810,
+    "season": 4,
+    "crop_xyxy": [
+      742,
+      467,
+      1172,
+      692
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      36,
+      94
+    ],
+    "near_crop": [
+      807,
+      709,
+      1239,
+      1007
+    ],
+    "near": "N20.png",
+    "flip": false
+  },
+  "F13.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_003810.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_003810.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 3810,
+    "season": 3,
+    "crop_xyxy": [
+      734,
+      451,
+      1164,
+      676
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      50,
+      105
+    ],
+    "near_crop": [
+      843,
+      693,
+      1275,
+      991
+    ],
+    "near": "N38.png",
+    "flip": false
+  },
+  "F14.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000076.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000076.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 76,
+    "season": 1,
+    "crop_xyxy": [
+      773,
+      380,
+      1203,
+      605
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      191
+    ],
+    "near_crop": [
+      722,
+      622,
+      1154,
+      920
+    ],
+    "near": "N17.png",
+    "flip": true
+  },
+  "F15.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_000076.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_000076.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 76,
+    "season": 2,
+    "crop_xyxy": [
+      793,
+      348,
+      1223,
+      573
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      212
+    ],
+    "near_crop": [
+      739,
+      590,
+      1171,
+      888
+    ],
+    "near": "N02.png",
+    "flip": false
+  },
+  "F16.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000200.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000200.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 200,
+    "season": 1,
+    "crop_xyxy": [
+      803,
+      391,
+      1233,
+      616
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      147,
+      191
+    ],
+    "near_crop": [
+      783,
+      633,
+      1215,
+      931
+    ],
+    "near": "N14.png",
+    "flip": true
+  },
+  "F17.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000672.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000672.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 672,
+    "season": 1,
+    "crop_xyxy": [
+      756,
+      364,
+      1186,
+      589
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      179,
+      215
+    ],
+    "near_crop": [
+      760,
+      606,
+      1192,
+      904
+    ],
+    "near": "N07.png",
+    "flip": false
+  },
+  "F18.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_000672.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_000672.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 672,
+    "season": 3,
+    "crop_xyxy": [
+      800,
+      362,
+      1230,
+      587
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      167,
+      215
+    ],
+    "near_crop": [
+      735,
+      604,
+      1167,
+      902
+    ],
+    "near": "N29.png",
+    "flip": true
+  },
+  "F19.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_004555.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_004555.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 4555,
+    "season": 1,
+    "crop_xyxy": [
+      739,
+      376,
+      1169,
+      601
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      144,
+      199
+    ],
+    "near_crop": [
+      849,
+      618,
+      1281,
+      916
+    ],
+    "near": "N21.png",
+    "flip": true
+  },
+  "F20.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000490.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000490.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 490,
+    "season": 1,
+    "crop_xyxy": [
+      764,
+      459,
+      1194,
+      684
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      86,
+      134
+    ],
+    "near_crop": [
+      730,
+      701,
+      1162,
+      999
+    ],
+    "near": "N05.png",
+    "flip": false
+  },
+  "F21.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_000672.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_000672.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 672,
+    "season": 2,
+    "crop_xyxy": [
+      729,
+      386,
+      1159,
+      611
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      126,
+      191
+    ],
+    "near_crop": [
+      755,
+      628,
+      1187,
+      926
+    ],
+    "near": "N09.png",
+    "flip": true
+  },
+  "F22.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_004555.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_004555.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 4555,
+    "season": 3,
+    "crop_xyxy": [
+      824,
+      378,
+      1254,
+      603
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      193
+    ],
+    "near_crop": [
+      812,
+      620,
+      1244,
+      918
+    ],
+    "near": "N24.png",
+    "flip": true
+  },
+  "F23.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_000244.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_000244.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 244,
+    "season": 4,
+    "crop_xyxy": [
+      664,
+      461,
+      1094,
+      686
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "3",
+    "rows": [
+      145
+    ],
+    "near_crop": [
+      613,
+      703,
+      1045,
+      1001
+    ],
+    "near": "N35.png",
+    "flip": false
+  },
+  "F24.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000362.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000362.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 362,
+    "season": 1,
+    "crop_xyxy": [
+      784,
+      526,
+      1214,
+      751
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      66,
+      205
+    ],
+    "near_crop": [
+      822,
+      768,
+      1254,
+      1066
+    ],
+    "near": "N32.png",
+    "flip": false
+  },
+  "F25.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_007109.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_007109.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 7109,
+    "season": 4,
+    "crop_xyxy": [
+      801,
+      374,
+      1231,
+      599
+    ],
+    "switch": "1",
+    "ego": "2",
+    "alternate": "0",
+    "rows": [
+      208
+    ],
+    "near_crop": [
+      756,
+      616,
+      1188,
+      914
+    ],
+    "near": "N04.png",
+    "flip": true
+  },
+  "F26.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_004305.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_004305.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 4305,
+    "season": 1,
+    "crop_xyxy": [
+      787,
+      372,
+      1217,
+      597
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      163,
+      202
+    ],
+    "near_crop": [
+      814,
+      614,
+      1246,
+      912
+    ],
+    "near": "N10.png",
+    "flip": true
+  },
+  "F27.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_006883.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_006883.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 6883,
+    "season": 3,
+    "crop_xyxy": [
+      727,
+      396,
+      1157,
+      621
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      150,
+      189
+    ],
+    "near_crop": [
+      748,
+      638,
+      1180,
+      936
+    ],
+    "near": "N15.png",
+    "flip": false
+  },
+  "F28.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_000200.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_000200.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 200,
+    "season": 3,
+    "crop_xyxy": [
+      708,
+      377,
+      1138,
+      602
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      149,
+      197
+    ],
+    "near_crop": [
+      746,
+      619,
+      1178,
+      917
+    ],
+    "near": "N11.png",
+    "flip": false
+  },
+  "F29.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_006471.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_006471.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 6471,
+    "season": 3,
+    "crop_xyxy": [
+      792,
+      419,
+      1222,
+      644
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      126,
+      187
+    ],
+    "near_crop": [
+      784,
+      661,
+      1216,
+      959
+    ],
+    "near": "N22.png",
+    "flip": false
+  },
+  "F30.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_000076.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_000076.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 76,
+    "season": 4,
+    "crop_xyxy": [
+      750,
+      354,
+      1180,
+      579
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      207
+    ],
+    "near_crop": [
+      795,
+      596,
+      1227,
+      894
+    ],
+    "near": "N49.png",
+    "flip": false
+  },
+  "F31.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_003810.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_003810.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 3810,
+    "season": 2,
+    "crop_xyxy": [
+      741,
+      431,
+      1171,
+      656
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      68,
+      149
+    ],
+    "near_crop": [
+      827,
+      673,
+      1259,
+      971
+    ],
+    "near": "N45.png",
+    "flip": false
+  },
+  "F32.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_000244.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_000244.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 244,
+    "season": 3,
+    "crop_xyxy": [
+      666,
+      420,
+      1096,
+      645
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "4",
+    "rows": [
+      175
+    ],
+    "near_crop": [
+      637,
+      662,
+      1069,
+      960
+    ],
+    "near": "N33.png",
+    "flip": true
+  },
+  "F33.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_007111.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_007111.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 7111,
+    "season": 4,
+    "crop_xyxy": [
+      767,
+      475,
+      1197,
+      700
+    ],
+    "switch": "0",
+    "ego": "4",
+    "alternate": "5",
+    "rows": [
+      70,
+      172
+    ],
+    "near_crop": [
+      786,
+      717,
+      1218,
+      1015
+    ],
+    "near": "N46.png",
+    "flip": true
+  },
+  "F34.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_003810.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_003810.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 3810,
+    "season": 1,
+    "crop_xyxy": [
+      752,
+      479,
+      1182,
+      704
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      35,
+      93
+    ],
+    "near_crop": [
+      799,
+      721,
+      1231,
+      1019
+    ],
+    "near": "N06.png",
+    "flip": false
+  },
+  "F35.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_004555.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_004555.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 4555,
+    "season": 2,
+    "crop_xyxy": [
+      734,
+      376,
+      1164,
+      601
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      188
+    ],
+    "near_crop": [
+      741,
+      618,
+      1173,
+      916
+    ],
+    "near": "N48.png",
+    "flip": true
+  },
+  "F36.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_000243.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_000243.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 243,
+    "season": 3,
+    "crop_xyxy": [
+      786,
+      368,
+      1216,
+      593
+    ],
+    "switch": "1",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      193
+    ],
+    "near_crop": [
+      775,
+      610,
+      1207,
+      908
+    ],
+    "near": "N01.png",
+    "flip": true
+  },
+  "F37.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_000108.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_000108.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 108,
+    "season": 4,
+    "crop_xyxy": [
+      686,
+      329,
+      1116,
+      554
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      184,
+      214
+    ],
+    "near_crop": [
+      660,
+      571,
+      1092,
+      869
+    ],
+    "near": "N43.png",
+    "flip": true
+  },
+  "F38.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_000243.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_000243.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 243,
+    "season": 4,
+    "crop_xyxy": [
+      770,
+      390,
+      1200,
+      615
+    ],
+    "switch": "1",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      129,
+      171
+    ],
+    "near_crop": [
+      830,
+      632,
+      1262,
+      930
+    ],
+    "near": "N41.png",
+    "flip": true
+  },
+  "F39.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_006883.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_006883.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 6883,
+    "season": 2,
+    "crop_xyxy": [
+      790,
+      400,
+      1220,
+      625
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      116,
+      172
+    ],
+    "near_crop": [
+      713,
+      642,
+      1145,
+      940
+    ],
+    "near": "N30.png",
+    "flip": true
+  },
+  "F40.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_000076.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_000076.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 76,
+    "season": 3,
+    "crop_xyxy": [
+      785,
+      363,
+      1215,
+      588
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      202
+    ],
+    "near_crop": [
+      731,
+      605,
+      1163,
+      903
+    ],
+    "near": "N25.png",
+    "flip": false
+  },
+  "F41.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_000108.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_000108.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 108,
+    "season": 2,
+    "crop_xyxy": [
+      705,
+      341,
+      1135,
+      566
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      163,
+      200
+    ],
+    "near_crop": [
+      714,
+      583,
+      1146,
+      881
+    ],
+    "near": "N13.png",
+    "flip": false
+  },
+  "F42.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_002005.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_002005.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 2005,
+    "season": 1,
+    "crop_xyxy": [
+      764,
+      436,
+      1194,
+      661
+    ],
+    "switch": "1",
+    "ego": "0",
+    "alternate": "2",
+    "rows": [
+      90,
+      159
+    ],
+    "near_crop": [
+      788,
+      678,
+      1220,
+      976
+    ],
+    "near": "N37.png",
+    "flip": false
+  },
+  "F43.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_000490.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_000490.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 490,
+    "season": 2,
+    "crop_xyxy": [
+      799,
+      416,
+      1229,
+      641
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      126,
+      170
+    ],
+    "near_crop": [
+      822,
+      658,
+      1254,
+      956
+    ],
+    "near": "N39.png",
+    "flip": false
+  },
+  "F44.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_000200.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_000200.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 200,
+    "season": 4,
+    "crop_xyxy": [
+      752,
+      452,
+      1182,
+      677
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      77,
+      122
+    ],
+    "near_crop": [
+      799,
+      694,
+      1231,
+      992
+    ],
+    "near": "N28.png",
+    "flip": true
+  },
+  "F45.png": {
+    "source": "L4R_NLB_spring/images/nlb_spring_002005.png",
+    "annotations": "L4R_NLB_spring/annotations/nlb_spring_002005.json",
+    "archive": "L4R_NLB_spring.zip",
+    "frame": 2005,
+    "season": 4,
+    "crop_xyxy": [
+      727,
+      445,
+      1157,
+      670
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "2",
+    "rows": [
+      88,
+      147
+    ],
+    "near_crop": [
+      717,
+      687,
+      1149,
+      985
+    ],
+    "near": "N26.png",
+    "flip": true
+  },
+  "F46.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_007109.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_007109.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 7109,
+    "season": 2,
+    "crop_xyxy": [
+      721,
+      361,
+      1151,
+      586
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      215
+    ],
+    "near_crop": [
+      702,
+      603,
+      1134,
+      901
+    ],
+    "near": "N03.png",
+    "flip": true
+  },
+  "F47.png": {
+    "source": "L4R_NLB_fall/images/nlb_fall_000675.png",
+    "annotations": "L4R_NLB_fall/annotations/nlb_fall_000675.json",
+    "archive": "L4R_NLB_fall.zip",
+    "frame": 675,
+    "season": 3,
+    "crop_xyxy": [
+      704,
+      360,
+      1134,
+      585
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      210
+    ],
+    "near_crop": [
+      641,
+      602,
+      1073,
+      900
+    ],
+    "near": "N23.png",
+    "flip": false
+  },
+  "F48.png": {
+    "source": "L4R_NLB_winter/images/nlb_winter_004305.png",
+    "annotations": "L4R_NLB_winter/annotations/nlb_winter_004305.json",
+    "archive": "L4R_NLB_winter.zip",
+    "frame": 4305,
+    "season": 2,
+    "crop_xyxy": [
+      746,
+      356,
+      1176,
+      581
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      174,
+      198
+    ],
+    "near_crop": [
+      784,
+      598,
+      1216,
+      896
+    ],
+    "near": "N19.png",
+    "flip": true
+  },
+  "F49.png": {
+    "source": "L4R_NLB_summer/images/nlb_summer_000243.png",
+    "annotations": "L4R_NLB_summer/annotations/nlb_summer_000243.json",
+    "archive": "L4R_NLB_summer.zip",
+    "frame": 243,
+    "season": 1,
+    "crop_xyxy": [
+      796,
+      390,
+      1226,
+      615
+    ],
+    "switch": "0",
+    "ego": "0",
+    "alternate": "1",
+    "rows": [
+      153,
+      182
+    ],
+    "near_crop": [
+      704,
+      632,
+      1136,
+      930
+    ],
+    "near": "N16.png",
+    "flip": false
+  }
+}

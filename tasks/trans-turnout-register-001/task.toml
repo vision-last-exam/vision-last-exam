@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-turnout-register-001"
+version = "0.1.0"
+description = "Reunite 49 pairs of railway photographs across a missing strip, restore their orientation, group observations of 17 turnouts across seasons and survey their running rails through the crossings."
+keywords = ["vle", "trans", "hyper-capacity", "railway", "cross-season-matching", "rail-topology"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "doi:10.5281/zenodo.14260575, L4R_NLB v1.0, 49 NRK Nordlandsbanen frames across four seasons"
+source_license = "CC-BY-3.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 98
+image_resolution = "430x225 (49 far panels), 432x298 (49 near panels)"
+reward_rule = "Require all 49 same-exposure pairs and orientations, all 17 exact turnout groups and their visible open sides, all 49 crossings within 4 px Euclidean distance and all 340 route-ordered rail x coordinates within 8 px horizontally. Both bounds are inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
