@@ -1,114 +1,166 @@
 #!/usr/bin/env python3
-"""Deterministic offline verifier for ind-thermography-void-001."""
+"""Strict deterministic verifier for ind-thermography-void-001.
+
+Reward is 1 iff /workspace/answer.json has exactly the key "defects" whose
+value is an array of four finite [x, y] pixel-centre pairs that admit a
+one-to-one matching to the four ground-truth defect centres within 8.0 px.
+Malformed input exits 0 with reward 0.
+"""
 import argparse
 import json
 import math
-import stat
+import sys
 from pathlib import Path
 
+TASK = "vle/ind-thermography-void-001"
 
-def unique_keys(pairs):
-    obj = {}
+
+def unique_object_fields(pairs):
+    out = {}
     for key, value in pairs:
-        if key in obj:
-            raise ValueError("duplicate JSON key")
-        obj[key] = value
-    return obj
+        if key in out:
+            raise ValueError(f"duplicate JSON object key: {key!r}")
+        out[key] = value
+    return out
 
 
 def reject_constant(token):
-    raise ValueError(f"non-finite JSON constant: {token}")
+    raise ValueError(f"non-finite JSON constant not allowed: {token}")
 
 
-def finite_number(value):
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
-        raise ValueError("expected a JSON number")
-    try:
-        v = float(value)
-    except (OverflowError, ValueError):
-        raise ValueError("number out of range")
-    if not math.isfinite(v):
-        raise ValueError("non-finite number")
-    return v
+def write_outputs(reward_path: Path, report_path: Path, reward: int, report: dict) -> None:
+    reward_path.write_text(f"{int(reward)}\n", encoding="utf-8")
+    report["reward"] = float(reward)
+    report_path.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--gt", required=True, type=Path)
-    parser.add_argument("--pred", required=True, type=Path)
-    parser.add_argument("--reward", required=True, type=Path)
-    parser.add_argument("--report", required=True, type=Path)
-    args = parser.parse_args()
+def perfect_matching(adj, n):
+    """Kuhn bipartite matching: adj[u] = list of v neighbours; returns bool."""
+    match_v = [-1] * n
 
-    gt_data = json.loads(args.gt.read_text(encoding="utf-8"))
-    gt_defects = sorted(gt_data["defects"], key=lambda d: float(d["depth_mm"]))
-    pos_tol = float(gt_data["tolerances"]["position_mm"])
-    dep_tol = float(gt_data["tolerances"]["depth_mm"])
+    def dfs(u, seen):
+        for v in adj[u]:
+            if seen[v]:
+                continue
+            seen[v] = True
+            if match_v[v] == -1 or dfs(match_v[v], seen):
+                match_v[v] = u
+                return True
+        return False
+
+    for u in range(n):
+        if not dfs(u, [False] * n):
+            return False
+    return True
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--gt", required=True, type=Path)
+    ap.add_argument("--pred", required=True, type=Path)
+    ap.add_argument("--reward", required=True, type=Path)
+    ap.add_argument("--report", required=True, type=Path)
+    args = ap.parse_args()
+
+    gt = json.loads(args.gt.read_text(encoding="utf-8"))
+    expected = [(float(x), float(y)) for x, y in gt["defects"]]
+    tol = float(gt["tolerance_px"])
+    width = float(gt["image_width"])
+    height = float(gt["image_height"])
+    if len(expected) != 4:
+        raise RuntimeError("invalid ground truth")
 
     report = {
-        "task": "vle/ind-thermography-void-001",
-        "gt_defects": gt_defects,
-        "pred_defects": None,
+        "task": TASK,
         "valid_format": False,
-        "per_defect": [],
-        "reward": 0,
+        "expected_count": len(expected),
+        "predicted_count": None,
+        "tolerance_px": tol,
+        "reward": 0.0,
         "error": None,
     }
+    reward = 0
 
+    if not args.pred.exists() or not args.pred.is_file():
+        report["error"] = f"prediction file not found or not a file: {args.pred}"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
     try:
-        st = args.pred.lstat()
-        if not stat.S_ISREG(st.st_mode):
-            raise ValueError("prediction is not a regular file")
-        if st.st_size > 32768:
-            raise ValueError("prediction exceeds 32 KiB")
-        raw = args.pred.read_bytes().decode("utf-8-sig")
-        pred = json.loads(raw, object_pairs_hook=unique_keys, parse_constant=reject_constant)
-        if type(pred) is not dict or set(pred.keys()) != {"defects"}:
-            raise ValueError("JSON must be an object with exactly the key 'defects'")
-        items = pred["defects"]
-        if type(items) is not list or len(items) != len(gt_defects):
-            raise ValueError(f"expected exactly {len(gt_defects)} defects")
-        parsed = []
-        for idx, item in enumerate(items):
-            if type(item) is not dict or set(item.keys()) != {"x_mm", "y_mm", "depth_mm"}:
-                raise ValueError(f"defect {idx+1}: expected exactly x_mm, y_mm, depth_mm")
-            x = finite_number(item["x_mm"])
-            y = finite_number(item["y_mm"])
-            d = finite_number(item["depth_mm"])
-            if not (0.0 <= x <= 140.0 and 0.0 <= y <= 100.0 and 0.0 <= d <= 8.0):
-                raise ValueError(f"defect {idx+1}: value outside plate/depth range")
-            parsed.append({"x_mm": x, "y_mm": y, "depth_mm": d})
-        for i in range(1, len(parsed)):
-            if not (parsed[i]["depth_mm"] > parsed[i - 1]["depth_mm"]):
-                raise ValueError("defects must be sorted by strictly increasing depth_mm")
-        report["pred_defects"] = parsed
-        report["valid_format"] = True
-        all_ok = True
-        for p, g in zip(parsed, gt_defects):
-            dx = p["x_mm"] - float(g["x_mm"])
-            dy = p["y_mm"] - float(g["y_mm"])
-            centre_err = math.hypot(dx, dy)
-            depth_err = abs(p["depth_mm"] - float(g["depth_mm"]))
-            ok = (centre_err <= pos_tol) and (depth_err <= dep_tol)
-            all_ok = all_ok and ok
-            report["per_defect"].append({
-                "gt": g,
-                "pred": p,
-                "centre_error_mm": round(centre_err, 4),
-                "depth_error_mm": round(depth_err, 4),
-                "within_tolerance": ok,
-            })
-        report["reward"] = 1 if all_ok else 0
+        text = args.pred.read_text(encoding="utf-8")
     except Exception as exc:
-        report["error"] = str(exc)[:200]
+        report["error"] = f"cannot read UTF-8 prediction: {exc}"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
+    if not text.strip():
+        report["error"] = "empty prediction file"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
+    try:
+        pred = json.loads(text, object_pairs_hook=unique_object_fields, parse_constant=reject_constant)
+    except Exception as exc:
+        report["error"] = f"invalid JSON: {exc}"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
+    if not isinstance(pred, dict):
+        report["error"] = "top-level JSON value must be an object"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
+    if set(pred.keys()) != {"defects"}:
+        report["error"] = f"top-level keys must be exactly ['defects']; got {sorted(pred.keys())}"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
+    raw = pred["defects"]
+    if not isinstance(raw, list) or len(raw) != 4:
+        report["error"] = "'defects' must be a JSON array of exactly 4 [x,y] pairs"
+        write_outputs(args.reward, args.report, 0, report)
+        return 0
 
-    args.reward.parent.mkdir(parents=True, exist_ok=True)
-    args.report.parent.mkdir(parents=True, exist_ok=True)
-    args.reward.write_text(f"{report['reward']}\n", encoding="utf-8")
-    args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False))
+    preds = []
+    for i, item in enumerate(raw):
+        if not isinstance(item, list) or len(item) != 2:
+            report["error"] = f"defects[{i}] must be a two-element array [x,y]"
+            write_outputs(args.reward, args.report, 0, report)
+            return 0
+        pair = []
+        for j, val in enumerate(item):
+            if isinstance(val, bool) or not isinstance(val, (int, float)):
+                report["error"] = f"defects[{i}][{j}] must be a JSON number"
+                write_outputs(args.reward, args.report, 0, report)
+                return 0
+            f = float(val)
+            if not math.isfinite(f):
+                report["error"] = f"defects[{i}][{j}] must be finite"
+                write_outputs(args.reward, args.report, 0, report)
+                return 0
+            pair.append(f)
+        x, y = pair
+        if not (0.0 <= x < width and 0.0 <= y < height):
+            report["error"] = f"defects[{i}] outside image bounds: {pair}"
+            write_outputs(args.reward, args.report, 0, report)
+            return 0
+        preds.append((x, y))
+
+    report["valid_format"] = True
+    report["predicted_count"] = len(preds)
+    adj = []
+    for p in preds:
+        neigh = []
+        for k, e in enumerate(expected):
+            if math.hypot(p[0] - e[0], p[1] - e[1]) <= tol:
+                neigh.append(k)
+        adj.append(neigh)
+    ok = perfect_matching(adj, len(expected))
+    report["matched_all"] = ok
+    report["reward"] = 1.0 if ok else 0.0
+    if not ok:
+        report["error"] = "defect centres do not admit a one-to-one match within tolerance"
+    write_outputs(args.reward, args.report, 1 if ok else 0, report)
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        sys.exit(main())
+    except Exception as exc:
+        print(f"evaluate.py internal error: {exc}", file=sys.stderr)
+        sys.exit(2)

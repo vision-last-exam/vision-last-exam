@@ -1,0 +1,7 @@
+The thermal images in `environment/assets/thermo_bands/` are derived from the public dataset:
+
+  Oscar D. Pedrayes and Ruben Usamentiaga (University of Oviedo), 2021.
+  Dataset for semantic segmentation in NDT with step-heating thermography for CFRP laminates (Version 1.0.0).
+  Zenodo, DOI 10.5281/zenodo.5426793, license CC-BY-4.0.
+
+Source files used: `images/01N21002_300G.tiff` (480 x 640 x 30 float32 thermal feature bands) and `masks/01N21002_300G.png` (ground-truth defect mask, for authoring GT only). Each of the 30 bands was percentile-clipped at its 0.5th/99.5th percentiles and linearly quantized to a 16-bit PNG; no spatial resampling, warping, or synthetic pixels were added. Attribution: University of Oviedo; original paper by Pedrayes et al. on semantic segmentation with step-heating thermography.

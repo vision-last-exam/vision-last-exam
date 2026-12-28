@@ -1,52 +1,21 @@
-A synthetic silent pulsed flash thermography video of an opaque 140.0 mm × 100.0 mm steel plate is given.
+# Locate all subsurface defects in real step-heating thermography bands
 
-- Input video: `/workspace/input.mp4` (`1100 × 760`, `15 fps`, `225` frames, frame `f = 0..224`, no audio).
-- Output file: `/workspace/answer.json`
+`/workspace/thermo_bands/` contains 30 co-registered grayscale PNG bands (`band_00.png` through `band_29.png`, each 480 rows × 640 columns, uint16) from a real active step-heating thermography inspection of a carbon-fibre-reinforced polymer (CFRP) laminate specimen. Each band is a different thermal post-processing feature (PCT components, PPT, kurtosis, skewness, and TSR coefficients) of the same specimen pose; pixel values are linearly normalized per band. The specimen is tilted in the image. It contains multiple artificial defects; in this task, focus on the **four defects that produce strong dark indications** (local intensity clearly below the surrounding plate) in `band_16.png` (the band with 0-based index 16).
 
-The plate is 8.00 mm thick, thermally insulated on its back face, and has thermal diffusivity α = 4.00 mm²/s. A uniform flash heats its front surface at t = 0. Frame `f` was recorded at time
+Coordinates: use zero-based image pixel indices, with x (column) increasing to the right and y (row) increasing downward; the coordinate of a defect is the mean `(x, y)` index of its segmented pixels. The four target defects are compact regions roughly 10–30 pixels across and appear as strong dark localized anomalies in `band_16.png`; other bands may show them faintly or with reversed contrast. Ignore the background, plate edges, faint texture, and other low-contrast indications.
 
-\[
-t_f = 0.50 + \frac{f}{15}\ \text{seconds}
-\]
-
-after the flash. Four circular adiabatic flat-bottom holes (air gaps) lie below the imaged front surface. Their lateral centres `(x, y)`, radii `r` (between 4 and 7 mm), and top depths `d` below the front surface (between 1 and 6 mm) are unknown. There are exactly four defects.
-
-The data follow the flash-thermography diffusion model. For a uniformly flashed slab of thickness `L` with insulated faces, the surface temperature rise is proportional to `θ(L² / (α t))`, where
-
-\[
-\theta(u)=1+2\sum_{k=1}^{\infty}e^{-k^2u}.
-\]
-
-A buried adiabatic gap at depth `d` locally replaces `L` by `d`. Including lateral heat spreading, the surface temperature rise is
-
-\[
-T(x,y,t)=T_\infty(t)\left[\theta\!\left(\frac{L^2}{\alpha t}\right)
-+\sum_{i=1}^{4}\left(\theta\!\left(\frac{d_i^2}{\alpha t}\right)-\theta\!\left(\frac{L^2}{\alpha t}\right)\right)
-\left(G_{\sigma(t)} * \mathbf{1}_{\mathrm{disk}_i}\right)(x,y)\right],
-\]
-
-where `T∞(t) ∝ t^(−1/2)`, `σ(t) = sqrt(2 α t)`, `G_σ` is a 2-D Gaussian kernel of standard deviation `σ`, and `1_disk_i` is the indicator of defect `i`'s circular disk of radius `r_i` centred at `(x_i, y_i)` (distances in mm). Small sensor noise is present.
-
-The video frames are false-colour thermal images. In every frame the vertical colour bar at the right occupies the pixel rectangle `x ∈ [1010, 1054)`, `y ∈ [110, 590)` and maps linearly from `0` to `10` K temperature rise (bottom `0`, top `10`; ticks every `2` K). The camera is fixed: the plate occupies the pixel rectangle `x ∈ [120, 960)`, `y ∈ [80, 680)` (0-based pixel coordinates), with
-
-\[
-x_{\mathrm{mm}} = \frac{p_x - 120}{6}, \qquad
-y_{\mathrm{mm}} = \frac{p_y - 80}{6}
-\]
-
-(6 pixels per mm; `x` rightwards, `y` downwards from the top-left corner of the plate). Printed rulers around the plate show the same 0–140 mm and 0–100 mm axes.
-
-Recover the four defects. Write a JSON object to `/workspace/answer.json` with the exact schema:
+Write `/workspace/answer.json` with this exact schema:
 
 ```json
 {
-  "defects": [
-    {"x_mm": <number>, "y_mm": <number>, "depth_mm": <number>},
-    {"x_mm": <number>, "y_mm": <number>, "depth_mm": <number>},
-    {"x_mm": <number>, "y_mm": <number>, "depth_mm": <number>},
-    {"x_mm": <number>, "y_mm": <number>, "depth_mm": <number>}
-  ]
+  "defects": [[<x>, <y>], [<x>, <y>], ...]
 }
 ```
 
-The four entries must be sorted by strictly increasing `depth_mm`. Scoring is binary (`1` if and only if all four entries match the hidden values under order-preserving matching). For each matched pair the predicted centre must lie within `3.0 mm` Euclidean distance and the predicted depth within `0.5 mm` absolute error; coordinates must be finite numbers within the plate bounds. Missing/extra fields, extra defects, unsorted entries, duplicate JSON keys, or non-finite values score `0`.
+Requirements:
+
+- Top-level object has exactly one key `"defects"`, whose value is an array of exactly 4 two-element arrays of finite numbers `[x, y]` in pixel coordinates.
+- The order of the 4 entries does not matter.
+- Scoring is binary: each predicted centre must be matched one-to-one to a ground-truth defect centre within Euclidean distance **8.0 pixels**; all 4 must match.
+- Every coordinate must lie inside the image bounds (`0 <= x < 640`, `0 <= y < 480`).
+- Do not add extra keys, comments, strings, booleans, null values, or non-finite numbers.

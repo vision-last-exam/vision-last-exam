@@ -7,23 +7,22 @@ artifacts = [
 [task]
 name = "vle/ind-thermography-void-001"
 version = "0.1.0"
-description = "Pulsed flash thermography inversion: recover four buried adiabatic defect centres and depths from a silent false-colour IR video"
-keywords = ["vle", "superhuman-vision", "flash-thermography", "heat-diffusion", "defect-inversion", "ndt", "ind"]
+description = "Real step-heating active thermography: locate the four strong dark subsurface defects in a CFRP laminate from 30 real multi-band step-heating thermography images"
+keywords = ["vle", "super-decoding", "thermography", "active-thermography", "cfrp", "ndefect", "industrial"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D04 Industrial Engineering"
 capability = "III. Super-Decoding"
-modality = "silent_video"
-source_platform = "synthetic_simulation"
-source_id = "thermography_diffusion_plate_001"
-source_license = "Original-Synthetic-CC-BY-4.0"
+modality = "multi_image"
+source_platform = "zenodo.org"
+source_id = "10.5281/zenodo.5426793"
+source_license = "CC-BY-4.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-video_resolution = "1100x760"
-video_fps = 15
-video_duration_sec = 15.0
-reward_rule = "binary pass/fail {0, 1}: 1 iff all 4 defects match GT (x,y within 3.0 mm, depth within 0.5 mm, sorted by increasing depth)"
+image_count = 30
+image_resolution = "640x480"
+reward_rule = "binary pass/fail {0, 1}: 1 iff answer.json contains exactly 4 valid [x,y] centres that admit a one-to-one matching to the 4 ground-truth defect centres with Euclidean error <= 8.0 px; malformed input exits 0 with reward 0"
 
 [agent]
 timeout_sec = 7200
