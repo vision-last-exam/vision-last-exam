@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/trans-swir-drones-001"
+version = "0.2.0"
+description = "Track every persistent multirotor drone across twelve silent monochrome short-wave infrared (SWIR) aerial surveillance clips under shifting contrast polarity, cloud drift, high-ISO night grain, swaying foliage, and crossing paths, while excluding fixed-wing aircraft and transient birds."
+keywords = ["vle", "aerospace", "swir", "infrared", "drone tracking", "multi-object tracking", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.23544070"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "960x768"
+video_fps = 15.0
+video_duration_sec = 64.7
+reward_rule = "Binary 1 iff all 12 clips report the exact count of persistent multirotor drones and admit a one-to-one bijection where start (frame 0), mid (frame T//2), and end (frame T-1) centers each lie within 20.0 px Euclidean distance (inclusive) of ground truth."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
