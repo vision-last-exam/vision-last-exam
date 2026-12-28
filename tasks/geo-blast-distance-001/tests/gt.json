@@ -22,11 +22,7 @@
     ],
     "clip_5": [
       39.0,
-      44.5
-    ],
-    "clip_6": [
-      45.2,
-      64.5
+      58.3
     ]
   },
   "clips": {
@@ -59,13 +55,6 @@
       "local_boom_onset_s": 7.75
     },
     "clip_5": {
-      "source_id": "ykpIG37qVTw",
-      "delay_sec": 0.8,
-      "distance_m": 272.0,
-      "local_vis_onset_s": 1.4,
-      "local_boom_onset_s": 2.2
-    },
-    "clip_6": {
       "source_id": "XEHSwQVfB0k",
       "delay_sec": 15.96,
       "distance_m": 5426.4,

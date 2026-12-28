@@ -6,8 +6,8 @@ artifacts = [
 
 [task]
 name = "vle/geo-blast-distance-001"
-version = "0.1.0"
-description = "Acoustic-visual propagation ranging (in meters) across 6 real-time distant quarry blast, demolition, and volcanic eruption field recordings"
+version = "0.2.0"
+description = "Acoustic-visual propagation ranging (in meters) across 5 real-time distant quarry blast, demolition, and volcanic eruption field recordings"
 keywords = ["vle", "superhuman-vision", "earth-sciences", "acoustic-ranging", "shockwave", "video-audio", "D05", "geo"]
 
 [metadata]
@@ -16,14 +16,14 @@ domain = "D05 Civil & Earth Sciences"
 capability = "III. Super-Decoding"
 modality = "audio_visual"
 source_platform = "youtube"
-source_id = "BUREX8aFbMs,KC7zdZ00eZ4,XEHSwQVfB0k,PJ5kXpO5FMM,8dt5zvSQT-Q,ykpIG37qVTw"
+source_id = "BUREX8aFbMs,KC7zdZ00eZ4,XEHSwQVfB0k,PJ5kXpO5FMM,8dt5zvSQT-Q"
 source_license = "YouTube-Standard-Academic-Research"
 face_policy = "strict_zero_face"
 audio_removed = false
 video_resolution = "960x540"
 video_fps = 30
-video_duration_sec = 64.5
-reward_rule = "binary pass/fail {0, 1}: 1 iff all 6 clips predict distance_m within max(5% relative error, 35 m absolute error) of ground truth (centered at c = 340 m/s)"
+video_duration_sec = 58.3
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 5 clips predict distance_m within max(5% relative error, 35 m absolute error) of ground truth (centered at c = 340 m/s)"
 
 [agent]
 timeout_sec = 7200
