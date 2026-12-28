@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+import base64
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -219,6 +221,187 @@ class AiPrescreenTests(unittest.TestCase):
         with patch.object(ap, "gh_api_json", side_effect=fake_api):
             ap.apply_prescreen_result("o/r", bundle, verdict, {}, dry_run=False)
         self.assertTrue(any(m == "PATCH" and ep.endswith("/pulls/77") and p == {"state": "closed"} for m, ep, p in calls))
+
+    def test_truncate_text_never_splits_statement_mid_line(self):
+        # Reproduce the live PR #301 failure mode where max_chars fell between
+        # `return 0` and `, report` inside tests/evaluate.py.
+        target_line = "                return 0, report\n"
+        prefix_lines = ["def helper():\n", "    return True\n"]
+        while sum(len(x) for x in prefix_lines) < 300:
+            prefix_lines.append("    value = check_branch_label(clip, probe)\n")
+        prefix = "".join(prefix_lines)
+        split_at = len(prefix) + len("                return 0")
+        suffix = (
+            "\n"
+            "def main() -> int:\n"
+            "    reward, report = evaluate()\n"
+            '    Path("reward.txt").write_text(f"{reward}\\n")\n'
+            "    return 0\n"
+        )
+        raw = prefix + target_line + suffix
+        self.assertTrue(raw[:split_at].endswith("return 0"))
+        self.assertTrue(raw[split_at:].startswith(", report\n"))
+
+        for head_tail in (False, True):
+            out = ap.truncate_text(raw, split_at, head_tail=head_tail)
+            self.assertNotIn("return 0\n...[truncated", out)
+            self.assertIn("...[truncated ", out)
+            for ln in out.splitlines():
+                if not ln.startswith("...[truncated "):
+                    self.assertIn(ln, raw.splitlines())
+
+        ht_out = ap.truncate_text(raw, split_at, head_tail=True)
+        self.assertIn("def helper():", ht_out)
+        self.assertIn("def main() -> int:", ht_out)
+        self.assertIn('Path("reward.txt").write_text', ht_out)
+
+    def test_truncate_text_head_tail_preserves_bounds_and_exact_line_range(self):
+        lines = [f"line_{i:03d}: payload_value_{i:03d}\n" for i in range(1, 101)]
+        lines[0] = "def top_helper(): pass\n"
+        lines[-2] = 'Path("reward.txt").write_text("1\\n")\n'
+        lines[-1] = "raise SystemExit(main())\n"
+        raw = "".join(lines)
+
+        out = ap.truncate_text(raw, 800, head_tail=True)
+        self.assertIn("def top_helper(): pass", out)
+        self.assertIn('Path("reward.txt").write_text("1\\n")', out)
+        self.assertIn("raise SystemExit(main())", out)
+
+        m = re.search(r"\.\.\.\[truncated (\d+) chars; lines (\d+)-(\d+) omitted\]\.\.\.", out)
+        self.assertIsNotNone(m)
+        omitted_chars, first_omitted, last_omitted = (int(g) for g in m.groups())
+        expected_omitted = "".join(lines[first_omitted - 1 : last_omitted])
+        self.assertEqual(omitted_chars, len(expected_omitted))
+        self.assertLessEqual(len(raw) - omitted_chars, 800)
+
+        # Single omitted line uses singular "line N omitted".
+        three_lines = "head_line\n" + ("middle_" * 15) + "\ntail_line\n"
+        single_out = ap.truncate_text(three_lines, 30, head_tail=True)
+        self.assertIn("line 2 omitted", single_out)
+        self.assertIn("head_line", single_out)
+        self.assertIn("tail_line", single_out)
+
+    def test_truncate_text_edge_cases(self):
+        self.assertEqual(ap.truncate_text("", 100), "")
+        self.assertEqual(ap.truncate_text("short\ntext\n", 100, head_tail=True), "short\ntext\n")
+        self.assertEqual(ap.truncate_text("abc", 0), "")
+
+        # Single huge line without newlines falls back cleanly without empty output.
+        huge = "A" * 120 + "M" * 200 + "Z" * 120
+        ht_huge = ap.truncate_text(huge, 100, head_tail=True)
+        self.assertTrue(ht_huge.startswith("A" * 60))
+        self.assertTrue(ht_huge.endswith("Z" * 40))
+        self.assertIn("...[truncated 340 chars]...", ht_huge)
+
+        ho_huge = ap.truncate_text(huge, 100, head_tail=False)
+        self.assertTrue(ho_huge.startswith("A" * 100))
+        self.assertIn("...[truncated 340 chars]...", ho_huge)
+
+        # Huge line 1 + normal tail lines keeps a head prefix and complete tail lines.
+        huge_first = ("X" * 300) + "\ntail_alpha\ntail_beta\n"
+        hf_out = ap.truncate_text(huge_first, 100, head_tail=True)
+        self.assertTrue(hf_out.startswith("X" * 60))
+        self.assertIn("tail_alpha\ntail_beta\n", hf_out)
+
+        # Normal head lines + huge final line falls back to line-safe head truncation.
+        huge_last = "head_alpha\nhead_beta\n" + ("Y" * 300)
+        hl_out = ap.truncate_text(huge_last, 100, head_tail=True)
+        self.assertIn("head_alpha\nhead_beta\n...[truncated 300 chars; line 3 omitted]...", hl_out)
+
+        # CRLF line endings do not leave a stray CR before the truncation marker.
+        crlf = "line1\r\n" + ("mid\r\n" * 30) + "last\r\n"
+        crlf_out = ap.truncate_text(crlf, 40, head_tail=True)
+        self.assertNotIn("\r\n...[truncated", crlf_out)
+        self.assertFalse(crlf_out.split("\n...[truncated ", 1)[0].endswith("\r"))
+        self.assertIn("mid\n...[truncated ", crlf_out)
+        self.assertIn("last\r\n", crlf_out)
+
+    def test_fetch_github_file_text_uses_line_safe_head_tail_truncation(self):
+        prefix = "import json\n" + ("x = 1234567890\n" * 12)
+        raw = prefix + "    return 0, report\n" + ("y = 9876543210\n" * 10) + "def main():\n    return 0\n"
+        split_at = len(prefix) + len("    return 0")
+        encoded = base64.b64encode(raw.encode("utf-8")).decode("ascii")
+
+        with patch.object(ap, "gh_api_json", return_value={"content": encoded}):
+            out = ap.fetch_github_file_text("o/r", "tasks/t/tests/evaluate.py", "sha", {}, max_chars=split_at)
+        self.assertNotIn("return 0\n...[truncated", out)
+        self.assertIn("import json", out)
+        self.assertIn("def main():", out)
+        self.assertIn("omitted]...", out)
+
+    def test_collect_pr_bundle_keeps_medium_evaluate_and_preserves_pr_body_tail(self):
+        eval_lines = ["def evaluate():\n"] + [f"    step_{i:03d} = {i}\n" for i in range(340)] + ["    return 0, {}\n"]
+        eval_text = "".join(eval_lines)
+        self.assertGreater(len(eval_text), ap.MAX_TEXT_CHARS)
+        self.assertLessEqual(len(eval_text), ap.MAX_EVALUATE_CHARS)
+
+        long_body = (
+            "## Summary\n"
+            "- **Solvability Reason:** Frames 10-40 establish vessel topology uniquely.\n"
+            + ("Detail line describing anatomical projections and camera geometry.\n" * 70)
+            + "- **Frontier Model Failure:** GPT-6.3 Astra xhigh scored 0/1.\n"
+            + "- [x] **AI usage disclosure:** Human verified all outputs.\n"
+        )
+        self.assertGreater(len(long_body), ap.MAX_BODY_CHARS)
+
+        pr_obj = {
+            "number": 301,
+            "title": "[Task] med-demo-001: Demo",
+            "user": {"login": "alice"},
+            "html_url": "https://example.invalid/pr/301",
+            "head": {"sha": "e" * 40},
+            "labels": [{"name": "new-task"}],
+            "body": long_body,
+        }
+        files = [{"filename": "tasks/med-demo-001/tests/evaluate.py"}]
+        encoded_eval = base64.b64encode(eval_text.encode("utf-8")).decode("ascii")
+
+        def fake_api(endpoint, env, paginate=False, method="GET", payload=None):
+            if endpoint.endswith("/pulls/301"):
+                return pr_obj
+            if endpoint.endswith("/files?per_page=100"):
+                return files
+            if endpoint.endswith("/reviews?per_page=100"):
+                return []
+            if "/contents/tasks/med-demo-001/tests/evaluate.py?" in endpoint:
+                return {"content": encoded_eval}
+            raise AssertionError(endpoint)
+
+        with patch.object(ap, "gh_api_json", side_effect=fake_api):
+            bundle = ap.collect_pr_bundle("o/r", 301, {}, include_media=False)
+
+        self.assertEqual(bundle["file_texts"]["tasks/med-demo-001/tests/evaluate.py"], eval_text)
+        self.assertIn("**Solvability Reason:**", bundle["body"])
+        self.assertIn("**Frontier Model Failure:**", bundle["body"])
+        self.assertIn("**AI usage disclosure:**", bundle["body"])
+        self.assertIn("...[truncated ", bundle["body"])
+
+    def test_run_blind_probe_truncates_prompt_and_response_line_safely(self):
+        long_instr = (
+            "# Task Prompt\n"
+            + ("Background prose explaining the experimental setup in detail.\n" * 120)
+            + "## Output Schema\n"
+            + '{"answer": "<integer>"}\n'
+        )
+        long_resp = "{\n" + "".join(f'  "k_{i:03d}": "value_{i:03d}",\n' for i in range(120)) + '  "done": true\n}\n'
+        bundle = {"task_id": "phys-demo-001", "file_texts": {"tasks/phys-demo-001/instruction.md": long_instr}}
+        captured_msgs: list[list[dict]] = []
+
+        def fake_chat(api_key, base_url, model, messages, env, json_mode=True):
+            captured_msgs.append(messages)
+            return {"content": long_resp, "usage": {}}
+
+        with patch.object(ap, "call_openai_chat", side_effect=fake_chat):
+            out = ap.run_blind_probe(bundle, "k", "https://example.invalid/v1", "gpt-4o-mini", {})
+
+        prompt_sent = captured_msgs[0][1]["content"]
+        self.assertIn("# Task Prompt", prompt_sent)
+        self.assertIn('{"answer": "<integer>"}', prompt_sent)
+        self.assertIn("...[truncated ", prompt_sent)
+        self.assertIn("...[truncated ", out)
+        for ln in out.splitlines():
+            if not ln.startswith("...[truncated "):
+                self.assertIn(ln, long_resp.splitlines())
 
 
 if __name__ == "__main__":

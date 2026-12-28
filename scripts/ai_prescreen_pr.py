@@ -41,6 +41,7 @@ import prescreen_media as pm  # noqa: E402
 VIDEO_SUFFIXES = {".mp4", ".mov", ".mkv", ".webm", ".avi", ".m4v"}
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff", ".bmp"}
 MAX_TEXT_CHARS = 5000
+MAX_EVALUATE_CHARS = 10000
 MAX_AUX_TEXT_CHARS = 2000
 MAX_BODY_CHARS = 3500
 MAX_AUTHORING_CHARS = 2000
@@ -483,14 +484,107 @@ def apply_prescreen_result(repo: str, bundle: dict, verdict: dict, env: dict[str
     return is_bounce
 
 
-def fetch_github_file_text(repo: str, path: str, ref: str, env: dict[str, str], max_chars: int = MAX_TEXT_CHARS) -> str:
+def _strip_one_newline(text: str) -> str:
+    if text.endswith("\r\n"):
+        return text[:-2]
+    if text.endswith("\n"):
+        return text[:-1]
+    return text
+
+
+def truncate_text(raw: str, max_chars: int, *, head_tail: bool = False) -> str:
+    """Truncate text to at most `max_chars` source characters without cutting mid-line.
+
+    When `head_tail=True`, keeps ~60% from the start and ~40% from the end
+    snapped to complete line boundaries so closing sections (`main()`,
+    `reward.txt` writes, schemas, or PR checklists) remain visible, and inserts
+    a concise marker with the omitted character count and 1-based line range.
+    """
+    if max_chars <= 0:
+        return ""
+    if len(raw) <= max_chars:
+        return raw
+
+    parts = raw.split("\n")
+    lines = [p + "\n" for p in parts[:-1]]
+    if parts[-1]:
+        lines.append(parts[-1])
+    n_lines = len(lines)
+
+    if head_tail and n_lines > 1:
+        head_budget = max(1, (max_chars * 3) // 5)
+        head_end = 0
+        head_chars = 0
+        while head_end < n_lines and head_chars + len(lines[head_end]) <= head_budget:
+            head_chars += len(lines[head_end])
+            head_end += 1
+
+        tail_budget = max_chars - (head_chars if head_end > 0 else head_budget)
+        min_tail = head_end if head_end > 0 else 1
+        tail_start = n_lines
+        tail_chars = 0
+        while tail_start > min_tail and tail_chars + len(lines[tail_start - 1]) <= tail_budget:
+            tail_start -= 1
+            tail_chars += len(lines[tail_start])
+
+        if head_end > 0 and tail_start < n_lines:
+            head_text = _strip_one_newline("".join(lines[:head_end]))
+            tail_text = "".join(lines[tail_start:])
+            omitted_chars = len(raw) - head_chars - tail_chars
+            first_omitted = head_end + 1
+            last_omitted = tail_start
+            line_note = (
+                f"line {first_omitted} omitted"
+                if first_omitted == last_omitted
+                else f"lines {first_omitted}-{last_omitted} omitted"
+            )
+            return f"{head_text}\n...[truncated {omitted_chars} chars; {line_note}]...\n{tail_text}"
+
+        if head_end == 0 and tail_start < n_lines:
+            omitted_chars = len(raw) - head_budget - tail_chars
+            tail_text = "".join(lines[tail_start:])
+            return f"{raw[:head_budget]}\n...[truncated {omitted_chars} chars]...\n{tail_text}"
+
+    head_end = 0
+    head_chars = 0
+    while head_end < n_lines and head_chars + len(lines[head_end]) <= max_chars:
+        head_chars += len(lines[head_end])
+        head_end += 1
+
+    if head_end > 0:
+        head_text = _strip_one_newline("".join(lines[:head_end]))
+        omitted_chars = len(raw) - head_chars
+        first_omitted = head_end + 1
+        line_note = (
+            f"line {first_omitted} omitted"
+            if first_omitted == n_lines
+            else f"lines {first_omitted}-{n_lines} omitted"
+        )
+        return f"{head_text}\n...[truncated {omitted_chars} chars; {line_note}]..."
+
+    if head_tail:
+        head_budget = max(1, (max_chars * 3) // 5)
+        tail_budget = max_chars - head_budget
+        if tail_budget > 0:
+            omitted_chars = len(raw) - head_budget - tail_budget
+            return f"{raw[:head_budget]}\n...[truncated {omitted_chars} chars]...\n{raw[len(raw) - tail_budget:]}"
+    return f"{raw[:max_chars]}\n...[truncated {len(raw) - max_chars} chars]..."
+
+
+def fetch_github_file_text(
+    repo: str,
+    path: str,
+    ref: str,
+    env: dict[str, str],
+    max_chars: int = MAX_TEXT_CHARS,
+    *,
+    head_tail: bool = True,
+) -> str:
     try:
         obj = gh_api_json(f"repos/{repo}/contents/{path}?ref={ref}", env)
         if isinstance(obj, dict) and obj.get("content"):
             raw = base64.b64decode(obj["content"]).decode("utf-8", errors="replace")
-            if len(raw) > max_chars:
-                return raw[:max_chars] + f"\n...[truncated {len(raw) - max_chars} chars]..."
-            return raw
+            return truncate_text(raw, max_chars, head_tail=head_tail)
     except Exception:
         pass
     return ""
@@ -570,7 +664,7 @@ def collect_pr_bundle(repo: str, pr_number: int, env: dict[str, str], include_me
         key_file_caps = [
             (f"{base_prefix}task.toml", MAX_AUX_TEXT_CHARS),
             (f"{base_prefix}instruction.md", MAX_TEXT_CHARS),
-            (f"{base_prefix}tests/evaluate.py", MAX_TEXT_CHARS),
+            (f"{base_prefix}tests/evaluate.py", MAX_EVALUATE_CHARS),
             (f"{base_prefix}tests/test.sh", 1800),
             (f"{base_prefix}solution/solve.sh", 2200),
             (f"{base_prefix}environment/Dockerfile", 1800),
@@ -654,7 +748,7 @@ def collect_pr_bundle(repo: str, pr_number: int, env: dict[str, str], include_me
         "url": pr.get("html_url") or "",
         "head_sha": head_sha,
         "labels": [l["name"] for l in (pr.get("labels") or [])],
-        "body": (pr.get("body") or "")[:MAX_BODY_CHARS],
+        "body": truncate_text(pr.get("body") or "", MAX_BODY_CHARS, head_tail=True),
         "task_id": task_id,
         "touched_tasks": touched_tasks,
         "file_texts": file_texts,
@@ -801,11 +895,11 @@ def run_blind_probe(bundle: dict, api_key: str, base_url: str, blind_model: str,
                 "Return ONLY the JSON object."
             ),
         },
-        {"role": "user", "content": instr[:6000]},
+        {"role": "user", "content": truncate_text(instr, 6000, head_tail=True)},
     ]
     try:
         res = call_openai_chat(api_key, base_url, blind_model, msgs, env, json_mode=True)
-        return res["content"][:1800]
+        return truncate_text(res["content"], 1800)
     except Exception as exc:
         print(f"::warning::Blind probe failed ({blind_model}): {exc}; continuing with 5-pillar review.", file=sys.stderr)
         return f"(blind probe skipped due to model error: {blind_model})"
