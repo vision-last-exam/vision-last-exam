@@ -1,0 +1,177 @@
+{
+  "pos_tol_px": 25.0,
+  "width": 960,
+  "height": 540,
+  "mid_frame": 250,
+  "final_frame": 500,
+  "riders": {
+    "rider_01": {
+      "mid_center": [
+        530.7,
+        521.5
+      ],
+      "final_center": [
+        388.7,
+        54.6
+      ],
+      "path_px": 1536.4,
+      "laps": 1.01
+    },
+    "rider_02": {
+      "mid_center": [
+        386.9,
+        514.0
+      ],
+      "final_center": [
+        668.6,
+        119.7
+      ],
+      "path_px": 1320.7,
+      "laps": 0.85
+    },
+    "rider_03": {
+      "mid_center": [
+        239.9,
+        274.6
+      ],
+      "final_center": [
+        572.8,
+        489.5
+      ],
+      "path_px": 997.6,
+      "laps": 0.66
+    },
+    "rider_04": {
+      "mid_center": [
+        251.7,
+        230.2
+      ],
+      "final_center": [
+        529.0,
+        503.7
+      ],
+      "path_px": 994.4,
+      "laps": 0.68
+    },
+    "rider_05": {
+      "mid_center": [
+        258.3,
+        187.6
+      ],
+      "final_center": [
+        536.2,
+        480.1
+      ],
+      "path_px": 1043.3,
+      "laps": 0.71
+    },
+    "rider_06": {
+      "mid_center": [
+        312.9,
+        107.5
+      ],
+      "final_center": [
+        373.0,
+        503.0
+      ],
+      "path_px": 955.9,
+      "laps": 0.64
+    },
+    "rider_07": {
+      "mid_center": [
+        257.5,
+        308.1
+      ],
+      "final_center": [
+        710.0,
+        332.7
+      ],
+      "path_px": 1306.2,
+      "laps": 0.92
+    },
+    "rider_08": {
+      "mid_center": [
+        284.4,
+        186.3
+      ],
+      "final_center": [
+        587.7,
+        455.7
+      ],
+      "path_px": 1150.4,
+      "laps": 0.85
+    },
+    "rider_09": {
+      "mid_center": [
+        400.2,
+        44.5
+      ],
+      "final_center": [
+        262.2,
+        423.6
+      ],
+      "path_px": 1001.4,
+      "laps": 0.65
+    },
+    "rider_10": {
+      "mid_center": [
+        407.3,
+        83.3
+      ],
+      "final_center": [
+        454.4,
+        525.7
+      ],
+      "path_px": 1174.5,
+      "laps": 0.83
+    },
+    "rider_11": {
+      "mid_center": [
+        283.3,
+        223.5
+      ],
+      "final_center": [
+        701.8,
+        287.2
+      ],
+      "path_px": 1470.4,
+      "laps": 1.09
+    },
+    "rider_12": {
+      "mid_center": [
+        307.1,
+        175.3
+      ],
+      "final_center": [
+        686.5,
+        327.0
+      ],
+      "path_px": 1480.9,
+      "laps": 1.1
+    },
+    "rider_13": {
+      "mid_center": [
+        594.4,
+        64.9
+      ],
+      "final_center": [
+        236.0,
+        283.6
+      ],
+      "path_px": 1090.4,
+      "laps": 0.71
+    },
+    "rider_14": {
+      "mid_center": [
+        648.5,
+        176.7
+      ],
+      "final_center": [
+        351.1,
+        456.8
+      ],
+      "path_px": 1483.6,
+      "laps": 1.15
+    }
+  }
+}

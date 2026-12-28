@@ -1,0 +1,113 @@
+{
+  "video": "peloton.mp4",
+  "num_frames": 501,
+  "width": 960,
+  "height": 540,
+  "fps": 25.0,
+  "mid_frame": 250,
+  "final_frame": 500,
+  "track_center": [
+    469.6,
+    276.5
+  ],
+  "riders": [
+    {
+      "rider_id": "rider_01",
+      "init_center": [
+        402.2,
+        48.6
+      ]
+    },
+    {
+      "rider_id": "rider_02",
+      "init_center": [
+        459.4,
+        32.6
+      ]
+    },
+    {
+      "rider_id": "rider_03",
+      "init_center": [
+        601.7,
+        70.5
+      ]
+    },
+    {
+      "rider_id": "rider_04",
+      "init_center": [
+        644.9,
+        131.3
+      ]
+    },
+    {
+      "rider_id": "rider_05",
+      "init_center": [
+        678.7,
+        142.5
+      ]
+    },
+    {
+      "rider_id": "rider_06",
+      "init_center": [
+        707.5,
+        203.2
+      ]
+    },
+    {
+      "rider_id": "rider_07",
+      "init_center": [
+        680.4,
+        216.1
+      ]
+    },
+    {
+      "rider_id": "rider_08",
+      "init_center": [
+        690.2,
+        291.4
+      ]
+    },
+    {
+      "rider_id": "rider_09",
+      "init_center": [
+        709.5,
+        355.4
+      ]
+    },
+    {
+      "rider_id": "rider_10",
+      "init_center": [
+        676.3,
+        413.6
+      ]
+    },
+    {
+      "rider_id": "rider_11",
+      "init_center": [
+        650.6,
+        407.7
+      ]
+    },
+    {
+      "rider_id": "rider_12",
+      "init_center": [
+        620.1,
+        456.8
+      ]
+    },
+    {
+      "rider_id": "rider_13",
+      "init_center": [
+        544.2,
+        518.4
+      ]
+    },
+    {
+      "rider_id": "rider_14",
+      "init_center": [
+        279.7,
+        281.5
+      ]
+    }
+  ]
+}
