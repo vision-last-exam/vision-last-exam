@@ -13,3 +13,8 @@ Running `python3 authoring/verify_solvability.py` on the final 12 PNGs under `en
 - **Random-guess baseline:** With plausible counts spanning `[13..25]` (13 integers), a `+/- 1` window covers at most `3 / 13 = 0.231` per disc; across 12 independent discs, random-guess pass probability is `(3/13)^12 = 2.27e-8` (`<< 5%`).
 - **Blind text-only baseline:** `0 / 12` (`reward = 0`); synthetic prompt example values are all at least `+/- 2` away from ground truth.
 - **Scale/resolution shortcut:** All 12 discs are normalized to `896x896` without scale bars, so disc pixel diameter does not leak age.
+
+## Frontier Model Self-Evaluation
+- **Model:** `gpt-6.1-sol` (Codex CLI `0.166.0`, reasoning effort `medium`, strictly airgapped workspace-write sandbox, `web_search = 0`).
+- **Outcome:** `reward = 0` (`9 / 12` discs within `+/- 1` ring; runtime `3m45s`).
+- **Failure analysis:** The agent wrote custom Python image-processing scripts to estimate pith centers and count concentric rings, passing 9 discs but miscounting `D01` (`18` vs GT `16`, `+2` due to false intra-annual peaks), `D07` (`19` vs GT `22`, `-3` due to missed compressed outer latewood bands), and `D08` (`20` vs GT `23`, `-3` due to knot/stain interference and compressed outer rings).
