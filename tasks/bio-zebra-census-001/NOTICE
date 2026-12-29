@@ -1,0 +1,10 @@
+Images derived from 
+  author = {Ekaterina Nepovinnykh and Ilan Beyen and Aidan Westphal and Ankit K. Upadhyay and S M Rayeed and Julian Bain and Jason Parham and Jonathan Crall and David Kimiti and Belinda Mackey and Daniel Rubenstein and Tanya Berger-Wolf and Timm Haucke and Sara Beery and Tuomas Eerola and Heikki Kälviäinen and Charles V. Stewart},
+  title = {GZCD: Grevy's Zebra Census Dataset},
+  year = {2026},
+  publisher = {Hugging Face},
+  
+https://huggingface.co/datasets/imageomics/GZCD
+Revision 2586798c00c03ee2629adbafeeff84ec968626d8
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: right flank crops, grayscale conversion, resizing, contrast enhancement, anonymization. See authoring/source.json for image IDs and bounding boxes.

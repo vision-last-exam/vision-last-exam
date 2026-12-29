@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+[task]
+name = "vle/bio-zebra-census-001"
+version = "0.1.0"
+description = "Reconcile two independently shuffled flank surveys with a zebra census gallery"
+keywords = ["vle", "wildlife", "re-identification"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Hugging Face"
+source_id = "imageomics/GZCD"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 80
+image_resolution = "600x300 (32 gallery), 240x192 (48 queries)"
+reward_rule = "1 iff all 48 individual assignments match the census labels, else 0."
+[agent]
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"

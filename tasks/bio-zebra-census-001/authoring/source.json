@@ -1,0 +1,1042 @@
+[
+ {
+  "file": "P01.png",
+  "image": "3a011553-f346-27ac-e2fb-800760ab77b9",
+  "annotation": "8490135c-55b9-43e1-98b0-1bb25584775c",
+  "animal": "76ef7022-bc79-4eec-880d-6ca1b24c3bca",
+  "region": [
+   1263,
+   199,
+   889,
+   705
+  ],
+  "sha256": "66a3c393f49582efcd21487949bb6fa72df4724131870b54e4f0be0c9f091be8"
+ },
+ {
+  "file": "P02.png",
+  "image": "352a57df-78bb-e129-27f2-eea72443310c",
+  "annotation": "6e5945a0-670e-41ae-8f16-6ba3c280b3ce",
+  "animal": "eac4443c-f0a1-4ec6-957c-0e0ca878ae3a",
+  "region": [
+   871,
+   857,
+   973,
+   709
+  ],
+  "sha256": "847b0b712235b1a2fb2623adb16230d2f6ff455194b9c1a17e59093ef133b4b1"
+ },
+ {
+  "file": "P03.png",
+  "image": "0fcfbe9c-3afc-d4d5-4a04-c034c82842d1",
+  "annotation": "e74a867d-9351-4566-bcf3-a132559a02ec",
+  "animal": "45dc99cf-178f-469b-add8-357de1d238ba",
+  "region": [
+   268,
+   251,
+   1493,
+   1004
+  ],
+  "sha256": "85dc70a0edcd7447a909443819c82f9bf82c00e6feedd5f5071dcdd46d0b2471"
+ },
+ {
+  "file": "P04.png",
+  "image": "cfd671e2-5b4b-9e3b-6aa2-ce96e6e3933b",
+  "annotation": "3cb23f7c-291b-4077-8c9f-3ea8cc9a2f1c",
+  "animal": "f0644c82-36c4-437a-ba88-cb6a2e539658",
+  "region": [
+   1475,
+   1507,
+   798,
+   608
+  ],
+  "sha256": "bd4cae20956e6d9fa1e33e69451198a768cafcc0a2a3a4c552c51d1b04474e0b"
+ },
+ {
+  "file": "P05.png",
+  "image": "1cdc64f1-4916-7399-b7b1-df2791ef6515",
+  "annotation": "ce310726-c42c-4108-b895-afada403b419",
+  "animal": "f7d50f28-48ab-4bf9-8c02-91c579839ff4",
+  "region": [
+   3070,
+   1385,
+   963,
+   892
+  ],
+  "sha256": "30c2d04599d039849e3562d059b4d74a82f628f1b644fb6d14ddad632369f6c9"
+ },
+ {
+  "file": "P06.png",
+  "image": "5ff6006b-66a7-1b23-91f6-223c77380b8b",
+  "annotation": "0db4cf26-3ff3-445a-b3c2-2e28095d8aea",
+  "animal": "2a615740-bd2d-4815-94dc-3ee180dd8717",
+  "region": [
+   69,
+   274,
+   1483,
+   1009
+  ],
+  "sha256": "f679144b931dc5d08e7549e934579381360985c56c74e2dd6d1ca05f28a14fd0"
+ },
+ {
+  "file": "P07.png",
+  "image": "0e0cf19f-5fdc-37a7-8b47-f29f8b8f905e",
+  "annotation": "509390e9-deeb-448a-9007-411ecd388ebd",
+  "animal": "b8860272-caea-411a-809c-3a20b9c73e90",
+  "region": [
+   118,
+   422,
+   1957,
+   1730
+  ],
+  "sha256": "236f05f5ebfe4d0caf08a04b63cd2f95033859df20f2dd95aba85617d57f1c3e"
+ },
+ {
+  "file": "P08.png",
+  "image": "cdd3a361-581c-f187-1a7c-2f93c6869474",
+  "annotation": "fc28c971-575e-47d1-bb48-c41abb7d9297",
+  "animal": "39519b0f-2e70-422d-9c3d-188e50e1625f",
+  "region": [
+   569,
+   550,
+   2235,
+   1776
+  ],
+  "sha256": "9f69e8b40a0ab0780b4ce2a4fd6165f6b5d3da3173ecf93a888a6a7b812e6b80"
+ },
+ {
+  "file": "P09.png",
+  "image": "a87589af-a463-9423-e6a9-4c42f5f6290e",
+  "annotation": "330c6645-733e-4466-93a7-0468cbe91ceb",
+  "animal": "275243a6-3ac4-40f0-93f8-27961960f246",
+  "region": [
+   1015,
+   567,
+   903,
+   670
+  ],
+  "sha256": "439c818a4bb8dd32f5a651888fa7beea7771413ff013f0ae81fa07e0216c2986"
+ },
+ {
+  "file": "P10.png",
+  "image": "953ef6d8-bdc5-4d04-a72c-645503a4ce87",
+  "annotation": "5143707d-488d-4d2f-84e6-3eb1a041fb99",
+  "animal": "06f87a19-02ae-4d9e-af5f-04788e597280",
+  "region": [
+   1231,
+   1328,
+   1981,
+   1209
+  ],
+  "sha256": "108a1fafabab2d7ca46b579a6470035786afaa8680f3b69d6257ce6fe5a401a4"
+ },
+ {
+  "file": "P11.png",
+  "image": "131b7135-caed-ee12-73f4-e72b51d5784d",
+  "annotation": "8f13236f-5f58-4198-88a7-c414a31c6b84",
+  "animal": "88951117-3342-4886-91a6-d4471f7a84ab",
+  "region": [
+   2162,
+   783,
+   1744,
+   1632
+  ],
+  "sha256": "f455b41820977f5beed1becb308a990c52c4f538c06c2de92b2c575cffbdf64a"
+ },
+ {
+  "file": "P12.png",
+  "image": "c989e91a-0c9b-cf85-80b6-cebfa31f912f",
+  "annotation": "ed99b33d-67f7-425c-b0ab-c5687f0aec21",
+  "animal": "9c6ec884-a8f0-442b-bae1-b181592bdfd0",
+  "region": [
+   1092,
+   319,
+   905,
+   751
+  ],
+  "sha256": "f4ec430e7d1e643f40013d35fe743ba109d2d076a3521b49e7b231791b92f567"
+ },
+ {
+  "file": "P13.png",
+  "image": "3bae8d4a-0fd6-4787-efe6-33af74a4e750",
+  "annotation": "3d421d38-54c1-4682-9439-722cbeee7002",
+  "animal": "b58e0c81-faf4-4104-b5dc-d83636219f51",
+  "region": [
+   824,
+   780,
+   871,
+   573
+  ],
+  "sha256": "09fed82f71fe7cd09fb3d5545f5b3515964da0af3cd8352bb36304e0465a13d7"
+ },
+ {
+  "file": "P14.png",
+  "image": "e4cfcdff-e6ed-7236-0d98-894a4638caa9",
+  "annotation": "5aee394d-b14c-4547-96a4-4fde29b19c6a",
+  "animal": "e78753c8-2cff-45d8-a246-c2ce3149f71e",
+  "region": [
+   317,
+   617,
+   861,
+   543
+  ],
+  "sha256": "cd5a9c49b9d438f31a926f18a007d5e675ca2109a7ed142a0d7def3104c1ec70"
+ },
+ {
+  "file": "P15.png",
+  "image": "a473fb32-fe00-d865-faae-f1dad9c188bb",
+  "annotation": "2937b67b-f310-4cda-b1ce-16b0292dc18b",
+  "animal": "bede2a5f-3e7d-4f48-8aad-dc43a9be2c61",
+  "region": [
+   257,
+   831,
+   2747,
+   1453
+  ],
+  "sha256": "cb9dbcbafd4040c897a8f9e1b81ea3323ad21c266fbc78ba4a4baaafef0e2665"
+ },
+ {
+  "file": "P16.png",
+  "image": "00c71622-cd15-4fe6-9a8a-7f3eb37389fb",
+  "annotation": "4351c4b5-94c8-4f10-a103-315d3b847c13",
+  "animal": "1da070b3-4e68-41ef-b781-197f34a62096",
+  "region": [
+   334,
+   433,
+   1641,
+   996
+  ],
+  "sha256": "d91b312c348b976b12bd48b44820f928fb8c79e46d5ee644df8b82a3c2808d69"
+ },
+ {
+  "file": "P17.png",
+  "image": "7f69e747-f6ad-f110-f707-b22474ce485e",
+  "annotation": "98cc66e1-6be2-4208-95d6-f903c7e50332",
+  "animal": "c9e50135-6b16-4acf-98a0-146e0f5986a2",
+  "region": [
+   628,
+   449,
+   2514,
+   1597
+  ],
+  "sha256": "6cb2d6e2e2f4666cacee282de1f7ef945531a03d77ef256b42be9ca8b0f0215d"
+ },
+ {
+  "file": "P18.png",
+  "image": "8b765691-8199-1105-5ce6-8334a4b5c957",
+  "annotation": "0c68c28b-21bc-461c-9110-ad05409b01e7",
+  "animal": "4b997521-30b9-4991-8162-4c36706704c3",
+  "region": [
+   1141,
+   1635,
+   850,
+   471
+  ],
+  "sha256": "7db16be1b25a88c19145175ef015fe3f9aa8f6b84b41b2735eef6bbdda935d48"
+ },
+ {
+  "file": "P19.png",
+  "image": "8917a71d-ecac-6c11-5d2b-54f30f060ce8",
+  "annotation": "e1e90fbb-ea02-47d6-90f7-cff28abdb3b6",
+  "animal": "6606e4a1-928c-46b3-a199-4a57a4ab293a",
+  "region": [
+   912,
+   856,
+   2211,
+   1488
+  ],
+  "sha256": "630492c770e3b5627231ca65e4905b78a6691613d3003301d6c63170fc3c872c"
+ },
+ {
+  "file": "P20.png",
+  "image": "900acd2a-58e5-d567-f73c-1ebea95d7f98",
+  "annotation": "af90eb79-8dbb-4a90-89eb-227e5867c9dc",
+  "animal": "f3dd9c1e-e003-4532-a42b-daa0352a3a8b",
+  "region": [
+   378,
+   495,
+   1084,
+   637
+  ],
+  "sha256": "def0187c7245e6d57102a35391ac8c262d68e11586f21ea5d0ff9d375b0e375e"
+ },
+ {
+  "file": "P21.png",
+  "image": "ca7db1b3-9cf5-650c-cdb9-b953914eb30b",
+  "annotation": "e6dc3a2f-a306-489c-919d-e8cd346b9e27",
+  "animal": "2d065006-a800-41fe-9b47-57ba339f8991",
+  "region": [
+   778,
+   396,
+   2661,
+   1965
+  ],
+  "sha256": "3590bcd4f026092b7d1e4b6c3cdd6cf6d88b4743e6a4681f5eebb2a1cd18bcb8"
+ },
+ {
+  "file": "P22.png",
+  "image": "8e5a9385-c348-4a3c-1ea5-a26cdc6ba5d7",
+  "annotation": "e9f7163f-904c-4e2d-8571-883a5148befb",
+  "animal": "73eeccfa-c225-4552-be67-830905c0d3c6",
+  "region": [
+   1619,
+   1002,
+   2093,
+   1247
+  ],
+  "sha256": "f7ae4f4f0c0a57c0963cbf2ca3193fafa9fbff77ba3132d4263382fb8d69da97"
+ },
+ {
+  "file": "P23.png",
+  "image": "fd7947da-d50f-bbef-40af-b6e44fe29403",
+  "annotation": "c594f6aa-6147-4fb1-8ece-43e3041344b5",
+  "animal": "6d4b3687-048f-43c9-a500-a0333d0c1d1d",
+  "region": [
+   1630,
+   603,
+   1534,
+   889
+  ],
+  "sha256": "6494696bff1e2dc8f26554a364c07eea3d254e6676692cb8833a2f10bc189e53"
+ },
+ {
+  "file": "P24.png",
+  "image": "e806fd25-a75a-71bc-b224-2a89b748b7aa",
+  "annotation": "39ba6a5a-884f-4fdf-8d3f-cee48c4229a2",
+  "animal": "8d162b3f-fcd9-451c-9a5f-cbb8103bbd46",
+  "region": [
+   254,
+   252,
+   2878,
+   1944
+  ],
+  "sha256": "3d982c263c05be189b666e82706de8309724cf47b01ea6348f1db3648d21644f"
+ },
+ {
+  "file": "P25.png",
+  "image": "8c2c1b2b-4643-8060-eabe-9399adf9fca0",
+  "annotation": "4ef2fa8d-7592-4633-9315-10b266c4ec2b",
+  "animal": "555c76f3-8d8d-4504-8d54-912f42f2908b",
+  "region": [
+   1366,
+   400,
+   811,
+   544
+  ],
+  "sha256": "cf28eb92a43c17aba512707204ba665b524add19fc04219a9eedbd7521ed4afe"
+ },
+ {
+  "file": "P26.png",
+  "image": "e8a971e4-a56d-c812-6a7d-c477136f8c92",
+  "annotation": "324e7402-3a0e-4066-8100-149735f418d6",
+  "animal": "c16e410b-8e3f-4c48-8b2c-1df0551aff18",
+  "region": [
+   1273,
+   1063,
+   1861,
+   1255
+  ],
+  "sha256": "2ef999e08fe274401be984fa3bdfa9208a7164ff117847b3b5e99a1b966d6b78"
+ },
+ {
+  "file": "P27.png",
+  "image": "9a30e092-3d58-7821-42cc-406ade281cbe",
+  "annotation": "ed0df6a2-35e7-413d-8e86-99cc6dcb2fec",
+  "animal": "4b08ec08-1b83-4baf-adc3-2bc73f127f5b",
+  "region": [
+   299,
+   197,
+   1444,
+   972
+  ],
+  "sha256": "097252a9ecaf769fd873394a7906968cdafd807d3f5b458108bb445726f99188"
+ },
+ {
+  "file": "P28.png",
+  "image": "af149830-8b79-ea5a-43b6-822768cbe728",
+  "annotation": "d6f9e5d6-30e2-4dd5-8bef-5ab5955d23ed",
+  "animal": "8c016d69-ad07-446c-bf5b-7dde552e2a47",
+  "region": [
+   418,
+   332,
+   1236,
+   733
+  ],
+  "sha256": "1111a3d8858111723f6570f4a97cb15f2f3a00256923cea801974832dcaa0d4c"
+ },
+ {
+  "file": "P29.png",
+  "image": "25a5b156-688d-ace8-6bd5-5021ab21fa59",
+  "annotation": "28524c5c-a7fc-402c-8a5f-12e043084bb1",
+  "animal": "9e9e1ad4-cc20-421a-a350-3e02d46acc53",
+  "region": [
+   950,
+   944,
+   2155,
+   1412
+  ],
+  "sha256": "248f14ae0456820ccc5778bb8510e17244fe52abce58f2a9b579298c116c1035"
+ },
+ {
+  "file": "P30.png",
+  "image": "5c5f2378-b9b2-31a9-2f5a-c89e042af512",
+  "annotation": "3eab2d27-4e82-49c8-8eca-c728ed4cc57b",
+  "animal": "9321810d-5447-4c50-ab0b-5602f73b88bd",
+  "region": [
+   495,
+   1196,
+   2070,
+   1115
+  ],
+  "sha256": "516e887ff923c7febcc8872004f06b46e078e750f3174c6152925cadd039ddb6"
+ },
+ {
+  "file": "P31.png",
+  "image": "aa2646c7-5c75-7ada-4004-0d8e2be1abed",
+  "annotation": "7b8307cc-4311-4ac7-9ead-3c9b84cd18e5",
+  "animal": "172f934a-6af2-43fa-9d55-a7cc5eef9e95",
+  "region": [
+   3179,
+   1179,
+   829,
+   557
+  ],
+  "sha256": "593646e45f896a4d753cf8451384886e00fd4cde3aa2d904305d295b4b1da586"
+ },
+ {
+  "file": "P32.png",
+  "image": "6aea9d2a-c82b-762e-1572-68cee56af274",
+  "annotation": "5aaa607d-ca1f-49eb-ab97-37712df8ee1e",
+  "animal": "41c23577-f999-44c5-92b0-456900c72ea8",
+  "region": [
+   441,
+   717,
+   1330,
+   755
+  ],
+  "sha256": "096c3c5e5da711f3a258979f28a49e1f34abfc85efb263287fd033fd075e31ac"
+ },
+ {
+  "file": "A01.png",
+  "image": "74321a2c-8402-5f6d-bd96-368720ee3217",
+  "annotation": "6286cb2e-ab0e-4042-a2e0-4b5cb9cf073b",
+  "animal": "c16e410b-8e3f-4c48-8b2c-1df0551aff18",
+  "region": [
+   337,
+   743,
+   2727,
+   1465
+  ],
+  "sha256": "769fe5cf4314d50871e6a17f891f65ed3f2afd44b62292236b40d4f998c1978e"
+ },
+ {
+  "file": "A02.png",
+  "image": "f7ddb530-ace9-0c00-83f0-d372691bfd9e",
+  "annotation": "7d6db3a0-0e7d-4d09-9aba-a98418a694bd",
+  "animal": "bede2a5f-3e7d-4f48-8aad-dc43a9be2c61",
+  "region": [
+   107,
+   212,
+   1820,
+   827
+  ],
+  "sha256": "e45cf1fca3c1c642745529f21140d6261c04cd8054094636f19d78886dc368c8"
+ },
+ {
+  "file": "A03.png",
+  "image": "99f940c0-4260-7107-947a-aa63f5798248",
+  "annotation": "813b2071-eefd-4cbb-ba2b-b7dea7d21f47",
+  "animal": "06f87a19-02ae-4d9e-af5f-04788e597280",
+  "region": [
+   182,
+   112,
+   1622,
+   890
+  ],
+  "sha256": "3e3208e72c16301c376c0df0f368a594747b1014ed6ce8c772e8bf8bb59c544b"
+ },
+ {
+  "file": "A04.png",
+  "image": "f672626c-71dc-5898-24fc-0c29fa9d1e1e",
+  "annotation": "fa6fc4de-a46b-4ef3-adeb-89e1243b4669",
+  "animal": "8d162b3f-fcd9-451c-9a5f-cbb8103bbd46",
+  "region": [
+   476,
+   561,
+   1338,
+   650
+  ],
+  "sha256": "e048834ab919e32e9b1271d65bcc844ded9ebdcdff41cc82df7f73fd27adbc54"
+ },
+ {
+  "file": "A05.png",
+  "image": "c19ee5df-04b7-6f2c-09a3-ed73d44930b7",
+  "annotation": "b8d36f12-81b2-4d2f-b5ee-294a450005b2",
+  "animal": "6606e4a1-928c-46b3-a199-4a57a4ab293a",
+  "region": [
+   360,
+   553,
+   1568,
+   841
+  ],
+  "sha256": "ace74e3381020b99b4fc2c5a844a57d0f3f641ff854ced2866e7b146f6841bd5"
+ },
+ {
+  "file": "A06.png",
+  "image": "1a5c479d-9697-5226-c7bc-1931318773a4",
+  "annotation": "85ad1d0d-9260-49b6-9c2d-d5bcdc2ac9ef",
+  "animal": "172f934a-6af2-43fa-9d55-a7cc5eef9e95",
+  "region": [
+   1191,
+   1263,
+   1508,
+   808
+  ],
+  "sha256": "de3975119cd43156ce299f8455cc73fcf978221d6e146d494a08f3f1a5852d2e"
+ },
+ {
+  "file": "A07.png",
+  "image": "61f8b8b5-1c50-c656-616e-31d3f714bb8c",
+  "annotation": "1b50e0a1-535e-42ce-8ebd-5bec8c642693",
+  "animal": "88951117-3342-4886-91a6-d4471f7a84ab",
+  "region": [
+   83,
+   1280,
+   1812,
+   1119
+  ],
+  "sha256": "954fdcc7182ddb42105ea51df9b8d07e6349c273e0a253f869d3a1452f98590c"
+ },
+ {
+  "file": "A08.png",
+  "image": "719f50af-8265-fe43-cce7-c2d995100b05",
+  "annotation": "49bfbce7-70e8-45e7-ba29-723782fbd126",
+  "animal": "555c76f3-8d8d-4504-8d54-912f42f2908b",
+  "region": [
+   282,
+   500,
+   1257,
+   665
+  ],
+  "sha256": "785e6a1bfb9e1c6fc5fb6dd9ce3c6eb7d97917648496f24fbfaa9c19a55cff76"
+ },
+ {
+  "file": "A09.png",
+  "image": "6bcd69aa-a2b3-abe4-3a7c-abc3dd187959",
+  "annotation": "545a308d-b6ad-4a7b-a4c1-e4d4f7c83304",
+  "animal": "f0644c82-36c4-437a-ba88-cb6a2e539658",
+  "region": [
+   1429,
+   1552,
+   1020,
+   739
+  ],
+  "sha256": "a77b99b0ce937e31b531f7e4055336c3d8ae397511eba2ca06ed82863c7667e7"
+ },
+ {
+  "file": "A10.png",
+  "image": "3cf0a761-0755-eec5-0539-47d263340877",
+  "annotation": "fae98b5a-b3bb-4f99-8e58-642ec6d0b6ee",
+  "animal": "4b997521-30b9-4991-8162-4c36706704c3",
+  "region": [
+   444,
+   1338,
+   1791,
+   838
+  ],
+  "sha256": "10f4698c37af9d80296f42283b68ea325dd60d1508d32fc5289eafb159d395b4"
+ },
+ {
+  "file": "A11.png",
+  "image": "1d75ed0e-fb60-ea22-8afc-bb3b4a15773e",
+  "annotation": "965b905a-1cfe-45a0-ad58-4e76ee395135",
+  "animal": "9321810d-5447-4c50-ab0b-5602f73b88bd",
+  "region": [
+   983,
+   1071,
+   1765,
+   938
+  ],
+  "sha256": "9486e25c45ddba68107d1842996d6139995bc941058631aa461f0933c4792165"
+ },
+ {
+  "file": "A12.png",
+  "image": "4e771477-a7ae-76c0-d036-269ea726b6c0",
+  "annotation": "09084bff-b61c-4e81-b05b-af5467a15f0e",
+  "animal": "2a615740-bd2d-4815-94dc-3ee180dd8717",
+  "region": [
+   835,
+   391,
+   2009,
+   1079
+  ],
+  "sha256": "6afe493dc5fbe3696aee53b3e0bbd9a449269502e0597d59e2ad73c8a28b5b9c"
+ },
+ {
+  "file": "A13.png",
+  "image": "04f7fba5-d783-65be-64d4-d4e44429cc1e",
+  "annotation": "4b60e4fb-1bca-4500-ac84-6fc4ad1d805e",
+  "animal": "f7d50f28-48ab-4bf9-8c02-91c579839ff4",
+  "region": [
+   2464,
+   1416,
+   798,
+   420
+  ],
+  "sha256": "f3ea4a6fe73011b36e5a86c5bad423929e7a72e35c8a393697dffe0bdd09b3da"
+ },
+ {
+  "file": "A14.png",
+  "image": "7dde60bd-a699-752f-9f3a-426386445ad6",
+  "annotation": "d5367810-0037-469b-b6cd-015294ce27d4",
+  "animal": "8c016d69-ad07-446c-bf5b-7dde552e2a47",
+  "region": [
+   919,
+   1441,
+   1960,
+   1078
+  ],
+  "sha256": "e3d2a3c95ae11081497418f7e6b4dd4cbb2bb4db13f65a79c7e2aeb86f40b600"
+ },
+ {
+  "file": "A15.png",
+  "image": "f0bca82c-e80e-fcce-25df-0211fad3e9da",
+  "annotation": "1dab8102-fa75-4a12-9530-c4fe14b5a27a",
+  "animal": "4b08ec08-1b83-4baf-adc3-2bc73f127f5b",
+  "region": [
+   415,
+   570,
+   2445,
+   1177
+  ],
+  "sha256": "c8465bd2b4d4d025771f55b296ef497040df482555e1bfad0b93e48821308b50"
+ },
+ {
+  "file": "A16.png",
+  "image": "fc6de59d-38b7-fc46-70c7-401325471beb",
+  "annotation": "a637b749-7580-4c46-bbcd-f24ceffab942",
+  "animal": "f3dd9c1e-e003-4532-a42b-daa0352a3a8b",
+  "region": [
+   828,
+   865,
+   2123,
+   1177
+  ],
+  "sha256": "26680c801db25eb8262acb212944173ebe7a720834a8acf2f4ca873a352c878e"
+ },
+ {
+  "file": "A17.png",
+  "image": "7b0a04a4-fc64-91a6-84ba-a3945624a9e6",
+  "annotation": "370d9579-a5da-42df-a7db-c74e1fc7211d",
+  "animal": "9e9e1ad4-cc20-421a-a350-3e02d46acc53",
+  "region": [
+   256,
+   1214,
+   2461,
+   1356
+  ],
+  "sha256": "df1e291bb697e7be3df2046eb5ea17738d5b1ff665354685ad70344fcd0741d1"
+ },
+ {
+  "file": "A18.png",
+  "image": "1cd275b6-02ff-25c3-b5ef-40c7bf19d74f",
+  "annotation": "7d6deadd-6856-45fd-88e1-9864f0f4983f",
+  "animal": "2d065006-a800-41fe-9b47-57ba339f8991",
+  "region": [
+   2392,
+   1535,
+   1291,
+   675
+  ],
+  "sha256": "5ba90f197da2f20d309a45722b3b43f6bc58ace7766356b835c2652482a91b71"
+ },
+ {
+  "file": "A19.png",
+  "image": "367422e0-bafd-fa68-25ab-28e7f20d3e5b",
+  "annotation": "444d705c-8f5d-464d-b38f-9574768ef246",
+  "animal": "b58e0c81-faf4-4104-b5dc-d83636219f51",
+  "region": [
+   694,
+   1398,
+   1724,
+   931
+  ],
+  "sha256": "6b4e412a96e3df5b19b230c1b897fd3a38c12ae05c4ebcfa0634640a7f20f8f0"
+ },
+ {
+  "file": "A20.png",
+  "image": "ae4be02a-25b2-619a-5795-c2058136ff57",
+  "annotation": "b1749922-2ed6-430a-8d1b-faa4de061c10",
+  "animal": "76ef7022-bc79-4eec-880d-6ca1b24c3bca",
+  "region": [
+   1131,
+   1180,
+   1152,
+   702
+  ],
+  "sha256": "147cc643a860eaef6d2f49554b31ad131617f95e63d763dc5efeeb2671dda54f"
+ },
+ {
+  "file": "A21.png",
+  "image": "d82343d8-638b-4c45-1efa-a1b6aa7334f6",
+  "annotation": "1fce21da-f14b-456f-a4ee-538d7a801f7f",
+  "animal": "9c6ec884-a8f0-442b-bae1-b181592bdfd0",
+  "region": [
+   590,
+   305,
+   2455,
+   1753
+  ],
+  "sha256": "3649ce4279b304d2bf42b77c94f50318fed36ef24b9767049639ff3001d92470"
+ },
+ {
+  "file": "A22.png",
+  "image": "9d918f94-4d84-ec6d-8f68-c785eb930c4f",
+  "annotation": "8b3da454-ffa4-4238-89c7-65226edbb482",
+  "animal": "39519b0f-2e70-422d-9c3d-188e50e1625f",
+  "region": [
+   295,
+   467,
+   1404,
+   694
+  ],
+  "sha256": "dc141a449a457a04b6e0720c371b96dba500a7831e976df6f783d9622812c713"
+ },
+ {
+  "file": "A23.png",
+  "image": "bf257205-d53e-aa0f-4036-b8a453be511c",
+  "annotation": "f86e0a49-1974-4b8d-8b30-b9ea2e67d9fa",
+  "animal": "b8860272-caea-411a-809c-3a20b9c73e90",
+  "region": [
+   539,
+   742,
+   2914,
+   1664
+  ],
+  "sha256": "58858f54721ddff4ae24a3ee16241ae3f7f9a91ec080220e6f44579590a45c42"
+ },
+ {
+  "file": "A24.png",
+  "image": "f61d59d8-0718-07c7-a7f5-f7266f0c08c5",
+  "annotation": "2bce7661-1231-454a-8562-f4285506e66c",
+  "animal": "6d4b3687-048f-43c9-a500-a0333d0c1d1d",
+  "region": [
+   251,
+   405,
+   2885,
+   1427
+  ],
+  "sha256": "0611ac634c884fb8f725555ebdbfafd8cb6ce02eb267e32da537a908b263062c"
+ },
+ {
+  "file": "B01.png",
+  "image": "deb9feb6-4f2b-6516-2850-f9e4cc1f785a",
+  "annotation": "2fa34c70-5981-48cc-b4e4-1e549b5c140e",
+  "animal": "c16e410b-8e3f-4c48-8b2c-1df0551aff18",
+  "region": [
+   826,
+   1680,
+   1527,
+   891
+  ],
+  "sha256": "7d4dbe54670ca40da9defcfb4c5b769f96fd9441ec212dc9851dca26fa3bc9cc"
+ },
+ {
+  "file": "B02.png",
+  "image": "620051a1-bb05-7c96-b61f-e9e0eac89ac0",
+  "annotation": "e663513f-33ff-4881-89b6-57688f0010b2",
+  "animal": "2a615740-bd2d-4815-94dc-3ee180dd8717",
+  "region": [
+   1144,
+   1592,
+   1370,
+   716
+  ],
+  "sha256": "da1b00bb4f3f9b667615028e79f0d33fb5170040996133414d1db7f47e2f76cc"
+ },
+ {
+  "file": "B03.png",
+  "image": "a56efd65-c168-efc3-d3cb-9ef2c3dac8f8",
+  "annotation": "0d31063a-fab6-4788-b176-f04e2b76325d",
+  "animal": "8d162b3f-fcd9-451c-9a5f-cbb8103bbd46",
+  "region": [
+   2231,
+   1984,
+   703,
+   420
+  ],
+  "sha256": "5c050cf6714594db7033167a609ffa43d0eb5e70d1dc49e00c0f2d75bf404949"
+ },
+ {
+  "file": "B04.png",
+  "image": "41777703-9e5c-f538-0fa3-c922a882d5ae",
+  "annotation": "326df3a6-a0e8-4fad-a591-26f37e8f880c",
+  "animal": "39519b0f-2e70-422d-9c3d-188e50e1625f",
+  "region": [
+   888,
+   738,
+   2719,
+   1159
+  ],
+  "sha256": "c7886c6832c987b20ad5daec4a4bc94547a95f9334cb6edce8daf3998fb7435b"
+ },
+ {
+  "file": "B05.png",
+  "image": "6bed0dc6-2cdb-3786-64db-228e05345caf",
+  "annotation": "3dd761df-ea02-4905-9bb4-f7d746b4111d",
+  "animal": "f0644c82-36c4-437a-ba88-cb6a2e539658",
+  "region": [
+   1077,
+   991,
+   2184,
+   1188
+  ],
+  "sha256": "792230ca1b720f5ce6e3efdc6c35c22331975c2e4dc25eef3db5c63121453e9e"
+ },
+ {
+  "file": "B06.png",
+  "image": "15c96ce3-6a42-3c95-c88b-23cebdbb63b6",
+  "annotation": "8be6707c-c40b-4d6b-8e41-4dda3eb16c05",
+  "animal": "f3dd9c1e-e003-4532-a42b-daa0352a3a8b",
+  "region": [
+   97,
+   274,
+   1429,
+   1031
+  ],
+  "sha256": "c4fed8d71d59bf158a57749d3c5651b3cb85309585f90fb81b910d6d8bed3e9e"
+ },
+ {
+  "file": "B07.png",
+  "image": "52d935d8-27fb-261f-d33a-242f7ad1df36",
+  "annotation": "22aea9c9-0b1b-4238-b7ed-b327dce63d4a",
+  "animal": "8c016d69-ad07-446c-bf5b-7dde552e2a47",
+  "region": [
+   78,
+   597,
+   2182,
+   1116
+  ],
+  "sha256": "1af90e897b9bf4b473b8bba3fff2157758a86f3cc8f76cccae3878ccc9a0b7e1"
+ },
+ {
+  "file": "B08.png",
+  "image": "580a7d27-9893-f6c2-7123-c7ec3835267c",
+  "annotation": "dff82377-0729-446c-862a-226648458893",
+  "animal": "555c76f3-8d8d-4504-8d54-912f42f2908b",
+  "region": [
+   196,
+   1631,
+   839,
+   458
+  ],
+  "sha256": "59d2e3d7de19b458248beb39b3a2a831088847b7be0d30b386f977d866ffb667"
+ },
+ {
+  "file": "B09.png",
+  "image": "e573c3a0-0fa5-17a8-7487-c28c055ebffc",
+  "annotation": "8a21e836-158a-4230-9b5c-575492903d6e",
+  "animal": "9e9e1ad4-cc20-421a-a350-3e02d46acc53",
+  "region": [
+   128,
+   928,
+   2410,
+   1130
+  ],
+  "sha256": "e10afff9425d3c1b6a844106e1bb2624a7eea4087ae70bd097eb2aaa30569b06"
+ },
+ {
+  "file": "B10.png",
+  "image": "cdc9b20c-bff3-2d4f-acb9-68c01239164a",
+  "annotation": "ae18bab5-d373-4682-b7fb-1d0b8d683d38",
+  "animal": "9321810d-5447-4c50-ab0b-5602f73b88bd",
+  "region": [
+   470,
+   515,
+   2794,
+   1487
+  ],
+  "sha256": "b869f74f443565c3cbf4bfcc2947c0dad48905dc3e8a9f0998001f4b36d27a04"
+ },
+ {
+  "file": "B11.png",
+  "image": "2410c3a4-09c8-187c-7336-f2374855edd0",
+  "annotation": "0582b541-05ce-46a7-bb13-06b45ded791b",
+  "animal": "9c6ec884-a8f0-442b-bae1-b181592bdfd0",
+  "region": [
+   109,
+   533,
+   1052,
+   528
+  ],
+  "sha256": "2efde3f9aac090e1f9f35ad8d2acc57cff504ec1efb312f5d79e76a5c9204aac"
+ },
+ {
+  "file": "B12.png",
+  "image": "b4752042-f084-4868-d959-370af8c98ccb",
+  "annotation": "c90bd0db-8e39-49ae-b447-bb3021ae35f2",
+  "animal": "b58e0c81-faf4-4104-b5dc-d83636219f51",
+  "region": [
+   62,
+   336,
+   1772,
+   858
+  ],
+  "sha256": "409b67bb185791464e058af7481e763aab666b8c005d8988ff6f947157e9c6af"
+ },
+ {
+  "file": "B13.png",
+  "image": "f21bdfd5-7b75-41e7-09c8-e1185f051f8d",
+  "annotation": "4a95e451-355a-4ccb-9d0f-321d6bf5d316",
+  "animal": "f7d50f28-48ab-4bf9-8c02-91c579839ff4",
+  "region": [
+   1474,
+   1734,
+   909,
+   432
+  ],
+  "sha256": "3afa70a1f7b9ca46f3895ade40e9738fa16017bef7717f49628997a2eacb7cb4"
+ },
+ {
+  "file": "B14.png",
+  "image": "357c18e0-6737-42ec-4232-b9c3fd60757b",
+  "annotation": "f523b568-6c60-41a3-bbf7-a54244521466",
+  "animal": "2d065006-a800-41fe-9b47-57ba339f8991",
+  "region": [
+   1172,
+   1292,
+   950,
+   610
+  ],
+  "sha256": "48a228173048ce275fb5ef8aba5a88e57f996b5920bab3ca4b4d8429426c5c5a"
+ },
+ {
+  "file": "B15.png",
+  "image": "3bb90619-87e0-b835-73aa-7f510eab163a",
+  "annotation": "dbf300a0-8641-4e7b-896f-1e5750ae8734",
+  "animal": "4b997521-30b9-4991-8162-4c36706704c3",
+  "region": [
+   1960,
+   1338,
+   710,
+   373
+  ],
+  "sha256": "3139c06979db8948d414ae0470e16ed0f483c7c46f9c5763543aab370dc759b5"
+ },
+ {
+  "file": "B16.png",
+  "image": "39ddbb6b-3a96-2eb7-bd4c-1a3091912f46",
+  "annotation": "d1f95c35-f3e0-4790-bf63-f3d667b10ecf",
+  "animal": "172f934a-6af2-43fa-9d55-a7cc5eef9e95",
+  "region": [
+   978,
+   437,
+   2442,
+   1318
+  ],
+  "sha256": "4bdca95ddb38a4302ff961d2977decb6fce0a70e4eaf863f8e29c3bcc57021e7"
+ },
+ {
+  "file": "B17.png",
+  "image": "3113a5c1-2ad0-9303-c543-789d007f1e1c",
+  "annotation": "760b1756-2b3c-4c56-b88e-8c93351b955a",
+  "animal": "4b08ec08-1b83-4baf-adc3-2bc73f127f5b",
+  "region": [
+   1577,
+   1741,
+   1021,
+   554
+  ],
+  "sha256": "f4f55bb3f43cc59b8558540e86cdc46da85824e66fa4a9c3b8f7e7ff4c085556"
+ },
+ {
+  "file": "B18.png",
+  "image": "9cd18043-33d1-d858-262d-6eb5e0b56afa",
+  "annotation": "6a0ec406-816b-4b12-b00b-1bbe5e5243f2",
+  "animal": "88951117-3342-4886-91a6-d4471f7a84ab",
+  "region": [
+   154,
+   326,
+   1750,
+   966
+  ],
+  "sha256": "b0866f58bb4cdc49bc835329fa43fb0b3048c69e7e73f8152f062f5f1089f2ee"
+ },
+ {
+  "file": "B19.png",
+  "image": "298f88d3-a930-aeaa-e9f5-59047e00d385",
+  "annotation": "14537216-efd1-46a8-93e2-ab76270c861b",
+  "animal": "bede2a5f-3e7d-4f48-8aad-dc43a9be2c61",
+  "region": [
+   150,
+   787,
+   3429,
+   1667
+  ],
+  "sha256": "4ae7da434d8940294d288754b92704cf378038eb4f66314c06e268f7043ede44"
+ },
+ {
+  "file": "B20.png",
+  "image": "a026f602-f31d-ffa5-1185-bed0d0d00076",
+  "annotation": "9e5ba256-363f-4365-86e2-8f431db2355b",
+  "animal": "b8860272-caea-411a-809c-3a20b9c73e90",
+  "region": [
+   851,
+   1106,
+   1198,
+   522
+  ],
+  "sha256": "39b1bb00d59c58b88659e6ada4631b2894252b8a714a79aa21c6694c09594b05"
+ },
+ {
+  "file": "B21.png",
+  "image": "6888ec05-b769-4944-0c3d-b7c5f356e9ef",
+  "annotation": "83426cc0-6241-451c-8bff-66ac0a87b3f2",
+  "animal": "06f87a19-02ae-4d9e-af5f-04788e597280",
+  "region": [
+   400,
+   711,
+   2439,
+   1398
+  ],
+  "sha256": "c812570eff004f60519a11a309dca78d4efd5f03c02822842d87a05429237813"
+ },
+ {
+  "file": "B22.png",
+  "image": "5aa75cfa-bb71-748c-dea1-822d6e678c72",
+  "annotation": "3bb5a75e-7b93-4bf3-92f6-d68c89b42259",
+  "animal": "76ef7022-bc79-4eec-880d-6ca1b24c3bca",
+  "region": [
+   1899,
+   388,
+   1877,
+   1464
+  ],
+  "sha256": "83e2fd2e6764db9c70d3cc86a157b65e814520b4ec1dba79962d4f336a8352fe"
+ },
+ {
+  "file": "B23.png",
+  "image": "c5ec0416-c63e-b82a-44dd-c23472cccfcf",
+  "annotation": "e6049201-f933-41b9-ad6c-98e29efe8279",
+  "animal": "6606e4a1-928c-46b3-a199-4a57a4ab293a",
+  "region": [
+   711,
+   1185,
+   2371,
+   1141
+  ],
+  "sha256": "f0641f96d1c382b44da78b944e689c5c29327a396fdd2da804ca5cf617e8cd12"
+ },
+ {
+  "file": "B24.png",
+  "image": "8e79373d-13f5-df4d-774d-3b8b4ffc7213",
+  "annotation": "f400d1ef-0feb-4adc-8cb1-cb9685774d8c",
+  "animal": "6d4b3687-048f-43c9-a500-a0333d0c1d1d",
+  "region": [
+   1300,
+   1081,
+   2108,
+   993
+  ],
+  "sha256": "6f1f6a990a9732be15ad461a761b11a644a6d663986a31e850f70e9732c6d56c"
+ }
+]

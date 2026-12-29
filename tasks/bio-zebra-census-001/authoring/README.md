@@ -1,0 +1,7 @@
+# Cross-view zebra matching and baseline audit
+
+GZCD individual_id links three independent photographs per target. All selected annotations carry manual=true. Normalize each region_bbox in grayscale with INTER_AREA to 600 x 300, crop as specified in the prompt, then apply CLAHE (clip 2, grid 6 x 6). The gallery contains 28 backright and 4 frontright annotations. Query photographs are right lateral.
+
+Look for stripe endings and forks at the turn from the rump to the flank and at the shoulder. Compare A18 and B14 with P21, and B04 with P08. These hypotheses are especially sensitive to alternative global assignments. The oracle computes RootSIFT matches and looks for agreement among translation, orientation and scale votes. Independent top choices already recover every ID with the default score. The task is therefore at risk under the generic computer vision exclusion.
+
+To reproduce the sweep, run python baseline.py then python joint.py then python key.py then python margin.py from this directory with NumPy, SciPy and OpenCV installed. The first two scripts test SIFT and affine RANSAC. The latter pair test RootSIFT with raw or whitened images and peak or aggregate vote density, each scored directly, by square root and by log1p. Joint assignment uses a dummy diagonal for unused gallery animals. Gap is the percentage loss relative to optimal total score after forbidding one chosen edge, minimized across all 48 edges. Indices 25-48 in margin.txt mean B01-B24. This measures stability within a scoring model, not an absolute guarantee of identity.
