@@ -43,5 +43,3 @@ Run `python -B authoring/replay_trial.py` from the task root. The [script](repla
 The log combines selected fields from Harbor’s `result.json` and the isolation checks with each complete `verifier/report.json`. Timestamps are UTC. The answer filenames, SHA-256 digests and requested Codex effort are supplied for review. Harbor records the model name. All three runs share a task checksum and finished without exceptions.
 
 Each fresh Codex agent used the same instructions and a local command and image bridge to an offline Linux container. Local Harbor 0.31.0 allocated 4 CPUs, 8 GiB and 7,200 seconds. Only the videos and roster were present at launch. Inference ran online with `web_search = 0`. Grading began after submission with no feedback. There was one trial per setting, too few to estimate success rates.
-
-An earlier single-roster pilot passed with Sol high. It lacked closing links and crossing marks and is excluded here.
