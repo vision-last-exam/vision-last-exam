@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-dendro-rings-001"
+version = "0.1.0"
+description = "Count annual growth rings across 12 Pinus taeda transverse wood cross-section scans with unanimous multi-expert dendrochronologist ground truth"
+keywords = ["vle", "real", "D03", "biology", "dendrochronology", "tree-rings"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "15110646 UruDendro Pinus taeda cross-section dataset (v2, record 15110647)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 12
+image_resolution = "896x896"
+reward_rule = "Every one of the 12 integer annual ring counts (D01..D12) must be within +/- 1 ring (inclusive) of the unanimous multi-expert ground truth."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
