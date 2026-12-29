@@ -1,0 +1,507 @@
+{
+  "task_id": "med-mitosis-subphase-001",
+  "source_dataset": "LUNG-MITO (Lung_mito_extended.zip)",
+  "source_doi": "10.5281/zenodo.18661323",
+  "source_license": "CC-BY-4.0",
+  "shuffle_seed": 20261229,
+  "total_plates": 7,
+  "total_queries": 16,
+  "total_plate_bytes": 13612995,
+  "total_plate_mib": 12.982,
+  "min_laplacian_sharpness": 237.0,
+  "min_border_margin_px": 53,
+  "min_same_plate_pairwise_dist_px": 167.91,
+  "class_counts": {
+    "anaphase_telophase": 4,
+    "atypical": 4,
+    "metaphase": 4,
+    "non_mitotic": 4
+  },
+  "stain_family_class_balance": {
+    "pink_eosin_low_idx": {
+      "anaphase_telophase": 2,
+      "atypical": 2,
+      "metaphase": 2,
+      "non_mitotic": 2
+    },
+    "purple_balanced_high_idx": {
+      "anaphase_telophase": 2,
+      "atypical": 2,
+      "metaphase": 2,
+      "non_mitotic": 2
+    }
+  },
+  "selection_protocol": "Selected 7 sharp (Laplacian variance >= 237.0), artifact-free lossless 1024x1024 40x H&E plates from LUNG-MITO (0.24 um/px, 3DHISTECH PANNORAMIC 1000) containing 16 expert-annotated nuclear targets (100% sourced directly from published LUNG-MITO COCO polygon annotations: 4 Negative [cat 6], 4 Metaphase [cat 3], 4 Anaphase/Telophase [cat 4/5], and 4 Atypical [cat 7]). Balanced strictly 50/50 across both stain-index cohorts (2 per class in <1000 pink-eosin tiles and 2 per class in >=1000 purple-balanced tiles) to eliminate plate-color/slide shortcuts. Every plate contains 2-3 queries spanning >=2 distinct classes, with same-plate repeat-class pairs present (preventing mutual-exclusion shortcuts). Every queried coordinate has >=53 px edge margin (0..1023; unclipped 96x96 native crops) and >=167 px same-plate inter-target spacing. All 16 targets passed 100% native zoom and 6x pixel-level forensic inspection with zero soft, clipped, or ambiguous figures.",
+  "excluded_candidates_qa_log": [
+    {
+      "file": "003516.png",
+      "reason": "anaphase ann=5405 visually forms a bilaterally bridged hollow oval ring under 6x pixel inspection"
+    },
+    {
+      "file": "001348.png",
+      "reason": "soft plate focus (Laplacian variance 178.4) tightening negative vs metaphase boundary"
+    },
+    {
+      "file": "003189.png (ann=4811, 4814)",
+      "reason": "excluded compact subtle metaphase (4811) and edge-adjacent telophase (4814, m=48)"
+    },
+    {
+      "file": "000416.png (ann=636)",
+      "reason": "excluded compact subtle metaphase"
+    },
+    {
+      "file": "002524.png",
+      "reason": "unannotated mitotic figure observed during visual QA"
+    },
+    {
+      "file": "003221.png",
+      "reason": "soft focus (Laplacian sharpness 65.5)"
+    },
+    {
+      "file": "002861.png",
+      "reason": "bottom scanner blur band and ambiguous rosette-like cat-6 negative"
+    },
+    {
+      "file": "002953.png",
+      "reason": "ambiguous star-like cat-6 negative"
+    },
+    {
+      "file": "002114.png",
+      "reason": "ambiguous prometaphase-like cat-6 negative"
+    },
+    {
+      "file": "002107.png",
+      "reason": "ambiguous dispersed cat-6 negative"
+    },
+    {
+      "file": "002342.png",
+      "reason": "ambiguous dispersed cat-6 negative"
+    },
+    {
+      "file": "002339.png",
+      "reason": "ambiguous coarse-chromatin cat-6 negative"
+    },
+    {
+      "file": "003441.png",
+      "reason": "circular mounting air-bubble artifact in upper-right quadrant"
+    },
+    {
+      "file": "001682.png",
+      "reason": "soft focus and faint small metaphase figure"
+    },
+    {
+      "file": "001275.png",
+      "reason": "dense dark atypical morphology with lower clarity"
+    },
+    {
+      "file": "002035.png",
+      "reason": "compressed dense anaphase figure"
+    }
+  ],
+  "plates": [
+    {
+      "plate_id": "plate_01",
+      "asset_path": "plates/plate_01.png",
+      "source_file": "000180.png",
+      "stain_family": "pink_eosin_low_idx",
+      "laplacian_sharpness": 237.11,
+      "size_bytes": 1815645,
+      "sha256": "5dea56631d8f914e5fe03b70339652b963ed66b8bd793bbaebf264f548afab03",
+      "query_count": 2,
+      "class_counts": {
+        "anaphase_telophase": 1,
+        "metaphase": 1
+      }
+    },
+    {
+      "plate_id": "plate_02",
+      "asset_path": "plates/plate_02.png",
+      "source_file": "001730.png",
+      "stain_family": "purple_balanced_high_idx",
+      "laplacian_sharpness": 237.0,
+      "size_bytes": 1884124,
+      "sha256": "13c9e3c9be9e6fd84315b554d45a06ac8595e92f082fe8d7c4aa3ceabe0d1204",
+      "query_count": 2,
+      "class_counts": {
+        "metaphase": 1,
+        "non_mitotic": 1
+      }
+    },
+    {
+      "plate_id": "plate_03",
+      "asset_path": "plates/plate_03.png",
+      "source_file": "000074.png",
+      "stain_family": "pink_eosin_low_idx",
+      "laplacian_sharpness": 274.23,
+      "size_bytes": 1861692,
+      "sha256": "06ff133dccf44a8aafd9cedf0082fb81d68febd617c212be30714552dd48957c",
+      "query_count": 2,
+      "class_counts": {
+        "metaphase": 1,
+        "non_mitotic": 1
+      }
+    },
+    {
+      "plate_id": "plate_04",
+      "asset_path": "plates/plate_04.png",
+      "source_file": "000167.png",
+      "stain_family": "pink_eosin_low_idx",
+      "laplacian_sharpness": 332.13,
+      "size_bytes": 1930946,
+      "sha256": "11fddf83a1a4d813e5f517da6fd803daa8b70604192f74d84eb0e4649ec17a8f",
+      "query_count": 2,
+      "class_counts": {
+        "atypical": 1,
+        "non_mitotic": 1
+      }
+    },
+    {
+      "plate_id": "plate_05",
+      "asset_path": "plates/plate_05.png",
+      "source_file": "000127.png",
+      "stain_family": "pink_eosin_low_idx",
+      "laplacian_sharpness": 317.88,
+      "size_bytes": 1923541,
+      "sha256": "70ee30934d92512ea5cada272503c5897c82b5d9d4f8f11ef4ed35915af215bb",
+      "query_count": 2,
+      "class_counts": {
+        "anaphase_telophase": 1,
+        "atypical": 1
+      }
+    },
+    {
+      "plate_id": "plate_06",
+      "asset_path": "plates/plate_06.png",
+      "source_file": "003406.png",
+      "stain_family": "purple_balanced_high_idx",
+      "laplacian_sharpness": 764.02,
+      "size_bytes": 2138852,
+      "sha256": "86e00f57f193b2740f25d2f83bc579a8b4927eb9edc0f34abfa8f8f37b2cc83f",
+      "query_count": 3,
+      "class_counts": {
+        "anaphase_telophase": 2,
+        "metaphase": 1
+      }
+    },
+    {
+      "plate_id": "plate_07",
+      "asset_path": "plates/plate_07.png",
+      "source_file": "003189.png",
+      "stain_family": "purple_balanced_high_idx",
+      "laplacian_sharpness": 529.96,
+      "size_bytes": 2058195,
+      "sha256": "8714544b1674a61196dc97d92bd54796b30bdaa81ac332ea8828b822b67049ce",
+      "query_count": 3,
+      "class_counts": {
+        "atypical": 2,
+        "non_mitotic": 1
+      }
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "cell_01",
+      "plate_id": "plate_01",
+      "asset_path": "plates/plate_01.png",
+      "source_file": "000180.png",
+      "source_annotation_id": 278,
+      "source_category_id": 4,
+      "source_category_name": "Anaphase",
+      "label": "anaphase_telophase",
+      "x": 488,
+      "y": 268,
+      "bbox": [
+        451.5,
+        228.5,
+        74.0,
+        78.5
+      ],
+      "border_margin_px": 268
+    },
+    {
+      "query_id": "cell_02",
+      "plate_id": "plate_01",
+      "asset_path": "plates/plate_01.png",
+      "source_file": "000180.png",
+      "source_annotation_id": 280,
+      "source_category_id": 3,
+      "source_category_name": "Metaphase",
+      "label": "metaphase",
+      "x": 53,
+      "y": 592,
+      "bbox": [
+        12.0,
+        552.0,
+        81.5,
+        80.5
+      ],
+      "border_margin_px": 53
+    },
+    {
+      "query_id": "cell_03",
+      "plate_id": "plate_02",
+      "asset_path": "plates/plate_02.png",
+      "source_file": "001730.png",
+      "source_annotation_id": 2453,
+      "source_category_id": 3,
+      "source_category_name": "Metaphase",
+      "label": "metaphase",
+      "x": 442,
+      "y": 218,
+      "bbox": [
+        414.5,
+        197.0,
+        54.0,
+        42.0
+      ],
+      "border_margin_px": 218
+    },
+    {
+      "query_id": "cell_04",
+      "plate_id": "plate_02",
+      "asset_path": "plates/plate_02.png",
+      "source_file": "001730.png",
+      "source_annotation_id": 2456,
+      "source_category_id": 6,
+      "source_category_name": "Negative",
+      "label": "non_mitotic",
+      "x": 374,
+      "y": 966,
+      "bbox": [
+        351.5,
+        937.5,
+        45.0,
+        56.5
+      ],
+      "border_margin_px": 57
+    },
+    {
+      "query_id": "cell_05",
+      "plate_id": "plate_03",
+      "asset_path": "plates/plate_03.png",
+      "source_file": "000074.png",
+      "source_annotation_id": 111,
+      "source_category_id": 6,
+      "source_category_name": "Negative",
+      "label": "non_mitotic",
+      "x": 232,
+      "y": 160,
+      "bbox": [
+        204.5,
+        134.5,
+        54.5,
+        51.5
+      ],
+      "border_margin_px": 160
+    },
+    {
+      "query_id": "cell_06",
+      "plate_id": "plate_03",
+      "asset_path": "plates/plate_03.png",
+      "source_file": "000074.png",
+      "source_annotation_id": 108,
+      "source_category_id": 3,
+      "source_category_name": "Metaphase",
+      "label": "metaphase",
+      "x": 256,
+      "y": 619,
+      "bbox": [
+        217.0,
+        585.5,
+        78.5,
+        67.0
+      ],
+      "border_margin_px": 256
+    },
+    {
+      "query_id": "cell_07",
+      "plate_id": "plate_04",
+      "asset_path": "plates/plate_04.png",
+      "source_file": "000167.png",
+      "source_annotation_id": 260,
+      "source_category_id": 6,
+      "source_category_name": "Negative",
+      "label": "non_mitotic",
+      "x": 938,
+      "y": 258,
+      "bbox": [
+        911.5,
+        237.5,
+        52.0,
+        42.0
+      ],
+      "border_margin_px": 85
+    },
+    {
+      "query_id": "cell_08",
+      "plate_id": "plate_04",
+      "asset_path": "plates/plate_04.png",
+      "source_file": "000167.png",
+      "source_annotation_id": 255,
+      "source_category_id": 7,
+      "source_category_name": "Atypical",
+      "label": "atypical",
+      "x": 448,
+      "y": 752,
+      "bbox": [
+        422.5,
+        720.5,
+        52.0,
+        62.5
+      ],
+      "border_margin_px": 271
+    },
+    {
+      "query_id": "cell_09",
+      "plate_id": "plate_05",
+      "asset_path": "plates/plate_05.png",
+      "source_file": "000127.png",
+      "source_annotation_id": 186,
+      "source_category_id": 7,
+      "source_category_name": "Atypical",
+      "label": "atypical",
+      "x": 393,
+      "y": 552,
+      "bbox": [
+        359.5,
+        514.5,
+        66.5,
+        74.0
+      ],
+      "border_margin_px": 393
+    },
+    {
+      "query_id": "cell_10",
+      "plate_id": "plate_05",
+      "asset_path": "plates/plate_05.png",
+      "source_file": "000127.png",
+      "source_annotation_id": 187,
+      "source_category_id": 5,
+      "source_category_name": "Telophase",
+      "label": "anaphase_telophase",
+      "x": 934,
+      "y": 586,
+      "bbox": [
+        893.5,
+        543.5,
+        81.5,
+        86.0
+      ],
+      "border_margin_px": 89
+    },
+    {
+      "query_id": "cell_11",
+      "plate_id": "plate_06",
+      "asset_path": "plates/plate_06.png",
+      "source_file": "003406.png",
+      "source_annotation_id": 5187,
+      "source_category_id": 3,
+      "source_category_name": "Metaphase",
+      "label": "metaphase",
+      "x": 349,
+      "y": 394,
+      "bbox": [
+        318.58,
+        356.64,
+        60.44,
+        74.98
+      ],
+      "border_margin_px": 349
+    },
+    {
+      "query_id": "cell_12",
+      "plate_id": "plate_06",
+      "asset_path": "plates/plate_06.png",
+      "source_file": "003406.png",
+      "source_annotation_id": 5189,
+      "source_category_id": 5,
+      "source_category_name": "Telophase",
+      "label": "anaphase_telophase",
+      "x": 691,
+      "y": 500,
+      "bbox": [
+        640.69,
+        468.35,
+        100.23,
+        62.74
+      ],
+      "border_margin_px": 332
+    },
+    {
+      "query_id": "cell_13",
+      "plate_id": "plate_06",
+      "asset_path": "plates/plate_06.png",
+      "source_file": "003406.png",
+      "source_annotation_id": 5188,
+      "source_category_id": 4,
+      "source_category_name": "Anaphase",
+      "label": "anaphase_telophase",
+      "x": 437,
+      "y": 537,
+      "bbox": [
+        408.86,
+        502.78,
+        56.62,
+        68.1
+      ],
+      "border_margin_px": 437
+    },
+    {
+      "query_id": "cell_14",
+      "plate_id": "plate_07",
+      "asset_path": "plates/plate_07.png",
+      "source_file": "003189.png",
+      "source_annotation_id": 4815,
+      "source_category_id": 7,
+      "source_category_name": "Atypical",
+      "label": "atypical",
+      "x": 801,
+      "y": 338,
+      "bbox": [
+        776.02,
+        306.11,
+        49.84,
+        62.93
+      ],
+      "border_margin_px": 222
+    },
+    {
+      "query_id": "cell_15",
+      "plate_id": "plate_07",
+      "asset_path": "plates/plate_07.png",
+      "source_file": "003189.png",
+      "source_annotation_id": 4810,
+      "source_category_id": 7,
+      "source_category_name": "Atypical",
+      "label": "atypical",
+      "x": 341,
+      "y": 383,
+      "bbox": [
+        309.12,
+        351.62,
+        62.93,
+        62.43
+      ],
+      "border_margin_px": 341
+    },
+    {
+      "query_id": "cell_16",
+      "plate_id": "plate_07",
+      "asset_path": "plates/plate_07.png",
+      "source_file": "003189.png",
+      "source_annotation_id": 4812,
+      "source_category_id": 6,
+      "source_category_name": "Negative",
+      "label": "non_mitotic",
+      "x": 452,
+      "y": 837,
+      "bbox": [
+        426.26,
+        801.1,
+        51.86,
+        71.99
+      ],
+      "border_margin_px": 186
+    }
+  ]
+}

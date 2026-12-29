@@ -1,0 +1,278 @@
+{
+  "task_id": "med-mitosis-subphase-001",
+  "num_attacks": 26,
+  "feature_dims": {
+    "full": 152,
+    "morph": 53,
+    "texture": 33,
+    "color_plate": 9
+  },
+  "max_accuracy": 0.625,
+  "max_attack": "LOPO-Full-AdaBoost",
+  "max_reward": 0,
+  "max_color_plate_shortcut_accuracy": 0.0625,
+  "all_failed_binary": true,
+  "all_below_75pct": true,
+  "attacks": [
+    {
+      "attack": "LOPO-Full-AdaBoost",
+      "family": "full_152d",
+      "accuracy": 0.625,
+      "correct": 10,
+      "total": 16,
+      "exact_plates": 2,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Tex-RF",
+      "family": "texture",
+      "accuracy": 0.5625,
+      "correct": 9,
+      "total": 16,
+      "exact_plates": 2,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-LDA",
+      "family": "full_152d",
+      "accuracy": 0.5,
+      "correct": 8,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-SVM-Linear",
+      "family": "full_152d",
+      "accuracy": 0.5,
+      "correct": 8,
+      "total": 16,
+      "exact_plates": 1,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Tex-LogReg",
+      "family": "texture",
+      "accuracy": 0.5,
+      "correct": 8,
+      "total": 16,
+      "exact_plates": 3,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Tex-SVM-RBF",
+      "family": "texture",
+      "accuracy": 0.4375,
+      "correct": 7,
+      "total": 16,
+      "exact_plates": 3,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-ExtraTrees",
+      "family": "full_152d",
+      "accuracy": 0.375,
+      "correct": 6,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-GBDT",
+      "family": "full_152d",
+      "accuracy": 0.375,
+      "correct": 6,
+      "total": 16,
+      "exact_plates": 1,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-MLP-64",
+      "family": "full_152d",
+      "accuracy": 0.375,
+      "correct": 6,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-kNN-3",
+      "family": "full_152d",
+      "accuracy": 0.375,
+      "correct": 6,
+      "total": 16,
+      "exact_plates": 1,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "Rule-CC+Ecc+Halo",
+      "family": "rule",
+      "accuracy": 0.375,
+      "correct": 6,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-LogReg-L1",
+      "family": "full_152d",
+      "accuracy": 0.3125,
+      "correct": 5,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-LogReg-L2",
+      "family": "full_152d",
+      "accuracy": 0.3125,
+      "correct": 5,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-RF-300",
+      "family": "full_152d",
+      "accuracy": 0.3125,
+      "correct": 5,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-kNN-5",
+      "family": "full_152d",
+      "accuracy": 0.25,
+      "correct": 4,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Morph-LogReg",
+      "family": "morphometry",
+      "accuracy": 0.25,
+      "correct": 4,
+      "total": 16,
+      "exact_plates": 1,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "Rule-AngularFFT",
+      "family": "rule",
+      "accuracy": 0.25,
+      "correct": 4,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "Rule-Majority",
+      "family": "rule",
+      "accuracy": 0.25,
+      "correct": 4,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-Ridge",
+      "family": "full_152d",
+      "accuracy": 0.1875,
+      "correct": 3,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Morph-RF",
+      "family": "morphometry",
+      "accuracy": 0.1875,
+      "correct": 3,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-SVM-Poly",
+      "family": "full_152d",
+      "accuracy": 0.125,
+      "correct": 2,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-ColorPlate-LogReg",
+      "family": "shortcut_check",
+      "accuracy": 0.0625,
+      "correct": 1,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-GaussianNB",
+      "family": "full_152d",
+      "accuracy": 0.0625,
+      "correct": 1,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-ColorPlate-RF",
+      "family": "shortcut_check",
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Full-SVM-RBF",
+      "family": "full_152d",
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    },
+    {
+      "attack": "LOPO-Morph-SVM-RBF",
+      "family": "morphometry",
+      "accuracy": 0.0,
+      "correct": 0,
+      "total": 16,
+      "exact_plates": 0,
+      "total_plates": 7,
+      "reward": 0
+    }
+  ]
+}

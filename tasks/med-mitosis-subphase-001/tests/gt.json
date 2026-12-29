@@ -1,0 +1,60 @@
+{
+  "task_id": "med-mitosis-subphase-001",
+  "valid_classes": [
+    "non_mitotic",
+    "metaphase",
+    "anaphase_telophase",
+    "atypical"
+  ],
+  "total_queries": 16,
+  "plates": {
+    "plate_01": [
+      "cell_01",
+      "cell_02"
+    ],
+    "plate_02": [
+      "cell_03",
+      "cell_04"
+    ],
+    "plate_03": [
+      "cell_05",
+      "cell_06"
+    ],
+    "plate_04": [
+      "cell_07",
+      "cell_08"
+    ],
+    "plate_05": [
+      "cell_09",
+      "cell_10"
+    ],
+    "plate_06": [
+      "cell_11",
+      "cell_12",
+      "cell_13"
+    ],
+    "plate_07": [
+      "cell_14",
+      "cell_15",
+      "cell_16"
+    ]
+  },
+  "answers": {
+    "cell_01": "anaphase_telophase",
+    "cell_02": "metaphase",
+    "cell_03": "metaphase",
+    "cell_04": "non_mitotic",
+    "cell_05": "non_mitotic",
+    "cell_06": "metaphase",
+    "cell_07": "non_mitotic",
+    "cell_08": "atypical",
+    "cell_09": "atypical",
+    "cell_10": "anaphase_telophase",
+    "cell_11": "metaphase",
+    "cell_12": "anaphase_telophase",
+    "cell_13": "anaphase_telophase",
+    "cell_14": "atypical",
+    "cell_15": "atypical",
+    "cell_16": "non_mitotic"
+  }
+}

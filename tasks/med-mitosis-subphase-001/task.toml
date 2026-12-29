@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-mitosis-subphase-001"
+version = "0.1.0"
+description = "Classify 16 queried nuclear coordinates across 7 lossless 40x human lung adenocarcinoma H&E histopathology plates into four sub-cellular division geometry classes: non_mitotic (hard dark-chromatin mimics), metaphase, anaphase_telophase, or atypical."
+keywords = ["vle", "clinical-medicine", "D02", "computational-pathology", "histopathology", "mitosis-subphase", "atypical-mitosis", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.18661323"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 7
+image_resolution = "1024x1024"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 16 of 16 queried nuclear coordinates across 7 H&E plates match the exact ground-truth class (non_mitotic, metaphase, anaphase_telophase, or atypical)"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

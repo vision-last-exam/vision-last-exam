@@ -1,0 +1,34 @@
+Third-Party Data Attribution and License Notice
+===============================================
+
+Task ID: med-mitosis-subphase-001
+
+Source Dataset:
+  LUNG-MITO (Lung_mito_extended.zip) from
+  "LUNG-MITO and stMIDOG++: A Subphase-Labeled Mitotic Dataset"
+  Zenodo Record: https://zenodo.org/records/18661323
+  DOI: 10.5281/zenodo.18661323
+  Publication: "A Subphase-Labeled Mitotic Dataset for AI-powered Cell Division
+  Analysis", Scientific Data (2026).
+
+License:
+  Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for This Benchmark Task:
+  - Selected 7 sharp, artifact-free lossless 1024x1024 RGB 40x H&E lung
+    adenocarcinoma tiles (0.24 um/pixel, 3DHISTECH PANNORAMIC 1000) containing
+    16 expert-annotated nuclear coordinates sourced 100% directly from published
+    LUNG-MITO COCO annotations (4 Negative hard mitotic look-alikes, 4 Metaphase,
+    4 Anaphase/Telophase, and 4 Atypical), balanced 50/50 per class across stain
+    cohorts with >= 53 px edge margin (0..1023) and >= 167 px same-plate spacing.
+  - Visually inspected all 16 target crops at 100% native zoom and 6x pixel-level
+    magnification to exclude clipped, soft-focus, bridged-ring, bubble-artifact,
+    or morphologically ambiguous figures.
+  - Re-encoded losslessly as RGB PNGs with all EXIF/PNG-text metadata stripped
+    (verified bit-exact RGB pixel identity against source tiles) and anonymized
+    into deterministically shuffled filenames (plates/plate_01.png - plate_07.png).
+  - Mapped published LUNG-MITO expert labels to four topologically distinct
+    classes: non_mitotic (Negative), metaphase (Metaphase), anaphase_telophase
+    (Anaphase and Telophase), and atypical (Atypical), providing explicit target
+    center coordinates in queries.json.

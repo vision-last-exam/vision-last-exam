@@ -1,0 +1,76 @@
+{
+  "task_id": "med-mitosis-subphase-001",
+  "reward": 0,
+  "valid_submission": true,
+  "error": null,
+  "total_queries": 16,
+  "correct_queries": 13,
+  "accuracy": 0.8125,
+  "exact_plates": 4,
+  "total_plates": 7,
+  "per_class": {
+    "non_mitotic": {
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "metaphase": {
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "anaphase_telophase": {
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "atypical": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    }
+  },
+  "confusion_matrix": {
+    "non_mitotic": {
+      "non_mitotic": 3,
+      "metaphase": 0,
+      "anaphase_telophase": 0,
+      "atypical": 1
+    },
+    "metaphase": {
+      "non_mitotic": 1,
+      "metaphase": 3,
+      "anaphase_telophase": 0,
+      "atypical": 0
+    },
+    "anaphase_telophase": {
+      "non_mitotic": 0,
+      "metaphase": 0,
+      "anaphase_telophase": 3,
+      "atypical": 1
+    },
+    "atypical": {
+      "non_mitotic": 0,
+      "metaphase": 0,
+      "anaphase_telophase": 0,
+      "atypical": 4
+    }
+  },
+  "errors": [
+    {
+      "query_id": "cell_01",
+      "gt": "anaphase_telophase",
+      "pred": "atypical"
+    },
+    {
+      "query_id": "cell_06",
+      "gt": "metaphase",
+      "pred": "non_mitotic"
+    },
+    {
+      "query_id": "cell_07",
+      "gt": "non_mitotic",
+      "pred": "atypical"
+    }
+  ]
+}

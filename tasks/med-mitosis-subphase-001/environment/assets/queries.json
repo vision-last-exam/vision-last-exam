@@ -1,0 +1,108 @@
+{
+  "coordinate_convention": "0-indexed pixel coordinates (x=column, y=row) with origin (0, 0) at top-left of each 1024x1024 40x H&E image (0.24 um/pixel).",
+  "valid_classes": [
+    "non_mitotic",
+    "metaphase",
+    "anaphase_telophase",
+    "atypical"
+  ],
+  "total_queries": 16,
+  "queries": [
+    {
+      "query_id": "cell_01",
+      "plate": "plates/plate_01.png",
+      "x": 488,
+      "y": 268
+    },
+    {
+      "query_id": "cell_02",
+      "plate": "plates/plate_01.png",
+      "x": 53,
+      "y": 592
+    },
+    {
+      "query_id": "cell_03",
+      "plate": "plates/plate_02.png",
+      "x": 442,
+      "y": 218
+    },
+    {
+      "query_id": "cell_04",
+      "plate": "plates/plate_02.png",
+      "x": 374,
+      "y": 966
+    },
+    {
+      "query_id": "cell_05",
+      "plate": "plates/plate_03.png",
+      "x": 232,
+      "y": 160
+    },
+    {
+      "query_id": "cell_06",
+      "plate": "plates/plate_03.png",
+      "x": 256,
+      "y": 619
+    },
+    {
+      "query_id": "cell_07",
+      "plate": "plates/plate_04.png",
+      "x": 938,
+      "y": 258
+    },
+    {
+      "query_id": "cell_08",
+      "plate": "plates/plate_04.png",
+      "x": 448,
+      "y": 752
+    },
+    {
+      "query_id": "cell_09",
+      "plate": "plates/plate_05.png",
+      "x": 393,
+      "y": 552
+    },
+    {
+      "query_id": "cell_10",
+      "plate": "plates/plate_05.png",
+      "x": 934,
+      "y": 586
+    },
+    {
+      "query_id": "cell_11",
+      "plate": "plates/plate_06.png",
+      "x": 349,
+      "y": 394
+    },
+    {
+      "query_id": "cell_12",
+      "plate": "plates/plate_06.png",
+      "x": 691,
+      "y": 500
+    },
+    {
+      "query_id": "cell_13",
+      "plate": "plates/plate_06.png",
+      "x": 437,
+      "y": 537
+    },
+    {
+      "query_id": "cell_14",
+      "plate": "plates/plate_07.png",
+      "x": 801,
+      "y": 338
+    },
+    {
+      "query_id": "cell_15",
+      "plate": "plates/plate_07.png",
+      "x": 341,
+      "y": 383
+    },
+    {
+      "query_id": "cell_16",
+      "plate": "plates/plate_07.png",
+      "x": 452,
+      "y": 837
+    }
+  ]
+}
