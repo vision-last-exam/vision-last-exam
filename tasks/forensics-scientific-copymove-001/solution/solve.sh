@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-python3 - <<'PY'
+exec "${VLE_PYTHON:-python3}" - <<'PY'
 from __future__ import annotations
 
 import json
@@ -11,7 +11,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-ws = Path(os.environ.get("WORKSPACE_DIR", "/workspace"))
+ws = Path(os.environ.get("VLE_WORKSPACE_DIR") or os.environ.get("WORKSPACE_DIR") or "/workspace")
 manifest = json.loads((ws / "manifest.json").read_text(encoding="utf-8"))
 
 cv2.setRNGSeed(0)

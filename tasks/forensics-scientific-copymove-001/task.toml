@@ -4,7 +4,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 [task]
 name = "vle/forensics-scientific-copymove-001"
 version = "0.1.0"
-description = "Forensically authenticate 30 real scientific microscopy, electron-microscopy, histopathology, and Western-blot figures, distinguishing authentic images from subtle single-pair copy-move image manipulations and localizing both duplicated region centers in pixel coordinates."
+description = "Detect a single intra-image duplication, if present, across 30 scientific figures and localize both annotated components. Labels describe the dataset, not authors' conduct."
 keywords = ["vle", "forensics", "copy-move forgery", "scientific integrity", "microscopy", "super-decoding"]
 
 [metadata]

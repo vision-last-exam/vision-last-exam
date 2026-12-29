@@ -1,47 +1,12 @@
-# Forensic Copy-Move Duplication Detection and Localization in Scientific Figures
+# Locate duplicated regions in scientific images
 
-## Workspace
+`/workspace/figures/` contains 30 PNGs of scientific images including microscopy, histology and gels. The files and their dimensions are listed in `/workspace/manifest.json`. Some show naturally similar structures. Others contain a region copied to a different location within the image, possibly with small geometric or intensity changes. Judge each image independently.
 
-In `/workspace/figures/`, you are given **30 metadata-stripped scientific research figures** (`figures/fig_01.png` through `figures/fig_30.png`, listed in `/workspace/manifest.json`) drawn from scanning electron microscopy (SEM), transmission electron microscopy (TEM), fluorescence microscopy, brightfield microscopy, H&E histopathology, and gel/Western-blot assays.
+Use `forged` only as the dataset's **copy-move label**. It says nothing about a publication or an author's conduct. For a positive case there is one duplicated pair. Estimate the centroid of each of the two duplicated areas, not just an arbitrary pair of similar-looking points. Either order is accepted.
 
-Each figure is either:
-- **Authentic (`"forged": false`)**: contains no intra-image copy-move duplication, or
-- **Forged (`"forged": true`)**: contains a **single copy-move duplication event** in which one biological, nanoparticle, tissue, or gel feature (covering ~1% to ~10% of the figure area) was copied from one location and pasted elsewhere within the same figure (with possible translation, slight rotation, or intensity blending).
+Write `/workspace/answer.json` as a regular UTF-8 JSON file up to 1 MiB. Its sole key `figures` must map exactly `fig_01` through `fig_30` to objects with exactly these fields:
 
-## Task
+- `forged`: a JSON boolean.
+- `regions`: the empty list if false, or two `[x, y]` pairs if true. Coordinates must be finite numbers in `[0,width] × [0,height]` with origin at top left, x increasing rightward and y downward. No booleans as numbers, duplicate or whitespace-colliding keys, or nonstandard constants.
 
-Examine all 30 figures (`fig_01` through `fig_30`) and determine:
-1. Whether each figure is authentic (`"forged": false`) or contains a copy-move duplication (`"forged": true`), and
-2. For every forged figure, the pixel coordinates `[[x1, y1], [x2, y2]]` of the **two duplicated region centers** (the source region and its pasted copy, in either order; origin `(0, 0)` at top-left, `x` right, `y` down).
-
-## Output Format
-
-Write `/workspace/answer.json` with the exact structure:
-
-```json
-{
-  "figures": {
-    "fig_01": {
-      "forged": true,
-      "regions": [[142.5, 218.0], [389.2, 411.5]]
-    },
-    "fig_02": {
-      "forged": false,
-      "regions": []
-    }
-  }
-}
-```
-
-Rules:
-- Top-level JSON object must contain only the key `"figures"`, mapping every figure ID `"fig_01"` through `"fig_30"` (exact 30 keys).
-- For every figure:
-  - `"forged"` must be a JSON boolean (`true` or `false`).
-  - `"regions"` must be `[]` when `"forged"` is `false`, and a list of **exact 2** `[x, y]` numeric pairs within the image dimensions `[0, width] x [0, height]` when `"forged"` is `true`.
-- Standard JSON only (no `NaN`/`Infinity`, no duplicate keys).
-
-## Verification Criteria
-
-Your submission receives reward `1` if and only if:
-1. All 30 figures are classified correctly (`0` false positives and `0` false negatives on `"forged"`), and
-2. For every forged figure, the two reported `[x, y]` region centers match the two distinct ground-truth duplicated components 1-to-1 such that each point lies within `35.0` pixels of its component's ground-truth centroid and inside that component's `10`-pixel-padded bounding box.
+Reward is 1 only if all labels are correct and, in each positive case, the two centers match distinct annotated components one-to-one. Each point must be within 35 pixels Euclidean distance of its component centroid and inside the component bounding box expanded by 10 pixels on all sides. The box extends from the minimum pixel indices to one past the maximum indices. Both tests are inclusive before rounding. Otherwise reward is 0.

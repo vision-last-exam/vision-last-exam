@@ -36,7 +36,12 @@ def strict_json_loads(raw: str) -> object:
 
 
 def is_finite_num(v: object) -> bool:
-    return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(float(v))
+    if type(v) not in (int, float):
+        return False
+    try:
+        return math.isfinite(v)
+    except OverflowError:
+        return False
 
 
 def evaluate(sub_path: Path, gt_path: Path) -> dict:
