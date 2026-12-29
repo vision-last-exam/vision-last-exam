@@ -13,7 +13,7 @@
 - **Solvability Reason:**
 <!-- Independent objective GT source (real-world captures/recordings strongly preferred; controlled physical simulations discussed individually; subjective estimates and LLM pseudo-labels are not accepted). -->
 - **Ground Truth Provenance:**
-<!-- Self-evaluation on >= 1 mainstream frontier model (GPT, Claude, Gemini, Qwen, etc.; note model name, airgapped status, and outcome). Reward=0 failure is encouraged; if solved but you still believe the task has a strong visual bottleneck, explain why and submit for review. -->
+<!-- Self-evaluation on >= 1 mainstream frontier model (GPT, Claude, Gemini, Qwen, etc.; note model name, airgapped status, and outcome; multi-item tasks must also give per-item accuracy, X/N correct). Reward=0 failure is encouraged; if solved but you still believe the task has a strong visual bottleneck, explain why and submit for review. -->
 - **Frontier Model Self-Evaluation:**
 
 ## Checklist
