@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compute VLE task distribution tables from task.toml manifests.
+"""Compute VLE task distribution tables from the frozen registry and active task manifests.
 
 Usage:
   # Print v0.1 frozen baseline vs current total corpus breakdown (capabilities & 12 domains)
@@ -53,11 +53,11 @@ def load_tasks() -> dict[str, dict]:
     return tasks
 
 
-def load_frozen_v01_ids() -> set[str]:
+def load_frozen_v01() -> dict[str, dict]:
     if not REGISTRY_PATH.is_file():
-        return set()
+        return {}
     data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
-    return set(data.get("releases", {}).get("v0.1", {}).get("tasks", {}).keys())
+    return data.get("releases", {}).get("v0.1", {}).get("tasks", {})
 
 
 def summarize(subset: dict[str, dict], title: str) -> str:
@@ -112,7 +112,7 @@ def summarize(subset: dict[str, dict], title: str) -> str:
 
 
 def readme_table_errors(text: str, subset: dict[str, dict]) -> list[str]:
-    """Compare the capability and domain tables in a README with counts from task.toml."""
+    """Compare the capability and domain tables in a README with frozen registry counts."""
 
     def counts(field: str | None = None, value: str | None = None) -> list[str]:
         mods = collections.Counter(m["modality"] for m in subset.values() if field is None or m[field] == value)
@@ -146,18 +146,18 @@ def main() -> int:
     args = ap.parse_args()
 
     all_tasks = load_tasks()
-    frozen_ids = load_frozen_v01_ids()
-    frozen_subset = {k: v for k, v in all_tasks.items() if k in frozen_ids}
-    staged_ids = sorted(set(all_tasks) - frozen_ids)
+    frozen_subset = load_frozen_v01()
+    staged_ids = sorted(all_tasks.keys() - frozen_subset.keys())
 
     print(summarize(frozen_subset, "Frozen v0.1 Baseline"))
     print()
     if staged_ids:
         print(f"Staged for v0.2+ ({len(staged_ids)} new task(s)): {', '.join(staged_ids)}")
         print()
-        print(summarize(all_tasks, "Full Repository (v0.1 + Staged v0.2+)"))
     else:
         print("Staged for v0.2+: 0 new tasks currently on branch.")
+
+    print(summarize(all_tasks, "Active tasks on this branch"))
 
     if args.verify_frozen:
         if len(frozen_subset) != 122:

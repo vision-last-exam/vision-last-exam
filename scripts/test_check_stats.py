@@ -15,8 +15,7 @@ import check_stats as cs  # noqa: E402
 class ReadmeTableTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        frozen = cs.load_frozen_v01_ids()
-        cls.subset = {k: v for k, v in cs.load_tasks().items() if k in frozen}
+        cls.subset = cs.load_frozen_v01()
         cls.readmes = {n: (cs.REPO_ROOT / n).read_text(encoding="utf-8") for n in ("README.md", "README_zh.md")}
 
     def test_repository_readmes_match(self) -> None:

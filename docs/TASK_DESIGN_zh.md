@@ -24,7 +24,7 @@
   - **正例：** `game-jigsaw-reconstruct-001`（物理拼图还原）、`art-origami-crease-001`（折痕展开还原）、`art-papercut-*`（多层剪纸展开推理）、`game-mahjong-shuffle-001`（136 张洗麻将状态追踪）。
   - **常见误归：** 测速、测角与台球球路动力学（`trans-f1/rally/rail-speed`、`sport-cueball/snooker/tennis`）属于物理反演而非高容量状态追踪，应归 **III. Super-Decoding**。
 - **III. Super-Decoding（超解码）：** 基于可见或视听表面观测，逆向反演隐藏物理量、内部状态、遮挡动作、语义内容或地理位置。
-  - **正例：** 不透明容器内物体计数与液位反演（`phys-balloon-count-*`、`phys-hidden-prop-av-001`）、振动台频率与共振峰（`geo-shaketable-drift-001`）、皮带轮相位与转速（`ind-pulley-phase-001`）、测速/测角、读唇、无声乐器转谱、地理定位。
+  - **正例：** 不透明容器内物体计数与液位反演（`phys-balloon-count-*`、`phys-hidden-prop-av-001`）、振动台频率与共振峰（`geo-shaketable-drift-001`）、测速/测角、读唇、无声乐器转谱、地理定位。
 
 ### 1.3 原创性与同质化判定
 
