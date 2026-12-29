@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-folding-rule-001"
+version = "0.1.0"
+description = "Reconstruct both signed hinge histories of a hand-operated folding rule from seven RGB-D recordings and the independently tracked middle link."
+keywords = ["vle", "kinematics", "articulated-tool", "optical-metrology", "rgbd"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+audio_removed = true
+video_resolution = "640x368"
+video_fps = 30.0
+video_duration_sec = 52.1
+face_policy = "strict_zero_face"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.1036660"
+source_license = "CC-BY-4.0"
+reward_rule = "All 436 signed angles required. For each of the 14 take/hinge signals, maximum absolute error <= 10 degrees and mean absolute error <= 3.5 degrees. All limits inclusive."
+
+[agent]
+timeout_sec = 5400
+[environment]
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"

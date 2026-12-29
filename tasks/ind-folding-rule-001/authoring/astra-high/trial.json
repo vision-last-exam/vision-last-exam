@@ -1,0 +1,268 @@
+{
+  "model_requested": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "attempts": 1,
+  "tools": "Custom controlled stdin shell runner into offline Docker. Hosted Codex subagent. Fresh context, no conversation history.",
+  "web_search": 0,
+  "feedback_before_submission": false,
+  "first_call": "2026-12-29T07:27:46.246+00:00",
+  "last_call": "2026-12-29T07:42:58.220+00:00",
+  "time_limit_s": 5400,
+  "shell_window_s": 911.974,
+  "calls": 64,
+  "isolated": {
+    "start": "2026-12-29T07:27:27.477407202Z",
+    "cpus": 2000000000,
+    "memory": 3221225472,
+    "network": "none",
+    "mounts": [],
+    "image": "sha256:c7ae9f1750ba5d8c605e2829a2d039a00df540f26a19ac75f2beb34e27fee1bd"
+  },
+  "inputs": {
+    "instruction.md": "cf486ad346ee6284553722edb694cd3e9d4b16108a12ccc4f0ae22ad709315a3",
+    "workspace/R01.mp4": "e42017fdbe03e3c7003d6495b5c5ff803132b23f61422aaadcfeecff18d66741",
+    "workspace/R01_depth.png": "8985a24a2f20607d2fcaa9a7d155a8fc2c28e6a7ed10a6b1e2122b6b285bc5c3",
+    "workspace/R02.mp4": "02e273023888b7475cb5865d883f0b3892319518f21ecae978afbe8386550e65",
+    "workspace/R02_depth.png": "d07d445e3cea161b94cf76cf714a826ae24f4376f10ac3567a361b78c122f55e",
+    "workspace/R03.mp4": "5b0cb1792866e8f564f5f11577bac21aa8cf75a0421973525481b397e0d36d46",
+    "workspace/R03_depth.png": "3f1a069f9ef4125d3f1e290f9824173fd4b38b5112c090c103deefaddc04bc5b",
+    "workspace/R04.mp4": "69dbfb0ceb7ce0539bfd1a8b0227a3baa8b81b50cade0650a402b85b48ca12f5",
+    "workspace/R04_depth.png": "bfed1fade92c17bbc8c40030bbb1af7ca2573b63b555460e538c4da3e8a9746e",
+    "workspace/R05.mp4": "f6a78647dede44a9f665e6225d161373f0713a47a7989820212349db343342ae",
+    "workspace/R05_depth.png": "7a161a21cfa1dc95e057ac0a2d0bb60ccceac7e0725ab6bca008ce5652e0d391",
+    "workspace/R06.mp4": "c94b46f0853e322f1fab6333d91ad9fb621c522672fee53cc18baa211f3d861f",
+    "workspace/R06_depth.png": "66dbe0677c29b4e682ce5ffded8ad0ff10c7262da5222017ffd8c4976475970d",
+    "workspace/R07.mp4": "351350b162d2a5dd7eb8d9f5119a36782bc7a176664f7030419a2277bdada3ba",
+    "workspace/R07_depth.png": "9300e5cd32531800d01565a086f0283bdb53e6096544f6b04a8b1a8e62a185e8",
+    "workspace/rig.json": "f50a1253a0ae978546b6dfdf262810cbc5d2f2f38c6eb0553e79d9f680cb4422",
+    "workspace/takes.json": "de9294fa07b558e125f50ec22cb47257761e86fd5502cdb8c6fed6338a42d055"
+  },
+  "pre_grading_fingerprints": {
+    "instruction.md": "cf486ad346ee6284553722edb694cd3e9d4b16108a12ccc4f0ae22ad709315a3",
+    "gt.json": "79cbcee7b2e632dda1346da1a796335a24dbc5bc9a2c4ab4fe4208ef70e2f7f0",
+    "evaluate.py": "5fc39947e066446369cd8bfc86d41ee4098a28d5fa4505b2276753099a488e77",
+    "test.sh": "19f70eb373570ef384183ae491d448fbe5f66814974e3d94b18ba3c0c3fdf279",
+    "task.toml": "9400fd289d138aa6e77809b76e29aba8b46da743790008089f9bead2b4bd6074",
+    "Dockerfile": "177e1f90a0aeedd18d8bbdb3cd75cbdcf1a6d9231c1fc481475b268a5f5867ed",
+    "ind-folding-rule-001-blind.zip": "20323ec7eea2688fdea6a6f472db3add074aaa22dbfc5a6a59ac4960a732a8c5"
+  },
+  "score": {
+    "reward": 0,
+    "valid_format": true,
+    "metrics": {
+      "R01": {
+        "clear": {
+          "mae_deg": 1.1141938947368422,
+          "max_deg": 2.118727,
+          "count": 38,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 1.3202433684210526,
+          "max_deg": 4.064979,
+          "count": 38,
+          "pass": true
+        }
+      },
+      "R02": {
+        "clear": {
+          "mae_deg": 0.7026270285714286,
+          "max_deg": 1.868722,
+          "count": 35,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.2386298,
+          "max_deg": 1.021708,
+          "count": 35,
+          "pass": true
+        }
+      },
+      "R03": {
+        "clear": {
+          "mae_deg": 2.0146925757575755,
+          "max_deg": 3.573547,
+          "count": 33,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.4833184545454545,
+          "max_deg": 2.503211,
+          "count": 33,
+          "pass": true
+        }
+      },
+      "R04": {
+        "clear": {
+          "mae_deg": 2.9653851219512197,
+          "max_deg": 5.112823,
+          "count": 41,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.5206878536585365,
+          "max_deg": 1.926479,
+          "count": 41,
+          "pass": true
+        }
+      },
+      "R05": {
+        "clear": {
+          "mae_deg": 3.9641676666666665,
+          "max_deg": 6.379213,
+          "count": 24,
+          "pass": false
+        },
+        "black": {
+          "mae_deg": 0.3851312083333333,
+          "max_deg": 1.016038,
+          "count": 24,
+          "pass": true
+        }
+      },
+      "R06": {
+        "clear": {
+          "mae_deg": 0.4504127647058824,
+          "max_deg": 1.327737,
+          "count": 34,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.4491505588235294,
+          "max_deg": 1.843389,
+          "count": 34,
+          "pass": true
+        }
+      },
+      "R07": {
+        "clear": {
+          "mae_deg": 3.5705416923076925,
+          "max_deg": 5.786179,
+          "count": 13,
+          "pass": false
+        },
+        "black": {
+          "mae_deg": 0.3880872307692308,
+          "max_deg": 0.9494,
+          "count": 13,
+          "pass": true
+        }
+      }
+    },
+    "count": 436,
+    "overall_mae_deg": 1.2322166582568808,
+    "overall_max_deg": 6.379213
+  },
+  "submission/answer.json": "2bc966e9f1fcf48b0423504a9f3be96309f2b04c828f27561c333aad10aae800",
+  "replay/answer.json": "2bc966e9f1fcf48b0423504a9f3be96309f2b04c828f27561c333aad10aae800",
+  "replayed_score": {
+    "reward": 0,
+    "valid_format": true,
+    "metrics": {
+      "R01": {
+        "clear": {
+          "mae_deg": 1.1141938947368422,
+          "max_deg": 2.118727,
+          "count": 38,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 1.3202433684210526,
+          "max_deg": 4.064979,
+          "count": 38,
+          "pass": true
+        }
+      },
+      "R02": {
+        "clear": {
+          "mae_deg": 0.7026270285714286,
+          "max_deg": 1.868722,
+          "count": 35,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.2386298,
+          "max_deg": 1.021708,
+          "count": 35,
+          "pass": true
+        }
+      },
+      "R03": {
+        "clear": {
+          "mae_deg": 2.0146925757575755,
+          "max_deg": 3.573547,
+          "count": 33,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.4833184545454545,
+          "max_deg": 2.503211,
+          "count": 33,
+          "pass": true
+        }
+      },
+      "R04": {
+        "clear": {
+          "mae_deg": 2.9653851219512197,
+          "max_deg": 5.112823,
+          "count": 41,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.5206878536585365,
+          "max_deg": 1.926479,
+          "count": 41,
+          "pass": true
+        }
+      },
+      "R05": {
+        "clear": {
+          "mae_deg": 3.9641676666666665,
+          "max_deg": 6.379213,
+          "count": 24,
+          "pass": false
+        },
+        "black": {
+          "mae_deg": 0.3851312083333333,
+          "max_deg": 1.016038,
+          "count": 24,
+          "pass": true
+        }
+      },
+      "R06": {
+        "clear": {
+          "mae_deg": 0.4504127647058824,
+          "max_deg": 1.327737,
+          "count": 34,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.4491505588235294,
+          "max_deg": 1.843389,
+          "count": 34,
+          "pass": true
+        }
+      },
+      "R07": {
+        "clear": {
+          "mae_deg": 3.5705416923076925,
+          "max_deg": 5.786179,
+          "count": 13,
+          "pass": false
+        },
+        "black": {
+          "mae_deg": 0.3880872307692308,
+          "max_deg": 0.9494,
+          "count": 13,
+          "pass": true
+        }
+      }
+    },
+    "count": 436,
+    "overall_mae_deg": 1.2322166582568808,
+    "overall_max_deg": 6.379213
+  },
+  "submitted_code": {
+    "solve.py": "a47712962febed80e65f017991bf86016bcd56c38dbec3915d1e15e55c718a45"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "foldingrule.tar.gz": {
+    "size": 13177907,
+    "sha256": "72d77b508e7003c72df7579415757a2c42e700cbda8c584f71a245bac55285cc",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule.tar.gz?download=1"
+  },
+  "foldingrule02_o.tar.gz": {
+    "size": 109833392,
+    "sha256": "29386668bd4f996aa753e5020e4ee9f4b0d59ac4a9787da76f68936db8ee6ad9",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule02_o.tar.gz?download=1"
+  },
+  "foldingrule03_o.tar.gz": {
+    "size": 105942165,
+    "sha256": "12a4b9df78d4c85aa9cf2bf8b48811e5ca0f0ea054c95913da3b3a96117181e5",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule03_o.tar.gz?download=1"
+  },
+  "foldingrule04_o.tar.gz": {
+    "size": 121212837,
+    "sha256": "8c08f860f7ac398fd63b8197a9ce30463d7f7aed8e89a1e70dcb41c3af71fa32",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule04_o.tar.gz?download=1"
+  },
+  "foldingrule05_o.tar.gz": {
+    "size": 140471070,
+    "sha256": "c780f87444f8fcc0d8ed8ea0380dfc740c377d4d54c610807f02c2e60ba9c2a1",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule05_o.tar.gz?download=1"
+  },
+  "foldingrule07_o.tar.gz": {
+    "size": 118124664,
+    "sha256": "2c6c03d2e32687becf83a21e25889190f12f01b770a5697c286e1954ceef51ff",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule07_o.tar.gz?download=1"
+  },
+  "foldingrule08_o.tar.gz": {
+    "size": 115497179,
+    "sha256": "7c9709632dd65b013253fa224a6242077fd9844ffd88b225e6740694bdd26d73",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule08_o.tar.gz?download=1"
+  },
+  "foldingrule09_o.tar.gz": {
+    "size": 101637622,
+    "sha256": "705b276745f39259f1afdc4de9522fc0c04d27c802839c292b4b6e72a3a155f0",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule09_o.tar.gz?download=1"
+  },
+  "foldingrule10_o.tar.gz": {
+    "size": 131737118,
+    "sha256": "79831f3ab2620e3f4abdd468c0cc33936936a7da73238931086b9d57415d258a",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule10_o.tar.gz?download=1"
+  },
+  "foldingrule01_o.tar.gz.start": {
+    "size": 500000,
+    "sha256": "d0c57d4dc90d61a72dd4c51fbf7bba9111b7c1a3c9d59a93b9533b91f7f81bc8",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule01_o.tar.gz?download=1",
+    "range_only": true
+  },
+  "foldingrule06_o.tar.gz.start": {
+    "size": 500000,
+    "sha256": "e919a58a05c54e9349ba477bdd5e67fb6b86610e5e1553c9fd5f6607d16b0ef5",
+    "url": "https://zenodo.org/records/1036660/files/foldingrule06_o.tar.gz?download=1",
+    "range_only": true
+  }
+}

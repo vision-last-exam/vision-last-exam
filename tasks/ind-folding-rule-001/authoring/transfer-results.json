@@ -1,0 +1,60 @@
+{
+  "H14": {
+    "compatible": true,
+    "queries": 63,
+    "grid_size": 67,
+    "camera_max_frame_gap_ms": 34.0,
+    "max_rgb_depth_delta_ms": 17.0,
+    "reward": 1,
+    "valid_format": true,
+    "metrics": {
+      "H14": {
+        "clear": {
+          "mae_deg": 1.559576492063492,
+          "max_deg": 3.540697,
+          "count": 63,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 1.0890495714285715,
+          "max_deg": 3.486759,
+          "count": 63,
+          "pass": true
+        }
+      }
+    },
+    "count": 126,
+    "overall_mae_deg": 1.3243130317460317,
+    "overall_max_deg": 3.540697,
+    "source_sha256": "ea01d952e00dffd3930848ac277fb293760fe3074512c2fa35035f9942e6495f"
+  },
+  "H15": {
+    "compatible": true,
+    "queries": 45,
+    "grid_size": 45,
+    "camera_max_frame_gap_ms": 35.0,
+    "max_rgb_depth_delta_ms": 17.0,
+    "reward": 0,
+    "valid_format": true,
+    "metrics": {
+      "H15": {
+        "clear": {
+          "mae_deg": 96.46873735555556,
+          "max_deg": 197.831613,
+          "count": 45,
+          "pass": false
+        },
+        "black": {
+          "mae_deg": 1.7472459555555555,
+          "max_deg": 4.050345,
+          "count": 45,
+          "pass": true
+        }
+      }
+    },
+    "count": 90,
+    "overall_mae_deg": 49.10799165555556,
+    "overall_max_deg": 197.831613,
+    "source_sha256": "efa2e1e96167f931d54bfbcf7b9036e317f1011706a8a987f899d6b191d13ea7"
+  }
+}

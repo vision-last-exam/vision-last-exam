@@ -1,0 +1,332 @@
+{
+  "nominal": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.348608885321101,
+    "overall_max_deg": 5.785897,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.129168341463415,
+    "errors_over_10deg": 0,
+    "metrics": {
+      "R01": {
+        "clear": {
+          "mae_deg": 1.5441035789473685,
+          "max_deg": 2.831437,
+          "count": 38,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 1.0786747368421052,
+          "max_deg": 5.59797,
+          "count": 38,
+          "pass": true
+        }
+      },
+      "R02": {
+        "clear": {
+          "mae_deg": 1.9473587714285714,
+          "max_deg": 4.065863,
+          "count": 35,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 1.232427542857143,
+          "max_deg": 4.588183,
+          "count": 35,
+          "pass": true
+        }
+      },
+      "R03": {
+        "clear": {
+          "mae_deg": 1.739588787878788,
+          "max_deg": 2.842398,
+          "count": 33,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.7345582424242424,
+          "max_deg": 1.601353,
+          "count": 33,
+          "pass": true
+        }
+      },
+      "R04": {
+        "clear": {
+          "mae_deg": 0.7803065121951219,
+          "max_deg": 2.211155,
+          "count": 41,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 2.129168341463415,
+          "max_deg": 5.280862,
+          "count": 41,
+          "pass": true
+        }
+      },
+      "R05": {
+        "clear": {
+          "mae_deg": 1.2200587916666668,
+          "max_deg": 5.785897,
+          "count": 24,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 1.3583846666666666,
+          "max_deg": 2.855067,
+          "count": 24,
+          "pass": true
+        }
+      },
+      "R06": {
+        "clear": {
+          "mae_deg": 1.8330165294117646,
+          "max_deg": 3.427645,
+          "count": 34,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.7495496764705882,
+          "max_deg": 1.55223,
+          "count": 34,
+          "pass": true
+        }
+      },
+      "R07": {
+        "clear": {
+          "mae_deg": 1.137674153846154,
+          "max_deg": 2.788083,
+          "count": 13,
+          "pass": true
+        },
+        "black": {
+          "mae_deg": 0.8938767692307692,
+          "max_deg": 2.673013,
+          "count": 13,
+          "pass": true
+        }
+      }
+    }
+  },
+  "penalty_0.8": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3454973509174313,
+    "overall_max_deg": 5.785897,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.1358156097560976,
+    "errors_over_10deg": 0
+  },
+  "penalty_1.2": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3537589036697248,
+    "overall_max_deg": 5.785897,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.1438772195121953,
+    "errors_over_10deg": 0
+  },
+  "smooth_0.8": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3406185802752293,
+    "overall_max_deg": 5.878262,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.12839343902439,
+    "errors_over_10deg": 0
+  },
+  "smooth_1.45": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3662342270642203,
+    "overall_max_deg": 5.663197,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.1426503658536586,
+    "errors_over_10deg": 0
+  },
+  "clutter_0.09": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3548111444954127,
+    "overall_max_deg": 5.785897,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.1614508536585366,
+    "errors_over_10deg": 0
+  },
+  "clutter_0.17": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3494793669724772,
+    "overall_max_deg": 5.785897,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.1145770975609754,
+    "errors_over_10deg": 0
+  },
+  "blur_0.9": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.35116523853211,
+    "overall_max_deg": 5.59797,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.1703778536585365,
+    "errors_over_10deg": 0
+  },
+  "blur_1.1": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3602497087155963,
+    "overall_max_deg": 5.785897,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.12009456097561,
+    "errors_over_10deg": 0
+  },
+  "reg_x_minus_1": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.430802240825688,
+    "overall_max_deg": 6.380267,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.437700057142857,
+    "errors_over_10deg": 0
+  },
+  "reg_x_plus_1": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.4051858233944954,
+    "overall_max_deg": 5.922263,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.011611756097561,
+    "errors_over_10deg": 0
+  },
+  "reg_y_minus_1": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.3094283188073395,
+    "overall_max_deg": 6.378313,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.1866075853658535,
+    "errors_over_10deg": 0
+  },
+  "reg_y_plus_1": {
+    "reward": 1,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.4483052844036697,
+    "overall_max_deg": 5.922166,
+    "signals_passing": 14,
+    "worst_signal_mae": 2.233799780487805,
+    "errors_over_10deg": 0
+  },
+  "no_temporal_fit": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 1.5569722178899084,
+    "overall_max_deg": 37.944042,
+    "signals_passing": 12,
+    "worst_signal_mae": 5.753471923076923,
+    "errors_over_10deg": 3
+  },
+  "color_frozen": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 56.726714380733945,
+    "overall_max_deg": 286.697813,
+    "signals_passing": 1,
+    "worst_signal_mae": 158.67106508571428,
+    "errors_over_10deg": 258
+  },
+  "depth_frozen": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 15.744439587155963,
+    "overall_max_deg": 144.630585,
+    "signals_passing": 5,
+    "worst_signal_mae": 75.33995282352942,
+    "errors_over_10deg": 95
+  },
+  "no_color": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 77.52536395642201,
+    "overall_max_deg": 218.708158,
+    "signals_passing": 2,
+    "worst_signal_mae": 164.8988316153846,
+    "errors_over_10deg": 280
+  },
+  "no_depth": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 89.24051905045872,
+    "overall_max_deg": 269.295496,
+    "signals_passing": 0,
+    "worst_signal_mae": 198.47355729411765,
+    "errors_over_10deg": 367
+  },
+  "center_pose_frozen": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 75.72787084862385,
+    "overall_max_deg": 224.504454,
+    "signals_passing": 0,
+    "worst_signal_mae": 147.397309125,
+    "errors_over_10deg": 326
+  },
+  "time_reverse_media": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 56.95085409174312,
+    "overall_max_deg": 262.136256,
+    "signals_passing": 0,
+    "worst_signal_mae": 109.29848426829268,
+    "errors_over_10deg": 316
+  },
+  "separate_frame_path": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 8.66197337614679,
+    "overall_max_deg": 240.280862,
+    "signals_passing": 0,
+    "worst_signal_mae": 13.958865342857143,
+    "errors_over_10deg": 112
+  },
+  "no_image": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 67.53742527293578,
+    "overall_max_deg": 137.50033,
+    "signals_passing": 0,
+    "worst_signal_mae": 100.08189597142857,
+    "errors_over_10deg": 389
+  },
+  "no_clutter_rejection": {
+    "reward": 0,
+    "valid_format": true,
+    "count": 436,
+    "overall_mae_deg": 3.1673417889908255,
+    "overall_max_deg": 98.514326,
+    "signals_passing": 13,
+    "worst_signal_mae": 61.08394646153846,
+    "errors_over_10deg": 9
+  }
+}

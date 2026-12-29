@@ -1,0 +1,23 @@
+Tracking R01
+Tracking R02
+Tracking R03
+Tracking R04
+Tracking R05
+Tracking R06
+Tracking R07
+clear line parameters [  0.62  -18.618   3.569  -0.736] weighted image RMS (px) 0.509
+R01 count 38 weighted marker RMS p50/p95 (px) [0.73 1.06] camera sensitivity p95 (degrees) 1.88 isolated reversals []
+R02 count 35 weighted marker RMS p50/p95 (px) [0.29 0.38] camera sensitivity p95 (degrees) 0.86 isolated reversals []
+R03 count 33 weighted marker RMS p50/p95 (px) [0.35 0.75] camera sensitivity p95 (degrees) 1.19 isolated reversals []
+R04 count 41 weighted marker RMS p50/p95 (px) [0.22 0.39] camera sensitivity p95 (degrees) 2.24 isolated reversals []
+R05 count 24 weighted marker RMS p50/p95 (px) [0.46 0.68] camera sensitivity p95 (degrees) 2.48 isolated reversals []
+R06 count 34 weighted marker RMS p50/p95 (px) [0.3  0.57] camera sensitivity p95 (degrees) 1.08 isolated reversals []
+R07 count 13 weighted marker RMS p50/p95 (px) [0.14 0.31] camera sensitivity p95 (degrees) 0.74 isolated reversals []
+black line parameters [ 0.713 -8.362 -9.579 -2.749] weighted image RMS (px) 0.632
+R01 count 38 weighted marker RMS p50/p95 (px) [0.33 1.07] camera sensitivity p95 (degrees) 1.63 isolated reversals []
+R02 count 35 weighted marker RMS p50/p95 (px) [0.43 0.58] camera sensitivity p95 (degrees) 0.74 isolated reversals []
+R03 count 33 weighted marker RMS p50/p95 (px) [0.23 1.51] camera sensitivity p95 (degrees) 0.82 isolated reversals []
+R04 count 41 weighted marker RMS p50/p95 (px) [0.42 0.75] camera sensitivity p95 (degrees) 0.77 isolated reversals []
+R05 count 24 weighted marker RMS p50/p95 (px) [0.54 1.19] camera sensitivity p95 (degrees) 1.75 isolated reversals []
+R06 count 34 weighted marker RMS p50/p95 (px) [0.5  0.74] camera sensitivity p95 (degrees) 0.67 isolated reversals []
+R07 count 13 weighted marker RMS p50/p95 (px) [0.43 1.02] camera sensitivity p95 (degrees) 0.72 isolated reversals [27]

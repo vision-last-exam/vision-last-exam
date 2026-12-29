@@ -1,0 +1,107 @@
+{
+  "reward": 1,
+  "valid_format": true,
+  "metrics": {
+    "R01": {
+      "clear": {
+        "mae_deg": 1.1595726052631579,
+        "max_deg": 2.162569,
+        "count": 38,
+        "pass": true
+      },
+      "black": {
+        "mae_deg": 1.8162891052631578,
+        "max_deg": 5.401618,
+        "count": 38,
+        "pass": true
+      }
+    },
+    "R02": {
+      "clear": {
+        "mae_deg": 0.9165804285714285,
+        "max_deg": 1.775847,
+        "count": 35,
+        "pass": true
+      },
+      "black": {
+        "mae_deg": 0.42522637142857145,
+        "max_deg": 0.960902,
+        "count": 35,
+        "pass": true
+      }
+    },
+    "R03": {
+      "clear": {
+        "mae_deg": 1.5231239696969696,
+        "max_deg": 3.651851,
+        "count": 33,
+        "pass": true
+      },
+      "black": {
+        "mae_deg": 0.6409895454545455,
+        "max_deg": 3.931463,
+        "count": 33,
+        "pass": true
+      }
+    },
+    "R04": {
+      "clear": {
+        "mae_deg": 2.1536406341463414,
+        "max_deg": 3.596751,
+        "count": 41,
+        "pass": true
+      },
+      "black": {
+        "mae_deg": 0.8132665365853659,
+        "max_deg": 2.689571,
+        "count": 41,
+        "pass": true
+      }
+    },
+    "R05": {
+      "clear": {
+        "mae_deg": 2.77806125,
+        "max_deg": 5.695337,
+        "count": 24,
+        "pass": true
+      },
+      "black": {
+        "mae_deg": 1.165937125,
+        "max_deg": 1.960463,
+        "count": 24,
+        "pass": true
+      }
+    },
+    "R06": {
+      "clear": {
+        "mae_deg": 0.6886724705882353,
+        "max_deg": 1.791299,
+        "count": 34,
+        "pass": true
+      },
+      "black": {
+        "mae_deg": 0.5378585294117647,
+        "max_deg": 2.150799,
+        "count": 34,
+        "pass": true
+      }
+    },
+    "R07": {
+      "clear": {
+        "mae_deg": 2.7674025384615386,
+        "max_deg": 5.185423,
+        "count": 13,
+        "pass": true
+      },
+      "black": {
+        "mae_deg": 0.8439463846153846,
+        "max_deg": 1.251867,
+        "count": 13,
+        "pass": true
+      }
+    }
+  },
+  "count": 436,
+  "overall_mae_deg": 1.230299252293578,
+  "overall_max_deg": 5.695337
+}

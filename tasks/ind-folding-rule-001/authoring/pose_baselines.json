@@ -1,0 +1,26 @@
+{
+  "other_take_poses_k1": {
+    "reward": 0,
+    "signals_passing": 0,
+    "mae_deg": 68.86193186238532,
+    "max_deg": 257.694677
+  },
+  "other_take_poses_k5": {
+    "reward": 0,
+    "signals_passing": 0,
+    "mae_deg": 58.9842795940367,
+    "max_deg": 257.362976
+  },
+  "other_take_poses_k12": {
+    "reward": 0,
+    "signals_passing": 0,
+    "mae_deg": 59.329395541284406,
+    "max_deg": 257.34914
+  },
+  "given_true_endpoints_linear_interpolation": {
+    "reward": 0,
+    "signals_passing": 0,
+    "mae_deg": 22.475208417431194,
+    "max_deg": 123.788525
+  }
+}

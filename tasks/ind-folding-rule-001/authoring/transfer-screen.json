@@ -1,0 +1,23 @@
+{
+  "13": {
+    "min_span_deg": 2.4731241909787363,
+    "max_step_deg": 1.6975326635616517,
+    "valid_motion_and_coverage": false,
+    "incomplete_rows": 0,
+    "samples": 820
+  },
+  "14": {
+    "min_span_deg": 38.28422546155612,
+    "max_step_deg": 3.481915454368231,
+    "valid_motion_and_coverage": true,
+    "incomplete_rows": 0,
+    "samples": 1385
+  },
+  "15": {
+    "min_span_deg": 91.9850836885083,
+    "max_step_deg": 4.04242077971138,
+    "valid_motion_and_coverage": true,
+    "incomplete_rows": 0,
+    "samples": 935
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "file_ids": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "selection_rule": "Take first two in ascending ID that pass the same motion screen as the public set. Check all frames retained under identical 12-marker \u00b1200 ms rule; use unchanged solver, thresholds and published geometry. Report any failures including incompatible trials, no replacement. Do not merge holdouts into original task or adapt to results.",
+  "date_utc": "2026-12-29T07:38:51.677786+00:00",
+  "solver": "d926b52caeb7b00b71fe588b98aa36cf72e96d09138ed82e6555867f576e6e8f"
+}
