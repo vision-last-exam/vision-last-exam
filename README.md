@@ -352,13 +352,13 @@ Welcome to the **Vision's Last Exam** open-source community! Find us here 👇
 - **Xiaohongshu (RED):** https://xhslink.com/o/AOYCCyjJz03
 - **Paper:** Coming soon
 
-Join our WeChat developer group (Chinese):
+Join our WeChat developer group (Chinese) — **Group 1 is full, please join Group 2:**
 
 <p align="center">
-  <img src="media/community/vle-weixin-group.jpg" width="300" alt="Vision's Last Exam developer WeChat group QR code">
+  <img src="media/community/vle-weixin-group2.jpg" width="300" alt="Vision's Last Exam developer WeChat group 2 QR code">
 </p>
 
-> The QR code expires periodically and is refreshed in this README — this one is valid through Dec 31. If it has expired, please open an issue and we will update it.
+> The QR code expires periodically and is refreshed in this README — this one is valid through Jan 5. If it has expired, please open an issue and we will update it.
 
 Everyone is welcome to discuss anything about large models, share industry insights, and exchange open-source projects. 🈲 **No advertising, recruiting, or promotion** — for community collaborations, events, or other promotional content, please DM the group owner or an admin for approval first.
 

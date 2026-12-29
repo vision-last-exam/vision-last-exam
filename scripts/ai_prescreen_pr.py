@@ -45,7 +45,7 @@ MAX_EVALUATE_CHARS = 10000
 MAX_AUX_TEXT_CHARS = 2000
 MAX_BODY_CHARS = 3500
 MAX_AUTHORING_CHARS = 2000
-MAX_AUTHORING_FILES = 2
+MAX_AUTHORING_FILES = 3
 MAX_MEDIA_DOWNLOAD_BYTES = 25 * 1024 * 1024
 PRESCREEN_MARKER = "<!-- vle-ai-prescreen-v1 -->"
 BOUNCE_MARKER_PREFIX = "<!-- vle-ai-prescreen-v1-bounce:"
@@ -677,24 +677,39 @@ def collect_pr_bundle(repo: str, pr_number: int, env: dict[str, str], include_me
             (f"{base_prefix}NOTICE", 1500),
         ]
         authoring_candidates = [
-            fn for fn in filenames
+            fn for fn in active_filenames
             if fn.startswith(f"{base_prefix}authoring/")
             and Path(fn).suffix.lower() in {".md", ".txt", ".json", ".log", ".yaml", ".yml"}
             and not any(skip in Path(fn).name.lower() for skip in ("manifest", "answer", "oracle", "trace"))
         ]
-        # Prioritize concise provenance and frontier-eval summary files while keeping prompt tokens lean.
-        priority_tokens = ("provenance", "readme", "xhigh", "blind", "baseline", "eval", "report")
+        # Prioritize frontier-eval / runs / diagnostic logs alongside provenance & README.
+        eval_tokens = ("runs", "xhigh", "blind", "eval", "trial", "diagnostic", "baseline", "audit")
+        doc_tokens = ("provenance", "readme", "report")
         authoring_files = sorted(
             authoring_candidates,
-            key=lambda fn: (0 if any(tok in fn.lower() for tok in priority_tokens) else 1, fn),
+            key=lambda fn: (
+                0 if any(tok in fn.lower() for tok in eval_tokens)
+                else (1 if any(tok in fn.lower() for tok in doc_tokens) else 2),
+                fn,
+            ),
         )[:MAX_AUTHORING_FILES]
         for path, cap in key_file_caps:
-            if path in filenames:
+            if path in active_filenames:
                 txt = fetch_github_file_text(repo, path, head_sha, env, max_chars=cap)
                 if txt:
                     file_texts[path] = txt
+        # Also inspect the primary algorithmic solution script (if solve.sh delegates to
+        # solution/*.py) so AI pre-screen can detect generic classical CV/ML templates.
+        solution_py_files = sorted(
+            fn for fn in active_filenames
+            if fn.startswith(f"{base_prefix}solution/") and Path(fn).suffix.lower() == ".py"
+        )[:1]
+        for path in solution_py_files:
+            txt = fetch_github_file_text(repo, path, head_sha, env, max_chars=3000)
+            if txt:
+                file_texts[path] = txt
         for path in authoring_files:
-            if path in filenames:
+            if path in active_filenames:
                 txt = fetch_github_file_text(repo, path, head_sha, env, max_chars=MAX_AUTHORING_CHARS)
                 if txt:
                     file_texts[path] = txt
@@ -729,7 +744,21 @@ def collect_pr_bundle(repo: str, pr_number: int, env: dict[str, str], include_me
 
         # Optional 3x3 contact sheet or sample image from PR assets
         asset_files = [fn for fn in active_filenames if fn.startswith(f"{base_prefix}environment/assets/")]
+        sidecar_exts = {".json", ".csv", ".tsv", ".txt", ".yaml", ".yml", ".xml", ".npz", ".npy", ".geojson"}
+        sidecar_assets = sorted(
+            fn[len(f"{base_prefix}environment/assets/"):]
+            for fn in asset_files
+            if Path(fn).suffix.lower() in sidecar_exts
+        )
         media_notes.append(f"Git-committed asset files ({len(asset_files)}): {', '.join(Path(x).name for x in asset_files[:10])}")
+        if sidecar_assets:
+            listed_sc = ", ".join(sidecar_assets[:10])
+            if len(sidecar_assets) > 10:
+                listed_sc += f", ... (+{len(sidecar_assets) - 10} more)"
+            media_notes.append(
+                f"Sidecar non-media asset files ({len(sidecar_assets)}): {listed_sc} "
+                "(check for 0-pixel metadata/geometry-only shortcuts)"
+            )
         if include_media and asset_files:
             ffmpeg = shutil.which("ffmpeg")
             ffprobe = shutil.which("ffprobe")
@@ -993,9 +1022,11 @@ def run_five_pillar_review(
 
     sys_prompt = (
         "You are the strict, fair automated pre-screen reviewer for Vision's Last Exam (VLE). "
-        "Follow the exact rubric below. Only flag `actionable_fixes` when backed by concrete evidence "
-        "in the PR description, task files, or attached 3x3 keyframe sheet; put nuanced curation taste "
-        "into `advisory_notes` and `human_eye_checks`. Return strictly valid JSON matching the schema.\n\n"
+        "Follow the exact rubric below. When a concrete Part A gate fails—backed by evidence in the PR "
+        "description, task files, authoring manifest, or attached 3x3 keyframe sheet—prefer `BOUNCE_FOR_FIX` "
+        "with polite, specific `actionable_fixes` so the author hardens or justifies the PR before consuming "
+        "a human reviewer slot; keep subjective curation taste in `advisory_notes` and `human_eye_checks`. "
+        "Return strictly valid JSON matching the schema.\n\n"
         + rubric_text
     )
     res = call_openai_chat(

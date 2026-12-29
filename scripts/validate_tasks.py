@@ -146,6 +146,14 @@ def load_frozen_v01() -> dict[str, dict]:
     return data.get("releases", {}).get("v0.1", {}).get("tasks", {})
 
 
+def load_retired_v01() -> dict[str, dict]:
+    if not REGISTRY_PATH.exists():
+        return {}
+    data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+    raw = data.get("releases", {}).get("v0.2", {}).get("retired_from_v0.1", {})
+    return raw if isinstance(raw, dict) else {}
+
+
 def tracked_task_paths(task_id: str) -> list[str] | None:
     try:
         # NUL-delimited paths avoid Git C-quoting non-ASCII names, which would
@@ -897,13 +905,26 @@ def validate_task(
 
 
 def validate_registry_integrity(
-    frozen_tasks: dict[str, dict], strict_hashes: bool = False
+    frozen_tasks: dict[str, dict],
+    strict_hashes: bool = False,
+    retired_tasks: dict[str, dict] | None = None,
 ) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
     if not frozen_tasks:
         errors.append("registry.json missing or contains 0 frozen v0.1 tasks")
         return errors, warnings
+
+    retired = retired_tasks or {}
+    for tid, meta in sorted(retired.items()):
+        if tid not in frozen_tasks:
+            errors.append(f"retired v0.1 task '{tid}' is not listed in releases.v0.1.tasks")
+            continue
+        reason = meta.get("reason") if isinstance(meta, dict) else None
+        if not isinstance(reason, str) or not reason.strip():
+            errors.append(f"retired v0.1 task '{tid}' in registry.json must include a non-empty 'reason'")
+        if (REPO_ROOT / "tasks" / tid).exists():
+            errors.append(f"retired v0.1 task '{tid}' is still present in tasks/")
 
     try:
         ls_out = git_lines(["ls-tree", "HEAD", "tasks/"])
@@ -917,6 +938,8 @@ def validate_registry_integrity(
         current_trees = {}
 
     for tid, spec in frozen_tasks.items():
+        if tid in retired:
+            continue
         if not (REPO_ROOT / "tasks" / tid / "task.toml").is_file():
             errors.append(f"frozen v0.1 task '{tid}' is missing from tasks/")
             continue
@@ -996,9 +1019,15 @@ def validate_pr_diff(
         )
 
     if touched_existing and outside_task_files and not allow_repo_changes:
-        errors.append(
-            f"Task PR must only modify files under tasks/ (unexpected changes: {', '.join(outside_task_files[:5])})"
+        allow_registry_only = (
+            allow_frozen_edit
+            and bool(touched_frozen)
+            and set(outside_task_files) <= {"registry.json"}
         )
+        if not allow_registry_only:
+            errors.append(
+                f"Task PR must only modify files under tasks/ (unexpected changes: {', '.join(outside_task_files[:5])})"
+            )
 
     for tid in touched_frozen:
         if not (REPO_ROOT / "tasks" / tid / "task.toml").is_file() and not allow_frozen_edit:
@@ -1101,13 +1130,14 @@ def main() -> int:
     allow_frozen = args.allow_frozen_edit or ("allow-frozen-gt-edit" in pr_labels)
     allow_repo = args.allow_repo_changes or ("infra" in pr_labels)
     frozen_tasks = load_frozen_v01()
+    retired_tasks = load_retired_v01()
     source_idx, bigram_idx = build_corpus_index()
 
     global_errors: list[str] = []
     global_warnings: list[str] = []
     if not args.task_dirs:
         reg_errs, reg_warns = validate_registry_integrity(
-            frozen_tasks, strict_hashes=args.strict_registry
+            frozen_tasks, strict_hashes=args.strict_registry, retired_tasks=retired_tasks
         )
         global_errors.extend(reg_errs)
         global_warnings.extend(reg_warns)

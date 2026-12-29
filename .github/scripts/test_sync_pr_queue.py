@@ -1076,6 +1076,26 @@ class QueueWorkflowTests(unittest.TestCase):
         )
         self.assertEqual(mod.missing_new_task_evidence(harbor_pending_body), [])
 
+    def test_frozen_retirement_with_registry_json_stays_task_fix(self):
+        reg = {"releases": {"v0.1": {"tasks": {TASK: {"git_tree": "1234567"}}}}}
+        files = [
+            {"filename": f"tasks/{TASK}/task.toml", "status": "removed"},
+            {"filename": "registry.json", "status": "modified"},
+        ]
+        m = self.execute(
+            event="workflow_run",
+            runs=[ci()],
+            files=files,
+            initial_labels=("allow-frozen-gt-edit",),
+            pr_body="Exclude task from v0.2 pending calibration.",
+            registry_obj=reg,
+            base_ref="v0.2",
+        )
+        edits, _ = self.assert_state(m, "waiting-on-reviewer", assigned=True)
+        adds = [arg for e in edits if "--add-label" in e for arg in e[e.index("--add-label") + 1].split(",")]
+        self.assertIn("task-fix", adds)
+        self.assertNotIn("infra", adds)
+
 
 if __name__ == "__main__":
     unittest.main()

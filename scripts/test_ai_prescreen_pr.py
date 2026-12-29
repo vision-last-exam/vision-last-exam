@@ -210,15 +210,26 @@ class AiPrescreenTests(unittest.TestCase):
         self.assertEqual(ap.select_ai_tier_label({"provisional_tier": "Reject", "confidence": "medium", "actionable_fixes": fix}), "ai:needs-fix")
         self.assertEqual(ap.select_ai_tier_label({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": []}), "ai:borderline")
         self.assertEqual(ap.select_ai_tier_label({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": fix}), "ai:reject")
-        # Bounce-only codes (e.g., missing_simulation_repro_script or suspected_visual_info_loss)
-        # must NEVER get `ai:reject` or auto-close even if tier="Reject" + confidence="high".
-        sim_only = [{"code": "missing_simulation_repro_script", "rule_ref": "§3.1", "issue": "x", "how_to_fix": "y"}]
-        vis_only = [{"code": "suspected_visual_info_loss", "rule_ref": "§3.1", "issue": "x", "how_to_fix": "y"}]
-        self.assertEqual(ap.select_ai_tier_label({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": sim_only}), "ai:needs-fix")
-        self.assertFalse(ap.should_auto_close_reject({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": sim_only}))
-        self.assertEqual(ap.select_ai_tier_label({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": vis_only}), "ai:needs-fix")
-        self.assertFalse(ap.should_auto_close_reject({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": vis_only}))
+        # Bounce-only codes must NEVER get `ai:reject` or auto-close even if tier="Reject" + confidence="high".
+        for bounce_code in (
+            "missing_simulation_repro_script",
+            "suspected_visual_info_loss",
+            "missing_frontier_self_eval_or_disclosure",
+            "saturated_or_classical_cv_solvable",
+            "routine_static_or_disallowed_pattern",
+        ):
+            only = [{"code": bounce_code, "rule_ref": "§2", "issue": "x", "how_to_fix": "y"}]
+            self.assertEqual(
+                ap.select_ai_tier_label({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": only}),
+                "ai:needs-fix",
+                bounce_code,
+            )
+            self.assertFalse(
+                ap.should_auto_close_reject({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": only}),
+                bounce_code,
+            )
         # Mixed substantive + non-substantive still qualifies for ai:reject + auto-close.
+        sim_only = [{"code": "missing_simulation_repro_script", "rule_ref": "§3.1", "issue": "x", "how_to_fix": "y"}]
         self.assertEqual(ap.select_ai_tier_label({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": sim_only + fix}), "ai:reject")
         self.assertTrue(ap.should_auto_close_reject({"provisional_tier": "Reject", "confidence": "high", "actionable_fixes": sim_only + fix}))
 
@@ -412,6 +423,8 @@ class AiPrescreenTests(unittest.TestCase):
         }
         files = [
             {"filename": "tasks/phys-sim-001/task.toml", "status": "added"},
+            {"filename": "tasks/phys-sim-001/solution/compute.py", "status": "added"},
+            {"filename": "tasks/phys-sim-001/environment/assets/regions.json", "status": "added"},
             {"filename": "tasks/phys-sim-001/authoring/notes.md", "status": "added"},
             {"filename": "tasks/phys-sim-001/authoring/sim/generate_scene.py", "status": "added"},
             {"filename": "tasks/phys-sim-001/authoring/deleted_old.py", "status": "removed"},
@@ -429,6 +442,11 @@ class AiPrescreenTests(unittest.TestCase):
         with patch.object(ap, "gh_api_json", side_effect=fake_api):
             bundle = ap.collect_pr_bundle("o/r", 302, {}, include_media=False)
 
+        self.assertIn("tasks/phys-sim-001/solution/compute.py", bundle["file_texts"])
+        self.assertTrue(
+            any("Sidecar non-media asset files (1): regions.json" in n for n in bundle["media_notes"]),
+            bundle["media_notes"],
+        )
         auth_notes = [n for n in bundle["media_notes"] if n.startswith("Authoring directory files (2, complete):")]
         self.assertEqual(len(auth_notes), 1, bundle["media_notes"])
         self.assertIn("sim/generate_scene.py", auth_notes[0])

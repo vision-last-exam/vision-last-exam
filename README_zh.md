@@ -352,13 +352,13 @@ harbor run -p tasks/ --agent oracle -n 4
 - **小红书：** https://xhslink.com/o/AOYCCyjJz03
 - **论文：** Coming soon
 
-加入我们的开发者微信群：
+加入我们的开发者微信群（**1 群已满，请加 2 群**）：
 
 <p align="center">
-  <img src="media/community/vle-weixin-group.jpg" width="300" alt="Vision's Last Exam 开发者社区微信群二维码">
+  <img src="media/community/vle-weixin-group2.jpg" width="300" alt="Vision's Last Exam 开发者社区微信 2 群二维码">
 </p>
 
-> 二维码会周期性失效并在本 README 中更新——当前这张有效期至 12 月 31 日。若已过期，欢迎提 Issue 提醒我们更换。
+> 二维码会周期性失效并在本 README 中更新——当前这张有效期至 1 月 5 日。若已过期，欢迎提 Issue 提醒我们更换。
 
 欢迎大家讨论任何大模型相关的问题！分享行业 insights！交流社区开源项目！
 

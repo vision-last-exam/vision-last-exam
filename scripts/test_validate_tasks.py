@@ -624,5 +624,60 @@ class ValidateTasksTests(unittest.TestCase):
             vt.check_near_static_video(Path("clip.mp4"), "environment/assets/clip.mp4", 5.0, warns_dyn)
         self.assertEqual(warns_dyn, [])
 
+    def test_retired_v01_registry_and_pr_scope(self) -> None:
+        frozen = {
+            "ind-pulley-phase-001": {"git_tree": "1" * 40},
+            "phys-keep-001": {"git_tree": "2" * 40},
+        }
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            populate_valid_task(root / "tasks", "phys-keep-001")
+            with mock.patch.object(vt, "REPO_ROOT", root), mock.patch.object(vt, "git_lines", return_value=[]):
+                # Missing without retirement entry -> fails
+                errs, _ = vt.validate_registry_integrity(frozen, retired_tasks={})
+                self.assertIn("missing from tasks/", "\n".join(errs))
+
+                # Missing with valid retirement entry -> passes
+                retired_ok = {"ind-pulley-phase-001": {"issue": 127, "reason": "Excluded pending calibration"}}
+                errs, _ = vt.validate_registry_integrity(frozen, retired_tasks=retired_ok)
+                self.assertEqual(errs, [])
+
+                # Missing reason -> fails
+                errs, _ = vt.validate_registry_integrity(frozen, retired_tasks={"ind-pulley-phase-001": {"issue": 127}})
+                self.assertIn("non-empty 'reason'", "\n".join(errs))
+
+                # Unknown task in retired_from_v0.1 -> fails
+                errs, _ = vt.validate_registry_integrity(
+                    frozen, retired_tasks={"phys-unknown-999": {"reason": "Not in v0.1"}}
+                )
+                self.assertIn("not listed in releases.v0.1.tasks", "\n".join(errs))
+
+                # Retired task still present in tasks/ -> fails
+                errs, _ = vt.validate_registry_integrity(
+                    frozen, retired_tasks={"phys-keep-001": {"reason": "Should be deleted"}}
+                )
+                self.assertIn("still present in tasks/", "\n".join(errs))
+
+            # PR scope: removing frozen task + updating registry.json requires allow_frozen_edit
+            diff_retire = [
+                "D\ttasks/ind-pulley-phase-001/task.toml",
+                "D\ttasks/ind-pulley-phase-001/tests/gt.json",
+                "M\tregistry.json",
+            ]
+            with mock.patch.object(vt, "REPO_ROOT", root), mock.patch.object(vt, "git_lines", return_value=diff_retire):
+                errs_no, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=False, allow_repo_changes=False)
+                self.assertIn("only modify files under tasks/", "\n".join(errs_no))
+                self.assertIn("removes frozen v0.1 task", "\n".join(errs_no))
+
+                errs_ok, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=True, allow_repo_changes=False)
+                self.assertEqual(errs_ok, [])
+
+            # Even with allow_frozen_edit, unrelated outer files remain blocked without allow_repo_changes
+            with mock.patch.object(vt, "REPO_ROOT", root), mock.patch.object(
+                vt, "git_lines", return_value=[*diff_retire, "M\tREADME.md"]
+            ):
+                errs_bad, _ = vt.validate_pr_diff("base", frozen, allow_frozen_edit=True, allow_repo_changes=False)
+                self.assertIn("only modify files under tasks/", "\n".join(errs_bad))
+
 if __name__ == "__main__":
     unittest.main()

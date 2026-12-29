@@ -53,11 +53,41 @@ def load_tasks() -> dict[str, dict]:
     return tasks
 
 
-def load_frozen_v01_ids() -> set[str]:
+def load_frozen_v01_registry() -> tuple[dict[str, dict], dict[str, dict]]:
     if not REGISTRY_PATH.is_file():
-        return set()
+        return {}, {}
     data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
-    return set(data.get("releases", {}).get("v0.1", {}).get("tasks", {}).keys())
+    releases = data.get("releases", {})
+    v01_tasks = releases.get("v0.1", {}).get("tasks", {})
+    retired = releases.get("v0.2", {}).get("retired_from_v0.1", {})
+    return (
+        v01_tasks if isinstance(v01_tasks, dict) else {},
+        retired if isinstance(retired, dict) else {},
+    )
+
+
+def load_frozen_v01_ids() -> set[str]:
+    v01_tasks, _ = load_frozen_v01_registry()
+    return set(v01_tasks.keys())
+
+
+def build_frozen_v01_corpus(all_tasks: dict[str, dict]) -> tuple[dict[str, dict], list[str]]:
+    """Return frozen v0.1 metadata for README verification.
+
+    Uses live task.toml metadata for tasks present on disk and falls back to
+    registry.json metadata ONLY for tasks explicitly retired in v0.2, so an
+    accidental deletion still fails verification.
+    """
+    v01_tasks, retired = load_frozen_v01_registry()
+    subset: dict[str, dict] = {}
+    retired_ids: list[str] = []
+    for tid, reg_meta in v01_tasks.items():
+        if tid in all_tasks:
+            subset[tid] = all_tasks[tid]
+        elif tid in retired:
+            subset[tid] = reg_meta
+            retired_ids.append(tid)
+    return subset, sorted(retired_ids)
 
 
 def summarize(subset: dict[str, dict], title: str) -> str:
@@ -147,15 +177,18 @@ def main() -> int:
 
     all_tasks = load_tasks()
     frozen_ids = load_frozen_v01_ids()
-    frozen_subset = {k: v for k, v in all_tasks.items() if k in frozen_ids}
+    frozen_subset, retired_ids = build_frozen_v01_corpus(all_tasks)
     staged_ids = sorted(set(all_tasks) - frozen_ids)
 
     print(summarize(frozen_subset, "Frozen v0.1 Baseline"))
     print()
-    if staged_ids:
-        print(f"Staged for v0.2+ ({len(staged_ids)} new task(s)): {', '.join(staged_ids)}")
+    if retired_ids:
+        print(f"Retired from v0.1 in v0.2 ({len(retired_ids)} task(s)): {', '.join(retired_ids)}")
         print()
-        print(summarize(all_tasks, "Full Repository (v0.1 + Staged v0.2+)"))
+    if staged_ids or retired_ids:
+        print(f"Staged for v0.2+ ({len(staged_ids)} new task(s)): {', '.join(staged_ids) if staged_ids else 'none'}")
+        print()
+        print(summarize(all_tasks, "Full Repository (Active v0.2 Corpus)"))
     else:
         print("Staged for v0.2+: 0 new tasks currently on branch.")
 

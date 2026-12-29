@@ -973,7 +973,12 @@ def handle_pr(
 
     frozen_ids = load_frozen_ids()
     created = new_task_ids(files, frozen_ids)  # type: ignore[arg-type]
-    all_existing = not created and not outside_task_files
+    allow_registry_outside = (
+        "allow-frozen-gt-edit" in current_labels
+        and bool(set(touched_tasks) & frozen_ids)
+        and set(outside_task_files) <= {"registry.json"}
+    )
+    all_existing = not created and (not outside_task_files or allow_registry_outside)
     all_new = created == set(touched_tasks) and not outside_task_files
 
     if all_existing:
