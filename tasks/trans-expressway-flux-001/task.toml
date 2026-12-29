@@ -3,8 +3,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/trans-expressway-flux-001"
-version = "0.1.0"
-description = "Detect and link all 43 unseeded motor-vehicle two-gate passages (entry frame, exit frame, and exit lane position) across six fixed-overpass divided-expressway traffic surveillance recordings."
+version = "0.2.0"
+description = "Detect and link complete two-gate journeys across six fixed-overpass traffic recordings. Report entry and exit frames and the exit position for each vehicle."
 keywords = ["vle", "transportation", "traffic monitoring", "expressway", "vehicle tracking", "flux counting", "hyper-capacity"]
 
 [metadata]
@@ -20,7 +20,7 @@ audio_removed = true
 video_resolution = "960x540"
 video_fps = 25.0
 video_duration_sec = 52.8
-reward_rule = "Binary 1 iff across all 6 expressway clips every unseeded two-gate vehicle passage (43 total) is matched 1-to-1 with zero false positives, zero false negatives, |entry_pred - entry_gt| <= 5 frames, |exit_pred - exit_gt| <= 5 frames, and exit_center distance <= 65.0 px; otherwise 0."
+reward_rule = "Binary 1 iff all 6 clips have an exact one-to-one match, both gate times within 5 frames and exit centers within 40.0 px, inclusive. No partial journeys or extra passages."
 
 [agent]
 timeout_sec = 5400

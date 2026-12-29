@@ -1,7 +1,7 @@
 {
   "task_id": "trans-expressway-flux-001",
   "frame_tol": 5,
-  "pos_tol_px": 65.0,
+  "pos_tol_px": 40.0,
   "width": 960,
   "height": 540,
   "clips": {

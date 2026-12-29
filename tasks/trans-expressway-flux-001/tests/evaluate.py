@@ -37,7 +37,10 @@ def is_strict_int(v: object) -> bool:
 def is_strict_finite_num(v: object) -> bool:
     if isinstance(v, bool) or not isinstance(v, (int, float)):
         return False
-    return math.isfinite(float(v))
+    try:
+        return math.isfinite(v)
+    except OverflowError:
+        return False
 
 
 def load_strict_json(path: Path) -> object:
@@ -86,7 +89,7 @@ def grade(answer_path: Path, gt_path: Path) -> tuple[int, dict]:
             if not isinstance(ev, dict) or set(ev.keys()) != {"entry_frame", "exit_frame", "exit_center"}:
                 return 0, {"reward": 0, "valid": False, "error": f"{cid}[{idx}]: must have exact keys entry_frame, exit_frame, exit_center"}
             ef1, ef2, ctr = ev["entry_frame"], ev["exit_frame"], ev["exit_center"]
-            if not (is_strict_int(ef1) and is_strict_int(ef2) and 0 <= ef1 < ef2 <= 500):
+            if not (is_strict_int(ef1) and is_strict_int(ef2) and 0 <= ef1 and ef1 + 3 < ef2 < 220):
                 return 0, {"reward": 0, "valid": False, "error": f"{cid}[{idx}]: invalid entry/exit frames ({ef1!r}, {ef2!r})"}
             if not isinstance(ctr, list) or len(ctr) != 2 or not all(is_strict_finite_num(v) for v in ctr):
                 return 0, {"reward": 0, "valid": False, "error": f"{cid}[{idx}].exit_center must be [x, y] finite numbers"}
