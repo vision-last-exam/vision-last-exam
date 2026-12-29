@@ -51,4 +51,6 @@ Schema constraints:
 
 Scoring is strictly binary (`1` or `0`). Reward is `1` if and only if **every** clip (`clip_01` through `clip_12`) satisfies all of the following:
 - Exact cardinality: the number of reported drones equals the exact ground-truth count (zero false positives and zero missed drones; zero-drone clips must be `[]`).
-- Bijective track match: there exists a one-to-one assignment between reported drones and ground-truth drones such that for every matched pair, the Euclidean distance between reported and ground-truth centers at **all three** anchor frames (`start` = frame `0`, `mid` = frame `T // 2`, `end` = frame `T - 1`) is at most **`20.0` pixels (inclusive)**.
+- Bijective track match with unambiguous anchor ownership: there exists a one-to-one assignment between reported drones and ground-truth drones such that for every matched pair, at **all three** anchor frames (`start` = frame `0`, `mid` = frame `T // 2`, `end` = frame `T - 1`):
+  1. the Euclidean distance between the reported and ground-truth center is at most **`20.0` pixels (inclusive)**, and
+  2. the reported anchor point is **strictly closer** (in Euclidean distance) to its matched ground-truth drone center than to any other ground-truth drone center in that clip at the same anchor frame.

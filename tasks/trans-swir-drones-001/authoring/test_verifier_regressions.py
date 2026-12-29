@@ -65,6 +65,22 @@ def main() -> None:
     rc, rew, rep = run_verifier(json.dumps(swapped).encode())
     assert rc == 0 and rew == 0, f"Identity swap passed: {rep}"
 
+    # 4b. Reversed-ownership start positions within 20 px in clip_11 (tracks 3 & 4, 1-based) -> reward 0
+    # Each point is <= 20 px from its assigned GT start, yet strictly closer to the OTHER drone's GT start.
+    rev_own = copy.deepcopy(valid_sub)
+    rev_own["clips"]["clip_11"][2]["start"] = [496.0, 166.0]
+    rev_own["clips"]["clip_11"][3]["start"] = [495.0, 175.0]
+    rc, rew, rep = run_verifier(json.dumps(rev_own).encode())
+    assert rc == 0 and rew == 0, f"Reversed anchor ownership in clip_11 passed: {rep}"
+
+    # 4c. Exact equidistant midpoint between clip_11 tracks 3 & 4 starts -> reward 0 (strictly closer required)
+    mid_eq = copy.deepcopy(valid_sub)
+    s3 = gt["clips"]["clip_11"][2]["start"]
+    s4 = gt["clips"]["clip_11"][3]["start"]
+    mid_eq["clips"]["clip_11"][2]["start"] = [round((s3[0] + s4[0]) / 2.0, 6), round((s3[1] + s4[1]) / 2.0, 6)]
+    rc, rew, rep = run_verifier(json.dumps(mid_eq).encode())
+    assert rc == 0 and rew == 0, f"Equidistant midpoint anchor ownership passed: {rep}"
+
     # 5. False positive on zero-drone negative clip_02 -> reward 0
     fp_neg = copy.deepcopy(valid_sub)
     fp_neg["clips"]["clip_02"] = [{"start": [100.0, 100.0], "mid": [200.0, 200.0], "end": [300.0, 300.0]}]

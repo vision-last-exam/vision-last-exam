@@ -208,15 +208,29 @@ def grade(answer_path: Path, gt_path: Path) -> tuple[int, dict]:
             BIG = 1e9
             C = [[BIG] * ns for _ in range(nr)]
             edge_max_px = [[0.0] * ns for _ in range(nr)]
-            for i, r in enumerate(r_list):
-                r_pts = {ak: (r[ak][0], r[ak][1]) for ak in ANCHOR_KEYS}
+            r_pts_all = [
+                {ak: (r[ak][0], r[ak][1]) for ak in ANCHOR_KEYS}
+                for r in r_list
+            ]
+            for i, r_pts in enumerate(r_pts_all):
                 for j, s in enumerate(parsed):
                     d_sqs = [sq_dist_dec(s[ak], r_pts[ak]) for ak in ANCHOR_KEYS]
-                    # Exact inclusive Decimal threshold check (zero float drift on boundary!)
+                    # Exact inclusive Decimal threshold check AND strict Voronoi nearest-GT-center ownership
+                    # (no anchor may be closer to or equidistant with another GT drone at the same anchor frame).
                     if all(dsq <= tol_sq for dsq in d_sqs):
-                        ds = [math.sqrt(float(dsq)) for dsq in d_sqs]
-                        edge_max_px[i][j] = max(ds)
-                        C[i][j] = max(ds) + 1e-3 * sum(ds)
+                        strictly_nearest = True
+                        for k_ak, ak in enumerate(ANCHOR_KEYS):
+                            d_own = d_sqs[k_ak]
+                            for other_i, other_pts in enumerate(r_pts_all):
+                                if other_i != i and sq_dist_dec(s[ak], other_pts[ak]) <= d_own:
+                                    strictly_nearest = False
+                                    break
+                            if not strictly_nearest:
+                                break
+                        if strictly_nearest:
+                            ds = [math.sqrt(float(dsq)) for dsq in d_sqs]
+                            edge_max_px[i][j] = max(ds)
+                            C[i][j] = max(ds) + 1e-3 * sum(ds)
             for i, j in min_cost_assignment(C):
                 if C[i][j] < BIG:
                     tp += 1

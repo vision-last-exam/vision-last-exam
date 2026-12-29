@@ -20,7 +20,7 @@ audio_removed = true
 video_resolution = "960x768"
 video_fps = 15.0
 video_duration_sec = 64.7
-reward_rule = "Binary 1 iff all 12 clips report the exact count of persistent multirotor drones and admit a one-to-one bijection where start (frame 0), mid (frame T//2), and end (frame T-1) centers each lie within 20.0 px Euclidean distance (inclusive) of ground truth."
+reward_rule = "Binary 1 iff all 12 clips report the exact count of persistent multirotor drones and admit a one-to-one bijection where start (frame 0), mid (frame T//2), and end (frame T-1) centers each lie within 20.0 px Euclidean distance (inclusive) of their matched ground-truth center AND are strictly closer to their matched ground-truth center than to any other ground-truth drone center in that clip at the same anchor frame."
 
 [agent]
 timeout_sec = 5400
