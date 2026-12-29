@@ -863,6 +863,15 @@
           "git_tree": "be3f8813bb7c409ee5ce151234e79a61f1189495"
         }
       }
+    },
+    "v0.2": {
+      "status": "staging",
+      "retired_from_v0.1": {
+        "ind-pulley-phase-001": {
+          "issue": 127,
+          "reason": "Hub reverses direction in W5 and visible rotation disagrees with annotated click intervals; excluded from v0.2 pending independent calibration."
+        }
+      }
     }
   }
 }
