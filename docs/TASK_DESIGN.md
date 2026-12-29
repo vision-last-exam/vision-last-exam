@@ -24,7 +24,7 @@ Classify by the **primary bottleneck that defeats human observers**:
   - **Examples:** `game-jigsaw-reconstruct-001`, `art-origami-crease-001`, `art-papercut-*`, `game-mahjong-shuffle-001` (136-tile shuffle tracking).
   - **Common misclassifications:** Speed, heading, and ball-trajectory dynamics (`trans-f1/rally/rail-speed`, `sport-cueball/snooker/tennis`) are physical inversions rather than high-capacity state tracking and belong in **III. Super-Decoding**.
 - **III. Super-Decoding:** Inverting hidden physical quantities, internal states, occluded actions, semantic content, or geographic location from visible or audiovisual surface observations.
-  - **Examples:** Hidden-object counting or liquid fill-fraction inversion (`phys-balloon-count-*`, `phys-hidden-prop-av-001`), shake-table resonance (`geo-shaketable-drift-001`), odometry/speed, lip reading, silent instrument transcription, and geolocation.
+  - **Examples:** Hidden-object counting or liquid fill-fraction inversion (`phys-balloon-count-*`, `phys-hidden-prop-av-001`), shake-table resonance (`geo-shaketable-drift-001`), rotary pulley phase (`ind-pulley-phase-001`), odometry/speed, lip reading, silent instrument transcription, and geolocation.
 
 ### 1.3 Originality & Duplication Policy
 

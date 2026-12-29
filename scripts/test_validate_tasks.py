@@ -286,18 +286,6 @@ class ValidateTasksTests(unittest.TestCase):
                 calls.assert_not_called()
             self.assertEqual(errors, [])
 
-    def test_retirement_keeps_strict_and_unrelated_missing_task_checks(self) -> None:
-        tid = "ind-pulley-phase-001"
-        with tempfile.TemporaryDirectory() as td:
-            root = Path(td)
-            with mock.patch.object(vt, "REPO_ROOT", root), mock.patch.object(vt, "git_lines", return_value=[]):
-                frozen = {tid: {}}
-                self.assertFalse(vt.validate_registry_integrity(frozen)[0])
-                self.assertTrue(vt.validate_registry_integrity(frozen, strict_hashes=True)[0])
-                self.assertTrue(vt.validate_registry_integrity({"phys-other-001": {}})[0])
-                (root / "tasks" / tid).mkdir(parents=True)
-                self.assertTrue(vt.validate_registry_integrity(frozen)[0])
-
     def test_registry_hash_drift_warns_by_default_and_fails_in_strict_mode(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)

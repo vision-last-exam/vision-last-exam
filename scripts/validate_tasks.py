@@ -916,12 +916,7 @@ def validate_registry_integrity(
     except subprocess.CalledProcessError:
         current_trees = {}
 
-    # Retired in v0.2 (#127). Keep strict v0.1 verification and PR deletion
-    # authorization intact. Partial deletions must still fail.
-    retired = {"ind-pulley-phase-001"}
     for tid, spec in frozen_tasks.items():
-        if not strict_hashes and tid in retired and tid not in current_trees and not (REPO_ROOT / "tasks" / tid).exists():
-            continue
         if not (REPO_ROOT / "tasks" / tid / "task.toml").is_file():
             errors.append(f"frozen v0.1 task '{tid}' is missing from tasks/")
             continue
