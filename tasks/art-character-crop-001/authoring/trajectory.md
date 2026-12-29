@@ -353,3 +353,83 @@ I submitted **刘备** as my best guess in `answer.json` and verified the requir
 ````
 
 **Reward**  1 / 1
+
+---
+
+# GPT-6.1 Sol xhigh
+
+2026-12-26 UTC · 22.93 s · completed. The solver was instructed to work offline. No web searches appear in the log. Network access was not blocked by the runtime.
+
+The workspace and interpreter paths are anonymized. The first write failed because the shell could not find `python`. The retry used the supplied interpreter.
+
+## Task
+
+````text
+Who is portrayed in the cropped image at `/workspace/input.png`? Identify the character whose hand is visible. Use only the image and your own knowledge. Do not use web searches, reverse image searches, or external reference material.
+
+Write a single UTF-8 JSON object to `/workspace/answer.json` with exactly one key, `"character"`. Give one proper name in its original writing system or standard romanization. Omit titles, descriptions, explanations and alternative guesses. The correct character scores 1. All other answers score 0.
+````
+
+### 01 · 07:34:36.282 · exec
+
+````javascript
+const r = await tools.exec_command({cmd:"cat /workspace/instruction.md","max_output_tokens":8000});text(r.output)
+````
+
+**Output**
+
+````text
+Who is portrayed in the cropped image at `/workspace/input.png`? Identify the character whose hand is visible. Use only the image and your own knowledge. Do not use web searches, reverse image searches, or external reference material.
+
+Write a single UTF-8 JSON object to `/workspace/answer.json` with exactly one key, `"character"`. Give one proper name in its original writing system or standard romanization. Omit titles, descriptions, explanations and alternative guesses. The correct character scores 1. All other answers score 0.
+````
+
+### 02 · 07:34:38.209 · exec
+
+````javascript
+const r = await tools.view_image({path:"/workspace/input.png"});image(r.image_url);
+````
+
+![Step 02 · input.png](images/01-1-input.png)
+
+<!-- SHA-256 61277ff1769d28129b77ad85b7e5dc2f2c922af332e2e4d8ebccd17283177ec6 -->
+
+### 03 · 07:34:51.391 · exec
+
+````javascript
+text(await tools.exec_command({cmd:"python - <<'PY'\nimport json\nfrom pathlib import Path\np = Path('/workspace/answer.json')\np.write_text(json.dumps({'character':'Hiccup Horrendous Haddock III'}, ensure_ascii=False) + '\\n', encoding='utf-8')\nprint(p.read_text())\nPY","max_output_tokens":1000}));
+````
+
+**Output**
+
+````text
+Exit code 127
+/bin/bash: line 1: python: command not found
+````
+
+### 04 · 07:34:54.245 · exec
+
+````javascript
+text(await tools.exec_command({cmd:"/env/bin/python - <<'PY'\nimport json\nfrom pathlib import Path\np = Path('/workspace/answer.json')\np.write_text(json.dumps({'character':'Hiccup Horrendous Haddock III'}, ensure_ascii=False) + '\\n', encoding='utf-8')\nprint(p.read_text())\nPY","max_output_tokens":1000}));
+````
+
+**Output**
+
+````text
+Exit code 0
+{"character": "Hiccup Horrendous Haddock III"}
+````
+
+### Final response
+
+{"character":"Hiccup Horrendous Haddock III"}
+
+Saved to `answer.json`. The split sword blade, twin-ended handle, and dark leather sleeve match Hiccup’s equipment. Used local image viewing and Python; identification is limited to the cropped hand and weapon.
+
+## Submitted answer
+
+````json
+{"character": "Hiccup Horrendous Haddock III"}
+````
+
+**Reward**  0 / 1
