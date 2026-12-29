@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-sungrazer-comets-001"
+version = "0.1.0"
+description = "Detect and track every persistent sun-approaching comet across twelve silent NASA/ESA SOHO LASCO C3 white-light coronagraph sequences amid drifting background star fields, solar energetic particle proton storms, coronal mass ejections, and 180-degree spacecraft rolls, verified against independent NASA JPL Horizons spacecraft ephemerides."
+keywords = ["vle", "astrophysics", "heliophysics", "soho", "lasco", "coronagraph", "sungrazer comet", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "nasa_esa_helioviewer"
+source_id = "SOHO-LASCO-C3-2004-2024"
+source_license = "Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "768x768"
+video_fps = 8.0
+video_duration_sec = 32.6
+reward_rule = "Binary 1 iff all 12 clips report the exact count of persistent sun-approaching comets and admit a one-to-one bijection where start (frame 0), mid (frame T//2), and end (frame T-1) centers each lie within 15.0 px Euclidean distance (inclusive) of NASA JPL Horizons spacecraft-ephemeris ground truth."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

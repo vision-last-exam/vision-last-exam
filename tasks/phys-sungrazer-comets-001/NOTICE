@@ -1,0 +1,22 @@
+Source Data Attribution and License Notice
+==========================================
+
+Imagery Source:
+  NASA / ESA Solar and Heliospheric Observatory (SOHO)
+  Large Angle and Spectrometric Coronagraph (LASCO) C3 calibrated white-light imagery
+  Retrieved via the NASA/ESA Helioviewer Project API (https://api.helioviewer.org, sourceId=5).
+  SOHO is a project of international cooperation between ESA and NASA.
+  LASCO was built by a consortium of the Naval Research Laboratory (USA),
+  Max-Planck-Institut fuer Aeronomie (Germany), Laboratoire d'Astronomie Spatiale (France),
+  and the University of Birmingham (UK).
+
+Ground-Truth Ephemeris Source:
+  NASA Jet Propulsion Laboratory (JPL) Horizons On-Line Ephemeris System
+  (https://ssd.jpl.nasa.gov/api/horizons.api, observer code 500@-21 = SOHO spacecraft)
+  and NASA JPL Small-Body Database (https://ssd-api.jpl.nasa.gov/sbdb_query.api).
+  Ground-truth pixel positions are projected directly from independent JPL spacecraft-centric
+  comet and solar ephemerides through each image's embedded FITS WCS calibration metadata.
+
+License:
+  Public Domain (U.S. Government / NASA-ESA SOHO Open Scientific Data Policy).
+  All clips are strictly non-human astronomical coronagraph observations (zero faces, zero audio).

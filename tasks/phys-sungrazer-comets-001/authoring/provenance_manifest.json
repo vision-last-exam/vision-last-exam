@@ -1,0 +1,122 @@
+[
+  {
+    "clip_id": "clip_01",
+    "event_label": "C/2015 D1 (SOHO)",
+    "n_frames": 22,
+    "utc_start": "2015-02-18 10:54:05",
+    "utc_end": "2015-02-19 06:54:05",
+    "crota1_deg": -2.28833,
+    "size_kib": 1254.2,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_02",
+    "event_label": "None (2012-03-07 X5.4 CME & SEP storm)",
+    "n_frames": 22,
+    "utc_start": "2012-03-07 00:30:06",
+    "utc_end": "2012-03-07 18:22:28",
+    "crota1_deg": -0.082749858,
+    "size_kib": 2140.3,
+    "comet_count": 0
+  },
+  {
+    "clip_id": "clip_03",
+    "event_label": "C/2012 E2 (SWAN)",
+    "n_frames": 22,
+    "utc_start": "2012-03-13 21:20:27",
+    "utc_end": "2012-03-14 16:54:06",
+    "crota1_deg": 0.78298938,
+    "size_kib": 1454.3,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_04",
+    "event_label": "C/2004 A2 (SOHO)",
+    "n_frames": 22,
+    "utc_start": "2004-01-10 09:42:05",
+    "utc_end": "2004-01-11 07:42:05",
+    "crota1_deg": 180.0,
+    "size_kib": 2050.3,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_05",
+    "event_label": "C/2011 N3 (SOHO)",
+    "n_frames": 20,
+    "utc_start": "2011-07-04 15:54:05",
+    "utc_end": "2011-07-05 13:54:05",
+    "crota1_deg": -173.72275,
+    "size_kib": 1295.9,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_06",
+    "event_label": "C/2004 V12 (SOHO)",
+    "n_frames": 22,
+    "utc_start": "2004-11-10 05:42:05",
+    "utc_end": "2004-11-11 01:42:05",
+    "crota1_deg": 0.0,
+    "size_kib": 2581.9,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_07",
+    "event_label": "None (2014-02-25 X4.9 halo CME)",
+    "n_frames": 22,
+    "utc_start": "2014-02-25 00:30:05",
+    "utc_end": "2014-02-25 18:30:08",
+    "crota1_deg": -1.42404,
+    "size_kib": 1382.8,
+    "comet_count": 0
+  },
+  {
+    "clip_id": "clip_08",
+    "event_label": "96P/Machholz 1 (2023 apparition)",
+    "n_frames": 22,
+    "utc_start": "2023-01-29 21:54:10",
+    "utc_end": "2023-01-31 03:54:10",
+    "crota1_deg": 175.433,
+    "size_kib": 1292.5,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_09",
+    "event_label": "C/2004 Y12 (SOHO)",
+    "n_frames": 22,
+    "utc_start": "2004-12-31 11:42:05",
+    "utc_end": "2005-01-01 08:42:05",
+    "crota1_deg": 180.0,
+    "size_kib": 1931.3,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_10",
+    "event_label": "C/2024 S1 (ATLAS)",
+    "n_frames": 21,
+    "utc_start": "2024-10-27 01:30:10",
+    "utc_end": "2024-10-27 21:30:13",
+    "crota1_deg": -5.65763,
+    "size_kib": 1263.3,
+    "comet_count": 1
+  },
+  {
+    "clip_id": "clip_11",
+    "event_label": "None (2019-05-06 quiet/streamer field)",
+    "n_frames": 22,
+    "utc_start": "2019-05-06 00:30:07",
+    "utc_end": "2019-05-06 20:30:07",
+    "crota1_deg": -173.989,
+    "size_kib": 1478.8,
+    "comet_count": 0
+  },
+  {
+    "clip_id": "clip_12",
+    "event_label": "96P/Machholz 1 (2012 apparition)",
+    "n_frames": 22,
+    "utc_start": "2012-07-12 23:54:06",
+    "utc_end": "2012-07-14 13:54:06",
+    "crota1_deg": 5.7115717,
+    "size_kib": 1335.4,
+    "comet_count": 1
+  }
+]
