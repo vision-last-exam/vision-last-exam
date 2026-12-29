@@ -1,0 +1,211 @@
+{
+  "optical_size": [
+    360,
+    360
+  ],
+  "optical_gsd_m_per_px": 0.8,
+  "sar_size": [
+    176,
+    176
+  ],
+  "sar_scale_range": [
+    0.84,
+    1.22
+  ],
+  "optical": [
+    {
+      "optical_id": "opt_01",
+      "path": "optical/opt_01.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_02",
+      "path": "optical/opt_02.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_03",
+      "path": "optical/opt_03.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_04",
+      "path": "optical/opt_04.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_05",
+      "path": "optical/opt_05.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_06",
+      "path": "optical/opt_06.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_07",
+      "path": "optical/opt_07.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_08",
+      "path": "optical/opt_08.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_09",
+      "path": "optical/opt_09.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_10",
+      "path": "optical/opt_10.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_11",
+      "path": "optical/opt_11.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_12",
+      "path": "optical/opt_12.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_13",
+      "path": "optical/opt_13.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_14",
+      "path": "optical/opt_14.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_15",
+      "path": "optical/opt_15.png",
+      "width": 360,
+      "height": 360
+    },
+    {
+      "optical_id": "opt_16",
+      "path": "optical/opt_16.png",
+      "width": 360,
+      "height": 360
+    }
+  ],
+  "sar": [
+    {
+      "sar_id": "sar_01",
+      "path": "sar/sar_01.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_02",
+      "path": "sar/sar_02.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_03",
+      "path": "sar/sar_03.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_04",
+      "path": "sar/sar_04.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_05",
+      "path": "sar/sar_05.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_06",
+      "path": "sar/sar_06.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_07",
+      "path": "sar/sar_07.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_08",
+      "path": "sar/sar_08.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_09",
+      "path": "sar/sar_09.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_10",
+      "path": "sar/sar_10.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_11",
+      "path": "sar/sar_11.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_12",
+      "path": "sar/sar_12.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_13",
+      "path": "sar/sar_13.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_14",
+      "path": "sar/sar_14.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_15",
+      "path": "sar/sar_15.png",
+      "width": 176,
+      "height": 176
+    },
+    {
+      "sar_id": "sar_16",
+      "path": "sar/sar_16.png",
+      "width": 176,
+      "height": 176
+    }
+  ]
+}

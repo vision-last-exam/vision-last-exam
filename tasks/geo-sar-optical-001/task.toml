@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-sar-optical-001"
+version = "0.1.0"
+description = "Cross-modally match and solve the full 4-DoF similarity transform (scene identity, 2D center, continuous rotation, and unknown relative scale) for 16 shuffled X-band SAR radar sub-patches inside 16 shuffled 0.80 m Maxar optical satellite scenes across Rotterdam."
+keywords = ["vle", "earth observation", "synthetic aperture radar", "SAR", "optical-SAR registration", "similarity transform", "cross-modal", "remote sensing", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "isp-uv-es/spacenet6-taco"
+source_license = "CC-BY-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "360x360"
+reward_rule = "Binary 1 iff all 16 SAR sub-patches (sar_01..sar_16) form an exact 1-to-1 bijection to their matching optical scenes (opt_01..opt_16), each predicted center lies within <= 20.0 px Euclidean distance (inclusive), each predicted angle_deg lies within <= 8.0 deg circular angular distance (inclusive), and each predicted scale lies within <= 0.06 absolute error (inclusive) of ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
