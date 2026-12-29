@@ -1,43 +1,11 @@
-# Dense Collective-Flock Individual Sheep Identity Tracking from Aerial Drone Video
+# Which sheep reached each position?
 
-## Workspace
+Four silent drone clips, `/workspace/clips/flock_01.mp4` through `flock_04.mp4`, follow a flock through a narrow pasture corridor. The sheep can move shoulder to shoulder. Do not infer identity from the final order alone.
 
-In `/workspace/clips/`, you are given **4 silent nadir-view drone surveillance recordings** (`clips/flock_01.mp4` through `clips/flock_04.mp4`, `720x540 @ 9.0 fps`, `37` to `66` frames each, no audio) capturing a tightly packed flock of 45 to 47 visually identical sheep streaming down a fenced pasture corridor.
+In `/workspace/seeds.json` each clip lists its frame count `num_frames` and the sheep to follow. For each `sheep_id`, `init_box` is `[left, top, width, height]` in frame 0 and `init_center` is its box center. The clips are 720 × 540 at 9 fps. The origin is the upper left; x points right and y down.
 
-In `/workspace/seeds.json`, you are given for each clip (`flock_01` through `flock_04`):
-- `num_frames`: total number of frames `N` (0-indexed `0 .. N - 1`);
-- `sheep`: a list of seeded individual sheep (`29` total across all 4 clips), each specifying:
-  - `sheep_id` (e.g. `"sheep_01"`),
-  - `init_center`: `[x, y]` centroid at frame `0`,
-  - `init_box`: `[x, y, w, h]` bounding box at frame `0` (top-left `(x, y)`, width `w`, height `h`; origin `(0, 0)` at top-left, `x` right, `y` down).
+For every listed sheep, estimate the **center of its individual bounding box in the last frame** (`num_frames − 1`). Use the same convention as for the initial box, not the tip of the nose, a paint mark or the center of the surrounding group. Unlisted sheep do not receive an answer.
 
-## Task
+Write `/workspace/answer.json` as a regular UTF-8 file up to 1 MiB. Its only top-level key is `clips`. Map all four clip IDs to objects containing exactly the corresponding `sheep_id` keys from `seeds.json`. Each value must be `[x, y]` with finite JSON numbers in `[0,720] × [0,540]`. Do not use booleans as numbers, duplicate or whitespace-colliding keys, or nonstandard JSON constants.
 
-Track every seeded sheep from frame `0` through the final frame (`N - 1`) without drifting onto the textured ground or swapping identity onto neighboring shoulder-to-shoulder flockmates, and report each sheep's final `[x, y]` center position at frame `N - 1`.
-
-## Output Format
-
-Write `/workspace/answer.json` with the exact structure:
-
-```json
-{
-  "clips": {
-    "flock_01": {
-      "sheep_01": [412.5, 468.0],
-      "sheep_02": [356.0, 441.5]
-    },
-    "flock_02": {
-      "sheep_01": [290.5, 495.0]
-    }
-  }
-}
-```
-
-Rules:
-- Top-level JSON object must contain only the key `"clips"`, mapping exact clip IDs `"flock_01"` through `"flock_04"`.
-- Each clip object must map every seeded `sheep_id` listed in `/workspace/seeds.json` for that clip (no missing or extra IDs) to a 2-element numeric `[x, y]` list inside `[0, 720] x [0, 540]`.
-- Standard JSON only (no `NaN`/`Infinity`, no duplicate keys).
-
-## Verification Criteria
-
-Your submission receives reward `1` if and only if every one of the `29` seeded sheep across all 4 clips has its predicted final `[x, y]` position within `24.0` pixels of the human MOT ground-truth centroid at frame `N - 1` AND inside that sheep's `8`-pixel-padded ground-truth bounding box.
+Every one of the 29 keyed endpoints must be within **16 pixels** Euclidean distance of the reference box center and inside the reference box expanded by 8 pixels on each side. Both tests are inclusive, before rounding. Only the final positions are graded. All four clips must pass for reward 1, otherwise 0.

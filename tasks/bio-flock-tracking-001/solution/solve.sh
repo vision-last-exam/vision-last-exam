@@ -1,23 +1,28 @@
 #!/usr/bin/env bash
 set -euo pipefail
-python3 - <<'PY'
+exec "${VLE_PYTHON:-python3}" - <<'PY'
 from __future__ import annotations
 
 import json
 import os
+import shutil
 import subprocess
 from pathlib import Path
 
 import cv2
 import numpy as np
 
-ws = Path(os.environ.get("WORKSPACE_DIR", "/workspace"))
+ws = Path(os.environ.get("VLE_WORKSPACE_DIR") or os.environ.get("WORKSPACE_DIR") or "/workspace")
+FFMPEG = os.environ.get("VLE_FFMPEG") or shutil.which("ffmpeg")
+if not FFMPEG:
+    import imageio_ffmpeg
+    FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 seeds = json.loads((ws / "seeds.json").read_text(encoding="utf-8"))["clips"]
 
 
 def decode_h264_bitexact(mp4_path: Path, width: int, height: int) -> list[np.ndarray]:
     raw = subprocess.run(
-        ["ffmpeg", "-v", "error", "-i", str(mp4_path), "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"],
+        [FFMPEG, "-v", "error", "-i", str(mp4_path), "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"],
         capture_output=True, check=True,
     ).stdout
     fsz = height * width * 3 // 2

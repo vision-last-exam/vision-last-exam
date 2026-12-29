@@ -3,8 +3,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/bio-flock-tracking-001"
-version = "0.1.0"
-description = "Track 29 seeded individual sheep across four nadir-view drone recordings of a densely packed 45-to-47-animal flock streaming through a pasture corridor, reporting exact final-frame positions without identity swaps onto touching flockmates."
+version = "0.2.0"
+description = "Locate 29 seeded sheep in the final frames of four aerial recordings of a flock moving through a pasture corridor."
 keywords = ["vle", "biology", "collective motion", "livestock", "multi-object tracking", "drone video", "hyper-capacity"]
 
 [metadata]
@@ -19,8 +19,8 @@ face_policy = "strict_zero_face"
 audio_removed = true
 video_resolution = "720x540"
 video_fps = 9.0
-video_duration_sec = 26.1
-reward_rule = "Binary 1 iff across all 4 drone flock clips every seeded sheep (29 total) is tracked to the final frame within <= 24.0 px of its MOT ground-truth centroid AND inside its 8 px-padded ground-truth bounding box; otherwise 0."
+video_duration_sec = 24.3
+reward_rule = "Binary 1 iff all 29 final centers are within 16.0 px Euclidean distance of the corresponding MOT box center and inside the box expanded by 8 pixels on each side, inclusive; otherwise 0."
 
 [agent]
 timeout_sec = 5400
