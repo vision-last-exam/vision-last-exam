@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/art-newsprint-chain-001"
 version = "0.1.0"
-description = "Cross-page historical newspaper article-continuation reconstruction: from three consecutive 1900 Fraktur newspaper pages and 31 shuffled candidate article polygons, recover every ordered two-region chain that continues an article across a column or page break"
+description = "Recover seven split Fraktur newspaper-article continuations from 31 shuffled lossless crops of real 1900 Berlin pages (no layout/coordinates supplied)"
 keywords = ["vle", "hyper-capacity", "historical-newspaper", "document-layout", "article-continuation", "fraktur", "art"]
 
 [metadata]
@@ -20,8 +20,8 @@ source_id = "10.5281/zenodo.20265989"
 source_license = "CC-BY-4.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 3
-image_resolution = "variable"
+image_count = 31
+image_resolution = "31 variable-size crops (about 600-1900 px wide)"
 reward_rule = "binary pass/fail {0, 1}: 1 iff the submitted chains are exactly the set of ground-truth ordered two-region article-continuation pairs, with every region ID used at most once, only valid region IDs, exact schema, and no extra keys"
 
 [agent]
