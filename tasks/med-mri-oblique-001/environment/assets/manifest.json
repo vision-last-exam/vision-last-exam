@@ -1,0 +1,50 @@
+{
+  "task_id": "med-mri-oblique-001",
+  "image_size": [
+    144,
+    144
+  ],
+  "t1w_references": [
+    "t1w/patient_01.png",
+    "t1w/patient_02.png",
+    "t1w/patient_03.png",
+    "t1w/patient_04.png",
+    "t1w/patient_05.png",
+    "t1w/patient_06.png",
+    "t1w/patient_07.png",
+    "t1w/patient_08.png",
+    "t1w/patient_09.png",
+    "t1w/patient_10.png",
+    "t1w/patient_11.png",
+    "t1w/patient_12.png",
+    "t1w/patient_13.png",
+    "t1w/patient_14.png",
+    "t1w/patient_15.png",
+    "t1w/patient_16.png"
+  ],
+  "flair_scans": [
+    "flair/scan_01.png",
+    "flair/scan_02.png",
+    "flair/scan_03.png",
+    "flair/scan_04.png",
+    "flair/scan_05.png",
+    "flair/scan_06.png",
+    "flair/scan_07.png",
+    "flair/scan_08.png",
+    "flair/scan_09.png",
+    "flair/scan_10.png",
+    "flair/scan_11.png",
+    "flair/scan_12.png",
+    "flair/scan_13.png",
+    "flair/scan_14.png",
+    "flair/scan_15.png",
+    "flair/scan_16.png"
+  ],
+  "valid_superior_quadrants": [
+    "top_left",
+    "top_right",
+    "bottom_left",
+    "bottom_right"
+  ],
+  "angle_convention": "degrees in [0, 360), 0 = top (12 o'clock), clockwise positive"
+}
