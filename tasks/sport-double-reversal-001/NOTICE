@@ -1,0 +1,33 @@
+TeamTrack. Atom Scott and coauthors, CVPR Workshops 2024.
+https://openaccess.thecvf.com/content/CVPR2024W/CVsports/html/Scott_TeamTrack_A_Dataset_for_Multi-Sport_Multi-Object_Tracking_in_Full-pitch_Videos_CVPRW_2024_paper.html
+https://www.kaggle.com/datasets/atomscott/teamtrack (author's dataset licence: MIT)
+https://github.com/AtomScott/TeamTrack/blob/main/LICENSE
+https://huggingface.co/datasets/trackbench/teamtrack/tree/284b3fc7318da887b4eefbeb935c23f2605c4008
+
+The two silent videos are renamed copies of videos/F_20200220_1_0030_0060.mp4
+and videos/F_20200220_1_0060_0090.mp4 at the above TrackBench revision.
+The roster and scoring positions are derived from annotations/boxes.parquet.
+Player IDs were replaced and positions averaged. The original authors did not
+design or endorse this task.
+
+MIT License
+
+Copyright (c) 2023 Atom Scott
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

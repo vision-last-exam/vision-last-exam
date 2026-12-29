@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/sport-double-reversal-001"
+version = "0.2.0"
+description = "Find four disjoint white-blue pairs who swap left-right order in two shared one-second shots and return for a common ten-second hold. Relink both rosters and locate the eight swaps."
+keywords = ["vle", "sport", "hyper-capacity", "football", "identity", "synchronized-reversals"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "Hugging Face / TrackBench, TeamTrack"
+source_id = "trackbench/teamtrack@284b3fc7318da887b4eefbeb935c23f2605c4008, F_20200220_1_0030_0060 and F_20200220_1_0060_0090"
+source_license = "MIT"
+face_policy = "public_video_exception"
+audio_removed = true
+video_resolution = "6500x1000"
+video_fps = 25
+video_duration_sec = 60.0
+reward_rule = "Four disjoint opponent pairs must reverse in two common one-second blocks and reverse back for each of ten consecutive blocks. Reference magnitudes >=60 px throughout. Match both rosters. Estimate signed shot gaps within 14 px and locate each smoothed crossing within 12 frames and 20 px, inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

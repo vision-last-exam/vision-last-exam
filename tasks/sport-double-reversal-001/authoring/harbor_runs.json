@@ -1,0 +1,333 @@
+{
+  "task_checksum": "a549eab04d62f4f029208545977c88c31c39ce403503abebad6081aee02dfebe",
+  "isolation": {
+    "harbor": "0.31.0",
+    "files": ["part1.mp4", "part2.mp4", "roster.json"],
+    "cpus": 4.0,
+    "memory_bytes": 8589934592,
+    "internal": true,
+    "gateway_mode": "isolated",
+    "members": 1,
+    "mounts": []
+  },
+  "runs": [
+    {
+      "answer": "sol-high.json",
+      "answer_sha256": "f5610eda7317b39f2ef55a31bd8ce458260ff687bc309911e0b1c6ccddd27f14",
+      "requested_effort": "high",
+      "model": "gpt-6.1-sol",
+      "metadata": {"solver": "built-in Codex subagent", "web_search": "disabled", "tool_calls": 66},
+      "trial_name": "sport-double-reversal-001__YmZi5EZ",
+      "started_at": "2026-12-29T14:49:51.995346Z",
+      "agent_execution": {"started_at": "2026-12-29T14:49:59.718444Z", "finished_at": "2026-12-29T15:19:56.084907Z"},
+      "verifier": {"started_at": "2026-12-29T15:19:56.634300Z", "finished_at": "2026-12-29T15:19:57.108673Z"},
+      "finished_at": "2026-12-29T15:20:07.931159Z",
+      "reward_valid": true,
+      "exception_info": null,
+      "verifier_result": {"rewards": {"reward": 0.0}},
+      "verifier_report": {
+        "reward": 0,
+        "valid": true,
+        "shots": [23, 36, 43],
+        "pairs": [
+          {
+            "white": "W10",
+            "blue": "B10",
+            "reference": [98.62, -40.44, 144.2, 80.28, 47.82, 53.12, 74.5, 113.02, 162.16, 242.36, 269.6, 315.56],
+            "alternating": true,
+            "separated": false,
+            "within": [true, false],
+            "linked": [false, true],
+            "crossings": [
+              {"reference": [846, 3636.07], "frame": false, "x": false},
+              {"reference": [1008, 3602.73], "frame": true, "x": true}
+            ],
+            "passed": false
+          },
+          {
+            "white": "W07",
+            "blue": "B05",
+            "reference": [
+              -162.96,
+              0.62,
+              -310.64,
+              -333.24,
+              -353.22,
+              -388.08,
+              -434.6,
+              -490.72,
+              -542.24,
+              -596.22,
+              -639.3,
+              -632.44
+            ],
+            "alternating": true,
+            "separated": false,
+            "within": [false, false],
+            "linked": [true, false],
+            "crossings": [
+              {"reference": [883, 3767.29], "frame": false, "x": false},
+              {"reference": [913, 3813.69], "frame": false, "x": false}
+            ],
+            "passed": false
+          },
+          {
+            "white": "W06",
+            "blue": "B06",
+            "reference": [90.82, -68.36, 186.7, 204.68, 214.16, 235.44, 262.12, 288.44, 314.56, 340.84, 363.4, 347.62],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [646, 3393.96], "frame": true, "x": true},
+              {"reference": [958, 3565.02], "frame": true, "x": true}
+            ],
+            "passed": true
+          },
+          {
+            "white": "W09",
+            "blue": "B07",
+            "reference": [
+              -83.44,
+              71.08,
+              -88.8,
+              -109.44,
+              -133.0,
+              -150.8,
+              -160.92,
+              -172.4,
+              -180.48,
+              -182.4,
+              -164.96,
+              -153.04
+            ],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [792, 3254.06], "frame": true, "x": true},
+              {"reference": [1041, 3132.56], "frame": true, "x": true}
+            ],
+            "passed": true
+          }
+        ],
+        "passed_pairs": 2,
+        "within_tolerance": 5
+      }
+    },
+    {
+      "answer": "astra-xhigh.json",
+      "answer_sha256": "872ee35e6292222456d3d55b54f5bbf37b34d1359fc036ea52439afc8ff908c8",
+      "requested_effort": "xhigh",
+      "model": "gpt-6.3-astra",
+      "metadata": {"solver": "built-in Codex subagent", "web_search": "disabled", "tool_calls": 84},
+      "trial_name": "sport-double-reversal-001__A6fJaLq",
+      "started_at": "2026-12-29T15:37:20.589278Z",
+      "agent_execution": {"started_at": "2026-12-29T15:37:26.487483Z", "finished_at": "2026-12-29T15:50:34.544335Z"},
+      "verifier": {"started_at": "2026-12-29T15:50:35.137352Z", "finished_at": "2026-12-29T15:50:35.714304Z"},
+      "finished_at": "2026-12-29T15:50:46.181035Z",
+      "reward_valid": true,
+      "exception_info": null,
+      "verifier_result": {"rewards": {"reward": 1.0}},
+      "verifier_report": {
+        "reward": 1,
+        "valid": true,
+        "shots": [23, 36, 44],
+        "pairs": [
+          {
+            "white": "W05",
+            "blue": "B10",
+            "reference": [103.9, -199.22, 190.86, 167.42, 161.64, 170.52, 210.62, 272.98, 372.3, 406.82, 393.6, 376.32],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [732, 3325.12], "frame": true, "x": true},
+              {"reference": [1008, 3600.71], "frame": true, "x": true}
+            ],
+            "passed": true
+          },
+          {
+            "white": "W06",
+            "blue": "B06",
+            "reference": [90.82, -68.36, 204.68, 214.16, 235.44, 262.12, 288.44, 314.56, 340.84, 363.4, 347.62, 349.34],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [646, 3393.96], "frame": true, "x": true},
+              {"reference": [958, 3565.02], "frame": true, "x": true}
+            ],
+            "passed": true
+          },
+          {
+            "white": "W07",
+            "blue": "B04",
+            "reference": [
+              -81.82,
+              109.04,
+              -277.86,
+              -304.76,
+              -336.38,
+              -368.8,
+              -402.62,
+              -442.54,
+              -483.16,
+              -503.06,
+              -482.6,
+              -442.34
+            ],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [858, 3630.31], "frame": true, "x": true},
+              {"reference": [986, 3758.59], "frame": true, "x": true}
+            ],
+            "passed": true
+          },
+          {
+            "white": "W09",
+            "blue": "B07",
+            "reference": [
+              -83.44,
+              71.08,
+              -109.44,
+              -133.0,
+              -150.8,
+              -160.92,
+              -172.4,
+              -180.48,
+              -182.4,
+              -164.96,
+              -153.04,
+              -137.5
+            ],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [792, 3254.06], "frame": true, "x": true},
+              {"reference": [1041, 3132.56], "frame": true, "x": true}
+            ],
+            "passed": true
+          }
+        ],
+        "passed_pairs": 4,
+        "within_tolerance": 8
+      }
+    },
+    {
+      "answer": "astra-high.json",
+      "answer_sha256": "0c5572aaadd5fe8882f94ae3e77b62f90ed27fc64fd3a39e93d8a6ee50a93076",
+      "requested_effort": "high",
+      "model": "gpt-6.3-astra",
+      "metadata": {"solver": "built-in Codex subagent", "web_search": "disabled", "tool_calls": 51},
+      "trial_name": "sport-double-reversal-001__Z3DQy9J",
+      "started_at": "2026-12-29T15:54:34.420327Z",
+      "agent_execution": {"started_at": "2026-12-29T15:54:41.448272Z", "finished_at": "2026-12-29T16:06:16.843460Z"},
+      "verifier": {"started_at": "2026-12-29T16:06:17.281441Z", "finished_at": "2026-12-29T16:06:17.758168Z"},
+      "finished_at": "2026-12-29T16:06:28.799570Z",
+      "reward_valid": true,
+      "exception_info": null,
+      "verifier_result": {"rewards": {"reward": 0.0}},
+      "verifier_report": {
+        "reward": 0,
+        "valid": true,
+        "shots": [22, 36, 44],
+        "pairs": [
+          {
+            "white": "W05",
+            "blue": "B10",
+            "reference": [77.54, -199.22, 190.86, 167.42, 161.64, 170.52, 210.62, 272.98, 372.3, 406.82, 393.6, 376.32],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [732, 3325.12], "frame": true, "x": true},
+              {"reference": [1008, 3600.71], "frame": true, "x": true}
+            ],
+            "passed": true
+          },
+          {
+            "white": "W06",
+            "blue": "B06",
+            "reference": [116.2, -68.36, 204.68, 214.16, 235.44, 262.12, 288.44, 314.56, 340.84, 363.4, 347.62, 349.34],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [646, 3393.96], "frame": true, "x": true},
+              {"reference": [958, 3565.02], "frame": true, "x": true}
+            ],
+            "passed": true
+          },
+          {
+            "white": "W07",
+            "blue": "B05",
+            "reference": [
+              -185.08,
+              0.62,
+              -333.24,
+              -353.22,
+              -388.08,
+              -434.6,
+              -490.72,
+              -542.24,
+              -596.22,
+              -639.3,
+              -632.44,
+              -598.18
+            ],
+            "alternating": true,
+            "separated": false,
+            "within": [false, false],
+            "linked": [true, false],
+            "crossings": [
+              {"reference": [883, 3767.29], "frame": false, "x": false},
+              {"reference": [913, 3813.69], "frame": false, "x": false}
+            ],
+            "passed": false
+          },
+          {
+            "white": "W09",
+            "blue": "B07",
+            "reference": [
+              -77.48,
+              71.08,
+              -109.44,
+              -133.0,
+              -150.8,
+              -160.92,
+              -172.4,
+              -180.48,
+              -182.4,
+              -164.96,
+              -153.04,
+              -137.5
+            ],
+            "alternating": true,
+            "separated": true,
+            "within": [true, true],
+            "linked": [true, true],
+            "crossings": [
+              {"reference": [792, 3254.06], "frame": true, "x": true},
+              {"reference": [1041, 3132.56], "frame": true, "x": true}
+            ],
+            "passed": true
+          }
+        ],
+        "passed_pairs": 3,
+        "within_tolerance": 6
+      }
+    }
+  ]
+}
