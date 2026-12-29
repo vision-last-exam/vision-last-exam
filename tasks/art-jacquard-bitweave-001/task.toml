@@ -21,7 +21,7 @@ source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
 image_count = 2
-image_resolution = "1630x700,1240x260"
+image_resolution = "1630x900,1240x260"
 reward_rule = "binary pass/fail {0, 1}: 1 iff all six normalized inscription fields match ground truth and year is integer 1904; malformed input exits 0 with reward 0"
 
 [agent]

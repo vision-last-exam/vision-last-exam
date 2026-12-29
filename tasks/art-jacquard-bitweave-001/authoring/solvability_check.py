@@ -13,7 +13,7 @@ from PIL import Image
 def main():
     task = Path(__file__).resolve().parent.parent
     gt = json.loads((task / 'tests' / 'gt.json').read_text())['fields']
-    for name, expected_size in [('top_inscription.png', (1630, 700)), ('bottom_inscription.png', (1240, 260))]:
+    for name, expected_size in [('top_inscription.png', (1630, 900)), ('bottom_inscription.png', (1240, 260))]:
         p = task / 'environment' / 'assets' / name
         im = Image.open(p).convert('L')
         a = np.asarray(im)

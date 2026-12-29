@@ -6,4 +6,4 @@ The two input PNG crops are derived from a real museum object:
   Open Access status: CC0
 
 Crops were taken from the museum's public 1834 x 3400 print JPEG:
-top_inscription.png = x 100..1730, y 120..820; bottom_inscription.png = x 500..1740, y 3050..3310; original pixels preserved, no synthetic edits. No faces are present in the crops.
+top_inscription.png = x 100..1730, y 80..980; bottom_inscription.png = x 500..1740, y 3050..3310; original pixels preserved, no synthetic edits. No faces are present in the crops.
