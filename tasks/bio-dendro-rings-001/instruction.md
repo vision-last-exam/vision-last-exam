@@ -6,7 +6,7 @@ You are given **12 high-resolution transverse cross-section photographs** of **1
 
 ## Botanical & Imaging Context
 
-- Each cross-section contains concentric annual growth rings radiating outward from an off-center pith to the outer cambium / bark edge, totaling **226 annual rings** across the 12 discs (15 to 23 rings per disc).
+- Each cross-section contains concentric annual growth rings radiating outward from an off-center pith to the outer cambium / bark edge, typically spanning roughly 10 to 30 annual growth rings per disc.
 - Each annual ring consists of a lighter earlywood band followed by a darker latewood band terminating at a sharp latewood-to-earlywood boundary.
 - Real biological artifacts are present across the discs, including branch knots, radial drying cracks/checks, heartwood discoloration, fungal blue-stain streaks, and compressed narrow outer rings near the bark.
 - All 12 discs have unanimous multi-expert dendrochronologist ground truth (2 to 5 independent experts agreed on the exact annual ring count for every disc).
