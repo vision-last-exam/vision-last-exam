@@ -1,0 +1,50 @@
+{
+  "task_id": "med-arthroscopy-chronology-001",
+  "expected_clip_ids": [
+    "clip_a",
+    "clip_b",
+    "clip_c",
+    "clip_d",
+    "clip_e",
+    "clip_f",
+    "clip_g"
+  ],
+  "cases": {
+    "case_01": [
+      "clip_d",
+      "clip_e",
+      "clip_a",
+      "clip_c",
+      "clip_b",
+      "clip_g",
+      "clip_f"
+    ],
+    "case_02": [
+      "clip_g",
+      "clip_f",
+      "clip_c",
+      "clip_a",
+      "clip_b",
+      "clip_d",
+      "clip_e"
+    ],
+    "case_03": [
+      "clip_a",
+      "clip_g",
+      "clip_f",
+      "clip_b",
+      "clip_d",
+      "clip_c",
+      "clip_e"
+    ],
+    "case_04": [
+      "clip_b",
+      "clip_f",
+      "clip_e",
+      "clip_a",
+      "clip_c",
+      "clip_d",
+      "clip_g"
+    ]
+  }
+}

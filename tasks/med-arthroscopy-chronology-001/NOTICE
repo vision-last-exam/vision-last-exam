@@ -1,0 +1,28 @@
+Third-Party Dataset Attribution & License Notice
+================================================
+
+Task ID: med-arthroscopy-chronology-001
+
+Source Dataset:
+  ArthroPhase (ACL27): A Novel Dataset and Method for Phase Recognition in Arthroscopic Video
+  DOI (Dataset): https://doi.org/10.5281/zenodo.14288900
+  DOI (Paper):   https://doi.org/10.1080/24699322.2025.2508144
+  Journal:       Computer Assisted Surgery (Taylor & Francis, 2025)
+  Code Repo:     https://github.com/orthocoder/ArthroPhase
+
+License:
+  Creative Commons Attribution 4.0 International (CC-BY-4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Derivative Modifications Made for This Benchmark Task:
+  - Selected four full-length de-identified intra-articular knee arthroscopic ACL
+    reconstruction recordings (video4.mp4, video8.mp4, video19.mp4, video22.mp4)
+    together with their official surgeon-annotated phase files (video04-phase.txt,
+    video08-phase.txt, video19-phase.txt, video22-phase.txt).
+  - Extracted seven non-overlapping 4.0-second intra-articular clips per surgery
+    (28 clips total), center-cropped to the circular arthroscope field of view,
+    scaled to 512x512 at 12.0 fps (48 frames), stripped of all container metadata
+    and audio tracks (0 audio streams), re-encoded with strict all-intra 1-frame-VBV
+    constant bitrate (CBR) to eliminate file-size and packet-size side-channels,
+    and randomly permuted within each case as clip_a..clip_g.
+  - All clinical frames are strictly intra-articular (zero human faces or patient PII).

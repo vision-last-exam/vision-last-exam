@@ -1,0 +1,262 @@
+{
+  "case_01": {
+    "source_video": "video4.mp4",
+    "phase_file": "video04-phase.txt",
+    "crop": "crop=800:800:240:0",
+    "chronological_order": [
+      "clip_d",
+      "clip_e",
+      "clip_a",
+      "clip_c",
+      "clip_b",
+      "clip_g",
+      "clip_f"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "milestone": "diagnostic_arthroscopy",
+        "phase": "Diagnosis",
+        "start_sec": 239.0,
+        "clip_id": "clip_d"
+      },
+      {
+        "stage": 2,
+        "milestone": "femoral_debridement",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 487.0,
+        "clip_id": "clip_e"
+      },
+      {
+        "stage": 3,
+        "milestone": "femoral_drilling",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 616.0,
+        "clip_id": "clip_a"
+      },
+      {
+        "stage": 4,
+        "milestone": "tibial_aiming_guide",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 721.0,
+        "clip_id": "clip_c"
+      },
+      {
+        "stage": 5,
+        "milestone": "tibial_guide_pin",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 834.0,
+        "clip_id": "clip_b"
+      },
+      {
+        "stage": 6,
+        "milestone": "tibial_cannulated_ream",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 891.0,
+        "clip_id": "clip_g"
+      },
+      {
+        "stage": 7,
+        "milestone": "acl_graft_seating",
+        "phase": "ACLReconstruction",
+        "start_sec": 1188.0,
+        "clip_id": "clip_f"
+      }
+    ]
+  },
+  "case_02": {
+    "source_video": "video8.mp4",
+    "phase_file": "video08-phase.txt",
+    "crop": "crop=800:800:240:0",
+    "chronological_order": [
+      "clip_g",
+      "clip_f",
+      "clip_c",
+      "clip_a",
+      "clip_b",
+      "clip_d",
+      "clip_e"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "milestone": "diagnostic_arthroscopy",
+        "phase": "Diagnosis",
+        "start_sec": 113.0,
+        "clip_id": "clip_g"
+      },
+      {
+        "stage": 2,
+        "milestone": "femoral_debridement",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 503.0,
+        "clip_id": "clip_f"
+      },
+      {
+        "stage": 3,
+        "milestone": "femoral_drilling",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 661.0,
+        "clip_id": "clip_c"
+      },
+      {
+        "stage": 4,
+        "milestone": "tibial_aiming_guide",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 837.0,
+        "clip_id": "clip_a"
+      },
+      {
+        "stage": 5,
+        "milestone": "tibial_guide_pin",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 892.0,
+        "clip_id": "clip_b"
+      },
+      {
+        "stage": 6,
+        "milestone": "tibial_cannulated_ream",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 929.0,
+        "clip_id": "clip_d"
+      },
+      {
+        "stage": 7,
+        "milestone": "acl_graft_seating",
+        "phase": "ACLReconstruction",
+        "start_sec": 1299.0,
+        "clip_id": "clip_e"
+      }
+    ]
+  },
+  "case_03": {
+    "source_video": "video19.mp4",
+    "phase_file": "video19-phase.txt",
+    "crop": "crop=720:720:280:0",
+    "chronological_order": [
+      "clip_a",
+      "clip_g",
+      "clip_f",
+      "clip_b",
+      "clip_d",
+      "clip_c",
+      "clip_e"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "milestone": "diagnostic_arthroscopy",
+        "phase": "Diagnosis",
+        "start_sec": 287.0,
+        "clip_id": "clip_a"
+      },
+      {
+        "stage": 2,
+        "milestone": "femoral_debridement",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 540.0,
+        "clip_id": "clip_g"
+      },
+      {
+        "stage": 3,
+        "milestone": "femoral_drilling",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 578.0,
+        "clip_id": "clip_f"
+      },
+      {
+        "stage": 4,
+        "milestone": "tibial_aiming_guide",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 859.5,
+        "clip_id": "clip_b"
+      },
+      {
+        "stage": 5,
+        "milestone": "tibial_guide_pin",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 949.0,
+        "clip_id": "clip_d"
+      },
+      {
+        "stage": 6,
+        "milestone": "tibial_cannulated_ream",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 1010.0,
+        "clip_id": "clip_c"
+      },
+      {
+        "stage": 7,
+        "milestone": "acl_graft_seating",
+        "phase": "ACLReconstruction",
+        "start_sec": 1304.0,
+        "clip_id": "clip_e"
+      }
+    ]
+  },
+  "case_04": {
+    "source_video": "video22.mp4",
+    "phase_file": "video22-phase.txt",
+    "crop": "crop=720:720:280:0",
+    "chronological_order": [
+      "clip_b",
+      "clip_f",
+      "clip_e",
+      "clip_a",
+      "clip_c",
+      "clip_d",
+      "clip_g"
+    ],
+    "stages": [
+      {
+        "stage": 1,
+        "milestone": "diagnostic_arthroscopy",
+        "phase": "Diagnosis",
+        "start_sec": 212.0,
+        "clip_id": "clip_b"
+      },
+      {
+        "stage": 2,
+        "milestone": "femoral_debridement",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 879.0,
+        "clip_id": "clip_f"
+      },
+      {
+        "stage": 3,
+        "milestone": "femoral_drilling",
+        "phase": "FemoralTunnelCreation",
+        "start_sec": 1230.0,
+        "clip_id": "clip_e"
+      },
+      {
+        "stage": 4,
+        "milestone": "tibial_aiming_guide",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 1418.0,
+        "clip_id": "clip_a"
+      },
+      {
+        "stage": 5,
+        "milestone": "tibial_guide_pin",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 1590.0,
+        "clip_id": "clip_c"
+      },
+      {
+        "stage": 6,
+        "milestone": "tibial_cannulated_ream",
+        "phase": "TibialTunnelCreation",
+        "start_sec": 1777.5,
+        "clip_id": "clip_d"
+      },
+      {
+        "stage": 7,
+        "milestone": "acl_graft_seating",
+        "phase": "ACLReconstruction",
+        "start_sec": 2100.0,
+        "clip_id": "clip_g"
+      }
+    ]
+  }
+}

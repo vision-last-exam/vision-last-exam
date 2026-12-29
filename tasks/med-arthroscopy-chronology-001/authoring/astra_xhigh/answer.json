@@ -1,0 +1,40 @@
+{
+  "cases": {
+    "case_01": [
+      "clip_d",
+      "clip_e",
+      "clip_g",
+      "clip_c",
+      "clip_f",
+      "clip_a",
+      "clip_b"
+    ],
+    "case_02": [
+      "clip_g",
+      "clip_a",
+      "clip_d",
+      "clip_c",
+      "clip_b",
+      "clip_f",
+      "clip_e"
+    ],
+    "case_03": [
+      "clip_a",
+      "clip_b",
+      "clip_c",
+      "clip_g",
+      "clip_d",
+      "clip_f",
+      "clip_e"
+    ],
+    "case_04": [
+      "clip_b",
+      "clip_a",
+      "clip_f",
+      "clip_c",
+      "clip_g",
+      "clip_e",
+      "clip_d"
+    ]
+  }
+}

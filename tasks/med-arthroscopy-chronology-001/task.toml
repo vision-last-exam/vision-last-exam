@@ -1,0 +1,54 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-arthroscopy-chronology-001"
+version = "0.1.0"
+description = "Intra-surgery chronological reconstruction of seven shuffled real-world human knee arthroscopic anterior cruciate ligament (ACL) reconstruction video clips across four independent clinical procedures"
+keywords = [
+    "vle",
+    "superhuman-vision",
+    "clinical-medicine",
+    "orthopedic-surgery",
+    "arthroscopy",
+    "acl-reconstruction",
+    "surgical-chronology",
+    "temporal-causal-reasoning",
+    "silent-video",
+    "D02",
+    "med",
+]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.14288900"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "512x512"
+video_fps = 12
+video_duration_sec = 4
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 4 surgeries exactly reconstruct the true chronological order of all 7 clips (28/28 exact positions; random-guess probability (1/7!)^4 = 1.55e-15)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

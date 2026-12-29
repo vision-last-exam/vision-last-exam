@@ -1,0 +1,487 @@
+{
+  "task_id": "med-arthroscopy-chronology-001",
+  "bitstream_forensics": {
+    "unique_file_sizes": [
+      721859
+    ],
+    "unique_packet_counts": [
+      48
+    ],
+    "unique_pkt_means": [
+      15017.4583
+    ],
+    "unique_pkt_stds": [
+      99.1213
+    ],
+    "unique_durations": [
+      4.0
+    ]
+  },
+  "total_attacks": 42,
+  "attacks_passed_reward_1": 0,
+  "max_position_accuracy": 0.4643,
+  "attacks": [
+    {
+      "category": "0-media",
+      "attack": "identity (clip_a..clip_g)",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "0-media",
+      "attack": "reverse (clip_g..clip_a)",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 5,
+      "total_positions": 28,
+      "position_accuracy": 0.1786,
+      "mean_kendall_tau": -0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "file_size asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "file_size desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "pkt_mean asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "pkt_mean desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "pkt_std asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "pkt_std desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "pkt_max asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "pkt_max desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "duration asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "bitstream",
+      "attack": "duration desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": 0.0714
+    },
+    {
+      "category": "cv_sort",
+      "attack": "brightness asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 7,
+      "total_positions": 28,
+      "position_accuracy": 0.25,
+      "mean_kendall_tau": -0.0952
+    },
+    {
+      "category": "cv_sort",
+      "attack": "brightness desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 6,
+      "total_positions": 28,
+      "position_accuracy": 0.2143,
+      "mean_kendall_tau": 0.0952
+    },
+    {
+      "category": "cv_sort",
+      "attack": "red_diff asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 1,
+      "total_positions": 28,
+      "position_accuracy": 0.0357,
+      "mean_kendall_tau": -0.1667
+    },
+    {
+      "category": "cv_sort",
+      "attack": "red_diff desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 7,
+      "total_positions": 28,
+      "position_accuracy": 0.25,
+      "mean_kendall_tau": 0.1667
+    },
+    {
+      "category": "cv_sort",
+      "attack": "red_ratio asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 2,
+      "total_positions": 28,
+      "position_accuracy": 0.0714,
+      "mean_kendall_tau": -0.381
+    },
+    {
+      "category": "cv_sort",
+      "attack": "red_ratio desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 13,
+      "total_positions": 28,
+      "position_accuracy": 0.4643,
+      "mean_kendall_tau": 0.381
+    },
+    {
+      "category": "cv_sort",
+      "attack": "saturation asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 4,
+      "total_positions": 28,
+      "position_accuracy": 0.1429,
+      "mean_kendall_tau": -0.1905
+    },
+    {
+      "category": "cv_sort",
+      "attack": "saturation desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 8,
+      "total_positions": 28,
+      "position_accuracy": 0.2857,
+      "mean_kendall_tau": 0.1905
+    },
+    {
+      "category": "cv_sort",
+      "attack": "blue_frac asc",
+      "reward": 0,
+      "exact_cases": 1,
+      "total_cases": 4,
+      "exact_positions": 10,
+      "total_positions": 28,
+      "position_accuracy": 0.3571,
+      "mean_kendall_tau": 0.381
+    },
+    {
+      "category": "cv_sort",
+      "attack": "blue_frac desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 7,
+      "total_positions": 28,
+      "position_accuracy": 0.25,
+      "mean_kendall_tau": -0.381
+    },
+    {
+      "category": "cv_sort",
+      "attack": "spec_frac asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 6,
+      "total_positions": 28,
+      "position_accuracy": 0.2143,
+      "mean_kendall_tau": 0.1667
+    },
+    {
+      "category": "cv_sort",
+      "attack": "spec_frac desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 5,
+      "total_positions": 28,
+      "position_accuracy": 0.1786,
+      "mean_kendall_tau": -0.1667
+    },
+    {
+      "category": "cv_sort",
+      "attack": "sharpness asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 5,
+      "total_positions": 28,
+      "position_accuracy": 0.1786,
+      "mean_kendall_tau": 0.3571
+    },
+    {
+      "category": "cv_sort",
+      "attack": "sharpness desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 1,
+      "total_positions": 28,
+      "position_accuracy": 0.0357,
+      "mean_kendall_tau": -0.3571
+    },
+    {
+      "category": "cv_sort",
+      "attack": "edge_dens asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 8,
+      "total_positions": 28,
+      "position_accuracy": 0.2857,
+      "mean_kendall_tau": 0.3333
+    },
+    {
+      "category": "cv_sort",
+      "attack": "edge_dens desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 1,
+      "total_positions": 28,
+      "position_accuracy": 0.0357,
+      "mean_kendall_tau": -0.3333
+    },
+    {
+      "category": "cv_sort",
+      "attack": "flow_mag asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 6,
+      "total_positions": 28,
+      "position_accuracy": 0.2143,
+      "mean_kendall_tau": -0.1905
+    },
+    {
+      "category": "cv_sort",
+      "attack": "flow_mag desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 4,
+      "total_positions": 28,
+      "position_accuracy": 0.1429,
+      "mean_kendall_tau": 0.1905
+    },
+    {
+      "category": "cv_sort",
+      "attack": "temp_diff asc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 6,
+      "total_positions": 28,
+      "position_accuracy": 0.2143,
+      "mean_kendall_tau": -0.1905
+    },
+    {
+      "category": "cv_sort",
+      "attack": "temp_diff desc",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 5,
+      "total_positions": 28,
+      "position_accuracy": 0.1786,
+      "mean_kendall_tau": 0.1905
+    },
+    {
+      "category": "7!_tsp",
+      "attack": "boundary-frame L2 min",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 2,
+      "total_positions": 28,
+      "position_accuracy": 0.0714,
+      "mean_kendall_tau": 0.0476
+    },
+    {
+      "category": "7!_tsp",
+      "attack": "HSV-hist chi2 min",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 5,
+      "total_positions": 28,
+      "position_accuracy": 0.1786,
+      "mean_kendall_tau": -0.0476
+    },
+    {
+      "category": "7!_tsp",
+      "attack": "ORB boundary matches max",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 6,
+      "total_positions": 28,
+      "position_accuracy": 0.2143,
+      "mean_kendall_tau": 0.0476
+    },
+    {
+      "category": "loso_ml",
+      "attack": "LOSO Ridge Reg (rank)",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 8,
+      "total_positions": 28,
+      "position_accuracy": 0.2857,
+      "mean_kendall_tau": 0.2381
+    },
+    {
+      "category": "loso_ml",
+      "attack": "LOSO RF Reg (rank)",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 8,
+      "total_positions": 28,
+      "position_accuracy": 0.2857,
+      "mean_kendall_tau": 0.0476
+    },
+    {
+      "category": "loso_ml",
+      "attack": "LOSO SVR RBF (rank)",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 4,
+      "total_positions": 28,
+      "position_accuracy": 0.1429,
+      "mean_kendall_tau": 0.2143
+    },
+    {
+      "category": "loso_ml",
+      "attack": "LOSO KNN Reg k=3 (rank)",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 4,
+      "total_positions": 28,
+      "position_accuracy": 0.1429,
+      "mean_kendall_tau": 0.2619
+    },
+    {
+      "category": "loso_ml",
+      "attack": "LOSO LogReg + Hungarian",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 7,
+      "total_positions": 28,
+      "position_accuracy": 0.25,
+      "mean_kendall_tau": 0.119
+    },
+    {
+      "category": "loso_ml",
+      "attack": "LOSO RF Clf + Hungarian",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 6,
+      "total_positions": 28,
+      "position_accuracy": 0.2143,
+      "mean_kendall_tau": -0.3095
+    },
+    {
+      "category": "loso_ml",
+      "attack": "LOSO SVC RBF + Hungarian",
+      "reward": 0,
+      "exact_cases": 0,
+      "total_cases": 4,
+      "exact_positions": 3,
+      "total_positions": 28,
+      "position_accuracy": 0.1071,
+      "mean_kendall_tau": -0.119
+    }
+  ]
+}

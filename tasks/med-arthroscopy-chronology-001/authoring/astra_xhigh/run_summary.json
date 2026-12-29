@@ -1,0 +1,57 @@
+{
+  "task_id": "med-arthroscopy-chronology-001",
+  "harness": "harbor 0.31.0 (codex agent, docker sandbox, authoring/ excluded)",
+  "model": "GPT-6.3 Astra (reasoning_effort=xhigh)",
+  "web_search": "disabled (0 web search tool calls)",
+  "total_runtime_sec": 2451.0,
+  "agent_runtime_sec": 2392.0,
+  "exceptions": 0,
+  "trajectory_steps": 122,
+  "tool_call_counts": {
+    "exec": 114,
+    "list_agent_models": 4
+  },
+  "viewed_images_count": 79,
+  "input_tokens": 7517629,
+  "cached_tokens": 7410714,
+  "output_tokens": 32839,
+  "schema_valid": true,
+  "reward": 0,
+  "exact_cases": 0,
+  "total_cases": 4,
+  "exact_positions": 10,
+  "total_positions": 28,
+  "position_accuracy": 0.357143,
+  "mean_kendall_tau": 0.428571,
+  "total_inversions": 24,
+  "per_case": {
+    "case_01": {
+      "exact_match": false,
+      "exact_positions": 3,
+      "total_positions": 7,
+      "kendall_tau": 0.428571,
+      "inversions": 6
+    },
+    "case_02": {
+      "exact_match": false,
+      "exact_positions": 3,
+      "total_positions": 7,
+      "kendall_tau": 0.333333,
+      "inversions": 7
+    },
+    "case_03": {
+      "exact_match": false,
+      "exact_positions": 3,
+      "total_positions": 7,
+      "kendall_tau": 0.428571,
+      "inversions": 6
+    },
+    "case_04": {
+      "exact_match": false,
+      "exact_positions": 1,
+      "total_positions": 7,
+      "kendall_tau": 0.52381,
+      "inversions": 5
+    }
+  }
+}
