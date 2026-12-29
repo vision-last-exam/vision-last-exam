@@ -3,22 +3,22 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/comm-mosaic-script-001"
-version = "0.2.0"
-description = "Recover three independent handwritten lines from pixelated images without language hints."
-keywords = ["vle", "comm", "handwriting", "pixelation", "transcription"]
+version = "0.6.0"
+description = "Recover the original text in three pixelated images."
+keywords = ["vle", "comm", "pixelation", "transcription"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D11 Human Communication"
 capability = "III. Super-Decoding"
 modality = "multi_image"
-source_platform = "Original capture"
-source_id = "three-handwritten-lines"
-source_license = "Original-Capture-CC-BY-4.0"
+source_platform = "Original typesetting from the contributor’s three source texts using Noto Sans CJK SC"
+source_id = "noto-cjk-sc-2.004-three-lines-v6"
+source_license = "CC-BY-4.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 3
-image_resolution = "1200x384 (A, B), 2592x384 (C)"
+image_count = 4
+image_resolution = "720x144 (A), 336x144 (B), 1248x144 (C), 4480x3520 (chart)"
 reward_rule = "Binary. All three lines must match after NFC, casefold, NFC and removal of whitespace and Unicode punctuation. Exact strings scored separately."
 
 [agent]

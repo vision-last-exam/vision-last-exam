@@ -1,0 +1,170 @@
+{
+  "display_cell": 48,
+  "rows": 3,
+  "candidates": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "finer_checks": [
+    {
+      "display": 2,
+      "source": 1,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 4,
+      "source": 2,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 6,
+      "source": 3,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 8,
+      "source": 4,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 12,
+      "source": 6,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 16,
+      "source": 8,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 24,
+      "source": 12,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 24,
+      "source": 13,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    {
+      "display": 24,
+      "source": 14,
+      "first_column_matches": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    }
+  ],
+  "assumptions": "Check which integer square-mean grids fit each PNG, without reading any labels.\n\nAssume white padding to the next complete block on the right\nand bottom, aligned at the upper left, nearest integer (half up) grayscale.\nEach resulting cell is displayed as an integer-sized solid square. Derive\ndisplay and source sizes from the pixels and the author’s 72px strip. Report\nup to two distinct strings per image and candidate. No answer key is used.\n",
+  "witnesses_up_to_two": {
+    "24": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "25": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "26": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "27": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "28": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "29": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "30": {
+      "A": [
+        "中国人不骗中国人"
+      ],
+      "B": [
+        "S L A I"
+      ],
+      "C": [
+        "Attention is all you need."
+      ]
+    },
+    "31": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "32": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "33": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "34": {
+      "A": [],
+      "B": [],
+      "C": []
+    },
+    "35": {
+      "A": [],
+      "B": [],
+      "C": []
+    }
+  }
+}

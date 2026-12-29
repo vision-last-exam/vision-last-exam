@@ -1,69 +1,138 @@
-"""Measure the three pixel grids without reading answers, labels or source photos."""
+"""Certify global transcription margins and locate the cells excluding rivals.
 
-import hashlib
+Use only public assets to infer the labels. Read the answer key afterwards
+to cross-check the recovered strings and reproduce the recorded render.
+"""
 import json
-from itertools import groupby
+import sys
 from pathlib import Path
 
+import numpy as np
 from PIL import Image
 
-ASSETS = Path(__file__).resolve().parents[1]/"environment/assets"
-WIDTHS = {"A": 25, "B": 25, "C": 54}
+import render
+
+ROOT = Path(__file__).resolve().parents[1]
+ASSETS = ROOT/"environment/assets"
+sys.path.insert(0, str(ROOT/"solution"))
+import solve
+
+# Each string is a competing reading, not an extra solver input. For each
+# one optimize *all* permitted placements, including different line origins.
+RIVALS = {
+    "A": ["中国人不骗中国入", "中国人不欺中国人"],
+    "B": ["S L 4.I", "S L A 1", "S L A l"],
+    "C": ["Attention is oll you need.", "Attention is all you need"],
+}
 
 
-def groups(values, cutoff, max_gap=0):
-    indices = (i for i, value in enumerate(values) if value >= cutoff)
-    runs = []
-    for _, group in groupby(enumerate(indices), key=lambda item: item[1] - item[0]):
-        xs = [i for _, i in group]
-        if runs and xs[0] - runs[-1][1] - 1 <= max_gap:
-            runs[-1][1] = xs[-1]
-        else:
-            runs.append([xs[0], xs[-1]])
-    return runs
+def fit(text, target, glyphs):
+    """Minimize peak grayscale error over the layouts of this particular text."""
+    chars = text.replace(" ", "")
+    spaces = [int(text[i+1] == " ") for i in range(len(text)-1) if text[i] != " "]
+    W = len(target)*30
+    best = (256, None)
+    for top in range(9):
+        # A key is the next glyph position and the unrounded ink already
+        # present in its first column. Keep the minimum cost prefix per key.
+        states = {(x, (0, 0, 0)): (0, x, ()) for x in range(24)}
+        for n, ch in enumerate(chars):
+            tile = glyphs[ch]
+            w = tile.shape[1]
+            # Independent white-canvas placement, with no solver tables.
+            raw = np.full((90, 120), 255, np.int32)
+            phases = {}
+            following = {}
+            for (x, tail), (peak, start, gaps) in states.items():
+                if peak >= best[0] or x+w > W:
+                    continue
+                col, phase = divmod(x, 30)
+                if phase not in phases:
+                    raw.fill(255)
+                    raw[top:top+64, phase:phase+w] = tile
+                    phases[phase] = (255-raw).reshape(3, 30, 4, 30).sum((1, 3)).T
+                ink = phases[phase].copy()
+                ink[0] += tail
+                k = min(4, len(target)-col)
+                errors = np.abs((ink[:k]+449)//900-target[col:col+k]).max(axis=1)
+                running = np.maximum.accumulate(errors)
+                if n == len(chars)-1:
+                    if x+w > W-30:
+                        score = max(peak, int(running[-1]))
+                        if score < best[0]:
+                            best = score, dict(left=start, top=top, gaps=list(gaps))
+                    continue
+                for g in range(7, 14):
+                    nxt = x + max(24, w+g) + 24*spaces[n]
+                    if nxt >= W:
+                        break
+                    count = nxt//30-col
+                    score = max(peak, int(running[count-1])) if count else peak
+                    if score >= best[0]:
+                        continue
+                    carry = tuple(ink[count]) if count < 4 else (0, 0, 0)
+                    key = (nxt, carry)
+                    candidate = (score, start, gaps+(g,))
+                    if key not in following or candidate < following[key]:
+                        following[key] = candidate
+            states = following
+    distance, layout = best
+    assert layout is not None
+    observed = 255-target.T
+    other = render.compose(glyphs, text, **layout)
+    delta = np.abs(observed-other)
+    assert int(delta.max()) == distance > 0
+    peaks = [dict(row=int(r), column=int(c), observed=int(observed[r, c]),
+                  alternative=int(other[r, c])) for r, c in zip(*np.where(delta == distance))]
+    return dict(text=text, distance=distance, peak_cells=peaks, layout=layout,
+                differing_cells=int(np.count_nonzero(delta)))
 
 
-def measure(key, cols):
-    path = ASSETS/(key + ".png")
-    data = path.read_bytes()
-    offset = 8
-    while offset < len(data):
-        length = int.from_bytes(data[offset:offset+4], "big")
-        assert data[offset+4:offset+8] in {b"IHDR", b"IDAT", b"IEND"}
-        offset += 12 + length
-    assert offset == len(data)
-    with Image.open(path) as source:
-        assert source.format == "PNG" and source.size == (48*cols, 384)
-        im = source.convert("RGBA")
-    grid = []
-    for row in range(8):
-        line = []
-        for col in range(cols):
-            x, y = col * 48, row * 48
-            tile = im.crop((x,y,x+48,y+48))
-            assert all(lo == hi for lo, hi in tile.getextrema())
-            r, g, b, a = tile.getpixel((0,0))
-            assert a == 255
-            line.append(0.299*r + 0.587*g + 0.114*b)
-        grid.append(line)
-    # A linear paper-brightness estimate between the top and bottom margins.
-    deficits = [[((7-y)*grid[0][x] + y*grid[7][x])/7 - grid[y][x]
-                 for x in range(cols)] for y in range(8)]
-    profile = [max(column) for column in zip(*deficits)]
-    return {
-        "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data),
-        "grid": [cols, 8],
-        "peak_darkness": [round(v, 2) for v in profile],
-        "column_groups": {str(k): groups(profile,k) for k in (4, 6, 8, 10, 12)},
-        "groups_allowing_one_column_gap": {
-            str(k): groups(profile, k, max_gap=1) for k in (4, 6, 8, 10, 12)
-        },
-        "cells_at_threshold_8": [
-            "".join("#" if value >= 8 else "." for value in row) for row in deficits
-        ],
-    }
+def main():
+    exact = solve.decode(ASSETS)
+    result = solve.unique(exact)
+    assert result == json.loads((ROOT/"tests/gt.json").read_bytes())
+    layout = json.loads((ROOT/"authoring/layout.json").read_bytes())
+    glyphs = render.extract(Image.open(ASSETS/"chart.png"))
+    assert len({tile.tobytes() for tile in glyphs.values()}) == len(glyphs) == 3849
+    evidence = {}
+    for name, label in result.items():
+        target = solve.grid(ASSETS/(name+".png"))
+        replay = render.compose(glyphs, label, **layout[name])
+        assert np.array_equal(replay, 255-target.T)
+        rivals = [fit(text, target, glyphs) for text in RIVALS[name]]
+        margin = min(r["distance"] for r in rivals)
+        # The exhaustive search gave uniqueness at zero. A unit-error
+        # witness attains the smallest nonzero distance on an integer grid.
+        assert margin == 1
+        evidence[name] = dict(grid_columns=len(target), text=label,
+                              exact_states=sum(n for _, n in exact[name].values()),
+                              min_peak_error=margin, alternatives=rivals)
+        if name == "B":
+            def total(text):
+                return sum(int((255-glyphs[c]).sum()) for c in text if c != " ")/900
+
+            # Move the final glyph to a shared legal origin x=188.
+            # At the original x=194 the digit would require an extra block.
+            shared = dict(left=11, top=3, gaps=[11, 9, 7])
+            variants = [label, label.replace("I", "1"), label.replace("I", "l")]
+            samples = {}
+            for text in variants:
+                alternate = render.compose(glyphs, text, **shared)
+                assert alternate.shape == replay.shape
+                if text == label:
+                    assert np.array_equal(alternate, replay)
+                samples[text] = dict(
+                    ink=total(text), final_width=glyphs[text[-1]].shape[1],
+                    last_column=alternate[:, -1].tolist(),
+                )
+            assert total(variants[1]) > target.sum() + target.size/2
+            evidence[name]["ink_check"] = dict(
+                observed=int(target.sum()), max_rounding_error=target.size/2,
+                shared_layout=shared, readings=samples,
+            )
+    print(json.dumps(evidence, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":
-    assert {p.name for p in ASSETS.iterdir()} == {k+".png" for k in WIDTHS}
-    print(json.dumps({k: measure(k,w) for k,w in WIDTHS.items()}, indent=2))
+    main()
