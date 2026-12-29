@@ -2,8 +2,8 @@
 """Solvability check for art-halftone-screen-001.
 
 Reads the committed real scan, computes the 2D Fourier magnitude of the
-grayscale luminance, locates the dominant first-quadrant halftone lattice peak
-in 0.30-0.55 cycles/px, refines it by sub-pixel centroid, and verifies the
+grayscale luminance, locates the global strongest halftone lattice peak
+in 0.30-0.55 cycles/px across the full frequency plane (no quadrant restriction), refines it by sub-pixel centroid, and verifies the
 recovered frequency/angle against tests/gt.json and stated tolerances.
 """
 import json
@@ -24,7 +24,7 @@ def measure(img: np.ndarray):
     fy = (np.arange(h) - cy)[:, None] / h
     fx = (np.arange(w) - cx)[None, :] / w
     rad = np.hypot(fy, fx)
-    mask = (fy > 0) & (fx > 0) & (rad > 0.30) & (rad < 0.55)
+    mask = (rad > 0.30) & (rad < 0.55)
     idx = np.unravel_index(np.argmax(np.where(mask, F, -1)), F.shape)
     y0, y1 = idx[0] - 4, idx[0] + 5
     x0, x1 = idx[1] - 4, idx[1] + 5

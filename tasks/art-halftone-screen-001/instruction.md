@@ -4,8 +4,8 @@
 
 The printed area is reproduced with a regular halftone dot screen. Its fine periodic structure appears in the grayscale pixel values as a spatial lattice; the portrait content itself is not the target signal. Estimate two parameters of that halftone screen from the full image:
 
-1. `frequency_cycles_per_1000px`: spatial-frequency magnitude of the dominant fundamental reciprocal-lattice peak of the halftone screen, expressed in cycles per 1000 pixels.
-2. `angle_deg`: orientation of that reciprocal-lattice vector measured from the +x axis toward +y, in degrees, reduced modulo 90° into `[0, 90)`. Angles that differ by a multiple of 90° describe the same screen orientation and are treated as equivalent.
+1. `frequency_cycles_per_1000px`: spatial-frequency magnitude of the **strongest** fundamental reciprocal-lattice peak of the halftone screen, expressed in cycles per 1000 pixels.
+2. `angle_deg`: orientation of that reciprocal-lattice vector measured from the +x axis toward +y, in degrees, reduced modulo 90° into `[0, 90)`. Use the global 2D Fourier magnitude of the Hann-windowed grayscale image across the full frequency plane (not restricted to a single quadrant); angles that differ by a multiple of 90° describe the same screen orientation and are treated as equivalent.
 
 Write `/workspace/answer.json` with this exact schema:
 

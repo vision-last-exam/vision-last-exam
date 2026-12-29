@@ -1,7 +1,7 @@
 {
   "task": "vle/art-halftone-screen-001",
-  "expected_frequency_cycles_per_1000px": 423.1770108224498,
-  "expected_angle_deg": 33.863949530979674,
+  "expected_frequency_cycles_per_1000px": 423.06890165902263,
+  "expected_angle_deg": 32.84426250631442,
   "frequency_tolerance": 2.5,
   "angle_tolerance_deg": 0.5
 }
