@@ -1,0 +1,299 @@
+{
+  "image_size": [
+    512,
+    512
+  ],
+  "normalized_line_pitch_px": 48,
+  "exemplars": [
+    {
+      "scribe_id": "scribe_01",
+      "path": "exemplars/scribe_01.png"
+    },
+    {
+      "scribe_id": "scribe_02",
+      "path": "exemplars/scribe_02.png"
+    },
+    {
+      "scribe_id": "scribe_03",
+      "path": "exemplars/scribe_03.png"
+    },
+    {
+      "scribe_id": "scribe_04",
+      "path": "exemplars/scribe_04.png"
+    },
+    {
+      "scribe_id": "scribe_05",
+      "path": "exemplars/scribe_05.png"
+    },
+    {
+      "scribe_id": "scribe_06",
+      "path": "exemplars/scribe_06.png"
+    },
+    {
+      "scribe_id": "scribe_07",
+      "path": "exemplars/scribe_07.png"
+    },
+    {
+      "scribe_id": "scribe_08",
+      "path": "exemplars/scribe_08.png"
+    },
+    {
+      "scribe_id": "scribe_09",
+      "path": "exemplars/scribe_09.png"
+    },
+    {
+      "scribe_id": "scribe_10",
+      "path": "exemplars/scribe_10.png"
+    },
+    {
+      "scribe_id": "scribe_11",
+      "path": "exemplars/scribe_11.png"
+    },
+    {
+      "scribe_id": "scribe_12",
+      "path": "exemplars/scribe_12.png"
+    },
+    {
+      "scribe_id": "scribe_13",
+      "path": "exemplars/scribe_13.png"
+    },
+    {
+      "scribe_id": "scribe_14",
+      "path": "exemplars/scribe_14.png"
+    },
+    {
+      "scribe_id": "scribe_15",
+      "path": "exemplars/scribe_15.png"
+    },
+    {
+      "scribe_id": "scribe_16",
+      "path": "exemplars/scribe_16.png"
+    },
+    {
+      "scribe_id": "scribe_17",
+      "path": "exemplars/scribe_17.png"
+    },
+    {
+      "scribe_id": "scribe_18",
+      "path": "exemplars/scribe_18.png"
+    },
+    {
+      "scribe_id": "scribe_19",
+      "path": "exemplars/scribe_19.png"
+    },
+    {
+      "scribe_id": "scribe_20",
+      "path": "exemplars/scribe_20.png"
+    },
+    {
+      "scribe_id": "scribe_21",
+      "path": "exemplars/scribe_21.png"
+    },
+    {
+      "scribe_id": "scribe_22",
+      "path": "exemplars/scribe_22.png"
+    },
+    {
+      "scribe_id": "scribe_23",
+      "path": "exemplars/scribe_23.png"
+    },
+    {
+      "scribe_id": "scribe_24",
+      "path": "exemplars/scribe_24.png"
+    },
+    {
+      "scribe_id": "scribe_25",
+      "path": "exemplars/scribe_25.png"
+    },
+    {
+      "scribe_id": "scribe_26",
+      "path": "exemplars/scribe_26.png"
+    },
+    {
+      "scribe_id": "scribe_27",
+      "path": "exemplars/scribe_27.png"
+    },
+    {
+      "scribe_id": "scribe_28",
+      "path": "exemplars/scribe_28.png"
+    },
+    {
+      "scribe_id": "scribe_29",
+      "path": "exemplars/scribe_29.png"
+    },
+    {
+      "scribe_id": "scribe_30",
+      "path": "exemplars/scribe_30.png"
+    },
+    {
+      "scribe_id": "scribe_31",
+      "path": "exemplars/scribe_31.png"
+    },
+    {
+      "scribe_id": "scribe_32",
+      "path": "exemplars/scribe_32.png"
+    },
+    {
+      "scribe_id": "scribe_33",
+      "path": "exemplars/scribe_33.png"
+    },
+    {
+      "scribe_id": "scribe_34",
+      "path": "exemplars/scribe_34.png"
+    },
+    {
+      "scribe_id": "scribe_35",
+      "path": "exemplars/scribe_35.png"
+    },
+    {
+      "scribe_id": "scribe_36",
+      "path": "exemplars/scribe_36.png"
+    }
+  ],
+  "questioned": [
+    {
+      "doc_id": "doc_01",
+      "path": "questioned/doc_01.png"
+    },
+    {
+      "doc_id": "doc_02",
+      "path": "questioned/doc_02.png"
+    },
+    {
+      "doc_id": "doc_03",
+      "path": "questioned/doc_03.png"
+    },
+    {
+      "doc_id": "doc_04",
+      "path": "questioned/doc_04.png"
+    },
+    {
+      "doc_id": "doc_05",
+      "path": "questioned/doc_05.png"
+    },
+    {
+      "doc_id": "doc_06",
+      "path": "questioned/doc_06.png"
+    },
+    {
+      "doc_id": "doc_07",
+      "path": "questioned/doc_07.png"
+    },
+    {
+      "doc_id": "doc_08",
+      "path": "questioned/doc_08.png"
+    },
+    {
+      "doc_id": "doc_09",
+      "path": "questioned/doc_09.png"
+    },
+    {
+      "doc_id": "doc_10",
+      "path": "questioned/doc_10.png"
+    },
+    {
+      "doc_id": "doc_11",
+      "path": "questioned/doc_11.png"
+    },
+    {
+      "doc_id": "doc_12",
+      "path": "questioned/doc_12.png"
+    },
+    {
+      "doc_id": "doc_13",
+      "path": "questioned/doc_13.png"
+    },
+    {
+      "doc_id": "doc_14",
+      "path": "questioned/doc_14.png"
+    },
+    {
+      "doc_id": "doc_15",
+      "path": "questioned/doc_15.png"
+    },
+    {
+      "doc_id": "doc_16",
+      "path": "questioned/doc_16.png"
+    },
+    {
+      "doc_id": "doc_17",
+      "path": "questioned/doc_17.png"
+    },
+    {
+      "doc_id": "doc_18",
+      "path": "questioned/doc_18.png"
+    },
+    {
+      "doc_id": "doc_19",
+      "path": "questioned/doc_19.png"
+    },
+    {
+      "doc_id": "doc_20",
+      "path": "questioned/doc_20.png"
+    },
+    {
+      "doc_id": "doc_21",
+      "path": "questioned/doc_21.png"
+    },
+    {
+      "doc_id": "doc_22",
+      "path": "questioned/doc_22.png"
+    },
+    {
+      "doc_id": "doc_23",
+      "path": "questioned/doc_23.png"
+    },
+    {
+      "doc_id": "doc_24",
+      "path": "questioned/doc_24.png"
+    },
+    {
+      "doc_id": "doc_25",
+      "path": "questioned/doc_25.png"
+    },
+    {
+      "doc_id": "doc_26",
+      "path": "questioned/doc_26.png"
+    },
+    {
+      "doc_id": "doc_27",
+      "path": "questioned/doc_27.png"
+    },
+    {
+      "doc_id": "doc_28",
+      "path": "questioned/doc_28.png"
+    },
+    {
+      "doc_id": "doc_29",
+      "path": "questioned/doc_29.png"
+    },
+    {
+      "doc_id": "doc_30",
+      "path": "questioned/doc_30.png"
+    },
+    {
+      "doc_id": "doc_31",
+      "path": "questioned/doc_31.png"
+    },
+    {
+      "doc_id": "doc_32",
+      "path": "questioned/doc_32.png"
+    },
+    {
+      "doc_id": "doc_33",
+      "path": "questioned/doc_33.png"
+    },
+    {
+      "doc_id": "doc_34",
+      "path": "questioned/doc_34.png"
+    },
+    {
+      "doc_id": "doc_35",
+      "path": "questioned/doc_35.png"
+    },
+    {
+      "doc_id": "doc_36",
+      "path": "questioned/doc_36.png"
+    }
+  ]
+}
