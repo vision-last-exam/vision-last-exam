@@ -1,17 +1,17 @@
-# Polyphonic String-Quintet Sheet-Music to Live Performance Alignment
+# Polyphonic String-Quintet Sheet-Music to Ensemble Performance Alignment
 
 ## Workspace
 
-In `/workspace/`, you are given materials from a single live five-instrument string quintet recording (two violins, two violas, and cello performing the same work throughout, without printed measure numbers):
+In `/workspace/`, you are given materials from a single five-instrument string quintet performance (two violins, two violas, and cello performing the same work throughout; per the URMP recording protocol, individual instrument tracks were recorded against a common synchronization track and composited into a unified ensemble video and mixed audio stream, without printed measure numbers):
 
-- `scores/`: **30 shuffled five-stave sheet-music system images** (`scores/score_01.png` through `scores/score_30.png`), each depicting one consecutive system of the quintet score (from top to bottom: Violin I in treble clef, Violin II in treble clef, Viola I in alto clef, Viola II in alto clef, and Cello in bass clef).
+- `scores/`: **30 shuffled five-stave sheet-music system images** (`scores/score_01.png` through `scores/score_30.png`), each depicting one system of the quintet score (from top to bottom: Violin I in treble clef, Violin II in treble clef, Viola I in alto clef, Viola II in alto clef, and Cello in bass clef).
 - `clips/`: **30 shuffled audio-visual performance clips** (`clips/clip_01.mp4` through `clips/clip_30.mp4`, `640x360`, `29.97 fps`, `48 kHz` audio), each capturing the same five musicians performing one of the 30 score systems.
 
 Each score system in `scores/` corresponds to **exactly one** performance clip in `clips/` (an exact 1-to-1 bijection).
 
 ## Task
 
-Determine the exact 1-to-1 correspondence between every sheet-music system (`score_01` through `score_30`) and the live audio-visual performance clip (`clip_01` through `clip_30`) in which those exact measures are played.
+Determine the exact 1-to-1 correspondence between every sheet-music system (`score_01` through `score_30`) and the performance clip (`clip_01` through `clip_30`) in which those exact measures are played.
 
 ## Output Format
 

@@ -3,8 +3,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/music-quintet-alignment-001"
-version = "0.1.0"
-description = "Align thirty shuffled 5-voice string quintet sheet-music systems (two violins in treble clef, two violas in alto clef, cello in bass clef) to their exact corresponding live audio-visual performance clips."
+version = "0.1.1"
+description = "Align thirty shuffled 5-voice string quintet sheet-music systems (two violins in treble clef, two violas in alto clef, cello in bass clef) to their exact corresponding URMP ensemble performance excerpts."
 keywords = ["vle", "music", "acoustics", "sheet music", "string quintet", "optical music recognition", "audio-visual alignment", "super-decoding"]
 
 [metadata]
