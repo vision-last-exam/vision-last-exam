@@ -1,0 +1,72 @@
+{
+  "P01": {"aerial": "A14", "objects": [
+    ["large oak at the left", 300, 419, 993],
+    ["oak with two trunks", 640, 432, 951],
+    ["row of oaks", 870, 391, 909],
+    ["single oak above the broom", 1145, 419, 871],
+    ["near oak at the right edge", 1560, 562, 937]
+  ]},
+  "P02": {"aerial": "A03", "objects": [
+    ["right edge of the oak at the left border", 122, 1492, 985],
+    ["small leaning oak", 250, 1500, 1044],
+    ["big oak", 620, 1526, 1090],
+    ["right edge of the two oaks behind the rocks", 1210, 1598, 1096],
+    ["oak right of the rocks", 1375, 1605, 1106]
+  ]},
+  "P03": {"aerial": "A04", "objects": [
+    ["umbrella-shaped oak", 310, 1606, 1050],
+    ["small oak right of it", 427, 1681, 1065],
+    ["wide oak in the distance", 632, 1829, 1116],
+    ["small round oak", 708, 1763, 1132],
+    ["two oaks behind the crest", 853, 1857, 1197],
+    ["round oak on the crest", 990, 1652, 1161],
+    ["dense oak on the slope", 1397, 1559, 1170]
+  ]},
+  "P04": {"aerial": "A17", "objects": [
+    ["small tree behind the standing rock", 325, 1591, 1164],
+    ["lone small tree on the rise", 425, 1687, 1267],
+    ["large tree behind the bare one", 675, 1539, 1195],
+    ["round tree", 940, 1458, 1134],
+    ["dark boulder beside it", 1080, 1451, 1144],
+    ["far bush", 1110, 1526, 1385],
+    ["wide bush", 1195, 1486, 1334],
+    ["young tree in the grass", 1410, 1414, 1126]
+  ]},
+  "P05": {"aerial": "A07", "objects": [
+    ["tree behind the rock pile", 285, 1466, 998],
+    ["trunk left of the big tree", 460, 1401, 750],
+    ["big tree", 610, 1393, 696],
+    ["tree right of the car", 980, 1273, 894],
+    ["next tree to the right", 1150, 1218, 908],
+    ["left tree of the pair", 1330, 1239, 802],
+    ["right tree of the pair", 1440, 1237, 771]
+  ]},
+  "P06": {"aerial": "A20", "objects": [
+    ["first oak right of the fence", 410, 402, 1458],
+    ["oak beside it", 562, 415, 1418],
+    ["widest oak", 733, 498, 1417],
+    ["lower oak in front", 885, 546, 1411],
+    ["oak behind it", 962, 387, 1239],
+    ["round oak further back", 1222, 356, 1043],
+    ["oak at the right", 1430, 590, 1276]
+  ]},
+  "P07": {"aerial": "A16", "objects": [
+    ["left edge of the trees on the hill", 245, 1408, 1566],
+    ["right edge of the trees on the hill", 550, 1352, 1666],
+    ["bush behind the wall", 775, 957, 1431],
+    ["tree beside the hut", 1075, 1042, 1631],
+    ["hut", 1092, 1093, 1708],
+    ["half-dead tree at the wall", 1290, 917, 1477],
+    ["oak behind the wall", 1525, 922, 1591]
+  ]},
+  "P08": {"aerial": "A10", "objects": [
+    ["big oak at the left", 282, 709, 923],
+    ["far pair of oaks", 643, 743, 1426],
+    ["oak behind the next one", 818, 665, 1347],
+    ["wide oak in the middle", 944, 620, 1146],
+    ["oaks behind it", 1050, 563, 1314],
+    ["round oak", 1168, 553, 1166],
+    ["spreading oak", 1388, 502, 1118],
+    ["oak at the right edge", 1540, 527, 1016]
+  ]}
+}
