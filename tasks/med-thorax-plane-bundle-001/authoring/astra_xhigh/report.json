@@ -1,0 +1,11 @@
+{
+  "reward": 0,
+  "tolerance_deg": 5.0,
+  "bundles_exact": 0,
+  "bundles_total": 4,
+  "pairs_within_tol": 0,
+  "pairs_total": 24,
+  "max_angle_err_deg": null,
+  "mean_angle_err_deg": null,
+  "error": "invalid_submission: missing file: /workspace/answer.json"
+}

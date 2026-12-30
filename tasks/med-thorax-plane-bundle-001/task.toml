@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/med-thorax-plane-bundle-001"
+version = "0.1.0"
+description = "Reconstruct 4 patient-specific 3D tetrahedral bundles and all 24 signed pairwise dihedral angles (in [0, 180] deg, within +-5.0 deg) from 16 shuffled, independently SO(2)-rotated, multi-window double-oblique thoracic CT slices (zero 3D volume provided)."
+keywords = ["medical-imaging", "thoracic-ct", "3d-geometry", "cross-plane", "dihedral-angle", "spherical-trigonometry", "multi-window", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+image_count = 16
+image_resolution = "224x224"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "Zenodo (TotalSegmentator v2)"
+source_id = "10.5281/zenodo.10047292"
+source_license = "CC-BY-4.0"
+reward_rule = "Binary reward=1 iff all 4/4 patient 4-slice bundles match the exact ground-truth partition AND all 24/24 pairwise signed dihedral angles in [0, 180] deg are within <= 5.0 deg absolute error; otherwise reward=0."
+
+[verifier]
+timeout_sec = 180.0
+
+[agent]
+timeout_sec = 5400.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+network_mode = "public"
+workdir = "/workspace"

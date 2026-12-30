@@ -1,0 +1,12 @@
+{
+  "reward": 1,
+  "tolerance_deg": 5.0,
+  "bundles_exact": 4,
+  "bundles_total": 4,
+  "pairs_within_tol": 24,
+  "pairs_total": 24,
+  "max_angle_err_deg": 0.603,
+  "mean_angle_err_deg": 0.1492,
+  "error": null,
+  "co_bundle_pairs_correct": 24
+}
