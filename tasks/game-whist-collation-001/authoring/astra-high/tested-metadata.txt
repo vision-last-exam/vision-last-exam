@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/game-cubie-telemetry-001"
+version = "9.0.0"
+description = "Reassemble an archival duplicate-whist match, cross-index the two plays of every deal and audit its changing team lead."
+keywords = ["duplicate whist", "history of games", "card play", "collation", "state tracking"]
+
+[metadata]
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+audio_removed = true
+face_policy = "strict_zero_face"
+image_count = 323
+image_resolution = "704x1744, 704x3488, 704x2616 and 1868x124"
+source_platform = "Internet Archive, New York Public Library, digitized by Google"
+source_id = "proceedingsamer00leaggoog"
+source_license = "Public Domain (United States, 1894)"
+reward_rule = "Binary exact agreement on all packet assignments, trick links by seat, winning cards, and cumulative balances."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 90

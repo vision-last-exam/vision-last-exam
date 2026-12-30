@@ -1,0 +1,1179 @@
+{
+  "correct": 6,
+  "total": 35,
+  "whole": false,
+  "by_field": {
+    "packets": 245,
+    "links": 1820,
+    "captures": 884,
+    "balance": 6
+  },
+  "possible": {
+    "packets": 245,
+    "links": 1820,
+    "captures": 910,
+    "balance": 35
+  },
+  "all_fields": 2955,
+  "required_fields": 3010,
+  "details": [
+    {
+      "board": 7,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 8,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          25,
+          26
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "DA",
+            "DK",
+            "S6",
+            "SK",
+            "S7",
+            "SA",
+            "HQ",
+            "CQ",
+            "S9",
+            "HA",
+            "CA",
+            "SQ",
+            "ST"
+          ],
+          [
+            "DA",
+            "HK",
+            "SQ",
+            "DK",
+            "HQ",
+            "S4",
+            "SA",
+            "SK",
+            "S6",
+            "HA",
+            "S9",
+            "HT",
+            "H9"
+          ]
+        ],
+        "balance": 4
+      },
+      "returned": {
+        "captures": [
+          [
+            "DA",
+            "DK",
+            "S6",
+            "SK",
+            "S7",
+            "SA",
+            "HQ",
+            "CQ",
+            "S9",
+            "HA",
+            "CA",
+            "SQ",
+            "ST"
+          ],
+          [
+            "DA",
+            "HK",
+            "SQ",
+            "DK",
+            "HQ",
+            "S4",
+            "SA",
+            "SK",
+            "S6",
+            "HA",
+            "S9",
+            "H9",
+            "H8"
+          ]
+        ],
+        "balance": 3
+      }
+    },
+    {
+      "board": 9,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          6,
+          26
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "CA",
+            "CJ",
+            "CK",
+            "HK",
+            "HA",
+            "HT",
+            "S3",
+            "SQ",
+            "DA",
+            "DK",
+            "S8",
+            "SA",
+            "S7"
+          ],
+          [
+            "CA",
+            "SA",
+            "SK",
+            "DK",
+            "SQ",
+            "HK",
+            "CJ",
+            "CK",
+            "HQ",
+            "DA",
+            "S7",
+            "HA",
+            "HT"
+          ]
+        ],
+        "balance": 5
+      },
+      "returned": {
+        "captures": [
+          [
+            "CA",
+            "CJ",
+            "CK",
+            "HK",
+            "HA",
+            "H9",
+            "S3",
+            "SQ",
+            "DA",
+            "DK",
+            "S8",
+            "SA",
+            "S7"
+          ],
+          [
+            "CA",
+            "SA",
+            "SK",
+            "DK",
+            "SQ",
+            "HK",
+            "CJ",
+            "CK",
+            "HQ",
+            "DA",
+            "S7",
+            "HA",
+            "H9"
+          ]
+        ],
+        "balance": 4
+      }
+    },
+    {
+      "board": 10,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          24
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "HK",
+            "DK",
+            "SK",
+            "SA",
+            "D4",
+            "DA",
+            "CK",
+            "DJ",
+            "DQ",
+            "D3",
+            "CA",
+            "CJ",
+            "D2"
+          ],
+          [
+            "HK",
+            "DK",
+            "D3",
+            "DA",
+            "SA",
+            "SQ",
+            "D7",
+            "D9",
+            "DJ",
+            "CK",
+            "HT",
+            "H7",
+            "D2"
+          ]
+        ],
+        "balance": 6
+      },
+      "returned": {
+        "captures": [
+          [
+            "HK",
+            "DK",
+            "SK",
+            "SA",
+            "D4",
+            "DA",
+            "CK",
+            "DJ",
+            "DQ",
+            "D3",
+            "CA",
+            "CJ",
+            "D2"
+          ],
+          [
+            "HK",
+            "DK",
+            "D3",
+            "DA",
+            "SA",
+            "SQ",
+            "D7",
+            "D9",
+            "DJ",
+            "CK",
+            "H9",
+            "H7",
+            "D2"
+          ]
+        ],
+        "balance": 5
+      }
+    },
+    {
+      "board": 11,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 6
+      },
+      "returned": {
+        "balance": 5
+      }
+    },
+    {
+      "board": 12,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 6
+      },
+      "returned": {
+        "balance": 5
+      }
+    },
+    {
+      "board": 13,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          6,
+          7
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "DA",
+            "DK",
+            "CQ",
+            "HK",
+            "HA",
+            "HT",
+            "H8",
+            "CA",
+            "SQ",
+            "S2",
+            "SK",
+            "S8",
+            "SA"
+          ],
+          [
+            "DA",
+            "DK",
+            "CQ",
+            "HK",
+            "SQ",
+            "HA",
+            "S8",
+            "SA",
+            "DQ",
+            "SK",
+            "SJ",
+            "D2",
+            "D6"
+          ]
+        ],
+        "balance": 6
+      },
+      "returned": {
+        "captures": [
+          [
+            "DA",
+            "DK",
+            "CQ",
+            "HK",
+            "HA",
+            "H9",
+            "HT",
+            "CA",
+            "SQ",
+            "S2",
+            "SK",
+            "S8",
+            "SA"
+          ],
+          [
+            "DA",
+            "DK",
+            "CQ",
+            "HK",
+            "SQ",
+            "HA",
+            "S8",
+            "SA",
+            "DQ",
+            "SK",
+            "SJ",
+            "D2",
+            "D6"
+          ]
+        ],
+        "balance": 5
+      }
+    },
+    {
+      "board": 14,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 5
+      },
+      "returned": {
+        "balance": 4
+      }
+    },
+    {
+      "board": 15,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 6
+      },
+      "returned": {
+        "balance": 5
+      }
+    },
+    {
+      "board": 16,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 5
+      },
+      "returned": {
+        "balance": 4
+      }
+    },
+    {
+      "board": 17,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          11,
+          22,
+          23
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "CA",
+            "HK",
+            "HQ",
+            "S6",
+            "SQ",
+            "SK",
+            "DK",
+            "DA",
+            "S7",
+            "S9",
+            "H9",
+            "S4",
+            "SA"
+          ],
+          [
+            "CA",
+            "HK",
+            "HQ",
+            "S2",
+            "S3",
+            "SQ",
+            "SK",
+            "S9",
+            "HT",
+            "H9",
+            "DA",
+            "SA",
+            "ST"
+          ]
+        ],
+        "balance": 5
+      },
+      "returned": {
+        "captures": [
+          [
+            "CA",
+            "HK",
+            "HQ",
+            "S6",
+            "SQ",
+            "SK",
+            "DK",
+            "DA",
+            "S7",
+            "S9",
+            "H8",
+            "S4",
+            "SA"
+          ],
+          [
+            "CA",
+            "HK",
+            "HQ",
+            "S2",
+            "S3",
+            "SQ",
+            "SK",
+            "S9",
+            "H9",
+            "H8",
+            "DA",
+            "SA",
+            "ST"
+          ]
+        ],
+        "balance": 4
+      }
+    },
+    {
+      "board": 18,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 1
+      },
+      "returned": {
+        "balance": 0
+      }
+    },
+    {
+      "board": 19,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          6,
+          11,
+          12,
+          16,
+          24
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "DK",
+            "SK",
+            "CK",
+            "HA",
+            "CA",
+            "H9",
+            "SA",
+            "H2",
+            "CQ",
+            "HK",
+            "H8",
+            "HT",
+            "HJ"
+          ],
+          [
+            "DK",
+            "SK",
+            "H9",
+            "CK",
+            "DA",
+            "CA",
+            "HQ",
+            "SA",
+            "HA",
+            "HK",
+            "HT",
+            "HJ",
+            "CT"
+          ]
+        ],
+        "balance": 3
+      },
+      "returned": {
+        "captures": [
+          [
+            "DK",
+            "SK",
+            "CK",
+            "HA",
+            "CA",
+            "H8",
+            "SA",
+            "H2",
+            "CQ",
+            "HK",
+            "HT",
+            "H9",
+            "HJ"
+          ],
+          [
+            "DK",
+            "SK",
+            "H8",
+            "CK",
+            "DA",
+            "CA",
+            "HQ",
+            "SA",
+            "HA",
+            "HK",
+            "H9",
+            "HJ",
+            "CT"
+          ]
+        ],
+        "balance": 2
+      }
+    },
+    {
+      "board": 20,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 21,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 22,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 23,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 24,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 2
+      },
+      "returned": {
+        "balance": 1
+      }
+    },
+    {
+      "board": 25,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          23
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "CK",
+            "CA",
+            "CJ",
+            "DQ",
+            "DA",
+            "HJ",
+            "SJ",
+            "HA",
+            "HQ",
+            "SQ",
+            "H5",
+            "SA",
+            "HK"
+          ],
+          [
+            "CK",
+            "CA",
+            "CJ",
+            "HA",
+            "HJ",
+            "HQ",
+            "SJ",
+            "DQ",
+            "DK",
+            "H9",
+            "SA",
+            "H4",
+            "HK"
+          ]
+        ],
+        "balance": 2
+      },
+      "returned": {
+        "captures": [
+          [
+            "CK",
+            "CA",
+            "CJ",
+            "DQ",
+            "DA",
+            "HJ",
+            "SJ",
+            "HA",
+            "HQ",
+            "SQ",
+            "H5",
+            "SA",
+            "HK"
+          ],
+          [
+            "CK",
+            "CA",
+            "CJ",
+            "HA",
+            "HJ",
+            "HQ",
+            "SJ",
+            "DQ",
+            "DK",
+            "H8",
+            "SA",
+            "H4",
+            "HK"
+          ]
+        ],
+        "balance": 1
+      }
+    },
+    {
+      "board": 26,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          7,
+          17,
+          21
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "DK",
+            "SQ",
+            "SA",
+            "HK",
+            "HA",
+            "HQ",
+            "HT",
+            "DJ",
+            "CQ",
+            "DA",
+            "DQ",
+            "HJ",
+            "CA"
+          ],
+          [
+            "DK",
+            "SQ",
+            "CQ",
+            "H9",
+            "HK",
+            "SA",
+            "HA",
+            "HT",
+            "DJ",
+            "CT",
+            "CA",
+            "CJ",
+            "HJ"
+          ]
+        ],
+        "balance": 2
+      },
+      "returned": {
+        "captures": [
+          [
+            "DK",
+            "SQ",
+            "SA",
+            "HK",
+            "HA",
+            "HQ",
+            "H9",
+            "DJ",
+            "CQ",
+            "DA",
+            "DQ",
+            "HJ",
+            "CA"
+          ],
+          [
+            "DK",
+            "SQ",
+            "CQ",
+            "H8",
+            "HK",
+            "SA",
+            "HA",
+            "H9",
+            "DJ",
+            "CT",
+            "CA",
+            "CJ",
+            "HJ"
+          ]
+        ],
+        "balance": 1
+      }
+    },
+    {
+      "board": 27,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          25
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "HA",
+            "HK",
+            "CQ",
+            "DA",
+            "S7",
+            "ST",
+            "SJ",
+            "CA",
+            "SQ",
+            "S6",
+            "S5",
+            "SK",
+            "SA"
+          ],
+          [
+            "HA",
+            "HK",
+            "CQ",
+            "DA",
+            "S7",
+            "ST",
+            "DQ",
+            "CA",
+            "SA",
+            "SK",
+            "SQ",
+            "H8",
+            "S3"
+          ]
+        ],
+        "balance": 2
+      },
+      "returned": {
+        "captures": [
+          [
+            "HA",
+            "HK",
+            "CQ",
+            "DA",
+            "S7",
+            "ST",
+            "SJ",
+            "CA",
+            "SQ",
+            "S6",
+            "S5",
+            "SK",
+            "SA"
+          ],
+          [
+            "HA",
+            "HK",
+            "CQ",
+            "DA",
+            "S7",
+            "ST",
+            "DQ",
+            "CA",
+            "SA",
+            "SK",
+            "SQ",
+            "HT",
+            "S3"
+          ]
+        ],
+        "balance": 1
+      }
+    },
+    {
+      "board": 28,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          9,
+          22,
+          24
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "CA",
+            "DA",
+            "H2",
+            "SA",
+            "CQ",
+            "H6",
+            "H5",
+            "HJ",
+            "HT",
+            "HA",
+            "HQ",
+            "H7",
+            "HK"
+          ],
+          [
+            "CA",
+            "DA",
+            "SA",
+            "H6",
+            "H5",
+            "CQ",
+            "CK",
+            "HK",
+            "H9",
+            "HA",
+            "HT",
+            "HQ",
+            "C2"
+          ]
+        ],
+        "balance": 3
+      },
+      "returned": {
+        "captures": [
+          [
+            "CA",
+            "DA",
+            "H2",
+            "SA",
+            "CQ",
+            "H6",
+            "H5",
+            "HJ",
+            "H9",
+            "HA",
+            "HQ",
+            "H7",
+            "HK"
+          ],
+          [
+            "CA",
+            "DA",
+            "SA",
+            "H6",
+            "H5",
+            "CQ",
+            "CK",
+            "HK",
+            "H8",
+            "HA",
+            "H9",
+            "HQ",
+            "C2"
+          ]
+        ],
+        "balance": 2
+      }
+    },
+    {
+      "board": 29,
+      "wrong_one_based_flat_index": {
+        "captures": [
+          8,
+          22,
+          26
+        ],
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "captures": [
+          [
+            "CQ",
+            "H7",
+            "DA",
+            "SK",
+            "SQ",
+            "SA",
+            "DQ",
+            "HT",
+            "HA",
+            "CJ",
+            "HJ",
+            "HK",
+            "HQ"
+          ],
+          [
+            "CQ",
+            "H7",
+            "DQ",
+            "SQ",
+            "SK",
+            "SA",
+            "DA",
+            "HK",
+            "HT",
+            "HQ",
+            "H6",
+            "HA",
+            "H9"
+          ]
+        ],
+        "balance": 3
+      },
+      "returned": {
+        "captures": [
+          [
+            "CQ",
+            "H7",
+            "DA",
+            "SK",
+            "SQ",
+            "SA",
+            "DQ",
+            "H9",
+            "HA",
+            "CJ",
+            "HJ",
+            "HK",
+            "HQ"
+          ],
+          [
+            "CQ",
+            "H7",
+            "DQ",
+            "SQ",
+            "SK",
+            "SA",
+            "DA",
+            "HK",
+            "H9",
+            "HQ",
+            "H6",
+            "HA",
+            "HT"
+          ]
+        ],
+        "balance": 2
+      }
+    },
+    {
+      "board": 30,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 31,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 32,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 33,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 34,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    },
+    {
+      "board": 35,
+      "wrong_one_based_flat_index": {
+        "balance": [
+          1
+        ]
+      },
+      "required": {
+        "balance": 4
+      },
+      "returned": {
+        "balance": 3
+      }
+    }
+  ]
+}

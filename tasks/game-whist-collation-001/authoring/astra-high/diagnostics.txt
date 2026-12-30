@@ -1,0 +1,46 @@
+blur 0.5 minimum correlation 0.6561, minimum lead 0.0327
+blur 1 minimum correlation 0.7132, minimum lead 0.0217
+blur 1.8 minimum correlation 0.7205, minimum lead 0.0107
+ABCD complete-deck combinations 35
+EFGH complete-deck combinations 35
+board trump dealer NS1 NS2 balance
+01      C     E       6   5  +2
+02      C     S       6   7  +1
+03      C     W       2   4  -1
+04      C     N       2   0  +1
+05      D     E       6   3  +4
+06      C     S       5   6  +3
+07      D     W       2   2  +3
+08      S     N       5   5  +3
+09      S     E      10   9  +4
+10      D     S       5   4  +5
+11      C     W       5   5  +5
+12      S     N       5   5  +5
+13      S     E      10  10  +5
+14      S     S       3   4  +4
+15      C     W       7   6  +5
+16      C     N       7   8  +4
+17      S     E       3   3  +4
+18      C     S       6  10  +0
+19      H     W       8   6  +2
+20      D     N       9   8  +3
+21      D     E       6   6  +3
+22      S     S      12  12  +3
+23      D     W       7   7  +3
+24      D     N      10  12  +1
+25      H     E       6   6  +1
+26      H     S       7   7  +1
+27      S     W       8   8  +1
+28      H     N       5   4  +2
+29      H     E       4   4  +2
+30      S     S       6   5  +3
+31      C     W       7   7  +3
+32      D     N       6   6  +3
+33      C     E      10  10  +3
+34      C     S       7   7  +3
+35      D     W       7   7  +3
+output bytes 11571
+blur 0.5 minimum correlation 0.6561, minimum lead 0.0327
+blur 1 minimum correlation 0.7132, minimum lead 0.0217
+blur 1.8 minimum correlation 0.7205, minimum lead 0.0107
+Validated all 910 winning cards, 1820 links and 35 balances.
