@@ -1,0 +1,45 @@
+Third-Party Data and Code Attribution — bio-fpm-pupil-001
+
+The six high-resolution complex biological specimen fields stored in
+authoring/fields_256.npz and used to physically forward-simulate the
+multiplexed coded-LED Fourier Ptychographic Microscopy (mFPM) image stacks
+under environment/assets/ were reconstructed from experimental microscope
+datasets published by:
+
+  Smart Imaging Lab, University of Connecticut
+  Pengming Song and Guoan Zheng (guoan.zheng@uconn.edu)
+  Repository: https://github.com/SmartImagingLabUConn/Fourier-Ptychography
+  Related reference: Song et al. / Chen et al., Biomedical Optics Express
+    16(11), 4701-4715 (2025), DOI: 10.1364/BOE.577400
+  Source files:
+    - Data/blood_aberration.mat    (slide_01, human peripheral blood smear)
+    - Data/bloodsmear_green.mat    (slide_02, human peripheral blood smear)
+    - Data/HE_green.mat            (slide_03, H&E stained histology section)
+    - Data/IHC_green.mat           (slide_04, IHC stained histology section)
+    - Data/MouseKidney_green.mat   (slide_05 & slide_06, disjoint renal fields)
+
+Upstream LICENSE.txt notice (reproduced verbatim per upstream terms):
+---------------------------------------------------------------------
+Copyright (2020): Pengming Song and Guoan Zheng (guoan.zheng@uconn.edu)
+
+This code is distributed under the terms of the GNU General Public
+License 2.0.
+
+Permission to use, copy, modify, and distribute this software for
+any purpose without fee is hereby granted, provided that this entire
+notice is included in all copies of any software which is or includes
+a copy or modification of this software and in all copies of the
+supporting documentation for such software.
+This software is being provided "as is", without any express or
+implied warranty.  In particular, the authors do not make any
+representation or warranty of any kind concerning the merchantability
+of this software or its fitness for any particular purpose."
+---------------------------------------------------------------------
+
+Note on task assets:
+The lossless 16-bit grayscale PNG montages under environment/assets/
+(slide_01.png through slide_06.png) are forward-simulated multiplexed
+coded-LED FPM intensity measurements produced by authoring/generate.py
+from authoring/fields_256.npz under the exact optical parameters specified
+in environment/assets/led_geometry.json, including Poisson photon shot
+noise, Gaussian sensor read noise, and 16-bit unsigned integer quantization.

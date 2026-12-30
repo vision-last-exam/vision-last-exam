@@ -1,0 +1,168 @@
+{
+  "model": "gpt-6.3-astra",
+  "harness": "codex",
+  "reasoning_effort": "xhigh",
+  "web_search_disabled": true,
+  "web_search_calls": 0,
+  "authoring_excluded": true,
+  "exception_info": null,
+  "agent_started_at": "2026-12-30T17:54:11.885227Z",
+  "agent_finished_at": "2026-12-30T19:17:40.717511Z",
+  "harbor_oracle_reward": 1.0,
+  "harbor_nop_reward": 0.0,
+  "usage": {
+    "input_tokens": 20627203,
+    "cached_input_tokens": 20487570,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 57509,
+    "reasoning_output_tokens": 22373
+  },
+  "verifier_report": {
+    "valid_submission": true,
+    "reward": 0,
+    "tolerance_rad": 0.08,
+    "tolerance_theta_deg": 0.5,
+    "passed_slides": 0,
+    "total_slides": 6,
+    "passed_coefficients": 22,
+    "total_coefficients": 36,
+    "passed_thetas": 0,
+    "max_abs_err_rad": 2.39523733,
+    "max_abs_err_theta_deg": 12.07419972,
+    "slides": {
+      "slide_01": {
+        "passed": false,
+        "max_abs_err_rad": 0.06285686,
+        "theta_err_deg": 4.76855571,
+        "theta_passed": false,
+        "mode_errors_rad": {
+          "defocus": 0.02396177,
+          "astig_0": 0.01833645,
+          "astig_45": 0.02058332,
+          "coma_x": 0.00457249,
+          "coma_y": 0.06285686,
+          "spherical": 0.00844105
+        },
+        "mode_passed": {
+          "defocus": true,
+          "astig_0": true,
+          "astig_45": true,
+          "coma_x": true,
+          "coma_y": true,
+          "spherical": true
+        }
+      },
+      "slide_02": {
+        "passed": false,
+        "max_abs_err_rad": 0.16537015,
+        "theta_err_deg": 9.47234879,
+        "theta_passed": false,
+        "mode_errors_rad": {
+          "defocus": 0.07251423,
+          "astig_0": 0.09857474,
+          "astig_45": 0.10713985,
+          "coma_x": 0.16537015,
+          "coma_y": 0.03076415,
+          "spherical": 0.03430198
+        },
+        "mode_passed": {
+          "defocus": true,
+          "astig_0": false,
+          "astig_45": false,
+          "coma_x": false,
+          "coma_y": true,
+          "spherical": true
+        }
+      },
+      "slide_03": {
+        "passed": false,
+        "max_abs_err_rad": 0.31780996,
+        "theta_err_deg": 11.5104805,
+        "theta_passed": false,
+        "mode_errors_rad": {
+          "defocus": 0.10193295,
+          "astig_0": 0.04277839,
+          "astig_45": 0.20242004,
+          "coma_x": 0.17038798,
+          "coma_y": 0.31780996,
+          "spherical": 0.02134166
+        },
+        "mode_passed": {
+          "defocus": false,
+          "astig_0": true,
+          "astig_45": false,
+          "coma_x": false,
+          "coma_y": false,
+          "spherical": true
+        }
+      },
+      "slide_04": {
+        "passed": false,
+        "max_abs_err_rad": 0.13983344,
+        "theta_err_deg": 4.95936901,
+        "theta_passed": false,
+        "mode_errors_rad": {
+          "defocus": 0.03456537,
+          "astig_0": 0.05279509,
+          "astig_45": 0.13983344,
+          "coma_x": 0.06750421,
+          "coma_y": 0.06489116,
+          "spherical": 0.00500561
+        },
+        "mode_passed": {
+          "defocus": true,
+          "astig_0": true,
+          "astig_45": false,
+          "coma_x": true,
+          "coma_y": true,
+          "spherical": true
+        }
+      },
+      "slide_05": {
+        "passed": false,
+        "max_abs_err_rad": 0.13132424,
+        "theta_err_deg": 5.81762972,
+        "theta_passed": false,
+        "mode_errors_rad": {
+          "defocus": 0.01401844,
+          "astig_0": 0.02087167,
+          "astig_45": 0.13132424,
+          "coma_x": 0.06489878,
+          "coma_y": 0.04883924,
+          "spherical": 0.00279361
+        },
+        "mode_passed": {
+          "defocus": true,
+          "astig_0": true,
+          "astig_45": false,
+          "coma_x": true,
+          "coma_y": true,
+          "spherical": true
+        }
+      },
+      "slide_06": {
+        "passed": false,
+        "max_abs_err_rad": 2.39523733,
+        "theta_err_deg": 12.07419972,
+        "theta_passed": false,
+        "mode_errors_rad": {
+          "defocus": 1.84673002,
+          "astig_0": 2.39523733,
+          "astig_45": 0.73260875,
+          "coma_x": 0.24153971,
+          "coma_y": 0.25782415,
+          "spherical": 0.03209278
+        },
+        "mode_passed": {
+          "defocus": false,
+          "astig_0": false,
+          "astig_45": false,
+          "coma_x": false,
+          "coma_y": false,
+          "spherical": true
+        }
+      }
+    },
+    "error": null
+  }
+}
