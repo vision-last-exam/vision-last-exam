@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/art-regatta-restoration-001"
+version = "1.0.0"
+description = "Find the minimum-click restoration of a kinetic ship theatre's reversing clutches and phase collars from an indexing trial and an unordered suite of festival prints."
+keywords = ["automata", "moving paintings", "visual correspondence", "occlusion", "inverse kinematics"]
+
+[metadata]
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+audio_removed = true
+video_resolution = "1440x1008"
+video_fps = 20
+video_duration_sec = 31.0
+face_policy = "strict_zero_face"
+source_platform = "Original 3D cabinet simulation and illustrated portfolio"
+source_id = "regatta-cabinet-half-strokes-v1"
+source_license = "CC-BY-4.0"
+reward_rule = "Exact minimum-cost four phase and direction pairs in mechanical order"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
