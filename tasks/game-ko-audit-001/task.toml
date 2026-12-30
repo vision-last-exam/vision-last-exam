@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-ko-audit-001"
+version = "0.1.0"
+description = "Determine how much of a lost ko ledger can be inferred from a printed 1835 game and its final board."
+keywords = ["vle", "Go", "kifu", "ko", "capture history"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+source_platform = "Internet Archive, Cornell University Library"
+source_id = "cu31924029933714, A. Smith (1908), plate 18 and game VI"
+source_license = "Public Domain, 1908 (see NOTICE)"
+image_count = 2
+image_resolution = "1761x1792, 1761x924"
+reward_rule = "Exact legal reconstruction count, count consistent with the recorded final board and all smallest revealing sets of note IDs."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

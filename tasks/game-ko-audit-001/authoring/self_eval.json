@@ -1,0 +1,75 @@
+{
+  "task": "game-ko-audit-001",
+  "cli": "Codex CLI 0.180.0-alpha.5.1",
+  "airgapped_shell": true,
+  "web_search": 0,
+  "python": "3.12",
+  "isolated_public_inputs": true,
+  "input_digests": {
+    "instruction.md": "600ec4ec23ad3edb0349208b2c70e5368a46a278c9b74567b8aa1df34fbbf2e7",
+    "board.png": "d085e64e6a88a587fc698dd4241779fc67bc4ecae97a86397f6c9e12163d7ea6",
+    "register.png": "a27d8efe35ada034138838bafa3cce9a78e83ab7258884f449adb05f7817d582"
+  },
+  "trials": [
+    {
+      "run": "g1",
+      "model_requested": "gpt-6.3-astra",
+      "reasoning_effort": "high",
+      "started_utc": "Wed Dec 30 11:15:44 UTC 2026",
+      "finished_utc": "Wed Dec 30 11:18:12 UTC 2026",
+      "shell_commands": 10,
+      "image_view_calls": 4,
+      "scipy_version": "1.15.3",
+      "scipy_loader_error_observed": false,
+      "cli_completed_with_answer": true,
+      "inputs_unchanged": true,
+      "metrics": {
+        "histories_correct": true,
+        "keys_correct": true,
+        "matching_correct": true,
+        "reward": 1
+      },
+      "answer_sha256": "01d36b94999cc297ac34495fe922d047b4977c394eb05138eaa3b871c8c47cb4"
+    },
+    {
+      "run": "g2",
+      "model_requested": "gpt-6.1-sol",
+      "reasoning_effort": "high",
+      "started_utc": "Wed Dec 30 11:16:03 UTC 2026",
+      "finished_utc": "Wed Dec 30 11:19:47 UTC 2026",
+      "shell_commands": 11,
+      "image_view_calls": 6,
+      "scipy_version": "1.15.3",
+      "scipy_loader_error_observed": false,
+      "cli_completed_with_answer": true,
+      "inputs_unchanged": true,
+      "metrics": {
+        "histories_correct": true,
+        "keys_correct": true,
+        "matching_correct": true,
+        "reward": 1
+      },
+      "answer_sha256": "efd4aeab672c53b3e9d63be4fae9a8276f01365fd7dacd90fdf0f60f359bede2"
+    },
+    {
+      "run": "g3",
+      "model_requested": "gpt-5.6-luna",
+      "reasoning_effort": "high",
+      "started_utc": "Wed Dec 30 11:19:57 UTC 2026",
+      "finished_utc": "Wed Dec 30 11:47:15 UTC 2026",
+      "shell_commands": 53,
+      "image_view_calls": 100,
+      "scipy_version": "1.15.3",
+      "scipy_loader_error_observed": false,
+      "cli_completed_with_answer": true,
+      "inputs_unchanged": true,
+      "metrics": {
+        "histories_correct": false,
+        "keys_correct": true,
+        "matching_correct": true,
+        "reward": 0
+      },
+      "answer_sha256": "8acc8e26ba1cc0574bd272a6303af8a5fa98160084644f7efb40b2526a3f44a5"
+    }
+  ]
+}
