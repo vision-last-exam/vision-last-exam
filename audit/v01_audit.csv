@@ -63,7 +63,7 @@ geo-petrography-xpl-001,D05 Civil & Earth Sciences,I. Micro-Perception,multi_ima
 geo-shaketable-drift-001,D05 Civil & Earth Sciences,III. Super-Decoding,silent_video,#24,Flagged,,,
 geo-tile-hollow-001,D05 Civil & Earth Sciences,III. Super-Decoding,audio_visual,#24;#165,Flagged,,,
 ind-av-lathe-sync-001,D04 Industrial Engineering,I. Micro-Perception,audio_visual,#50,Flagged,,,
-ind-composite-tap-001,D04 Industrial Engineering,III. Super-Decoding,audio_visual,#24;#94;#132,Flagged,,,
+ind-composite-tap-001,D04 Industrial Engineering,III. Super-Decoding,audio_visual,#24;#94;#132,Drop,bijiaxihh,Ground truth cannot be independently verified.,Unreliable ground truth and spatial shortcuts. See #132 and #274.
 ind-machine-fault-av-001,D04 Industrial Engineering,III. Super-Decoding,audio_visual,#57,Flagged,,,
 ind-mig-welding-001,D04 Industrial Engineering,III. Super-Decoding,audio_visual,#24,Flagged,,,
 ind-mvtec-defect-001,D04 Industrial Engineering,I. Micro-Perception,multi_image,#24,Flagged,,,
