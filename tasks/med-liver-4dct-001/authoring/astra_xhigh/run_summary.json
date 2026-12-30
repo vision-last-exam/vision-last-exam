@@ -1,0 +1,30 @@
+{
+  "model": "gpt-6.3-astra",
+  "agent_harness": "codex",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "disable_web_search": true,
+  "authoring_excluded": true,
+  "web_search_calls": 0,
+  "started_at": "2026-12-30T08:43:28.644427Z",
+  "finished_at": "2026-12-30T10:00:44.362296Z",
+  "exception_info": null,
+  "tool_counts": {
+    "command_execution": 79,
+    "exec": 183,
+    "view_image": 101
+  },
+  "usage": {
+    "input_tokens": 19048743,
+    "cached_input_tokens": 18756618,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 56616,
+    "reasoning_output_tokens": 32798
+  },
+  "reward": 0,
+  "valid_submission": true,
+  "cases_passed": "1/4",
+  "phase_exact_cases": "3/4",
+  "phase_slots_correct": "14/16",
+  "lobe_correct": "2/4"
+}

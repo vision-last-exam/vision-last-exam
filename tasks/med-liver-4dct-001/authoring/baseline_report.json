@@ -1,0 +1,297 @@
+{
+  "attacks": [
+    {
+      "attack": "zero_image_constant_right",
+      "family": "0-image",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "zero_image_constant_left",
+      "family": "0-image",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "zero_image_png_filesize_desc",
+      "family": "0-image",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 3,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "zero_image_png_filesize_asc",
+      "family": "0-image",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 3,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "zero_image_random_mc_10000",
+      "family": "0-image",
+      "reward": 0,
+      "mc_passes_of_10000": 0,
+      "avg_phase_slots": 3.985
+    },
+    {
+      "attack": "global_mean_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 6,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "global_p50_median_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 5,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "global_p95_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 6,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "global_p99_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "global_std_contrast_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 5,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "shannon_entropy_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 7,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "laplacian_sharpness_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "sobel_gradient_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "fft_highfreq_ranker",
+      "family": "global-stat",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 6,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "spine_annular_aorta_detector",
+      "family": "domain-cv",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 1,
+      "phase_slots_correct": 7,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "bright_nonbone_p995_ranker",
+      "family": "domain-cv",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "hybrid_shannon_ent_plus_nb_p995",
+      "family": "domain-cv",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 1
+    },
+    {
+      "attack": "blind_aorta_plus_3d_reg_diff",
+      "family": "domain-cv",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 1,
+      "phase_slots_correct": 7,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "oracle_phase_plus_upright_dog_lobe",
+      "family": "lobe-cv",
+      "reward": 0,
+      "cases_passed": 3,
+      "cases_total": 4,
+      "phase_exact_cases": 4,
+      "phase_slots_correct": 16,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "oracle_phase_plus_3d_reg_diff_lobe",
+      "family": "lobe-cv",
+      "reward": 0,
+      "cases_passed": 2,
+      "cases_total": 4,
+      "phase_exact_cases": 4,
+      "phase_slots_correct": 16,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "oracle_phase_plus_const_right",
+      "family": "lobe-prior",
+      "reward": 0,
+      "cases_passed": 2,
+      "cases_total": 4,
+      "phase_exact_cases": 4,
+      "phase_slots_correct": 16,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "oracle_phase_plus_const_left",
+      "family": "lobe-prior",
+      "reward": 0,
+      "cases_passed": 2,
+      "cases_total": 4,
+      "phase_exact_cases": 4,
+      "phase_slots_correct": 16,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "lopo_ml_random_forest",
+      "family": "lopo-tabular-ml",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 3,
+      "phase_slots_total": 16,
+      "lobe_correct": 1
+    },
+    {
+      "attack": "lopo_ml_logistic_regression",
+      "family": "lopo-tabular-ml",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 3
+    },
+    {
+      "attack": "lopo_ml_rbf_svm",
+      "family": "lopo-tabular-ml",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "lopo_ml_knn_k5",
+      "family": "lopo-tabular-ml",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 5,
+      "phase_slots_total": 16,
+      "lobe_correct": 2
+    },
+    {
+      "attack": "lopo_ml_gradient_boosting",
+      "family": "lopo-tabular-ml",
+      "reward": 0,
+      "cases_passed": 0,
+      "cases_total": 4,
+      "phase_exact_cases": 0,
+      "phase_slots_correct": 4,
+      "phase_slots_total": 16,
+      "lobe_correct": 1
+    }
+  ]
+}

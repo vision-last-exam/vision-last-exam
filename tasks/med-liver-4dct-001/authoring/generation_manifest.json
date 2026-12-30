@@ -1,0 +1,296 @@
+{
+  "task_id": "med-liver-4dct-001",
+  "source_dataset": "WAW-TACE (CC-BY-4.0, Zenodo 10.5281/zenodo.12741586)",
+  "seed": 20261230,
+  "n_levels": 2,
+  "step_mm": 24.0,
+  "slab_mm": 5.0,
+  "image_resolution": "768x384",
+  "image_count": 16,
+  "cases": [
+    {
+      "case_id": "case_01",
+      "source_patient_id": 67,
+      "png_total_bytes": 243798,
+      "phase_order": {
+        "non_contrast": "C",
+        "arterial": "A",
+        "portal_venous": "D",
+        "delayed": "B"
+      },
+      "lesion_lobe": "right",
+      "tumor_area_px": 459,
+      "phases": {
+        "non_contrast": {
+          "view": "C",
+          "z_levels_world_mm": [
+            -3.67,
+            -27.67
+          ],
+          "angle_deg": 233.36,
+          "scale_jitter": 0.9539,
+          "dx": 0.33,
+          "dy": 5.43,
+          "wl": 56.8,
+          "ww": 229.2,
+          "gamma": 0.928
+        },
+        "arterial": {
+          "view": "A",
+          "z_levels_world_mm": [
+            -0.04,
+            -24.04
+          ],
+          "angle_deg": 193.58,
+          "scale_jitter": 1.0034,
+          "dx": -5.54,
+          "dy": 0.78,
+          "wl": 38.8,
+          "ww": 490.1,
+          "gamma": 1.244
+        },
+        "portal_venous": {
+          "view": "D",
+          "z_levels_world_mm": [
+            0.32,
+            -23.68
+          ],
+          "angle_deg": 279.95,
+          "scale_jitter": 1.0533,
+          "dx": -6.99,
+          "dy": -0.69,
+          "wl": 84.8,
+          "ww": 294.3,
+          "gamma": 1.226
+        },
+        "delayed": {
+          "view": "B",
+          "z_levels_world_mm": [
+            -2.17,
+            -26.17
+          ],
+          "angle_deg": 62.34,
+          "scale_jitter": 0.9833,
+          "dx": -0.93,
+          "dy": -3.01,
+          "wl": 65.9,
+          "ww": 298.4,
+          "gamma": 0.949
+        }
+      }
+    },
+    {
+      "case_id": "case_02",
+      "source_patient_id": 23,
+      "png_total_bytes": 166318,
+      "phase_order": {
+        "non_contrast": "A",
+        "arterial": "C",
+        "portal_venous": "B",
+        "delayed": "D"
+      },
+      "lesion_lobe": "left",
+      "tumor_area_px": 564,
+      "phases": {
+        "non_contrast": {
+          "view": "A",
+          "z_levels_world_mm": [
+            -113.56,
+            -137.56
+          ],
+          "angle_deg": 227.38,
+          "scale_jitter": 0.9771,
+          "dx": 0.5,
+          "dy": 0.58,
+          "wl": 52.0,
+          "ww": 482.1,
+          "gamma": 0.851
+        },
+        "arterial": {
+          "view": "C",
+          "z_levels_world_mm": [
+            -114.06,
+            -138.06
+          ],
+          "angle_deg": 54.24,
+          "scale_jitter": 1.0005,
+          "dx": -1.42,
+          "dy": 3.04,
+          "wl": 72.5,
+          "ww": 232.0,
+          "gamma": 0.825
+        },
+        "portal_venous": {
+          "view": "B",
+          "z_levels_world_mm": [
+            -114.47,
+            -138.47
+          ],
+          "angle_deg": 78.88,
+          "scale_jitter": 0.9737,
+          "dx": 6.16,
+          "dy": -0.27,
+          "wl": 90.2,
+          "ww": 383.3,
+          "gamma": 1.066
+        },
+        "delayed": {
+          "view": "D",
+          "z_levels_world_mm": [
+            -113.38,
+            -137.38
+          ],
+          "angle_deg": 210.73,
+          "scale_jitter": 1.0202,
+          "dx": 3.81,
+          "dy": 5.82,
+          "wl": 111.3,
+          "ww": 274.8,
+          "gamma": 0.871
+        }
+      }
+    },
+    {
+      "case_id": "case_03",
+      "source_patient_id": 66,
+      "png_total_bytes": 225889,
+      "phase_order": {
+        "non_contrast": "D",
+        "arterial": "B",
+        "portal_venous": "C",
+        "delayed": "A"
+      },
+      "lesion_lobe": "left",
+      "tumor_area_px": 886,
+      "phases": {
+        "non_contrast": {
+          "view": "D",
+          "z_levels_world_mm": [
+            -43.87,
+            -67.87
+          ],
+          "angle_deg": 277.4,
+          "scale_jitter": 1.0502,
+          "dx": -3.45,
+          "dy": 3.9,
+          "wl": 46.4,
+          "ww": 297.3,
+          "gamma": 1.12
+        },
+        "arterial": {
+          "view": "B",
+          "z_levels_world_mm": [
+            -46.89,
+            -70.89
+          ],
+          "angle_deg": 120.29,
+          "scale_jitter": 0.9932,
+          "dx": 1.72,
+          "dy": -4.98,
+          "wl": 74.3,
+          "ww": 340.1,
+          "gamma": 0.805
+        },
+        "portal_venous": {
+          "view": "C",
+          "z_levels_world_mm": [
+            -44.08,
+            -68.08
+          ],
+          "angle_deg": 340.21,
+          "scale_jitter": 1.0484,
+          "dx": 6.05,
+          "dy": 5.13,
+          "wl": 56.2,
+          "ww": 514.7,
+          "gamma": 1.045
+        },
+        "delayed": {
+          "view": "A",
+          "z_levels_world_mm": [
+            -41.23,
+            -65.23
+          ],
+          "angle_deg": 65.73,
+          "scale_jitter": 0.9548,
+          "dx": -5.47,
+          "dy": 4.2,
+          "wl": 73.0,
+          "ww": 419.3,
+          "gamma": 0.745
+        }
+      }
+    },
+    {
+      "case_id": "case_04",
+      "source_patient_id": 58,
+      "png_total_bytes": 277343,
+      "phase_order": {
+        "non_contrast": "B",
+        "arterial": "D",
+        "portal_venous": "A",
+        "delayed": "C"
+      },
+      "lesion_lobe": "right",
+      "tumor_area_px": 740,
+      "phases": {
+        "non_contrast": {
+          "view": "B",
+          "z_levels_world_mm": [
+            0.57,
+            -23.43
+          ],
+          "angle_deg": 335.65,
+          "scale_jitter": 1.0223,
+          "dx": 0.7,
+          "dy": -2.9,
+          "wl": 1.9,
+          "ww": 347.7,
+          "gamma": 1.075
+        },
+        "arterial": {
+          "view": "D",
+          "z_levels_world_mm": [
+            -4.33,
+            -28.33
+          ],
+          "angle_deg": 339.79,
+          "scale_jitter": 1.0397,
+          "dx": 5.39,
+          "dy": -1.29,
+          "wl": 50.3,
+          "ww": 411.0,
+          "gamma": 0.721
+        },
+        "portal_venous": {
+          "view": "A",
+          "z_levels_world_mm": [
+            -4.11,
+            -28.11
+          ],
+          "angle_deg": 163.25,
+          "scale_jitter": 1.0154,
+          "dx": -1.73,
+          "dy": -5.06,
+          "wl": 79.2,
+          "ww": 409.0,
+          "gamma": 0.995
+        },
+        "delayed": {
+          "view": "C",
+          "z_levels_world_mm": [
+            -0.11,
+            -24.11
+          ],
+          "angle_deg": 16.16,
+          "scale_jitter": 1.0153,
+          "dx": -3.27,
+          "dy": -4.7,
+          "wl": 63.4,
+          "ww": 449.3,
+          "gamma": 0.911
+        }
+      }
+    }
+  ]
+}

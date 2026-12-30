@@ -1,0 +1,32 @@
+NOTICE — Third-Party Dataset Attribution & Modification Disclosure
+
+This task (`med-liver-4dct-001`) uses clinical multiphasic liver CT imaging and
+clinical radiology annotations derived from:
+
+  Title:       WAW-TACE: A Hepatocellular Carcinoma Multiphase CT Dataset with
+               Segmentations, Radiomics Features, and Clinical Data (v2)
+  Authors:     Krzysztof Bartnik, Tomasz Bartczak, Mateusz Krzyzinski,
+               Krzysztof Korzeniowski, et al.
+               (Medical University of Warsaw & Warsaw University of Technology)
+  Source DOI:  https://doi.org/10.5281/zenodo.12741586
+  Mirror:      https://huggingface.co/datasets/Vail-Holos/waw-tace-liver
+  License:     Creative Commons Attribution 4.0 International (CC-BY-4.0)
+               https://creativecommons.org/licenses/by/4.0/
+
+Modifications made to the source data (per CC-BY-4.0 Section 3(a)(1)(B)):
+- Selected the first 4 ascending qualifying solitary LI-RADS 5 HCC patients
+  (patient IDs 23, 58, 66, 67; 2 left-lobe, 2 right-lobe) meeting objective
+  pre-registered completeness, single-lesion, thin-slice, and diameter criteria.
+- Extracted 2 axial 5.0 mm physical slabs (24.0 mm cranial-caudal spacing:
+  superior tumor level + 24.0 mm caudal vascular context slab) per dynamic
+  contrast phase (non-contrast, late arterial, portal venous, delayed) and
+  rendered them as 16 metadata-stripped lossless 768x384 grayscale PNG bi-level
+  axial strips (two 384x384 panels concatenated left-to-right).
+- Applied matched physical PSF smoothing (0.55 mm), uniform 1.08 mm/px physical
+  resampling with independent scale/translation jitter, independent random pure
+  SO(2) in-plane rotations (0 to 360 deg, unflipped radiological orientation),
+  circular FOV masking with CT table removal, independent Z-offset jitter,
+  independent wide soft-tissue-anchored display windowing/gamma, and non-cyclic
+  Latin-square phase-view permutation.
+- Stripped all DICOM/NIfTI headers and PNG text/EXIF metadata chunks. No human
+  faces appear in any image (strictly axial thoracoabdominal CT slices).

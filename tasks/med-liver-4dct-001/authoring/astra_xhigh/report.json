@@ -1,0 +1,66 @@
+{
+  "task_id": "med-liver-4dct-001",
+  "reward": 0,
+  "valid_submission": true,
+  "error": null,
+  "cases_total": 4,
+  "cases_passed": 1,
+  "phase_exact_cases": 3,
+  "phase_slots_correct": 14,
+  "phase_slots_total": 16,
+  "lobe_correct": 2,
+  "per_case": {
+    "case_01": {
+      "passed": true,
+      "phase_exact": true,
+      "phase_slots_correct": 4,
+      "lobe_correct": true,
+      "pred_phase_order": {
+        "non_contrast": "C",
+        "arterial": "A",
+        "portal_venous": "D",
+        "delayed": "B"
+      },
+      "pred_lesion_lobe": "right"
+    },
+    "case_02": {
+      "passed": false,
+      "phase_exact": true,
+      "phase_slots_correct": 4,
+      "lobe_correct": false,
+      "pred_phase_order": {
+        "non_contrast": "A",
+        "arterial": "C",
+        "portal_venous": "B",
+        "delayed": "D"
+      },
+      "pred_lesion_lobe": "right"
+    },
+    "case_03": {
+      "passed": false,
+      "phase_exact": true,
+      "phase_slots_correct": 4,
+      "lobe_correct": false,
+      "pred_phase_order": {
+        "non_contrast": "D",
+        "arterial": "B",
+        "portal_venous": "C",
+        "delayed": "A"
+      },
+      "pred_lesion_lobe": "right"
+    },
+    "case_04": {
+      "passed": false,
+      "phase_exact": false,
+      "phase_slots_correct": 2,
+      "lobe_correct": true,
+      "pred_phase_order": {
+        "non_contrast": "A",
+        "arterial": "D",
+        "portal_venous": "B",
+        "delayed": "C"
+      },
+      "pred_lesion_lobe": "right"
+    }
+  }
+}

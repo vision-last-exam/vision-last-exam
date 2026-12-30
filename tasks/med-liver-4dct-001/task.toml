@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/med-liver-4dct-001"
+version = "0.1.0"
+description = "Jointly decode shuffled 4-phase dynamic contrast-enhanced (DCE) abdominal CT bi-level 3D axial strips from 4 clinical solitary LI-RADS 5 HCC patients (16 lossless PNGs) under independent per-phase SO(2) in-plane rotations, Z-offsets, and wide soft-tissue CT display windowing to recover exact 4-phase contrast chronology and true patient anatomical hepatic lobe."
+keywords = ["medical-imaging", "4d-ct", "dynamic-contrast", "hepatocellular-carcinoma", "3d-localization", "rotation-inversion", "super-decoding"]
+
+[metadata]
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+image_count = 16
+image_resolution = "768x384"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "Zenodo (WAW-TACE)"
+source_id = "10.5281/zenodo.12741586"
+source_license = "CC-BY-4.0"
+reward_rule = "Binary reward=1 iff all 4/4 clinical cases pass exact 4-phase chronology bijection (phase_order) and exact clinical anatomical hepatic lobe after SO(2) rotation inversion (lesion_lobe); otherwise reward=0."
+
+[verifier]
+timeout_sec = 180.0
+
+[agent]
+timeout_sec = 5400.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+network_mode = "public"
+workdir = "/workspace"
