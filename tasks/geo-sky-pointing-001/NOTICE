@@ -1,0 +1,8 @@
+Images: eight star photographs taken on 2019-07-29 with the tetra3 star tracker test camera.
+Credit: ESA/Gustav Pettersson, CC BY-SA 3.0 IGO, https://creativecommons.org/licenses/by-sa/3.0/igo/
+Source: test images of https://github.com/esa/tetra3; copies used from https://github.com/smroid/cedar-solve (examples/data/medium_fov),
+whose tests/data/CREDITS.md states this credit and license.
+Changes: renamed, saved as PNG. The PNG copies are available under the same CC BY-SA 3.0 IGO license.
+
+stars.csv: positions and magnitudes from the Bright Star Catalogue, 5th Revised Ed. (Hoffleit and Warren, 1991),
+http://tdc-www.harvard.edu/catalogs/bsc5.html

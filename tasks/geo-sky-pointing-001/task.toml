@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-sky-pointing-001"
+version = "0.1.0"
+description = "Recover the elevation and azimuth of a camera from eight night-sky photographs taken at one unknown place and time"
+keywords = ["vle", "vision", "celestial-navigation", "star-field", "camera-orientation", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "ESA tetra3 (GitHub)"
+source_id = "tetra3 example images 2019-07-29T204726"
+source_license = "CC-BY-SA-3.0-IGO"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 8
+image_resolution = "1024x768"
+reward_rule = "1 iff elevation and azimuth are both within 3.0 degrees of the recorded mount direction for all 8 photos, else 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
