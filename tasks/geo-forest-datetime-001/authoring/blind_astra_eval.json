@@ -1,0 +1,178 @@
+{
+  "model": "gpt-6.3-astra",
+  "setup": "Custom local agent loop with a bash tool and an image viewer in a Docker container without network; only instruction.md and the six images were supplied. Not an official Harbor agent run.",
+  "runs": [
+    {
+      "prompt": "current two-field prompt",
+      "reasoning_effort": "xhigh",
+      "trials": [
+        {
+          "trial": 1,
+          "answer": {
+            "month": 7,
+            "solar_time": "11:36"
+          },
+          "checks": {
+            "month": false,
+            "solar_time": true
+          },
+          "reward": 0,
+          "steps": 77,
+          "seconds": 782,
+          "stop": "finished"
+        },
+        {
+          "trial": 2,
+          "answer": {
+            "month": 6,
+            "solar_time": "11:32"
+          },
+          "checks": {
+            "month": false,
+            "solar_time": true
+          },
+          "reward": 0,
+          "steps": 73,
+          "seconds": 892,
+          "stop": "finished"
+        }
+      ],
+      "passes": 0,
+      "total": 2
+    },
+    {
+      "prompt": "earlier prompt that also asked for continent, country, latitude and longitude",
+      "reasoning_effort": "xhigh",
+      "trials": [
+        {
+          "trial": 1,
+          "answer": {
+            "month": 7,
+            "solar_time": "11:32",
+            "continent": "Europe",
+            "country": "Finland",
+            "latitude": 61.847,
+            "longitude": 24.295
+          },
+          "checks": {
+            "month": false,
+            "solar_time": true,
+            "continent": true,
+            "country": true,
+            "latitude": true,
+            "longitude": true
+          },
+          "reward": 0,
+          "steps": 65,
+          "seconds": 852,
+          "stop": "finished"
+        },
+        {
+          "trial": 2,
+          "answer": {
+            "month": 6,
+            "solar_time": "11:48",
+            "continent": "Europe",
+            "country": "Finland",
+            "latitude": 61.85,
+            "longitude": 24.29
+          },
+          "checks": {
+            "month": false,
+            "solar_time": true,
+            "continent": true,
+            "country": true,
+            "latitude": true,
+            "longitude": true
+          },
+          "reward": 0,
+          "steps": 73,
+          "seconds": 884,
+          "stop": "finished"
+        }
+      ],
+      "passes": 0,
+      "total": 2,
+      "excluded": "A third run launched at the same time was cut off at step 62 by an API rate limit before it wrote an answer; it is not counted."
+    },
+    {
+      "prompt": "earlier prompt that also asked for continent, country, latitude and longitude",
+      "reasoning_effort": "high",
+      "trials": [
+        {
+          "trial": 1,
+          "answer": {
+            "month": 8,
+            "solar_time": "11:10",
+            "continent": "Europe",
+            "country": "Finland",
+            "latitude": 61.85,
+            "longitude": 24.29
+          },
+          "checks": {
+            "month": false,
+            "solar_time": true,
+            "continent": true,
+            "country": true,
+            "latitude": true,
+            "longitude": true
+          },
+          "reward": 0,
+          "steps": 48,
+          "seconds": 346,
+          "stop": "finished"
+        },
+        {
+          "trial": 2,
+          "answer": {
+            "month": 7,
+            "solar_time": "11:10",
+            "continent": "Europe",
+            "country": "Finland",
+            "latitude": 61.85,
+            "longitude": 24.29
+          },
+          "checks": {
+            "month": false,
+            "solar_time": true,
+            "continent": true,
+            "country": true,
+            "latitude": true,
+            "longitude": true
+          },
+          "reward": 0,
+          "steps": 47,
+          "seconds": 322,
+          "stop": "finished"
+        },
+        {
+          "trial": 3,
+          "answer": {
+            "month": 7,
+            "solar_time": "11:55",
+            "continent": "Europe",
+            "country": "Finland",
+            "latitude": 61.85,
+            "longitude": 24.295
+          },
+          "checks": {
+            "month": false,
+            "solar_time": true,
+            "continent": true,
+            "country": true,
+            "latitude": true,
+            "longitude": true
+          },
+          "reward": 0,
+          "steps": 46,
+          "seconds": 304,
+          "stop": "finished"
+        }
+      ],
+      "passes": 0,
+      "total": 3,
+      "excluded": "Two further launches stopped at the first API call with an authentication error and produced no answer; they are not counted.",
+      "note": "These runs used an earlier wording of instruction.md without the sentence on extra or duplicate keys."
+    }
+  ]
+}
