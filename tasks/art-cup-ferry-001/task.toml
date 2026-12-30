@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/art-cup-ferry-001"
+version = "1.0.0"
+description = "Locate concealed ballast at intermission in a kinetic garden with overlapping cup ferries and a rocking deck."
+keywords = ["kinetic art", "torque", "hidden transport", "inverse statics"]
+
+[metadata]
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+audio_removed = true
+face_policy = "strict_zero_face"
+video_resolution = "1440x1080"
+video_fps = 16
+video_duration_sec = 29.5
+source_platform = "Original controlled simulation"
+source_id = "Lantern Pool"
+source_license = "CC-BY-4.0"
+reward_rule = "Exact unordered set of eight occupied ballast berths at intermission."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
