@@ -1,0 +1,36 @@
+{
+  "input_hashes": {
+    "instruction.md": "a1559b2bd0504bdb1290a144d24537f8cd52478d2738571fec361f3a19673503",
+    "workspace/east.jpg": "cb0b9edfd99bfc4407d3357fb030869ce2041e1a7eb0626c53a71b269cea122e",
+    "workspace/face.jpg": "25fa8a7a8857c5bc7df94de86f6dca4d528323d242e628ecfcaaad8dcdd7d7bb",
+    "workspace/heel.jpg": "c76e71c094c2818d46395cfe209d44ba52e7de312e5d690ef242b8bb496b5eab",
+    "workspace/mill.mp4": "143ccdf77b965e60f9165462e31b00e9f7a532be26c804851af89c172dee46af",
+    "workspace/rail.wav": "ae92bc3000199c9e2057e7a56afafbbf5a00e6a4733c16e198c645dde06c77b8",
+    "workspace/toe.jpg": "20a41b05201eada2afb321ac0832ac27eefe5d089059536d832daed46c97a0c6",
+    "workspace/west.jpg": "f78f55d676afda39bbd96e8487dd8a5b6bac6aed164742b4de0fac796ab3ee84"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 29,
+      "seconds": 177.946,
+      "score": 1.0,
+      "result": {
+        "total": 8,
+        "correct": 8,
+        "errors": [],
+        "severity": {
+          "wrong_insert": 0,
+          "correct_insert_reversed": 0
+        }
+      },
+      "answer_sha256": "1a7822270f6e806f04d9570f95afa3238fea46f3e253bce820a32ec65a841cae",
+      "replay_same_bytes": true
+    }
+  ]
+}
