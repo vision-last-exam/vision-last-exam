@@ -1,0 +1,28 @@
+Distance bounds, closest and next glyph [(0.0, 57.71147889214387), (0.0, 77.83226175171679)]
+Datum rows [12  5] runner and winner pixel counts [[   0    0]
+ [2092 2096]]
+Largest residual from a whole ring 0.09436619718309824
+Best two load costs and settings [(0.8506455249436826, 35, 6, 9, 14), (1.3781792438607188, 0, 6, 9, 14)]
+Distance bounds, closest and next glyph [(6.493815739389505, 58.10536479850503), (3.027720567809172, 77.62031477201135)]
+Datum rows [12  5] runner and winner pixel counts [[ 508  512]
+ [1524 1526]]
+Largest residual from a whole ring 0.16338028169014063
+Best two load costs and settings [(0.8506455249436826, 35, 6, 9, 14), (1.3781792438607188, 0, 6, 9, 14)]
+Distance bounds, closest and next glyph [(5.1613012518399755, 57.294797997296584), (2.75, 77.62894966783084)]
+Datum rows [12  5] runner and winner pixel counts [[ 480  480]
+ [1437 1425]]
+Largest residual from a whole ring 0.1929577464788732
+Best two load costs and settings [(0.8506455249436826, 35, 6, 9, 14), (1.3781792438607188, 0, 6, 9, 14)]
+Exact match counts 288 288
+Row order right joins 1 exact masses 55 best (1.1286593061737606, 1, 16, 11, 16)
+Empty sleeves right joins 288 exact masses 0 best (0.0, 0, 0, 0, 0)
+Global zero right joins 288 exact masses 288 best (0.8506455249436845, 11, 6, 14, 14)
+Slave right right joins 288 exact masses 288 best (0.8506455249436826, 35, 6, 2, 14)
+Intensity right joins 14 exact masses 53 best (2.860176935929549, 22, 18, 28, 18)
+HOG right joins 37 exact masses 79 best (2.389225249304186, 12, 18, 19, 18)
+Nearest 0 (np.int64(3), np.int64(1)) (np.int64(3), np.int64(2)) 57.71147889214387
+['閎', '悶']
+Near swap right joins 286 exact masses 286 best (0.7197382347073499, 35, 6, 9, 14)
+Nearest 1 (np.int64(2), np.int64(6)) (np.int64(11), np.int64(7)) 77.83226175171679
+['顿', '顾']
+Near swap right joins 286 exact masses 286 best (1.200997308699327, 34, 4, 8, 8)

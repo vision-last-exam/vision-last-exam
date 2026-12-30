@@ -1,0 +1,79 @@
+{
+  "input_hashes": {
+    "instruction.md": "5532a6d2b11a875775f0373a40dd68fbb4fe32ce81fd7cc3cae0eca6f5b0a761",
+    "workspace/bench1.jpg": "ab765953d77ad34fdcced87eb4638750bdc0f46319382027eb4e51f27ebbf6dc",
+    "workspace/bench2.jpg": "f1b40eef69cccb47860aa922e75c405613056a79153ffe22fddef02b37a33433",
+    "workspace/inspection.mp4": "0c072c7f63ac917f02aace55c543f56f48273be3ae0ba384c6ad370d008b2405",
+    "workspace/reading-notes.txt": "a97ca1dbeb3dbba59a0874cafef95a7e5f37b15147e9113c73ec67c84c43d656",
+    "workspace/repertoire.txt": "0baf1108b7e55570c2cad8d4c6a4f41669c851f1e559b69a4d5b79210bb7d2aa",
+    "workspace/specimen.png": "809cc76023ad1c4f4a1b07aa906c07b069a1ff5d7c25184e6acbe16cdb5bf8b7"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 263,
+      "seconds": 1364.236,
+      "score": 0.0,
+      "result": {
+        "total": 1,
+        "correct": 0,
+        "wrong": [
+          "left",
+          "right"
+        ],
+        "correct_settings": 0,
+        "total_settings": 2,
+        "severity": {
+          "left": {
+            "pocket_error": 2,
+            "grams_error": 2
+          },
+          "right": {
+            "pocket_error": 1,
+            "grams_error": 4
+          }
+        }
+      },
+      "answer_sha256": "db59772377efaac3e148f76e11f689e91cdd1f4235ef14bf4e2949a36de2a3ba",
+      "replay_same_bytes": true
+    },
+    {
+      "attempt": "replication",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 231,
+      "seconds": 1141.17,
+      "score": 0.0,
+      "result": {
+        "total": 1,
+        "correct": 0,
+        "wrong": [
+          "left",
+          "right"
+        ],
+        "correct_settings": 0,
+        "total_settings": 2,
+        "severity": {
+          "left": {
+            "pocket_error": 0,
+            "grams_error": 2
+          },
+          "right": {
+            "pocket_error": 1,
+            "grams_error": 6
+          }
+        }
+      },
+      "answer_sha256": "c3df10a162ec1ddb2ad82f74c2407c4d32ee979f81c948070e7a7ea47a2ecf30",
+      "replay_same_bytes": true
+    }
+  ]
+}

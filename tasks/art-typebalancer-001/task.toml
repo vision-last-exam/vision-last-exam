@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/art-typebalancer-001"
+version = "1.0.0"
+description = "Reconstruct the hidden load distribution of an engraved Chinese type library and minimize its two bearing reactions."
+keywords = ["printing arts", "woodcut", "Chinese variants", "calligraphy", "rotor balancing"]
+
+[metadata]
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+audio_removed = true
+video_resolution = "1920x1080"
+video_fps = 12
+video_duration_sec = 12
+face_policy = "strict_zero_face"
+source_platform = "Original physical simulation with LingDong Qiji woodcuts, Google Fonts, LXGW and Unihan"
+source_id = "Qiji 0.0.4 | Zhi Mang Xing | LXGW WenKai | Unihan 17.0.0"
+source_license = "CC-BY-4.0 for original renderings, SIL OFL-1.1 fonts, Unicode-3.0 data"
+reward_rule = "Exact coupled trim settings for both bearings, otherwise zero"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"

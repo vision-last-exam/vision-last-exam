@@ -1,0 +1,4064 @@
+{
+ "entries": [
+  {
+   "old": "篋",
+   "brush": "箧",
+   "x": 230.0,
+   "pocket": 14,
+   "rings": 6
+  },
+  {
+   "old": "貴",
+   "brush": "贵",
+   "x": 330.0,
+   "pocket": 12,
+   "rings": 3
+  },
+  {
+   "old": "瀆",
+   "brush": "渎",
+   "x": 150.0,
+   "pocket": 28,
+   "rings": 1
+  },
+  {
+   "old": "漲",
+   "brush": "涨",
+   "x": 350.0,
+   "pocket": 20,
+   "rings": 6
+  },
+  {
+   "old": "鷹",
+   "brush": "鹰",
+   "x": 150.0,
+   "pocket": 1,
+   "rings": 3
+  },
+  {
+   "old": "漢",
+   "brush": "汉",
+   "x": 350.0,
+   "pocket": 5,
+   "rings": 2
+  },
+  {
+   "old": "啞",
+   "brush": "哑",
+   "x": 90.0,
+   "pocket": 8,
+   "rings": 4
+  },
+  {
+   "old": "績",
+   "brush": "绩",
+   "x": 330.0,
+   "pocket": 2,
+   "rings": 2
+  },
+  {
+   "old": "傴",
+   "brush": "伛",
+   "x": 310.0,
+   "pocket": 14,
+   "rings": 5
+  },
+  {
+   "old": "煩",
+   "brush": "烦",
+   "x": 210.0,
+   "pocket": 30,
+   "rings": 1
+  },
+  {
+   "old": "凜",
+   "brush": "凛",
+   "x": 210.0,
+   "pocket": 32,
+   "rings": 5
+  },
+  {
+   "old": "貞",
+   "brush": "贞",
+   "x": 290.0,
+   "pocket": 10,
+   "rings": 6
+  },
+  {
+   "old": "墜",
+   "brush": "坠",
+   "x": 270.0,
+   "pocket": 33,
+   "rings": 3
+  },
+  {
+   "old": "糾",
+   "brush": "纠",
+   "x": 390.0,
+   "pocket": 35,
+   "rings": 4
+  },
+  {
+   "old": "與",
+   "brush": "与",
+   "x": 190.0,
+   "pocket": 33,
+   "rings": 4
+  },
+  {
+   "old": "販",
+   "brush": "贩",
+   "x": 230.0,
+   "pocket": 30,
+   "rings": 6
+  },
+  {
+   "old": "飄",
+   "brush": "飘",
+   "x": 270.0,
+   "pocket": 18,
+   "rings": 6
+  },
+  {
+   "old": "舉",
+   "brush": "举",
+   "x": 110.0,
+   "pocket": 9,
+   "rings": 2
+  },
+  {
+   "old": "嶺",
+   "brush": "岭",
+   "x": 150.0,
+   "pocket": 34,
+   "rings": 5
+  },
+  {
+   "old": "剄",
+   "brush": "刭",
+   "x": 270.0,
+   "pocket": 22,
+   "rings": 1
+  },
+  {
+   "old": "潁",
+   "brush": "颍",
+   "x": 290.0,
+   "pocket": 17,
+   "rings": 1
+  },
+  {
+   "old": "綬",
+   "brush": "绶",
+   "x": 270.0,
+   "pocket": 26,
+   "rings": 5
+  },
+  {
+   "old": "處",
+   "brush": "处",
+   "x": 190.0,
+   "pocket": 27,
+   "rings": 6
+  },
+  {
+   "old": "櫛",
+   "brush": "栉",
+   "x": 230.0,
+   "pocket": 10,
+   "rings": 5
+  },
+  {
+   "old": "鑰",
+   "brush": "钥",
+   "x": 390.0,
+   "pocket": 9,
+   "rings": 4
+  },
+  {
+   "old": "給",
+   "brush": "给",
+   "x": 150.0,
+   "pocket": 12,
+   "rings": 4
+  },
+  {
+   "old": "堅",
+   "brush": "坚",
+   "x": 390.0,
+   "pocket": 23,
+   "rings": 6
+  },
+  {
+   "old": "絆",
+   "brush": "绊",
+   "x": 170.0,
+   "pocket": 21,
+   "rings": 4
+  },
+  {
+   "old": "馴",
+   "brush": "驯",
+   "x": 150.0,
+   "pocket": 19,
+   "rings": 3
+  },
+  {
+   "old": "澠",
+   "brush": "渑",
+   "x": 390.0,
+   "pocket": 24,
+   "rings": 6
+  },
+  {
+   "old": "棧",
+   "brush": "栈",
+   "x": 210.0,
+   "pocket": 21,
+   "rings": 6
+  },
+  {
+   "old": "贅",
+   "brush": "赘",
+   "x": 310.0,
+   "pocket": 4,
+   "rings": 6
+  },
+  {
+   "old": "籜",
+   "brush": "箨",
+   "x": 170.0,
+   "pocket": 18,
+   "rings": 6
+  },
+  {
+   "old": "獫",
+   "brush": "猃",
+   "x": 90.0,
+   "pocket": 33,
+   "rings": 3
+  },
+  {
+   "old": "駒",
+   "brush": "驹",
+   "x": 150.0,
+   "pocket": 5,
+   "rings": 5
+  },
+  {
+   "old": "隴",
+   "brush": "陇",
+   "x": 330.0,
+   "pocket": 17,
+   "rings": 2
+  },
+  {
+   "old": "鄒",
+   "brush": "邹",
+   "x": 250.0,
+   "pocket": 30,
+   "rings": 1
+  },
+  {
+   "old": "輩",
+   "brush": "辈",
+   "x": 210.0,
+   "pocket": 20,
+   "rings": 5
+  },
+  {
+   "old": "舊",
+   "brush": "旧",
+   "x": 110.0,
+   "pocket": 35,
+   "rings": 3
+  },
+  {
+   "old": "計",
+   "brush": "计",
+   "x": 230.0,
+   "pocket": 6,
+   "rings": 6
+  },
+  {
+   "old": "綴",
+   "brush": "缀",
+   "x": 230.0,
+   "pocket": 5,
+   "rings": 2
+  },
+  {
+   "old": "變",
+   "brush": "变",
+   "x": 390.0,
+   "pocket": 27,
+   "rings": 4
+  },
+  {
+   "old": "備",
+   "brush": "备",
+   "x": 370.0,
+   "pocket": 24,
+   "rings": 3
+  },
+  {
+   "old": "綏",
+   "brush": "绥",
+   "x": 230.0,
+   "pocket": 18,
+   "rings": 4
+  },
+  {
+   "old": "結",
+   "brush": "结",
+   "x": 330.0,
+   "pocket": 18,
+   "rings": 5
+  },
+  {
+   "old": "鏡",
+   "brush": "镜",
+   "x": 150.0,
+   "pocket": 17,
+   "rings": 5
+  },
+  {
+   "old": "頤",
+   "brush": "颐",
+   "x": 110.0,
+   "pocket": 31,
+   "rings": 2
+  },
+  {
+   "old": "譯",
+   "brush": "译",
+   "x": 270.0,
+   "pocket": 3,
+   "rings": 5
+  },
+  {
+   "old": "員",
+   "brush": "员",
+   "x": 190.0,
+   "pocket": 18,
+   "rings": 2
+  },
+  {
+   "old": "廩",
+   "brush": "廪",
+   "x": 150.0,
+   "pocket": 23,
+   "rings": 5
+  },
+  {
+   "old": "賴",
+   "brush": "赖",
+   "x": 90.0,
+   "pocket": 23,
+   "rings": 2
+  },
+  {
+   "old": "練",
+   "brush": "练",
+   "x": 170.0,
+   "pocket": 19,
+   "rings": 2
+  },
+  {
+   "old": "輯",
+   "brush": "辑",
+   "x": 330.0,
+   "pocket": 33,
+   "rings": 5
+  },
+  {
+   "old": "飴",
+   "brush": "饴",
+   "x": 190.0,
+   "pocket": 3,
+   "rings": 3
+  },
+  {
+   "old": "鵜",
+   "brush": "鹈",
+   "x": 330.0,
+   "pocket": 23,
+   "rings": 3
+  },
+  {
+   "old": "龍",
+   "brush": "龙",
+   "x": 150.0,
+   "pocket": 32,
+   "rings": 3
+  },
+  {
+   "old": "側",
+   "brush": "侧",
+   "x": 390.0,
+   "pocket": 22,
+   "rings": 6
+  },
+  {
+   "old": "鵒",
+   "brush": "鹆",
+   "x": 170.0,
+   "pocket": 30,
+   "rings": 5
+  },
+  {
+   "old": "馮",
+   "brush": "冯",
+   "x": 290.0,
+   "pocket": 34,
+   "rings": 4
+  },
+  {
+   "old": "銓",
+   "brush": "铨",
+   "x": 270.0,
+   "pocket": 31,
+   "rings": 1
+  },
+  {
+   "old": "擁",
+   "brush": "拥",
+   "x": 190.0,
+   "pocket": 24,
+   "rings": 2
+  },
+  {
+   "old": "徹",
+   "brush": "彻",
+   "x": 330.0,
+   "pocket": 13,
+   "rings": 4
+  },
+  {
+   "old": "轍",
+   "brush": "辙",
+   "x": 390.0,
+   "pocket": 34,
+   "rings": 6
+  },
+  {
+   "old": "觸",
+   "brush": "触",
+   "x": 330.0,
+   "pocket": 26,
+   "rings": 4
+  },
+  {
+   "old": "轉",
+   "brush": "转",
+   "x": 270.0,
+   "pocket": 5,
+   "rings": 3
+  },
+  {
+   "old": "噴",
+   "brush": "喷",
+   "x": 170.0,
+   "pocket": 15,
+   "rings": 3
+  },
+  {
+   "old": "詳",
+   "brush": "详",
+   "x": 290.0,
+   "pocket": 6,
+   "rings": 3
+  },
+  {
+   "old": "饒",
+   "brush": "饶",
+   "x": 130.0,
+   "pocket": 9,
+   "rings": 3
+  },
+  {
+   "old": "檢",
+   "brush": "检",
+   "x": 390.0,
+   "pocket": 32,
+   "rings": 4
+  },
+  {
+   "old": "鍵",
+   "brush": "键",
+   "x": 350.0,
+   "pocket": 17,
+   "rings": 3
+  },
+  {
+   "old": "騷",
+   "brush": "骚",
+   "x": 190.0,
+   "pocket": 4,
+   "rings": 2
+  },
+  {
+   "old": "爛",
+   "brush": "烂",
+   "x": 250.0,
+   "pocket": 32,
+   "rings": 3
+  },
+  {
+   "old": "箋",
+   "brush": "笺",
+   "x": 350.0,
+   "pocket": 22,
+   "rings": 4
+  },
+  {
+   "old": "駱",
+   "brush": "骆",
+   "x": 330.0,
+   "pocket": 6,
+   "rings": 2
+  },
+  {
+   "old": "聖",
+   "brush": "圣",
+   "x": 190.0,
+   "pocket": 16,
+   "rings": 6
+  },
+  {
+   "old": "瀝",
+   "brush": "沥",
+   "x": 90.0,
+   "pocket": 18,
+   "rings": 2
+  },
+  {
+   "old": "韜",
+   "brush": "韬",
+   "x": 350.0,
+   "pocket": 24,
+   "rings": 3
+  },
+  {
+   "old": "覿",
+   "brush": "觌",
+   "x": 110.0,
+   "pocket": 20,
+   "rings": 1
+  },
+  {
+   "old": "橋",
+   "brush": "桥",
+   "x": 250.0,
+   "pocket": 4,
+   "rings": 6
+  },
+  {
+   "old": "檻",
+   "brush": "槛",
+   "x": 350.0,
+   "pocket": 21,
+   "rings": 2
+  },
+  {
+   "old": "頂",
+   "brush": "顶",
+   "x": 290.0,
+   "pocket": 33,
+   "rings": 1
+  },
+  {
+   "old": "顛",
+   "brush": "颠",
+   "x": 370.0,
+   "pocket": 4,
+   "rings": 5
+  },
+  {
+   "old": "鎪",
+   "brush": "锼",
+   "x": 330.0,
+   "pocket": 0,
+   "rings": 1
+  },
+  {
+   "old": "謹",
+   "brush": "谨",
+   "x": 330.0,
+   "pocket": 24,
+   "rings": 1
+  },
+  {
+   "old": "憒",
+   "brush": "愦",
+   "x": 250.0,
+   "pocket": 17,
+   "rings": 2
+  },
+  {
+   "old": "詞",
+   "brush": "词",
+   "x": 270.0,
+   "pocket": 21,
+   "rings": 1
+  },
+  {
+   "old": "膚",
+   "brush": "肤",
+   "x": 250.0,
+   "pocket": 25,
+   "rings": 5
+  },
+  {
+   "old": "潤",
+   "brush": "润",
+   "x": 90.0,
+   "pocket": 21,
+   "rings": 5
+  },
+  {
+   "old": "畝",
+   "brush": "亩",
+   "x": 210.0,
+   "pocket": 25,
+   "rings": 4
+  },
+  {
+   "old": "題",
+   "brush": "题",
+   "x": 190.0,
+   "pocket": 14,
+   "rings": 4
+  },
+  {
+   "old": "轤",
+   "brush": "轳",
+   "x": 290.0,
+   "pocket": 12,
+   "rings": 4
+  },
+  {
+   "old": "諭",
+   "brush": "谕",
+   "x": 310.0,
+   "pocket": 3,
+   "rings": 3
+  },
+  {
+   "old": "騶",
+   "brush": "驺",
+   "x": 370.0,
+   "pocket": 34,
+   "rings": 4
+  },
+  {
+   "old": "門",
+   "brush": "门",
+   "x": 350.0,
+   "pocket": 19,
+   "rings": 2
+  },
+  {
+   "old": "澆",
+   "brush": "浇",
+   "x": 190.0,
+   "pocket": 32,
+   "rings": 1
+  },
+  {
+   "old": "奪",
+   "brush": "夺",
+   "x": 190.0,
+   "pocket": 22,
+   "rings": 5
+  },
+  {
+   "old": "嚴",
+   "brush": "严",
+   "x": 390.0,
+   "pocket": 16,
+   "rings": 6
+  },
+  {
+   "old": "慚",
+   "brush": "惭",
+   "x": 370.0,
+   "pocket": 11,
+   "rings": 1
+  },
+  {
+   "old": "頸",
+   "brush": "颈",
+   "x": 190.0,
+   "pocket": 7,
+   "rings": 1
+  },
+  {
+   "old": "盤",
+   "brush": "盘",
+   "x": 310.0,
+   "pocket": 35,
+   "rings": 2
+  },
+  {
+   "old": "統",
+   "brush": "统",
+   "x": 250.0,
+   "pocket": 6,
+   "rings": 5
+  },
+  {
+   "old": "絡",
+   "brush": "络",
+   "x": 90.0,
+   "pocket": 19,
+   "rings": 3
+  },
+  {
+   "old": "營",
+   "brush": "营",
+   "x": 230.0,
+   "pocket": 32,
+   "rings": 3
+  },
+  {
+   "old": "養",
+   "brush": "养",
+   "x": 390.0,
+   "pocket": 10,
+   "rings": 2
+  },
+  {
+   "old": "錘",
+   "brush": "锤",
+   "x": 90.0,
+   "pocket": 16,
+   "rings": 1
+  },
+  {
+   "old": "騮",
+   "brush": "骝",
+   "x": 310.0,
+   "pocket": 29,
+   "rings": 4
+  },
+  {
+   "old": "貝",
+   "brush": "贝",
+   "x": 330.0,
+   "pocket": 4,
+   "rings": 5
+  },
+  {
+   "old": "嬰",
+   "brush": "婴",
+   "x": 270.0,
+   "pocket": 25,
+   "rings": 3
+  },
+  {
+   "old": "隊",
+   "brush": "队",
+   "x": 170.0,
+   "pocket": 7,
+   "rings": 3
+  },
+  {
+   "old": "薊",
+   "brush": "蓟",
+   "x": 150.0,
+   "pocket": 26,
+   "rings": 6
+  },
+  {
+   "old": "場",
+   "brush": "场",
+   "x": 170.0,
+   "pocket": 14,
+   "rings": 2
+  },
+  {
+   "old": "軻",
+   "brush": "轲",
+   "x": 370.0,
+   "pocket": 2,
+   "rings": 1
+  },
+  {
+   "old": "裝",
+   "brush": "装",
+   "x": 150.0,
+   "pocket": 15,
+   "rings": 6
+  },
+  {
+   "old": "轔",
+   "brush": "辚",
+   "x": 90.0,
+   "pocket": 1,
+   "rings": 3
+  },
+  {
+   "old": "陽",
+   "brush": "阳",
+   "x": 210.0,
+   "pocket": 31,
+   "rings": 2
+  },
+  {
+   "old": "頷",
+   "brush": "颔",
+   "x": 250.0,
+   "pocket": 12,
+   "rings": 5
+  },
+  {
+   "old": "欄",
+   "brush": "栏",
+   "x": 290.0,
+   "pocket": 2,
+   "rings": 1
+  },
+  {
+   "old": "蕘",
+   "brush": "荛",
+   "x": 170.0,
+   "pocket": 35,
+   "rings": 2
+  },
+  {
+   "old": "瑤",
+   "brush": "瑶",
+   "x": 350.0,
+   "pocket": 15,
+   "rings": 3
+  },
+  {
+   "old": "擾",
+   "brush": "扰",
+   "x": 210.0,
+   "pocket": 26,
+   "rings": 3
+  },
+  {
+   "old": "鐵",
+   "brush": "铁",
+   "x": 130.0,
+   "pocket": 30,
+   "rings": 4
+  },
+  {
+   "old": "驪",
+   "brush": "骊",
+   "x": 90.0,
+   "pocket": 29,
+   "rings": 1
+  },
+  {
+   "old": "訴",
+   "brush": "诉",
+   "x": 330.0,
+   "pocket": 34,
+   "rings": 2
+  },
+  {
+   "old": "襲",
+   "brush": "袭",
+   "x": 170.0,
+   "pocket": 6,
+   "rings": 4
+  },
+  {
+   "old": "贖",
+   "brush": "赎",
+   "x": 110.0,
+   "pocket": 15,
+   "rings": 6
+  },
+  {
+   "old": "愛",
+   "brush": "爱",
+   "x": 370.0,
+   "pocket": 21,
+   "rings": 3
+  },
+  {
+   "old": "厭",
+   "brush": "厌",
+   "x": 130.0,
+   "pocket": 21,
+   "rings": 6
+  },
+  {
+   "old": "誕",
+   "brush": "诞",
+   "x": 350.0,
+   "pocket": 11,
+   "rings": 1
+  },
+  {
+   "old": "贛",
+   "brush": "赣",
+   "x": 190.0,
+   "pocket": 34,
+   "rings": 6
+  },
+  {
+   "old": "罰",
+   "brush": "罚",
+   "x": 310.0,
+   "pocket": 16,
+   "rings": 2
+  },
+  {
+   "old": "綱",
+   "brush": "纲",
+   "x": 230.0,
+   "pocket": 8,
+   "rings": 6
+  },
+  {
+   "old": "鑿",
+   "brush": "凿",
+   "x": 330.0,
+   "pocket": 9,
+   "rings": 4
+  },
+  {
+   "old": "鳥",
+   "brush": "鸟",
+   "x": 370.0,
+   "pocket": 23,
+   "rings": 1
+  },
+  {
+   "old": "傳",
+   "brush": "传",
+   "x": 290.0,
+   "pocket": 11,
+   "rings": 5
+  },
+  {
+   "old": "軾",
+   "brush": "轼",
+   "x": 310.0,
+   "pocket": 0,
+   "rings": 2
+  },
+  {
+   "old": "凍",
+   "brush": "冻",
+   "x": 210.0,
+   "pocket": 29,
+   "rings": 5
+  },
+  {
+   "old": "櫟",
+   "brush": "栎",
+   "x": 210.0,
+   "pocket": 8,
+   "rings": 2
+  },
+  {
+   "old": "萇",
+   "brush": "苌",
+   "x": 350.0,
+   "pocket": 12,
+   "rings": 5
+  },
+  {
+   "old": "頒",
+   "brush": "颁",
+   "x": 110.0,
+   "pocket": 32,
+   "rings": 2
+  },
+  {
+   "old": "儺",
+   "brush": "傩",
+   "x": 90.0,
+   "pocket": 2,
+   "rings": 2
+  },
+  {
+   "old": "輜",
+   "brush": "辎",
+   "x": 310.0,
+   "pocket": 22,
+   "rings": 1
+  },
+  {
+   "old": "維",
+   "brush": "维",
+   "x": 130.0,
+   "pocket": 32,
+   "rings": 3
+  },
+  {
+   "old": "愷",
+   "brush": "恺",
+   "x": 90.0,
+   "pocket": 35,
+   "rings": 4
+  },
+  {
+   "old": "盜",
+   "brush": "盗",
+   "x": 370.0,
+   "pocket": 29,
+   "rings": 4
+  },
+  {
+   "old": "紆",
+   "brush": "纡",
+   "x": 210.0,
+   "pocket": 1,
+   "rings": 2
+  },
+  {
+   "old": "餌",
+   "brush": "饵",
+   "x": 250.0,
+   "pocket": 19,
+   "rings": 6
+  },
+  {
+   "old": "誡",
+   "brush": "诫",
+   "x": 250.0,
+   "pocket": 14,
+   "rings": 5
+  },
+  {
+   "old": "責",
+   "brush": "责",
+   "x": 130.0,
+   "pocket": 2,
+   "rings": 3
+  },
+  {
+   "old": "捫",
+   "brush": "扪",
+   "x": 190.0,
+   "pocket": 23,
+   "rings": 4
+  },
+  {
+   "old": "鵡",
+   "brush": "鹉",
+   "x": 390.0,
+   "pocket": 3,
+   "rings": 1
+  },
+  {
+   "old": "鴻",
+   "brush": "鸿",
+   "x": 130.0,
+   "pocket": 15,
+   "rings": 6
+  },
+  {
+   "old": "鱗",
+   "brush": "鳞",
+   "x": 110.0,
+   "pocket": 13,
+   "rings": 1
+  },
+  {
+   "old": "鑒",
+   "brush": "鉴",
+   "x": 390.0,
+   "pocket": 1,
+   "rings": 1
+  },
+  {
+   "old": "來",
+   "brush": "来",
+   "x": 390.0,
+   "pocket": 11,
+   "rings": 2
+  },
+  {
+   "old": "閶",
+   "brush": "阊",
+   "x": 370.0,
+   "pocket": 0,
+   "rings": 5
+  },
+  {
+   "old": "諸",
+   "brush": "诸",
+   "x": 170.0,
+   "pocket": 4,
+   "rings": 2
+  },
+  {
+   "old": "閹",
+   "brush": "阉",
+   "x": 190.0,
+   "pocket": 31,
+   "rings": 5
+  },
+  {
+   "old": "貶",
+   "brush": "贬",
+   "x": 330.0,
+   "pocket": 31,
+   "rings": 4
+  },
+  {
+   "old": "鎰",
+   "brush": "镒",
+   "x": 330.0,
+   "pocket": 21,
+   "rings": 1
+  },
+  {
+   "old": "級",
+   "brush": "级",
+   "x": 130.0,
+   "pocket": 20,
+   "rings": 1
+  },
+  {
+   "old": "撥",
+   "brush": "拨",
+   "x": 90.0,
+   "pocket": 5,
+   "rings": 4
+  },
+  {
+   "old": "簀",
+   "brush": "箦",
+   "x": 310.0,
+   "pocket": 19,
+   "rings": 2
+  },
+  {
+   "old": "鮐",
+   "brush": "鲐",
+   "x": 350.0,
+   "pocket": 3,
+   "rings": 6
+  },
+  {
+   "old": "滯",
+   "brush": "滞",
+   "x": 110.0,
+   "pocket": 33,
+   "rings": 1
+  },
+  {
+   "old": "輪",
+   "brush": "轮",
+   "x": 310.0,
+   "pocket": 21,
+   "rings": 4
+  },
+  {
+   "old": "鼉",
+   "brush": "鼍",
+   "x": 310.0,
+   "pocket": 25,
+   "rings": 3
+  },
+  {
+   "old": "殘",
+   "brush": "残",
+   "x": 250.0,
+   "pocket": 1,
+   "rings": 4
+  },
+  {
+   "old": "鴦",
+   "brush": "鸯",
+   "x": 150.0,
+   "pocket": 31,
+   "rings": 3
+  },
+  {
+   "old": "颯",
+   "brush": "飒",
+   "x": 370.0,
+   "pocket": 32,
+   "rings": 5
+  },
+  {
+   "old": "硯",
+   "brush": "砚",
+   "x": 390.0,
+   "pocket": 7,
+   "rings": 2
+  },
+  {
+   "old": "業",
+   "brush": "业",
+   "x": 150.0,
+   "pocket": 2,
+   "rings": 6
+  },
+  {
+   "old": "憶",
+   "brush": "忆",
+   "x": 250.0,
+   "pocket": 21,
+   "rings": 5
+  },
+  {
+   "old": "誰",
+   "brush": "谁",
+   "x": 390.0,
+   "pocket": 28,
+   "rings": 1
+  },
+  {
+   "old": "螢",
+   "brush": "萤",
+   "x": 310.0,
+   "pocket": 17,
+   "rings": 2
+  },
+  {
+   "old": "闊",
+   "brush": "阔",
+   "x": 290.0,
+   "pocket": 30,
+   "rings": 2
+  },
+  {
+   "old": "禍",
+   "brush": "祸",
+   "x": 130.0,
+   "pocket": 1,
+   "rings": 4
+  },
+  {
+   "old": "閡",
+   "brush": "阂",
+   "x": 290.0,
+   "pocket": 1,
+   "rings": 6
+  },
+  {
+   "old": "帳",
+   "brush": "帐",
+   "x": 170.0,
+   "pocket": 17,
+   "rings": 2
+  },
+  {
+   "old": "棖",
+   "brush": "枨",
+   "x": 90.0,
+   "pocket": 30,
+   "rings": 2
+  },
+  {
+   "old": "嬈",
+   "brush": "娆",
+   "x": 150.0,
+   "pocket": 13,
+   "rings": 4
+  },
+  {
+   "old": "瑋",
+   "brush": "玮",
+   "x": 210.0,
+   "pocket": 19,
+   "rings": 2
+  },
+  {
+   "old": "撫",
+   "brush": "抚",
+   "x": 370.0,
+   "pocket": 12,
+   "rings": 6
+  },
+  {
+   "old": "輿",
+   "brush": "舆",
+   "x": 270.0,
+   "pocket": 2,
+   "rings": 5
+  },
+  {
+   "old": "嬙",
+   "brush": "嫱",
+   "x": 270.0,
+   "pocket": 24,
+   "rings": 1
+  },
+  {
+   "old": "驂",
+   "brush": "骖",
+   "x": 290.0,
+   "pocket": 27,
+   "rings": 2
+  },
+  {
+   "old": "壙",
+   "brush": "圹",
+   "x": 350.0,
+   "pocket": 1,
+   "rings": 2
+  },
+  {
+   "old": "嗚",
+   "brush": "呜",
+   "x": 350.0,
+   "pocket": 30,
+   "rings": 1
+  },
+  {
+   "old": "駿",
+   "brush": "骏",
+   "x": 330.0,
+   "pocket": 7,
+   "rings": 6
+  },
+  {
+   "old": "渾",
+   "brush": "浑",
+   "x": 370.0,
+   "pocket": 18,
+   "rings": 6
+  },
+  {
+   "old": "鋸",
+   "brush": "锯",
+   "x": 270.0,
+   "pocket": 28,
+   "rings": 2
+  },
+  {
+   "old": "銖",
+   "brush": "铢",
+   "x": 230.0,
+   "pocket": 7,
+   "rings": 3
+  },
+  {
+   "old": "憚",
+   "brush": "惮",
+   "x": 290.0,
+   "pocket": 4,
+   "rings": 1
+  },
+  {
+   "old": "遲",
+   "brush": "迟",
+   "x": 390.0,
+   "pocket": 12,
+   "rings": 3
+  },
+  {
+   "old": "楓",
+   "brush": "枫",
+   "x": 310.0,
+   "pocket": 28,
+   "rings": 6
+  },
+  {
+   "old": "煬",
+   "brush": "炀",
+   "x": 170.0,
+   "pocket": 1,
+   "rings": 1
+  },
+  {
+   "old": "纓",
+   "brush": "缨",
+   "x": 190.0,
+   "pocket": 0,
+   "rings": 2
+  },
+  {
+   "old": "讓",
+   "brush": "让",
+   "x": 230.0,
+   "pocket": 12,
+   "rings": 1
+  },
+  {
+   "old": "詆",
+   "brush": "诋",
+   "x": 390.0,
+   "pocket": 6,
+   "rings": 1
+  },
+  {
+   "old": "陸",
+   "brush": "陆",
+   "x": 350.0,
+   "pocket": 10,
+   "rings": 3
+  },
+  {
+   "old": "甌",
+   "brush": "瓯",
+   "x": 310.0,
+   "pocket": 15,
+   "rings": 3
+  },
+  {
+   "old": "納",
+   "brush": "纳",
+   "x": 130.0,
+   "pocket": 0,
+   "rings": 5
+  },
+  {
+   "old": "黿",
+   "brush": "鼋",
+   "x": 210.0,
+   "pocket": 18,
+   "rings": 5
+  },
+  {
+   "old": "顫",
+   "brush": "颤",
+   "x": 250.0,
+   "pocket": 24,
+   "rings": 1
+  },
+  {
+   "old": "蝸",
+   "brush": "蜗",
+   "x": 230.0,
+   "pocket": 31,
+   "rings": 3
+  },
+  {
+   "old": "進",
+   "brush": "进",
+   "x": 350.0,
+   "pocket": 8,
+   "rings": 1
+  },
+  {
+   "old": "領",
+   "brush": "领",
+   "x": 230.0,
+   "pocket": 2,
+   "rings": 2
+  },
+  {
+   "old": "寫",
+   "brush": "写",
+   "x": 310.0,
+   "pocket": 10,
+   "rings": 3
+  },
+  {
+   "old": "帶",
+   "brush": "带",
+   "x": 230.0,
+   "pocket": 15,
+   "rings": 3
+  },
+  {
+   "old": "鉅",
+   "brush": "钜",
+   "x": 130.0,
+   "pocket": 34,
+   "rings": 3
+  },
+  {
+   "old": "漁",
+   "brush": "渔",
+   "x": 350.0,
+   "pocket": 23,
+   "rings": 5
+  },
+  {
+   "old": "絞",
+   "brush": "绞",
+   "x": 170.0,
+   "pocket": 25,
+   "rings": 5
+  },
+  {
+   "old": "橢",
+   "brush": "椭",
+   "x": 190.0,
+   "pocket": 30,
+   "rings": 2
+  },
+  {
+   "old": "鷺",
+   "brush": "鹭",
+   "x": 290.0,
+   "pocket": 21,
+   "rings": 5
+  },
+  {
+   "old": "漿",
+   "brush": "浆",
+   "x": 250.0,
+   "pocket": 29,
+   "rings": 2
+  },
+  {
+   "old": "萊",
+   "brush": "莱",
+   "x": 210.0,
+   "pocket": 23,
+   "rings": 2
+  },
+  {
+   "old": "鄧",
+   "brush": "邓",
+   "x": 370.0,
+   "pocket": 19,
+   "rings": 4
+  },
+  {
+   "old": "嚶",
+   "brush": "嘤",
+   "x": 130.0,
+   "pocket": 16,
+   "rings": 2
+  },
+  {
+   "old": "蟣",
+   "brush": "虮",
+   "x": 310.0,
+   "pocket": 20,
+   "rings": 4
+  },
+  {
+   "old": "魚",
+   "brush": "鱼",
+   "x": 110.0,
+   "pocket": 30,
+   "rings": 5
+  },
+  {
+   "old": "續",
+   "brush": "续",
+   "x": 130.0,
+   "pocket": 26,
+   "rings": 1
+  },
+  {
+   "old": "縫",
+   "brush": "缝",
+   "x": 130.0,
+   "pocket": 8,
+   "rings": 6
+  },
+  {
+   "old": "鏤",
+   "brush": "镂",
+   "x": 170.0,
+   "pocket": 28,
+   "rings": 5
+  },
+  {
+   "old": "譏",
+   "brush": "讥",
+   "x": 110.0,
+   "pocket": 16,
+   "rings": 2
+  },
+  {
+   "old": "牽",
+   "brush": "牵",
+   "x": 230.0,
+   "pocket": 0,
+   "rings": 3
+  },
+  {
+   "old": "讀",
+   "brush": "读",
+   "x": 210.0,
+   "pocket": 6,
+   "rings": 6
+  },
+  {
+   "old": "綿",
+   "brush": "绵",
+   "x": 370.0,
+   "pocket": 22,
+   "rings": 4
+  },
+  {
+   "old": "澀",
+   "brush": "涩",
+   "x": 330.0,
+   "pocket": 8,
+   "rings": 1
+  },
+  {
+   "old": "鱔",
+   "brush": "鳝",
+   "x": 370.0,
+   "pocket": 14,
+   "rings": 1
+  },
+  {
+   "old": "繳",
+   "brush": "缴",
+   "x": 350.0,
+   "pocket": 2,
+   "rings": 1
+  },
+  {
+   "old": "謚",
+   "brush": "谥",
+   "x": 350.0,
+   "pocket": 29,
+   "rings": 5
+  },
+  {
+   "old": "鯤",
+   "brush": "鲲",
+   "x": 170.0,
+   "pocket": 10,
+   "rings": 1
+  },
+  {
+   "old": "擬",
+   "brush": "拟",
+   "x": 170.0,
+   "pocket": 26,
+   "rings": 6
+  },
+  {
+   "old": "軫",
+   "brush": "轸",
+   "x": 310.0,
+   "pocket": 12,
+   "rings": 2
+  },
+  {
+   "old": "敗",
+   "brush": "败",
+   "x": 390.0,
+   "pocket": 19,
+   "rings": 4
+  },
+  {
+   "old": "嗇",
+   "brush": "啬",
+   "x": 170.0,
+   "pocket": 13,
+   "rings": 1
+  },
+  {
+   "old": "調",
+   "brush": "调",
+   "x": 90.0,
+   "pocket": 31,
+   "rings": 6
+  },
+  {
+   "old": "稅",
+   "brush": "税",
+   "x": 190.0,
+   "pocket": 13,
+   "rings": 2
+  },
+  {
+   "old": "憫",
+   "brush": "悯",
+   "x": 130.0,
+   "pocket": 19,
+   "rings": 5
+  },
+  {
+   "old": "櫨",
+   "brush": "栌",
+   "x": 370.0,
+   "pocket": 26,
+   "rings": 3
+  },
+  {
+   "old": "詘",
+   "brush": "诎",
+   "x": 150.0,
+   "pocket": 11,
+   "rings": 1
+  },
+  {
+   "old": "齲",
+   "brush": "龋",
+   "x": 190.0,
+   "pocket": 20,
+   "rings": 2
+  },
+  {
+   "old": "較",
+   "brush": "较",
+   "x": 230.0,
+   "pocket": 9,
+   "rings": 2
+  },
+  {
+   "old": "茲",
+   "brush": "兹",
+   "x": 170.0,
+   "pocket": 31,
+   "rings": 1
+  },
+  {
+   "old": "鑠",
+   "brush": "铄",
+   "x": 330.0,
+   "pocket": 27,
+   "rings": 6
+  },
+  {
+   "old": "澗",
+   "brush": "涧",
+   "x": 250.0,
+   "pocket": 20,
+   "rings": 6
+  },
+  {
+   "old": "轄",
+   "brush": "辖",
+   "x": 230.0,
+   "pocket": 1,
+   "rings": 4
+  },
+  {
+   "old": "漣",
+   "brush": "涟",
+   "x": 130.0,
+   "pocket": 27,
+   "rings": 4
+  },
+  {
+   "old": "芻",
+   "brush": "刍",
+   "x": 250.0,
+   "pocket": 15,
+   "rings": 1
+  },
+  {
+   "old": "濟",
+   "brush": "济",
+   "x": 90.0,
+   "pocket": 25,
+   "rings": 1
+  },
+  {
+   "old": "軋",
+   "brush": "轧",
+   "x": 150.0,
+   "pocket": 3,
+   "rings": 4
+  },
+  {
+   "old": "討",
+   "brush": "讨",
+   "x": 150.0,
+   "pocket": 35,
+   "rings": 5
+  },
+  {
+   "old": "毀",
+   "brush": "毁",
+   "x": 170.0,
+   "pocket": 29,
+   "rings": 2
+  },
+  {
+   "old": "輅",
+   "brush": "辂",
+   "x": 130.0,
+   "pocket": 18,
+   "rings": 2
+  },
+  {
+   "old": "湯",
+   "brush": "汤",
+   "x": 130.0,
+   "pocket": 31,
+   "rings": 1
+  },
+  {
+   "old": "畢",
+   "brush": "毕",
+   "x": 190.0,
+   "pocket": 5,
+   "rings": 3
+  },
+  {
+   "old": "詬",
+   "brush": "诟",
+   "x": 210.0,
+   "pocket": 33,
+   "rings": 3
+  },
+  {
+   "old": "顱",
+   "brush": "颅",
+   "x": 90.0,
+   "pocket": 28,
+   "rings": 3
+  },
+  {
+   "old": "緯",
+   "brush": "纬",
+   "x": 250.0,
+   "pocket": 13,
+   "rings": 1
+  },
+  {
+   "old": "飾",
+   "brush": "饰",
+   "x": 210.0,
+   "pocket": 12,
+   "rings": 2
+  },
+  {
+   "old": "鯀",
+   "brush": "鲧",
+   "x": 310.0,
+   "pocket": 24,
+   "rings": 2
+  },
+  {
+   "old": "閉",
+   "brush": "闭",
+   "x": 170.0,
+   "pocket": 3,
+   "rings": 4
+  },
+  {
+   "old": "飫",
+   "brush": "饫",
+   "x": 150.0,
+   "pocket": 27,
+   "rings": 6
+  },
+  {
+   "old": "蕭",
+   "brush": "萧",
+   "x": 90.0,
+   "pocket": 26,
+   "rings": 6
+  },
+  {
+   "old": "蠅",
+   "brush": "蝇",
+   "x": 230.0,
+   "pocket": 35,
+   "rings": 1
+  },
+  {
+   "old": "繒",
+   "brush": "缯",
+   "x": 390.0,
+   "pocket": 8,
+   "rings": 6
+  },
+  {
+   "old": "規",
+   "brush": "规",
+   "x": 130.0,
+   "pocket": 10,
+   "rings": 3
+  },
+  {
+   "old": "額",
+   "brush": "额",
+   "x": 350.0,
+   "pocket": 4,
+   "rings": 2
+  },
+  {
+   "old": "終",
+   "brush": "终",
+   "x": 270.0,
+   "pocket": 35,
+   "rings": 2
+  },
+  {
+   "old": "敵",
+   "brush": "敌",
+   "x": 130.0,
+   "pocket": 25,
+   "rings": 5
+  },
+  {
+   "old": "噲",
+   "brush": "哙",
+   "x": 270.0,
+   "pocket": 11,
+   "rings": 2
+  },
+  {
+   "old": "劌",
+   "brush": "刿",
+   "x": 230.0,
+   "pocket": 19,
+   "rings": 1
+  },
+  {
+   "old": "宮",
+   "brush": "宫",
+   "x": 170.0,
+   "pocket": 5,
+   "rings": 5
+  },
+  {
+   "old": "緒",
+   "brush": "绪",
+   "x": 270.0,
+   "pocket": 16,
+   "rings": 6
+  },
+  {
+   "old": "觴",
+   "brush": "觞",
+   "x": 390.0,
+   "pocket": 31,
+   "rings": 2
+  },
+  {
+   "old": "鍔",
+   "brush": "锷",
+   "x": 210.0,
+   "pocket": 27,
+   "rings": 6
+  },
+  {
+   "old": "閼",
+   "brush": "阏",
+   "x": 130.0,
+   "pocket": 17,
+   "rings": 3
+  },
+  {
+   "old": "喪",
+   "brush": "丧",
+   "x": 290.0,
+   "pocket": 25,
+   "rings": 6
+  },
+  {
+   "old": "將",
+   "brush": "将",
+   "x": 310.0,
+   "pocket": 32,
+   "rings": 4
+  },
+  {
+   "old": "勁",
+   "brush": "劲",
+   "x": 250.0,
+   "pocket": 22,
+   "rings": 2
+  },
+  {
+   "old": "鸞",
+   "brush": "鸾",
+   "x": 210.0,
+   "pocket": 24,
+   "rings": 5
+  },
+  {
+   "old": "謝",
+   "brush": "谢",
+   "x": 350.0,
+   "pocket": 13,
+   "rings": 3
+  },
+  {
+   "old": "諷",
+   "brush": "讽",
+   "x": 270.0,
+   "pocket": 1,
+   "rings": 6
+  },
+  {
+   "old": "緩",
+   "brush": "缓",
+   "x": 230.0,
+   "pocket": 4,
+   "rings": 2
+  },
+  {
+   "old": "擊",
+   "brush": "击",
+   "x": 250.0,
+   "pocket": 8,
+   "rings": 3
+  },
+  {
+   "old": "驄",
+   "brush": "骢",
+   "x": 230.0,
+   "pocket": 23,
+   "rings": 2
+  },
+  {
+   "old": "總",
+   "brush": "总",
+   "x": 170.0,
+   "pocket": 32,
+   "rings": 6
+  },
+  {
+   "old": "暢",
+   "brush": "畅",
+   "x": 330.0,
+   "pocket": 20,
+   "rings": 6
+  },
+  {
+   "old": "瓏",
+   "brush": "珑",
+   "x": 150.0,
+   "pocket": 30,
+   "rings": 6
+  },
+  {
+   "old": "腎",
+   "brush": "肾",
+   "x": 230.0,
+   "pocket": 16,
+   "rings": 6
+  },
+  {
+   "old": "磯",
+   "brush": "矶",
+   "x": 390.0,
+   "pocket": 17,
+   "rings": 1
+  },
+  {
+   "old": "嘔",
+   "brush": "呕",
+   "x": 350.0,
+   "pocket": 6,
+   "rings": 6
+  },
+  {
+   "old": "繹",
+   "brush": "绎",
+   "x": 290.0,
+   "pocket": 35,
+   "rings": 5
+  },
+  {
+   "old": "駟",
+   "brush": "驷",
+   "x": 210.0,
+   "pocket": 4,
+   "rings": 3
+  },
+  {
+   "old": "簫",
+   "brush": "箫",
+   "x": 270.0,
+   "pocket": 20,
+   "rings": 4
+  },
+  {
+   "old": "語",
+   "brush": "语",
+   "x": 90.0,
+   "pocket": 20,
+   "rings": 5
+  },
+  {
+   "old": "滿",
+   "brush": "满",
+   "x": 350.0,
+   "pocket": 31,
+   "rings": 1
+  },
+  {
+   "old": "虜",
+   "brush": "虏",
+   "x": 230.0,
+   "pocket": 26,
+   "rings": 2
+  },
+  {
+   "old": "閔",
+   "brush": "闵",
+   "x": 390.0,
+   "pocket": 30,
+   "rings": 6
+  },
+  {
+   "old": "鐸",
+   "brush": "铎",
+   "x": 270.0,
+   "pocket": 4,
+   "rings": 3
+  },
+  {
+   "old": "囂",
+   "brush": "嚣",
+   "x": 210.0,
+   "pocket": 0,
+   "rings": 4
+  },
+  {
+   "old": "烏",
+   "brush": "乌",
+   "x": 170.0,
+   "pocket": 22,
+   "rings": 4
+  },
+  {
+   "old": "暉",
+   "brush": "晖",
+   "x": 170.0,
+   "pocket": 16,
+   "rings": 4
+  },
+  {
+   "old": "礫",
+   "brush": "砾",
+   "x": 210.0,
+   "pocket": 13,
+   "rings": 6
+  },
+  {
+   "old": "頌",
+   "brush": "颂",
+   "x": 310.0,
+   "pocket": 5,
+   "rings": 6
+  },
+  {
+   "old": "齒",
+   "brush": "齿",
+   "x": 170.0,
+   "pocket": 24,
+   "rings": 5
+  },
+  {
+   "old": "經",
+   "brush": "经",
+   "x": 110.0,
+   "pocket": 11,
+   "rings": 1
+  },
+  {
+   "old": "靈",
+   "brush": "灵",
+   "x": 290.0,
+   "pocket": 3,
+   "rings": 3
+  },
+  {
+   "old": "藍",
+   "brush": "蓝",
+   "x": 250.0,
+   "pocket": 35,
+   "rings": 2
+  },
+  {
+   "old": "釀",
+   "brush": "酿",
+   "x": 330.0,
+   "pocket": 29,
+   "rings": 3
+  },
+  {
+   "old": "惻",
+   "brush": "恻",
+   "x": 310.0,
+   "pocket": 7,
+   "rings": 3
+  },
+  {
+   "old": "澤",
+   "brush": "泽",
+   "x": 150.0,
+   "pocket": 0,
+   "rings": 5
+  },
+  {
+   "old": "鎮",
+   "brush": "镇",
+   "x": 370.0,
+   "pocket": 1,
+   "rings": 3
+  },
+  {
+   "old": "貫",
+   "brush": "贯",
+   "x": 250.0,
+   "pocket": 2,
+   "rings": 5
+  },
+  {
+   "old": "騖",
+   "brush": "骛",
+   "x": 110.0,
+   "pocket": 5,
+   "rings": 4
+  },
+  {
+   "old": "潰",
+   "brush": "溃",
+   "x": 350.0,
+   "pocket": 25,
+   "rings": 4
+  },
+  {
+   "old": "翹",
+   "brush": "翘",
+   "x": 170.0,
+   "pocket": 9,
+   "rings": 3
+  },
+  {
+   "old": "頗",
+   "brush": "颇",
+   "x": 230.0,
+   "pocket": 29,
+   "rings": 5
+  },
+  {
+   "old": "氳",
+   "brush": "氲",
+   "x": 270.0,
+   "pocket": 32,
+   "rings": 2
+  },
+  {
+   "old": "鐔",
+   "brush": "镡",
+   "x": 110.0,
+   "pocket": 0,
+   "rings": 2
+  },
+  {
+   "old": "狹",
+   "brush": "狭",
+   "x": 390.0,
+   "pocket": 5,
+   "rings": 3
+  },
+  {
+   "old": "貪",
+   "brush": "贪",
+   "x": 250.0,
+   "pocket": 26,
+   "rings": 6
+  },
+  {
+   "old": "悵",
+   "brush": "怅",
+   "x": 110.0,
+   "pocket": 3,
+   "rings": 3
+  },
+  {
+   "old": "廢",
+   "brush": "废",
+   "x": 310.0,
+   "pocket": 18,
+   "rings": 1
+  },
+  {
+   "old": "紂",
+   "brush": "纣",
+   "x": 350.0,
+   "pocket": 32,
+   "rings": 5
+  },
+  {
+   "old": "謁",
+   "brush": "谒",
+   "x": 330.0,
+   "pocket": 3,
+   "rings": 1
+  },
+  {
+   "old": "憂",
+   "brush": "忧",
+   "x": 330.0,
+   "pocket": 11,
+   "rings": 2
+  },
+  {
+   "old": "態",
+   "brush": "态",
+   "x": 110.0,
+   "pocket": 7,
+   "rings": 5
+  },
+  {
+   "old": "躊",
+   "brush": "踌",
+   "x": 150.0,
+   "pocket": 25,
+   "rings": 1
+  },
+  {
+   "old": "幗",
+   "brush": "帼",
+   "x": 130.0,
+   "pocket": 33,
+   "rings": 6
+  },
+  {
+   "old": "諮",
+   "brush": "谘",
+   "x": 290.0,
+   "pocket": 0,
+   "rings": 4
+  },
+  {
+   "old": "軸",
+   "brush": "轴",
+   "x": 190.0,
+   "pocket": 25,
+   "rings": 1
+  },
+  {
+   "old": "獰",
+   "brush": "狞",
+   "x": 310.0,
+   "pocket": 13,
+   "rings": 1
+  },
+  {
+   "old": "鐙",
+   "brush": "镫",
+   "x": 350.0,
+   "pocket": 26,
+   "rings": 2
+  },
+  {
+   "old": "訣",
+   "brush": "诀",
+   "x": 310.0,
+   "pocket": 33,
+   "rings": 2
+  },
+  {
+   "old": "賃",
+   "brush": "赁",
+   "x": 110.0,
+   "pocket": 12,
+   "rings": 1
+  },
+  {
+   "old": "紈",
+   "brush": "纨",
+   "x": 170.0,
+   "pocket": 12,
+   "rings": 1
+  },
+  {
+   "old": "棗",
+   "brush": "枣",
+   "x": 90.0,
+   "pocket": 14,
+   "rings": 1
+  },
+  {
+   "old": "轅",
+   "brush": "辕",
+   "x": 90.0,
+   "pocket": 22,
+   "rings": 6
+  },
+  {
+   "old": "竅",
+   "brush": "窍",
+   "x": 250.0,
+   "pocket": 7,
+   "rings": 4
+  },
+  {
+   "old": "覺",
+   "brush": "觉",
+   "x": 250.0,
+   "pocket": 33,
+   "rings": 1
+  },
+  {
+   "old": "綰",
+   "brush": "绾",
+   "x": 330.0,
+   "pocket": 1,
+   "rings": 5
+  },
+  {
+   "old": "話",
+   "brush": "话",
+   "x": 250.0,
+   "pocket": 16,
+   "rings": 3
+  },
+  {
+   "old": "餓",
+   "brush": "饿",
+   "x": 390.0,
+   "pocket": 21,
+   "rings": 4
+  },
+  {
+   "old": "鯉",
+   "brush": "鲤",
+   "x": 350.0,
+   "pocket": 35,
+   "rings": 5
+  },
+  {
+   "old": "類",
+   "brush": "类",
+   "x": 190.0,
+   "pocket": 10,
+   "rings": 4
+  },
+  {
+   "old": "瀕",
+   "brush": "濒",
+   "x": 370.0,
+   "pocket": 10,
+   "rings": 2
+  },
+  {
+   "old": "妝",
+   "brush": "妆",
+   "x": 110.0,
+   "pocket": 29,
+   "rings": 6
+  },
+  {
+   "old": "暈",
+   "brush": "晕",
+   "x": 150.0,
+   "pocket": 24,
+   "rings": 2
+  },
+  {
+   "old": "攪",
+   "brush": "搅",
+   "x": 310.0,
+   "pocket": 26,
+   "rings": 5
+  },
+  {
+   "old": "國",
+   "brush": "国",
+   "x": 130.0,
+   "pocket": 35,
+   "rings": 1
+  },
+  {
+   "old": "癩",
+   "brush": "癞",
+   "x": 190.0,
+   "pocket": 19,
+   "rings": 6
+  },
+  {
+   "old": "硤",
+   "brush": "硖",
+   "x": 330.0,
+   "pocket": 35,
+   "rings": 6
+  },
+  {
+   "old": "諒",
+   "brush": "谅",
+   "x": 370.0,
+   "pocket": 35,
+   "rings": 5
+  },
+  {
+   "old": "腫",
+   "brush": "肿",
+   "x": 350.0,
+   "pocket": 16,
+   "rings": 3
+  },
+  {
+   "old": "險",
+   "brush": "险",
+   "x": 110.0,
+   "pocket": 28,
+   "rings": 3
+  },
+  {
+   "old": "鰥",
+   "brush": "鳏",
+   "x": 90.0,
+   "pocket": 34,
+   "rings": 2
+  },
+  {
+   "old": "嘯",
+   "brush": "啸",
+   "x": 170.0,
+   "pocket": 34,
+   "rings": 3
+  },
+  {
+   "old": "躍",
+   "brush": "跃",
+   "x": 130.0,
+   "pocket": 11,
+   "rings": 1
+  },
+  {
+   "old": "緇",
+   "brush": "缁",
+   "x": 250.0,
+   "pocket": 31,
+   "rings": 4
+  },
+  {
+   "old": "鏑",
+   "brush": "镝",
+   "x": 130.0,
+   "pocket": 13,
+   "rings": 1
+  },
+  {
+   "old": "攔",
+   "brush": "拦",
+   "x": 330.0,
+   "pocket": 10,
+   "rings": 5
+  },
+  {
+   "old": "嘩",
+   "brush": "哗",
+   "x": 110.0,
+   "pocket": 21,
+   "rings": 6
+  },
+  {
+   "old": "煉",
+   "brush": "炼",
+   "x": 90.0,
+   "pocket": 0,
+   "rings": 3
+  },
+  {
+   "old": "鏜",
+   "brush": "镗",
+   "x": 130.0,
+   "pocket": 14,
+   "rings": 6
+  },
+  {
+   "old": "暫",
+   "brush": "暂",
+   "x": 290.0,
+   "pocket": 32,
+   "rings": 5
+  },
+  {
+   "old": "張",
+   "brush": "张",
+   "x": 230.0,
+   "pocket": 20,
+   "rings": 4
+  },
+  {
+   "old": "潯",
+   "brush": "浔",
+   "x": 90.0,
+   "pocket": 17,
+   "rings": 3
+  },
+  {
+   "old": "槍",
+   "brush": "枪",
+   "x": 370.0,
+   "pocket": 6,
+   "rings": 2
+  },
+  {
+   "old": "鉞",
+   "brush": "钺",
+   "x": 110.0,
+   "pocket": 2,
+   "rings": 3
+  },
+  {
+   "old": "櫳",
+   "brush": "栊",
+   "x": 170.0,
+   "pocket": 0,
+   "rings": 4
+  },
+  {
+   "old": "鋒",
+   "brush": "锋",
+   "x": 350.0,
+   "pocket": 0,
+   "rings": 4
+  },
+  {
+   "old": "載",
+   "brush": "载",
+   "x": 210.0,
+   "pocket": 35,
+   "rings": 4
+  },
+  {
+   "old": "篤",
+   "brush": "笃",
+   "x": 110.0,
+   "pocket": 23,
+   "rings": 3
+  },
+  {
+   "old": "繕",
+   "brush": "缮",
+   "x": 330.0,
+   "pocket": 28,
+   "rings": 6
+  },
+  {
+   "old": "鴛",
+   "brush": "鸳",
+   "x": 350.0,
+   "pocket": 33,
+   "rings": 4
+  },
+  {
+   "old": "漚",
+   "brush": "沤",
+   "x": 130.0,
+   "pocket": 29,
+   "rings": 2
+  },
+  {
+   "old": "繽",
+   "brush": "缤",
+   "x": 390.0,
+   "pocket": 14,
+   "rings": 4
+  },
+  {
+   "old": "訥",
+   "brush": "讷",
+   "x": 230.0,
+   "pocket": 24,
+   "rings": 4
+  },
+  {
+   "old": "緝",
+   "brush": "缉",
+   "x": 110.0,
+   "pocket": 17,
+   "rings": 2
+  },
+  {
+   "old": "滅",
+   "brush": "灭",
+   "x": 230.0,
+   "pocket": 11,
+   "rings": 2
+  },
+  {
+   "old": "詣",
+   "brush": "诣",
+   "x": 210.0,
+   "pocket": 9,
+   "rings": 3
+  },
+  {
+   "old": "償",
+   "brush": "偿",
+   "x": 150.0,
+   "pocket": 16,
+   "rings": 4
+  },
+  {
+   "old": "剛",
+   "brush": "刚",
+   "x": 130.0,
+   "pocket": 7,
+   "rings": 2
+  },
+  {
+   "old": "輦",
+   "brush": "辇",
+   "x": 370.0,
+   "pocket": 27,
+   "rings": 4
+  },
+  {
+   "old": "攙",
+   "brush": "搀",
+   "x": 290.0,
+   "pocket": 19,
+   "rings": 3
+  },
+  {
+   "old": "摯",
+   "brush": "挚",
+   "x": 250.0,
+   "pocket": 23,
+   "rings": 1
+  },
+  {
+   "old": "蕢",
+   "brush": "蒉",
+   "x": 290.0,
+   "pocket": 7,
+   "rings": 2
+  },
+  {
+   "old": "轆",
+   "brush": "辘",
+   "x": 130.0,
+   "pocket": 24,
+   "rings": 2
+  },
+  {
+   "old": "紙",
+   "brush": "纸",
+   "x": 210.0,
+   "pocket": 15,
+   "rings": 2
+  },
+  {
+   "old": "興",
+   "brush": "兴",
+   "x": 350.0,
+   "pocket": 18,
+   "rings": 4
+  },
+  {
+   "old": "闥",
+   "brush": "闼",
+   "x": 350.0,
+   "pocket": 7,
+   "rings": 2
+  },
+  {
+   "old": "嶁",
+   "brush": "嵝",
+   "x": 150.0,
+   "pocket": 14,
+   "rings": 4
+  },
+  {
+   "old": "審",
+   "brush": "审",
+   "x": 170.0,
+   "pocket": 2,
+   "rings": 4
+  },
+  {
+   "old": "濁",
+   "brush": "浊",
+   "x": 270.0,
+   "pocket": 8,
+   "rings": 4
+  },
+  {
+   "old": "軼",
+   "brush": "轶",
+   "x": 330.0,
+   "pocket": 19,
+   "rings": 2
+  },
+  {
+   "old": "脫",
+   "brush": "脱",
+   "x": 390.0,
+   "pocket": 29,
+   "rings": 3
+  },
+  {
+   "old": "饉",
+   "brush": "馑",
+   "x": 110.0,
+   "pocket": 24,
+   "rings": 6
+  },
+  {
+   "old": "轡",
+   "brush": "辔",
+   "x": 230.0,
+   "pocket": 21,
+   "rings": 1
+  },
+  {
+   "old": "徑",
+   "brush": "径",
+   "x": 190.0,
+   "pocket": 8,
+   "rings": 2
+  },
+  {
+   "old": "輻",
+   "brush": "辐",
+   "x": 90.0,
+   "pocket": 11,
+   "rings": 6
+  },
+  {
+   "old": "蕪",
+   "brush": "芜",
+   "x": 150.0,
+   "pocket": 7,
+   "rings": 6
+  },
+  {
+   "old": "婦",
+   "brush": "妇",
+   "x": 190.0,
+   "pocket": 6,
+   "rings": 1
+  },
+  {
+   "old": "見",
+   "brush": "见",
+   "x": 210.0,
+   "pocket": 17,
+   "rings": 1
+  },
+  {
+   "old": "隕",
+   "brush": "陨",
+   "x": 270.0,
+   "pocket": 30,
+   "rings": 4
+  },
+  {
+   "old": "尋",
+   "brush": "寻",
+   "x": 170.0,
+   "pocket": 33,
+   "rings": 6
+  },
+  {
+   "old": "驛",
+   "brush": "驿",
+   "x": 90.0,
+   "pocket": 12,
+   "rings": 4
+  },
+  {
+   "old": "誨",
+   "brush": "诲",
+   "x": 290.0,
+   "pocket": 15,
+   "rings": 5
+  },
+  {
+   "old": "鹽",
+   "brush": "盐",
+   "x": 310.0,
+   "pocket": 23,
+   "rings": 6
+  },
+  {
+   "old": "飽",
+   "brush": "饱",
+   "x": 290.0,
+   "pocket": 22,
+   "rings": 6
+  },
+  {
+   "old": "縱",
+   "brush": "纵",
+   "x": 390.0,
+   "pocket": 4,
+   "rings": 3
+  },
+  {
+   "old": "踐",
+   "brush": "践",
+   "x": 270.0,
+   "pocket": 14,
+   "rings": 2
+  },
+  {
+   "old": "謂",
+   "brush": "谓",
+   "x": 110.0,
+   "pocket": 1,
+   "rings": 2
+  },
+  {
+   "old": "約",
+   "brush": "约",
+   "x": 150.0,
+   "pocket": 33,
+   "rings": 2
+  },
+  {
+   "old": "習",
+   "brush": "习",
+   "x": 90.0,
+   "pocket": 10,
+   "rings": 3
+  },
+  {
+   "old": "遼",
+   "brush": "辽",
+   "x": 250.0,
+   "pocket": 9,
+   "rings": 3
+  },
+  {
+   "old": "裊",
+   "brush": "袅",
+   "x": 90.0,
+   "pocket": 27,
+   "rings": 3
+  },
+  {
+   "old": "犧",
+   "brush": "牺",
+   "x": 390.0,
+   "pocket": 2,
+   "rings": 5
+  },
+  {
+   "old": "鵑",
+   "brush": "鹃",
+   "x": 390.0,
+   "pocket": 25,
+   "rings": 3
+  },
+  {
+   "old": "測",
+   "brush": "测",
+   "x": 190.0,
+   "pocket": 1,
+   "rings": 3
+  },
+  {
+   "old": "贍",
+   "brush": "赡",
+   "x": 130.0,
+   "pocket": 28,
+   "rings": 3
+  },
+  {
+   "old": "僥",
+   "brush": "侥",
+   "x": 230.0,
+   "pocket": 25,
+   "rings": 5
+  },
+  {
+   "old": "駭",
+   "brush": "骇",
+   "x": 150.0,
+   "pocket": 6,
+   "rings": 2
+  },
+  {
+   "old": "鎬",
+   "brush": "镐",
+   "x": 370.0,
+   "pocket": 8,
+   "rings": 2
+  },
+  {
+   "old": "叢",
+   "brush": "丛",
+   "x": 310.0,
+   "pocket": 27,
+   "rings": 1
+  },
+  {
+   "old": "陳",
+   "brush": "陈",
+   "x": 370.0,
+   "pocket": 13,
+   "rings": 3
+  },
+  {
+   "old": "蘢",
+   "brush": "茏",
+   "x": 270.0,
+   "pocket": 0,
+   "rings": 2
+  },
+  {
+   "old": "饋",
+   "brush": "馈",
+   "x": 270.0,
+   "pocket": 15,
+   "rings": 1
+  },
+  {
+   "old": "漸",
+   "brush": "渐",
+   "x": 190.0,
+   "pocket": 17,
+   "rings": 4
+  },
+  {
+   "old": "頑",
+   "brush": "顽",
+   "x": 90.0,
+   "pocket": 3,
+   "rings": 6
+  },
+  {
+   "old": "輊",
+   "brush": "轾",
+   "x": 150.0,
+   "pocket": 21,
+   "rings": 3
+  },
+  {
+   "old": "搖",
+   "brush": "摇",
+   "x": 330.0,
+   "pocket": 30,
+   "rings": 2
+  },
+  {
+   "old": "議",
+   "brush": "议",
+   "x": 210.0,
+   "pocket": 16,
+   "rings": 6
+  },
+  {
+   "old": "順",
+   "brush": "顺",
+   "x": 270.0,
+   "pocket": 17,
+   "rings": 4
+  },
+  {
+   "old": "濕",
+   "brush": "湿",
+   "x": 390.0,
+   "pocket": 0,
+   "rings": 3
+  },
+  {
+   "old": "戇",
+   "brush": "戆",
+   "x": 370.0,
+   "pocket": 7,
+   "rings": 3
+  },
+  {
+   "old": "魯",
+   "brush": "鲁",
+   "x": 130.0,
+   "pocket": 6,
+   "rings": 3
+  },
+  {
+   "old": "誼",
+   "brush": "谊",
+   "x": 290.0,
+   "pocket": 16,
+   "rings": 6
+  },
+  {
+   "old": "驊",
+   "brush": "骅",
+   "x": 270.0,
+   "pocket": 23,
+   "rings": 2
+  },
+  {
+   "old": "覽",
+   "brush": "览",
+   "x": 210.0,
+   "pocket": 2,
+   "rings": 3
+  },
+  {
+   "old": "趙",
+   "brush": "赵",
+   "x": 390.0,
+   "pocket": 13,
+   "rings": 6
+  },
+  {
+   "old": "絹",
+   "brush": "绢",
+   "x": 310.0,
+   "pocket": 2,
+   "rings": 6
+  },
+  {
+   "old": "蠐",
+   "brush": "蛴",
+   "x": 110.0,
+   "pocket": 6,
+   "rings": 6
+  },
+  {
+   "old": "聰",
+   "brush": "聪",
+   "x": 110.0,
+   "pocket": 27,
+   "rings": 4
+  },
+  {
+   "old": "鮮",
+   "brush": "鲜",
+   "x": 370.0,
+   "pocket": 33,
+   "rings": 5
+  },
+  {
+   "old": "燒",
+   "brush": "烧",
+   "x": 170.0,
+   "pocket": 20,
+   "rings": 6
+  },
+  {
+   "old": "賦",
+   "brush": "赋",
+   "x": 150.0,
+   "pocket": 9,
+   "rings": 3
+  },
+  {
+   "old": "饌",
+   "brush": "馔",
+   "x": 290.0,
+   "pocket": 24,
+   "rings": 4
+  },
+  {
+   "old": "駑",
+   "brush": "驽",
+   "x": 270.0,
+   "pocket": 12,
+   "rings": 5
+  },
+  {
+   "old": "壠",
+   "brush": "垅",
+   "x": 130.0,
+   "pocket": 4,
+   "rings": 1
+  },
+  {
+   "old": "紛",
+   "brush": "纷",
+   "x": 110.0,
+   "pocket": 18,
+   "rings": 4
+  },
+  {
+   "old": "斬",
+   "brush": "斩",
+   "x": 330.0,
+   "pocket": 25,
+   "rings": 1
+  },
+  {
+   "old": "壚",
+   "brush": "垆",
+   "x": 110.0,
+   "pocket": 25,
+   "rings": 4
+  },
+  {
+   "old": "廳",
+   "brush": "厅",
+   "x": 330.0,
+   "pocket": 32,
+   "rings": 2
+  },
+  {
+   "old": "鑄",
+   "brush": "铸",
+   "x": 90.0,
+   "pocket": 15,
+   "rings": 1
+  },
+  {
+   "old": "殫",
+   "brush": "殚",
+   "x": 350.0,
+   "pocket": 34,
+   "rings": 3
+  },
+  {
+   "old": "楊",
+   "brush": "杨",
+   "x": 130.0,
+   "pocket": 23,
+   "rings": 3
+  },
+  {
+   "old": "錦",
+   "brush": "锦",
+   "x": 390.0,
+   "pocket": 33,
+   "rings": 1
+  },
+  {
+   "old": "槨",
+   "brush": "椁",
+   "x": 210.0,
+   "pocket": 11,
+   "rings": 2
+  },
+  {
+   "old": "揮",
+   "brush": "挥",
+   "x": 370.0,
+   "pocket": 16,
+   "rings": 3
+  },
+  {
+   "old": "銅",
+   "brush": "铜",
+   "x": 210.0,
+   "pocket": 22,
+   "rings": 4
+  },
+  {
+   "old": "逕",
+   "brush": "迳",
+   "x": 310.0,
+   "pocket": 6,
+   "rings": 1
+  },
+  {
+   "old": "問",
+   "brush": "问",
+   "x": 150.0,
+   "pocket": 20,
+   "rings": 6
+  },
+  {
+   "old": "驚",
+   "brush": "惊",
+   "x": 310.0,
+   "pocket": 30,
+   "rings": 1
+  },
+  {
+   "old": "渙",
+   "brush": "涣",
+   "x": 110.0,
+   "pocket": 8,
+   "rings": 2
+  },
+  {
+   "old": "蔣",
+   "brush": "蒋",
+   "x": 290.0,
+   "pocket": 14,
+   "rings": 4
+  },
+  {
+   "old": "顓",
+   "brush": "颛",
+   "x": 310.0,
+   "pocket": 8,
+   "rings": 5
+  },
+  {
+   "old": "驟",
+   "brush": "骤",
+   "x": 90.0,
+   "pocket": 24,
+   "rings": 1
+  },
+  {
+   "old": "籟",
+   "brush": "籁",
+   "x": 190.0,
+   "pocket": 11,
+   "rings": 6
+  },
+  {
+   "old": "嫗",
+   "brush": "妪",
+   "x": 210.0,
+   "pocket": 5,
+   "rings": 3
+  },
+  {
+   "old": "脛",
+   "brush": "胫",
+   "x": 230.0,
+   "pocket": 13,
+   "rings": 1
+  },
+  {
+   "old": "鮪",
+   "brush": "鲔",
+   "x": 110.0,
+   "pocket": 10,
+   "rings": 6
+  },
+  {
+   "old": "籠",
+   "brush": "笼",
+   "x": 270.0,
+   "pocket": 34,
+   "rings": 5
+  },
+  {
+   "old": "絲",
+   "brush": "丝",
+   "x": 130.0,
+   "pocket": 3,
+   "rings": 2
+  },
+  {
+   "old": "農",
+   "brush": "农",
+   "x": 210.0,
+   "pocket": 14,
+   "rings": 5
+  },
+  {
+   "old": "莖",
+   "brush": "茎",
+   "x": 270.0,
+   "pocket": 6,
+   "rings": 3
+  },
+  {
+   "old": "璣",
+   "brush": "玑",
+   "x": 110.0,
+   "pocket": 14,
+   "rings": 6
+  },
+  {
+   "old": "讎",
+   "brush": "雠",
+   "x": 330.0,
+   "pocket": 15,
+   "rings": 4
+  },
+  {
+   "old": "誦",
+   "brush": "诵",
+   "x": 370.0,
+   "pocket": 30,
+   "rings": 1
+  },
+  {
+   "old": "肅",
+   "brush": "肃",
+   "x": 190.0,
+   "pocket": 29,
+   "rings": 6
+  },
+  {
+   "old": "贏",
+   "brush": "赢",
+   "x": 250.0,
+   "pocket": 11,
+   "rings": 5
+  },
+  {
+   "old": "謬",
+   "brush": "谬",
+   "x": 270.0,
+   "pocket": 7,
+   "rings": 5
+  },
+  {
+   "old": "懾",
+   "brush": "慑",
+   "x": 110.0,
+   "pocket": 22,
+   "rings": 1
+  },
+  {
+   "old": "學",
+   "brush": "学",
+   "x": 270.0,
+   "pocket": 27,
+   "rings": 1
+  },
+  {
+   "old": "賁",
+   "brush": "贲",
+   "x": 190.0,
+   "pocket": 12,
+   "rings": 2
+  },
+  {
+   "old": "針",
+   "brush": "针",
+   "x": 170.0,
+   "pocket": 23,
+   "rings": 6
+  },
+  {
+   "old": "獵",
+   "brush": "猎",
+   "x": 210.0,
+   "pocket": 28,
+   "rings": 1
+  },
+  {
+   "old": "羈",
+   "brush": "羁",
+   "x": 370.0,
+   "pocket": 15,
+   "rings": 2
+  },
+  {
+   "old": "鑊",
+   "brush": "镬",
+   "x": 190.0,
+   "pocket": 2,
+   "rings": 2
+  },
+  {
+   "old": "掃",
+   "brush": "扫",
+   "x": 370.0,
+   "pocket": 3,
+   "rings": 3
+  },
+  {
+   "old": "膠",
+   "brush": "胶",
+   "x": 350.0,
+   "pocket": 27,
+   "rings": 2
+  },
+  {
+   "old": "瑩",
+   "brush": "莹",
+   "x": 90.0,
+   "pocket": 4,
+   "rings": 4
+  },
+  {
+   "old": "臉",
+   "brush": "脸",
+   "x": 150.0,
+   "pocket": 8,
+   "rings": 5
+  },
+  {
+   "old": "質",
+   "brush": "质",
+   "x": 210.0,
+   "pocket": 10,
+   "rings": 5
+  },
+  {
+   "old": "瘧",
+   "brush": "疟",
+   "x": 290.0,
+   "pocket": 5,
+   "rings": 2
+  },
+  {
+   "old": "絀",
+   "brush": "绌",
+   "x": 230.0,
+   "pocket": 17,
+   "rings": 1
+  },
+  {
+   "old": "殞",
+   "brush": "殒",
+   "x": 370.0,
+   "pocket": 28,
+   "rings": 3
+  },
+  {
+   "old": "諶",
+   "brush": "谌",
+   "x": 110.0,
+   "pocket": 26,
+   "rings": 4
+  },
+  {
+   "old": "縮",
+   "brush": "缩",
+   "x": 230.0,
+   "pocket": 28,
+   "rings": 2
+  },
+  {
+   "old": "鎖",
+   "brush": "锁",
+   "x": 390.0,
+   "pocket": 20,
+   "rings": 3
+  },
+  {
+   "old": "鋪",
+   "brush": "铺",
+   "x": 390.0,
+   "pocket": 18,
+   "rings": 1
+  },
+  {
+   "old": "攖",
+   "brush": "撄",
+   "x": 330.0,
+   "pocket": 14,
+   "rings": 4
+  },
+  {
+   "old": "儷",
+   "brush": "俪",
+   "x": 130.0,
+   "pocket": 5,
+   "rings": 4
+  },
+  {
+   "old": "瀨",
+   "brush": "濑",
+   "x": 290.0,
+   "pocket": 20,
+   "rings": 3
+  },
+  {
+   "old": "竄",
+   "brush": "窜",
+   "x": 330.0,
+   "pocket": 5,
+   "rings": 1
+  },
+  {
+   "old": "攏",
+   "brush": "拢",
+   "x": 190.0,
+   "pocket": 15,
+   "rings": 1
+  },
+  {
+   "old": "輒",
+   "brush": "辄",
+   "x": 350.0,
+   "pocket": 14,
+   "rings": 1
+  },
+  {
+   "old": "鉛",
+   "brush": "铅",
+   "x": 170.0,
+   "pocket": 8,
+   "rings": 5
+  },
+  {
+   "old": "駝",
+   "brush": "驼",
+   "x": 250.0,
+   "pocket": 10,
+   "rings": 2
+  },
+  {
+   "old": "慮",
+   "brush": "虑",
+   "x": 150.0,
+   "pocket": 18,
+   "rings": 4
+  },
+  {
+   "old": "飲",
+   "brush": "饮",
+   "x": 90.0,
+   "pocket": 7,
+   "rings": 2
+  },
+  {
+   "old": "碩",
+   "brush": "硕",
+   "x": 170.0,
+   "pocket": 27,
+   "rings": 3
+  },
+  {
+   "old": "齊",
+   "brush": "齐",
+   "x": 370.0,
+   "pocket": 20,
+   "rings": 1
+  },
+  {
+   "old": "馬",
+   "brush": "马",
+   "x": 230.0,
+   "pocket": 34,
+   "rings": 3
+  },
+  {
+   "old": "贈",
+   "brush": "赠",
+   "x": 170.0,
+   "pocket": 11,
+   "rings": 2
+  },
+  {
+   "old": "讒",
+   "brush": "谗",
+   "x": 190.0,
+   "pocket": 9,
+   "rings": 2
+  },
+  {
+   "old": "誣",
+   "brush": "诬",
+   "x": 290.0,
+   "pocket": 28,
+   "rings": 6
+  },
+  {
+   "old": "華",
+   "brush": "华",
+   "x": 390.0,
+   "pocket": 26,
+   "rings": 1
+  },
+  {
+   "old": "靨",
+   "brush": "靥",
+   "x": 310.0,
+   "pocket": 1,
+   "rings": 1
+  },
+  {
+   "old": "攝",
+   "brush": "摄",
+   "x": 290.0,
+   "pocket": 31,
+   "rings": 3
+  },
+  {
+   "old": "鱉",
+   "brush": "鳖",
+   "x": 290.0,
+   "pocket": 23,
+   "rings": 3
+  },
+  {
+   "old": "飯",
+   "brush": "饭",
+   "x": 110.0,
+   "pocket": 34,
+   "rings": 5
+  },
+  {
+   "old": "鎧",
+   "brush": "铠",
+   "x": 150.0,
+   "pocket": 10,
+   "rings": 4
+  },
+  {
+   "old": "鮞",
+   "brush": "鲕",
+   "x": 290.0,
+   "pocket": 29,
+   "rings": 2
+  },
+  {
+   "old": "懶",
+   "brush": "懒",
+   "x": 190.0,
+   "pocket": 21,
+   "rings": 2
+  },
+  {
+   "old": "顯",
+   "brush": "显",
+   "x": 370.0,
+   "pocket": 17,
+   "rings": 1
+  },
+  {
+   "old": "異",
+   "brush": "异",
+   "x": 350.0,
+   "pocket": 28,
+   "rings": 5
+  },
+  {
+   "old": "闌",
+   "brush": "阑",
+   "x": 90.0,
+   "pocket": 32,
+   "rings": 4
+  },
+  {
+   "old": "癭",
+   "brush": "瘿",
+   "x": 110.0,
+   "pocket": 4,
+   "rings": 1
+  },
+  {
+   "old": "書",
+   "brush": "书",
+   "x": 270.0,
+   "pocket": 10,
+   "rings": 6
+  },
+  {
+   "old": "浹",
+   "brush": "浃",
+   "x": 270.0,
+   "pocket": 29,
+   "rings": 6
+  },
+  {
+   "old": "騎",
+   "brush": "骑",
+   "x": 310.0,
+   "pocket": 9,
+   "rings": 2
+  },
+  {
+   "old": "虛",
+   "brush": "虚",
+   "x": 190.0,
+   "pocket": 26,
+   "rings": 1
+  },
+  {
+   "old": "釘",
+   "brush": "钉",
+   "x": 150.0,
+   "pocket": 4,
+   "rings": 2
+  },
+  {
+   "old": "橫",
+   "brush": "横",
+   "x": 270.0,
+   "pocket": 13,
+   "rings": 2
+  },
+  {
+   "old": "鳩",
+   "brush": "鸠",
+   "x": 270.0,
+   "pocket": 19,
+   "rings": 1
+  },
+  {
+   "old": "寵",
+   "brush": "宠",
+   "x": 250.0,
+   "pocket": 27,
+   "rings": 1
+  },
+  {
+   "old": "憲",
+   "brush": "宪",
+   "x": 130.0,
+   "pocket": 12,
+   "rings": 6
+  },
+  {
+   "old": "鈐",
+   "brush": "钤",
+   "x": 250.0,
+   "pocket": 0,
+   "rings": 1
+  },
+  {
+   "old": "撟",
+   "brush": "挢",
+   "x": 150.0,
+   "pocket": 29,
+   "rings": 6
+  },
+  {
+   "old": "軛",
+   "brush": "轭",
+   "x": 290.0,
+   "pocket": 9,
+   "rings": 5
+  },
+  {
+   "old": "賂",
+   "brush": "赂",
+   "x": 230.0,
+   "pocket": 22,
+   "rings": 3
+  },
+  {
+   "old": "邁",
+   "brush": "迈",
+   "x": 370.0,
+   "pocket": 31,
+   "rings": 5
+  },
+  {
+   "old": "滌",
+   "brush": "涤",
+   "x": 370.0,
+   "pocket": 5,
+   "rings": 6
+  },
+  {
+   "old": "遙",
+   "brush": "遥",
+   "x": 230.0,
+   "pocket": 33,
+   "rings": 5
+  },
+  {
+   "old": "務",
+   "brush": "务",
+   "x": 230.0,
+   "pocket": 3,
+   "rings": 2
+  },
+  {
+   "old": "譙",
+   "brush": "谯",
+   "x": 230.0,
+   "pocket": 27,
+   "rings": 4
+  },
+  {
+   "old": "覓",
+   "brush": "觅",
+   "x": 150.0,
+   "pocket": 22,
+   "rings": 2
+  },
+  {
+   "old": "韋",
+   "brush": "韦",
+   "x": 90.0,
+   "pocket": 13,
+   "rings": 6
+  },
+  {
+   "old": "矚",
+   "brush": "瞩",
+   "x": 370.0,
+   "pocket": 25,
+   "rings": 5
+  },
+  {
+   "old": "島",
+   "brush": "岛",
+   "x": 250.0,
+   "pocket": 34,
+   "rings": 4
+  },
+  {
+   "old": "長",
+   "brush": "长",
+   "x": 130.0,
+   "pocket": 22,
+   "rings": 4
+  },
+  {
+   "old": "葦",
+   "brush": "苇",
+   "x": 310.0,
+   "pocket": 34,
+   "rings": 5
+  },
+  {
+   "old": "輔",
+   "brush": "辅",
+   "x": 250.0,
+   "pocket": 28,
+   "rings": 5
+  },
+  {
+   "old": "閣",
+   "brush": "阁",
+   "x": 270.0,
+   "pocket": 9,
+   "rings": 6
+  },
+  {
+   "old": "條",
+   "brush": "条",
+   "x": 250.0,
+   "pocket": 3,
+   "rings": 3
+  },
+  {
+   "old": "陘",
+   "brush": "陉",
+   "x": 330.0,
+   "pocket": 22,
+   "rings": 5
+  },
+  {
+   "old": "緗",
+   "brush": "缃",
+   "x": 250.0,
+   "pocket": 18,
+   "rings": 5
+  },
+  {
+   "old": "磽",
+   "brush": "硗",
+   "x": 350.0,
+   "pocket": 9,
+   "rings": 6
+  },
+  {
+   "old": "竇",
+   "brush": "窦",
+   "x": 290.0,
+   "pocket": 13,
+   "rings": 3
+  },
+  {
+   "old": "紋",
+   "brush": "纹",
+   "x": 210.0,
+   "pocket": 7,
+   "rings": 3
+  },
+  {
+   "old": "懟",
+   "brush": "怼",
+   "x": 390.0,
+   "pocket": 15,
+   "rings": 3
+  },
+  {
+   "old": "設",
+   "brush": "设",
+   "x": 190.0,
+   "pocket": 35,
+   "rings": 4
+  },
+  {
+   "old": "視",
+   "brush": "视",
+   "x": 90.0,
+   "pocket": 9,
+   "rings": 3
+  },
+  {
+   "old": "轂",
+   "brush": "毂",
+   "x": 290.0,
+   "pocket": 18,
+   "rings": 5
+  },
+  {
+   "old": "衛",
+   "brush": "卫",
+   "x": 310.0,
+   "pocket": 31,
+   "rings": 6
+  },
+  {
+   "old": "藪",
+   "brush": "薮",
+   "x": 310.0,
+   "pocket": 11,
+   "rings": 2
+  },
+  {
+   "old": "綣",
+   "brush": "绻",
+   "x": 290.0,
+   "pocket": 8,
+   "rings": 4
+  },
+  {
+   "old": "貨",
+   "brush": "货",
+   "x": 330.0,
+   "pocket": 16,
+   "rings": 4
+  },
+  {
+   "old": "騰",
+   "brush": "腾",
+   "x": 370.0,
+   "pocket": 9,
+   "rings": 3
+  },
+  {
+   "old": "簡",
+   "brush": "简",
+   "x": 250.0,
+   "pocket": 5,
+   "rings": 5
+  },
+  {
+   "old": "絳",
+   "brush": "绛",
+   "x": 210.0,
+   "pocket": 34,
+   "rings": 2
+  },
+  {
+   "old": "論",
+   "brush": "论",
+   "x": 110.0,
+   "pocket": 19,
+   "rings": 3
+  },
+  {
+   "old": "鉗",
+   "brush": "钳",
+   "x": 210.0,
+   "pocket": 3,
+   "rings": 3
+  },
+  {
+   "old": "紗",
+   "brush": "纱",
+   "x": 190.0,
+   "pocket": 28,
+   "rings": 5
+  },
+  {
+   "old": "蹌",
+   "brush": "跄",
+   "x": 290.0,
+   "pocket": 26,
+   "rings": 1
+  },
+  {
+   "old": "積",
+   "brush": "积",
+   "x": 90.0,
+   "pocket": 6,
+   "rings": 2
+  }
+ ],
+ "front": 35,
+ "right_zero": 17,
+ "static": [
+  -908.4033623093513,
+  -2777.975643814248
+ ],
+ "couple": [
+  124228.34101353513,
+  -9467.559666638124
+ ],
+ "best": [
+  [
+   9709.642836315146,
+   6,
+   16,
+   28,
+   14
+  ],
+  [
+   15155.941712076303,
+   6,
+   16,
+   27,
+   14
+  ]
+ ],
+ "kit": 1801,
+ "cols": 16
+}
