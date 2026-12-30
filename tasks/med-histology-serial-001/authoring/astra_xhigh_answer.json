@@ -1,0 +1,27 @@
+{
+  "hes_01": {
+    "ihc_id": "ihc_04",
+    "chirality": "unflipped",
+    "ccw_deg": 276.0
+  },
+  "hes_02": {
+    "ihc_id": "ihc_05",
+    "chirality": "unflipped",
+    "ccw_deg": 320.0
+  },
+  "hes_03": {
+    "ihc_id": "ihc_02",
+    "chirality": "unflipped",
+    "ccw_deg": 8.0
+  },
+  "hes_04": {
+    "ihc_id": "ihc_01",
+    "chirality": "unflipped",
+    "ccw_deg": 240.0
+  },
+  "hes_05": {
+    "ihc_id": "ihc_03",
+    "chirality": "unflipped",
+    "ccw_deg": 338.0
+  }
+}

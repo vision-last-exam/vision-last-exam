@@ -1,0 +1,166 @@
+{
+  "task_id": "med-histology-serial-001",
+  "source_dataset": "MIIT Test Dataset (Wess et al., GigaScience 2025, DOI: 10.1093/gigascience/giaf035; Zenodo 10.5281/zenodo.14931377)",
+  "source_license": "CC0-1.0",
+  "reference_section": {
+    "section_index": 6,
+    "stain": "HES (Hematoxylin-Eosin-Saffron)",
+    "thickness_um": 10
+  },
+  "target_section": {
+    "section_index": 10,
+    "stain": "IHC (hematoxylin-counterstained immunohistochemistry)",
+    "thickness_um": 10
+  },
+  "serial_separation_um": 40,
+  "serial_slices_apart": 4,
+  "crop_size_px": 368,
+  "max_shift_px": 16,
+  "disjoint_check_radius_px": 281,
+  "min_pairwise_center_dist_sec6_px": 648.12,
+  "min_pairwise_center_dist_sec10_px": 615.66,
+  "spatial_overlap_pct": 0.0,
+  "tissue_mask_containment_pct": 100.0,
+  "global_sec6_to_sec10_det": 1.0265,
+  "global_sec6_to_sec10_angle_deg": 30.84,
+  "angle_tolerance_deg": 30.0,
+  "random_guess_probability": 3.34897976680384e-08,
+  "total_asset_bytes": 2388391,
+  "pairs": [
+    {
+      "hes_id": "hes_01",
+      "ihc_id": "ihc_03",
+      "landmark_id": "Pt-106",
+      "chirality": "unflipped",
+      "ccw_deg": 133.9,
+      "local_sec6_to_sec10_angle_deg": 27.92,
+      "global_sec6_to_sec10_angle_deg": 30.84,
+      "applied_rotation_deg": 254.0,
+      "sec6_center_xy": [
+        1640.43,
+        1644.05
+      ],
+      "sec10_landmark_xy": [
+        1487.31,
+        1803.91
+      ],
+      "sec10_shift_dx_dy": [
+        -11,
+        -13
+      ],
+      "affine_landmark_residual_px": 29.07,
+      "hes_sha256": "6d58fd8b2cd327c0",
+      "ihc_sha256": "8d9359ea3b5d667a",
+      "hes_bytes": 281544,
+      "ihc_bytes": 178025
+    },
+    {
+      "hes_id": "hes_02",
+      "ihc_id": "ihc_05",
+      "landmark_id": "Pt-38",
+      "chirality": "unflipped",
+      "ccw_deg": 314.6,
+      "local_sec6_to_sec10_angle_deg": 23.13,
+      "global_sec6_to_sec10_angle_deg": 30.84,
+      "applied_rotation_deg": 68.5,
+      "sec6_center_xy": [
+        2321.79,
+        1164.18
+      ],
+      "sec10_landmark_xy": [
+        2312.97,
+        1687.43
+      ],
+      "sec10_shift_dx_dy": [
+        12,
+        9
+      ],
+      "affine_landmark_residual_px": 24.44,
+      "hes_sha256": "c59daa24c15abd48",
+      "ihc_sha256": "b91e227055381d23",
+      "hes_bytes": 292859,
+      "ihc_bytes": 195912
+    },
+    {
+      "hes_id": "hes_03",
+      "ihc_id": "ihc_02",
+      "landmark_id": "Pt-5",
+      "chirality": "flipped",
+      "ccw_deg": 208.0,
+      "local_sec6_to_sec10_angle_deg": 30.53,
+      "global_sec6_to_sec10_angle_deg": 30.84,
+      "applied_rotation_deg": 182.5,
+      "sec6_center_xy": [
+        996.37,
+        940.58
+      ],
+      "sec10_landmark_xy": [
+        1230.37,
+        838.46
+      ],
+      "sec10_shift_dx_dy": [
+        14,
+        -7
+      ],
+      "affine_landmark_residual_px": 30.66,
+      "hes_sha256": "0d2448c41b0ef753",
+      "ihc_sha256": "8d5b9cf79011f451",
+      "hes_bytes": 288374,
+      "ihc_bytes": 181687
+    },
+    {
+      "hes_id": "hes_04",
+      "ihc_id": "ihc_01",
+      "landmark_id": "Pt-90",
+      "chirality": "unflipped",
+      "ccw_deg": 47.0,
+      "local_sec6_to_sec10_angle_deg": 23.02,
+      "global_sec6_to_sec10_angle_deg": 30.84,
+      "applied_rotation_deg": 336.0,
+      "sec6_center_xy": [
+        1700.51,
+        2308.94
+      ],
+      "sec10_landmark_xy": [
+        1209.72,
+        2381.41
+      ],
+      "sec10_shift_dx_dy": [
+        -9,
+        12
+      ],
+      "affine_landmark_residual_px": 13.92,
+      "hes_sha256": "4b3980b208beb98d",
+      "ihc_sha256": "c46ddd79d6a141e0",
+      "hes_bytes": 306926,
+      "ihc_bytes": 189503
+    },
+    {
+      "hes_id": "hes_05",
+      "ihc_id": "ihc_04",
+      "landmark_id": "Pt-112",
+      "chirality": "flipped",
+      "ccw_deg": 259.4,
+      "local_sec6_to_sec10_angle_deg": 33.91,
+      "global_sec6_to_sec10_angle_deg": 30.84,
+      "applied_rotation_deg": 134.5,
+      "sec6_center_xy": [
+        994.38,
+        1592.22
+      ],
+      "sec10_landmark_xy": [
+        942.17,
+        1382.51
+      ],
+      "sec10_shift_dx_dy": [
+        8,
+        -14
+      ],
+      "affine_landmark_residual_px": 7.28,
+      "hes_sha256": "1ef49be1abcc759e",
+      "ihc_sha256": "c4085b52800c7422",
+      "hes_bytes": 282214,
+      "ihc_bytes": 191347
+    }
+  ]
+}

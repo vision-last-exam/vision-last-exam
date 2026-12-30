@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-histology-serial-001"
+version = "0.1.0"
+description = "Reconstruct the exact 1-to-1 cross-stain correspondence, mounting chirality (unflipped vs flipped), and canonical alignment rotation (ccw_deg within +-30 deg) between 5 disjoint 368x368 Hematoxylin-Eosin-Saffron (HES) human prostate cryosection fields and 5 shuffled, independently rotated and mirror-flipped hematoxylin-counterstained Immunohistochemistry (IHC) fields cut 40 um deeper from the same surgical tissue block."
+keywords = ["vle", "clinical-medicine", "D02", "computational-pathology", "histopathology", "serial-sections", "cross-stain-correspondence", "bijection", "chirality", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.14931377"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 10
+image_resolution = "368x368"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 5 HES fields match their exact unique IHC counterpart (strict 1-to-1 bijection), exact mounting chirality (unflipped or flipped), and canonical counter-clockwise alignment angle ccw_deg within +-30.0 deg circular error"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

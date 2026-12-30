@@ -1,0 +1,81 @@
+{
+  "task_id": "med-histology-serial-001",
+  "valid": true,
+  "reward": 0,
+  "error": null,
+  "total_pairs": 5,
+  "angle_tolerance_deg": 30.0,
+  "pair_matches": 3,
+  "pair_accuracy": 0.6,
+  "pair_chirality_matches": 2,
+  "pair_chirality_accuracy": 0.4,
+  "joint_exact_matches": 1,
+  "joint_accuracy": 0.2,
+  "per_item": {
+    "hes_01": {
+      "pred_ihc_id": "ihc_04",
+      "gt_ihc_id": "ihc_03",
+      "pred_chirality": "unflipped",
+      "gt_chirality": "unflipped",
+      "pred_ccw_deg": 276.0,
+      "gt_ccw_deg": 133.9,
+      "angle_error_deg": 142.1,
+      "pair_correct": false,
+      "chirality_correct": true,
+      "angle_correct": false,
+      "joint_correct": false
+    },
+    "hes_02": {
+      "pred_ihc_id": "ihc_05",
+      "gt_ihc_id": "ihc_05",
+      "pred_chirality": "unflipped",
+      "gt_chirality": "unflipped",
+      "pred_ccw_deg": 320.0,
+      "gt_ccw_deg": 314.6,
+      "angle_error_deg": 5.4,
+      "pair_correct": true,
+      "chirality_correct": true,
+      "angle_correct": true,
+      "joint_correct": true
+    },
+    "hes_03": {
+      "pred_ihc_id": "ihc_02",
+      "gt_ihc_id": "ihc_02",
+      "pred_chirality": "unflipped",
+      "gt_chirality": "flipped",
+      "pred_ccw_deg": 8.0,
+      "gt_ccw_deg": 208.0,
+      "angle_error_deg": 160.0,
+      "pair_correct": true,
+      "chirality_correct": false,
+      "angle_correct": false,
+      "joint_correct": false
+    },
+    "hes_04": {
+      "pred_ihc_id": "ihc_01",
+      "gt_ihc_id": "ihc_01",
+      "pred_chirality": "unflipped",
+      "gt_chirality": "unflipped",
+      "pred_ccw_deg": 240.0,
+      "gt_ccw_deg": 47.0,
+      "angle_error_deg": 167.0,
+      "pair_correct": true,
+      "chirality_correct": true,
+      "angle_correct": false,
+      "joint_correct": false
+    },
+    "hes_05": {
+      "pred_ihc_id": "ihc_03",
+      "gt_ihc_id": "ihc_04",
+      "pred_chirality": "unflipped",
+      "gt_chirality": "flipped",
+      "pred_ccw_deg": 338.0,
+      "gt_ccw_deg": 259.4,
+      "angle_error_deg": 78.6,
+      "pair_correct": false,
+      "chirality_correct": false,
+      "angle_correct": false,
+      "joint_correct": false
+    }
+  }
+}

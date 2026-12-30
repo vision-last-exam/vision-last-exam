@@ -1,0 +1,49 @@
+{
+  "task_id": "med-histology-serial-001",
+  "hes_ids": [
+    "hes_01",
+    "hes_02",
+    "hes_03",
+    "hes_04",
+    "hes_05"
+  ],
+  "ihc_ids": [
+    "ihc_01",
+    "ihc_02",
+    "ihc_03",
+    "ihc_04",
+    "ihc_05"
+  ],
+  "valid_chiralities": [
+    "unflipped",
+    "flipped"
+  ],
+  "angle_tolerance_deg": 30.0,
+  "ground_truth": {
+    "hes_01": {
+      "ihc_id": "ihc_03",
+      "chirality": "unflipped",
+      "ccw_deg": 133.9
+    },
+    "hes_02": {
+      "ihc_id": "ihc_05",
+      "chirality": "unflipped",
+      "ccw_deg": 314.6
+    },
+    "hes_03": {
+      "ihc_id": "ihc_02",
+      "chirality": "flipped",
+      "ccw_deg": 208.0
+    },
+    "hes_04": {
+      "ihc_id": "ihc_01",
+      "chirality": "unflipped",
+      "ccw_deg": 47.0
+    },
+    "hes_05": {
+      "ihc_id": "ihc_04",
+      "chirality": "flipped",
+      "ccw_deg": 259.4
+    }
+  }
+}
