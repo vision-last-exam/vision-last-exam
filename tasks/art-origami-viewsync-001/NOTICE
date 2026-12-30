@@ -1,0 +1,29 @@
+Dataset Attribution and License Notice for `art-origami-viewsync-001`
+
+Source Dataset:
+  BitRobot/RoboCap-Origami-500 (Hugging Face Datasets)
+  URL: https://huggingface.co/datasets/BitRobot/RoboCap-Origami-500
+
+License:
+  CC-BY-4.0 (Creative Commons Attribution 4.0 International).
+
+Privacy & Face Policy:
+  All six overhead videos (`heads/head_A.mp4` through `heads/head_F.mp4`) are strictly
+  center-cropped to the tabletop folding workspace (`crop=1152:648:384:280` on the
+  1920x1080 top-down stereo camera), showing only the operator's gloved/bare hands,
+  forearms, and square cream origami paper against the uniform grey studio desk.
+  All twelve wrist videos (`wrists/wrist_01.mp4` through `wrists/wrist_12.mp4`) are
+  recorded from downward-facing wrist-mounted macro cameras aimed strictly at the
+  hands and paper. Every generated clip has been visually audited across sampled
+  frames to verify `strict_zero_face` compliance and zero audio streams (`-an`).
+
+Derivative Processing:
+  From six consecutive disjoint single-rig (`5b36bf78449afe26`) origami folding sessions
+  recorded within four minutes on 2026-07-21 (`09-51-37` through `09-55-17`), each
+  passing hardware TimeSync Validator checks (`0.000%` packet drop, `<= 0.7 ms`
+  StartDelta/EndDelta closure), this task extracts:
+  (1) 6 silent 16.0 s (160-frame, 640x360 @ 10 fps, H.264 yuv420p) tabletop overhead
+      folding clips with staggered session start offsets (`t0` in `2.0..9.0 s`), and
+  (2) 12 shuffled silent 1.5 s (15-frame, 640x360 @ 10 fps, H.264 yuv420p) downward
+      wrist-camera snippets (1 left + 1 right per overhead session, >= 6.1 s apart,
+      uniformly spanning `start_frame` in `[7..136]`), stripped of all container metadata.

@@ -1,0 +1,123 @@
+{
+  "task_id": "art-origami-viewsync-001",
+  "fps": 10,
+  "resolution": "640x360",
+  "head_frames": 160,
+  "wrist_frames": 15,
+  "valid_start_frame_range": [
+    0,
+    145
+  ],
+  "heads": [
+    {
+      "id": "head_A",
+      "file": "heads/head_A.mp4",
+      "frames": 160,
+      "fps": 10
+    },
+    {
+      "id": "head_B",
+      "file": "heads/head_B.mp4",
+      "frames": 160,
+      "fps": 10
+    },
+    {
+      "id": "head_C",
+      "file": "heads/head_C.mp4",
+      "frames": 160,
+      "fps": 10
+    },
+    {
+      "id": "head_D",
+      "file": "heads/head_D.mp4",
+      "frames": 160,
+      "fps": 10
+    },
+    {
+      "id": "head_E",
+      "file": "heads/head_E.mp4",
+      "frames": 160,
+      "fps": 10
+    },
+    {
+      "id": "head_F",
+      "file": "heads/head_F.mp4",
+      "frames": 160,
+      "fps": 10
+    }
+  ],
+  "wrists": [
+    {
+      "id": "wrist_01",
+      "file": "wrists/wrist_01.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_02",
+      "file": "wrists/wrist_02.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_03",
+      "file": "wrists/wrist_03.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_04",
+      "file": "wrists/wrist_04.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_05",
+      "file": "wrists/wrist_05.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_06",
+      "file": "wrists/wrist_06.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_07",
+      "file": "wrists/wrist_07.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_08",
+      "file": "wrists/wrist_08.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_09",
+      "file": "wrists/wrist_09.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_10",
+      "file": "wrists/wrist_10.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_11",
+      "file": "wrists/wrist_11.mp4",
+      "frames": 15,
+      "fps": 10
+    },
+    {
+      "id": "wrist_12",
+      "file": "wrists/wrist_12.mp4",
+      "frames": 15,
+      "fps": 10
+    }
+  ]
+}

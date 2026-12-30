@@ -1,0 +1,113 @@
+{
+  "task_id": "art-origami-viewsync-001",
+  "source_platform": "huggingface",
+  "source_id": "BitRobot/RoboCap-Origami-500",
+  "source_url": "https://huggingface.co/datasets/BitRobot/RoboCap-Origami-500",
+  "source_license": "CC-BY-4.0",
+  "rig_id": "5b36bf78449afe26",
+  "capture_date": "2026-07-21",
+  "seed": 20261231,
+  "timesync_hardware_closure_max_sec": 0.0007,
+  "heads_count": 6,
+  "wrists_count": 12,
+  "video_spec": {
+    "width": 640,
+    "height": 360,
+    "fps": 10,
+    "head_frames": 160,
+    "wrist_frames": 15,
+    "audio_streams": 0
+  },
+  "assets": [
+    {
+      "relpath": "heads/head_A.mp4",
+      "bytes": 1772605,
+      "sha256": "60d018d8ad401c799afed1eb9c61398c4b102859fa75c85583a7ea4e94c40caa"
+    },
+    {
+      "relpath": "heads/head_B.mp4",
+      "bytes": 1915029,
+      "sha256": "017fe60641eff8d1cbf4802963f37e34bc1bf199ea3f916a0c813dade6f6ab40"
+    },
+    {
+      "relpath": "heads/head_C.mp4",
+      "bytes": 1898085,
+      "sha256": "73a680f454130ee868f5b76b66368cae1f04c4eae51609b508f03cd0d5a2da96"
+    },
+    {
+      "relpath": "heads/head_D.mp4",
+      "bytes": 1874905,
+      "sha256": "959b15e9ecdf6997fa0c81f359c75822bcf6d7072c2aaadbfad2b99b9a4dbc4c"
+    },
+    {
+      "relpath": "heads/head_E.mp4",
+      "bytes": 1734444,
+      "sha256": "05f0c316837738178f2c2263f8535e745668c912b64cb107e65d86acc649e4ee"
+    },
+    {
+      "relpath": "heads/head_F.mp4",
+      "bytes": 1855220,
+      "sha256": "a957a2df8efad752e5aee95fb92fd4140783c65cff345ae14c17b6cb35c8fb9f"
+    },
+    {
+      "relpath": "wrists/wrist_01.mp4",
+      "bytes": 83381,
+      "sha256": "013bd97bef480462df8f183dff1a85d4d449678331ceca143e39dfc9dc67f44c"
+    },
+    {
+      "relpath": "wrists/wrist_02.mp4",
+      "bytes": 95892,
+      "sha256": "471e5e867370d598d527aaf0b769e36b84d287ffad3e882da86735e8f1bdfd64"
+    },
+    {
+      "relpath": "wrists/wrist_03.mp4",
+      "bytes": 80530,
+      "sha256": "4b1665d08ee88f8ff85af80d46cfa45f6766d8c517ae1ee4d7577dc42c9259eb"
+    },
+    {
+      "relpath": "wrists/wrist_04.mp4",
+      "bytes": 85626,
+      "sha256": "ea2d9b963b7b962ebdb8e00c875cf46de06d6dbc2672454f95284825cf1c84e6"
+    },
+    {
+      "relpath": "wrists/wrist_05.mp4",
+      "bytes": 52936,
+      "sha256": "d7e8f1cb59c8e9296f4ff5229e4463d2345edc8a043f3ccb57b33244f20069e0"
+    },
+    {
+      "relpath": "wrists/wrist_06.mp4",
+      "bytes": 57492,
+      "sha256": "dcb0f177ba6211d15b05c157b9b509bc90699fcf18fe22b64becf0dd90e26aef"
+    },
+    {
+      "relpath": "wrists/wrist_07.mp4",
+      "bytes": 89453,
+      "sha256": "af690f8baa023fc419005d1a58800ee1c48e421afac97dc24e674ad60857cc2a"
+    },
+    {
+      "relpath": "wrists/wrist_08.mp4",
+      "bytes": 85881,
+      "sha256": "2f04197e6a670253e2925feaf0f5b3fefa7c6d32529fa5c756295b5e32a61ee2"
+    },
+    {
+      "relpath": "wrists/wrist_09.mp4",
+      "bytes": 81601,
+      "sha256": "47ec663bafa68b2c1c65b6f0b19020ad014a68e99ad0a2330b531d23c210bc4c"
+    },
+    {
+      "relpath": "wrists/wrist_10.mp4",
+      "bytes": 68364,
+      "sha256": "a9692e006248b92f25f2ad627c7065b72603ba4cc8fb0010029ee3f77ede8cc6"
+    },
+    {
+      "relpath": "wrists/wrist_11.mp4",
+      "bytes": 86786,
+      "sha256": "48b3ff5c6f2604b0f41e2c26aaee95001c5c04c322aaae16d970408fbd256cf9"
+    },
+    {
+      "relpath": "wrists/wrist_12.mp4",
+      "bytes": 84552,
+      "sha256": "24ce4068627875b77a9076b0c97376346000442782cca86d1715de8fa27d4817"
+    }
+  ]
+}
