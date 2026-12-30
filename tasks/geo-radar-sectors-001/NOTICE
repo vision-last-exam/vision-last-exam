@@ -1,0 +1,27 @@
+United States National Weather Service observation data. Credit NOAA/NWS,
+NOAA National Centers for Environmental Information (NCEI) and NSF Unidata.
+This research packaging is unaffiliated with these agencies. No endorsement.
+
+NOAA National Weather Service Radar Operations Center. NEXRAD Level II Base
+Data, KDVN volume KDVN20240521_231343_V06. DOI 10.7289/V5W9574V.
+https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar
+https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDVN/KDVN20240521_231343_V06
+
+Durre, I., et al. Integrated Global Radiosonde Archive, v2.2. NOAA NCEI.
+U.S. station USM00074455, 2019–2025 subset. DOI 10.7289/V5X63K0Q.
+https://www.ncei.noaa.gov/products/weather-balloon/integrated-global-radiosonde-archive
+https://www.ncei.noaa.gov/pub/data/igra/data/data-por/USM00074455-data.txt.zip
+
+Only the U.S. station observations are used. No map artwork or logos.
+NOAA data-use terms and attribution guidance
+https://www.weather.gov/disclaimer
+Accessed 30 December 2026.
+The rasters retain raw measured velocities. This derivative discards flags
+for missing data, crops range and hides identifiers. Flight vectors are
+interpolated to common heights. The derived files are not official products.
+
+Also used the four surrounding KDVN volumes from the same NOAA archive.
+https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDVN/KDVN20240521_230221_V06
+https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDVN/KDVN20240521_230802_V06
+https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDVN/KDVN20240521_231906_V06
+https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDVN/KDVN20240521_232430_V06
