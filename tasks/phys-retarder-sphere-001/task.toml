@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/phys-retarder-sphere-001"
+version = "1.0.0"
+description = "Diagnose a clutch failure in a spherical optical automaton from its drive and full-stack polarimetry."
+keywords = ["polarization", "openwork sphere", "kinematics", "waveplates"]
+
+[metadata]
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+audio_removed = true
+face_policy = "strict_zero_face"
+video_resolution = "1920x1080"
+video_fps = 16
+video_duration_sec = 20.0
+source_platform = "Original simulation of concentric optical rotors"
+source_id = "polar-ice-twelve-dome-T-v1"
+source_license = "CC-BY-4.0"
+reward_rule = "Exact set of three physical clutch numbers in a strict JSON object."
+
+[agent]
+timeout_sec = 7200
+
+[verifier]
+timeout_sec = 60
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"

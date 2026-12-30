@@ -1,0 +1,30 @@
+{
+  "input_hashes": {
+    "instruction.md": "acadc135e4ccd5e8dc52e995017ba669c6f559e10cb8de564be919c3a4de3e5a",
+    "workspace/dome.mp4": "9c53acb0c2a28dc209d38a339c1b3b7d3e143428c7e2c686befd3716b4e726ba"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 9,
+      "seconds": 109.069,
+      "score": 1.0,
+      "result": {
+        "total": 3,
+        "correct": 3,
+        "missing": [],
+        "unexpected": [],
+        "exact": true,
+        "valid": true,
+        "severity": "number of misidentified clutches = 0"
+      },
+      "answer_sha256": "3b303a887c510b00c12c3ebb4626f8353f7b45b2a747a86e47ffc2c3d5f05a81",
+      "replay_same_bytes": true
+    }
+  ]
+}
