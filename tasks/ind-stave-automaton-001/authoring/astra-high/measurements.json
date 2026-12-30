@@ -1,0 +1,67 @@
+{
+  "input_hashes": {
+    "instruction.md": "1d7c82bd5325bdf7676270de0d80d4d6f0cd71ab220e50a9cf6d95e7ee80f976",
+    "workspace/rack.mp4": "0fe9b40e50390309e78d37883193dba8303d2a3468d000b6bf4bd6b251d2878d",
+    "workspace/relief-01.jpg": "0b904649ae796bf893e5f51e69c7b2927be491db41cb5064f05bef26fe5566af",
+    "workspace/relief-02.jpg": "915b1ea9b18e4c8d3eb05c93ad684934e2cbee77915112a1d00a4c2356ef925d",
+    "workspace/relief-03.jpg": "f3c5d4fc60e5f85cb2c5950dde05e37aa95388ce7abc360b24672bd8d870e119",
+    "workspace/relief-04.jpg": "86f93acf64762554f341ef59bd0fb8454154244902165cd52d6e5ab6a76e9a06",
+    "workspace/relief-05.jpg": "9e86e3034d7f78b85b2ae7928a41f35045fbec3909ea7817b13d2a95c4fb9968",
+    "workspace/relief-06.jpg": "9498ee6af58986fc85ae728578ce3569ac302a142223c27a35db4bae93e64644",
+    "workspace/relief-07.jpg": "e584fa096987ccd784bf1d5529b0c806f8ed9dc8f4feb8dac56cac491d327718",
+    "workspace/relief-08.jpg": "a4150d1345580902fc99e2f11323b6c4e0567249edfa3a54215e8f9720811d10",
+    "workspace/relief-09.jpg": "8040a210c1c9979da8951fd26a433ffe39f300b9255c6b36f75ce33a311c4e20",
+    "workspace/relief-10.jpg": "02da1062fea51c23b37afe6643b763ba3593e2956ac31f7f624b2a2705f4c8b6",
+    "workspace/relief-11.jpg": "22f170cf3a2c39843c11dd8c35a8cf9ab9388f97aced2f4cc7f576e646cea51c",
+    "workspace/relief-12.jpg": "6f8108dbbab53ed45cb22c14c308907cf82d168e04269ef8edaa3e69a0fdd471",
+    "workspace/relief-13.jpg": "a148b6d76eb5388f14d77e61d80b9b8f17becf8f2d140a01f222c53275a88a90",
+    "workspace/relief-14.jpg": "f99a964399d4f33e91f4ca43b4ff9252f02928c2abaac4f266b96faaac96a3fb",
+    "workspace/relief-15.jpg": "c09e9a1b85bc6c734094304d508b31c60115b0b0e3daa752f648719aea649dde",
+    "workspace/relief-16.jpg": "c98585dfb0e0b30a5a2d312fdd7ec74afec85756536a55fcfd47c7e764de6eb5",
+    "workspace/relief-17.jpg": "bcd69a449530b00c1f3227557ed5b9f5f07b49a68b57cc0c39af02eba3282602",
+    "workspace/relief-18.jpg": "0074e1ecbc73f311446e273acbe4b2d26143d30ec04d822bbeeadced4cce3128",
+    "workspace/relief-19.jpg": "4f350a98e7b59d927d656e17beeb7da76fdfb4075b248723f2b0b36eca66f1da",
+    "workspace/relief-20.jpg": "422082dc7d4b096a3bc7ead06f1ced72c695f3591121fd19bc3e2b64f8c59d2e",
+    "workspace/relief-21.jpg": "45abe837839ebeaaf04ee0702199f2f60b138ddf03a88537577f9acf52b83fe9",
+    "workspace/relief-22.jpg": "fd895e96f8d91a5ab2b9d73c13314645574bc157451989211c6875ca9a14dcf3",
+    "workspace/relief-23.jpg": "6d9e6b9d8f8ffb353fdce3e3b8213060de67ddbb994f9fd436e9ad5e72fd7cec",
+    "workspace/relief-24.jpg": "8d6d5789ec30fba6a61dfe31c881becc4024b6fd48aceafab543c64e6e53bd49",
+    "workspace/slips-01.jpg": "f6e8ac05f37e435e483ce4b5b0c49016a64573df1d0f8e3509cb63f54414f5e7",
+    "workspace/slips-02.jpg": "e5d68be9f83d96336aeba47be136677c40405aea8bbd73963069fb607ba0e15a",
+    "workspace/slips-03.jpg": "512cb3efe0960412260aeb20ce772dcf9db05892b88562c9b3ef5a086c4515a1",
+    "workspace/slips-04.jpg": "df3e40b8202db6c1ebac938c73fc8c292d92842156fa63a6a1a7dfef9bfe3768",
+    "workspace/slips-05.jpg": "19cbe62613484c6ac64ac5e2c62cf675c2945f36120203e774da2a395f705b16",
+    "workspace/slips-06.jpg": "5b61a970448ef6757c2ad09e13666f467e3804548d6cfa2bdd99558bd007f66f",
+    "workspace/slips-07.jpg": "6acdc61c0f315c1aa38ac93160e91008fdf87f30215295c7b2d75a3b47e59d77",
+    "workspace/slips-08.jpg": "ab207b81b0a4c28857ed552766cd292b7824efcb72cea4112738266633a74513",
+    "workspace/slips-09.jpg": "3029b832b694ed14cb11a21797b8a153bd69c07715ea1d23804aede6b7c7ea76",
+    "workspace/slips-10.jpg": "0c9a2e17eff2bc3abba59e3ff34a9cb52957245927ff3b484cc1a194d0ac0ee2",
+    "workspace/slips-11.jpg": "236600bb1704976b16505ba738687cfb4285e058c89bbfa6b31dd8edcba9396e",
+    "workspace/slips-12.jpg": "1cc6bbe4bf582e2c80116c4a644f7f8f7b97c21f0dea88b17fa52f00ba429398"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 20,
+      "seconds": 168.203,
+      "score": 1.0,
+      "result": {
+        "total": 3,
+        "correct": 3,
+        "errors": [],
+        "severity": {
+          "final_L1": 0,
+          "peak2_abs": 0,
+          "first_abs": 0
+        }
+      },
+      "answer_sha256": "e10aa1c162a82732c583f99770f509719f24e69aea472980e4c014b1d421fc19",
+      "replay_same_bytes": true
+    }
+  ]
+}
