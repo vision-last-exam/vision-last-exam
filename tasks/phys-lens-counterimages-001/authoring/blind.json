@@ -1,0 +1,118 @@
+{
+  "model": "OpenAI Codex (GPT-6 family)",
+  "inputs_sha256": {
+    "instruction.md": "5a1cdd0ff20b6ca9547e665e2993c688000c15a0330bf75a015a56b02b38e3fc",
+    "field.png": "badd468ff4dfa7a9a4f8844c486fbd5d61070216eda3761d09ebd812b2fd6d11"
+  },
+  "time_limit_sec": 1800,
+  "method": "Three freshly started contexts. Each participant had the instructions and the PNG. New code and installed Python packages were allowed. One final submission per trial. No score or reference access during the trials.",
+  "access": "Each reported no web, old code, other participants or answer access. Instruction-enforced on one machine, no operating system isolation.",
+  "tolerance_px": 4.5,
+  "trials": [
+    {
+      "label": "A",
+      "elapsed_self_report": "14m 47s",
+      "method": "Two-way local image registration and a local lens mapping after foreground subtraction.",
+      "answer_sha256": "21dbc15889c2ad95276e6271a1ffcc5b55dbf14f221dae8e5335a3915fa72cc3",
+      "reward": 1,
+      "hits": 33,
+      "total": 33,
+      "median_px": 0.88964,
+      "maximum_px": 3.274,
+      "largest_offset_at": "C8",
+      "per_view": {
+        "A": {
+          "hits": 9,
+          "total": 9
+        },
+        "B": {
+          "hits": 8,
+          "total": 8
+        },
+        "C": {
+          "hits": 8,
+          "total": 8
+        },
+        "D": {
+          "hits": 3,
+          "total": 3
+        },
+        "E": {
+          "hits": 5,
+          "total": 5
+        }
+      },
+      "misses": []
+    },
+    {
+      "label": "B",
+      "elapsed_self_report": "14m 46s including startup, 9m 53s from first read",
+      "method": "Local registration and lens maps with leave-one-point-out checks and brightness fits.",
+      "answer_sha256": "86656457a007744ccdcf929552109281bfd45653394a36b8b7d38aa1ee1642e8",
+      "reward": 1,
+      "hits": 33,
+      "total": 33,
+      "median_px": 1.00374,
+      "maximum_px": 4.13592,
+      "largest_offset_at": "C8",
+      "per_view": {
+        "A": {
+          "hits": 9,
+          "total": 9
+        },
+        "B": {
+          "hits": 8,
+          "total": 8
+        },
+        "C": {
+          "hits": 8,
+          "total": 8
+        },
+        "D": {
+          "hits": 3,
+          "total": 3
+        },
+        "E": {
+          "hits": 5,
+          "total": 5
+        }
+      },
+      "misses": []
+    },
+    {
+      "label": "C",
+      "elapsed_self_report": "9m 08s",
+      "method": "Spiral-arm knot mapping with multiscale local registration.",
+      "answer_sha256": "73e66451085e310b2ad784c798fb4abdb9061723a4595a70236720a70a663e05",
+      "reward": 1,
+      "hits": 33,
+      "total": 33,
+      "median_px": 0.853,
+      "maximum_px": 3.274,
+      "largest_offset_at": "C8",
+      "per_view": {
+        "A": {
+          "hits": 9,
+          "total": 9
+        },
+        "B": {
+          "hits": 8,
+          "total": 8
+        },
+        "C": {
+          "hits": 8,
+          "total": 8
+        },
+        "D": {
+          "hits": 3,
+          "total": 3
+        },
+        "E": {
+          "hits": 5,
+          "total": 5
+        }
+      },
+      "misses": []
+    }
+  ]
+}
