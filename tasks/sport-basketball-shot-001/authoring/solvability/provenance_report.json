@@ -1,0 +1,17 @@
+{
+  "checked_date": "2026-12-28",
+  "source_task_snapshot": "jimmybai666/VLE@0466f5baf282d7e79016681dceafd965f81c5fd8",
+  "task": "sport-basketball-shot-001",
+  "findings": {
+    "source_video_ids_recorded": true,
+    "source_license_declaration": "YouTube-Standard-Academic-Research",
+    "separate_rightsholder_permission_document_present": false,
+    "scope": "Records the supplied provenance declaration, not a legal clearance determination.",
+    "raw_source_download_performed": false
+  },
+  "limits": [
+    "Repository metadata and original contributor declarations do not independently establish who designed the tasks.",
+    "No hidden labels were inferred from model outputs.",
+    "No original YouTube media was fetched during this audit."
+  ]
+}

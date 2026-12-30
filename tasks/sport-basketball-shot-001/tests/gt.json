@@ -1,0 +1,23 @@
+{
+  "task_id": "sport-basketball-shot-001",
+  "source_platform": "youtube",
+  "source_id": "O61QHq3_8R4,lFrv2Ea_edM",
+  "total_shots": 6,
+  "min_correct": 6,
+  "scoring": {
+    "mode": "binary_exact_match",
+    "allowed_values": [
+      "make",
+      "miss"
+    ],
+    "case_sensitive": true
+  },
+  "answers": {
+    "shot_01": "make",
+    "shot_02": "miss",
+    "shot_03": "make",
+    "shot_04": "miss",
+    "shot_05": "miss",
+    "shot_06": "make"
+  }
+}

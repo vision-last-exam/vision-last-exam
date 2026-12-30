@@ -1,0 +1,122 @@
+[
+  {
+    "shot": 1,
+    "matches": [
+      {
+        "full_requested_sec": 0.2,
+        "input_matched_actual_sec": 0.7841166666666667,
+        "rgb_MAE_0_255": 0.3917181069958848
+      },
+      {
+        "full_requested_sec": 0.5,
+        "input_matched_actual_sec": 1.0844166666666666,
+        "rgb_MAE_0_255": 0.45166409465020574
+      },
+      {
+        "full_requested_sec": 0.9,
+        "input_matched_actual_sec": 1.4848166666666667,
+        "rgb_MAE_0_255": 0.6293287037037038
+      }
+    ]
+  },
+  {
+    "shot": 2,
+    "matches": [
+      {
+        "full_requested_sec": 0.2,
+        "input_matched_actual_sec": 2.5692333333333335,
+        "rgb_MAE_0_255": 0.42282921810699586
+      },
+      {
+        "full_requested_sec": 0.5,
+        "input_matched_actual_sec": 2.8695333333333335,
+        "rgb_MAE_0_255": 0.4085416666666667
+      },
+      {
+        "full_requested_sec": 0.9,
+        "input_matched_actual_sec": 3.2699333333333334,
+        "rgb_MAE_0_255": 0.6974074074074074
+      }
+    ]
+  },
+  {
+    "shot": 3,
+    "matches": [
+      {
+        "full_requested_sec": 0.2,
+        "input_matched_actual_sec": 4.337666666666666,
+        "rgb_MAE_0_255": 0.3464454732510288
+      },
+      {
+        "full_requested_sec": 0.5,
+        "input_matched_actual_sec": 4.637966666666666,
+        "rgb_MAE_0_255": 0.4030761316872428
+      },
+      {
+        "full_requested_sec": 0.9,
+        "input_matched_actual_sec": 5.038366666666667,
+        "rgb_MAE_0_255": 0.6073199588477366
+      }
+    ]
+  },
+  {
+    "shot": 4,
+    "matches": [
+      {
+        "full_requested_sec": 0.2,
+        "input_matched_actual_sec": 6.1227833333333335,
+        "rgb_MAE_0_255": 0.3454423868312757
+      },
+      {
+        "full_requested_sec": 0.5,
+        "input_matched_actual_sec": 6.4230833333333335,
+        "rgb_MAE_0_255": 0.46886059670781893
+      },
+      {
+        "full_requested_sec": 0.9,
+        "input_matched_actual_sec": 6.823483333333333,
+        "rgb_MAE_0_255": 0.6268081275720164
+      }
+    ]
+  },
+  {
+    "shot": 5,
+    "matches": [
+      {
+        "full_requested_sec": 0.2,
+        "input_matched_actual_sec": 7.9079,
+        "rgb_MAE_0_255": 0.49300154320987655
+      },
+      {
+        "full_requested_sec": 0.5,
+        "input_matched_actual_sec": 8.2082,
+        "rgb_MAE_0_255": 0.5523945473251028
+      },
+      {
+        "full_requested_sec": 0.9,
+        "input_matched_actual_sec": 8.6086,
+        "rgb_MAE_0_255": 0.637664609053498
+      }
+    ]
+  },
+  {
+    "shot": 6,
+    "matches": [
+      {
+        "full_requested_sec": 0.2,
+        "input_matched_actual_sec": 9.893216666666667,
+        "rgb_MAE_0_255": 0.4257227366255144
+      },
+      {
+        "full_requested_sec": 0.5,
+        "input_matched_actual_sec": 10.193516666666667,
+        "rgb_MAE_0_255": 0.4955324074074074
+      },
+      {
+        "full_requested_sec": 0.9,
+        "input_matched_actual_sec": 10.593916666666667,
+        "rgb_MAE_0_255": 0.5526388888888889
+      }
+    ]
+  }
+]

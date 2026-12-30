@@ -1,0 +1,182 @@
+[
+  {
+    "shot": 1,
+    "n": 30,
+    "time_range": [
+      1.2012,
+      1.6850166666666666
+    ],
+    "rim_center_approx_480px": [
+      285,
+      124
+    ],
+    "models": {
+      "quadratic": {
+        "rmse_pixels": 0.42505874955362793,
+        "crossing_x": 260.97504324215777,
+        "sensitivity_2.5_97.5_percentiles": [
+          257.87434505558986,
+          264.0358251320973
+        ]
+      },
+      "rational": {
+        "rmse_pixels": 0.10363593364402832,
+        "crossing_x": 278.6095485132672,
+        "sensitivity_2.5_97.5_percentiles": [
+          277.4726306274543,
+          280.365789891185
+        ]
+      }
+    }
+  },
+  {
+    "shot": 2,
+    "n": 36,
+    "time_range": [
+      2.9029,
+      3.4868166666666665
+    ],
+    "rim_center_approx_480px": [
+      218,
+      145
+    ],
+    "models": {
+      "quadratic": {
+        "rmse_pixels": 0.22423103164903094,
+        "crossing_x": 224.4098707359353,
+        "sensitivity_2.5_97.5_percentiles": [
+          220.83584793261022,
+          227.95374414377028
+        ]
+      },
+      "rational": {
+        "rmse_pixels": 0.10427991507707177,
+        "crossing_x": 222.07508946645348,
+        "sensitivity_2.5_97.5_percentiles": [
+          220.08135588236823,
+          221.9640854225173
+        ]
+      }
+    }
+  },
+  {
+    "shot": 3,
+    "n": 30,
+    "time_range": [
+      4.8048,
+      5.288616666666667
+    ],
+    "rim_center_approx_480px": [
+      285,
+      124
+    ],
+    "models": {
+      "quadratic": {
+        "rmse_pixels": 0.35957632701227044,
+        "crossing_x": 269.82194544225115,
+        "sensitivity_2.5_97.5_percentiles": [
+          267.15437587595426,
+          272.3927867480287
+        ]
+      },
+      "rational": {
+        "rmse_pixels": 0.09107955622918464,
+        "crossing_x": 283.9496688053442,
+        "sensitivity_2.5_97.5_percentiles": [
+          282.89338747927746,
+          285.801831722713
+        ]
+      }
+    }
+  },
+  {
+    "shot": 4,
+    "n": 30,
+    "time_range": [
+      6.6066,
+      7.090416666666667
+    ],
+    "rim_center_approx_480px": [
+      260,
+      97
+    ],
+    "models": {
+      "quadratic": {
+        "rmse_pixels": 0.37843955794951806,
+        "crossing_x": 240.6093798660167,
+        "sensitivity_2.5_97.5_percentiles": [
+          237.97521694923836,
+          243.0294491997411
+        ]
+      },
+      "rational": {
+        "rmse_pixels": 0.12167897050938299,
+        "crossing_x": 260.2296487319165,
+        "sensitivity_2.5_97.5_percentiles": [
+          259.0238400760262,
+          261.98181218372696
+        ]
+      }
+    }
+  },
+  {
+    "shot": 5,
+    "n": 36,
+    "time_range": [
+      8.4084,
+      8.992316666666667
+    ],
+    "rim_center_approx_480px": [
+      262,
+      176
+    ],
+    "models": {
+      "quadratic": {
+        "rmse_pixels": 0.5326185540468866,
+        "crossing_x": 220.17929090820957,
+        "sensitivity_2.5_97.5_percentiles": [
+          216.49136492323373,
+          223.92965054277488
+        ]
+      },
+      "rational": {
+        "rmse_pixels": 0.14189240456641025,
+        "crossing_x": 252.57863809418888,
+        "sensitivity_2.5_97.5_percentiles": [
+          251.7507041396509,
+          254.3323734368052
+        ]
+      }
+    }
+  },
+  {
+    "shot": 6,
+    "n": 36,
+    "time_range": [
+      10.4104,
+      10.994316666666666
+    ],
+    "rim_center_approx_480px": [
+      263,
+      176
+    ],
+    "models": {
+      "quadratic": {
+        "rmse_pixels": 0.4513927753646814,
+        "crossing_x": 233.2623811926267,
+        "sensitivity_2.5_97.5_percentiles": [
+          229.56115278787047,
+          237.11205681089785
+        ]
+      },
+      "rational": {
+        "rmse_pixels": 0.13315883861609157,
+        "crossing_x": 259.1132827226035,
+        "sensitivity_2.5_97.5_percentiles": [
+          258.3076144674738,
+          261.11171422344034
+        ]
+      }
+    }
+  }
+]

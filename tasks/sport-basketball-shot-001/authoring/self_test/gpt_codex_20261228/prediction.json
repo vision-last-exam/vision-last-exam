@@ -1,0 +1,10 @@
+{
+  "shots": {
+    "shot_01": "miss",
+    "shot_02": "miss",
+    "shot_03": "make",
+    "shot_04": "make",
+    "shot_05": "miss",
+    "shot_06": "make"
+  }
+}

@@ -1,0 +1,7 @@
+clip_id,source_file,youtube_id,release_time_s,pre_release_s,cut_after_release_s,full_post_s,outcome,category,crop_vf,note
+B01,O61QHq3_8R4.mp4,O61QHq3_8R4,365.47,0.50,0.68,1.80,make,swish,crop=1618:910:151:0,sunrise behind-shooter free throw swish
+B02,O61QHq3_8R4.mp4,O61QHq3_8R4,380.87,0.50,0.68,1.80,make,swish,crop=1618:910:151:0,sunrise behind-shooter free throw swish
+B03,lFrv2Ea_edM.mp4,lFrv2Ea_edM,306.51,0.50,0.88,2.05,make,swish,crop=1458:820:231:0,daylight behind-shooter deep 3pt swish
+B04,O61QHq3_8R4.mp4,O61QHq3_8R4,141.72,0.50,0.68,1.90,miss,front_rim,crop=1618:910:151:0,sunrise behind-shooter free throw miss left
+B05,O61QHq3_8R4.mp4,O61QHq3_8R4,314.23,0.28,0.88,2.05,miss,side_miss,crop=1618:910:151:0,sunrise behind-shooter 3pt miss right
+B06,lFrv2Ea_edM.mp4,lFrv2Ea_edM,270.27,0.50,0.88,2.20,miss,front_rim,crop=1458:820:231:0,daylight behind-shooter deep 3pt miss left

@@ -1,0 +1,88 @@
+{
+  "seed": 20260420,
+  "default_cut_after_release_sec": 0.38,
+  "title_card_sec": 0.6,
+  "total_shots": 6,
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "fps": 59.94,
+    "r_frame_rate": "60000/1001",
+    "duration_sec": 11.094,
+    "size_mib": 2.678
+  },
+  "segments": [
+    {
+      "shot_key": "shot_01",
+      "shot_number": 1,
+      "clip_id": "B02",
+      "category": "swish",
+      "title_card_start_sec": 0.0,
+      "shot_start_sec": 0.601,
+      "shot_end_sec": 1.786,
+      "clip_duration_sec": 1.185,
+      "pre_release_sec": 0.5,
+      "cut_after_release_sec": 0.68
+    },
+    {
+      "shot_key": "shot_02",
+      "shot_number": 2,
+      "clip_id": "B05",
+      "category": "side_miss",
+      "title_card_start_sec": 1.786,
+      "shot_start_sec": 2.387,
+      "shot_end_sec": 3.555,
+      "clip_duration_sec": 1.168,
+      "pre_release_sec": 0.28,
+      "cut_after_release_sec": 0.88
+    },
+    {
+      "shot_key": "shot_03",
+      "shot_number": 3,
+      "clip_id": "B01",
+      "category": "swish",
+      "title_card_start_sec": 3.555,
+      "shot_start_sec": 4.156,
+      "shot_end_sec": 5.341,
+      "clip_duration_sec": 1.185,
+      "pre_release_sec": 0.5,
+      "cut_after_release_sec": 0.68
+    },
+    {
+      "shot_key": "shot_04",
+      "shot_number": 4,
+      "clip_id": "B04",
+      "category": "front_rim",
+      "title_card_start_sec": 5.341,
+      "shot_start_sec": 5.942,
+      "shot_end_sec": 7.127,
+      "clip_duration_sec": 1.185,
+      "pre_release_sec": 0.5,
+      "cut_after_release_sec": 0.68
+    },
+    {
+      "shot_key": "shot_05",
+      "shot_number": 5,
+      "clip_id": "B06",
+      "category": "front_rim",
+      "title_card_start_sec": 7.127,
+      "shot_start_sec": 7.728,
+      "shot_end_sec": 9.113,
+      "clip_duration_sec": 1.385,
+      "pre_release_sec": 0.5,
+      "cut_after_release_sec": 0.88
+    },
+    {
+      "shot_key": "shot_06",
+      "shot_number": 6,
+      "clip_id": "B03",
+      "category": "swish",
+      "title_card_start_sec": 9.113,
+      "shot_start_sec": 9.714,
+      "shot_end_sec": 11.099,
+      "clip_duration_sec": 1.385,
+      "pre_release_sec": 0.5,
+      "cut_after_release_sec": 0.88
+    }
+  ]
+}
