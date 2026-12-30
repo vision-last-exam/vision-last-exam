@@ -1,0 +1,94 @@
+trial
+minimum core margin 43.82421875
+hem max 0.15563636363636363 lace min 0.36418181818181816
+correct core readings 96
+one-mask [(0, 7), (1, 353)] miss 9 [61, 81, 111, 237, 255, 285] viable directed mates 1790 assemblies 0 nodes 37
+centre [(1, 335), (2, 21), (3, 4)] miss 1 [111] viable directed mates 2093 assemblies 0 nodes 59
+side [(1, 245), (2, 95), (3, 16), (4, 2), (5, 2)] miss 0 [] viable directed mates 3092 assemblies 1 nodes 404
+evens [(1, 242), (2, 95), (3, 20), (4, 3)] miss 0 [] viable directed mates 3137 assemblies 1 nodes 226
+odds [(1, 285), (2, 63), (3, 10), (4, 1), (5, 1)] miss 0 [] viable directed mates 2634 assemblies 1 nodes 367
+all [(1, 238), (2, 97), (3, 19), (4, 3), (5, 3)] miss 0 [] viable directed mates 3263 assemblies 1 nodes 394
+unique across single-seam erasures 1
+two-seam erasures up to second distinct layout 1 7246920
+invalid observed joins [] answer matches True
+retaining spurious visual pairings preserves layout True
+all latent seams accepted by image relation True
+ablate centre only, distinct results changing one panel 98
+ablate all arches, distinct results under individual inner turns 33
+most ambiguous sectors
+276 181 4915 7847 [4915, 4916, 5861, 4919, 4900] [7847]
+221 86 7048 3841 [7048, 3368, 3682, 5258, 4318] [3841]
+131 219 7236 4535 [7236, 5241, 7131, 6186, 6291] [4535]
+376 231 7946 4495 [7001, 7946, 7794, 8736] [4495, 4270]
+NCC top1, top10, median rank 7 24 141.0
+verify
+minimum core margin 44.44921875
+hem max 0.14754545454545454 lace min 0.3709090909090909
+correct core readings 96
+one-mask [(0, 9), (1, 351)] miss 10 [9, 25, 165, 207, 221, 229] viable directed mates 1784 assemblies 0 nodes 1
+centre [(1, 337), (2, 23)] miss 1 [265] viable directed mates 2074 assemblies 0 nodes 67
+side [(1, 244), (2, 100), (3, 15), (4, 1)] miss 0 [] viable directed mates 3039 assemblies 1 nodes 97
+evens [(1, 246), (2, 97), (3, 16), (4, 1)] miss 0 [] viable directed mates 3019 assemblies 1 nodes 97
+odds [(1, 282), (2, 72), (3, 6)] miss 0 [] viable directed mates 2597 assemblies 1 nodes 97
+all [(1, 239), (2, 101), (3, 19), (4, 1)] miss 0 [] viable directed mates 3137 assemblies 1 nodes 97
+unique across single-seam erasures 1
+two-seam erasures up to second distinct layout 1 1612730
+invalid observed joins [] answer matches True
+retaining spurious visual pairings preserves layout True
+all latent seams accepted by image relation True
+ablate centre only, distinct results changing one panel 128
+ablate all arches, distinct results under individual inner turns 38
+most ambiguous sectors
+338 28 3404 246 [3404, 2459, 4049, 3401] [246]
+353 200 6170 3634 [6170, 5957, 5012] [3634]
+351 49 9195 4558 [7410, 9195, 9090] [4558]
+331 51 6329 8442 [6329, 3521, 6326] [8442]
+NCC top1, top10, median rank 0 16 140.5
+fit
+minimum core margin 44.69140625
+hem max 0.15463636363636363 lace min 0.3669090909090909
+correct core readings 96
+one-mask [(0, 7), (1, 353)] miss 12 [16, 80, 85, 127, 233, 245] viable directed mates 1786 assemblies 0 nodes 3
+centre [(1, 340), (2, 19), (3, 1)] miss 0 [] viable directed mates 2080 assemblies 1 nodes 97
+side [(1, 247), (2, 96), (3, 12), (4, 2), (5, 2), (7, 1)] miss 1 [16] viable directed mates 3135 assemblies 0 nodes 84
+evens [(1, 249), (2, 97), (3, 10), (4, 1), (5, 3)] miss 0 [] viable directed mates 3083 assemblies 1 nodes 97
+odds [(1, 294), (2, 57), (3, 6), (4, 3)] miss 0 [] viable directed mates 2549 assemblies 1 nodes 97
+all [(1, 241), (2, 101), (3, 13), (4, 2), (5, 1), (6, 1), (7, 1)] miss 0 [] viable directed mates 3233 assemblies 1 nodes 97
+unique across single-seam erasures 1
+two-seam erasures up to second distinct layout 2 1593293
+invalid observed joins [] answer matches True
+invalid observed joins [(182, 18), (17, 381)] answer matches True
+retaining spurious visual pairings preserves layout True
+all latent seams accepted by image relation True
+ablate centre only, distinct results changing one panel 112
+ablate all arches, distinct results under individual inner turns 33
+most ambiguous sectors
+221 150 6461 9575 [6461, 3628, 6458, 3613, 3343, 3672, 3673] [9575, 8630]
+16 381 7733 6546 [6788, 7733, 4894, 7699, 6754, 4879] [6546]
+256 75 8156 10357 [6371, 8156, 8261, 8214, 8109] [10357, 9412]
+374 93 10278 4957 [8493, 10278, 9333, 8388] [4957]
+NCC top1, top10, median rank 1 19 146.0
+transfer
+minimum core margin 44.6953125
+hem max 0.152 lace min 0.3709090909090909
+correct core readings 96
+one-mask [(0, 7), (1, 353)] miss 11 [97, 137, 153, 161, 169, 193] viable directed mates 1768 assemblies 0 nodes 3
+centre [(1, 334), (2, 25), (3, 1)] miss 1 [193] viable directed mates 2034 assemblies 0 nodes 19
+side [(1, 248), (2, 92), (3, 13), (4, 6), (5, 1)] miss 0 [] viable directed mates 2983 assemblies 1 nodes 97
+evens [(1, 247), (2, 95), (3, 14), (4, 3), (5, 1)] miss 1 [193] viable directed mates 2959 assemblies 0 nodes 18
+odds [(1, 284), (2, 64), (3, 10), (4, 2)] miss 0 [] viable directed mates 2540 assemblies 1 nodes 97
+all [(1, 242), (2, 97), (3, 14), (4, 5), (5, 2)] miss 0 [] viable directed mates 3055 assemblies 1 nodes 97
+unique across single-seam erasures 1
+two-seam erasures up to second distinct layout 2 1554672
+invalid observed joins [] answer matches True
+invalid observed joins [(258, 184), (186, 202)] answer matches True
+retaining spurious visual pairings preserves layout True
+all latent seams accepted by image relation True
+ablate centre only, distinct results changing one panel 111
+ablate all arches, distinct results under individual inner turns 38
+most ambiguous sectors
+304 168 5422 705 [5422, 4444, 3499, 3514, 5317] [705]
+122 333 8901 832 [8874, 8901, 8898, 8859, 7953] [832]
+296 358 696 3348 [591, 696, 1536, 1641] [3348]
+231 178 10056 511 [8181, 10056, 5646, 6591] [511]
+NCC top1, top10, median rank 3 29 144.5

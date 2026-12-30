@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/art-guipure-sleeve-001"
+version = "1.0.0"
+description = "Recover the draw cord runs in a disassembled cylindrical guipure sleeve from a moving spiral inspection mount."
+keywords = ["lace", "textile restoration", "interlacement", "draw cords", "cylindrical assembly"]
+
+[metadata]
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 6
+video_duration_sec = 48.0
+source_platform = "Original CPU simulation of a helical inspection drum"
+source_id = "guipure-workshop-drum-v1"
+source_license = "CC-BY-4.0"
+reward_rule = "One iff both route-size multisets are exact with multiplicity, otherwise zero."
+face_policy = "strict_zero_face"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
