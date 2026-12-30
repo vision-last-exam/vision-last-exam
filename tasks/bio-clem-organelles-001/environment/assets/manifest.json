@@ -1,0 +1,202 @@
+{
+  "task_id": "bio-clem-organelles-001",
+  "num_pairs": 16,
+  "em_nominal_diameter_um": 4.1,
+  "palm_nominal_diameter_um": 2.3,
+  "em_images": [
+    {
+      "id": "em_01",
+      "path": "/workspace/em/em_01.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_02",
+      "path": "/workspace/em/em_02.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_03",
+      "path": "/workspace/em/em_03.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_04",
+      "path": "/workspace/em/em_04.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_05",
+      "path": "/workspace/em/em_05.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_06",
+      "path": "/workspace/em/em_06.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_07",
+      "path": "/workspace/em/em_07.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_08",
+      "path": "/workspace/em/em_08.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_09",
+      "path": "/workspace/em/em_09.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_10",
+      "path": "/workspace/em/em_10.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_11",
+      "path": "/workspace/em/em_11.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_12",
+      "path": "/workspace/em/em_12.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_13",
+      "path": "/workspace/em/em_13.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_14",
+      "path": "/workspace/em/em_14.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_15",
+      "path": "/workspace/em/em_15.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "em_16",
+      "path": "/workspace/em/em_16.png",
+      "width": 224,
+      "height": 224
+    }
+  ],
+  "palm_images": [
+    {
+      "id": "palm_01",
+      "path": "/workspace/palm/palm_01.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_02",
+      "path": "/workspace/palm/palm_02.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_03",
+      "path": "/workspace/palm/palm_03.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_04",
+      "path": "/workspace/palm/palm_04.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_05",
+      "path": "/workspace/palm/palm_05.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_06",
+      "path": "/workspace/palm/palm_06.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_07",
+      "path": "/workspace/palm/palm_07.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_08",
+      "path": "/workspace/palm/palm_08.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_09",
+      "path": "/workspace/palm/palm_09.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_10",
+      "path": "/workspace/palm/palm_10.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_11",
+      "path": "/workspace/palm/palm_11.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_12",
+      "path": "/workspace/palm/palm_12.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_13",
+      "path": "/workspace/palm/palm_13.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_14",
+      "path": "/workspace/palm/palm_14.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_15",
+      "path": "/workspace/palm/palm_15.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "palm_16",
+      "path": "/workspace/palm/palm_16.png",
+      "width": 124,
+      "height": 124
+    }
+  ]
+}

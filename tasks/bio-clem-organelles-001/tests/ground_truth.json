@@ -1,0 +1,251 @@
+{
+  "task_id": "bio-clem-organelles-001",
+  "em_size_px": 224,
+  "palm_size_px": 124,
+  "pos_tolerance_px": 18.0,
+  "angle_tolerance_deg": 15.0,
+  "valid_em_ids": [
+    "em_01",
+    "em_02",
+    "em_03",
+    "em_04",
+    "em_05",
+    "em_06",
+    "em_07",
+    "em_08",
+    "em_09",
+    "em_10",
+    "em_11",
+    "em_12",
+    "em_13",
+    "em_14",
+    "em_15",
+    "em_16"
+  ],
+  "alignments": {
+    "palm_01": {
+      "em_id": "em_15",
+      "center": [
+        153.1,
+        114.99
+      ],
+      "flip": true,
+      "angle_deg": 293.45,
+      "scale_px": 0.94396,
+      "base_ang_deg": 266.478,
+      "palm_abs_ang_deg": 333.028,
+      "pool_id": 4,
+      "src_tag": "p24_c04"
+    },
+    "palm_02": {
+      "em_id": "em_04",
+      "center": [
+        123.54,
+        145.39
+      ],
+      "flip": false,
+      "angle_deg": 226.89,
+      "scale_px": 0.92027,
+      "base_ang_deg": 342.106,
+      "palm_abs_ang_deg": 115.216,
+      "pool_id": 14,
+      "src_tag": "p24_c17"
+    },
+    "palm_03": {
+      "em_id": "em_13",
+      "center": [
+        149.79,
+        119.07
+      ],
+      "flip": false,
+      "angle_deg": 341.83,
+      "scale_px": 0.98506,
+      "base_ang_deg": 94.682,
+      "palm_abs_ang_deg": 112.852,
+      "pool_id": 17,
+      "src_tag": "ex_1_cos7_gold_cands#2"
+    },
+    "palm_04": {
+      "em_id": "em_02",
+      "center": [
+        69.71,
+        106.81
+      ],
+      "flip": false,
+      "angle_deg": 343.82,
+      "scale_px": 0.936,
+      "base_ang_deg": 198.963,
+      "palm_abs_ang_deg": 215.143,
+      "pool_id": 2,
+      "src_tag": "p24_c02"
+    },
+    "palm_05": {
+      "em_id": "em_07",
+      "center": [
+        126.38,
+        84.45
+      ],
+      "flip": false,
+      "angle_deg": 98.98,
+      "scale_px": 1.13471,
+      "base_ang_deg": 310.919,
+      "palm_abs_ang_deg": 211.939,
+      "pool_id": 11,
+      "src_tag": "p24_c13"
+    },
+    "palm_06": {
+      "em_id": "em_16",
+      "center": [
+        86.63,
+        99.06
+      ],
+      "flip": true,
+      "angle_deg": 294.29,
+      "scale_px": 1.04237,
+      "base_ang_deg": 100.39,
+      "palm_abs_ang_deg": 166.1,
+      "pool_id": 12,
+      "src_tag": "p24_c15"
+    },
+    "palm_07": {
+      "em_id": "em_05",
+      "center": [
+        78.52,
+        91.8
+      ],
+      "flip": false,
+      "angle_deg": 126.96,
+      "scale_px": 0.90904,
+      "base_ang_deg": 17.161,
+      "palm_abs_ang_deg": 250.201,
+      "pool_id": 3,
+      "src_tag": "p24_c03"
+    },
+    "palm_08": {
+      "em_id": "em_01",
+      "center": [
+        110.96,
+        85.1
+      ],
+      "flip": true,
+      "angle_deg": 252.97,
+      "scale_px": 0.99675,
+      "base_ang_deg": 38.651,
+      "palm_abs_ang_deg": 145.681,
+      "pool_id": 9,
+      "src_tag": "p24_c10"
+    },
+    "palm_09": {
+      "em_id": "em_14",
+      "center": [
+        134.81,
+        79.33
+      ],
+      "flip": false,
+      "angle_deg": 105.5,
+      "scale_px": 0.8918,
+      "base_ang_deg": 26.444,
+      "palm_abs_ang_deg": 280.944,
+      "pool_id": 15,
+      "src_tag": "p24_c18"
+    },
+    "palm_10": {
+      "em_id": "em_03",
+      "center": [
+        93.75,
+        84.79
+      ],
+      "flip": false,
+      "angle_deg": 296.11,
+      "scale_px": 1.01577,
+      "base_ang_deg": 79.512,
+      "palm_abs_ang_deg": 143.402,
+      "pool_id": 8,
+      "src_tag": "p24_c09"
+    },
+    "palm_11": {
+      "em_id": "em_10",
+      "center": [
+        74.28,
+        105.16
+      ],
+      "flip": false,
+      "angle_deg": 276.89,
+      "scale_px": 0.96503,
+      "base_ang_deg": 159.889,
+      "palm_abs_ang_deg": 242.999,
+      "pool_id": 13,
+      "src_tag": "p24_c16"
+    },
+    "palm_12": {
+      "em_id": "em_06",
+      "center": [
+        139.55,
+        129.55
+      ],
+      "flip": true,
+      "angle_deg": 12.34,
+      "scale_px": 1.09566,
+      "base_ang_deg": 192.481,
+      "palm_abs_ang_deg": 180.141,
+      "pool_id": 5,
+      "src_tag": "p24_c06"
+    },
+    "palm_13": {
+      "em_id": "em_09",
+      "center": [
+        95.0,
+        96.54
+      ],
+      "flip": true,
+      "angle_deg": 140.8,
+      "scale_px": 0.91239,
+      "base_ang_deg": 357.182,
+      "palm_abs_ang_deg": 216.382,
+      "pool_id": 6,
+      "src_tag": "p24_c07"
+    },
+    "palm_14": {
+      "em_id": "em_11",
+      "center": [
+        76.81,
+        108.71
+      ],
+      "flip": true,
+      "angle_deg": 73.33,
+      "scale_px": 1.04022,
+      "base_ang_deg": 117.381,
+      "palm_abs_ang_deg": 44.051,
+      "pool_id": 0,
+      "src_tag": "p24_c00"
+    },
+    "palm_15": {
+      "em_id": "em_08",
+      "center": [
+        142.99,
+        115.06
+      ],
+      "flip": true,
+      "angle_deg": 312.64,
+      "scale_px": 0.95628,
+      "base_ang_deg": 341.074,
+      "palm_abs_ang_deg": 28.434,
+      "pool_id": 7,
+      "src_tag": "p24_c08"
+    },
+    "palm_16": {
+      "em_id": "em_12",
+      "center": [
+        75.07,
+        102.85
+      ],
+      "flip": true,
+      "angle_deg": 197.29,
+      "scale_px": 1.04129,
+      "base_ang_deg": 51.571,
+      "palm_abs_ang_deg": 214.281,
+      "pool_id": 16,
+      "src_tag": "p24_c22"
+    }
+  }
+}

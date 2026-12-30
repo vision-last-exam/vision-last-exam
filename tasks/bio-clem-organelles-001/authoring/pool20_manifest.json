@@ -1,0 +1,190 @@
+{
+  "dataset": "jrc_cos7-11",
+  "doi": "10.25378/janelia.13123385",
+  "license": "CC-BY-4.0",
+  "min_2d_center_spacing_um": 5.12,
+  "nominal_em_diameter_um": 4.1,
+  "worst_case_em_diameter_um": 4.457,
+  "sites": [
+    {
+      "pool_id": 0,
+      "src_tag": "p24_c00",
+      "selected_in_n16": true,
+      "z_nm": 75264.0,
+      "y_nm": 6864.0,
+      "x_nm": 29184.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 1,
+      "src_tag": "p24_c01",
+      "selected_in_n16": false,
+      "z_nm": 67584.0,
+      "y_nm": 6916.0,
+      "x_nm": 26624.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 2,
+      "src_tag": "p24_c02",
+      "selected_in_n16": true,
+      "z_nm": 72704.0,
+      "y_nm": 7176.0,
+      "x_nm": 36864.0,
+      "nearest_neighbor_2d_um": 5.724
+    },
+    {
+      "pool_id": 3,
+      "src_tag": "p24_c03",
+      "selected_in_n16": true,
+      "z_nm": 29184.0,
+      "y_nm": 4628.0,
+      "x_nm": 41984.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 4,
+      "src_tag": "p24_c04",
+      "selected_in_n16": true,
+      "z_nm": 72704.0,
+      "y_nm": 7072.0,
+      "x_nm": 21504.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 5,
+      "src_tag": "p24_c06",
+      "selected_in_n16": true,
+      "z_nm": 77824.0,
+      "y_nm": 7332.0,
+      "x_nm": 39424.0,
+      "nearest_neighbor_2d_um": 5.724
+    },
+    {
+      "pool_id": 6,
+      "src_tag": "p24_c07",
+      "selected_in_n16": true,
+      "z_nm": 62464.0,
+      "y_nm": 6656.0,
+      "x_nm": 21504.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 7,
+      "src_tag": "p24_c08",
+      "selected_in_n16": true,
+      "z_nm": 67584.0,
+      "y_nm": 6760.0,
+      "x_nm": 21504.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 8,
+      "src_tag": "p24_c09",
+      "selected_in_n16": true,
+      "z_nm": 54784.0,
+      "y_nm": 6188.0,
+      "x_nm": 18944.0,
+      "nearest_neighbor_2d_um": 5.724
+    },
+    {
+      "pool_id": 9,
+      "src_tag": "p24_c10",
+      "selected_in_n16": true,
+      "z_nm": 24064.0,
+      "y_nm": 4004.0,
+      "x_nm": 49664.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 10,
+      "src_tag": "p24_c11",
+      "selected_in_n16": false,
+      "z_nm": 29184.0,
+      "y_nm": 3848.0,
+      "x_nm": 49664.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 11,
+      "src_tag": "p24_c13",
+      "selected_in_n16": true,
+      "z_nm": 29184.0,
+      "y_nm": 4940.0,
+      "x_nm": 54784.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 12,
+      "src_tag": "p24_c15",
+      "selected_in_n16": true,
+      "z_nm": 77824.0,
+      "y_nm": 7436.0,
+      "x_nm": 24064.0,
+      "nearest_neighbor_2d_um": 5.724
+    },
+    {
+      "pool_id": 13,
+      "src_tag": "p24_c16",
+      "selected_in_n16": true,
+      "z_nm": 24064.0,
+      "y_nm": 4420.0,
+      "x_nm": 41984.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 14,
+      "src_tag": "p24_c17",
+      "selected_in_n16": true,
+      "z_nm": 34304.0,
+      "y_nm": 5252.0,
+      "x_nm": 49664.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 15,
+      "src_tag": "p24_c18",
+      "selected_in_n16": true,
+      "z_nm": 80384.0,
+      "y_nm": 7436.0,
+      "x_nm": 29184.0,
+      "nearest_neighbor_2d_um": 5.12
+    },
+    {
+      "pool_id": 16,
+      "src_tag": "p24_c22",
+      "selected_in_n16": true,
+      "z_nm": 59904.0,
+      "y_nm": 6656.0,
+      "x_nm": 16384.0,
+      "nearest_neighbor_2d_um": 5.724
+    },
+    {
+      "pool_id": 17,
+      "src_tag": "ex_1_cos7_gold_cands#2",
+      "selected_in_n16": true,
+      "z_nm": 20992.0,
+      "y_nm": 4316.0,
+      "x_nm": 54016.0,
+      "nearest_neighbor_2d_um": 5.327
+    },
+    {
+      "pool_id": 18,
+      "src_tag": "ex_6_cos7_pure_cands#9",
+      "selected_in_n16": false,
+      "z_nm": 78848.0,
+      "y_nm": 7488.0,
+      "x_nm": 46080.0,
+      "nearest_neighbor_2d_um": 6.734
+    },
+    {
+      "pool_id": 19,
+      "src_tag": "ex_5_cos7_pure_cands#5",
+      "selected_in_n16": false,
+      "z_nm": 75776.0,
+      "y_nm": 7488.0,
+      "x_nm": 17408.0,
+      "nearest_neighbor_2d_um": 5.12
+    }
+  ]
+}
