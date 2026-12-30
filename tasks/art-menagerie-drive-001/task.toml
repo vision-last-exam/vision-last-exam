@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/art-menagerie-drive-001"
+version = "1.0.0"
+description = "Rate a shared reversible puppet theatre drive across a complete restaging."
+keywords = ["rod puppets", "automata", "cross-style correspondence", "mechanics"]
+
+[metadata]
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+audio_removed = true
+face_policy = "strict_zero_face"
+video_resolution = "1536x1536"
+video_fps = 10
+video_duration_sec = 104
+source_platform = "Original procedural mechanics and artwork"
+source_id = "menagerie-drive-rehearsal-v1"
+source_license = "CC-BY-4.0"
+reward_rule = "Exact integer maximum magnitude and exact unordered set of attaining strokes."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
