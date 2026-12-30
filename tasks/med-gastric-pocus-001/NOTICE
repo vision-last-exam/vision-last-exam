@@ -13,7 +13,9 @@ Source Dataset:
 
 Modifications Made:
   Fifteen independent volunteer examinations (one physiological gastric content
-  state per volunteer: S1 fasted, S2 clear fluid, or S3 early solid meal) were
+  state per volunteer: S1 fasted >= 8 h, S2 standardized 250 mL clear water,
+  or S3 early phase after a participant-chosen chewed solid meal of
+  unstandardized composition and volume) were
   composed into synchronized side-by-side dual-view grayscale H.264 MP4 cine
   loops pairing the supine acquisition (left panel, 448x368) with the right
   lateral decubitus acquisition (right panel, 448x368) at 12.0 fps over 5.00 s
