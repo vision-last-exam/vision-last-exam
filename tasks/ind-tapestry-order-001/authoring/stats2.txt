@@ -1,0 +1,29 @@
+A left 2 [2.82977 0.33282]
+B right 6 [3.20671 0.36953]
+C right 5 [2.53262 0.29067]
+D left 4 [2.99972 0.35782]
+E left 5 [2.99306 0.36515]
+F right 8 [2.96212 0.34126]
+G right 7 [3.32468 0.37855]
+H left 3 [3.29885 0.40861]
+J parks scraper; green bobbin by lower tie 3 [3.33899 0.40797]
+K left 6 [2.61503 0.30977]
+L left 8 [2.50664 0.29148]
+M lifts scraper, then passes bobbin between hands 1 [2.60852 0.30929]
+N right 4 [2.25383 0.25921]
+P right 13 [2.20093 0.24647]
+Q pulls slack from left margin and lowers bobbin 2 [2.57439 0.33476]
+R left 3 [2.21449 0.27024]
+S right 6 [2.47658 0.2815 ]
+T left 3 [2.14637 0.27414]
+U left 4 [3.24613 0.37938]
+V left 5 [2.65186 0.30325]
+W right 7 [2.87506 0.34092]
+X right 5 [2.67716 0.3016 ]
+full TPRNLSKMQCVXAWEFDBUGHJ 21 21 
+height_only TPRNLSKMQCVXAWEFDBUGHJ 21 21 
+width RPTNLSVMQCKXAWDFEBUGHJ 15 10 RTVKDE
+brightness TPRNLSKMQCVXAWEFDBUGHJ 21 21 
+light_blur TPRNLSKMQCVXAWEFDBUGHJ 21 21 
+darker TPRNLSKMQCVXAWEFDBUGHJ 21 21 
+leave one observation out 109 failures []

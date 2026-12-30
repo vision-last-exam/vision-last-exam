@@ -1,0 +1,35 @@
+Tapestry footage, adapted under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Xenophon Zabulis, Nikolaos Partarakis, Ioanna Demeridou,
+Paraskevi Doulgeraki and Vasiliki Manikaki, 16 April 2026, Zenodo.
+
+163 - Segmented Tapestry videos 2/6
+https://doi.org/10.5281/zenodo.19608054
+
+164 - Segmented Tapestry videos 3/6
+https://doi.org/10.5281/zenodo.19608455
+
+Adaptation: selected image-only exposures from the original videos,
+re-encoded as silent one-frame-per-second groups, stripped original
+metadata and replaced catalog identifiers. No endorsement implied.
+
+Additional source used during development for calibration and checking
+Nikolaos Partarakis, CraftSeg-500 v1.0, Zenodo (CC BY 4.0).
+https://doi.org/10.5281/zenodo.23555763
+
+For each selected clip one additional image near the outgoing boundary
+is a resized crop of its final decoded video picture. Only imagery was
+extracted from the source. The supplementary timing and crop geometry
+are given in the prompt. All other material remains under its own
+applicable terms.
+
+Further calibration used Creative Commons Attribution 4.0 materials,
+without redistribution of the following records in the task assets.
+
+Xenophon Zabulis, Nikolaos Partarakis, Ioanna Demeridou, Paraskevi
+Doulgeraki and Vasiliki Manikaki, 162 - Segmented Tapestry videos 1/6,
+https://doi.org/10.5281/zenodo.19605683
+
+Nikolaos Partarakis, CraftSeg-50 Tools 1 - Bounding-Box and Held-Status
+Annotations for Tapestry Weaving, https://doi.org/10.5281/zenodo.24111106
