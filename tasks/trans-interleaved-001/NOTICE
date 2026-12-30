@@ -1,0 +1,15 @@
+Courtesy NASA/JPL-Caltech. Image data from NASA/JPL-Caltech/SwRI/MSSS.
+JunoCam Team, JUNO JUNOCAM Experiment Data Record, Juno, orbit 03.
+NASA PDS Imaging Node, volume JNOJNC_0003, JUNO-J-JUNOCAM-2-EDR-L0-V1.0.
+Product JNCE_2016346_03C00111_V01 at 2016-12-11T17:04:08.156 UTC.
+Original .IMG and detached .LBL in
+https://planetarydata.jpl.nasa.gov/img/data/juno/JNOJNC_0003/DATA/EDR/JUPITER/ORBIT_03/
+Instrument geometry reference
+https://naif.jpl.nasa.gov/pub/naif/JUNO/kernels/ik/juno_junocam_v03.ti
+
+Use under JPL Image Use Policy (original terms, conditions and exceptions)
+https://www.jpl.nasa.gov/jpl-image-use-policy/
+Credit must travel with the images. No endorsement by NASA, JPL, Caltech,
+SwRI or MSSS is claimed. No logos, persons or third-party processed artwork.
+The 40 PNGs are lossless, cropped, re-indexed samples from the raw PDS file.
+No ownership of the underlying observations is claimed.

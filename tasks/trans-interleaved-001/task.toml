@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/trans-interleaved-001"
+version = "0.1.0"
+description = "Restore a staggered push-frame scan after both window origins and colour headers were lost."
+keywords = ["vle", "spacecraft", "push-frame camera", "multispectral", "packet order"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+source_platform = "NASA Planetary Data System, Imaging Node, JunoCam EDR"
+source_id = "JNOJNC_0003/JNCE_2016346_03C00111_V01"
+source_license = "NASA-JPL-Image-Use-Policy (see NOTICE)"
+image_count = 40
+image_resolution = "1024x128"
+reward_rule = "Exact 20 by 3 reconstruction, including gaps and the detector-window start of every surviving packet."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
