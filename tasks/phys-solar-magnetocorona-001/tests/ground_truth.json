@@ -1,0 +1,251 @@
+{
+  "task_id": "phys-solar-magnetocorona-001",
+  "hmi_size_px": 224,
+  "aia_size_px": 124,
+  "pos_tolerance_px": 18.0,
+  "angle_tolerance_deg": 15.0,
+  "valid_hmi_ids": [
+    "hmi_01",
+    "hmi_02",
+    "hmi_03",
+    "hmi_04",
+    "hmi_05",
+    "hmi_06",
+    "hmi_07",
+    "hmi_08",
+    "hmi_09",
+    "hmi_10",
+    "hmi_11",
+    "hmi_12",
+    "hmi_13",
+    "hmi_14",
+    "hmi_15",
+    "hmi_16"
+  ],
+  "alignments": {
+    "aia_01": {
+      "hmi_id": "hmi_09",
+      "center": [
+        121.43,
+        97.31
+      ],
+      "flip": true,
+      "angle_deg": 228.56,
+      "scale_px": 0.92518,
+      "base_ang_deg": 175.669,
+      "aia_abs_ang_deg": 307.109,
+      "pool_id": 13,
+      "date": "20241003"
+    },
+    "aia_02": {
+      "hmi_id": "hmi_06",
+      "center": [
+        115.24,
+        140.55
+      ],
+      "flip": true,
+      "angle_deg": 49.95,
+      "scale_px": 0.95027,
+      "base_ang_deg": 164.32,
+      "aia_abs_ang_deg": 114.37,
+      "pool_id": 4,
+      "date": "20241003"
+    },
+    "aia_03": {
+      "hmi_id": "hmi_01",
+      "center": [
+        89.15,
+        74.97
+      ],
+      "flip": false,
+      "angle_deg": 281.05,
+      "scale_px": 0.80226,
+      "base_ang_deg": 324.187,
+      "aia_abs_ang_deg": 43.137,
+      "pool_id": 6,
+      "date": "20241003"
+    },
+    "aia_04": {
+      "hmi_id": "hmi_05",
+      "center": [
+        146.27,
+        98.23
+      ],
+      "flip": false,
+      "angle_deg": 196.17,
+      "scale_px": 0.95193,
+      "base_ang_deg": 207.7,
+      "aia_abs_ang_deg": 11.53,
+      "pool_id": 16,
+      "date": "20240808"
+    },
+    "aia_05": {
+      "hmi_id": "hmi_13",
+      "center": [
+        81.14,
+        87.11
+      ],
+      "flip": false,
+      "angle_deg": 328.9,
+      "scale_px": 0.91538,
+      "base_ang_deg": 116.21,
+      "aia_abs_ang_deg": 147.31,
+      "pool_id": 18,
+      "date": "20241229"
+    },
+    "aia_06": {
+      "hmi_id": "hmi_15",
+      "center": [
+        116.08,
+        125.57
+      ],
+      "flip": false,
+      "angle_deg": 49.4,
+      "scale_px": 1.00834,
+      "base_ang_deg": 118.514,
+      "aia_abs_ang_deg": 69.114,
+      "pool_id": 15,
+      "date": "20230715"
+    },
+    "aia_07": {
+      "hmi_id": "hmi_02",
+      "center": [
+        74.89,
+        102.14
+      ],
+      "flip": false,
+      "angle_deg": 247.51,
+      "scale_px": 0.92658,
+      "base_ang_deg": 28.727,
+      "aia_abs_ang_deg": 141.217,
+      "pool_id": 7,
+      "date": "20230515"
+    },
+    "aia_08": {
+      "hmi_id": "hmi_08",
+      "center": [
+        122.4,
+        76.7
+      ],
+      "flip": false,
+      "angle_deg": 0.69,
+      "scale_px": 0.92208,
+      "base_ang_deg": 282.408,
+      "aia_abs_ang_deg": 281.718,
+      "pool_id": 17,
+      "date": "20231125"
+    },
+    "aia_09": {
+      "hmi_id": "hmi_03",
+      "center": [
+        149.65,
+        116.46
+      ],
+      "flip": true,
+      "angle_deg": 322.17,
+      "scale_px": 0.90655,
+      "base_ang_deg": 199.673,
+      "aia_abs_ang_deg": 237.503,
+      "pool_id": 2,
+      "date": "20240508"
+    },
+    "aia_10": {
+      "hmi_id": "hmi_07",
+      "center": [
+        144.9,
+        118.39
+      ],
+      "flip": false,
+      "angle_deg": 198.21,
+      "scale_px": 0.85869,
+      "base_ang_deg": 137.567,
+      "aia_abs_ang_deg": 299.357,
+      "pool_id": 8,
+      "date": "20250215"
+    },
+    "aia_11": {
+      "hmi_id": "hmi_10",
+      "center": [
+        106.75,
+        145.02
+      ],
+      "flip": false,
+      "angle_deg": 40.56,
+      "scale_px": 0.88067,
+      "base_ang_deg": 258.001,
+      "aia_abs_ang_deg": 217.441,
+      "pool_id": 10,
+      "date": "20241229"
+    },
+    "aia_12": {
+      "hmi_id": "hmi_14",
+      "center": [
+        85.08,
+        144.63
+      ],
+      "flip": true,
+      "angle_deg": 13.98,
+      "scale_px": 0.79836,
+      "base_ang_deg": 0.697,
+      "aia_abs_ang_deg": 346.717,
+      "pool_id": 1,
+      "date": "20240620"
+    },
+    "aia_13": {
+      "hmi_id": "hmi_16",
+      "center": [
+        111.74,
+        145.15
+      ],
+      "flip": true,
+      "angle_deg": 290.74,
+      "scale_px": 0.86304,
+      "base_ang_deg": 100.683,
+      "aia_abs_ang_deg": 169.943,
+      "pool_id": 0,
+      "date": "20240808"
+    },
+    "aia_14": {
+      "hmi_id": "hmi_04",
+      "center": [
+        92.89,
+        125.12
+      ],
+      "flip": true,
+      "angle_deg": 59.99,
+      "scale_px": 0.89633,
+      "base_ang_deg": 328.973,
+      "aia_abs_ang_deg": 268.983,
+      "pool_id": 9,
+      "date": "20240222"
+    },
+    "aia_15": {
+      "hmi_id": "hmi_12",
+      "center": [
+        89.04,
+        82.13
+      ],
+      "flip": true,
+      "angle_deg": 33.8,
+      "scale_px": 0.95373,
+      "base_ang_deg": 86.941,
+      "aia_abs_ang_deg": 53.141,
+      "pool_id": 12,
+      "date": "20230715"
+    },
+    "aia_16": {
+      "hmi_id": "hmi_11",
+      "center": [
+        112.44,
+        77.22
+      ],
+      "flip": true,
+      "angle_deg": 316.61,
+      "scale_px": 0.86221,
+      "base_ang_deg": 135.339,
+      "aia_abs_ang_deg": 178.729,
+      "pool_id": 19,
+      "date": "20240620"
+    }
+  }
+}

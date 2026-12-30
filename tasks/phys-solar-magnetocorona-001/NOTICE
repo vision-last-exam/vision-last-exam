@@ -1,0 +1,41 @@
+Dataset Attribution and License Notice for `phys-solar-magnetocorona-001`
+
+Source Dataset:
+  NASA Solar Dynamics Observatory (SDO) Joint Science Operations Center (JSOC), Stanford
+  University / Lockheed Martin Solar and Astrophysics Laboratory (LMSAL):
+  - Helioseismic and Magnetic Imager (HMI) 720-second Line-of-Sight Magnetograms:
+    Series `hmi.M_720s` (segment `magnetogram`)
+  - Atmospheric Imaging Assembly (AIA) 94 A (Fe XVIII, ~6.3 MK) Hot Extreme-Ultraviolet
+    Coronal Imagery: Series `aia.lev1_euv_12s[? WAVELNTH=94 ?]` (segment `image`)
+  URL: http://jsoc.stanford.edu/
+  Reference: Pesnell, W. D., Thompson, B. J., & Chamberlin, P. C. (2012), "The Solar
+  Dynamics Observatory (SDO)", Solar Physics 275:3-15; Scherrer et al. (2012), Solar Physics
+  275:207-227; Lemen et al. (2012), Solar Physics 275:17-40.
+
+License:
+  Public Domain (NASA / US Government Open Science Data, courtesy of NASA/SDO and the AIA,
+  EVE, and HMI science teams; unrestricted scientific and educational redistribution).
+
+Privacy & Face Policy:
+  Space-based solar astrophysics observations of magnetic active regions on the Sun.
+  Contains zero human subjects, faces, personally identifiable information, or audio
+  (`strict_zero_face`, `audio_removed = true`).
+
+Derivative Processing:
+  Across 10 Solar Cycle 25 high-activity epochs spaced >= 43 days apart (2023-05-15 through
+  2025-02-15; > 1.5 solar rotations between consecutive epochs to prevent active-region
+  repetition), co-temporal HMI magnetograms and AIA 94 A EUV images were co-registered onto
+  a shared helioprojective pixel grid (0.60 arcsec/px) using exact spacecraft WCS pointing
+  headers (`CRPIX1/2`, `CDELT1/2`, `CROTA2`). From 20 strictly interior-disk
+  (r <= 0.68 R_sun), strictly non-overlapping (same-disk center spacing >= 336 arcsec)
+  asymmetric multipolar active regions, this task selects 16 high-SNR hot active regions and
+  generates:
+  (1) 16 shuffled circular `224 x 224` RGB photospheric line-of-sight magnetograms
+      (256 arcsec nominal diameter, diverging blue/gray/red tanh scaling, isotropic
+      anti-aliasing blur and subtle additive dither to suppress resampling spectral
+      fingerprints, independent +/-8% scale jitter),
+  (2) 16 independently shuffled circular `124 x 124` RGB AIA 94 A hot coronal EUV sub-ROIs
+      (128 arcsec nominal diameter, log-intensity inferno palette, isotropic anti-aliasing
+      blur and subtle additive dither, random interior off-center placement, random chirality
+      flip, uniform continuous rotation, independent +/-8% scale jitter),
+  all stored as metadata-stripped PNG files.

@@ -1,0 +1,202 @@
+{
+  "task_id": "phys-solar-magnetocorona-001",
+  "num_pairs": 16,
+  "hmi_nominal_diameter_arcsec": 256.0,
+  "aia_nominal_diameter_arcsec": 128.0,
+  "hmi_images": [
+    {
+      "id": "hmi_01",
+      "path": "/workspace/hmi/hmi_01.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_02",
+      "path": "/workspace/hmi/hmi_02.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_03",
+      "path": "/workspace/hmi/hmi_03.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_04",
+      "path": "/workspace/hmi/hmi_04.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_05",
+      "path": "/workspace/hmi/hmi_05.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_06",
+      "path": "/workspace/hmi/hmi_06.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_07",
+      "path": "/workspace/hmi/hmi_07.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_08",
+      "path": "/workspace/hmi/hmi_08.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_09",
+      "path": "/workspace/hmi/hmi_09.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_10",
+      "path": "/workspace/hmi/hmi_10.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_11",
+      "path": "/workspace/hmi/hmi_11.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_12",
+      "path": "/workspace/hmi/hmi_12.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_13",
+      "path": "/workspace/hmi/hmi_13.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_14",
+      "path": "/workspace/hmi/hmi_14.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_15",
+      "path": "/workspace/hmi/hmi_15.png",
+      "width": 224,
+      "height": 224
+    },
+    {
+      "id": "hmi_16",
+      "path": "/workspace/hmi/hmi_16.png",
+      "width": 224,
+      "height": 224
+    }
+  ],
+  "aia_images": [
+    {
+      "id": "aia_01",
+      "path": "/workspace/aia/aia_01.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_02",
+      "path": "/workspace/aia/aia_02.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_03",
+      "path": "/workspace/aia/aia_03.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_04",
+      "path": "/workspace/aia/aia_04.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_05",
+      "path": "/workspace/aia/aia_05.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_06",
+      "path": "/workspace/aia/aia_06.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_07",
+      "path": "/workspace/aia/aia_07.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_08",
+      "path": "/workspace/aia/aia_08.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_09",
+      "path": "/workspace/aia/aia_09.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_10",
+      "path": "/workspace/aia/aia_10.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_11",
+      "path": "/workspace/aia/aia_11.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_12",
+      "path": "/workspace/aia/aia_12.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_13",
+      "path": "/workspace/aia/aia_13.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_14",
+      "path": "/workspace/aia/aia_14.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_15",
+      "path": "/workspace/aia/aia_15.png",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "id": "aia_16",
+      "path": "/workspace/aia/aia_16.png",
+      "width": 124,
+      "height": 124
+    }
+  ]
+}
