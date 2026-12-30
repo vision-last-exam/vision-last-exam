@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/art-porcelain-cam-001"
+version = "1.0.0"
+description = "Recover an opposed-follower extraction from a lacquer study and the painted and working faces of a dismantled porcelain cabinet."
+keywords = ["decorative arts", "cylindrical assembly", "relief metrology", "cam followers"]
+
+[metadata]
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+audio_removed = true
+face_policy = "strict_zero_face"
+video_resolution = "1920x1280"
+video_fps = 18
+video_duration_sec = 26.889
+source_platform = "Original CPU simulation of a ceramic cabinet"
+source_id = "river-tower-workshop-01"
+source_license = "CC-BY-4.0"
+reward_rule = "Binary exact match to the unique shortest legal paired extraction."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
