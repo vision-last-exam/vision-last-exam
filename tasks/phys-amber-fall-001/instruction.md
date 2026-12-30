@@ -1,0 +1,28 @@
+# Amber Fall
+
+Someone pulled five different inlet bars on a kinetic sculpture. Which five? The inlet mechanism and most of the impacts were behind the case. You have workshop photographs, a slow-motion recording through a few inspection ports and a combined exposure of the first tier. All observations are from an original, controlled 3D simulation.
+
+## How the sculpture works
+
+There are seven tiers. Number the 36 units across any tier from 1 at the left to 36 at the right. At the top of a tier each unit has a horizontal tow bar with **three** sleeved pull cables. Pulling that bar arms all three of its cables. Each cable opens one ball gate down at the bottom of this tier. At each beat, all armed balls in that tier drop together from rest through 162 mm. Unarmed balls stay up until reset. Every cable works and every gate has one cable.
+
+The bottom of each tier consists of 36 separate rockers. Each catches the balls from its own three adjacent gates in left-to-right order. The three pocket centers are level with the pivot at the instant of impact and are 32 mm apart. Look for the pearl above a triangular support. This pivot lies halfway between two adjacent pockets. The two nearby balls each weigh 10 g and the more distant, smaller one weighs exactly a third as much.
+
+Treat impact as instantaneous with capture and no rebound. The dry rocker is balanced about its axle. Simultaneous impacts act together on that axle. Zero net angular impulse leaves the rocker at rest. Any other impulse here carries it to the first stop in the direction of the initial swing. Either stop breaks the central tongue of a split red rosette. Both halves fall away, releasing a spring that pulls the **same numbered bar** at the top of the next tier. The next beat waits for all these pulls. After tier seven there is no further tier. Reset recenters the wings and removes unused balls without firing another gate. There are no other releases.
+
+## What you can see
+
+* Each matched pair of stills from `/workspace/reed1.jpg` and `/workspace/leaf1.jpg` through `/workspace/reed7.jpg` and `/workspace/leaf7.jpg` shows one tier before the performance, with the case removed. Both views preserve left and right. Follow the brass sleeves from each tow bar at the top down through the combs to the three-gate rockers at the bottom. The six open spans are separated by fixed guide combs. One cable per ferrule passes straight through the comb at that position. Between combs the sleeves can pass over one another in depth, with no branches or joins. A visual crossing is never a coupling.
+* `/workspace/canopy.mp4` has three consecutive 64-frame shots, of tiers 5, 6 and 7 in order. Each shot puts seven synchronized front views side by side. From left to right these are units **1, 6, 11, 16, 21, 26, 31** at tier 5. Add one to each number for tier 6 and two for tier 7. Each tall upper slit exposes only the middle ball channel. The horizontal wing with two pearl tips is rigidly attached to the receiver shaft. Its right tip goes down during a clockwise swing. The film advances by 10 ms of physical time per frame, starting 40 ms before each drop. The display rate is 24 frames per second.
+
+* One additional sensor covers **all 36 middle slits of tier 1**. In `/workspace/exposure.png` the three panels from left to right are taken 40 ms before the drop, 120 ms after release and 540 ms after release. Each is a 256 × 380 image formed by aligning the top portions of the 36 front views and averaging the intensities pixel by pixel with equal weight. There is no location information in that average. All middle channels have the same optics, lighting and balls. At the second exposure the falling balls are well below the initial resting position. At the last exposure all slits have been emptied by reset. The sensor is linear in 8-bit RGB units, rounded to nearest after averaging with at most half a unit of error per component. The first and last panels give loaded and empty references.
+
+## Workshop tolerances for tracing the sleeves
+
+The stills are rectified oblique orthographic photographs at 1 pixel per mm on the comb plane. The origin is the top left image corner and pixel centers are at half integers. Ferrules start at x = 96 mm, then every 32 mm. Comb center lines run from y = 144 to 2544 mm in 400 mm steps. The two horizontal projections are x + 0.42 z and x − 0.42 z, in either order. Depth z vanishes at every comb and y is unchanged. No sleeve moves more than 19 ferrule pitches sideways from one comb to the next.
+
+The shop gauges specify a family of possible curves. Within each span the nominal x and z are polynomials of degree at most five in the fraction t down the span, with vertical tangents at both ends. At halfway, x can bow up to 69 mm either side of the straight chord and depth can be up to 175 mm either way. At that point the nominal slope dx/dy differs from 1.5 times the chord slope by at most 0.0525, and dz/dy is zero. Allow local deviations in projected horizontal position of up to 0.2 + 28.8 t²(1−t)² mm from nominal. The sleeves appear about 4.5 mm thick. Between 23 and 377 mm below any comb their centers remain on brass in both views even at crossings. At each such scanline the pixel nearest a projected center and its four axial neighbors have red channel at least 80 on the 0–255 scale.
+
+## Submit
+
+Write a UTF-8 JSON object to `/workspace/answer.json` with exactly one key, `inlets`. Its value must be a list of five distinct JSON integers from 1 through 36. Order does not matter. Only the exact set receives 1. Missing or extra fields, duplicate keys, invalid JSON, strings, booleans or floating-point values receive 0.

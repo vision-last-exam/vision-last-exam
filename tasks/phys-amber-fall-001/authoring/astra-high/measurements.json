@@ -1,0 +1,45 @@
+{
+  "input_hashes": {
+    "instruction.md": "8cc7f2fcdba40c29d57cde738bff536c54003a1b5dfbf49b0a1bc0f0750eae11",
+    "workspace/canopy.mp4": "77d91093fd21bde174460b68fc2266d506342d1205dfd98e74113183bd24c2b4",
+    "workspace/exposure.png": "8abcef9bfa0e5673bb2453601976da6d4b12214087f9a84ac84d94fdc7966ff2",
+    "workspace/leaf1.jpg": "4c06468cda562076d6a9e1a436b75d5adeae345898156dfdcd8dc6f617e1b92d",
+    "workspace/leaf2.jpg": "31a7acde5b664d9aa061ac1ba378d015c36e9c90a60f24dbd64ad060a91fa0b1",
+    "workspace/leaf3.jpg": "cda207c977f5933780bd54bb37006f0b741acde5130f1b223ff2e4c4a0f67ef9",
+    "workspace/leaf4.jpg": "224d1905a333197d98b6d3b000abf90316f02bd2e4c40b82f79ff3d402e4644f",
+    "workspace/leaf5.jpg": "76a7dd89f7b917271597c12d0a1c0a83ec02d6ec824d59c6bf44eff9e3c1c695",
+    "workspace/leaf6.jpg": "ccf3fcc0776ce910eaf0fb9ce5346a3f92e4cb6773d47fa242987bcedeb0c2cd",
+    "workspace/leaf7.jpg": "9f90358d5a3972a4924a200125c0417e33eb7c1e6625a2346b7135dcde5380ce",
+    "workspace/reed1.jpg": "821d8caf3c2e28fc6a32ff3ed3d5a56e4ae32c221321220f962d94a310e7a48b",
+    "workspace/reed2.jpg": "f64bd858888f9e4cebff37b0ec49217c16feb3645d3278da566bc6bb6d51e52e",
+    "workspace/reed3.jpg": "0590cdbbd745834af03483321f142a66f6b3b456ee8cccb625d1d44b7466a195",
+    "workspace/reed4.jpg": "064678f477d0a803ea2d0a7b351f170c9e2b2bd2cdce971725dacb0548f48bd0",
+    "workspace/reed5.jpg": "80252c865241833babfd357bf2bfcc2bb306d1ca649ca3f676b6f3984e421b35",
+    "workspace/reed6.jpg": "6f2943dc69782b6fa9e016a1e1b58ce390f67ff5d46a2a061d7c2cdc2f179c99",
+    "workspace/reed7.jpg": "9ecd82f6001ca75dfab7d7b37289e7e2ce381520901afb814daf14663349f933"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 21,
+      "seconds": 157.579,
+      "score": 1.0,
+      "result": {
+        "total": 5,
+        "correct": 5,
+        "missing": [],
+        "spurious": [],
+        "valid": true,
+        "symmetric_difference": 0,
+        "task_reward": 1
+      },
+      "answer_sha256": "3ee5356226a12bd972ea72b9f396bf8ffbf18274681fbdf86fd7f3c851126d61",
+      "replay_same_bytes": true
+    }
+  ]
+}
