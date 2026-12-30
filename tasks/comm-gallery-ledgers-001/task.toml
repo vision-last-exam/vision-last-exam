@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/comm-gallery-ledgers-001"
+version = "9.0.0"
+description = "Restore the 1877 cross-postings between a handwritten paintings register and its sales journal."
+keywords = ["archive", "handwriting", "cross-references", "reconciliation", "provenance"]
+
+[metadata]
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+audio_removed = true
+image_count = 80
+image_resolution = "3000x2171 and 1608-1696x2500"
+source_platform = "Getty Research Institute, Los Angeles"
+source_id = "2012.M.54, boxes 3 and 63, Painting stock book 3 and Sales book 3"
+source_license = "Public domain (US), nineteenth-century corporate business records and faithful scans"
+face_policy = "strict_zero_face"
+reward_rule = "Exact ordered reconciliation of sales panels and lots, including stock number sets and historical cents. Binary."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120

@@ -1,0 +1,66 @@
+{
+  "note": "Three posted charges share the written total. Only the last two are in scope. All amounts in cents.",
+  "discrepancy": [
+    151,
+    2,
+    1
+  ],
+  "catalog_entry": "K-240",
+  "physical_total": 44625,
+  "other_lines": [
+    14000,
+    14437
+  ],
+  "implied_by_total": 16188,
+  "read_stock": 16188,
+  "read_journal": 16188,
+  "independent_catalog": 16188,
+  "submitted": 10188,
+  "shortfall": 6000,
+  "submitted_total": 9245401,
+  "correct_total": 9251401,
+  "graded_panel_total": 30625,
+  "graded_answer_panel": 24625,
+  "crops": {
+    "item-220-row.png": {
+      "source": "stock_15.webp",
+      "box_ltrb_exclusive": [
+        255,
+        1885,
+        2974,
+        2070
+      ],
+      "source_sha256": "c982c59022d24299e915ccdfe9909554b6c89d604d553ceb3c4f979740fd0de3"
+    },
+    "item-220-amount.png": {
+      "source": "stock_15.webp",
+      "box_ltrb_exclusive": [
+        2610,
+        1896,
+        2874,
+        2067
+      ],
+      "source_sha256": "c982c59022d24299e915ccdfe9909554b6c89d604d553ceb3c4f979740fd0de3"
+    },
+    "folio-151-customer.png": {
+      "source": "sales_151.jpg",
+      "box_ltrb_exclusive": [
+        0,
+        790,
+        1647,
+        1429
+      ],
+      "source_sha256": "f901b644e3d7a7f5d0d2f2a5cd94fde12144dda66faf6bc4f9ae116c5abb2a6e"
+    },
+    "folio-151-arithmetic.png": {
+      "source": "sales_151.jpg",
+      "box_ltrb_exclusive": [
+        1056,
+        962,
+        1550,
+        1391
+      ],
+      "source_sha256": "f901b644e3d7a7f5d0d2f2a5cd94fde12144dda66faf6bc4f9ae116c5abb2a6e"
+    }
+  }
+}

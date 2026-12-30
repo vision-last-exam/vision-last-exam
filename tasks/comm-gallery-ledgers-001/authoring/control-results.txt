@@ -1,0 +1,19 @@
+prompt only reward 0 lots 0 / 199 submitted 0 lots ignoring position 0 panel placement 0
+metadata reward 0 lots 0 / 199 submitted 234 lots ignoring position 2 panel placement 1
+stock only + longest panel reward 0 lots 16 / 199 submitted 228 lots ignoring position 178 panel placement 142
+sales marginal IDs only reward 0 lots 85 / 199 submitted 87 lots ignoring position 87 panel placement 104
+ORB candidate stock sheet by panel 1
+stock only + ORB reward 0 lots 20 / 199 submitted 228 lots ignoring position 178 panel placement 61
+no unit values reward 0 lots 161 / 199 submitted 199 lots ignoring position 191 panel placement 211
+  Raw compatible subset counts [(0, 75), (1, 151), (2, 21), (3, 13), (4, 6), (5, 2), (6, 5), (7, 4), (8, 8), (12, 2), (15, 1), (20, 1)]
+no margin references reward 0 lots 175 / 199 submitted 198 lots ignoring position 195 panel placement 224
+  Raw compatible subset counts [(0, 86), (1, 158), (2, 24), (3, 12), (4, 6), (5, 1), (9, 1), (10, 1)]
+no stock numbers reward 0 lots 195 / 199 submitted 199 lots ignoring position 199 panel placement 229
+  Raw compatible subset counts [(0, 90), (1, 189), (2, 10)]
+full reward 1 lots 199 / 199 submitted 199 lots ignoring position 199 panel placement 229
+  Raw compatible subset counts [(0, 90), (1, 199)]
+Minimum locator margin 15
+locator shift -10 reward 1 lots 199 / 199 submitted 199 lots ignoring position 199 panel placement 229
+locator shift 10 reward 1 lots 199 / 199 submitted 199 lots ignoring position 199 panel placement 229
+balanced counterexample 154 reward 0 lots 197 / 199 submitted 199 lots ignoring position 197 panel placement 229
+balanced counterexample 173 reward 0 lots 197 / 199 submitted 199 lots ignoring position 199 panel placement 229

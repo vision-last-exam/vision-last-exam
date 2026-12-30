@@ -1,0 +1,70 @@
+{
+  "correct": 198,
+  "total": 199,
+  "whole": false,
+  "panels_ok": 88,
+  "panels": 89,
+  "reported_panels": 89,
+  "stocks": 229,
+  "reported_stocks": 229,
+  "reported_lots": 199,
+  "present": 229,
+  "extras": 0,
+  "all_fields": 228,
+  "right_panel": 229,
+  "right_group_amount": 228,
+  "unordered_lots": 198,
+  "intact_groups": 199,
+  "cents_expected": 9251401,
+  "cents_submitted": 9245401,
+  "details": {
+    "stock": [
+      {
+        "stock": 220,
+        "expected": [
+          151,
+          2,
+          1,
+          [
+            16188,
+            220
+          ]
+        ],
+        "submitted": [
+          151,
+          2,
+          1,
+          [
+            10188,
+            220
+          ]
+        ]
+      }
+    ],
+    "duplicates": [],
+    "missing_stocks": [],
+    "extra_stocks": [],
+    "lost": [
+      [
+        151,
+        2,
+        1,
+        [
+          16188,
+          220
+        ]
+      ]
+    ],
+    "added": [
+      [
+        151,
+        2,
+        1,
+        [
+          10188,
+          220
+        ]
+      ]
+    ]
+  }
+}
