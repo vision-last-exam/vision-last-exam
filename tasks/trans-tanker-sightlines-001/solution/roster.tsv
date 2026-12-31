@@ -1,0 +1,65 @@
+frame	tag	visible cue
+743	buff	first light brown hull with dark stripe behind engine
+777	emblem	dark with yellow emblem
+809	wine	red before cobalt
+840	cobalt	blue with green end
+866	rust	rusty brown and dark stripe
+910	tan	tan between green and cream rims
+948	grey	grey immediately before red
+976	burgundy	burgundy with green rim
+1002	yellowBand	lateral yellow stripe and end ladder
+1026	charcoal	first dark grey after yellow band
+1049	black	second dark hull with light end
+1079	sky	sky blue
+1103	maroon	red after sky blue
+1193	cream	pale with green patch
+1233	brown	light brown with black band
+1274	rustEnd	rust with visible end ladder at 1240
+1307	mint	pale green before numbered dark green
+1350	jade	dark green with shadow, see 1340
+1390	indigo	blue violet with white geometric mark
+1433	tealLogo	yellow lettering on green
+1460	slateA	grey, number ends in 982
+1490	slateB	grey, number ends in 283
+1520	slateC	grey, number ends in 842
+1566	bronze	weathered with faded green
+1596	dirtyYellow	dark stains on lower yellow
+1628	cleanYellow	light yellow with clear flank
+1655	violet	dark with small yellow round logo
+1681	greyLabel	grey with white block label
+1711	pale	light grey with pale lower rail
+1741	ochre	yellow between pale grey and cool blue
+1779	blueRail	cool blue with continuous raised ladder rails
+1829	yellowA	first yellow after cool blue
+1859	yellowB	second yellow with light band
+1891	olive	long olive with white lettering
+1919	salmon	salmon with stepped ladder
+1947	rose	darker pink with frame ladder
+1978	logoA	cream with green emblem
+2005	logoB	second cream with green emblem
+2030	pinkRail	rose with black continuous ladder
+2061	greenRail	pale green with black ladder
+2087	yellowSeal	buff with green circular seal
+2118	pinkBox	pink with rectangular plate
+2149	creamSeal	cream with digits and green seal
+2190	paleBox	yellow with blank rectangle
+2212	yellowGrey	grey yellow with number
+2246	yellowRail	yellow and black continuous ladder
+2266	blueGrey	light blue grey
+2297	rosePlain	bare pink with light rectangular patch
+2321	ochreSteps	first yellow after bare pink
+2343	ochreNext	second yellow before olive
+2369	oliveAgain	second olive with white lettering
+2380	cream106	cream marked 106 before green end
+2400	cream66	lighter cream marked 66
+2430	rustPlate	rust with outlined plate
+2460	rustGreen	green rust with dark hoops and ladder
+2484	yellow106	yellow marked 106 after rust pair
+2511	ice	light blue with number plate
+2546	redPlain	bright red with long white stripe
+2577	slateTail	grey with white inscription
+2606	tealTail	teal with yellow lettering
+2631	pale101	pale yellow marked 101
+2664	grey106	grey marked 106
+2694	yellowLast	last yellow with dark stains
+2717	tail	light blue, green rear seen at 2736
