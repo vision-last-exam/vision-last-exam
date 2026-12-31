@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "reward": 0,
+  "bad_joins_xyz": [
+    82,
+    75,
+    67
+  ],
+  "open_shell_xyz": [
+    0,
+    0,
+    0
+  ],
+  "correct_joins": 2476,
+  "sealed_faces": 600
+}

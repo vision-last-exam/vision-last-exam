@@ -1,0 +1,78 @@
+{
+  "files": {
+    "tasks/ind-coupling-core-001/environment/Dockerfile": "ea9b94847b7d8f47cf494aab53d783a3a57a03ae39e1a59c687beba389fd470f",
+    "tasks/ind-coupling-core-001/environment/assets/00.png": "225f3f3b003ad9559ccb29a94c59c54cfb3ed910852ead06202747ae25e64b93",
+    "tasks/ind-coupling-core-001/environment/assets/01.png": "2198e02d4838afe8e1a9a6dae7f21a1b5b78519cc65d693224325e0a7f0bb8e7",
+    "tasks/ind-coupling-core-001/environment/assets/02.png": "46e440ccd06020ff96d5e2bc09b6f22962662835bea64437848de90f39dd9b6a",
+    "tasks/ind-coupling-core-001/environment/assets/03.png": "34c77ab43a6e0b58002e0a78bed5e9d5d8cb9302b8cda329127c560d4f1f2295",
+    "tasks/ind-coupling-core-001/environment/assets/04.png": "891e1cc3e35ff61a871a291c66fda07ca6b01db89945b53c4b35b2d7653eabd9",
+    "tasks/ind-coupling-core-001/environment/assets/05.png": "3a77593df44d0aa3f8a144fdb29d86add6dc6bdc1d716c550e7c84e12ca1eb09",
+    "tasks/ind-coupling-core-001/environment/assets/06.png": "72af9acfed18164692ac7d358c53726e93ad20d3c8deca2e5d9e53b7e460df9d",
+    "tasks/ind-coupling-core-001/environment/assets/07.png": "c03c0af56317b4a36891a0d3ce12f0017eeca8791e1d2ec414797177ae4e351e",
+    "tasks/ind-coupling-core-001/environment/assets/08.png": "22788fe9b586db46e8302ec8673257a458e5b97bf1ba1487bc6295dcb25e9693",
+    "tasks/ind-coupling-core-001/environment/assets/09.png": "913dfaa29831b08cd8dad6293795df821fc0e4cdc5bc1bbce76f960d8cc99127",
+    "tasks/ind-coupling-core-001/instruction.md": "fdfd9683041ecf4734408fc467be8c72239f59b4a964cd342f698aacfba3b464",
+    "tasks/ind-coupling-core-001/task.toml": "30f3c24f38d71a041ff111e7511a74da2751ff5cfd043692cefdf45a53ef257f",
+    "tasks/ind-coupling-core-001/tests/evaluate.py": "5e8cdf851b2dff9d6a61c1cae718bfc3a25f469951adb718338d75394337d506",
+    "tasks/ind-coupling-core-001/tests/gt.json": "645273c27182d4ab7768b55474b6259605d6d94a2082cf009f7fee7a73a16c12",
+    "tasks/ind-coupling-core-001/tests/test.sh": "a96e2eaf323dad758a4165ee3319cd27cc5322aca1ff691b7453e3ddd71f5fb9"
+  },
+  "runs": [
+    {
+      "ordinal": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1725.0,
+      "tools": 160,
+      "answer_sha256": "d3ad06f174516de90e8ba1357da7ade2edd26095bdc9650326cbe7907386dbe7",
+      "reward": 0
+    },
+    {
+      "ordinal": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1485.24,
+      "tools": 174,
+      "answer_sha256": "67ec717a983f0c08fd3a8f065f87b396cc899fdaaca18bcb6f5e23e7914742dc",
+      "reward": 0
+    },
+    {
+      "ordinal": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1421.96,
+      "tools": 175,
+      "answer_sha256": "926e29595981febc094bd531100e24d82e12c49a4ce34cc3b73ba6e3793d358b",
+      "reward": 0
+    },
+    {
+      "ordinal": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1453.46,
+      "tools": 127,
+      "answer_sha256": "da0e7a41143eaf1950e8cfec87d07e31d3f03e28a8d8be416eda0ed68831d2a7",
+      "reward": 0
+    }
+  ]
+}

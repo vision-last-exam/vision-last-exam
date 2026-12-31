@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-coupling-core-001"
+version = "0.1.0"
+description = "Reassemble a three-dimensional core from unoriented pin-and-socket diagrams with a sealed exterior"
+keywords = ["vle", "rigid assembly", "port polarity", "spatial compatibility", "modular design"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.10774446/shale-rock-sample-pore-subdomain"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 10
+image_resolution = "1200x800"
+reward_rule = "A proper rigid orientation for each of 1000 modules. Exactly 2700 size-matched pin/socket joins and 600 sealed exterior faces."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 600
+cpus = 3
+memory_mb = 3072
+storage_mb = 5120
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
