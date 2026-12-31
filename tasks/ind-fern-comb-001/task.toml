@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/ind-fern-comb-001"
+version = "1.0.0"
+description = "Reconstruct the signed loading of a sealed relief press from optical inspections and overlapping contact vibrations."
+keywords = ["stereometry", "press tooling", "contact dynamics", "modal synthesis", "simulation"]
+
+[metadata]
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+audio_removed = false
+video_resolution = "1280x720"
+video_fps = 25
+video_duration_sec = 12
+face_policy = "strict_zero_face"
+source_platform = "Original CPU-rendered contact mechanics simulation"
+source_id = "fern-comb-reciprocating-press-v1"
+source_license = "CC-BY-4.0"
+reward_rule = "Exact signed placement of all eight relief strips in the single installation."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
