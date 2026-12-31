@@ -1,0 +1,10 @@
+Third-Party Attribution Notice for `phys-coronal-arcade-001`
+
+Source datasets (Public Domain / CC0-1.0, NASA via Helioviewer API & LMSAL HEK):
+- NASA Solar Dynamics Observatory (SDO) Atmospheric Imaging Assembly (AIA 171 A, sourceId=10)
+- NASA STEREO-A Sun Earth Connection Coronal and Heliospheric Investigation (SECCHI/EUVI 195 A, sourceId=21)
+- NOAA Active Region ephemeris catalog via LMSAL Heliophysics Events Knowledgebase (HEK / HMI SHARP)
+
+Modifications applied for VLE evaluation:
+- STEREO-A 195 A 8-hour windows (25 frames at 20-minute cadence) were differentially co-rotated onto each active region center, contrast-normalized, encoded as silent monochrome H.264 MP4 clips (384x384, 5 fps), and stripped of container metadata.
+- Simultaneous SDO/AIA 171 A West-Limb cutouts were rotated around the limb point (radial altitude UP, Solar North LEFT), occulted below z = 30 arcsec to remove chromospheric limb emission, contrast-normalized as 8-bit grayscale PNGs (480x225), and stripped of EXIF/PNG metadata.

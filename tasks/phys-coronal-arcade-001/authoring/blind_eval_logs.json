@@ -1,0 +1,44 @@
+{
+  "task_id": "phys-coronal-arcade-001",
+  "evaluation_setting": "airgapped (web_search=0, no network, local Python/OpenCV/FFmpeg/PIL enabled; isolated workspace with instruction.md and 28 media assets only)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "run_id": "mine-3b0fbddc",
+      "exit_code": 0,
+      "reward": 0,
+      "correct": 0,
+      "total": 10,
+      "accuracy": 0.0,
+      "is_injective": true,
+      "error": null,
+      "predictions": {
+        "clip_01": "cand_J",
+        "clip_02": "cand_D",
+        "clip_03": "cand_F",
+        "clip_04": "cand_B",
+        "clip_05": "cand_H",
+        "clip_06": "cand_E",
+        "clip_07": "cand_Q",
+        "clip_08": "cand_R",
+        "clip_09": "cand_O",
+        "clip_10": "cand_M"
+      },
+      "failure_attribution": "Zero schema, injection, or timeout errors. Scored 0/10 (0.0%, reward=0): every single clip missed its true orthogonal coronal elevation. Six of ten predictions picked unused disjoint hard decoys (clip_01->J, clip_05->H, clip_06->E, clip_07->Q, clip_09->O, clip_10->M), while the remaining four mismatched other active regions across closed-dome, starburst, and twin-pillar families, confirming 90-degree optically thin multi-temperature 3D coronal MHD inversion is the primary bottleneck."
+    }
+  ],
+  "non_visual_and_cv_baselines": {
+    "prompt_only_alphabetical": {
+      "correct": 0,
+      "total": 10,
+      "reward": 0
+    },
+    "classical_and_domain_adversarial_cv": {
+      "max_correct": 1,
+      "total": 10,
+      "reward": 0,
+      "note": "19 classical CV and custom solar-MHD adversarial baselines (luminance, 32-bin histogram, raw/transposed 2D NCC, 2D/radial FFT, Sobel, Hu, ORB, 6 variants of 1D latitudinal projection, dipole E-W span->apex height, synthetic semicircular arch side-projector, and 3-feature MHD ensemble) all score 0/10 to 1/10 (max 10%, reward=0)."
+    }
+  }
+}
