@@ -1,0 +1,30 @@
+{
+  "input_hashes": {
+    "instruction.md": "cd30cf4c292120f90d2d05ab315b9985a89739beb0c04829329d46df08a418e1",
+    "workspace/rail.mp4": "b69faeaee9505e06102123ed96dea6b4be850996e2635ad63f899f26ca03dbac"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 35,
+      "seconds": 182.065,
+      "score": 1.0,
+      "result": {
+        "reward": 1,
+        "valid": true,
+        "total": 5,
+        "correct": 5,
+        "missing": [],
+        "extra": [],
+        "severity": 0
+      },
+      "answer_sha256": "20d84a05de2ff1575318891fd2d5ca46ea2bfe562b019cda8b3e6b4e77390a71",
+      "replay_same_bytes": true
+    }
+  ]
+}
