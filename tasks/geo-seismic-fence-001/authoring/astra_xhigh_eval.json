@@ -1,0 +1,32 @@
+{
+  "task_id": "geo-seismic-fence-001",
+  "model": "openai/medx/gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "harness": "Harbor 1.4 Docker + codex 0.180.0 (code execution enabled, authoring/ excluded)",
+  "airgapped": true,
+  "web_search_calls": 0,
+  "exception_info": null,
+  "valid_submission": true,
+  "reward_valid": true,
+  "reward": 0,
+  "correct": 3,
+  "total": 12,
+  "accuracy": 0.25,
+  "runtime_sec": 2272,
+  "n_input_tokens": 13477672,
+  "n_cache_tokens": 13270797,
+  "n_output_tokens": 75973,
+  "cost_usd": 10.0022,
+  "trajectory_steps": 128,
+  "error_breakdown": {
+    "exact": 3,
+    "own_off_depth_decoy": 0,
+    "other_block_true": 3,
+    "other_block_decoy": 6
+  },
+  "exact_fences": ["fence_03", "fence_10", "fence_12"],
+  "missed_fences": ["fence_01", "fence_02", "fence_04", "fence_05", "fence_06", "fence_07", "fence_08", "fence_09", "fence_11"],
+  "oracle_reward": 1.0,
+  "nop_reward": 0.0,
+  "notes": "Agent executed 128 steps writing custom Python scripts for boundary-constrained additive interior reconstructions, 2D spectrum comparisons, local time-shift models, distribution skewness, and global 1-to-1 assignment, yet misassigned 9/12 blocks (3 to wrong blocks' true slices, 6 to wrong blocks' off-depth decoys)."
+}

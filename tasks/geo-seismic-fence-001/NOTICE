@@ -1,0 +1,53 @@
+Attribution and License Notice for geo-seismic-fence-001
+==========================================================
+
+Primary Raw Survey (Parihaka-3D, Taranaki Basin, New Zealand)
+-------------------------------------------------------------
+The image data in environment/assets/ are derived from the Parihaka-3D
+marine reflection seismic survey released publicly by New Zealand Petroleum
+& Minerals (NZP&M).
+
+The source imagery is Crown Copyright and has been reproduced with
+permission, from the New Zealand Petroleum and Minerals website at
+https://www.nzpam.govt.nz/copyright/
+
+Verbatim NZP&M copyright terms (last updated 6 September 2023):
+"Material on this website is subject to Crown copyright protection unless
+otherwise indicated. The material currently on this website that is Crown
+copyright protected may be reproduced free of charge in any format without
+requiring specific permission. This is subject to it being reproduced
+accurately and not being used in a misleading context. Where the material
+is being published or issued to others, the source and copyright status must
+be acknowledged with a statement substantially like the one below:
+'The above [image/text] is (c)Crown Copyright and has been reproduced with
+permission, from the New Zealand Petroleum and Minerals website at
+www.nzpam.govt.nz'"
+
+Processed Volume Redistribution (AdaSemSeg, CC-BY-4.0)
+------------------------------------------------------
+The processed 3D amplitude array (parihaka_facies_train_images.npy) was
+obtained from HuggingFace dataset
+`Surojit-Utah/adasemseg-seismic-facies-datasets`
+(Zenodo DOI: 10.5281/zenodo.21764042), licensed under Creative Commons
+Attribution 4.0 International (CC-BY-4.0).
+
+SEG/SEAM lineage note: The AdaSemSeg repository repackages the volume from
+the SEG Advanced Modeling Corporation (SEAM) AI Seismic Facies
+Identification Challenge release of the open NZP&M Parihaka-3D survey.
+This task uses ONLY the unlabeled seismic amplitude volume
+(`parihaka_facies_train_images.npy`); NO Chevron-authored facies labels
+(`parihaka_facies_train_labels.npy`) are used or redistributed.
+
+Citation:
+  Saha, S. and Whitaker, R. "AdaSemSeg: An Adaptive Few-shot Semantic
+  Segmentation of Seismic Facies." IEEE Transactions on Geoscience and
+  Remote Sensing, 2025. arXiv:2501.16760. doi:10.1109/TGRS.2025.3595010.
+
+Modifications Performed
+-----------------------
+Cropped 12 non-adjacent 128x128x128 crustal sub-volumes from depth range
+t=[100, 228), extracted native 1:1 orthogonal outer vertical walls (N, S, W,
+E) with per-block joint z-score scaling and 56x56 interior horizontal slices
+(36-voxel blind margin, per-slice z-score scaling), added off-depth decoys
+from the same sub-volumes, rendered external margin labels/ticks without
+data overlay, and stripped all file metadata chunks.
