@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-void-lattice-001"
+version = "0.1.0"
+description = "Recover every vacant site from seven superimposed radiographs with missing orientation tags"
+keywords = ["vle", "radiography", "discrete-tomography"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Original controlled physical simulation"
+source_id = "ind-void-lattice-001/authoring/generate.py"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 7
+image_resolution = "768x768"
+reward_rule = "binary {0, 1}: 1 iff exact set of missing integer triples without duplicates"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
