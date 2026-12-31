@@ -1,0 +1,105 @@
+{
+  "task_id": "med-coronary-stereo-001",
+  "source_platform": "huggingface",
+  "source_id": "MesserMMP/coronary-angiography-syntax",
+  "source_license": "CC-BY-4.0",
+  "encoding": {
+    "resolution": "448x448",
+    "fps": 15,
+    "frames": 18,
+    "crf": 20
+  },
+  "total_asset_bytes": 14251950,
+  "classical_cv_baselines": {
+    "RootSIFT_peak": "1/10",
+    "StructureTensorFFT_BlackHat": "1/10",
+    "1D_Epipolar_RowProfile": "3/10",
+    "CardiacRhythm_1D_FFT": "3/10"
+  },
+  "references": [
+    {
+      "ref_id": "ref1",
+      "source_tag": "P08",
+      "peak_frame_rao": 6,
+      "peak_frame_lao": 6
+    },
+    {
+      "ref_id": "ref2",
+      "source_tag": "E01",
+      "peak_frame_rao": 6,
+      "peak_frame_lao": 6
+    }
+  ],
+  "blind_pairs": [
+    {
+      "source_tag": "P00",
+      "rao_id": "rao_01",
+      "lao_id": "lao_H",
+      "peak_frame_rao": 6,
+      "peak_frame_lao": 6
+    },
+    {
+      "source_tag": "P01",
+      "rao_id": "rao_03",
+      "lao_id": "lao_G",
+      "peak_frame_rao": 9,
+      "peak_frame_lao": 6
+    },
+    {
+      "source_tag": "P02",
+      "rao_id": "rao_10",
+      "lao_id": "lao_D",
+      "peak_frame_rao": 9,
+      "peak_frame_lao": 6
+    },
+    {
+      "source_tag": "P03",
+      "rao_id": "rao_09",
+      "lao_id": "lao_J",
+      "peak_frame_rao": 7,
+      "peak_frame_lao": 6
+    },
+    {
+      "source_tag": "P04",
+      "rao_id": "rao_06",
+      "lao_id": "lao_C",
+      "peak_frame_rao": 6,
+      "peak_frame_lao": 6
+    },
+    {
+      "source_tag": "P10",
+      "rao_id": "rao_02",
+      "lao_id": "lao_E",
+      "peak_frame_rao": 11,
+      "peak_frame_lao": 7
+    },
+    {
+      "source_tag": "P11",
+      "rao_id": "rao_08",
+      "lao_id": "lao_B",
+      "peak_frame_rao": 6,
+      "peak_frame_lao": 6
+    },
+    {
+      "source_tag": "E00",
+      "rao_id": "rao_05",
+      "lao_id": "lao_I",
+      "peak_frame_rao": 11,
+      "peak_frame_lao": 7
+    },
+    {
+      "source_tag": "E04",
+      "rao_id": "rao_07",
+      "lao_id": "lao_F",
+      "peak_frame_rao": 6,
+      "peak_frame_lao": 6
+    },
+    {
+      "source_tag": "E05",
+      "rao_id": "rao_04",
+      "lao_id": "lao_A",
+      "peak_frame_rao": 6,
+      "peak_frame_lao": 6
+    }
+  ]
+}
