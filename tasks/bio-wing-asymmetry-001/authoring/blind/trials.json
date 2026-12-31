@@ -1,0 +1,26 @@
+[
+  {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh",
+    "reward": 1,
+    "input_manifest_sha256": "65d80f6511a559fff023ea0c3faaf8041bc7ab9c2c395ce48c9f1bc72e1bb463",
+    "grading_manifest_sha256": "0d8783dabe34780ea16d8a37c0c63aa79d24d6bf76b6d593840166bec924b1b0",
+    "answer_sha256": "410db2d2af1d9babe8f9b88c1b02943bdfc33bee01b327b8ad4393ecc0823607",
+    "first_tool_dispatch_utc": "2026-12-29T18:02:29+00:00",
+    "last_tool_dispatch_utc": "2026-12-29T18:26:28+00:00",
+    "tool_dispatch_count": 96,
+    "network": "none",
+    "host_mounts": [],
+    "web_search": 0,
+    "requested_cpus": 2,
+    "requested_memory_mib": 6144,
+    "timeout_sec": 5400,
+    "versions": [
+      "3.11.18",
+      "4.12.0",
+      "2.2.6",
+      "1.15.3",
+      "11.3.0"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-wing-asymmetry-001"
+version = "0.6.0"
+description = "Register and relink 180 ant forewing photographs to 90 records of mean shape and unsigned bilateral vein asymmetry."
+keywords = ["vle", "vision", "morphometrics", "bilateral-asymmetry", "vein-landmarks", "specimen-curation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.23771396, Tofilski, Fore wing images of black garden ant (Lasius niger)"
+source_license = "ODbL-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 208
+image_resolution = "1344x864"
+reward_rule = "Exact unordered pairs of forewing photos for all 90 specimens, each photo used once."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 6144
+storage_mb = 8192
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

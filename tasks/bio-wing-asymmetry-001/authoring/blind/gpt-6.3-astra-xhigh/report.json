@@ -1,0 +1,8 @@
+{
+  "reward": 1,
+  "metrics": {
+    "correct_pairs": 90,
+    "total_pairs": 90,
+    "photos_in_correct_record": 180
+  }
+}
