@@ -124,7 +124,38 @@ DEFAULT_NEW_TASK_BODY = (
 )
 
 
+def routing_script(workflow: str) -> str:
+    """Extract just the indented shell block of the routing step."""
+    step = workflow.split("- name: Route PR queue state & reviewer", 1)[1]
+    block = step.split("run: |\n", 1)[1]
+    lines = block.splitlines(keepends=True)
+    first = next(line for line in lines if line.strip())
+    indent = first[:len(first) - len(first.lstrip(" "))]
+    script = []
+    for line in lines:
+        if line.strip() and not line.startswith(indent):
+            break
+        script.append(line)
+    return textwrap.dedent("".join(script))
+
+
 class QueueWorkflowTests(unittest.TestCase):
+    def test_routing_script_stops_at_next_step(self):
+        workflow = (
+            "      - name: Route PR queue state & reviewer\n"
+            "        run: |\n"
+            "          if true; then\n"
+            "            echo route\n"
+            "          fi\n"
+            "\n"
+            "      - name: Notify dashboard (unrelated)\n"
+            "        run: |\n"
+            "          echo notify\n"
+        )
+        expected = "if true; then\n  echo route\nfi"
+        self.assertEqual(routing_script(workflow).strip(), expected)
+        self.assertEqual(routing_script(workflow.split("      - name: Notify")[0]).strip(), expected)
+
     def execute(self, *, event="workflow_dispatch", wf_event="pull_request",
                 sha=HEAD, runs=(), reviews=(), comments=(), queue=(), initial_labels=("new-task",),
                 requested_reviewers=(), assignees=(), reject_reviewers=(), silent_drop_reviewers=(),
@@ -135,9 +166,7 @@ class QueueWorkflowTests(unittest.TestCase):
                 use_isolated_meta_dir=False, wf_path=".github/workflows/ci.yml",
                 files=({"filename": "tasks/bio-fixture-001/task.toml", "status": "added"},)):
         workflow = (ROOT / ".github/workflows/pr-queue.yml").read_text()
-        # The routing step is the last step and its run block is shell source.
-        script = textwrap.dedent(workflow.split("- name: Route PR queue state & reviewer", 1)[1]
-                                .split("run: |\n", 1)[1])
+        script = routing_script(workflow)
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             scripts = root / ".github/scripts"
