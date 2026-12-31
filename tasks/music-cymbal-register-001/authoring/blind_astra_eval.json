@@ -1,0 +1,70 @@
+{
+  "task_id": "music-cymbal-register-001",
+  "version": "0.3.0",
+  "sterile_xhigh_trial": {
+    "evaluated_at_utc": "2026-12-28T08:53:03Z",
+    "evaluator_harness": "VLE §2.2 sterile offline container simulation (/tmp/vle_xhigh_music_31_v3final/workspace containing only wall.avi and room_mono.wav + instruction.md; codex exec --ephemeral --no-subagents --sandbox workspace-write -c web_search=\"disabled\")",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh",
+    "web_search": "disabled",
+    "web_search_events": 0,
+    "leak_commands": 0,
+    "trace_events": 418,
+    "shell_commands_executed": 148,
+    "trace_sha256": "69f6b5ed807f028823da6c84e0809e7e10d6e6f41918895277e9a8b4aea9ef58",
+    "submitted_answer_file": "authoring/blind_astra_xhigh_answer.json",
+    "official_verifier_report_file": "authoring/blind_astra_xhigh_report.json",
+    "reward": 0,
+    "metrics": {
+      "complete_panels": 11,
+      "total_panels": 12,
+      "exact_takes": 46,
+      "total_takes": 48,
+      "correct_delays": 12,
+      "total_delays": 12,
+      "correct_mutes": 11,
+      "total_mutes": 12,
+      "correct_destinations": 35,
+      "total_live_takes": 36,
+      "exact_live_takes": 35
+    },
+    "visual_failure_attribution": {
+      "failed_panel_one_based": 8,
+      "panel_delay": 1,
+      "gt_row": [1, [3, 6], [1, 8], [0], [4, 2]],
+      "xhigh_row": [1, [3, 6], [1, 8], [4, 2], [0]],
+      "muted_take_3_source": "MP4/flam_downwards_b_strong_damped0001_video2.mp4",
+      "live_take_4_source": "MP4/flam_downwards_b_strong_damped0002_video2.mp4",
+      "measured_visual_contact_take_3_frame": 14.605,
+      "measured_visual_contact_take_4_frame": 15.236,
+      "projected_audio_take_3_t_plus_d": 15.605,
+      "projected_audio_take_4_t_plus_d": 16.236,
+      "measured_slot_4_rank_2_audio_peak_frame": 16.257,
+      "requires_visual_evidence": true,
+      "explanation": "After 26 minutes and 148 analysis commands, gpt-6.3-astra (xhigh) recovered all 12/12 panel delays (-6..+5) and 11/12 complete panels (46/48 takes), failing solely on a within-panel mute-vs-live swap on Panel 8 (d = +1) between Take 3 (muted, flam_downwards_b_strong_damped0001) and Take 4 (live [4, 2], flam_downwards_b_strong_damped0002). Because muted Take 3 contributes identically zero samples to room_mono.wav and both Take 3 and Take 4 are hand-held downward flam-damped cymbal gestures at 1.42x zoom (h_crop = 90), room_mono.wav is 100% invariant to swapping Take 3 and Take 4; distinguishing them depends strictly on sub-frame visual contact timing in wall.avi. On Take 3, a wide preparatory grace-note gesture separates peak arm closing speed from initial grace-note plate grazing (t_vis = 14.605, t_vis + 1 = 15.605, 0.652 frames early vs Slot 4 peak 16.257), whereas Take 4's grace-note contact occurs at t_vis = 15.236 (t_vis + 1 = 16.236, 0.021 frames from 16.257). Estimating contact from macroscopic inter-frame motion energy shifted Take 3 ~0.5 frames late and caused xhigh to mute Take 4 and route Take 3 to [4, 2] (reward = 0)."
+    }
+  },
+  "archived_v0_2_0_high_trial": {
+    "version": "0.2.0",
+    "evaluated_at_utc": "2026-12-25T20:55:53Z",
+    "evaluator_harness": "sterile airgapped workspace (/tmp/vle_blind_music_v2_zero/workspace containing only wall.avi and room_mono.wav + instruction.md)",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "provider": "codex",
+    "reward": 0,
+    "metrics": {
+      "complete_panels": 5,
+      "total_panels": 12,
+      "exact_takes": 32,
+      "total_takes": 48,
+      "correct_delays": 9,
+      "total_delays": 12,
+      "correct_mutes": 10,
+      "total_mutes": 12,
+      "correct_destinations": 25,
+      "total_live_takes": 36,
+      "exact_live_takes": 22
+    },
+    "failure_mode_summary": "Recovered 5/12 complete panels, 32/48 exact takes, 9/12 delays, 10/12 mutes, and 25/36 destinations (reward = 0), with 10 of 11 live destination errors concentrated on suspended-stand (suspeso_*) trials where post-impact plate sway shifted visual onset estimates by 4-8 frames."
+  }
+}

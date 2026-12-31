@@ -1,0 +1,1843 @@
+{
+  "task_id": "music-cymbal-register-001",
+  "version": "0.3.0",
+  "public_exact_cover_solver": {
+    "reward": 1,
+    "complete_panels": 12,
+    "exact_takes": 48,
+    "correct_delays": 12,
+    "correct_mutes": 12,
+    "correct_destinations": 36,
+    "exact_live_takes": 36,
+    "exact_cover_search": {
+      "tolerance_frames": 0.47,
+      "candidate_rows": 210,
+      "search_nodes": 14587,
+      "complete_edits": 1
+    }
+  },
+  "existing_joint_audiovisual_baselines": {
+    "multiscale_rms": {
+      "reward": 0,
+      "complete_panels": 0,
+      "exact_takes": 4,
+      "correct_delays": 3,
+      "correct_mutes": 2,
+      "correct_destinations": 8,
+      "exact_live_takes": 2
+    },
+    "superflux": {
+      "reward": 0,
+      "complete_panels": 0,
+      "exact_takes": 4,
+      "correct_delays": 1,
+      "correct_mutes": 3,
+      "correct_destinations": 12,
+      "exact_live_takes": 1
+    },
+    "factorization": {
+      "reward": 0,
+      "complete_panels": 0,
+      "exact_takes": 7,
+      "correct_delays": 1,
+      "correct_mutes": 5,
+      "correct_destinations": 9,
+      "exact_live_takes": 2
+    },
+    "mfcc_chroma_prediction": {
+      "reward": 0,
+      "complete_panels": 0,
+      "exact_takes": 4,
+      "correct_delays": 1,
+      "correct_mutes": 2,
+      "correct_destinations": 7,
+      "exact_live_takes": 2
+    },
+    "cross_slot_templates": {
+      "reward": 0,
+      "complete_panels": 0,
+      "exact_takes": 5,
+      "correct_delays": 4,
+      "correct_mutes": 2,
+      "correct_destinations": 11,
+      "exact_live_takes": 3
+    },
+    "nearest_peak_milp": {
+      "reward": 0,
+      "complete_panels": 0,
+      "exact_takes": 16,
+      "correct_delays": 4,
+      "correct_mutes": 6,
+      "correct_destinations": 17,
+      "exact_live_takes": 10
+    }
+  },
+  "modality_ablation_controls": {
+    "analytic_edit_rule_chance_without_picture": {
+      "complete_panels": 0.0,
+      "exact_takes": 4.0,
+      "correct_delays": 1.0,
+      "correct_mutes": 3.0,
+      "correct_destinations": 9.0,
+      "exact_live_takes": 1.0,
+      "reward": 0,
+      "derivation": "Under the legal edit constraints without picture: random permutation of 12 consecutive delays (-6..+5) gives E[correct_delays] = 12 * (1/12) = 1.0; uniform mute choice among 4 takes per panel gives E[correct_mutes] = 12 * (1/4) = 3.0; each of 36 live takes is unmuted with prob 3/4 and mapped to its true slot under 1 of 6 unrestricted slot permutations + 1 of 4 slot subsets -> marginal P(slot match) = 1/4, giving E[correct_destinations] = 36 * (1/4) = 9.0 and E[exact_live_takes] = 36 * (1/36) = 1.0 (total exact_takes = 3.0 + 1.0 = 4.0)."
+    },
+    "audio_only_no_picture_milp": {
+      "trials": 200,
+      "complete_panels": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "exact_takes": {
+        "mean": 3.565,
+        "std": 1.8071,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 7.0,
+        "max": 10
+      },
+      "correct_delays": {
+        "mean": 1.015,
+        "std": 1.0746,
+        "min": 0,
+        "p50": 1.0,
+        "p95": 3.0,
+        "max": 6
+      },
+      "correct_mutes": {
+        "mean": 2.81,
+        "std": 1.3726,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 7
+      },
+      "correct_destinations": {
+        "mean": 6.745,
+        "std": 2.508,
+        "min": 1,
+        "p50": 7.0,
+        "p95": 11.0,
+        "max": 14
+      },
+      "exact_live_takes": {
+        "mean": 0.755,
+        "std": 0.9083,
+        "min": 0,
+        "p50": 1.0,
+        "p95": 2.05,
+        "max": 5
+      },
+      "reward": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      }
+    },
+    "shuffled_picture_across_panels_derangement_nearest_peak_milp": {
+      "trials": 200,
+      "complete_panels": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "exact_takes": {
+        "mean": 2.765,
+        "std": 1.3303,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 6
+      },
+      "correct_delays": {
+        "mean": 0.63,
+        "std": 0.7894,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 2.0,
+        "max": 3
+      },
+      "correct_mutes": {
+        "mean": 2.32,
+        "std": 1.2197,
+        "min": 0,
+        "p50": 2.0,
+        "p95": 4.0,
+        "max": 6
+      },
+      "correct_destinations": {
+        "mean": 7.275,
+        "std": 1.9077,
+        "min": 2,
+        "p50": 7.0,
+        "p95": 11.0,
+        "max": 12
+      },
+      "exact_live_takes": {
+        "mean": 0.445,
+        "std": 0.6379,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 2.0,
+        "max": 3
+      },
+      "reward": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      }
+    },
+    "shuffled_picture_across_panels_derangement_superflux_milp": {
+      "trials": 60,
+      "complete_panels": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "exact_takes": {
+        "mean": 3.5667,
+        "std": 1.883,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 7.0,
+        "max": 9
+      },
+      "correct_delays": {
+        "mean": 0.9667,
+        "std": 0.9123,
+        "min": 0,
+        "p50": 1.0,
+        "p95": 2.05,
+        "max": 4
+      },
+      "correct_mutes": {
+        "mean": 2.8667,
+        "std": 1.5326,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 6.0,
+        "max": 7
+      },
+      "correct_destinations": {
+        "mean": 6.7333,
+        "std": 2.5223,
+        "min": 2,
+        "p50": 7.0,
+        "p95": 11.0,
+        "max": 12
+      },
+      "exact_live_takes": {
+        "mean": 0.7,
+        "std": 0.8226,
+        "min": 0,
+        "p50": 0.5,
+        "p95": 2.0,
+        "max": 3
+      },
+      "reward": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      }
+    },
+    "shuffled_takes_within_panel_nearest_peak_milp": {
+      "trials": 200,
+      "complete_panels": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "exact_takes": {
+        "mean": 6.285,
+        "std": 2.1963,
+        "min": 0,
+        "p50": 6.0,
+        "p95": 10.0,
+        "max": 12
+      },
+      "correct_delays": {
+        "mean": 4.0,
+        "std": 0.0,
+        "min": 4,
+        "p50": 4.0,
+        "p95": 4.0,
+        "max": 4
+      },
+      "correct_mutes": {
+        "mean": 2.885,
+        "std": 1.527,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 6.0,
+        "max": 8
+      },
+      "correct_destinations": {
+        "mean": 7.32,
+        "std": 2.6903,
+        "min": 2,
+        "p50": 7.0,
+        "p95": 12.0,
+        "max": 15
+      },
+      "exact_live_takes": {
+        "mean": 3.4,
+        "std": 1.7176,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 7.0,
+        "max": 7
+      },
+      "reward": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      }
+    },
+    "shuffled_picture_all_48_takes_nearest_peak_milp": {
+      "trials": 200,
+      "complete_panels": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "exact_takes": {
+        "mean": 3.635,
+        "std": 1.7498,
+        "min": 0,
+        "p50": 4.0,
+        "p95": 7.0,
+        "max": 10
+      },
+      "correct_delays": {
+        "mean": 1.02,
+        "std": 1.0294,
+        "min": 0,
+        "p50": 1.0,
+        "p95": 3.0,
+        "max": 5
+      },
+      "correct_mutes": {
+        "mean": 2.875,
+        "std": 1.4246,
+        "min": 0,
+        "p50": 3.0,
+        "p95": 5.0,
+        "max": 7
+      },
+      "correct_destinations": {
+        "mean": 6.49,
+        "std": 2.3537,
+        "min": 2,
+        "p50": 7.0,
+        "p95": 11.0,
+        "max": 12
+      },
+      "exact_live_takes": {
+        "mean": 0.76,
+        "std": 0.8674,
+        "min": 0,
+        "p50": 1.0,
+        "p95": 2.0,
+        "max": 5
+      },
+      "reward": {
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0
+      }
+    }
+  },
+  "key_comparison_findings": "1) All six joint baselines score 0/12 complete panels (reward = 0), achieving 4-16 exact takes/48 and 7-17 destinations/36\u2014barely above or indistinguishable from audio-only MILP (3.56 +- 1.81 exact takes, 1.01 +- 1.07 delays, 2.81 +- 1.37 mutes, 6.75 +- 2.51 destinations) and global 48-take shuffled picture (3.63 +- 1.75 exact takes). 2) Even nearest_peak_milp\u2014which receives the 48 measured audio onset peaks (36 direct strikes + 12 specular wall echoes) from evidence.py and true visual onset times from wall.avi, ablating only 1-to-1 peak exclusivity\u2014reaches only 16/48 exact takes, 4/12 delays, 6/12 mutes, and 17/36 destinations (vs 2.77 +- 1.33 exact takes and 7.28 +- 1.91 destinations for panel-deranged picture), proving that sub-frame cross-modal timing AND global 1-to-1 acoustic voice exclusivity are jointly indispensable. 3) Preserving panel identity while shuffling the 4 takes inside each panel raises delays modestly to 4.00 +- 0.00/12 (from panel-level onset density) but collapses mutes to chance (2.88 +- 1.53/12) and exact takes to 6.29 +- 2.20/48. 4) By contrast, the blind gpt-6.3-astra (high) run reached 5/12 complete panels, 32/48 exact takes, 9/12 delays, 10/12 mutes, and 25/36 destinations\u2014far exceeding every audio-only and shuffled-picture control\u2014with 10 of its 11 live destination errors concentrated on suspended-stand (suspeso_*) trials where post-impact plate sway shifted visual onset estimates by 4-8 frames.",
+  "v0_2_0_high_run_visual_error_attribution": {
+    "official_grader_summary": {
+      "reward": 0,
+      "complete_panels": 5,
+      "exact_takes": 32,
+      "correct_delays": 9,
+      "correct_mutes": 10,
+      "correct_destinations": 25,
+      "exact_live_takes": 22
+    },
+    "structural_invariance_proof": {
+      "mute_identification": "Each panel's muted take has zero gain in room_mono.wav. Without wall.avi, all 4^12 = 16,777,216 within-panel mute positions are acoustically indistinguishable.",
+      "panel_delay_and_cyclic_routing": "Permuting panel rows together with their edits (12! = 479,001,600 permutations) or rotating cyclic slot assignments without visual onset times leaves room_mono.wav bitwise identical. Every panel-delay and take-to-slot routing decision therefore strictly requires visual contact timing from wall.avi."
+    },
+    "error_breakdown": {
+      "wrong_mutes_count": 2,
+      "wrong_delays_count": 3,
+      "wrong_live_destinations_count": 11,
+      "correct_slot_wrong_rank_count": 3,
+      "delay_permutation_cycle_panels_1_6_8": {
+        "panels_one_based": [
+          1,
+          6,
+          8
+        ],
+        "gt_delays": [
+          -7,
+          -3,
+          5
+        ],
+        "high_delays": [
+          -3,
+          5,
+          -7
+        ],
+        "note": "All 3 delay errors form a single 3-cycle (-7, -3, +5) -> (-3, +5, -7) across Panels 1, 6, and 8."
+      },
+      "mute_errors_requiring_visual_evidence": [
+        {
+          "panel": 7,
+          "gt_delay": 11,
+          "high_delay": 11,
+          "gt_muted_take": 1,
+          "high_muted_take": 3,
+          "gt_muted_source": "MP4/rulleslag_strong0001_video2.mp4",
+          "high_muted_source": "MP4/flam_upwards_a_medium0002_video2.mp4",
+          "requires_visual_evidence": true,
+          "why_visual_evidence_is_required": "Muted takes contribute identically zero samples to room_mono.wav; distinguishing which of the four silent camera tiles has no matching acoustic arrival at u = t_vis + d depends strictly on measuring t_vis(p, w) from wall.avi."
+        },
+        {
+          "panel": 8,
+          "gt_delay": 5,
+          "high_delay": -7,
+          "gt_muted_take": 2,
+          "high_muted_take": 4,
+          "gt_muted_source": "MP4/flam_downwards_b_strong_damped0001_video2.mp4",
+          "high_muted_source": "MP4/suspeso_nonattack_midt_strong0002_video2.mp4",
+          "requires_visual_evidence": true,
+          "why_visual_evidence_is_required": "Muted takes contribute identically zero samples to room_mono.wav; distinguishing which of the four silent camera tiles has no matching acoustic arrival at u = t_vis + d depends strictly on measuring t_vis(p, w) from wall.avi."
+        }
+      ],
+      "delay_errors_requiring_visual_evidence": [
+        {
+          "panel": 1,
+          "gt_delay": -7,
+          "high_delay": -3,
+          "delay_error_frames": 4,
+          "requires_visual_evidence": true,
+          "why_visual_evidence_is_required": "Delay d = u_audio - t_visual has no audio-only definition because permuting (delay, route) bundles across panels leaves room_mono.wav unchanged."
+        },
+        {
+          "panel": 6,
+          "gt_delay": -3,
+          "high_delay": 5,
+          "delay_error_frames": 8,
+          "requires_visual_evidence": true,
+          "why_visual_evidence_is_required": "Delay d = u_audio - t_visual has no audio-only definition because permuting (delay, route) bundles across panels leaves room_mono.wav unchanged."
+        },
+        {
+          "panel": 8,
+          "gt_delay": 5,
+          "high_delay": -7,
+          "delay_error_frames": -12,
+          "requires_visual_evidence": true,
+          "why_visual_evidence_is_required": "Delay d = u_audio - t_visual has no audio-only definition because permuting (delay, route) bundles across panels leaves room_mono.wav unchanged."
+        }
+      ],
+      "live_destination_errors_requiring_visual_evidence": [
+        {
+          "panel": 1,
+          "take": 1,
+          "source_file": "MP4/suspeso_nonattack_midt_soft0002_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 23.577,
+          "gt_entry": [
+            3,
+            3
+          ],
+          "high_entry": [
+            4,
+            4
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 16.577,
+          "true_slot_measured_audio_peak_frame": 16.748,
+          "high_projected_audio_frame_t_plus_d_high": 20.577,
+          "high_assigned_audio_peak_frame": 21.29,
+          "status": "slot_routing_error",
+          "cause": "wrong_panel_delay_and_cyclic_slot_rotation",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 1,
+          "take": 2,
+          "source_file": "MP4/suspeso_attack_center_strong0001_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 39.163,
+          "gt_entry": [
+            4,
+            6
+          ],
+          "high_entry": [
+            1,
+            8
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 32.163,
+          "true_slot_measured_audio_peak_frame": 32.148,
+          "high_projected_audio_frame_t_plus_d_high": 36.163,
+          "high_assigned_audio_peak_frame": 39.833,
+          "status": "slot_routing_error",
+          "cause": "wrong_panel_delay_and_cyclic_slot_rotation",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 1,
+          "take": 3,
+          "source_file": "MP4/suspeso_attack_kant_soft0002_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 21.332,
+          "gt_entry": [
+            2,
+            3
+          ],
+          "high_entry": [
+            3,
+            3
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 14.332,
+          "true_slot_measured_audio_peak_frame": 14.376,
+          "high_projected_audio_frame_t_plus_d_high": 18.332,
+          "high_assigned_audio_peak_frame": 16.748,
+          "status": "slot_routing_error",
+          "cause": "wrong_panel_delay_and_cyclic_slot_rotation",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 6,
+          "take": 2,
+          "source_file": "MP4/suspeso_nonattack_center_soft0002_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 41.575,
+          "gt_entry": [
+            4,
+            8
+          ],
+          "high_entry": [
+            3,
+            9
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 38.575,
+          "true_slot_measured_audio_peak_frame": 38.405,
+          "high_projected_audio_frame_t_plus_d_high": 46.575,
+          "high_assigned_audio_peak_frame": 46.09,
+          "status": "slot_routing_error",
+          "cause": "wrong_panel_delay_and_cyclic_slot_rotation",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 6,
+          "take": 3,
+          "source_file": "MP4/suspeso_nonattack_center_strong0002_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 42.594,
+          "gt_entry": [
+            1,
+            8
+          ],
+          "high_entry": [
+            4,
+            9
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 39.594,
+          "true_slot_measured_audio_peak_frame": 39.833,
+          "high_projected_audio_frame_t_plus_d_high": 47.594,
+          "high_assigned_audio_peak_frame": 41.748,
+          "status": "slot_routing_error",
+          "cause": "wrong_panel_delay_and_cyclic_slot_rotation",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 7,
+          "take": 2,
+          "source_file": "MP4/suspeso_attack_kant_strong0002_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 9.786,
+          "gt_entry": [
+            4,
+            4
+          ],
+          "high_entry": [
+            2,
+            5
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 20.786,
+          "true_slot_measured_audio_peak_frame": 21.29,
+          "high_projected_audio_frame_t_plus_d_high": 20.786,
+          "high_assigned_audio_peak_frame": 25.005,
+          "status": "slot_routing_error",
+          "cause": "same_delay_cyclic_slot_rotation_or_mute_displacement",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 7,
+          "take": 3,
+          "source_file": "MP4/flam_upwards_a_medium0002_video2.mp4",
+          "rig_mechanism": "hand_held_pair",
+          "measured_visual_contact_frame": 10.648,
+          "gt_entry": [
+            1,
+            5
+          ],
+          "high_entry": [
+            0
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 21.648,
+          "true_slot_measured_audio_peak_frame": 21.976,
+          "high_projected_audio_frame_t_plus_d_high": null,
+          "high_assigned_audio_peak_frame": null,
+          "status": "mute_swap_error",
+          "cause": "false_mute_dropped_live_take",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 8,
+          "take": 1,
+          "source_file": "MP4/suspeso_nonattack_kant_strong0001_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 40.583,
+          "gt_entry": [
+            3,
+            9
+          ],
+          "high_entry": [
+            1,
+            7
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 45.583,
+          "true_slot_measured_audio_peak_frame": 46.09,
+          "high_projected_audio_frame_t_plus_d_high": 33.583,
+          "high_assigned_audio_peak_frame": 34.148,
+          "status": "slot_routing_error",
+          "cause": "wrong_panel_delay_and_cyclic_slot_rotation",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 8,
+          "take": 3,
+          "source_file": "MP4/suspeso_attack_center_soft0002_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 28.954,
+          "gt_entry": [
+            1,
+            7
+          ],
+          "high_entry": [
+            3,
+            4
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 33.954,
+          "true_slot_measured_audio_peak_frame": 34.148,
+          "high_projected_audio_frame_t_plus_d_high": 21.954,
+          "high_assigned_audio_peak_frame": 23.633,
+          "status": "slot_routing_error",
+          "cause": "wrong_panel_delay_and_cyclic_slot_rotation",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 8,
+          "take": 4,
+          "source_file": "MP4/suspeso_nonattack_midt_strong0002_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 19.912,
+          "gt_entry": [
+            2,
+            5
+          ],
+          "high_entry": [
+            0
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 24.912,
+          "true_slot_measured_audio_peak_frame": 25.005,
+          "high_projected_audio_frame_t_plus_d_high": null,
+          "high_assigned_audio_peak_frame": null,
+          "status": "mute_swap_error",
+          "cause": "false_mute_dropped_live_take",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 9,
+          "take": 1,
+          "source_file": "MP4/suspeso_attack_center_soft0001_video2.mp4",
+          "rig_mechanism": "suspended_stand",
+          "measured_visual_contact_frame": 16.313,
+          "gt_entry": [
+            3,
+            4
+          ],
+          "high_entry": [
+            4,
+            5
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 23.313,
+          "true_slot_measured_audio_peak_frame": 23.633,
+          "high_projected_audio_frame_t_plus_d_high": 23.313,
+          "high_assigned_audio_peak_frame": 30.405,
+          "status": "slot_routing_error",
+          "cause": "same_delay_cyclic_slot_rotation_or_mute_displacement",
+          "requires_visual_evidence": true
+        }
+      ],
+      "within_slot_rank_errors_induced_by_visual_misrouting": [
+        {
+          "panel": 2,
+          "take": 3,
+          "source_file": "MP4/flam_upwards_a_strong0002_video2.mp4",
+          "rig_mechanism": "hand_held_pair",
+          "measured_visual_contact_frame": 41.299,
+          "gt_entry": [
+            4,
+            9
+          ],
+          "high_entry": [
+            4,
+            8
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 42.299,
+          "true_slot_measured_audio_peak_frame": 41.748,
+          "high_projected_audio_frame_t_plus_d_high": 42.299,
+          "high_assigned_audio_peak_frame": 38.405,
+          "status": "within_slot_rank_error",
+          "rank_delta": -1,
+          "cause": "downstream_slot_rank_shift_from_other_panels_visual_misrouting",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 6,
+          "take": 1,
+          "source_file": "MP4/flam_downwards_b_medium_damped0001_video2.mp4",
+          "rig_mechanism": "hand_held_pair",
+          "measured_visual_contact_frame": 11.065,
+          "gt_entry": [
+            2,
+            1
+          ],
+          "high_entry": [
+            2,
+            3
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 8.065,
+          "true_slot_measured_audio_peak_frame": 7.805,
+          "high_projected_audio_frame_t_plus_d_high": 16.065,
+          "high_assigned_audio_peak_frame": 14.376,
+          "status": "within_slot_rank_error",
+          "rank_delta": 2,
+          "cause": "panel_visual_timing_error",
+          "requires_visual_evidence": true
+        },
+        {
+          "panel": 11,
+          "take": 3,
+          "source_file": "MP4/rulleslag_medium0003_video2.mp4",
+          "rig_mechanism": "hand_held_pair",
+          "measured_visual_contact_frame": 21.622,
+          "gt_entry": [
+            4,
+            5
+          ],
+          "high_entry": [
+            4,
+            6
+          ],
+          "true_projected_audio_frame_t_plus_d_gt": 30.622,
+          "true_slot_measured_audio_peak_frame": 30.405,
+          "high_projected_audio_frame_t_plus_d_high": 30.622,
+          "high_assigned_audio_peak_frame": 32.148,
+          "status": "within_slot_rank_error",
+          "rank_delta": 1,
+          "cause": "downstream_slot_rank_shift_from_other_panels_visual_misrouting",
+          "requires_visual_evidence": true
+        }
+      ]
+    },
+    "per_panel_comparison": [
+      {
+        "panel": 1,
+        "complete_match": false,
+        "gt_delay": -7,
+        "high_delay": -3,
+        "gt_muted_take": 4,
+        "high_muted_take": 4,
+        "takes": [
+          {
+            "panel": 1,
+            "take": 1,
+            "source_file": "MP4/suspeso_nonattack_midt_soft0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 23.577,
+            "gt_entry": [
+              3,
+              3
+            ],
+            "high_entry": [
+              4,
+              4
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 16.577,
+            "true_slot_measured_audio_peak_frame": 16.748,
+            "high_projected_audio_frame_t_plus_d_high": 20.577,
+            "high_assigned_audio_peak_frame": 21.29,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 1,
+            "take": 2,
+            "source_file": "MP4/suspeso_attack_center_strong0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 39.163,
+            "gt_entry": [
+              4,
+              6
+            ],
+            "high_entry": [
+              1,
+              8
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 32.163,
+            "true_slot_measured_audio_peak_frame": 32.148,
+            "high_projected_audio_frame_t_plus_d_high": 36.163,
+            "high_assigned_audio_peak_frame": 39.833,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 1,
+            "take": 3,
+            "source_file": "MP4/suspeso_attack_kant_soft0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 21.332,
+            "gt_entry": [
+              2,
+              3
+            ],
+            "high_entry": [
+              3,
+              3
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 14.332,
+            "true_slot_measured_audio_peak_frame": 14.376,
+            "high_projected_audio_frame_t_plus_d_high": 18.332,
+            "high_assigned_audio_peak_frame": 16.748,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 1,
+            "take": 4,
+            "source_file": "MP4/suspeso_attack_midt_strong0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 11.101,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 2,
+        "complete_match": false,
+        "gt_delay": 1,
+        "high_delay": 1,
+        "gt_muted_take": 2,
+        "high_muted_take": 2,
+        "takes": [
+          {
+            "panel": 2,
+            "take": 1,
+            "source_file": "MP4/flam_downwards_b_strong0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 39.49,
+            "gt_entry": [
+              2,
+              8
+            ],
+            "high_entry": [
+              2,
+              8
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 40.49,
+            "true_slot_measured_audio_peak_frame": 39.833,
+            "high_projected_audio_frame_t_plus_d_high": 40.49,
+            "high_assigned_audio_peak_frame": 39.833,
+            "status": "exact"
+          },
+          {
+            "panel": 2,
+            "take": 2,
+            "source_file": "MP4/flam_downwards_b_soft0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 30.128,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          },
+          {
+            "panel": 2,
+            "take": 3,
+            "source_file": "MP4/flam_upwards_a_strong0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 41.299,
+            "gt_entry": [
+              4,
+              9
+            ],
+            "high_entry": [
+              4,
+              8
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 42.299,
+            "true_slot_measured_audio_peak_frame": 41.748,
+            "high_projected_audio_frame_t_plus_d_high": 42.299,
+            "high_assigned_audio_peak_frame": 38.405,
+            "status": "within_slot_rank_error"
+          },
+          {
+            "panel": 2,
+            "take": 4,
+            "source_file": "MP4/flam_downwards_b_soft0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 14.272,
+            "gt_entry": [
+              1,
+              3
+            ],
+            "high_entry": [
+              1,
+              3
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 15.272,
+            "true_slot_measured_audio_peak_frame": 15.405,
+            "high_projected_audio_frame_t_plus_d_high": 15.272,
+            "high_assigned_audio_peak_frame": 15.405,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 3,
+        "complete_match": true,
+        "gt_delay": -1,
+        "high_delay": -1,
+        "gt_muted_take": 2,
+        "high_muted_take": 2,
+        "takes": [
+          {
+            "panel": 3,
+            "take": 1,
+            "source_file": "MP4/staccato_f0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 17.368,
+            "gt_entry": [
+              4,
+              3
+            ],
+            "high_entry": [
+              4,
+              3
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 16.368,
+            "true_slot_measured_audio_peak_frame": 16.805,
+            "high_projected_audio_frame_t_plus_d_high": 16.368,
+            "high_assigned_audio_peak_frame": 16.805,
+            "status": "exact"
+          },
+          {
+            "panel": 3,
+            "take": 2,
+            "source_file": "MP4/suspeso_nonattack_midt_soft0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 15.989,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          },
+          {
+            "panel": 3,
+            "take": 3,
+            "source_file": "MP4/flam_upwards_a_soft0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 26.171,
+            "gt_entry": [
+              1,
+              6
+            ],
+            "high_entry": [
+              1,
+              6
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 25.171,
+            "true_slot_measured_audio_peak_frame": 25.948,
+            "high_projected_audio_frame_t_plus_d_high": 25.171,
+            "high_assigned_audio_peak_frame": 25.948,
+            "status": "exact"
+          },
+          {
+            "panel": 3,
+            "take": 4,
+            "source_file": "MP4/flam_downwards_b_medium_damped0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 42.269,
+            "gt_entry": [
+              3,
+              7
+            ],
+            "high_entry": [
+              3,
+              7
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 41.269,
+            "true_slot_measured_audio_peak_frame": 41.919,
+            "high_projected_audio_frame_t_plus_d_high": 41.269,
+            "high_assigned_audio_peak_frame": 41.919,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 4,
+        "complete_match": true,
+        "gt_delay": -5,
+        "high_delay": -5,
+        "gt_muted_take": 3,
+        "high_muted_take": 3,
+        "takes": [
+          {
+            "panel": 4,
+            "take": 1,
+            "source_file": "MP4/flam_downwards_b_medium0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 48.705,
+            "gt_entry": [
+              3,
+              8
+            ],
+            "high_entry": [
+              3,
+              8
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 43.705,
+            "true_slot_measured_audio_peak_frame": 44.433,
+            "high_projected_audio_frame_t_plus_d_high": 43.705,
+            "high_assigned_audio_peak_frame": 44.433,
+            "status": "exact"
+          },
+          {
+            "panel": 4,
+            "take": 2,
+            "source_file": "MP4/suspeso_nonattack_center_strong0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 17.279,
+            "gt_entry": [
+              1,
+              2
+            ],
+            "high_entry": [
+              1,
+              2
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 12.279,
+            "true_slot_measured_audio_peak_frame": 12.148,
+            "high_projected_audio_frame_t_plus_d_high": 12.279,
+            "high_assigned_audio_peak_frame": 12.148,
+            "status": "exact"
+          },
+          {
+            "panel": 4,
+            "take": 3,
+            "source_file": "MP4/suspeso_attack_midt_soft0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 11.593,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          },
+          {
+            "panel": 4,
+            "take": 4,
+            "source_file": "MP4/flam_downwards_b_soft_damped0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 50.066,
+            "gt_entry": [
+              2,
+              9
+            ],
+            "high_entry": [
+              2,
+              9
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 45.066,
+            "true_slot_measured_audio_peak_frame": 45.633,
+            "high_projected_audio_frame_t_plus_d_high": 45.066,
+            "high_assigned_audio_peak_frame": 45.633,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 5,
+        "complete_match": true,
+        "gt_delay": 3,
+        "high_delay": 3,
+        "gt_muted_take": 2,
+        "high_muted_take": 2,
+        "takes": [
+          {
+            "panel": 5,
+            "take": 1,
+            "source_file": "MP4/flam_upwards_a_soft0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 32.823,
+            "gt_entry": [
+              4,
+              7
+            ],
+            "high_entry": [
+              4,
+              7
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 35.823,
+            "true_slot_measured_audio_peak_frame": 36.376,
+            "high_projected_audio_frame_t_plus_d_high": 35.823,
+            "high_assigned_audio_peak_frame": 36.376,
+            "status": "exact"
+          },
+          {
+            "panel": 5,
+            "take": 2,
+            "source_file": "MP4/rulleslag_medium0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 24.262,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          },
+          {
+            "panel": 5,
+            "take": 3,
+            "source_file": "MP4/suspeso_nonattack_midt_strong0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 39.061,
+            "gt_entry": [
+              1,
+              9
+            ],
+            "high_entry": [
+              1,
+              9
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 42.061,
+            "true_slot_measured_audio_peak_frame": 42.119,
+            "high_projected_audio_frame_t_plus_d_high": 42.061,
+            "high_assigned_audio_peak_frame": 42.119,
+            "status": "exact"
+          },
+          {
+            "panel": 5,
+            "take": 4,
+            "source_file": "MP4/staccato_f0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 13.85,
+            "gt_entry": [
+              2,
+              4
+            ],
+            "high_entry": [
+              2,
+              4
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 16.85,
+            "true_slot_measured_audio_peak_frame": 17.49,
+            "high_projected_audio_frame_t_plus_d_high": 16.85,
+            "high_assigned_audio_peak_frame": 17.49,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 6,
+        "complete_match": false,
+        "gt_delay": -3,
+        "high_delay": 5,
+        "gt_muted_take": 4,
+        "high_muted_take": 4,
+        "takes": [
+          {
+            "panel": 6,
+            "take": 1,
+            "source_file": "MP4/flam_downwards_b_medium_damped0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 11.065,
+            "gt_entry": [
+              2,
+              1
+            ],
+            "high_entry": [
+              2,
+              3
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 8.065,
+            "true_slot_measured_audio_peak_frame": 7.805,
+            "high_projected_audio_frame_t_plus_d_high": 16.065,
+            "high_assigned_audio_peak_frame": 14.376,
+            "status": "within_slot_rank_error"
+          },
+          {
+            "panel": 6,
+            "take": 2,
+            "source_file": "MP4/suspeso_nonattack_center_soft0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 41.575,
+            "gt_entry": [
+              4,
+              8
+            ],
+            "high_entry": [
+              3,
+              9
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 38.575,
+            "true_slot_measured_audio_peak_frame": 38.405,
+            "high_projected_audio_frame_t_plus_d_high": 46.575,
+            "high_assigned_audio_peak_frame": 46.09,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 6,
+            "take": 3,
+            "source_file": "MP4/suspeso_nonattack_center_strong0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 42.594,
+            "gt_entry": [
+              1,
+              8
+            ],
+            "high_entry": [
+              4,
+              9
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 39.594,
+            "true_slot_measured_audio_peak_frame": 39.833,
+            "high_projected_audio_frame_t_plus_d_high": 47.594,
+            "high_assigned_audio_peak_frame": 41.748,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 6,
+            "take": 4,
+            "source_file": "MP4/staccato_mf0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 40.727,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 7,
+        "complete_match": false,
+        "gt_delay": 11,
+        "high_delay": 11,
+        "gt_muted_take": 1,
+        "high_muted_take": 3,
+        "takes": [
+          {
+            "panel": 7,
+            "take": 1,
+            "source_file": "MP4/rulleslag_strong0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 12.522,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              1,
+              5
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": 23.522,
+            "high_assigned_audio_peak_frame": 21.976,
+            "status": "mute_swap_error"
+          },
+          {
+            "panel": 7,
+            "take": 2,
+            "source_file": "MP4/suspeso_attack_kant_strong0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 9.786,
+            "gt_entry": [
+              4,
+              4
+            ],
+            "high_entry": [
+              2,
+              5
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 20.786,
+            "true_slot_measured_audio_peak_frame": 21.29,
+            "high_projected_audio_frame_t_plus_d_high": 20.786,
+            "high_assigned_audio_peak_frame": 25.005,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 7,
+            "take": 3,
+            "source_file": "MP4/flam_upwards_a_medium0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 10.648,
+            "gt_entry": [
+              1,
+              5
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 21.648,
+            "true_slot_measured_audio_peak_frame": 21.976,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "mute_swap_error"
+          },
+          {
+            "panel": 7,
+            "take": 4,
+            "source_file": "MP4/staccatto_strong_damped0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 27.29,
+            "gt_entry": [
+              3,
+              6
+            ],
+            "high_entry": [
+              3,
+              6
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 38.29,
+            "true_slot_measured_audio_peak_frame": 38.662,
+            "high_projected_audio_frame_t_plus_d_high": 38.29,
+            "high_assigned_audio_peak_frame": 38.662,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 8,
+        "complete_match": false,
+        "gt_delay": 5,
+        "high_delay": -7,
+        "gt_muted_take": 2,
+        "high_muted_take": 4,
+        "takes": [
+          {
+            "panel": 8,
+            "take": 1,
+            "source_file": "MP4/suspeso_nonattack_kant_strong0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 40.583,
+            "gt_entry": [
+              3,
+              9
+            ],
+            "high_entry": [
+              1,
+              7
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 45.583,
+            "true_slot_measured_audio_peak_frame": 46.09,
+            "high_projected_audio_frame_t_plus_d_high": 33.583,
+            "high_assigned_audio_peak_frame": 34.148,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 8,
+            "take": 2,
+            "source_file": "MP4/flam_downwards_b_strong_damped0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 13.535,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              2,
+              1
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": 6.535,
+            "high_assigned_audio_peak_frame": 7.805,
+            "status": "mute_swap_error"
+          },
+          {
+            "panel": 8,
+            "take": 3,
+            "source_file": "MP4/suspeso_attack_center_soft0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 28.954,
+            "gt_entry": [
+              1,
+              7
+            ],
+            "high_entry": [
+              3,
+              4
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 33.954,
+            "true_slot_measured_audio_peak_frame": 34.148,
+            "high_projected_audio_frame_t_plus_d_high": 21.954,
+            "high_assigned_audio_peak_frame": 23.633,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 8,
+            "take": 4,
+            "source_file": "MP4/suspeso_nonattack_midt_strong0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 19.912,
+            "gt_entry": [
+              2,
+              5
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 24.912,
+            "true_slot_measured_audio_peak_frame": 25.005,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "mute_swap_error"
+          }
+        ]
+      },
+      {
+        "panel": 9,
+        "complete_match": false,
+        "gt_delay": 7,
+        "high_delay": 7,
+        "gt_muted_take": 3,
+        "high_muted_take": 3,
+        "takes": [
+          {
+            "panel": 9,
+            "take": 1,
+            "source_file": "MP4/suspeso_attack_center_soft0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 16.313,
+            "gt_entry": [
+              3,
+              4
+            ],
+            "high_entry": [
+              4,
+              5
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 23.313,
+            "true_slot_measured_audio_peak_frame": 23.633,
+            "high_projected_audio_frame_t_plus_d_high": 23.313,
+            "high_assigned_audio_peak_frame": 30.405,
+            "status": "slot_routing_error"
+          },
+          {
+            "panel": 9,
+            "take": 2,
+            "source_file": "MP4/flam_upwards_a_strong0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 10.716,
+            "gt_entry": [
+              1,
+              4
+            ],
+            "high_entry": [
+              1,
+              4
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 17.716,
+            "true_slot_measured_audio_peak_frame": 17.176,
+            "high_projected_audio_frame_t_plus_d_high": 17.716,
+            "high_assigned_audio_peak_frame": 17.176,
+            "status": "exact"
+          },
+          {
+            "panel": 9,
+            "take": 3,
+            "source_file": "MP4/suspeso_attack_kant_soft0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 18.725,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          },
+          {
+            "panel": 9,
+            "take": 4,
+            "source_file": "MP4/suspeso_attack_center_strong0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 29.741,
+            "gt_entry": [
+              2,
+              7
+            ],
+            "high_entry": [
+              2,
+              7
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 36.741,
+            "true_slot_measured_audio_peak_frame": 36.148,
+            "high_projected_audio_frame_t_plus_d_high": 36.741,
+            "high_assigned_audio_peak_frame": 36.148,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 10,
+        "complete_match": true,
+        "gt_delay": -9,
+        "high_delay": -9,
+        "gt_muted_take": 1,
+        "high_muted_take": 1,
+        "takes": [
+          {
+            "panel": 10,
+            "take": 1,
+            "source_file": "MP4/flam_downwards_b_soft_damped0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 39.744,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          },
+          {
+            "panel": 10,
+            "take": 2,
+            "source_file": "MP4/rulleslag_medium0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 22.149,
+            "gt_entry": [
+              3,
+              2
+            ],
+            "high_entry": [
+              3,
+              2
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 13.149,
+            "true_slot_measured_audio_peak_frame": 13.662,
+            "high_projected_audio_frame_t_plus_d_high": 13.149,
+            "high_assigned_audio_peak_frame": 13.662,
+            "status": "exact"
+          },
+          {
+            "panel": 10,
+            "take": 3,
+            "source_file": "MP4/flam_upwards_a_medium0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 16.522,
+            "gt_entry": [
+              4,
+              1
+            ],
+            "high_entry": [
+              4,
+              1
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 7.522,
+            "true_slot_measured_audio_peak_frame": 7.89,
+            "high_projected_audio_frame_t_plus_d_high": 7.522,
+            "high_assigned_audio_peak_frame": 7.89,
+            "status": "exact"
+          },
+          {
+            "panel": 10,
+            "take": 4,
+            "source_file": "MP4/suspeso_nonattack_kant_strong0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 17.955,
+            "gt_entry": [
+              1,
+              1
+            ],
+            "high_entry": [
+              1,
+              1
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 8.955,
+            "true_slot_measured_audio_peak_frame": 9.69,
+            "high_projected_audio_frame_t_plus_d_high": 8.955,
+            "high_assigned_audio_peak_frame": 9.69,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 11,
+        "complete_match": false,
+        "gt_delay": 9,
+        "high_delay": 9,
+        "gt_muted_take": 4,
+        "high_muted_take": 4,
+        "takes": [
+          {
+            "panel": 11,
+            "take": 1,
+            "source_file": "MP4/suspeso_attack_midt_strong0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 21.184,
+            "gt_entry": [
+              2,
+              6
+            ],
+            "high_entry": [
+              2,
+              6
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 30.184,
+            "true_slot_measured_audio_peak_frame": 30.233,
+            "high_projected_audio_frame_t_plus_d_high": 30.184,
+            "high_assigned_audio_peak_frame": 30.233,
+            "status": "exact"
+          },
+          {
+            "panel": 11,
+            "take": 2,
+            "source_file": "MP4/flam_downwards_b_strong_damped0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 18.31,
+            "gt_entry": [
+              3,
+              5
+            ],
+            "high_entry": [
+              3,
+              5
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 27.31,
+            "true_slot_measured_audio_peak_frame": 26.548,
+            "high_projected_audio_frame_t_plus_d_high": 27.31,
+            "high_assigned_audio_peak_frame": 26.548,
+            "status": "exact"
+          },
+          {
+            "panel": 11,
+            "take": 3,
+            "source_file": "MP4/rulleslag_medium0003_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 21.622,
+            "gt_entry": [
+              4,
+              5
+            ],
+            "high_entry": [
+              4,
+              6
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 30.622,
+            "true_slot_measured_audio_peak_frame": 30.405,
+            "high_projected_audio_frame_t_plus_d_high": 30.622,
+            "high_assigned_audio_peak_frame": 32.148,
+            "status": "within_slot_rank_error"
+          },
+          {
+            "panel": 11,
+            "take": 4,
+            "source_file": "MP4/suspeso_attack_kant_strong0001_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 15.58,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          }
+        ]
+      },
+      {
+        "panel": 12,
+        "complete_match": true,
+        "gt_delay": -11,
+        "high_delay": -11,
+        "gt_muted_take": 1,
+        "high_muted_take": 1,
+        "takes": [
+          {
+            "panel": 12,
+            "take": 1,
+            "source_file": "MP4/rulleslag_strong0002_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 12.176,
+            "gt_entry": [
+              0
+            ],
+            "high_entry": [
+              0
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": null,
+            "true_slot_measured_audio_peak_frame": null,
+            "high_projected_audio_frame_t_plus_d_high": null,
+            "high_assigned_audio_peak_frame": null,
+            "status": "exact"
+          },
+          {
+            "panel": 12,
+            "take": 2,
+            "source_file": "MP4/flam_downwards_b_strong0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 24.57,
+            "gt_entry": [
+              4,
+              2
+            ],
+            "high_entry": [
+              4,
+              2
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 13.57,
+            "true_slot_measured_audio_peak_frame": 14.176,
+            "high_projected_audio_frame_t_plus_d_high": 13.57,
+            "high_assigned_audio_peak_frame": 14.176,
+            "status": "exact"
+          },
+          {
+            "panel": 12,
+            "take": 3,
+            "source_file": "MP4/flam_downwards_b_medium0001_video2.mp4",
+            "rig_mechanism": "hand_held_pair",
+            "measured_visual_contact_frame": 22.275,
+            "gt_entry": [
+              2,
+              2
+            ],
+            "high_entry": [
+              2,
+              2
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 11.275,
+            "true_slot_measured_audio_peak_frame": 12.033,
+            "high_projected_audio_frame_t_plus_d_high": 11.275,
+            "high_assigned_audio_peak_frame": 12.033,
+            "status": "exact"
+          },
+          {
+            "panel": 12,
+            "take": 4,
+            "source_file": "MP4/suspeso_attack_midt_soft0002_video2.mp4",
+            "rig_mechanism": "suspended_stand",
+            "measured_visual_contact_frame": 20.261,
+            "gt_entry": [
+              3,
+              1
+            ],
+            "high_entry": [
+              3,
+              1
+            ],
+            "true_projected_audio_frame_t_plus_d_gt": 9.261,
+            "true_slot_measured_audio_peak_frame": 8.833,
+            "high_projected_audio_frame_t_plus_d_high": 9.261,
+            "high_assigned_audio_peak_frame": 8.833,
+            "status": "exact"
+          }
+        ]
+      }
+    ]
+  }
+}
