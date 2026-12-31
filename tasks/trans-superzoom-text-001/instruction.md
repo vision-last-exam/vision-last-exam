@@ -6,10 +6,6 @@ Recover the text printed in white letters on the blue side cover of the central 
 
 - Input video: `/workspace/input.mp4`
 
-## Requirements
-
-Return the text as a single string.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -29,7 +25,3 @@ Example format:
   "text": "VOYAGER"
 }
 ```
-
-## Scoring
-
-The verifier assigns a binary reward of `0` or `1`.

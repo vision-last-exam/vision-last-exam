@@ -4,8 +4,6 @@ Reconstruct the layout of broken pottery from real photographs.
 
 ## Inputs
 
-`/workspace/E01.png` through `/workspace/E17.png` and `/workspace/I01.png` through `/workspace/I17.png`
-
 E01.png through E17.png show the exterior faces of 17 fragments. I01.png through I17.png show the other faces. In E order their corresponding I numbers are [1, 15, 4, 13, 11, 6, 16, 8, 17, 10, 14, 5, 3, 2, 9, 12, 7]. The images share a scale. Some have been turned in their own plane. The reverse faces can help identify the same break, but the answers must use only the coordinate frames of the displayed exterior images.
 
 An archaeological refit confirms a direct fracture join for each of these ordered pairs of exterior numbers, in the order to report:

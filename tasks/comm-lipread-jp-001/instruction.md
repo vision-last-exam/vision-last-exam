@@ -6,10 +6,6 @@ Transcribe the Japanese speech spoken in the silent video.
 
 - Input video: `/workspace/input.mp4`
 
-## Requirements
-
-Return the transcription as a single string.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`

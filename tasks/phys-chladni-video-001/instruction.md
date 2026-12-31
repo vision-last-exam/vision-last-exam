@@ -8,10 +8,6 @@ The silent Full-HD video `/workspace/input.mp4` (`24.0 s`) shows 8 consecutive c
 
 - Input video: `/workspace/input.mp4`
 
-## Requirements
-
-`ascending_order` must be a permutation of `[1, 2, 3, 4, 5, 6, 7, 8]` from lowest frequency to highest frequency.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -24,6 +20,4 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
 }
 ```
 
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.
+where `ascending_order` is a permutation of `[1, 2, 3, 4, 5, 6, 7, 8]` from lowest frequency to highest frequency.

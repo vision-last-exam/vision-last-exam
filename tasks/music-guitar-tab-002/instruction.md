@@ -2,10 +2,6 @@
 
 Watch the silent split-screen classical guitar performance in `/workspace/input.mp4`. The left panel shows the plucking hand and the right panel shows the fretting hand for the same passage. Transcribe every new musical note in the clip, in order, using the actual string and fret played.
 
-## Inputs
-
-Video: `/workspace/input.mp4`
-
 ## Requirements
 
 - Strings 1 through 6 are tuned E4, B3, G3, D3, A2, E2. In the right panel the thin first string runs along the lower-right edge of the neck, the thick sixth string along the upper-left edge. The light nut is at the upper right. Count fret spaces from the nut toward the body at lower left. The first space is fret 1. Open strings are fret 0. Use frets 0 through 19.

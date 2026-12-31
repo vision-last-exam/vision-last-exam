@@ -2,10 +2,6 @@
 
 The jack of spades is shown near the start of /workspace/input.mp4. Where is that card in the 55-card deck after the last shuffle and all subsequent cuts in this silent video? The deck includes one advertising card. Count it like any other card.
 
-## Inputs
-
-Video: `/workspace/input.mp4`
-
 ## Requirements
 
 Use the final stack with all printed pink backs facing up. Count the first card at your chosen end as 1.

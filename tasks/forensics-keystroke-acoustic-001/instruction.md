@@ -11,10 +11,6 @@ The video contains two segments separated by title slates:
    > `these should open still leave against must also use life large day since say`
 2. **Segment 2 — Blind Target Sequence** (`t ≈ 8.57 s` to `14.14 s`): Without changing keyboard, microphone, or hand posture, the typist immediately types **15 unknown lowercase English words** (space-separated, zero typos, standard common English words, randomly sampled without sentence grammar).
 
-## Requirements
-
-Keep the words in their original order.
-
 ## Output Format
 
 Write your final answer to `/workspace/answer.json` using the exact JSON schema below:

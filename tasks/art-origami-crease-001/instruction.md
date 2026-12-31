@@ -9,10 +9,6 @@ Each image in `/workspace/crease_patterns/` (`cp_1.png` through `cp_8.png`) show
 - Crease pattern images: `/workspace/crease_patterns/cp_1.png` through `/workspace/crease_patterns/cp_8.png`
 - Folded 3D model images: `/workspace/models/model_A.png` through `/workspace/models/model_H.png`
 
-## Requirements
-
-Use each model letter exactly once.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -33,7 +29,3 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema,
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

@@ -6,10 +6,6 @@ Decode the exact sequence of English words typed on the keyboard in the silent v
 
 - Input video: `/workspace/input.mp4`
 
-## Requirements
-
-Return the decoded sequence in order.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`

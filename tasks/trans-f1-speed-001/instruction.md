@@ -41,7 +41,3 @@ Example format:
   }
 }
 ```
-
-## Scoring
-
-The verifier assigns a binary reward of `0` or `1`.

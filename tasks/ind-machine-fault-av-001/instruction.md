@@ -43,7 +43,3 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

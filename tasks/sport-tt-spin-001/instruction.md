@@ -8,10 +8,6 @@ The video shows eight table tennis serves (`Serve 1` through `Serve 8`).
 
 - Input video: `/workspace/input.mp4`
 
-## Requirements
-
-Give one spin classification per serve.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -49,7 +45,3 @@ Example format:
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

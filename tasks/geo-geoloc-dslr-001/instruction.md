@@ -8,10 +8,6 @@ The directory `/workspace/` contains 5 high-resolution, EXIF-stripped outdoor ph
 
 - Input images: `/workspace/photo_1.jpg` .. `/workspace/photo_5.jpg`
 
-## Requirements
-
-Report one location per photograph.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -29,7 +25,3 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   }
 }
 ```
-
-## Scoring
-
-The verifier assigns a binary reward of `0` or `1`.

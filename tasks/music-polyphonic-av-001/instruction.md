@@ -25,10 +25,6 @@ The video contains **10 string-quartet performance excerpts** (`Clip 1` through 
 - `C` = bottom-left quadrant
 - `D` = bottom-right quadrant
 
-## Requirements
-
-Use scientific pitch notation for each clip.
-
 ## Output Format
 
 Write your final answer to `/workspace/answer.json` in the exact JSON structure below:

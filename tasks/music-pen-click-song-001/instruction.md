@@ -2,10 +2,6 @@
 
 Watch the entire silent video at /workspace/input.mp4. The performer presses the button of a retractable pen with their thumb to imitate a tune. What tune are they playing?
 
-## Inputs
-
-Video: `/workspace/input.mp4`
-
 ## Requirements
 
 Use the timing of the presses, gaps and repeated phrases in the video alone. Some presses are briefly out of frame. Give your single best identification. You do not need to count the clicks or transcribe the rhythm.

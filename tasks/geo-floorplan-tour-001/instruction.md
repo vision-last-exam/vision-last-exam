@@ -7,10 +7,6 @@ Match each of the eight indoor walkthrough videos (`walk_01.mp4` .. `walk_08.mp4
 - `/workspace/videos/walk_01.mp4` .. `walk_08.mp4` — eight silent, subtitle-free first-person indoor walkthrough videos (448 x 448 px, 1 frame per navigation step) recorded inside eight distinct buildings.
 - `/workspace/floorplans/plan_01.png` .. `plan_12.png` — twelve unlabeled monochrome architectural floor plans (768 x 768 px): eight correspond to the eight walkthrough buildings, and **four are near-isomorphic distractor floor plans** from unrelated buildings. Every floor plan has been randomly rotated in the 2D plane (proper rotation only, preserving true top-down left/right chirality) and shuffled independently of the videos.
 
-## Requirements
-
-Use each selected floor plan only once.
-
 ## Output Format
 
 Write your predictions to `/workspace/answer.json` using this exact JSON structure (all 8 video keys required, mapped to 8 distinct floor plans from `plan_01.png` .. `plan_12.png`; illustrative placeholder example only):
@@ -29,7 +25,3 @@ Write your predictions to `/workspace/answer.json` using this exact JSON structu
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

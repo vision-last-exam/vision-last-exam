@@ -2,10 +2,6 @@
 
 Watch the silent, oblique view of a grand piano in `/workspace/input.mp4`. Transcribe every new key attack by both hands in chronological order. Pitch increases from the far left to the near right. On this 88-key piano the lowest white key is A0. Middle C (C4) is the white key immediately to the low-pitch side of the fourth pair of black keys counting from the bass end. Count the real keys only. The glossy panel reflects the hands and keyboard.
 
-## Inputs
-
-Video: `/workspace/input.mp4`
-
 ## Requirements
 
 - Group the pitches of one simultaneous musical attack together, even if the hands land slightly apart. Keep successive attacks separate. List each pitch once per group.

@@ -12,10 +12,6 @@ You are given microscopic specimen photographs of three closely related, morphol
   - Group C: `/workspace/reference/C_1.jpg` through `/workspace/reference/C_4.jpg`
 - Unlabeled query images: `/workspace/queries/q_01.jpg` through `/workspace/queries/q_09.jpg`
 
-## Requirements
-
-Assign one species group to each query specimen.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -37,7 +33,3 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

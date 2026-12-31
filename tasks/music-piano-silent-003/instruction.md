@@ -2,10 +2,6 @@
 
 Watch the silent overhead piano performance in `/workspace/input.mp4`. Transcribe every new key attack by both hands, in chronological order. The keys follow standard piano tuning, with lower pitches on the left. Middle C (C4) is the white key immediately to the left of the two-black-key group nearest the horizontal midpoint of the image.
 
-## Inputs
-
-Video: `/workspace/input.mp4`
-
 ## Requirements
 
 - Group the pitches of one simultaneous musical attack together, even if the hands land slightly apart. Keep successive attacks separate, including when the hands alternate. List each pitch once per group.

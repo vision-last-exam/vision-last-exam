@@ -8,10 +8,6 @@ The video `/workspace/input.mp4` (`960×540`, `30 fps`, `58.3 s`, with `48 kHz` 
 
 - Input video: `/workspace/input.mp4`
 
-## Requirements
-
-Report one distance in meters per clip.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -29,7 +25,3 @@ Write a JSON object to `/workspace/answer.json` with this exact schema:
   }
 }
 ```
-
-## Scoring
-
-The verifier assigns a binary reward of `0` or `1`.

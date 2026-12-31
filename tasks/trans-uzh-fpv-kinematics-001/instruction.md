@@ -17,10 +17,6 @@ The video shows a `15.49 s` outdoor aggressive flight of a racing quadrotor flyi
 - **Physical scale anchor:** The straight-line 3D Euclidean distance between the left camera's optical center at `frame 30` and its optical center at `frame 130` is exactly **`14.3563 m`**.
 - **Calibrated gravity-vertical reference:** World vertical altitude `z` is defined positive upward along the true gravity-vertical axis (`+Z` upward, opposite to gravity). Because the outdoor meadow is sloped, the exact world-up (`+Z`) unit vector expressed in the camera's standard right-handed optical frame (`+x` right, `+y` down, `+z` forward along the optical axis) at anchor `frame 30` is provided: **`[0.058587, -0.993218, -0.100422]`**.
 
-## Requirements
-
-Use the specified units for each quantity.
-
 ## Output Format
 
 Write your final answer to `/workspace/answer.json` using the exact JSON schema below (synthetic placeholders shown):

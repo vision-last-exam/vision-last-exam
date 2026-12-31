@@ -4,8 +4,6 @@ Reconstruct the readings of a lost Greek epigraphic register. A.jpg, B.jpg and C
 
 ## Inputs
 
-`/workspace/A.jpg`, `/workspace/B.jpg`, and `/workspace/C.jpg`
-
 The numbers of groups per row, from top down, are
 A   4 3 3 6 4 2 8 6 11
 B   6 4 7 7 3 3 7 7 8

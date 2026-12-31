@@ -2,10 +2,6 @@
 
 Watch the silent performance in `/workspace/input.mp4`. Reconstruct the guitar tablature for the visible player's complete phrase. Report the actual string and fret used for each new musical note, in chronological order.
 
-## Inputs
-
-Video: `/workspace/input.mp4`
-
 ## Requirements
 
 - In this view, string 1 is the thinnest string at the **bottom** of the fretboard and string 6 the thickest at the **top**. Standard tuning from string 1 to 6 is E4, B3, G3, D3, A2, E2.

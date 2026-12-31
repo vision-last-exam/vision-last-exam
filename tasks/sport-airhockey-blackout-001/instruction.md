@@ -6,8 +6,6 @@ An oblique event camera recorded an air hockey puck making repeated returns at t
 
 ## Inputs
 
-`/workspace/input.mp4`
-
 A turn is the first frame in a return where the annotated puck center reaches its greatest downward image coordinate. The center is the midpoint of the puck's bounding box in the original full recording. Its horizontal position is measured from the left, with column centers numbered 0 through 639. Round to the nearest column, with half pixels rounded up.
 
 ## Requirements

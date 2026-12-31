@@ -6,10 +6,6 @@ Recover the exact English words written during the video based on the visible mo
 
 - Input video: `/workspace/input.mp4`
 
-## Requirements
-
-Keep the words in their original order.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`

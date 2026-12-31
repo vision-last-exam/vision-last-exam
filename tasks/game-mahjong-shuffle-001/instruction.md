@@ -39,7 +39,3 @@ Example format:
   "tiles": ["3m", "7s", "1z"]
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

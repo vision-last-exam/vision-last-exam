@@ -11,10 +11,6 @@ The 18 images (`/workspace/patch_A.png` through `/workspace/patch_R.png`) are st
 - Input videos: `/workspace/clip_01.mp4` through `/workspace/clip_10.mp4`
 - Candidate steel patches: `/workspace/patch_A.png` through `/workspace/patch_R.png`
 
-## Requirements
-
-Return one match per video clip.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`

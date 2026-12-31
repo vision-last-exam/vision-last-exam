@@ -27,10 +27,6 @@ The video consists of **10 consecutive, non-overlapping `4.50 s` flight clips** 
 | `CLIP_09` | `36.0 – 40.5` | `720 – 809` |
 | `CLIP_10` | `40.5 – 45.0` | `810 – 899` |
 
-## Requirements
-
-Report one estimate per clip.
-
 ## Output Format
 
 Write your final answer to `/workspace/answer.json` as a JSON object mapping each clip ID (`"1"` through `"10"`, or `"CLIP_01"` through `"CLIP_10"`) to its predicted $a_{h,95}$ in `m/s²`:

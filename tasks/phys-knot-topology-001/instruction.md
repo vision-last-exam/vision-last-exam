@@ -10,10 +10,6 @@ Each of the 10 silent videos (`/workspace/clip_01.mp4` through `/workspace/clip_
 
 - Input videos: `/workspace/clip_01.mp4` through `/workspace/clip_10.mp4`
 
-## Requirements
-
-Report one outcome per clip.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`

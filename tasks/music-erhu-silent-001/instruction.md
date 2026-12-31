@@ -21,7 +21,3 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   "notes": ["<pitch1>", "<pitch2>", "..."]
 }
 ```
-
-## Scoring
-
-The verifier assigns a binary reward of `0` or `1`.

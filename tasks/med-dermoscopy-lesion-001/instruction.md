@@ -13,10 +13,6 @@ Classify each lesion into its exact histopathological diagnosis from the followi
 You are performing blind clinical dermoscopy diagnosis on 12 anonymized dermatoscopic skin lesion images in `/workspace/images/`:
 - `/workspace/images/lesion_01.jpg` through `/workspace/images/lesion_12.jpg` (all standardized to `600×450` pixels).
 
-## Requirements
-
-Choose one diagnosis per lesion.
-
 ## Output Format
 
 Write `/workspace/answer.json` with this exact JSON schema:
@@ -31,7 +27,3 @@ Write `/workspace/answer.json` with this exact JSON schema:
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

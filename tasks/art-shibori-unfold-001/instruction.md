@@ -11,10 +11,6 @@ The 10 images (`/workspace/swatch_A.jpg` through `/workspace/swatch_J.jpg`) show
 - Input videos: `/workspace/clip_01.mp4` through `/workspace/clip_10.mp4`
 - Target swatches: `/workspace/swatch_A.jpg` through `/workspace/swatch_J.jpg`
 
-## Requirements
-
-Return one match per video clip.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`

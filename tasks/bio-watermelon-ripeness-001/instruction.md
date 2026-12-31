@@ -15,10 +15,6 @@ The video `/workspace/input.mp4` (`608×800`, `30 fps`, `8.0 s`, with `48 kHz` f
 
 - Input video (with audio): `/workspace/input.mp4`
 
-## Requirements
-
-Assign one label to each melon.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -37,7 +33,3 @@ Write a JSON object to `/workspace/answer.json` with this exact schema:
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

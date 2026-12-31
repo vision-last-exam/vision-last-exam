@@ -6,8 +6,6 @@ A soap bubble touches a solid surface. The film opens and the rim races up the b
 
 ## Inputs
 
-`/workspace/before.png` and `/workspace/Rim0.png` through `/workspace/Rim7.png`
-
 `before.png` is one intact view shortly before the event. The gap from that view to the rupture is unknown. `Rim0.png` through `Rim7.png` are eight consecutive exposures from the same fixed camera after the opening has started. The image scale and orientation are unchanged. The frame interval is constant. The image is 352 pixels wide and 432 pixels tall.
 
 ## Requirements

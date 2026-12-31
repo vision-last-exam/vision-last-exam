@@ -2,10 +2,6 @@
 
 Using only the silent videos in `/workspace/`, recover what was written on the sheets that left the impressions. Read each page from top to bottom. Use the original handwritten line breaks and skip empty lines.
 
-## Inputs
-
-The input videos are in `/workspace/`.
-
 ## Requirements
 
 | Key | Video | Required value |

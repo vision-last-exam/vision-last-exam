@@ -33,7 +33,3 @@ Write your predictions to `/workspace/answer.json` as a UTF-8 JSON object mappin
   }
 }
 ```
-
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.

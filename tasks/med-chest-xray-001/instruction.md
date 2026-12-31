@@ -10,10 +10,6 @@ Evaluate pulmonary parenchyma transparency, focal lobar consolidation / air bron
 
 You are given **12 anonymized anterior-posterior clinical chest X-ray radiographs** (`/workspace/cxr_01.png` through `/workspace/cxr_12.png`, each standardized to `768×640`).
 
-## Requirements
-
-Use one of the three listed labels for each image.
-
 ## Output Format
 
 Write `/workspace/answer.json` with the exact schema:

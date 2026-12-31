@@ -19,8 +19,6 @@ Each clip is preceded by a `0.6 s` silent title card (`Clip 1`..`Clip 7`) follow
 - `Clip 6` (`6`): `8.27s – 9.20s`
 - `Clip 7` (`7`): `9.80s – 10.73s`
 
-`ascending_order` must be a permutation of integers `1` through `7` ordered from lowest string tension (`11 lbs`) to highest string tension (`31 lbs`).
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`
@@ -33,6 +31,4 @@ Write a JSON object to `/workspace/answer.json` with this exact schema:
 }
 ```
 
-## Scoring
-
-The reward is `1` if every requested entry is correct and `0` otherwise.
+Where `ascending_order` is a permutation of integers `1` through `7` ordered from lowest string tension (`11 lbs`) to highest string tension (`31 lbs`).

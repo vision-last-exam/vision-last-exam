@@ -2,10 +2,6 @@
 
 Watch /workspace/input.mp4. Transcribe the complete sequence of percussive pen strikes using only the silent video. Do not use external media or look up the recording.
 
-## Inputs
-
-Video: `/workspace/input.mp4`
-
 ## Requirements
 
 For each strike record [frame, side, type].

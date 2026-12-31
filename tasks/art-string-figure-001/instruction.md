@@ -11,10 +11,6 @@ The 18 images (`/workspace/figure_A.png` through `/workspace/figure_R.png`) are 
 - Input videos: `/workspace/clip_01.mp4` through `/workspace/clip_10.mp4`
 - Candidate string figures: `/workspace/figure_A.png` through `/workspace/figure_R.png`
 
-## Requirements
-
-Return one match per video clip.
-
 ## Output Format
 
 - Output file: `/workspace/answer.json`

@@ -4,8 +4,6 @@ A handheld camera passes a desk twice. Audit how closely the two passes covered 
 
 ## Inputs
 
-`/workspace/input.mp4`
-
 The counter uses one-based frame numbers throughout the video. For each anchor in the table, search every frame of the opposite pass. Treat anchors independently.
 
 | Anchor frames | Search frames, inclusive |

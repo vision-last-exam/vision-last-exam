@@ -12,10 +12,6 @@ For each blind eyepiece view `view_01.png` through `view_20.png`, determine:
 - `/workspace/references/reference_annotations.json` — ground-truth slide assignment, overview center `(center_x, center_y)`, stage rotation `rotation_deg`, and relative eyepiece magnification for the two reference views, demonstrating the exact coordinate and rotation convention.
 - `/workspace/views/view_01.png` .. `view_20.png` — twenty blind circular XPL microscope eyepiece views (256 x 256 px). Each view was captured from one of the four thin sections (`slide_01.png` .. `slide_04.png`) under crossed polarizers at an arbitrary stage rotation and a higher objective magnification (between 1.35x and 1.85x relative to the PPL overview scan).
 
-## Requirements
-
-Give one prediction for each of the 20 views.
-
 ## Output Format
 
 Write your predictions to `/workspace/answer.json` using this exact JSON structure (all 20 keys required):

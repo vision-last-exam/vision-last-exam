@@ -6,8 +6,6 @@ A scanner could only travel through part of a rotation. Recover how 46 fibers th
 
 ## Inputs
 
-`/workspace/assets/input.mp4`
-
 ### Acquisition
 
 The 121 frames are parallel-beam transmission views from -60 through +60 degrees inclusive in one-degree steps. Every frame observes the same stationary object. The beam rotates around the long axis. Time indexes viewing angle, not depth. Use zero-based pixels.
