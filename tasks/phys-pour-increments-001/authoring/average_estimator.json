@@ -1,0 +1,95 @@
+{
+  "valid_format": true,
+  "items": {
+    "q00": {
+      "predicted_ml": 130.817,
+      "target_ml": 133.83,
+      "abs_error_ml": 3.013,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q01": {
+      "predicted_ml": 168.271,
+      "target_ml": 174.51,
+      "abs_error_ml": 6.239,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q02": {
+      "predicted_ml": 176.802,
+      "target_ml": 184.65,
+      "abs_error_ml": 7.848,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q03": {
+      "predicted_ml": 135.684,
+      "target_ml": 146.93,
+      "abs_error_ml": 11.246,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q04": {
+      "predicted_ml": 163.538,
+      "target_ml": 170.72,
+      "abs_error_ml": 7.182,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q05": {
+      "predicted_ml": 188.239,
+      "target_ml": 181.03,
+      "abs_error_ml": 7.209,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q06": {
+      "predicted_ml": 134.82,
+      "target_ml": 136.56,
+      "abs_error_ml": 1.74,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q07": {
+      "predicted_ml": 125.857,
+      "target_ml": 139.06,
+      "abs_error_ml": 13.203,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q08": {
+      "predicted_ml": 132.693,
+      "target_ml": 142.29,
+      "abs_error_ml": 9.597,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q09": {
+      "predicted_ml": 158.35,
+      "target_ml": 155.84,
+      "abs_error_ml": 2.51,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q10": {
+      "predicted_ml": 126.656,
+      "target_ml": 147.92,
+      "abs_error_ml": 21.264,
+      "at_boundary": false,
+      "within_tolerance": false
+    },
+    "q11": {
+      "predicted_ml": 101.537,
+      "target_ml": 99.26,
+      "abs_error_ml": 2.277,
+      "at_boundary": false,
+      "within_tolerance": true
+    }
+  },
+  "correct_points": 11,
+  "total_points": 12,
+  "continuous_score": 0.9166666666666666,
+  "mean_abs_error_ml": 7.777333333333332,
+  "max_abs_error_ml": 21.264,
+  "reward": 0
+}

@@ -1,0 +1,95 @@
+{
+  "valid_format": true,
+  "items": {
+    "q00": {
+      "predicted_ml": 137.1,
+      "target_ml": 133.83,
+      "abs_error_ml": 3.27,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q01": {
+      "predicted_ml": 170.1,
+      "target_ml": 174.51,
+      "abs_error_ml": 4.41,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q02": {
+      "predicted_ml": 181.3,
+      "target_ml": 184.65,
+      "abs_error_ml": 3.35,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q03": {
+      "predicted_ml": 149.5,
+      "target_ml": 146.93,
+      "abs_error_ml": 2.57,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q04": {
+      "predicted_ml": 168.9,
+      "target_ml": 170.72,
+      "abs_error_ml": 1.82,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q05": {
+      "predicted_ml": 203.4,
+      "target_ml": 181.03,
+      "abs_error_ml": 22.37,
+      "at_boundary": false,
+      "within_tolerance": false
+    },
+    "q06": {
+      "predicted_ml": 140.6,
+      "target_ml": 136.56,
+      "abs_error_ml": 4.04,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q07": {
+      "predicted_ml": 148.9,
+      "target_ml": 139.06,
+      "abs_error_ml": 9.84,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q08": {
+      "predicted_ml": 134.6,
+      "target_ml": 142.29,
+      "abs_error_ml": 7.69,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q09": {
+      "predicted_ml": 206.3,
+      "target_ml": 155.84,
+      "abs_error_ml": 50.46,
+      "at_boundary": false,
+      "within_tolerance": false
+    },
+    "q10": {
+      "predicted_ml": 147.6,
+      "target_ml": 147.92,
+      "abs_error_ml": 0.32,
+      "at_boundary": false,
+      "within_tolerance": true
+    },
+    "q11": {
+      "predicted_ml": 104.9,
+      "target_ml": 99.26,
+      "abs_error_ml": 5.64,
+      "at_boundary": false,
+      "within_tolerance": true
+    }
+  },
+  "correct_points": 10,
+  "total_points": 12,
+  "continuous_score": 0.8333333333333334,
+  "mean_abs_error_ml": 9.648333333333332,
+  "max_abs_error_ml": 50.46,
+  "reward": 0
+}

@@ -1,0 +1,40 @@
+Sound of Water (2024)
+Piyush Bagad, Makarand Tapaswi, Cees G. M. Snoek and Andrew Zisserman
+https://arxiv.org/abs/2411.11222
+
+This task uses excerpts of 19 first-party recordings of container 41.
+The dataset card at the following specific revision declares license: mit.
+https://huggingface.co/datasets/bpiyush/sound-of-water/blob/f42b6f7dd87f3c12cee7806adc0216129194a63d/README.md
+
+For the file names, SHA-256 digests, crop registration and frame indices,
+see authoring/captures.json. Changes comprise cropping, resampling,
+channel selection, segmenting, normalizing, reordering, mixing with
+specified digital propagation delays and encoding. The optical readings,
+array and derived challenge are adaptations by the task contributors.
+No third-party web video examples from the paper are included.
+
+The dataset card specifies the license by identifier. The following
+notice is reproduced from the authors' companion distribution.
+https://github.com/bpiyush/SoundOfWater/blob/9253107392c8168396f8e7cf405a88dd9b6b6d82/LICENSE
+
+MIT License
+
+Copyright (c) 2024 Piyush Bagad
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

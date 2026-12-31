@@ -1,0 +1,176 @@
+{
+  "response": {
+    "low": 300.0,
+    "high": 840.0,
+    "worst_f": 577.0,
+    "min_grid": 2.1934671402866,
+    "max_grid": 7.18594095573478,
+    "perturbation": 0.26058710876535157,
+    "min_singular": 1.9328800315212487,
+    "max_condition": 3.8525557422409893
+  },
+  "marks_correct": 28,
+  "clocks_correct": 28,
+  "polarities_correct": 28,
+  "rates_correct": 28,
+  "directions_correct": 12,
+  "max_gain_relative_error": 0.00033147665573507457,
+  "endpoint_ratio": 1.025960922241211,
+  "min_mark_ratio": 2.381621396757026,
+  "last_direction_ratio": 6.185921457117745,
+  "terminal_peak_overlap": 11,
+  "reference_pitch_hz": [
+    414.035,
+    417.673,
+    609.455,
+    479.169,
+    581.963,
+    568.076,
+    576.19,
+    563.873,
+    464.143,
+    595.714,
+    474.72,
+    472.04,
+    493.186,
+    417.118,
+    416.907,
+    402.39,
+    425.998,
+    576.708,
+    460.101,
+    414.59
+  ],
+  "test_pitch_hz": [
+    606.498,
+    600.993,
+    596.689,
+    558.072,
+    602.226,
+    714.779,
+    720.924,
+    699.269,
+    582.832,
+    518.571,
+    474.28,
+    532.624
+  ],
+  "calibration_line": [
+    54.640963742773536,
+    31.137125173845664
+  ],
+  "start_rows": [
+    108.22809217436877,
+    120.93018406219674,
+    123.43362358659851,
+    117.38639814415075,
+    119.08291826344492,
+    114.76642596361565,
+    99.02187891137362,
+    98.1670036662695,
+    112.44557899033904,
+    130.06210094933752,
+    129.30261457440514,
+    110.49039507631173
+  ],
+  "prediction_ml": [
+    132.581,
+    172.463,
+    178.953,
+    140.658,
+    166.847,
+    188.786,
+    138.046,
+    129.724,
+    136.366,
+    159.702,
+    124.229,
+    103.535
+  ],
+  "min_waveform_correlation": 0.9615862094710642,
+  "max_off_diagonal_correlation": 0.04662484051248811,
+  "pitch_error_hz": {
+    "median": 0.00157,
+    "maximum": 0.01647
+  },
+  "optical_repeat_error_ml": {
+    "median": 10.72981,
+    "maximum": 33.99631
+  },
+  "strip_mad_ml": {
+    "median": 2.18355,
+    "maximum": 5.80425
+  },
+  "all_strip_error_ml": {
+    "median": 1.87402,
+    "maximum": 81.9928
+  },
+  "max_constant_hits": 7,
+  "stress": {
+    "original": {
+      "hits": 11,
+      "median": 4.98558,
+      "maximum": 23.69082
+    },
+    "short_hann": {
+      "hits": 11,
+      "median": 5.34515,
+      "maximum": 22.64688
+    },
+    "long_hann": {
+      "hits": 11,
+      "median": 4.83165,
+      "maximum": 24.88981
+    },
+    "trim_video": {
+      "hits": 11,
+      "median": 5.0113,
+      "maximum": 24.16054
+    },
+    "omit_calibration_19": {
+      "hits": 11,
+      "median": 5.79294,
+      "maximum": 25.80605
+    },
+    "omit_calibration_20": {
+      "hits": 11,
+      "median": 4.4652,
+      "maximum": 22.37551
+    },
+    "omit_calibration_21": {
+      "hits": 11,
+      "median": 4.66614,
+      "maximum": 23.44529
+    },
+    "omit_calibration_22": {
+      "hits": 11,
+      "median": 5.04926,
+      "maximum": 22.84803
+    },
+    "omit_calibration_23": {
+      "hits": 11,
+      "median": 4.58295,
+      "maximum": 21.98889
+    },
+    "omit_calibration_24": {
+      "hits": 11,
+      "median": 5.57983,
+      "maximum": 25.03719
+    },
+    "omit_calibration_25": {
+      "hits": 11,
+      "median": 5.57542,
+      "maximum": 24.31736
+    },
+    "dither": {
+      "hits": 11,
+      "median": 4.98608,
+      "maximum": 23.67991
+    },
+    "requantized": {
+      "hits": 11,
+      "median": 4.98579,
+      "maximum": 23.69239
+    }
+  }
+}

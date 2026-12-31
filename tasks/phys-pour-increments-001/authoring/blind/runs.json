@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.3-astra",
+  "sandbox": "You are the solver in a blind offline multimodal benchmark. Solve the task in the user message, using your own reasoning and experiments. You have a persistent working directory /workspace in an isolated offline Linux sandbox with Python 3.11, NumPy, SciPy, Pillow and PyAV (av), one CPU, 4 GiB RAM. The only initial files are the three unmodified audio and video files specified below. Do not use the web, network, outside data, or hidden files. Leave all initial files untouched. No reference code, grading, or correctness feedback is available. To use Python reply with one fenced python code block. The block is executed in a fresh interpreter with all previous files retained, so you can save scripts and arrays and import your own files. Printed stdout and stderr are returned, truncated above 16000 characters. You can return an image for inspection by printing VIEW followed by a space and a PNG basename on a line by itself (up to 2 per round, each up to 1 MiB). The combined task budget is 7200 wall seconds including model calls and at most 32 Python rounds. The per-call Python limit is 600 seconds. Save progress between calls if necessary. Use as many rounds as you need within the budget. Write the required answer.json and respond DONE when finished, or provide the final JSON object directly. Only your final answer file or direct final JSON will be graded. This is Python without shell commands or a compiler. Save your best estimates even if uncertain before you run out of rounds.",
+  "web_search": 0,
+  "assets": {
+    "array.wav": "8fbb64a8aafc8f9e54525f2382a5e5fda77ff4871fc49c4dfa1a8f6d4f27314c",
+    "optics.avi": "3c4ab289024815aabc5085c82023ccde0248e325940d63992f2ab86e06e6e512",
+    "reference.wav": "cb24874d6f96379d0c128ba411e6696e45b9f2aca36b5e412b1e3cd461b3f6f9"
+  },
+  "prompt_hash": "8df454a9b23e0d7f08d73a1f957364f310f37c4d4627fbd3c1b00985dc7750f1",
+  "trials": {
+    "high1": {
+      "effort": "high",
+      "reported_model": "gpt-6.3-astra",
+      "python_rounds": 32,
+      "calls": 33,
+      "python_exit_counts": {
+        "0": 32
+      },
+      "viewed_images": 31,
+      "response_seconds": 1314.4,
+      "sandbox_seconds": 106.4,
+      "elapsed": 1847.69,
+      "stop": "round budget",
+      "digest": "1a900c0002e5a7653d10065e3a77995d3244565f58fc4e456af6379df967e66e",
+      "valid": true,
+      "points": 10,
+      "reward": 0,
+      "median_error": 9.895,
+      "minimum_error": 0.72
+    },
+    "xhigh1": {
+      "effort": "xhigh",
+      "reported_model": "gpt-6.3-astra",
+      "python_rounds": 32,
+      "calls": 33,
+      "python_exit_counts": {
+        "0": 31,
+        "1": 1
+      },
+      "viewed_images": 38,
+      "response_seconds": 2018.97,
+      "sandbox_seconds": 204.37,
+      "elapsed": 2641.34,
+      "stop": "round budget",
+      "digest": "c181d3cd851dde57f55a4abd21432fbd5c15e5784b9ae2c187739f9615a0a5fc",
+      "valid": true,
+      "points": 11,
+      "reward": 0,
+      "median_error": 4.91,
+      "minimum_error": 0.56
+    }
+  }
+}

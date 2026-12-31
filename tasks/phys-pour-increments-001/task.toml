@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-pour-increments-001"
+version = "0.3.0"
+description = "Recover twelve nominal water volume increments between silent optical observations and a later multichannel acoustic measurement."
+keywords = ["vle", "acoustics", "fluid-mechanics", "physical-measurement", "audio-visual"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "huggingface"
+source_id = "bpiyush/sound-of-water@f42b6f7dd87f3c12cee7806adc0216129194a63d:container_41"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "64x160"
+video_fps = 30
+video_duration_sec = 45.866667
+reward_rule = "1 iff every one of the 12 nominal increments is within 18 mL inclusive of its independent optical reference. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

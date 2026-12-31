@@ -1,0 +1,254 @@
+{
+  "complete": {
+    "points": 11,
+    "reward": 0,
+    "mae_ml": 6.289000000000001,
+    "max_error_ml": 23.691
+  },
+  "packet_sizes_ridge": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 138.77533333333335,
+    "max_error_ml": 178.928
+  },
+  "packet_sizes_nearest": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 123.2805,
+    "max_error_ml": 158.422
+  },
+  "luminance_ridge": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 315.1304999999999,
+    "max_error_ml": 360.736
+  },
+  "luminance_nearest": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 145.35091666666668,
+    "max_error_ml": 184.65
+  },
+  "histogram_ridge": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 148.60066666666668,
+    "max_error_ml": 184.65
+  },
+  "histogram_nearest": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 139.2265,
+    "max_error_ml": 181.743
+  },
+  "center_histogram_ridge": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 144.98783333333333,
+    "max_error_ml": 184.65
+  },
+  "center_histogram_nearest": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 139.2265,
+    "max_error_ml": 181.743
+  },
+  "shuffle_frames_0": {
+    "points": 6,
+    "reward": 0,
+    "mae_ml": 17.087416666666666,
+    "max_error_ml": 42.21
+  },
+  "shuffle_rows_0": {
+    "points": 1,
+    "reward": 0,
+    "mae_ml": 100.31791666666669,
+    "max_error_ml": 184.65
+  },
+  "shuffle_sources_0": {
+    "points": 2,
+    "reward": 0,
+    "mae_ml": 36.659083333333335,
+    "max_error_ml": 112.812
+  },
+  "shuffle_frames_1": {
+    "points": 10,
+    "reward": 0,
+    "mae_ml": 10.285250000000001,
+    "max_error_ml": 24.208
+  },
+  "shuffle_rows_1": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 98.5225,
+    "max_error_ml": 174.51
+  },
+  "shuffle_sources_1": {
+    "points": 4,
+    "reward": 0,
+    "mae_ml": 36.8835,
+    "max_error_ml": 79.722
+  },
+  "shuffle_frames_2": {
+    "points": 8,
+    "reward": 0,
+    "mae_ml": 16.7945,
+    "max_error_ml": 45.289
+  },
+  "shuffle_rows_2": {
+    "points": 2,
+    "reward": 0,
+    "mae_ml": 93.00374999999998,
+    "max_error_ml": 165.346
+  },
+  "shuffle_sources_2": {
+    "points": 5,
+    "reward": 0,
+    "mae_ml": 34.55049999999999,
+    "max_error_ml": 105.036
+  },
+  "shuffle_frames_3": {
+    "points": 8,
+    "reward": 0,
+    "mae_ml": 15.140500000000001,
+    "max_error_ml": 35.055
+  },
+  "shuffle_rows_3": {
+    "points": 3,
+    "reward": 0,
+    "mae_ml": 72.69883333333334,
+    "max_error_ml": 181.03
+  },
+  "shuffle_sources_3": {
+    "points": 4,
+    "reward": 0,
+    "mae_ml": 36.36391666666667,
+    "max_error_ml": 75.336
+  },
+  "shuffle_frames_4": {
+    "points": 8,
+    "reward": 0,
+    "mae_ml": 13.530999999999999,
+    "max_error_ml": 27.047
+  },
+  "shuffle_rows_4": {
+    "points": 2,
+    "reward": 0,
+    "mae_ml": 90.34116666666667,
+    "max_error_ml": 170.72
+  },
+  "shuffle_sources_4": {
+    "points": 4,
+    "reward": 0,
+    "mae_ml": 27.772583333333333,
+    "max_error_ml": 79.722
+  },
+  "shuffle_frames_5": {
+    "points": 9,
+    "reward": 0,
+    "mae_ml": 15.892999999999999,
+    "max_error_ml": 32.646
+  },
+  "shuffle_rows_5": {
+    "points": 1,
+    "reward": 0,
+    "mae_ml": 105.62116666666667,
+    "max_error_ml": 181.03
+  },
+  "shuffle_sources_5": {
+    "points": 3,
+    "reward": 0,
+    "mae_ml": 41.824749999999995,
+    "max_error_ml": 112.812
+  },
+  "shuffle_frames_6": {
+    "points": 8,
+    "reward": 0,
+    "mae_ml": 16.911916666666666,
+    "max_error_ml": 40.458
+  },
+  "shuffle_rows_6": {
+    "points": 1,
+    "reward": 0,
+    "mae_ml": 110.76783333333334,
+    "max_error_ml": 173.108
+  },
+  "shuffle_sources_6": {
+    "points": 3,
+    "reward": 0,
+    "mae_ml": 39.67275,
+    "max_error_ml": 85.196
+  },
+  "shuffle_frames_7": {
+    "points": 8,
+    "reward": 0,
+    "mae_ml": 15.091833333333334,
+    "max_error_ml": 44.925
+  },
+  "shuffle_rows_7": {
+    "points": 3,
+    "reward": 0,
+    "mae_ml": 89.49150000000002,
+    "max_error_ml": 181.03
+  },
+  "shuffle_sources_7": {
+    "points": 4,
+    "reward": 0,
+    "mae_ml": 36.58741666666666,
+    "max_error_ml": 85.196
+  },
+  "center_nearest_calibration": {
+    "points": 1,
+    "reward": 0,
+    "mae_ml": 89.67183333333334,
+    "max_error_ml": 170.72
+  },
+  "assume_ordered_endpoints": {
+    "points": 6,
+    "reward": 0,
+    "mae_ml": 24.547166666666666,
+    "max_error_ml": 46.927
+  },
+  "registered_delay_sum": {
+    "points": 9,
+    "reward": 0,
+    "mae_ml": 10.707166666666666,
+    "max_error_ml": 37.63
+  },
+  "ignore_clock_skew": {
+    "points": 4,
+    "reward": 0,
+    "mae_ml": 57.11975000000001,
+    "max_error_ml": 125.383
+  },
+  "one_welch_peak": {
+    "points": 9,
+    "reward": 0,
+    "mae_ml": 15.6565,
+    "max_error_ml": 40.36
+  },
+  "first_frame_edge": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 112.16466666666666,
+    "max_error_ml": 170.72
+  },
+  "untracked_optical_onset": {
+    "points": 1,
+    "reward": 0,
+    "mae_ml": 57.14691666666667,
+    "max_error_ml": 184.65
+  },
+  "replace_initial_with_calibration_mean": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 82.86125,
+    "max_error_ml": 147.92
+  },
+  "replace_final_with_calibration_mean": {
+    "points": 0,
+    "reward": 0,
+    "mae_ml": 71.41933333333333,
+    "max_error_ml": 116.204
+  }
+}

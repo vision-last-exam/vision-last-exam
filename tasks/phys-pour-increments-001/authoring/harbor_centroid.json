@@ -1,0 +1,63 @@
+{
+  "harbor": "0.31.0",
+  "engine": "rootless Docker",
+  "command": "harbor run -p tasks/phys-pour-increments-001 --agent <agent> --cpus ignore --jobs-dir <jobs> --job-name <job>",
+  "memory_mb": 4096,
+  "independent_network_none_input_hashes": {
+    "array.wav": "8fbb64a8aafc8f9e54525f2382a5e5fda77ff4871fc49c4dfa1a8f6d4f27314c",
+    "optics.avi": "3c4ab289024815aabc5085c82023ccde0248e325940d63992f2ab86e06e6e512",
+    "reference.wav": "cb24874d6f96379d0c128ba411e6696e45b9f2aca36b5e412b1e3cd461b3f6f9"
+  },
+  "task_files_sha256": {
+    "NOTICE": "9f91195b7258fff3ee24e1f404d4200211abbc4a403d58533d6d36c466586248",
+    "environment/Dockerfile": "51f4e32cd301aa5153e2320e3a4c6c643f7d5a9fabc07b571a2fd6bd65e7c379",
+    "environment/assets/array.wav": "8fbb64a8aafc8f9e54525f2382a5e5fda77ff4871fc49c4dfa1a8f6d4f27314c",
+    "environment/assets/optics.avi": "3c4ab289024815aabc5085c82023ccde0248e325940d63992f2ab86e06e6e512",
+    "environment/assets/reference.wav": "cb24874d6f96379d0c128ba411e6696e45b9f2aca36b5e412b1e3cd461b3f6f9",
+    "instruction.md": "8df454a9b23e0d7f08d73a1f957364f310f37c4d4627fbd3c1b00985dc7750f1",
+    "solution/acoustic.py": "f21cc5d8d7f468392497fafb86d61841a4873b9c718e8e53ab37cb35783ed112",
+    "solution/baseline_ridge.py": "cac9c9ada2a13494ac66e75c6c0c9f64347bddad6136629317243fccfc38d810",
+    "solution/baseline_vision.py": "6ee1705403c5a0dd0f9cc8848cce9cbad435d95faa87cc9df705af34708d54d3",
+    "solution/decode.py": "e2e18aedfced4b5393dfec84bf8fc239eca280e8a07d2e12c01d18f136f25498",
+    "solution/ridge.py": "f5f2a0b61fc48dcc45dd4db555aeb15beb849085b9acc538af0e1e9eb2349dbb",
+    "solution/solve.sh": "e567d3c2cfeb2c68f9a633b500887ce00736c05af97ab445b88b4c749ec22d50",
+    "solution/unmix.py": "1f9e84b44bd6154cb162e8315e1cf6bc93da03b6da8b42166b99ec37b0e16eff",
+    "solution/vision.py": "5b8643a05152bb5f846d5b643cf9de2edfed2d6f7f38f8eb1f3e7cf565a47e35",
+    "task.toml": "f39a043873dc622bbb8e1e31e0ea08ec765c5cf71d5e8b4dc421501e3bd9d70a",
+    "tests/evaluate.py": "a1e2632cd1a4d41bd6c46e8c94dc6b2f570b326df01b3ad9af06885116745da6",
+    "tests/gt.json": "2f36cced329df5002c9faf81f19b698563a0dc058e6c48e1d580708db88d7c16",
+    "tests/test.sh": "ec06904ff15e5d151c777fd2b5b488033bcf021f92d81bd3d7f5fab83f8e8dcc"
+  },
+  "jobs": [
+    {
+      "job": "nop-centroid423",
+      "agent": "nop",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "3a76b792c9bf6d643e9ffca41ac2c3eb22aabe6b75166cd36a8a162839801ace",
+      "correct_points": 0,
+      "skipped_os_check": true,
+      "optional_download_failed": true,
+      "expected_reward": 0,
+      "gate_passed": true
+    },
+    {
+      "job": "oracle-centroid423",
+      "agent": "oracle",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "e22dbaa2383395e8deed0ce751d1eeecd303675b79fde59b02f0abcbd16f716d",
+      "correct_points": 11,
+      "skipped_os_check": true,
+      "optional_download_failed": false,
+      "expected_reward": 1,
+      "gate_passed": false,
+      "median_error_ml": 4.986000000000001,
+      "maximum_error_ml": 23.691
+    }
+  ]
+}

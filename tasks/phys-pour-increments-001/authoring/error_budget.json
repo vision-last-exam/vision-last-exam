@@ -1,0 +1,62 @@
+{
+  "q00": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -1.2473,
+    "conditioning_and_separation_ml": 0.0
+  },
+  "q01": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -2.0441,
+    "conditioning_and_separation_ml": 0.0006
+  },
+  "q02": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -5.6996,
+    "conditioning_and_separation_ml": 0.0008
+  },
+  "q03": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -6.2724,
+    "conditioning_and_separation_ml": -0.0011
+  },
+  "q04": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -3.8724,
+    "conditioning_and_separation_ml": -0.0001
+  },
+  "q05": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": 7.7516,
+    "conditioning_and_separation_ml": 0.0001
+  },
+  "q06": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": 1.488,
+    "conditioning_and_separation_ml": 0.0016
+  },
+  "q07": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -9.3373,
+    "conditioning_and_separation_ml": -0.0017
+  },
+  "q08": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -5.927,
+    "conditioning_and_separation_ml": 0.0007
+  },
+  "q09": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": 3.8637,
+    "conditioning_and_separation_ml": -0.0001
+  },
+  "q10": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": -23.6789,
+    "conditioning_and_separation_ml": -0.014
+  },
+  "q11": {
+    "early_image_ml": 0.0,
+    "isolated_acoustic_inference_ml": 4.2693,
+    "conditioning_and_separation_ml": 0.006
+  }
+}
