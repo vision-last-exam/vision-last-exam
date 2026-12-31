@@ -1,0 +1,505 @@
+{
+  "revision": {
+    "protocol": "Fresh GPT-6.3 Astra sessions via Magpie. Online inference only. web_search=0. Each model-written Python inspection ran in a fresh read-only Docker container with --network none and the full 640x520 input. Model selected crops and sampling. No host-side resizing, retry or reasoning downgrade. The harness sent back the images and numerical outputs, then wrote the final JSON and scored it with tests/evaluate.py. No reference or verification feedback. Predictions and match flags follow TOP 1 to TOP 6.",
+    "sha256": "2ff11f046b3e36d797d7ede4d9de623bef57632eb2236c41cbd1378a8af5233d",
+    "xhigh": {
+      "prediction": [
+        "E",
+        "D",
+        "C",
+        "F",
+        "A",
+        "B"
+      ],
+      "match_by_top": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "correct": 4,
+        "total": 6
+      },
+      "requests": [
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 4099,
+          "output_tokens": 1231,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 11847,
+          "output_tokens": 1636,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 26887,
+          "output_tokens": 11547,
+          "finish": "stop"
+        }
+      ],
+      "python_exit_codes": [
+        0,
+        0
+      ],
+      "inspection_budget": 2
+    },
+    "additional_xhigh": {
+      "prediction": [
+        "A",
+        "C",
+        "B",
+        "E",
+        "F",
+        "D"
+      ],
+      "match_by_top": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "report": {
+        "valid": true,
+        "reward": 0,
+        "correct": 1,
+        "total": 6
+      },
+      "requests": [
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 4099,
+          "output_tokens": 217,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 6322,
+          "output_tokens": 402,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 12502,
+          "output_tokens": 552,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 15630,
+          "output_tokens": 1055,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 16131,
+          "output_tokens": 3575,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 32764,
+          "output_tokens": 17389,
+          "finish": "stop"
+        }
+      ],
+      "python_exit_codes": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "inspection_budget": 5,
+      "note": "Fourth inspection hit an OpenCV putText dtype error. Model continued in the same session."
+    },
+    "original_video_control": {
+      "prediction": [
+        "E",
+        "C",
+        "D",
+        "F",
+        "A",
+        "B"
+      ],
+      "match_by_top": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "report": {
+        "valid": true,
+        "reward": 1,
+        "correct": 6,
+        "total": 6
+      },
+      "requests": [
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 4099,
+          "output_tokens": 180,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 6774,
+          "output_tokens": 430,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 17621,
+          "output_tokens": 1166,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 26490,
+          "output_tokens": 2337,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 39579,
+          "output_tokens": 5686,
+          "finish": "stop"
+        },
+        {
+          "effort": "xhigh",
+          "route": "devcloud/codex/gpt-6.3-astra",
+          "input_tokens": 59049,
+          "output_tokens": 9579,
+          "finish": "stop"
+        }
+      ],
+      "python_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inspection_budget": 5
+    }
+  },
+  "original_submission": {
+    "method": "GPT-6.3 Astra and Gemini 4 Neon via Magpie. Fresh requests, high reasoning requested. An offline Docker Python harness provided sampled contact sheets and up to three model-written code inspections of the task assets. Only inference was online, web_search=0. The host extracted the final JSON object. The main evaluation used only the instruction and workspace media. Timed-out calls were retried. All three Astra rock trials used resized evidence and a medium-effort final request after timeouts. Counts are per trial, not per API request. No reference or verification feedback was provided. A model may stop before using all inspections. See authoring/evaluation.json for per-position misses, tool errors and validity. Control suffix 0 is Astra and 1 is Neon. Untagged controls used Astra.",
+    "trials": [
+      {
+        "task": "phys-rock-view-001",
+        "model": "astra",
+        "trial": 1,
+        "route": [
+          "devcloud/codex/gpt-6.3-astra"
+        ],
+        "calls": 4,
+        "tools": 3,
+        "issues": [],
+        "prediction": [
+          "A",
+          "D",
+          "C",
+          "F",
+          "E",
+          "B"
+        ],
+        "key": "side",
+        "correct": 2,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 2,
+          "total": 6
+        }
+      },
+      {
+        "task": "phys-rock-view-001",
+        "model": "astra",
+        "trial": 2,
+        "route": [
+          "devcloud/codex/gpt-6.3-astra"
+        ],
+        "calls": 4,
+        "tools": 3,
+        "issues": [],
+        "prediction": [
+          "A",
+          "D",
+          "C",
+          "F",
+          "E",
+          "B"
+        ],
+        "key": "side",
+        "correct": 2,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 2,
+          "total": 6
+        }
+      },
+      {
+        "task": "phys-rock-view-001",
+        "model": "astra",
+        "trial": 3,
+        "route": [
+          "devcloud/codex/gpt-6.3-astra"
+        ],
+        "calls": 4,
+        "tools": 3,
+        "issues": [
+          "run1.txt"
+        ],
+        "prediction": [
+          "F",
+          "A",
+          "B",
+          "E",
+          "D",
+          "C"
+        ],
+        "key": "side",
+        "correct": 0,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 0,
+          "total": 6
+        }
+      },
+      {
+        "task": "phys-rock-view-001",
+        "model": "neon",
+        "trial": 1,
+        "route": [
+          "devcloud/agy-cli/gemini-4-neon"
+        ],
+        "calls": 4,
+        "tools": 3,
+        "issues": [
+          "run1.txt"
+        ],
+        "prediction": [
+          "C",
+          "E",
+          "B",
+          "F",
+          "A",
+          "D"
+        ],
+        "key": "side",
+        "correct": 2,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 2,
+          "total": 6
+        }
+      },
+      {
+        "task": "phys-rock-view-001",
+        "model": "neon",
+        "trial": 2,
+        "route": [
+          "devcloud/agy-cli/gemini-4-neon"
+        ],
+        "calls": 4,
+        "tools": 3,
+        "issues": [],
+        "prediction": [
+          "A",
+          "B",
+          "D",
+          "C",
+          "E",
+          "F"
+        ],
+        "key": "side",
+        "correct": 1,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 1,
+          "total": 6
+        }
+      },
+      {
+        "task": "phys-rock-view-001",
+        "model": "neon",
+        "trial": 3,
+        "route": [
+          "devcloud/agy-cli/gemini-4-neon"
+        ],
+        "calls": 4,
+        "tools": 3,
+        "issues": [
+          "run1.txt"
+        ],
+        "prediction": [
+          "A",
+          "B",
+          "D",
+          "C",
+          "E",
+          "F"
+        ],
+        "key": "side",
+        "correct": 1,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 1,
+          "total": 6
+        }
+      }
+    ],
+    "controls": [
+      {
+        "task": "phys-rock-view-001",
+        "control": "meta",
+        "prediction": [
+          "D",
+          "A",
+          "F",
+          "C",
+          "B",
+          "E"
+        ],
+        "key": "side",
+        "correct": 0,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 0,
+          "total": 6
+        }
+      },
+      {
+        "task": "phys-rock-view-001",
+        "control": "prompt",
+        "prediction": [
+          "D",
+          "F",
+          "B",
+          "E",
+          "A",
+          "C"
+        ],
+        "key": "side",
+        "correct": 1,
+        "total": 6,
+        "miss": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "score": 0,
+        "valid": true,
+        "verifier": {
+          "valid": true,
+          "reward": 0,
+          "correct": 1,
+          "total": 6
+        }
+      }
+    ]
+  }
+}

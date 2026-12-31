@@ -1,0 +1,3 @@
+Match the two camera views of six rock impacts in input.mp4. Each of the twelve segments starts with a 0.5-second slate followed by 100 frames sampled every third frame from ten seconds of footage. For TOP 1 through TOP 6 in order, give the matching SIDE letter A through F. Use every letter exactly once.
+
+Write /workspace/answer.json as one UTF-8 JSON object with exactly one key "side" containing an ordered array of 6 case-sensitive strings. Use each allowed label exactly once. All positions must be correct for reward 1. Otherwise reward is 0. Invalid JSON, duplicate or extra keys, missing files and files larger than 65536 bytes score 0. All inputs are in /workspace.
