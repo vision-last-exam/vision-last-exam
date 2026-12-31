@@ -1,0 +1,213 @@
+{
+  "dataset": "hzafar/TEXMET (Met Museum Open Access CC0-1.0)",
+  "objectID": 70398,
+  "title": "Panel (Embroidered silk with peonies and birds)",
+  "license": "CC0-1.0",
+  "version": "v2_zero_leak",
+  "grid_rows": 5,
+  "grid_cols": 5,
+  "cell_px": 352,
+  "anchor_id": 6,
+  "pieces": [
+    {
+      "id": 1,
+      "file": "fragments/frag_01.jpg",
+      "row": 4,
+      "col": 0,
+      "rotation": 180,
+      "is_anchor": false
+    },
+    {
+      "id": 2,
+      "file": "fragments/frag_02.jpg",
+      "row": 0,
+      "col": 2,
+      "rotation": 90,
+      "is_anchor": false
+    },
+    {
+      "id": 3,
+      "file": "fragments/frag_03.jpg",
+      "row": 1,
+      "col": 3,
+      "rotation": 270,
+      "is_anchor": false
+    },
+    {
+      "id": 4,
+      "file": "fragments/frag_04.jpg",
+      "row": 3,
+      "col": 2,
+      "rotation": 90,
+      "is_anchor": false
+    },
+    {
+      "id": 5,
+      "file": "fragments/frag_05.jpg",
+      "row": 0,
+      "col": 4,
+      "rotation": 0,
+      "is_anchor": false
+    },
+    {
+      "id": 6,
+      "file": "fragments/frag_06.jpg",
+      "row": 0,
+      "col": 0,
+      "rotation": 0,
+      "is_anchor": true
+    },
+    {
+      "id": 7,
+      "file": "fragments/frag_07.jpg",
+      "row": 0,
+      "col": 3,
+      "rotation": 0,
+      "is_anchor": false
+    },
+    {
+      "id": 8,
+      "file": "fragments/frag_08.jpg",
+      "row": 4,
+      "col": 3,
+      "rotation": 90,
+      "is_anchor": false
+    },
+    {
+      "id": 9,
+      "file": "fragments/frag_09.jpg",
+      "row": 3,
+      "col": 1,
+      "rotation": 180,
+      "is_anchor": false
+    },
+    {
+      "id": 10,
+      "file": "fragments/frag_10.jpg",
+      "row": 2,
+      "col": 1,
+      "rotation": 90,
+      "is_anchor": false
+    },
+    {
+      "id": 11,
+      "file": "fragments/frag_11.jpg",
+      "row": 1,
+      "col": 0,
+      "rotation": 180,
+      "is_anchor": false
+    },
+    {
+      "id": 12,
+      "file": "fragments/frag_12.jpg",
+      "row": 3,
+      "col": 3,
+      "rotation": 270,
+      "is_anchor": false
+    },
+    {
+      "id": 13,
+      "file": "fragments/frag_13.jpg",
+      "row": 2,
+      "col": 0,
+      "rotation": 90,
+      "is_anchor": false
+    },
+    {
+      "id": 14,
+      "file": "fragments/frag_14.jpg",
+      "row": 1,
+      "col": 4,
+      "rotation": 270,
+      "is_anchor": false
+    },
+    {
+      "id": 15,
+      "file": "fragments/frag_15.jpg",
+      "row": 2,
+      "col": 2,
+      "rotation": 270,
+      "is_anchor": false
+    },
+    {
+      "id": 16,
+      "file": "fragments/frag_16.jpg",
+      "row": 4,
+      "col": 1,
+      "rotation": 270,
+      "is_anchor": false
+    },
+    {
+      "id": 17,
+      "file": "fragments/frag_17.jpg",
+      "row": 1,
+      "col": 2,
+      "rotation": 0,
+      "is_anchor": false
+    },
+    {
+      "id": 18,
+      "file": "fragments/frag_18.jpg",
+      "row": 4,
+      "col": 4,
+      "rotation": 0,
+      "is_anchor": false
+    },
+    {
+      "id": 19,
+      "file": "fragments/frag_19.jpg",
+      "row": 0,
+      "col": 1,
+      "rotation": 270,
+      "is_anchor": false
+    },
+    {
+      "id": 20,
+      "file": "fragments/frag_20.jpg",
+      "row": 2,
+      "col": 4,
+      "rotation": 180,
+      "is_anchor": false
+    },
+    {
+      "id": 21,
+      "file": "fragments/frag_21.jpg",
+      "row": 4,
+      "col": 2,
+      "rotation": 180,
+      "is_anchor": false
+    },
+    {
+      "id": 22,
+      "file": "fragments/frag_22.jpg",
+      "row": 3,
+      "col": 0,
+      "rotation": 90,
+      "is_anchor": false
+    },
+    {
+      "id": 23,
+      "file": "fragments/frag_23.jpg",
+      "row": 1,
+      "col": 1,
+      "rotation": 90,
+      "is_anchor": false
+    },
+    {
+      "id": 24,
+      "file": "fragments/frag_24.jpg",
+      "row": 3,
+      "col": 4,
+      "rotation": 0,
+      "is_anchor": false
+    },
+    {
+      "id": 25,
+      "file": "fragments/frag_25.jpg",
+      "row": 2,
+      "col": 3,
+      "rotation": 0,
+      "is_anchor": false
+    }
+  ]
+}

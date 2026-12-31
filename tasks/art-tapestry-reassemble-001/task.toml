@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-tapestry-reassemble-001"
+version = "0.1.0"
+description = "Reconstruct the 5x5 grid cells and clockwise quarter-turns of 25 non-interlocking, edge-eroded embroidered silk tapestry fragments."
+keywords = ["vle", "superhuman-vision", "tapestry", "textile-conservation", "eroded-fragments", "spatial-reconstruction", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "hzafar/TEXMET:test:objectID=70398"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 26
+image_resolution = "352x352 (fragments), 1058x1168 (overview)"
+reward_rule = "All 25 fragment IDs must form a valid 5x5 bijection matching exact ground-truth (row, col, rotation) with anchor id=6 at (0, 0, 0). Strict binary {0, 1} reward."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

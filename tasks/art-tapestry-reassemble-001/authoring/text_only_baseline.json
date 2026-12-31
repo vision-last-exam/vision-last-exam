@@ -1,0 +1,15 @@
+{
+  "version": "v2_zero_leak",
+  "anchor_id": 6,
+  "row_major_rot0": {
+    "reward": 0,
+    "exact_pos_rot": "0/24 (0.0%)",
+    "sra_directed": "0/40 (0.0%)"
+  },
+  "random_100_trials_mean": {
+    "reward_pass_rate": "0/100 (0.0%)",
+    "mean_exact_pos_rot_pct": 0.96,
+    "mean_rot_acc_pct": 26.08,
+    "mean_sra_directed_pct": 0.17
+  }
+}

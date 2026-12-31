@@ -1,0 +1,62 @@
+{
+  "rgb_l1": {
+    "pairwise_top1_id_rot": "5/40 (12.5%)",
+    "pairwise_top1_id": "6/40 (15.0%)",
+    "pairwise_top5_id_rot": "11/40 (27.5%)",
+    "solver_exact_pos_rot": "0/24 (0.0%)",
+    "solver_exact_pos": "1/24 (4.2%)",
+    "solver_rot_acc": "6/24 (25.0%)",
+    "solver_SRA_dir": "1/40 (2.5%)",
+    "vle_binary_reward": 0
+  },
+  "lab_l2": {
+    "pairwise_top1_id_rot": "4/40 (10.0%)",
+    "pairwise_top1_id": "5/40 (12.5%)",
+    "pairwise_top5_id_rot": "12/40 (30.0%)",
+    "solver_exact_pos_rot": "0/24 (0.0%)",
+    "solver_exact_pos": "2/24 (8.3%)",
+    "solver_rot_acc": "7/24 (29.2%)",
+    "solver_SRA_dir": "1/40 (2.5%)",
+    "vle_binary_reward": 0
+  },
+  "ext_l2": {
+    "pairwise_top1_id_rot": "2/40 (5.0%)",
+    "pairwise_top1_id": "2/40 (5.0%)",
+    "pairwise_top5_id_rot": "13/40 (32.5%)",
+    "solver_exact_pos_rot": "0/24 (0.0%)",
+    "solver_exact_pos": "0/24 (0.0%)",
+    "solver_rot_acc": "3/24 (12.5%)",
+    "solver_SRA_dir": "0/40 (0.0%)",
+    "vle_binary_reward": 0
+  },
+  "grad_lab_ncc": {
+    "pairwise_top1_id_rot": "1/40 (2.5%)",
+    "pairwise_top1_id": "2/40 (5.0%)",
+    "pairwise_top5_id_rot": "4/40 (10.0%)",
+    "solver_exact_pos_rot": "0/24 (0.0%)",
+    "solver_exact_pos": "0/24 (0.0%)",
+    "solver_rot_acc": "4/24 (16.7%)",
+    "solver_SRA_dir": "0/40 (0.0%)",
+    "vle_binary_reward": 0
+  },
+  "blur_shift_lab": {
+    "pairwise_top1_id_rot": "4/40 (10.0%)",
+    "pairwise_top1_id": "5/40 (12.5%)",
+    "pairwise_top5_id_rot": "11/40 (27.5%)",
+    "solver_exact_pos_rot": "1/24 (4.2%)",
+    "solver_exact_pos": "2/24 (8.3%)",
+    "solver_rot_acc": "7/24 (29.2%)",
+    "solver_SRA_dir": "0/40 (0.0%)",
+    "vle_binary_reward": 0
+  },
+  "blur_shift_ncc": {
+    "pairwise_top1_id_rot": "2/40 (5.0%)",
+    "pairwise_top1_id": "2/40 (5.0%)",
+    "pairwise_top5_id_rot": "7/40 (17.5%)",
+    "solver_exact_pos_rot": "0/24 (0.0%)",
+    "solver_exact_pos": "2/24 (8.3%)",
+    "solver_rot_acc": "6/24 (25.0%)",
+    "solver_SRA_dir": "1/40 (2.5%)",
+    "vle_binary_reward": 0
+  }
+}

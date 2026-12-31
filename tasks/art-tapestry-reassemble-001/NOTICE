@@ -1,0 +1,19 @@
+Third-Party Data Attribution and License Notice
+
+Task: vle/art-tapestry-reassemble-001
+
+Source Artwork:
+- Title: Panel (Embroidered silk with peonies and birds)
+- Institution: The Metropolitan Museum of Art (Open Access Collection)
+- Object ID: 70398 (Accession Number: 65.239)
+- Source Dataset: TEXMET (M. H. Zafar, D. Gigilashvili, and J. Y. Hardeberg,
+  "TEXMET: A Curated Dataset and Deep Learning Benchmark for Archaeological
+  Textile Reconstruction", Eurographics Workshop on Graphics and Cultural
+  Heritage / ACM JOCCH, 2026; Hugging Face: hzafar/TEXMET, test split)
+- License: Creative Commons Zero 1.0 Universal (CC0 1.0 Public Domain Dedication)
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+All underlying source imagery and catalog metadata from The Metropolitan Museum
+of Art Open Access Collection and TEXMET are dedicated to the public domain
+under CC0 1.0. Eroded fragment assets in environment/assets/ were generated
+deterministically from this CC0 1.0 source image (see authoring/build_fragments.py).
