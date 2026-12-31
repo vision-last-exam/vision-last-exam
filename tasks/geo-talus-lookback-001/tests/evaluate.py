@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score the eight stone locations."""
+"""Score the eight points."""
 import json
 import math
 import sys
@@ -30,7 +30,7 @@ def coordinate(value, limit, where):
 
 
 def read_answer(path, gt):
-    stones, (width, height) = gt["stones"], gt["image_size"]
+    points, (width, height) = gt["points"], gt["image_size"]
     if not path.is_file():
         raise BadAnswer("answer.json was not found")
     if path.stat().st_size > 200_000:
@@ -41,8 +41,8 @@ def read_answer(path, gt):
         raise
     except (ValueError, RecursionError) as exc:
         raise BadAnswer(f"not valid JSON ({type(exc).__name__})") from None
-    if not isinstance(answer, dict) or set(answer) != set(stones):
-        raise BadAnswer(f"the top level must be an object with exactly the keys {', '.join(sorted(stones))}")
+    if not isinstance(answer, dict) or set(answer) != set(points):
+        raise BadAnswer(f"the top level must be an object with exactly the keys {', '.join(sorted(points))}")
     found = {}
     for name, item in answer.items():
         if not isinstance(item, dict) or set(item) != {"x", "y"}:
@@ -51,34 +51,14 @@ def read_answer(path, gt):
     return found
 
 
-def gap(point, outline):
-    """Distance to the filled polygon in pixels."""
-    x, y = point
-    inside, best = False, math.inf
-    for (ax, ay), (bx, by) in zip(outline, outline[1:] + outline[:1]):
-        if (ay > y) != (by > y) and x < ax + (y - ay) * (bx - ax) / (by - ay):
-            inside = not inside
-        dx, dy = bx - ax, by - ay
-        t = min(1.0, max(0.0, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)))
-        best = min(best, math.hypot(x - ax - t * dx, y - ay - t * dy))
-    return 0.0 if inside else best
-
-
-def hit(point, name, gt):
-    """Only a unique nearest target can score."""
-    away = {n: gap(point, s["outline"]) for n, s in gt["stones"].items() if s["photo"] == gt["stones"][name]["photo"]}
-    own = away.pop(name)
-    return own <= gt["margin_px"] and own < min(away.values(), default=math.inf)
-
-
 def main(gt_path, answer_path, out_dir):
     gt = json.loads(Path(gt_path).read_text(encoding="utf-8"))
     out = Path(out_dir)
     try:
         found = read_answer(Path(answer_path), gt)
-        result = {name: hit(found[name], name, gt) for name in gt["stones"]}
+        result = {name: math.dist(found[name], (point["x"], point["y"])) <= point["radius"] + 1e-9 for name, point in gt["points"].items()}
         reward = int(all(result.values()))
-        note = {"reward": reward, "solved": sum(result.values()), "stones": len(result), "per_stone": result}
+        note = {"reward": reward, "solved": sum(result.values()), "points": len(result), "per_point": result}
     except BadAnswer as exc:
         reward = 0
         note = {"reward": 0, "rejected": str(exc)}

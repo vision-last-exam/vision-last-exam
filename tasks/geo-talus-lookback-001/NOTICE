@@ -1,6 +1,6 @@
 geo-talus-lookback-001: third-party material
 
-Photos (P1–P4, B1–B4) and camera poses: GrandTour dataset, mission
+Photos (P1–P4, B1–B4), camera poses and laser points: GrandTour dataset, mission
 2024-11-11-12-42-47, Robotic Systems Lab, ETH Zurich. CC BY-SA 4.0.
 https://grand-tour.leggedrobotics.com/
 
@@ -10,10 +10,10 @@ Perception and State Estimation. arXiv:2602.18164.
 J. Frey, T. Tuna, L. F. T. Fu et al. (2025). Boxi: Design Decisions in the Context
 of Algorithmic Performance for Robotics. Robotics: Science and Systems.
 
-We removed the lens distortion, cropped and renamed the photos and refined the
-poses. The evidence sheets add marks and show more crops from the front and side
-cameras. The photos, the evidence sheets and authoring/cameras.json remain under
-CC BY-SA 4.0.
+We removed the lens distortion, cropped and renamed the photos, refined the poses
+and cut the laser map to the surroundings of eight points. The evidence sheet adds
+marks. The photos, the evidence sheet, authoring/cameras.json and authoring/laser.csv
+remain under CC BY-SA 4.0.
 https://creativecommons.org/licenses/by-sa/4.0/legalcode.en
 
 The dataset comes without warranty. Its authors do not endorse this task.
