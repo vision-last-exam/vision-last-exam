@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/ind-adding-machine-001"
+version = "1.0.0"
+description = "Localize failed strokes on an exposed mechanical adding machine."
+keywords = ["mechanical inspection", "ratchet", "hand occlusion", "machine sound"]
+
+[metadata]
+domain = "D04 Industrial Engineering"
+capability = "I. Micro-Perception"
+modality = "audio_visual"
+audio_removed = false
+video_resolution = "1080x606"
+video_fps = 29.97002997
+video_duration_sec = 13.013
+face_policy = "strict_zero_face"
+source_platform = "Wikimedia Commons"
+source_id = "File:Keystrokes_in_a_vintage_mechanical_calculator.webm (revision 973148978)"
+source_license = "CC-BY-SA-4.0"
+reward_rule = "Exact set of two-digit physical key identifiers with at least one non-advancing stroke."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
