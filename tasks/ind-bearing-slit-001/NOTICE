@@ -1,0 +1,7 @@
+Adrien Marsick, Jimmy Touzet, Arthur Burel, Quentin Leclere, Hugo André and Didier Remond. Survishno 2023 contest data files.
+https://zenodo.org/records/13707571
+
+Extracted grayscale calibration frames and horizontal scan lines from rpm_variable.avi at specified intervals. Derived the two answer series from the optical channels in variable.mat.
+
+CC-BY-4.0
+https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-bearing-slit-001"
+version = "0.1.0"
+description = "Recover the shaft and cage revolution counters of a ball bearing from a single line per observation."
+keywords = ["vle", "bearings", "phase-unwrapping", "machine-vision"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.13707571"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 92
+image_resolution = "480x480, 800x90, 800x274"
+reward_rule = "1 for all 273 pairs in [0,500] with maximum errors at most 0.035/0.016 turn and RMS errors at most 0.017/0.008 turn for shaft/cage. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"

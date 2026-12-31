@@ -1,0 +1,82 @@
+[
+  {
+    "time": "2026-12-28T09:45:50.254334+00:00",
+    "manifest": "88745965e8039428d0cc6620f64dd74558e77656a84d5add65306ff561b69583",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "shaft": {
+        "max": 0.0039477,
+        "rms": 0.002151649399842193
+      },
+      "cage": {
+        "max": 0.0067875,
+        "rms": 0.0032889881989296363
+      }
+    },
+    "version": 1,
+    "submitted_inputs": false
+  },
+  {
+    "time": "2026-12-28T10:30:12.205955+00:00",
+    "manifest": "c67a4c600e5a062f8532fcaa7220f7302e4d0fb8318f91064a29882d0fa63f1c",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "shaft": {
+        "max": 0.0064181,
+        "rms": 0.003701894643137334
+      },
+      "cage": {
+        "max": 0.0052678,
+        "rms": 0.003209004646909831
+      }
+    },
+    "version": 2,
+    "submitted_inputs": false
+  },
+  {
+    "time": "2026-12-28T11:16:57.164569+00:00",
+    "manifest": "00e1f58cf3a31b1111fb092868ac03d447f595afe364da605dd18a1785157dc1",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "shaft": {
+        "max": 0.0071597,
+        "rms": 0.004265022074572523
+      },
+      "cage": {
+        "max": 0.0072109,
+        "rms": 0.004174435848275026
+      }
+    },
+    "version": 3,
+    "submitted_inputs": false
+  },
+  {
+    "time": "2026-12-28T13:32:22.315524+00:00",
+    "manifest": "216d9e8876e2978dd0841eedd2c80802070ae48376830f85f0d297467fae1512",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "shaft": {
+        "max": 0.0107356,
+        "rms": 0.0038249692504354277
+      },
+      "cage": {
+        "max": 0.0094216,
+        "rms": 0.003437879991315672
+      }
+    },
+    "version": 4,
+    "submitted_inputs": true
+  }
+]

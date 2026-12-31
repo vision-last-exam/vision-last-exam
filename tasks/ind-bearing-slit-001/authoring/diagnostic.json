@@ -1,0 +1,31 @@
+{
+  "fixed_ratio_intersection_empty": true,
+  "observations_id_shaft_cage_lower_upper": [
+    [
+      "F123",
+      85.2957104,
+      32.2218714,
+      0.3775790277021949,
+      0.37795419311027856
+    ],
+    [
+      "F060",
+      17.8644841,
+      6.724041,
+      0.3754959260200523,
+      0.3772871896143925
+    ]
+  ],
+  "best_rms_ratio": 0.37754042491273987,
+  "cage_max_error_at_best_rms": 0.022502992104557862,
+  "cage_minimum_possible_rms": 0.009606608035626464,
+  "wrap_controls": {
+    "positive_modulo_max_error": 39.01458210000001,
+    "nearest_modulo_max_error": 197.0145821,
+    "largest_phase_jump_turns": 0.9418830000000007,
+    "recovered_max_errors": [
+      0.01993409999999951,
+      0.010231900000000849
+    ]
+  }
+}

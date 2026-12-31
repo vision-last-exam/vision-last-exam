@@ -1,0 +1,41 @@
+{
+  "visual": {
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "time": "2026-12-28T13:32:22.315524+00:00",
+    "web_search": 0,
+    "mode": "Fresh context with the task prompt and assets only. Offline by instruction.",
+    "method": "Matched shaft texture and cage pattern against the calibration photos, resolved whole turns using the speed limits, and checked held-out calibrations.",
+    "reward": 1,
+    "detail": {
+      "shaft": {
+        "max": 0.0107356,
+        "rms": 0.0038249692504354277
+      },
+      "cage": {
+        "max": 0.0094216,
+        "rms": 0.003437879991315672
+      }
+    },
+    "manifest": "216d9e8876e2978dd0841eedd2c80802070ae48376830f85f0d297467fae1512",
+    "input_files_checked": true
+  },
+  "text": {
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "mode": "An independent run saw the ten frozen instructions only. It inferred IDs, used motion and geometry priors and generated full answers. No input files, keys or feedback were supplied.",
+    "instruction_sha256": "51b59530c088f1be4ca4026fe3ee6b805f7c05ed9e6a8903cda5f715d1779fb4",
+    "raw_reward": 0,
+    "raw_detail": {
+      "shaft": {
+        "max": 43.6276637,
+        "rms": 24.097028135313764
+      },
+      "cage": {
+        "max": 16.4710205,
+        "rms": 9.093251812185992
+      }
+    }
+  }
+}
