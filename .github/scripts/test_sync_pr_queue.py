@@ -124,6 +124,47 @@ DEFAULT_NEW_TASK_BODY = (
 )
 
 
+def routing_script(workflow: str) -> str:
+    """Read the literal run block of the named step, failing if its shape changes."""
+    name = "- name: Route PR queue state & reviewer"
+    lines = iter(workflow.splitlines(keepends=True))
+    step = next((line for line in lines if line.strip() == name), None)
+    if step is None:
+        raise ValueError("Missing queue routing step")
+
+    key_indent = " " * (step.index("-") + 2)
+    for line in lines:
+        if line.strip() and not line.startswith(key_indent):
+            break
+        if line.rstrip() == key_indent + "run: |":
+            body = []
+            for command in lines:
+                if command.strip() and not command.startswith(key_indent + " "):
+                    break
+                body.append(command)
+            script = textwrap.dedent("".join(body))
+            if script.strip():
+                return script
+            break
+    raise ValueError("Expected a nonempty literal run block in the queue routing step")
+
+
+class RoutingScriptTests(unittest.TestCase):
+    STEP = "  - name: Route PR queue state & reviewer\n"
+    NEXT = "  - name: Notify (unrelated)\n    run: |\n      echo notify\n"
+
+    def test_only_routing_commands_reach_bash(self):
+        route = self.STEP + "    run: |\n      if true; then\n\n        echo route\n      fi\n"
+        for suffix in ("", self.NEXT, "    shell: bash\n" + self.NEXT):
+            with self.subTest(suffix=suffix):
+                self.assertEqual(routing_script(route + suffix), "if true; then\n\n  echo route\nfi\n")
+
+    def test_missing_or_empty_run_cannot_borrow_the_next_step(self):
+        for field in ("    uses: ./route\n", "    run: |\n\n", "    run: echo route\n"):
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "run block"):
+                routing_script(self.STEP + field + self.NEXT)
+
+
 class QueueWorkflowTests(unittest.TestCase):
     def execute(self, *, event="workflow_dispatch", wf_event="pull_request",
                 sha=HEAD, runs=(), reviews=(), comments=(), queue=(), initial_labels=("new-task",),
@@ -135,9 +176,7 @@ class QueueWorkflowTests(unittest.TestCase):
                 use_isolated_meta_dir=False, wf_path=".github/workflows/ci.yml",
                 files=({"filename": "tasks/bio-fixture-001/task.toml", "status": "added"},)):
         workflow = (ROOT / ".github/workflows/pr-queue.yml").read_text()
-        # The routing step is the last step and its run block is shell source.
-        script = textwrap.dedent(workflow.split("- name: Route PR queue state & reviewer", 1)[1]
-                                .split("run: |\n", 1)[1])
+        script = routing_script(workflow)
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             scripts = root / ".github/scripts"
