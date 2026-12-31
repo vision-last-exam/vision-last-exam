@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/phys-saturn-ringshadow-001"
+version = "1.0.0"
+description = "Order 12 calibrated NASA/JPL Cassini ISS Wide Angle Camera (CB2 750 nm) captures of Saturn strictly by ascending absolute sub-solar ring-plane elevation angle |B_sun| via 3D oblate-spheroid and ring-plane shadow-geometry inversion across varying viewing inclinations, ring faces, ranges, phases, and camera rolls."
+keywords = ["astrophysics", "planetary-science", "celestial-mechanics", "ray-optics", "3d-geometry", "super-decoding", "multi-image"]
+
+[metadata]
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 12
+image_resolution = "1024x1024"
+source_platform = "NASA Planetary Data System (PDS) Ring-Moon Systems Node (OPUS)"
+source_id = "COISS (Cassini ISS WAC CB2 Calibrated I/F)"
+source_license = "Public-Domain-NASA-JPL"
+reward_rule = "binary exact match across all 12 positions of the strictly ascending |B_sun| permutation (1 iff all 12 positions match ground truth, 0 otherwise)"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 4096
+network_mode = "public"
+workdir = "/workspace"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"

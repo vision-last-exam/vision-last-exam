@@ -1,0 +1,51 @@
+{
+  "task_id": "phys-saturn-ringshadow-001",
+  "evaluation_type": "airgapped_frontier_model",
+  "model": "GPT-6.3 Astra",
+  "reasoning_effort": "xhigh",
+  "harness": "Harbor (codex agent, Docker python:3.12-slim, authoring/ stripped)",
+  "code_execution_enabled": true,
+  "airgapped": true,
+  "web_search_calls": 0,
+  "timeout_sec": 5400,
+  "agent_duration_sec": 5400.3,
+  "started_at_utc": "2026-12-31T16:16:16Z",
+  "finished_at_utc": "2026-12-31T17:46:16Z",
+  "exception": "AgentTimeoutError: Agent execution timed out after 5400.0 seconds",
+  "fatal_api_or_harness_errors": 0,
+  "transient_stream_reconnects": 1,
+  "reward": 0.0,
+  "valid_submission": false,
+  "verifier_error": "missing_answer_file",
+  "exact_matches_final": 0,
+  "total_items": 12,
+  "activity": {
+    "commands_completed": 91,
+    "reasoning_blocks": 175,
+    "tool_calls": 170,
+    "diagnostic_images_inspected": 43,
+    "input_tokens": 14665847,
+    "cached_input_tokens": 14445836,
+    "output_tokens": 83913
+  },
+  "intermediate_diagnostics": {
+    "command_index": 86,
+    "top_ranked_candidate_exact_matches": 0,
+    "top_ranked_candidate_kendall_tau": 0.1515,
+    "top_ranked_candidate_spearman_rho": 0.2028,
+    "top_ranked_candidate_inversions": 28,
+    "top20_candidates_max_exact_matches": 4,
+    "top20_candidates_max_kendall_tau": 0.2424,
+    "failure_mode": "Attempted 3D oblate-spheroid photometric/geometry fitting (fit_oblate_acc.py, fit_qsign.py) but remained stuck disambiguating opposite B_obs viewing-inclination sign branches (q = +/-1) and sunlit-vs-unlit ring-shadow projections across the high-inclination views until the 5400s timeout."
+  },
+  "reference_comparison": {
+    "harbor_oracle_reward": 1.0,
+    "harbor_nop_reward": 0.0,
+    "independent_blind_3d_physics_oracle_reward": 1.0,
+    "independent_blind_3d_physics_oracle_exact_matches": 12,
+    "independent_blind_3d_physics_oracle_kendall_tau": 1.0,
+    "independent_blind_3d_physics_oracle_mae_deg": 0.55,
+    "authoring_classical_cv_baselines_solved": "0/29 (max 3/12 exact, max |tau| = 0.4545)",
+    "blind_review_adversarial_attacks_solved": "0/56 (max 5/12 exact)"
+  }
+}
