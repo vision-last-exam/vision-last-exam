@@ -1,0 +1,34 @@
+{
+  "task_id": "med-fibroid-motion-001",
+  "evaluated_commit": "7afa5e4",
+  "blind_bundle_sha256": "207a7c6c82f59a9543a519286a1b76c815594f5b7f130d6607192f4f3130dec5",
+  "model": "Gemini Helium (High)",
+  "harness": "Antigravity isolated blind worker (code execution enabled: Python/OpenCV/NumPy/SciPy/PIL/ffmpeg)",
+  "airgapped": true,
+  "web_search": 0,
+  "elapsed_min": 10.4,
+  "scripts_run": 16,
+  "reward": 0,
+  "correct_count": 4,
+  "total_count": 10,
+  "accuracy": 0.4,
+  "per_item": [
+    { "clip": "clip_01", "predicted": "cand_C", "ground_truth": "cand_C", "correct": true },
+    { "clip": "clip_02", "predicted": "cand_M", "ground_truth": "cand_I", "correct": false },
+    { "clip": "clip_03", "predicted": "cand_I", "ground_truth": "cand_M", "correct": false },
+    { "clip": "clip_04", "predicted": "cand_B", "ground_truth": "cand_B", "correct": true },
+    { "clip": "clip_05", "predicted": "cand_J", "ground_truth": "cand_P", "correct": false },
+    { "clip": "clip_06", "predicted": "cand_N", "ground_truth": "cand_N", "correct": true },
+    { "clip": "clip_07", "predicted": "cand_O", "ground_truth": "cand_K", "correct": false },
+    { "clip": "clip_08", "predicted": "cand_A", "ground_truth": "cand_A", "correct": true },
+    { "clip": "clip_09", "predicted": "cand_G", "ground_truth": "cand_E", "correct": false },
+    { "clip": "clip_10", "predicted": "cand_K", "ground_truth": "cand_O", "correct": false }
+  ],
+  "verifier_report": {
+    "ok": true,
+    "correct": 4,
+    "total": 10,
+    "reward": 0
+  },
+  "notes": "Blind worker had access only to instruction.md and environment/assets/. Zero reads outside blind workspace, zero board reads, zero network calls. Matched 4/10 (01->C, 04->B, 06->N, 08->A), confused 2-swap (02/03 <-> M/I), 2-swap (07/10 <-> O/K), and selected decoys cand_J and cand_G for clip_05 and clip_09. Follow-up tightening note: evaluator noticed residual per-sweep uint8 range/unique-value fingerprints from per-sweep linear mean/std standardization (did not crack the task; scored 4/10, reward=0)."
+}

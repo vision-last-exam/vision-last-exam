@@ -1,0 +1,18 @@
+This task derives silent grayscale video clips from the Uterine Fibroid Ultrasound Video (UFUV) dataset released under the MIT License on Hugging Face:
+
+  Dataset: https://huggingface.co/datasets/huihuixu/uterine_fibroid_ultrasound_video_segmentation
+  License: MIT License (https://opensource.org/licenses/MIT)
+  Archive: UFUV.zip (SHA-256: 57DD9BA39C640EFEA04460E3A0014DA972FDE55D8715EC883EB89BDD253F7BDF)
+
+Citation:
+  Xu, H., Yang, Y., Aviles-Rivero, A. I., Yang, G., Qin, J., & Zhu, L. (2024).
+  LGRNet: Local-Global Reciprocal Network for Uterine Fibroid Segmentation in Ultrasound Videos.
+  MICCAI 2024 / arXiv:2407.05703. https://arxiv.org/abs/2407.05703
+
+Transformations applied:
+  - Selected 16 distinct, de-identified 768x576 B-mode ultrasound sweeps (10 queries + 6 decoys).
+  - Tightly cropped interior tissue region [y=100:460, x=120:648] to remove probe-head markers,
+    depth indicators, and icons; resized to 352x240 grayscale.
+  - Standardized per-sweep intensity (mean=128, std=48), split each 50-frame sweep into
+    query [0..17] and candidate continuation [32..49] with a 14-frame gap [18..31] omitted,
+    shuffled candidate IDs (cand_A..cand_P), and encoded as silent stripped H.264 MP4s at 6 fps.

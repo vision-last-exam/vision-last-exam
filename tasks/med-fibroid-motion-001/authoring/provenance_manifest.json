@@ -1,0 +1,340 @@
+{
+  "task_id": "med-fibroid-motion-001",
+  "seed": 2026123126,
+  "source_platform": "HuggingFace",
+  "source_id": "huihuixu/uterine_fibroid_ultrasound_video_segmentation",
+  "source_license": "MIT",
+  "source_archive": "UFUV.zip",
+  "source_archive_sha256": "57DD9BA39C640EFEA04460E3A0014DA972FDE55D8715EC883EB89BDD253F7BDF",
+  "crop_box_yx": [
+    100,
+    460,
+    120,
+    648
+  ],
+  "output_resolution": [
+    352,
+    240
+  ],
+  "fps": 6,
+  "clip_frame_range": [
+    0,
+    17
+  ],
+  "blind_gap_frames": [
+    18,
+    31
+  ],
+  "cand_frame_range": [
+    32,
+    49
+  ],
+  "dedup_corr_max": 0.7,
+  "actual_max_pairwise_mean_corr": 0.7063,
+  "actual_max_pairwise_pair": [
+    "train/IM_0063",
+    "train/IM_0067"
+  ],
+  "total_asset_bytes": 3605377,
+  "total_asset_mib": 3.438,
+  "gt_matches": {
+    "clip_01": "cand_C",
+    "clip_02": "cand_I",
+    "clip_03": "cand_M",
+    "clip_04": "cand_B",
+    "clip_05": "cand_P",
+    "clip_06": "cand_N",
+    "clip_07": "cand_K",
+    "clip_08": "cand_A",
+    "clip_09": "cand_E",
+    "clip_10": "cand_O"
+  },
+  "assets": {
+    "clip_01.mp4": {
+      "role": "query",
+      "source_split": "test",
+      "source_video": "IM_0003",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 142260,
+      "sha256": "5BDF61BECDFB658297D1D017D7927F2078F30A1D17C016D23B8AC24C138108C6"
+    },
+    "clip_02.mp4": {
+      "role": "query",
+      "source_split": "test",
+      "source_video": "IM_0040",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 153307,
+      "sha256": "91A389CAADEDA7F7FE8310645A6FFCA434C529BE7908B2B49959A7D73120291A"
+    },
+    "clip_03.mp4": {
+      "role": "query",
+      "source_split": "test",
+      "source_video": "IM_0060",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 147956,
+      "sha256": "8A41C15C961DBB02D0916C187CAAB59AE294896FE60DBA224CE8A86BD0FA9353"
+    },
+    "clip_04.mp4": {
+      "role": "query",
+      "source_split": "train",
+      "source_video": "IM_0015",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 132334,
+      "sha256": "107EDA4FFB9C2ABE882D6B1D89A29C8CEEBD7ABACECDAADDBFFE6FFF8694AF66"
+    },
+    "clip_05.mp4": {
+      "role": "query",
+      "source_split": "train",
+      "source_video": "IM_0039",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 138253,
+      "sha256": "D60C9465DD45C21A740AF16057E568D5968265E4CED8BFFA456EE885F031E72F"
+    },
+    "clip_06.mp4": {
+      "role": "query",
+      "source_split": "train",
+      "source_video": "IM_0047",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 119429,
+      "sha256": "6DB43CA537DDF37E727D2560D242CB6C70CFDB22DFF66903053DEB5733D556B2"
+    },
+    "clip_07.mp4": {
+      "role": "query",
+      "source_split": "train",
+      "source_video": "IM_0049",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 135711,
+      "sha256": "6A333C5858D7A3BC1F9B2EC8D1A6AC74E33CEEB5BA3DEE5F248D9EE6A14CCE95"
+    },
+    "clip_08.mp4": {
+      "role": "query",
+      "source_split": "train",
+      "source_video": "IM_0063",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 139958,
+      "sha256": "EA2BCBD3483DF6C27BC623D136184211BAC13DF9430CE1802C991DE9C8374C7F"
+    },
+    "clip_09.mp4": {
+      "role": "query",
+      "source_split": "train",
+      "source_video": "IM_0065",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 152239,
+      "sha256": "2E84F57F9F5E2B6DAA578C8D11B2B9266C02FA267A6A6408CCD6CDAFC72FF4CF"
+    },
+    "clip_10.mp4": {
+      "role": "query",
+      "source_split": "train",
+      "source_video": "IM_0067",
+      "frame_range": [
+        0,
+        17
+      ],
+      "bytes": 141305,
+      "sha256": "01B40BA0191DF5C26B69B2F847D685ADE44299C38F0C2A4927D8147C132B158E"
+    },
+    "cand_A.mp4": {
+      "role": "true_continuation",
+      "source_split": "train",
+      "source_video": "IM_0063",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 135251,
+      "sha256": "2614E89361488C351A69412373061997444DA2086D568EBDD18589C0561AAF38"
+    },
+    "cand_B.mp4": {
+      "role": "true_continuation",
+      "source_split": "train",
+      "source_video": "IM_0015",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 139400,
+      "sha256": "4BA9865C2980990D33971A9CC15E6082F5DB39044A3C4955964C250D1CE892F0"
+    },
+    "cand_C.mp4": {
+      "role": "true_continuation",
+      "source_split": "test",
+      "source_video": "IM_0003",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 151960,
+      "sha256": "6F25581B17E7B7875DFA9BFCB31DF3E0F4ADF3AC8B34D14D33C96B0C33DD06BB"
+    },
+    "cand_D.mp4": {
+      "role": "decoy",
+      "source_split": "train",
+      "source_video": "IM_0035",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 111858,
+      "sha256": "ABEA0815DCBCD4484B6EDFB844B0B88A3E509A2342C0DA7A4B9D814B860664BA"
+    },
+    "cand_E.mp4": {
+      "role": "true_continuation",
+      "source_split": "train",
+      "source_video": "IM_0065",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 147731,
+      "sha256": "F3C9877E3B910E998A1764953C143199426B6237670A7F3F3FFC315843069BC3"
+    },
+    "cand_F.mp4": {
+      "role": "decoy",
+      "source_split": "train",
+      "source_video": "IM_0001",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 138256,
+      "sha256": "5B80125415792D589FD57E50A646E80A40700F03778C3A3FABB768A3E8B7D9D7"
+    },
+    "cand_G.mp4": {
+      "role": "decoy",
+      "source_split": "train",
+      "source_video": "IM_0045",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 152057,
+      "sha256": "1A5EBA39052309404169BC091105C299ADA95E4158AADD630D0F0505DF46AED2"
+    },
+    "cand_H.mp4": {
+      "role": "decoy",
+      "source_split": "train",
+      "source_video": "IM_0022",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 138198,
+      "sha256": "32A7BF788CAACC17F692D5735ECECF750D0019C8E7A49D4129B875B776CFBB25"
+    },
+    "cand_I.mp4": {
+      "role": "true_continuation",
+      "source_split": "test",
+      "source_video": "IM_0040",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 155971,
+      "sha256": "9D815634916CB34677E91400D148CEC4CBC024A9414D95DC9FDB33CA28EDCD07"
+    },
+    "cand_J.mp4": {
+      "role": "decoy",
+      "source_split": "train",
+      "source_video": "IM_0043",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 136076,
+      "sha256": "192F2420BEB2574DAAB623DBD2B1813B97C5F5A22BD1E4CEC824677A40390C62"
+    },
+    "cand_K.mp4": {
+      "role": "true_continuation",
+      "source_split": "train",
+      "source_video": "IM_0049",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 142001,
+      "sha256": "23F370462089395DD55DA085147698F3D7A0D90B0BE913AE499C72222A16C370"
+    },
+    "cand_L.mp4": {
+      "role": "decoy",
+      "source_split": "train",
+      "source_video": "IM_0025",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 119714,
+      "sha256": "6D3E90D13D27460E50BB86AF206A192FE4A83EE11DD36CF1ED2F706F3D25BFA7"
+    },
+    "cand_M.mp4": {
+      "role": "true_continuation",
+      "source_split": "test",
+      "source_video": "IM_0060",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 132326,
+      "sha256": "69A511E898E9F05DC9F6B9AB1C3077639F21712D00A5E253FE8C8278F9563BAC"
+    },
+    "cand_N.mp4": {
+      "role": "true_continuation",
+      "source_split": "train",
+      "source_video": "IM_0047",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 117277,
+      "sha256": "36563E2842652E10381804642F4DE151CDB63CA1C68980493F6A22C03304B9EC"
+    },
+    "cand_O.mp4": {
+      "role": "true_continuation",
+      "source_split": "train",
+      "source_video": "IM_0067",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 142404,
+      "sha256": "A9090DC5A3296FF9C1EECD2650A7E023E7641B2C8FC072BBEFE57D39E3EEDF43"
+    },
+    "cand_P.mp4": {
+      "role": "true_continuation",
+      "source_split": "train",
+      "source_video": "IM_0039",
+      "frame_range": [
+        32,
+        49
+      ],
+      "bytes": 142145,
+      "sha256": "114657C08637DD32A22EE02C41077AAA6E595B8BEE85169EC1F3F8026040E74A"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-fibroid-motion-001"
+version = "0.1.0"
+description = "Match 10 silent transvaginal B-mode uterine fibroid ultrasound sweep clips (frames 0-17) strictly injectively to 16 standardized continuation clips (10 true continuations after a 14-frame blind gap plus 6 distinct-patient decoys)."
+keywords = ["vle", "superhuman-vision", "medicine", "ultrasound", "hyper-capacity", "fibroid", "silent-video"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "HuggingFace"
+source_id = "huihuixu/uterine_fibroid_ultrasound_video_segmentation"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "352x240"
+video_fps = 6
+video_duration_sec = 3.0
+reward_rule = "1 if all 10/10 query ultrasound sweep clips are injectively matched to their exact post-gap continuation clip among the 16 candidates, otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
