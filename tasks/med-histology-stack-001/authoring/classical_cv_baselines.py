@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Comprehensive reproducible red-team benchmark for med-histology-stack-001
-(3-section sub-FOV stack: ref 480x480 um [384px], mid/ihc 320x320 um [256px]).
+(3-section sub-FOV stack: ref 480x480 um [384px], mid/ihc 260x260 um [208px]).
 
 Uses proper untruncated cv2.GaussianBlur(..., (0, 0), sigma) across all attacks:
   1. 0-image metadata / byte-size / ordering / random O(2) best-of-2000 attacks.
@@ -189,11 +189,54 @@ def disk_ncc_volume(
     ch: int = 1,
     sza: int = 120,
     n_ang: int = 72,
+    scale: float = 1.0,
 ) -> np.ndarray:
     """Inscribed circular-mask sliding NCC (zero skipped angles, zero border bleed)."""
-    szb = int(round(sza * (pb[0].shape[0] / float(pa[0].shape[0]))))
+    szb = int(round(sza * (pb[0].shape[0] / float(pa[0].shape[0])) * scale))
     fa = [fa_fn(cv2.resize(p, (sza, sza), interpolation=cv2.INTER_AREA)) for p in pa]
     fb = [fb_fn(cv2.resize(p, (szb, szb), interpolation=cv2.INTER_AREA)) for p in pb]
+    if ch == 1:
+        r_m = int(math.floor(szb * 0.48))
+        d_m = 2 * r_m
+        if d_m >= sza:
+            d_m = sza - 2 if (sza - 2) % 2 == 0 else sza - 3
+            r_m = d_m // 2
+        yy, xx = np.ogrid[:d_m, :d_m]
+        mk = ((xx - (d_m - 1) / 2.0) ** 2 + (yy - (d_m - 1) / 2.0) ** 2 <= r_m**2).astype(np.float32)
+        mk_n = float(mk.sum())
+        p_sz = 1 << (sza + d_m - 1).bit_length()
+        n_ref, n_tgt = len(pa), len(pb)
+        pad1 = np.zeros((n_ref, p_sz, p_sz), dtype=np.float32)
+        pad2 = np.zeros((n_ref, p_sz, p_sz), dtype=np.float32)
+        for i, a in enumerate(fa):
+            pad1[i, :sza, :sza] = a
+            pad2[i, :sza, :sza] = a * a
+        f1 = np.fft.rfft2(pad1)
+        f2 = np.fft.rfft2(pad2)
+        fm = np.conj(np.fft.rfft2(np.pad(mk, ((0, p_sz - d_m), (0, p_sz - d_m)))))
+        sl = slice(0, sza - d_m + 1)
+        sa = np.fft.irfft2(f1 * fm, s=(p_sz, p_sz))[:, sl, :][:, :, sl]
+        sa2 = np.fft.irfft2(f2 * fm, s=(p_sz, p_sz))[:, sl, :][:, :, sl]
+        da = np.maximum(sa2 - sa * sa / mk_n, 0.0)
+        angles = np.linspace(0.0, 360.0, n_ang, endpoint=False)
+        vol = np.full((n_ref, n_tgt, 2, n_ang), -1.0, dtype=np.float32)
+        bp = np.zeros((p_sz, p_sz), dtype=np.float32)
+        st = (szb - d_m) // 2
+        for j in range(n_tgt):
+            for fi, fl in enumerate((False, True)):
+                b0 = fb[j][:, ::-1].copy() if fl else fb[j]
+                for ai, a in enumerate(angles):
+                    mat = cv2.getRotationMatrix2D(((szb - 1) / 2.0, (szb - 1) / 2.0), float(a), 1.0)
+                    br = cv2.warpAffine(b0, mat, (szb, szb), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+                    bc = br[st : st + d_m, st : st + d_m] * mk
+                    bt = (bc - float(bc.sum()) / mk_n) * mk
+                    db = float((bt * bt).sum())
+                    if db < 1e-8:
+                        continue
+                    bp[:d_m, :d_m] = bt
+                    num = np.fft.irfft2(f1 * np.conj(np.fft.rfft2(bp)), s=(p_sz, p_sz))[:, sl, :][:, :, sl]
+                    vol[:, j, fi, ai] = np.max(np.where(da > 1e-6, num / np.sqrt(da * db + 1e-12), -1.0), axis=(1, 2))
+        return vol
     r_m = int(math.floor(szb * 0.48))
     d_m = 2 * r_m
     yy, xx = np.ogrid[:d_m, :d_m]
@@ -210,17 +253,13 @@ def disk_ncc_volume(
                 br = cv2.warpAffine(b0, mat, (szb, szb), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
                 bt = br[szb // 2 - r_m : szb // 2 + r_m, szb // 2 - r_m : szb // 2 + r_m]
                 for i in range(n_ref):
-                    if ch == 1:
-                        mx = float(np.nan_to_num(cv2.matchTemplate(fa[i], bt, cv2.TM_CCOEFF_NORMED, mask=cm), nan=-1.0).max())
-                    else:
-                        acc = np.zeros((sza - d_m + 1, sza - d_m + 1), dtype=np.float32)
-                        for c_idx in range(ch):
-                            acc += np.nan_to_num(
-                                cv2.matchTemplate(fa[i][:, :, c_idx], bt[:, :, c_idx], cv2.TM_CCOEFF_NORMED, mask=cm),
-                                nan=0.0,
-                            )
-                        mx = float((acc / float(ch)).max())
-                    vol[i, j, fi, ai] = mx
+                    acc = np.zeros((sza - d_m + 1, sza - d_m + 1), dtype=np.float32)
+                    for c_idx in range(ch):
+                        acc += np.nan_to_num(
+                            cv2.matchTemplate(fa[i][:, :, c_idx], bt[:, :, c_idx], cv2.TM_CCOEFF_NORMED, mask=cm),
+                            nan=0.0,
+                        )
+                    vol[i, j, fi, ai] = float((acc / float(ch)).max())
     return vol
 
 
@@ -861,10 +900,49 @@ def main() -> int:
         ga_alt, gk_alt = align_stage1_mid(p_mid, mid_ids, gm_alt)
         build_fused_suite("Gray1.5Mid", gm_alt, ga_alt, gk_alt, p_ref, p_ihc, ref_ids, ihc_ids, sza_alt, record, pack_pred, run_full_ens=True)
 
-    # Full R2-killer 17-channel Borda-rank & Z-score ensemble sweep (sig in {1.0,1.5,2.0}, wm in {0..0.5})
+    # Full R2/R3-killer 17-channel Borda-rank, Z-score & MultiScale5 ensemble sweep
     vr_sig_cache: dict[float, dict[str, np.ndarray]] = {}
+    all17 = (
+        "GrayInv", "LAB-L", "LumenSoft", "InvRed", "ODRed", "RuifH-InvR", "RuifH-BmR",
+        "HED-H", "MacenkoH", "NegLabB", "2B-R-G", "CLAHEInv", "InvGreen", "ODNorm",
+        "RuifH-Same", "DoG", "LocalZGray",
+    )
+    vm_17 = {
+        ch: disk_ncc_volume(p_ref, p_mid, lambda x, c=ch: make_hist_ch(x, c, False, 1.5), lambda x, c=ch: make_hist_ch(x, c, False, 1.5), ch=1, sza=120, n_ang=72)
+        for ch in all17
+    }
+    all17_mid_z_assign = vol_to_hung(np.mean(np.stack([znorm(vm_17[c]) for c in all17], axis=0), axis=0), mid_ids)
+    all17_mid_z_al, all17_mid_z_mk = align_stage1_mid(p_mid, mid_ids, all17_mid_z_assign)
+    all17_mid_rk_assign = vol_to_hung(np.mean(np.stack([rank_norm(vm_17[c]) for c in all17], axis=0), axis=0), mid_ids)
+    all17_mid_rk_al, all17_mid_rk_mk = align_stage1_mid(p_mid, mid_ids, all17_mid_rk_assign)
     run_borda_17ch_suite("Gray1.5Mid", gray15_mid_assign, gray15_mid_al, gray15_mid_mk, p_ref, p_ihc, ref_ids, ihc_ids, record, pack_pred, vr_sig_cache)
     run_borda_17ch_suite("LAB1.5Mid", lab15_mid_assign, lab15_mid_al, lab15_mid_mk, p_ref, p_ihc, ref_ids, ihc_ids, record, pack_pred, vr_sig_cache)
+    run_borda_17ch_suite("All17Mid-Z", all17_mid_z_assign, all17_mid_z_al, all17_mid_z_mk, p_ref, p_ihc, ref_ids, ihc_ids, record, pack_pred, vr_sig_cache)
+    run_borda_17ch_suite("All17Mid-Rank", all17_mid_rk_assign, all17_mid_rk_al, all17_mid_rk_mk, p_ref, p_ihc, ref_ids, ihc_ids, record, pack_pred, vr_sig_cache)
+
+    # MultiScale5 (0.90..1.10x) R3-killer check on All17 (Rank/PerRefRank/Z/PerRefZ)
+    vms_ihc: dict[str, np.ndarray] = {}
+    for ch in all17:
+        vols_sc = [
+            disk_ncc_volume(
+                p_ref,
+                p_ihc,
+                lambda x, c=ch: make_hist_ch(x, c, False, 1.5),
+                lambda x, c=ch: make_hist_ch(x, c, True, 1.5),
+                ch=1,
+                sza=120,
+                n_ang=72,
+                scale=sc,
+            )
+            for sc in (0.90, 0.95, 1.00, 1.05, 1.10)
+        ]
+        vms_ihc[ch] = np.max(np.stack(vols_sc, axis=0), axis=0)
+    vm_g_ov = {ch: overlap_ncc_volume(gray15_mid_al, gray15_mid_mk, p_ihc, lambda x, c=ch: make_hist_ch(x, c, False, 1.5), lambda x, c=ch: make_hist_ch(x, c, True, 1.5), sz=64, n_ang=72) for ch in all17}
+    for agg_nm, nfn in (("Rank", rank_norm), ("PerRefRank", rank_norm_per_ref), ("Z", znorm), ("PerRefZ", znorm_per_ref)):
+        er = nfn(np.mean(np.stack([nfn(vms_ihc[c]) for c in all17], axis=0), axis=0))
+        em = nfn(np.mean(np.stack([nfn(vm_g_ov[c]) for c in all17], axis=0), axis=0))
+        for wm in (0.0, 0.1, 0.2, 0.3, 0.4, 0.5):
+            record(f"BORDA-MS5-Gray1.5Mid+All17+{agg_nm}(wm={wm})", "borda_17ch_ensemble", pack_pred(ref_ids, gray15_mid_assign, vol_to_hung((1.0 - wm) * er + wm * em, ihc_ids)))
 
     # Also keep LumMid + NCC (r+m->ihc) baseline for comparison
     for nm, fr_fn, fm_fn, fi_fn in (

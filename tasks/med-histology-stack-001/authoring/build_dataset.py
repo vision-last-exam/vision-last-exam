@@ -1,35 +1,36 @@
 #!/usr/bin/env python3
 """Deterministic builder for the 3-section serial histopathology sub-FOV stack
 in med-histology-stack-001 (MIIT CC0-1.0, Sec 6 HES 480x480 um anchor ->
-Sec 8 golden-saffron HES 320x320 um sub-field [z=+20 um] -> Sec 10 IHC
-320x320 um sub-field [z=+40 um], all at uniform 1.25 um/px resolution).
+Sec 8 golden-saffron HES 260x260 um sub-field [z=+20 um] -> Sec 10 IHC
+260x260 um sub-field [z=+40 um], all at uniform 1.25 um/px resolution).
 
 Selected strictly for tissue cleanliness, zero artifacts/folds/cracks,
-disjointness, and anatomical non-symmetry (§3.1 mirror-disambiguation
-uniqueness) across all 5 target fields:
+disjointness, lumen-density balance, and anatomical non-symmetry (§3.1
+mirror-disambiguation uniqueness) across all 5 target fields:
   Pt-98, Pt-39, Pt-54, R-2340-2100, R-810-630 (two interior Sec 6 glandular
   anchors at (2340, 2100) and (810, 630), registered from 18 and 21 surrounding
   MIIT landmarks within r=750 px).
-Thirteen mutually disjoint matched-pair Sec 8 <-> Sec 10 distractors
-(Sec 6 withheld, matched 30-50 um / 45-90 um synthetic offsets) are shuffled
-uniformly into the 18-tile mid and ihc pools:
-  Pt-71, Pt-15, Pt-120, Pt-61, Pt-34, Pt-114, Pt-90, Pt-35, Pt-84, Pt-108,
-  D-1450-730, D-2050-1810, D-610-2050.
+Fifteen mutually disjoint, bright-lumen-balanced matched-pair Sec 8 <-> Sec 10
+distractors (Sec 6 withheld, matched 40-80 um / 60-135 um synthetic offsets)
+are shuffled uniformly into the 20-tile mid and ihc pools:
+  Pt-71, Pt-120, Pt-34, Pt-114, Pt-90, Pt-35, Pt-84, Pt-108, D-610-2050,
+  D-2120-380, D-360-1100, D-1240-1980, D-680-1580, D-1720-380, D-1160-1500.
 
 Design guarantees verified by assertions:
   1. 100.0% tissue-mask containment across all 5 refs (480x480 square) and
-     all 18 mid / 18 ihc rotated 320x320 sub-fields.
+     all 20 mid / 20 ihc rotated 260x260 sub-fields.
   2. 0.00% polygon pixel overlap across all delivered crops in all 3 sections.
-  3. Every 320x320 um sub-field stays strictly inside its 480x480 um ref
+  3. Every 260x260 um sub-field stays strictly inside its 480x480 um ref
      footprint even after adding MIIT LOO non-rigid residual (total |dx|,|dy|
-     <= 78 um / <= 62.4 px in 384x384 ref output, inside 80 um half-margin).
-  4. Rotational-autocorrelation asymmetry >= 0.45 AND 6-channel §3.1 cross-section
-     chirality dominance (opp_wins <= 2/6, mean NCC margin >= +0.015) on every
-     true mid and ihc sub-field.
+     <= 108 um / <= 86.4 px in 384x384 ref output, inside 110 um half-margin).
+  4. Rotational-autocorrelation asymmetry >= 0.45 AND 18-setting (6-channel x
+     3-scale) §3.1 cross-section chirality dominance (opp_wins <= 4/18, mean
+     NCC margin >= +0.020 at proportional pixel scale) on every true mid and ihc
+     sub-field.
   5. 4-method independent registration validation (WS 8x vs MIIT global rigid,
      LOO-rigid vs local affine, wide-1100, Sec-8 center-disk GrayInv), with
      +-25.0 deg tolerance (>= 4x safety margin).
-  6. Identical 1.25x INTER_AREA + sigma=0.45 anti-aliasing across all 41 PNGs
+  6. Identical 1.25x INTER_AREA + sigma=0.45 anti-aliasing across all 45 PNGs
      suppressing Popescu-Farid 2D FFT resampling lattice peaks, plus strict
      {IHDR, IDAT, IEND} PNG chunk stripping.
 """
@@ -65,8 +66,9 @@ from collections.abc import Callable
 SECS = (6, 8, 10)
 REGION_LANDMARKS = ("Pt-98", "Pt-39", "Pt-54", "R-2340-2100", "R-810-630")
 DECOY_LANDMARKS = (
-    "Pt-71", "Pt-15", "Pt-120", "Pt-61", "Pt-34", "Pt-114", "Pt-90",
-    "Pt-35", "Pt-84", "Pt-108", "D-1450-730", "D-2050-1810", "D-610-2050",
+    "Pt-71", "Pt-120", "Pt-34", "Pt-114", "Pt-90", "Pt-35", "Pt-84", "Pt-108",
+    "D-610-2050", "D-2120-380", "D-360-1100", "D-1240-1980", "D-680-1580",
+    "D-1720-380", "D-1160-1500",
 )
 # Interior Sec 6 glandular anchors not pinned to a manual landmark label; registered
 # identically from their surrounding MIIT landmarks inside LOCAL_RADIUS_PX.
@@ -75,22 +77,26 @@ CUSTOM_SEC6_ANCHORS: dict[str, tuple[float, float]] = {
     "R-810-630": (810.0, 630.0),
 }
 CUSTOM_DECOY_ANCHORS: dict[str, tuple[float, float]] = {
-    "D-1450-730": (1450.0, 730.0),
-    "D-2050-1810": (2050.0, 1810.0),
     "D-610-2050": (610.0, 2050.0),
+    "D-2120-380": (2120.0, 380.0),
+    "D-360-1100": (360.0, 1100.0),
+    "D-1240-1980": (1240.0, 1980.0),
+    "D-680-1580": (680.0, 1580.0),
+    "D-1720-380": (1720.0, 380.0),
+    "D-1160-1500": (1160.0, 1500.0),
 }
 ANCHOR_OFFSETS_SEC6: dict[str, tuple[float, float]] = {}
 
 REF_FOV_UM = 480  # 480 x 480 um atlas anchor (Sec 6)
-SUB_FOV_UM = 320  # 320 x 320 um shuffled sub-fields (Sec 8, Sec 10)
+SUB_FOV_UM = 260  # 260 x 260 um shuffled sub-fields (Sec 8, Sec 10; 29.3% area ratio)
 REF_OUT_PX = 384  # 480 / 384 = 1.25 um/px exactly
-SUB_OUT_PX = 256  # 320 / 256 = 1.25 um/px exactly (1.0x identical scale!)
+SUB_OUT_PX = 208  # 260 / 208 = 1.25 um/px exactly (1.0x identical scale!)
 PRE_BLUR_SIGMA = 0.45
-MIN_SUB_OFF_UM = 30.0
-MAX_SUB_OFF_UM = 50.0  # + LOO residual capped at <= 78 um <= (480-320)/2 = 80 um
-MIN_MID_IHC_SEP_UM = 45.0
-MAX_MID_IHC_SEP_UM = 90.0
-MAX_TOTAL_OFF_UM = 78.0
+MIN_SUB_OFF_UM = 40.0
+MAX_SUB_OFF_UM = 80.0  # + LOO residual capped at <= 108 um <= (480-260)/2 = 110 um
+MIN_MID_IHC_SEP_UM = 60.0
+MAX_MID_IHC_SEP_UM = 135.0
+MAX_TOTAL_OFF_UM = 108.0
 LOCAL_RADIUS_PX = 750.0
 ANGLE_TOLERANCE_DEG = 25.0
 RNG_SEED = 20261231
@@ -174,9 +180,16 @@ def _get_disk_mask_60() -> np.ndarray:
 def cross_sec_chirality_ok(r96: np.ndarray, sub_rgb: np.ndarray, *, is_ihc: bool = False) -> bool:
     """§3.1 well-posedness guard: verify off-center sub-FOV keeps asymmetric
     glandular branches relative to ref across all 6 canonical channels
-    (GrayInv, LAB-L, LumenSoft, InvRed, RuifH-InvR, GradMag @ sigma=1.5)."""
-    s64 = cv2.resize(sub_rgb, (64, 64), interpolation=cv2.INTER_AREA)
-    cm = _get_disk_mask_60()
+    (GrayInv, LAB-L, LumenSoft, InvRed, RuifH-InvR, GradMag) x 3 scales
+    (sigma = 0.5, 1.5, 3.0; proportional pixel scale matching 96 px ref)."""
+    sub_sz = int(round(96 * SUB_FOV_UM / float(REF_FOV_UM)))
+    rm = int(math.floor(sub_sz * 0.48))
+    dm = 2 * rm
+    yy, xx = np.ogrid[:dm, :dm]
+    cm = (((xx - (dm - 1) / 2.0) ** 2 + (yy - (dm - 1) / 2.0) ** 2) <= rm**2).astype(np.uint8)
+    st = (sub_sz - dm) // 2
+    ctr = (sub_sz - 1) / 2.0
+    s_sub = cv2.resize(sub_rgb, (sub_sz, sub_sz), interpolation=cv2.INTER_AREA)
 
     def _lumen(rgb: np.ndarray) -> np.ndarray:
         hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
@@ -196,40 +209,42 @@ def cross_sec_chirality_ok(r96: np.ndarray, sub_rgb: np.ndarray, *, is_ihc: bool
         g = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY).astype(np.float32)
         return cv2.magnitude(cv2.Sobel(g, cv2.CV_32F, 1, 0, ksize=3), cv2.Sobel(g, cv2.CV_32F, 0, 1, ksize=3))
 
-    def _b(x: np.ndarray) -> np.ndarray:
-        return cv2.GaussianBlur(x, (0, 0), 1.5).astype(np.float32)
+    def _b(x: np.ndarray, sig: float) -> np.ndarray:
+        return cv2.GaussianBlur(x, (0, 0), sig).astype(np.float32)
 
-    chs = (
-        (_b(gray_inv(r96)), _b(gray_inv(s64))),
-        (_b(lab_l_inv(r96)), _b(lab_l_inv(s64))),
-        (_b(_lumen(r96)), _b(_lumen(s64))),
-        (_b(inv_red(r96)), _b(inv_red(s64))),
-        (_b(_hem(r96)), _b(inv_red(s64) if is_ihc else _hem(s64))),
-        (_b(_grad(r96)), _b(_grad(s64))),
+    raw_chs = (
+        (gray_inv(r96), gray_inv(s_sub)),
+        (lab_l_inv(r96), lab_l_inv(s_sub)),
+        (_lumen(r96), _lumen(s_sub)),
+        (inv_red(r96), inv_red(s_sub)),
+        (_hem(r96), inv_red(s_sub) if is_ihc else _hem(s_sub)),
+        (_grad(r96), _grad(s_sub)),
     )
     opp_wins = 0
     margins: list[float] = []
-    for fa, fb in chs:
-        s_true = -1.0
-        s_opp = -1.0
-        for fl in (False, True):
-            b0 = fb[:, ::-1].copy() if fl else fb
-            for a in range(0, 360, 10):
-                if not fl and not (a <= 20 or a >= 340):
-                    continue
-                br = cv2.warpAffine(b0, cv2.getRotationMatrix2D((31.5, 31.5), float(a), 1.0), (64, 64), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-                mx = float(np.nan_to_num(cv2.matchTemplate(fa, br[2:62, 2:62], cv2.TM_CCOEFF_NORMED, mask=cm), nan=-1.0).max())
-                if not fl:
-                    if mx > s_true:
-                        s_true = mx
-                elif mx > s_opp:
-                    s_opp = mx
-        if s_opp > s_true:
-            opp_wins += 1
-        margins.append(s_true - s_opp)
-        if opp_wins > 2:
-            return False
-    return opp_wins <= 2 and float(np.mean(margins)) >= 0.015
+    for ra, rb in raw_chs:
+        for sig in (0.5, 1.5, 3.0):
+            fa, fb = _b(ra, sig), _b(rb, sig)
+            s_true = -1.0
+            s_opp = -1.0
+            for fl in (False, True):
+                b0 = fb[:, ::-1].copy() if fl else fb
+                for a in range(0, 360, 10):
+                    if not fl and not (a <= 20 or a >= 340):
+                        continue
+                    br = cv2.warpAffine(b0, cv2.getRotationMatrix2D((ctr, ctr), float(a), 1.0), (sub_sz, sub_sz), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+                    mx = float(np.nan_to_num(cv2.matchTemplate(fa, br[st : st + dm, st : st + dm], cv2.TM_CCOEFF_NORMED, mask=cm), nan=-1.0).max())
+                    if not fl:
+                        if mx > s_true:
+                            s_true = mx
+                    elif mx > s_opp:
+                        s_opp = mx
+            if s_opp > s_true:
+                opp_wins += 1
+            margins.append(s_true - s_opp)
+            if opp_wins > 4:
+                return False
+    return opp_wins <= 4 and float(np.mean(margins)) >= 0.020
 
 
 def rot_autocorr_asymmetry(arr: np.ndarray) -> tuple[float, str]:
@@ -684,12 +699,18 @@ def main() -> int:
         good_m: dict[tuple[int, int], float] = {}
         good_i: dict[tuple[int, int], float] = {}
         asym_m_cnt = 0
-        grid_pts = [(dx, dy) for dy in range(-50, 51, 10) for dx in range(-50, 51, 10) if MIN_SUB_OFF_UM <= math.hypot(dx, dy) <= MAX_SUB_OFF_UM]
+        grid_pts = [
+            (dx, dy)
+            for dy in range(-int(MAX_SUB_OFF_UM), int(MAX_SUB_OFF_UM) + 1, 10)
+            for dx in range(-int(MAX_SUB_OFF_UM), int(MAX_SUB_OFF_UM) + 1, 10)
+            if MIN_SUB_OFF_UM <= math.hypot(dx, dy) <= MAX_SUB_OFF_UM
+        ]
+        half_sub = SUB_FOV_UM // 2
         for dx, dy in grid_pts:
             mtot = np.array([dx, dy], dtype=np.float64) - loo_vecs[(8, k)]
             if max(abs(float(mtot[0])), abs(float(mtot[1]))) <= MAX_TOTAL_OFF_UM:
-                x0, y0 = 256 + dx - 160, 256 + dy - 160
-                cm8 = s_aligned_512[(8, k)][y0 : y0 + 320, x0 : x0 + 320]
+                x0, y0 = 256 + dx - half_sub, 256 + dy - half_sub
+                cm8 = s_aligned_512[(8, k)][y0 : y0 + SUB_FOV_UM, x0 : x0 + SUB_FOV_UM]
                 am8, _ = rot_autocorr_asymmetry(gray_inv(cm8))
                 if am8 >= 0.45:
                     asym_m_cnt += 1
@@ -697,8 +718,8 @@ def main() -> int:
                         good_m[(dx, dy)] = am8
             itot = np.array([dx, dy], dtype=np.float64) - loo_vecs[(10, k)]
             if max(abs(float(itot[0])), abs(float(itot[1]))) <= MAX_TOTAL_OFF_UM:
-                x0, y0 = 256 + dx - 160, 256 + dy - 160
-                ci10 = s_aligned_512[(10, k)][y0 : y0 + 320, x0 : x0 + 320]
+                x0, y0 = 256 + dx - half_sub, 256 + dy - half_sub
+                ci10 = s_aligned_512[(10, k)][y0 : y0 + SUB_FOV_UM, x0 : x0 + SUB_FOV_UM]
                 ai10, _ = rot_autocorr_asymmetry(inv_red(ci10))
                 if ai10 >= 0.45 and cross_sec_chirality_ok(r96_by_reg[k], ci10, is_ihc=True):
                     good_i[(dx, dy)] = ai10
@@ -737,8 +758,8 @@ def main() -> int:
         break
     assert mid_shifts_by_reg and ihc_shifts_by_reg, "Failed to sample valid balanced sub-FOV shifts!"
 
-    # Sample 13 matched-pair distractor regions (Sec 8 + Sec 10, ref withheld) with
-    # matched 30-50 um / 45-90 um synthetic shifts and strict mask containment!
+    # Sample matched-pair distractor regions (Sec 8 + Sec 10, ref withheld) with
+    # matched synthetic shifts and strict mask containment!
     rng_dec = np.random.RandomState(RNG_SEED + 101)
     dec_mid_transforms: dict[str, tuple[np.ndarray, np.ndarray, float]] = {}
     dec_ihc_transforms: dict[str, tuple[np.ndarray, np.ndarray, float]] = {}
@@ -746,8 +767,10 @@ def main() -> int:
     dec_ihc_pose: dict[str, tuple[float, bool]] = {}
     dec_mid_shifts: dict[str, tuple[int, int]] = {}
     dec_ihc_shifts: dict[str, tuple[int, int]] = {}
-    dec_mid_flips = [bool(x) for x in rng_dec.permutation([True] * 7 + [False] * 6)]
-    dec_ihc_flips = [bool(x) for x in rng_dec.permutation([True] * 6 + [False] * 7)]
+    n_mf = (n_dec + 1) // 2
+    n_if = n_dec // 2
+    dec_mid_flips = [bool(x) for x in rng_dec.permutation([True] * n_mf + [False] * (n_dec - n_mf))]
+    dec_ihc_flips = [bool(x) for x in rng_dec.permutation([True] * n_if + [False] * (n_dec - n_if))]
 
     # Core target polygons for pairwise non-overlap checks during decoy shift sampling
     core_mid_polys = {
@@ -1034,7 +1057,7 @@ def main() -> int:
     solve_sh = (
         "#!/usr/bin/env bash\n"
         f"# Reference oracle for {TASK_ID} (3-section sub-FOV stack with {n_dec} matched-pair distractors).\n"
-        "# Writes verified MIIT Sec 6 (480 um) -> Sec 8 (320 um) -> Sec 10 (320 um) GT to /workspace/answer.json.\n"
+        "# Writes verified MIIT Sec 6 (480 um) -> Sec 8 (260 um) -> Sec 10 (260 um) GT to /workspace/answer.json.\n"
         "set -euo pipefail\n\n"
         'workspace="${VLE_WORKSPACE_DIR:-/workspace}"\n'
         'mkdir -p "$workspace"\n\n'
@@ -1050,7 +1073,7 @@ def main() -> int:
     max_pf_z = max(float(r["max_offaxis_z"]) for r in fft_checks)
     manifest = {
         "task_id": TASK_ID,
-        "schema": f"3-section sub-FOV stack with {n_dec} matched-pair distractors ({n} ref 480um, {n_pool} mid 320um, {n_pool} ihc 320um @ 1.25 um/px)",
+        "schema": f"3-section sub-FOV stack with {n_dec} matched-pair distractors ({n} ref {REF_FOV_UM}um, {n_pool} mid {SUB_FOV_UM}um, {n_pool} ihc {SUB_FOV_UM}um @ 1.25 um/px)",
         "source_dataset": "MIIT Test Dataset (Wess et al., GigaScience 2025, DOI: 10.1093/gigascience/giaf035; Zenodo 10.5281/zenodo.14931377)",
         "source_license": "CC0-1.0",
         "rng_seed": RNG_SEED,

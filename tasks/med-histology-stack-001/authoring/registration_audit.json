@@ -56,7 +56,7 @@
           "img_gray_disk24_ncc": 0.581,
           "img_mi_dtheta_deg": -1.0,
           "img_mi_val": 0.179,
-          "sub_asym": 0.794
+          "sub_asym": 0.814
         },
         "10": {
           "landmark_xy": [
@@ -88,7 +88,7 @@
           "img_gray_disk24_ncc": 0.384,
           "img_mi_dtheta_deg": -5.0,
           "img_mi_val": 0.102,
-          "sub_asym": 0.779
+          "sub_asym": 0.649
         }
       }
     },
@@ -136,7 +136,7 @@
           "img_gray_disk24_ncc": 0.617,
           "img_mi_dtheta_deg": -1.0,
           "img_mi_val": 0.267,
-          "sub_asym": 0.551
+          "sub_asym": 0.481
         },
         "10": {
           "landmark_xy": [
@@ -168,7 +168,7 @@
           "img_gray_disk24_ncc": 0.402,
           "img_mi_dtheta_deg": -9.0,
           "img_mi_val": 0.121,
-          "sub_asym": 0.69
+          "sub_asym": 0.584
         }
       }
     },
@@ -216,7 +216,7 @@
           "img_gray_disk24_ncc": 0.483,
           "img_mi_dtheta_deg": 3.0,
           "img_mi_val": 0.154,
-          "sub_asym": 0.79
+          "sub_asym": 0.694
         },
         "10": {
           "landmark_xy": [
@@ -248,7 +248,7 @@
           "img_gray_disk24_ncc": 0.349,
           "img_mi_dtheta_deg": -1.0,
           "img_mi_val": 0.08,
-          "sub_asym": 0.828
+          "sub_asym": 0.804
         }
       }
     },
@@ -293,7 +293,7 @@
           "img_gray_disk24_ncc": 0.673,
           "img_mi_dtheta_deg": -1.0,
           "img_mi_val": 0.358,
-          "sub_asym": 0.46
+          "sub_asym": 0.569
         },
         "10": {
           "landmark_xy": null,
@@ -322,7 +322,7 @@
           "img_gray_disk24_ncc": 0.443,
           "img_mi_dtheta_deg": -12.0,
           "img_mi_val": 0.244,
-          "sub_asym": 0.813
+          "sub_asym": 0.644
         }
       }
     },
@@ -367,7 +367,7 @@
           "img_gray_disk24_ncc": 0.551,
           "img_mi_dtheta_deg": -4.0,
           "img_mi_val": 0.181,
-          "sub_asym": 0.596
+          "sub_asym": 0.538
         },
         "10": {
           "landmark_xy": null,
@@ -396,7 +396,7 @@
           "img_gray_disk24_ncc": 0.292,
           "img_mi_dtheta_deg": -17.0,
           "img_mi_val": 0.066,
-          "sub_asym": 0.674
+          "sub_asym": 0.7
         }
       }
     }

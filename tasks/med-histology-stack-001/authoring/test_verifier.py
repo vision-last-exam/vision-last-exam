@@ -164,7 +164,7 @@ def main() -> int:
         ("mid_ang_str", "mid_ccw_deg", "12.3"),
         ("ihc_ang_null", "ihc_ccw_deg", None),
         ("mid_id_upper", "mid_id", "MID_01"),
-        ("ihc_id_unknown", "ihc_id", "ihc_19"),
+        ("ihc_id_unknown", "ihc_id", "ihc_21"),
         ("mid_id_old_hes", "mid_id", "hes_01"),
         ("mid_chir_bad", "mid_chirality", "mirrored"),
         ("ihc_chir_null", "ihc_chirality", None),
@@ -212,11 +212,11 @@ def main() -> int:
     d_dec_i[r0]["ihc_id"] = decoy_i
     check("decoy_ihc_id_wrong", 0, jb(d_dec_i), expect_valid=True)
     d_oob_m = valid_copy()
-    d_oob_m[r0]["mid_id"] = "mid_19"
-    check("out_of_pool_mid_19", 0, jb(d_oob_m), expect_valid=False)
+    d_oob_m[r0]["mid_id"] = "mid_21"
+    check("out_of_pool_mid_21", 0, jb(d_oob_m), expect_valid=False)
     d_oob_i = valid_copy()
-    d_oob_i[r0]["ihc_id"] = "ihc_19"
-    check("out_of_pool_ihc_19", 0, jb(d_oob_i), expect_valid=False)
+    d_oob_i[r0]["ihc_id"] = "ihc_21"
+    check("out_of_pool_ihc_21", 0, jb(d_oob_i), expect_valid=False)
 
     # Wrong root/entry types & filesystem edge cases
     check("root_list", 0, b"[]", expect_valid=False)

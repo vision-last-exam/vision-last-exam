@@ -333,12 +333,14 @@ def main() -> int:
         i_fi = 1 if i_fl else 0
         valid_i = np.array([ang_err(float(a), i_ang) <= TOL_DEG for a in angles], dtype=bool)
 
+        sub_ncc_sz = int(round(120 * mid_im.shape[0] / float(ref_im.shape[0])))
+        sub_nmi_sz = int(round(96 * mid_im.shape[0] / float(ref_im.shape[0])))
         r120 = cv2.resize(ref_im, (120, 120), interpolation=cv2.INTER_AREA)
-        m80 = cv2.resize(mid_im, (80, 80), interpolation=cv2.INTER_AREA)
-        i80 = cv2.resize(ihc_im, (80, 80), interpolation=cv2.INTER_AREA)
+        m80 = cv2.resize(mid_im, (sub_ncc_sz, sub_ncc_sz), interpolation=cv2.INTER_AREA)
+        i80 = cv2.resize(ihc_im, (sub_ncc_sz, sub_ncc_sz), interpolation=cv2.INTER_AREA)
         r96 = cv2.resize(ref_im, (96, 96), interpolation=cv2.INTER_AREA)
-        m64 = cv2.resize(mid_im, (64, 64), interpolation=cv2.INTER_AREA)
-        i64 = cv2.resize(ihc_im, (64, 64), interpolation=cv2.INTER_AREA)
+        m64 = cv2.resize(mid_im, (sub_nmi_sz, sub_nmi_sz), interpolation=cv2.INTER_AREA)
+        i64 = cv2.resize(ihc_im, (sub_nmi_sz, sub_nmi_sz), interpolation=cv2.INTER_AREA)
 
         pair_details: dict[str, dict[str, Any]] = {}
         for mode, ch_list, tb_ncc, tb_nmi, gt_fl, gt_ang, is_ihc in (
@@ -423,9 +425,10 @@ def main() -> int:
 
         # Zero-bleed overlap-masked mid_gt_aligned -> ihc_gt AND conditional ihc | (ref + mid) (18 MaskedNCC settings)
         m64_u = m64[:, ::-1].copy() if m_fl else m64
-        rot_m = cv2.getRotationMatrix2D((31.5, 31.5), m_ang, 1.0)
-        m64_al = cv2.warpAffine(m64_u, rot_m, (64, 64), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-        mask_m = cv2.warpAffine(np.ones((64, 64), np.uint8), rot_m, (64, 64), flags=cv2.INTER_NEAREST, borderValue=0) > 0
+        ctr_m = (sub_nmi_sz - 1) / 2.0
+        rot_m = cv2.getRotationMatrix2D((ctr_m, ctr_m), m_ang, 1.0)
+        m64_al = cv2.warpAffine(m64_u, rot_m, (sub_nmi_sz, sub_nmi_sz), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        mask_m = cv2.warpAffine(np.ones((sub_nmi_sz, sub_nmi_sz), np.uint8), rot_m, (sub_nmi_sz, sub_nmi_sz), flags=cv2.INTER_NEAREST, borderValue=0) > 0
         mi_opp = 0
         rm_opp = 0
         mi_margins: list[float] = []
