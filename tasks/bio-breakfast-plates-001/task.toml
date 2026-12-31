@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/bio-breakfast-plates-001"
+version = "1.0.0"
+description = "Trace six fried eggs through holding plates and simultaneous breakfast service."
+keywords = ["food preparation", "object permanence", "speech grounding", "occlusion"]
+
+[metadata]
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "748x528"
+video_fps = 15
+video_duration_sec = 52.0
+source_platform = "ETH Zurich, CoMind v1"
+source_id = "d053e943-5dd5-4833-a0c8-813de6c93a24"
+source_license = "CC-BY-4.0"
+reward_rule = "Exact six-character assignment in A to F order, all correct or zero."
+
+[agent]
+timeout_sec = 7200.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60.0

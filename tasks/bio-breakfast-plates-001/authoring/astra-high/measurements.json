@@ -1,0 +1,38 @@
+{
+  "input_hashes": {
+    "instruction.md": "68a44a38135aeb06dd752b8d41b64e64266e5c7ed08012c5410b474d3b5d9e88",
+    "workspace/C.png": "a20f259ad1cb841c386fd41685cb0129f935b4877cb77c1a2d6d24ce8d73682b",
+    "workspace/D.png": "7034c513d2fce4f7bbc341bc558a8e7e50544da22d0cbfe3b7836b8b9ed8ca00",
+    "workspace/EB.png": "276f94c5fd1794d924110db69e0bad44dda2dd1d45c0b7ea7d3468a39a7505e1",
+    "workspace/FA.png": "04c457915ae7ed98eecb35777067642565ad565bc911585326aed326cfcf8933",
+    "workspace/board.png": "50ba441a486b62049bb6b41b42c46fa14f38303c58a146b8fa085e419e8b5d23",
+    "workspace/earlier.wav": "0c9b0655141dc4d01cd4353355fcf9924728393fc6e1e8f8270fc0850e5264fe",
+    "workspace/rack.png": "69b3b405c0cf581cf6725c96048cc04ee52c756791d7d112c3175523fe013809",
+    "workspace/serving.wav": "1f42192210b26b8a195450adcda728e852a09d1c3a7b67ad10776af32452f536",
+    "workspace/sleeve.mp4": "63d0b15680fc8e76eccdad5b5d47701c6d56e3bad4e346c68c0c918e6ef81683",
+    "workspace/watch.mp4": "892a0be6c5b9c0a0f50166f7205a104bb5320fd70afbe9deb1bc5243fe01e6d3"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 25,
+      "seconds": 137.608,
+      "score": 1.0,
+      "result": {
+        "total": 6,
+        "correct": 6,
+        "wrong": [],
+        "valid": true,
+        "severity": "exact",
+        "misplaced": 0
+      },
+      "answer_sha256": "4b5f35c549dad00cb91350217b111896fa22edbf2639626dfcec5f250f1767c2",
+      "replay_same_bytes": true
+    }
+  ]
+}
