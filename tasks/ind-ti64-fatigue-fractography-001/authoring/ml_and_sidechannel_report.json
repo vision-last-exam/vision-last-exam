@@ -1,0 +1,84 @@
+{
+  "task_id": "ind-ti64-fatigue-fractography-001",
+  "feature_extractor": "218-dim dual-view classical texture descriptor (32-bin grayscale histogram + 5 intensity moments + 20 multi-scale GLCM properties [d=1,3,7,15] + 36 uniform LBP [R=1,P=8 and R=3,P=24] + 16 log-spaced 2D-FFT radial power rings, concatenated across Overview and Zoom)",
+  "split_protocol": "Exact 6->14 physically disjoint bar split + 30 random stratified 6->14 bar-disjoint splits",
+  "gate1_tabular_ml": {
+    "RF": {
+      "exact_acc": 0.1429,
+      "exact_correct": 2,
+      "rnd30_mean": 0.2071,
+      "rnd30_min": 0.0714,
+      "rnd30_max": 0.3571
+    },
+    "RBF-SVM": {
+      "exact_acc": 0.1429,
+      "exact_correct": 2,
+      "rnd30_mean": 0.2024,
+      "rnd30_min": 0.0714,
+      "rnd30_max": 0.3571
+    },
+    "1-NN": {
+      "exact_acc": 0.1429,
+      "exact_correct": 2,
+      "rnd30_mean": 0.2119,
+      "rnd30_min": 0.0714,
+      "rnd30_max": 0.3571
+    },
+    "3-NN": {
+      "exact_acc": 0.0714,
+      "exact_correct": 1,
+      "rnd30_mean": 0.1857,
+      "rnd30_min": 0.0714,
+      "rnd30_max": 0.3571
+    },
+    "Ridge": {
+      "exact_acc": 0.1429,
+      "exact_correct": 2,
+      "rnd30_mean": 0.2095,
+      "rnd30_min": 0.0,
+      "rnd30_max": 0.4286
+    }
+  },
+  "side_channel_audit": {
+    "features": [
+      "overview_kb",
+      "zoom_kb",
+      "overview_mean",
+      "overview_std",
+      "zoom_mean",
+      "zoom_std"
+    ],
+    "results": {
+      "RF": {
+        "exact": 0.0714,
+        "rnd30_mean": 0.1976
+      },
+      "RBF-SVM": {
+        "exact": 0.1429,
+        "rnd30_mean": 0.1929
+      },
+      "1-NN": {
+        "exact": 0.1429,
+        "rnd30_mean": 0.1929
+      },
+      "3-NN": {
+        "exact": 0.0714,
+        "rnd30_mean": 0.1476
+      },
+      "Ridge": {
+        "exact": 0.2143,
+        "rnd30_mean": 0.1833
+      }
+    },
+    "png_metadata_chunks_across_all_40_files": 0,
+    "uniform_resolution": "1024x880 (all 40 PNGs)",
+    "uniform_mode": "8-bit grayscale L (all 40 PNGs)",
+    "total_bytes": 23018335,
+    "total_mib": 21.952
+  },
+  "text_only_baseline": {
+    "majority_class_accuracy": 0.2143,
+    "majority_class_correct": "3/14",
+    "reward": 0
+  }
+}

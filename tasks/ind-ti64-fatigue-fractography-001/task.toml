@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-ti64-fatigue-fractography-001"
+version = "0.1.0"
+description = "Joint HIP thermal processing regime and rotating-bending fatigue-life classification of 14 blind laser powder bed fused (LPBF) Ti-6Al-4V fracture surfaces from native 1024x880 dual-magnification SEM-SE micrographs against 6 physically disjoint reference bars"
+keywords = ["vle", "superhuman-vision", "materials-science", "fractography", "sem", "ti-6al-4v", "additive-manufacturing", "lpbf", "fatigue", "hip", "nist", "D04"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "nist"
+source_id = "ark:/88434/mds2-3402"
+source_license = "Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 40
+image_resolution = "1024x880"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 14/14 blind Ti-6Al-4V fatigue fracture specimens are assigned to their exact joint (HIP thermal regime x fatigue-life regime) class"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

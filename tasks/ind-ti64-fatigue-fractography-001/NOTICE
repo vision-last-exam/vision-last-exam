@@ -1,0 +1,34 @@
+THIRD-PARTY DATASET ATTRIBUTION AND LICENSE NOTICE
+
+Task: vle/ind-ti64-fatigue-fractography-001
+
+Source Dataset:
+- Title: Dataset of Additive Manufacturing Laser Powder Bed Fusion Ti-6Al-4V
+  Subjected to Various Novel Hot Isostatic Pressing (HIP) Treatments
+- Authors: Nicholas Derimow, Jake T. Benzing, Newell Moser, Orion L. Kafka,
+  Howie Joress, Austin McDannald, Jacob Garcia, Benjamin Caplins, Lucas Koepke,
+  David Newton, Ping Lu, Frank W. DelRio, Chad Beamer, Ryan Fishel, Nik Hrabe
+- Publisher: National Institute of Standards and Technology (NIST), U.S. Department
+  of Commerce
+- Persistent Identifier: ark:/88434/mds2-3402
+- DOI: https://doi.org/10.18434/mds2-3402
+- License: NIST Open License / U.S. Government Public Domain
+  (https://www.nist.gov/open/license)
+- Associated Peer-Reviewed Publications:
+  * Derimow, N. et al. (2024). "Microstructure and mechanical properties of laser
+    powder bed fusion Ti-6Al-4V after HIP treatments with varied temperatures and
+    cooling rates." Materials & Design, 247, 113388.
+    https://doi.org/10.1016/j.matdes.2024.113388
+  * Derimow, N. et al. (2025). "Precipitation hardening of laser powder bed fusion
+    Ti-6Al-4V." Materials Science and Engineering: A, 921, 147549.
+    https://doi.org/10.1016/j.msea.2024.147549
+
+Modifications:
+The 40 native 1024x880 8-bit grayscale lossless PNG files under
+environment/assets/references/ and environment/assets/queries/ were deterministically
+extracted from the 16-bit SEM-SE TIFF fractographs in Microscopy/RBF Fractography/
+by lossless high-byte extraction (arr // 256, as all source TIFF intensities are
+multiples of 256), cropping exclusively the bottom 63-pixel instrument data footer
+(rows 880..942 containing specimen labels and dates), and stripping all non-pixel
+metadata chunks. See authoring/build_and_audit.py and authoring/PROVENANCE_AND_BUILD.md
+for exact specimen mapping and reproducibility details.
