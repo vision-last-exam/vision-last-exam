@@ -1,0 +1,9 @@
+B center [1408.0, 792.0] seasonal candidates ['04-12 15:43', '09-02 15:42'] late-season error (8, -18)
+B center [1326.0, 556.5] seasonal candidates ['04-12 15:36', '09-02 15:35'] late-season error (8, -25)
+B center [1244.0, 321.0] seasonal candidates ['04-11 15:30', '09-02 15:29'] late-season error (8, -31)
+B center [1162.0, 85.5] seasonal candidates ['04-11 15:22', '09-03 15:21'] late-season error (9, -39)
+B center [1080.0, -150.0] seasonal candidates ['04-11 15:14', '09-03 15:13'] late-season error (9, -47)
+B center [1408.0, 792.0] uniform ± 1 px 484 / 500 pass signed day/minute P05/50/95 [[5, -29], [8, -19], [10, -7]]
+B center [1408.0, 792.0] uniform ± 2 px 416 / 500 pass signed day/minute P05/50/95 [[1, -40], [8, -21], [12, 0]]
+B center [1080.0, -150.0] uniform ± 1 px 461 / 500 pass signed day/minute P05/50/95 [[6, -56], [9, -48], [11, -38]]
+B center [1080.0, -150.0] uniform ± 2 px 389 / 500 pass signed day/minute P05/50/95 [[4, -66], [9, -49], [13, -30]]

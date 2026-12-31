@@ -1,0 +1,7 @@
+A f, horizon, roll [1153.465  735.885   -0.304] B f, pitch [5806.183   16.934]
+B four lamp height/camera height [0.175 0.184 0.185 0.184]
+B four lamp-derived elevation [35.61  36.098 36.514 36.748] shadow angles [24.479 25.156 25.754 24.955]
+Ground residuals in lamp heights [0.019 0.05  0.048 0.058 0.082 0.012 0.059]
+A sunlight vanishing point [ 3189.554 -3054.614] A elevation [image, clock] [56.297 55.132]
+A to B ground rotation 44.958
+B az, el [224.305  36.242] candidates ['04-12 15:43', '09-02 15:42']

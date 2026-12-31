@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-shadow-calendar-001"
+version = "0.2.0"
+description = "Infer a missing month, day and time from two viewpoints of a public square."
+keywords = ["vle", "solar geometry", "cross-view calibration", "shadows"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+source_platform = "Wikimedia Commons / Foto-Webcam.eu"
+source_id = "Husum 03 ies by Frank Vincentz and husum-marktplatz 2025/08/25/1600"
+source_license = "A CC-BY-SA-3.0. B Foto-Webcam.eu camera-specific publication terms with clickable credit (see NOTICE)."
+face_policy = "strict_zero_face"
+audio_removed = true
+image_resolution = "A 1440x960, B 2816x1584"
+reward_rule = "Date within 10 days and clock within 60 minutes independently, inclusive. Optional year ignored."
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+image_count = 2
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

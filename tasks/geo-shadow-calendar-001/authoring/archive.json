@@ -1,0 +1,15 @@
+{
+  "name": "Husum, Germany",
+  "lat": 54.476987,
+  "lon": 9.051664,
+  "a": "2013-07-02 12:06",
+  "url_a": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Husum_-_Markt%2BTine-Brunnen%2BSt._Marienkirche_03_ies.jpg",
+  "b": "2025-08-25 16:00",
+  "url_b": "https://www.foto-webcam.eu/webcam/husum-marktplatz/2025/08/25/1600_hu.jpg",
+  "camera": "husum-marktplatz",
+  "sha256_a": "76911d4a24bc293a56aa44b1b15c8a7745051a2a48e88da7dc34c5e4980d59d8",
+  "page_a": "https://commons.wikimedia.org/wiki/File:Husum_-_Markt%2BTine-Brunnen%2BSt._Marienkirche_03_ies.jpg",
+  "sha256_b": "3de2c62bfe2cf629354044132c68e6dc99fbc2b327fb00edcb8bc813c16db7d1",
+  "page_b": "https://www.foto-webcam.eu/webcam/husum-marktplatz/2025/08/25/1600",
+  "note": "For A the camera EXIF reports 11:07:57. The public clock and the adjacent photograph instead support approximately 12:06 local time. B uses the camera archive independently of that estimate."
+}

@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "agent": "Codex CLI",
+  "cli": "0.180.0-alpha.5.1",
+  "agent_timeout_sec": 5400,
+  "input_sha256": {
+    "A.png": "3dda0041c445c8017e7b4012fc46f3852321abc546d5b8f09518b050fea4c51e",
+    "B.png": "0f1fc685bbd0a83af47f48f2359ac038b44cc62bca1fdfd35d1375471c8466e6"
+  },
+  "instruction_sha256": "619d2f6a152e3c1a7d9cf8dfb283e767aade544a4e91b9559351cb6dda370d3b",
+  "harness": "Local Harbor 0.3.0 with Codex CLI adapter. Python terminal and image viewer in Docker.",
+  "fresh_inference": true,
+  "airgapped": true,
+  "network_mode": "none",
+  "web_search": 0,
+  "code_execution": true,
+  "prompt_version": "Minimal English prompt. Only location, paths, reference date and time, question and JSON output.",
+  "judge_sha256": "577a38ea7ab3aa4c38b6afb36e873dfcbaf32e563a1e9c32379f159deb16bb90",
+  "started_utc": "2026-12-30T05:28:23.231+00:00",
+  "finished_utc": "2026-12-30T06:18:33.298+00:00",
+  "elapsed_seconds": 3010.07,
+  "tool_calls": 137,
+  "tools": {
+    "exec_command": 65,
+    "view_image": 72
+  },
+  "tool_errors": 0,
+  "exit_code": 0,
+  "reconnect_events": 2,
+  "submitted": "08-24 16:23",
+  "report": {
+    "valid": true,
+    "timestamp": "08-24 16:23",
+    "date_delta_days": -1,
+    "time_delta_minutes": 23,
+    "reward": 1
+  },
+  "verified_by": "Harbor verifier and separate replay of tests/evaluate.py on the same saved submission."
+}

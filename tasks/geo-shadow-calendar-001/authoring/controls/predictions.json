@@ -1,0 +1,104 @@
+{
+  "08181600": {
+    "manual": {
+      "az_deg": 224.917,
+      "el_deg": 38.51,
+      "spring": "04-18 15:40",
+      "late_summer": "08-26 15:42",
+      "choice": "08-26 15:42"
+    },
+    "manual_no_registration": {
+      "az_deg": 224.335,
+      "el_deg": 38.729,
+      "spring": "04-18 15:38",
+      "late_summer": "08-26 15:40",
+      "choice": "08-26 15:40"
+    },
+    "ellipse_80": {
+      "az_deg": 225.031,
+      "el_deg": 38.451,
+      "spring": "04-18 15:40",
+      "late_summer": "08-26 15:43",
+      "choice": "08-26 15:43"
+    },
+    "ellipse_90": {
+      "az_deg": 225.214,
+      "el_deg": 38.442,
+      "spring": "04-18 15:41",
+      "late_summer": "08-26 15:43",
+      "choice": "08-26 15:43"
+    },
+    "ellipse_100": {
+      "az_deg": 225.233,
+      "el_deg": 38.486,
+      "spring": "04-19 15:40",
+      "late_summer": "08-26 15:43",
+      "choice": "08-26 15:43"
+    },
+    "ellipse_110": {
+      "az_deg": 225.191,
+      "el_deg": 38.515,
+      "spring": "04-19 15:40",
+      "late_summer": "08-26 15:43",
+      "choice": "08-26 15:43"
+    },
+    "ellipse_120": {
+      "az_deg": 225.275,
+      "el_deg": 38.526,
+      "spring": "04-19 15:40",
+      "late_summer": "08-26 15:43",
+      "choice": "08-26 15:43"
+    }
+  },
+  "08201600": {
+    "manual": {
+      "az_deg": 224.478,
+      "el_deg": 37.927,
+      "spring": "04-16 15:40",
+      "late_summer": "08-28 15:41",
+      "choice": "08-28 15:41"
+    },
+    "manual_no_registration": {
+      "az_deg": 223.897,
+      "el_deg": 38.141,
+      "spring": "04-16 15:38",
+      "late_summer": "08-28 15:39",
+      "choice": "08-28 15:39"
+    },
+    "ellipse_80": {
+      "az_deg": 224.842,
+      "el_deg": 37.768,
+      "spring": "04-16 15:41",
+      "late_summer": "08-28 15:43",
+      "choice": "08-28 15:43"
+    },
+    "ellipse_90": {
+      "az_deg": 224.975,
+      "el_deg": 37.731,
+      "spring": "04-16 15:42",
+      "late_summer": "08-28 15:43",
+      "choice": "08-28 15:43"
+    },
+    "ellipse_100": {
+      "az_deg": 224.947,
+      "el_deg": 37.793,
+      "spring": "04-16 15:41",
+      "late_summer": "08-28 15:43",
+      "choice": "08-28 15:43"
+    },
+    "ellipse_110": {
+      "az_deg": 225.04,
+      "el_deg": 37.797,
+      "spring": "04-17 15:41",
+      "late_summer": "08-28 15:43",
+      "choice": "08-28 15:43"
+    },
+    "ellipse_120": {
+      "az_deg": 225.089,
+      "el_deg": 37.83,
+      "spring": "04-17 15:42",
+      "late_summer": "08-28 15:43",
+      "choice": "08-28 15:43"
+    }
+  }
+}
