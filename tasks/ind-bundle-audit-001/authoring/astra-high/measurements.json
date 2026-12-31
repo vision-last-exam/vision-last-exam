@@ -1,0 +1,35 @@
+{
+  "input_hashes": {
+    "instruction.md": "00cd28bed09bea1fbcb43c1c4bb88c2d631d525ac5701e1305771ea739b7a37b",
+    "workspace/black.mp4": "941ea835bda1c340bc66ddd3088f53c4a76a2d42dd6fd106198718bcf0c678a9",
+    "workspace/black.wav": "23642b82f7f21c33f07d603ad89a3e5cf923c779bd2acbd8d312e2155b8738bb",
+    "workspace/gray.mp4": "f2e0d4ff9f9731fbdf30d3da092b859b3df7b502e832ccc8c062acacc8fccc8e"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 44,
+      "seconds": 219.5,
+      "score": 1.0,
+      "result": {
+        "total": 4,
+        "correct": 4,
+        "items_total": 4,
+        "items_correct": 4,
+        "length_correct": 1,
+        "length_error_mm": 0,
+        "missing": [],
+        "extra": [],
+        "invalid": false,
+        "reward": 1
+      },
+      "answer_sha256": "098af6d6748d9bb679341c0b984fd43779a9158654a3870c8091e0f30ed0a6f6",
+      "replay_same_bytes": true
+    }
+  ]
+}
