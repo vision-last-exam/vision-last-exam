@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-radar-tangent-001"
+version = "0.1.0"
+description = "Locate a tangent line by registering parallel and circular ground-penetrating radar passes."
+keywords = ["vle", "geophysics", "ground-penetrating radar", "survey registration"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.14783997"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 33
+image_resolution = "740x510 (straight), 592 to 2424 columns by 510 rows (circles)"
+reward_rule = "Exact file number of the positive-y tangent to the 105 cm survey circle."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"
