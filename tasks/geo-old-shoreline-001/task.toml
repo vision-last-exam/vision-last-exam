@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-old-shoreline-001"
+version = "0.1.0"
+description = "Follow seven old shorelines of drawn-down reservoirs along bare banks and find where each crosses a given line."
+keywords = ["vle", "superhuman-vision", "geomorphology", "hydrology", "reservoir", "shoreline", "contour", "aerial-photograph", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "USDA NAIP orthophotos; USGS 3D Elevation Program"
+source_id = "6 NAIP tiles of 2021 to 2024 and the 3DEP 1 m elevation of the same four areas, listed in authoring/areas.csv"
+source_license = "Public domain (USDA NAIP and USGS 3DEP)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 4
+image_resolution = "3200x3200, 2667x2667"
+reward_rule = "1 if all seven points are within 10 px of their segments and project into the respective 1.5 m elevation bands, otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
