@@ -1,0 +1,23 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": false,
+  "docker_networks": [],
+  "instruction_sha256": "243a0c00205e9b68c981c38c5e1a08b9429db6fcb6cf94d59e0608825ea571bd",
+  "task": "comm-arabic-concordance-001",
+  "trial": 3,
+  "commit_tested": "19d974b76d1614f8296195f050aaf7e4084a1bdb",
+  "harbor_version": "0.31.0",
+  "environment": "docker",
+  "harbor_task_checksum": "6e3d105c96e65144ee586add7abe9e0a7a82c175d26d814301f0a0b5a73e8833",
+  "harbor_lock_digest": "sha256:11140842018dc68a195b23a1ddd2173fd4532c49c19b75b75af7ae6eb3119b1b",
+  "max_retries": 0,
+  "started_at": "2026-12-27T13:59:20.105139Z",
+  "finished_at": "2026-12-27T14:07:43.685851Z",
+  "agent_exit_code": 0,
+  "agent_tool_calls_completed": 134,
+  "exception_info": null,
+  "reward": 1,
+  "answer_sha256": "f7511bd9ce1f838a3617cec3bda60f8517fb0d3c16ae39ce0fbc500e267060f0",
+  "report_sha256": "317457e3ae81a366453b107382c1eb808b2ea875cda97a2ebfed33f2e74c59fe"
+}

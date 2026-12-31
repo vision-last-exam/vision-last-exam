@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": false,
+  "docker_networks": [
+    "none"
+  ],
+  "instruction_sha256": "cc4820656515f09b919593f80688a505268aad440cb7ec35bf170879d495bfd8",
+  "exit": 0,
+  "revision": "v2",
+  "environment": "Local isolated Docker workspace, Codex CLI with terminal and image inspection",
+  "tool_calls_completed": 12,
+  "input_sha256": {
+    "recto.png": "e3e69aa65f82e5913ab7ead0fecace4a3d9a7822d0283efee41f10786dfe4be4",
+    "verso.png": "3fb74082b187d52a1adfe1dbc67227d0bc9150fd0421e35002b847f3e1ec6fd1"
+  },
+  "verifier_sha256": "d78b6d7581476ac01f111d23f103eec2f42aab2f1ee56fe5fde5d24aec00d680",
+  "gt_sha256": "4b9e5f290884a04a087d1085543e045281fc53d79a9c3c3d36c095cd5e41f89d",
+  "answer_sha256": "5420f7a16a88c56791f0d8517f014c3687168f17dc93673130ac9d54bef5a710",
+  "report_sha256": "b32dc0b6fcf3bdc1b6d93ab6aab4557676018a05ce4418a39dfccd628dc1bb67",
+  "reward": 1
+}

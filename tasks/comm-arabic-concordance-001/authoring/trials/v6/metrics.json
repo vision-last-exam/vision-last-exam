@@ -1,0 +1,62 @@
+{
+  "photo_ids_correct": 512,
+  "queries_exact": 24,
+  "face_lists_exact": 50,
+  "references_found": 98,
+  "references_given": 102,
+  "omissions": [
+    [
+      8,
+      "B",
+      22
+    ],
+    [
+      8,
+      "F",
+      19
+    ],
+    [
+      20,
+      "B",
+      4
+    ],
+    [
+      20,
+      "B",
+      6
+    ],
+    [
+      20,
+      "B",
+      32
+    ],
+    [
+      28,
+      "B",
+      23
+    ]
+  ],
+  "additions": [
+    [
+      8,
+      "B",
+      12
+    ],
+    [
+      8,
+      "B",
+      21
+    ],
+    [
+      19,
+      "F",
+      24
+    ],
+    [
+      28,
+      "F",
+      15
+    ]
+  ],
+  "association_errors": 10
+}

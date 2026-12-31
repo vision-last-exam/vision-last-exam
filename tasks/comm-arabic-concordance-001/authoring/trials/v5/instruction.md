@@ -1,0 +1,7 @@
+Rebuild a photographic register of fragments from a handwritten Arabic sheet. This conservation simulation uses two different pages of a Maghrebi manuscript as a virtual front and back. It does not assume they were historically opposite faces. The sheet turns over about its vertical axis to read the back upright. Ink shows faintly through the paper from the other face, in mirror view.
+
+The sheet was divided into 16 rows and 16 columns of rectangular fragments without overlaps. Every fragment was photographed on at least one side. No side was photographed twice. The photographs have been separated from one another and mixed. Any individual photograph may be upside down. They show direct views of the respective faces, with small variations in camera alignment and exposure.
+
+register.jpg is a contact sheet containing 20 rows of 20 images without gutters. Number the photographs 1 through 400 in storage order, left to right and then top to bottom. The first photograph is the upright front of the top-left fragment. No other position is known.
+
+Write /workspace/answer.json as a JSON array of 16 rows, each an array of 16 pairs [front_photo, back_photo]. Both IDs in a pair refer to the same physical fragment. Put integer 0 for a missing face. Report the layout as seen from the upright FRONT, left to right within rows, top row first. Use every photograph ID exactly once, including the reference. Do not report rotations. Every position and face assignment must be correct. Supply only the array in UTF-8, at most 1 MiB.

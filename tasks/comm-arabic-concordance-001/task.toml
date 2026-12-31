@@ -1,0 +1,33 @@
+schema_version="1.4"
+artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
+[task]
+name="vle/comm-arabic-concordance-001"
+version="0.6.1"
+description="Restore the paired fragment register and Arabic concordance"
+keywords=["vle","simulation","D11","comm"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D11 Human Communication"
+capability="II. Hyper-Capacity"
+modality="multi_image"
+source_platform="BULAC BiNA"
+source_id="MS.ARA.1943-311387-311388-duplex-index"
+source_license="PDM-1.0 images / Apache-2.0 annotations"
+face_policy="strict_zero_face"
+audio_removed=true
+image_count=1
+image_resolution="1536x5120"
+reward_rule="Exact photo register and at most two missing or extra query-face-line associations in total. Strict JSON as specified."
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"

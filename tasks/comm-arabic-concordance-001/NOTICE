@@ -1,0 +1,19 @@
+Third-party material in comm-arabic-concordance-001
+
+Manuscript images
+Bibliothèque universitaire des langues et civilisations (BULAC), Paris
+Aḥmad ibn Yaḥyá al-Wansharīsī, al-Miʿyār al-Muʿrib, 1786 copy
+MS.ARA.1943, scans 311387 and 311388
+https://bina.bulac.fr/s/bina/ark:/73193/b5x6qh
+https://bina.bulac.fr/iiif/2/150393/manifest
+Public Domain Mark 1.0
+https://creativecommons.org/publicdomain/mark/1.0/
+
+Transcription
+RASAM 2, GIS MOMM, DISTAM, Calfa and BULAC
+https://github.com/calfa-co/rasam-dataset/tree/c670eb6e6b3292899873d8b98c6575b8defce96f
+Apache License, Version 2.0 (full text in authoring/README.md)
+
+Changes
+The two page crops were converted to grayscale and resampled. Pairing, mirrored ink, exposure changes, in-plane camera changes, fragment positions and order are simulated. The task derives line references for 28 entries from normalized PAGE XML transcriptions. No XML files are bundled. See authoring/README.md for attribution, transformations, source links, crop coordinates and the full annotation license.
+The evidence includes line excerpts from the reconstructed image and corresponding RASAM 2 excerpts with normalized comparison strings.

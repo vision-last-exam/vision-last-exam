@@ -1,0 +1,7 @@
+Restore the lost position register for a duplex manuscript scan. This is a conservation simulation using two real pages of handwritten Maghrebi Arabic as the front and back of a virtual sheet. The two texts are different. No historical recto-verso relationship is assumed.
+
+Each original upright page was divided into 12 equal rows and 12 equal columns without gaps or overlaps. The sheet turns over about its vertical axis. Thus in the original upright back view the reverse of a front piece occupies the same row and the horizontally opposite column. The pieces have since been mixed. Some scans are entirely black because that face was not recorded. Every piece has at least one recorded face.
+
+recto.png and verso.png are contact sheets, each with 12 rows and 12 columns, no gutters. In BOTH contact sheets the cell in the same displayed position belongs to the same physical piece. Each recorded face is upright as viewed from its own side. Piece IDs 1 through 144 run left to right across the first contact-sheet row, then the second, and so on. This numbering describes storage only. Use the writing, ink traces and paper on both faces to recover the original layout.
+
+Write /workspace/answer.json as a JSON array of 12 arrays of 12 integers. Report the piece IDs of the restored FRONT viewed upright, top row first and left to right within each row, regardless of reading direction. Use each ID once. All positions must be correct. Submit only the array in UTF-8, at most 1 MiB.
