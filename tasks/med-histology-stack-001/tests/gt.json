@@ -15,7 +15,11 @@
     "mid_05",
     "mid_06",
     "mid_07",
-    "mid_08"
+    "mid_08",
+    "mid_09",
+    "mid_10",
+    "mid_11",
+    "mid_12"
   ],
   "ihc_ids": [
     "ihc_01",
@@ -25,7 +29,11 @@
     "ihc_05",
     "ihc_06",
     "ihc_07",
-    "ihc_08"
+    "ihc_08",
+    "ihc_09",
+    "ihc_10",
+    "ihc_11",
+    "ihc_12"
   ],
   "valid_chiralities": [
     "unflipped",
@@ -34,26 +42,26 @@
   "angle_tolerance_deg": 25.0,
   "ground_truth": {
     "ref_01": {
-      "mid_id": "mid_06",
+      "mid_id": "mid_02",
       "mid_chirality": "flipped",
       "mid_ccw_deg": 151.9,
-      "ihc_id": "ihc_02",
+      "ihc_id": "ihc_09",
       "ihc_chirality": "flipped",
       "ihc_ccw_deg": 19.3
     },
     "ref_02": {
-      "mid_id": "mid_02",
+      "mid_id": "mid_08",
       "mid_chirality": "unflipped",
       "mid_ccw_deg": 152.7,
-      "ihc_id": "ihc_04",
+      "ihc_id": "ihc_03",
       "ihc_chirality": "unflipped",
       "ihc_ccw_deg": 163.8
     },
     "ref_03": {
-      "mid_id": "mid_08",
+      "mid_id": "mid_06",
       "mid_chirality": "unflipped",
       "mid_ccw_deg": 290.4,
-      "ihc_id": "ihc_07",
+      "ihc_id": "ihc_06",
       "ihc_chirality": "unflipped",
       "ihc_ccw_deg": 201.2
     },
@@ -61,7 +69,7 @@
       "mid_id": "mid_01",
       "mid_chirality": "unflipped",
       "mid_ccw_deg": 205.5,
-      "ihc_id": "ihc_01",
+      "ihc_id": "ihc_05",
       "ihc_chirality": "flipped",
       "ihc_ccw_deg": 223.1
     },
@@ -69,7 +77,7 @@
       "mid_id": "mid_05",
       "mid_chirality": "flipped",
       "mid_ccw_deg": 252.7,
-      "ihc_id": "ihc_08",
+      "ihc_id": "ihc_01",
       "ihc_chirality": "flipped",
       "ihc_ccw_deg": 293.6
     }

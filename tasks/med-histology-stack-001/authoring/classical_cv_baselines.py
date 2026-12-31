@@ -22,6 +22,7 @@ Every attack outputs a schema-valid answer.json graded by tests/evaluate.py.
 from __future__ import annotations
 
 import json
+from typing import Any
 import math
 import subprocess
 import sys
@@ -120,7 +121,7 @@ def q_bins(x: np.ndarray, bins: int) -> np.ndarray:
     return np.clip(((x - lo) / (hi - lo + 1e-9) * bins).astype(np.int32), 0, bins - 1)
 
 
-def grade_prediction(pred_dict: dict[str, object]) -> dict[str, object]:
+def grade_prediction(pred_dict: dict[str, Any]) -> dict[str, Any]:
     with tempfile.TemporaryDirectory() as td:
         pred_p, rew_p, rep_p = Path(td) / "answer.json", Path(td) / "reward.txt", Path(td) / "report.json"
         pred_p.write_text(json.dumps(pred_dict), encoding="utf-8")
@@ -348,7 +349,7 @@ def keypoint_score(
         return cv2.normalize(arr, None, 0, 255, cv2.NORM_MINMAX).astype(np.uint8)
 
     use_orb = method == "ORB"
-    det = cv2.ORB_create(nfeatures=1000) if use_orb else cv2.SIFT_create(nfeatures=1000)  # type: ignore[attr-defined]
+    det = getattr(cv2, "ORB_create")(nfeatures=1000) if use_orb else getattr(cv2, "SIFT_create")(nfeatures=1000)
     norm = cv2.NORM_HAMMING if use_orb else cv2.NORM_L2
     bf = cv2.BFMatcher(norm)
     n_ref, n_tgt = len(pa), len(pb)
@@ -436,6 +437,106 @@ def popescu_farid_angle_attack(rgb: np.ndarray) -> tuple[float, float]:
     return float(zo[py, px]), float(np.degrees(np.arctan2(int(py) - h // 2, int(px) - w // 2)) % 90.0)
 
 
+def znorm(arr: np.ndarray) -> np.ndarray:
+    return (arr - float(arr.mean())) / (float(arr.std()) + 1e-8)
+
+
+def znorm_per_ref(arr: np.ndarray) -> np.ndarray:
+    mu = arr.mean(axis=(1, 2, 3), keepdims=True)
+    sd = arr.std(axis=(1, 2, 3), keepdims=True) + 1e-8
+    return (arr - mu) / sd
+
+
+def rank_norm(arr: np.ndarray) -> np.ndarray:
+    flat = arr.ravel()
+    order = np.argsort(flat, kind="mergesort")
+    ranks = np.empty_like(flat, dtype=np.float32)
+    ranks[order] = np.linspace(0.0, 1.0, flat.size, dtype=np.float32)
+    return ranks.reshape(arr.shape)
+
+
+def align_stage1_mid(
+    p_mid: list[np.ndarray],
+    mid_ids: list[str],
+    assign: list[tuple[int, str, str, float]],
+) -> tuple[list[np.ndarray], list[np.ndarray]]:
+    mid_by_id = {mid_ids[j]: p_mid[j] for j in range(len(mid_ids))}
+    al_imgs: list[np.ndarray] = []
+    al_masks: list[np.ndarray] = []
+    for _, tid, ch, ang in sorted(assign, key=lambda x: x[0]):
+        im = mid_by_id[tid]
+        im_u = im[:, ::-1].copy() if ch == "flipped" else im
+        h0, w0 = im_u.shape[:2]
+        mat = cv2.getRotationMatrix2D(((w0 - 1) / 2.0, (h0 - 1) / 2.0), ang, 1.0)
+        al_imgs.append(cv2.warpAffine(im_u, mat, (w0, h0), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT))
+        al_masks.append(cv2.warpAffine(np.ones((h0, w0), np.uint8), mat, (w0, h0), flags=cv2.INTER_NEAREST, borderValue=0) > 0)
+    return al_imgs, al_masks
+
+
+def build_fused_suite(
+    stage_name: str,
+    mid_assign: list[tuple[int, str, str, float]],
+    mid_aligned: list[np.ndarray],
+    mid_masks: list[np.ndarray],
+    p_ref: list[np.ndarray],
+    p_ihc: list[np.ndarray],
+    ref_ids: list[str],
+    ihc_ids: list[str],
+    sza: int,
+    record: Callable[..., None],
+    pack_pred: Callable[..., dict[str, dict[str, object]]],
+    run_full_ens: bool = True,
+    vr_cache: dict[str, np.ndarray] | None = None,
+) -> dict[str, np.ndarray]:
+    """Wire STRONG Stage-1 mid alignment into all single-channel, z-score, and Borda rank ensembles."""
+    ch_specs: list[tuple[str, Callable[[np.ndarray], np.ndarray], Callable[[np.ndarray], np.ndarray], Callable[[np.ndarray], np.ndarray]]] = [
+        ("GrayInv-s1.5", lambda x: gray_inv(x, 1.5), lambda x: gray_inv(x, 1.5), lambda x: gray_inv(x, 1.5)),
+        ("LAB-L-s1.5", lambda x: lab_l_inv(x, 1.5), lambda x: lab_l_inv(x, 1.5), lambda x: lab_l_inv(x, 1.5)),
+        ("LumenSoft-s1.5", lambda x: lumen_soft(x, 1.5), lambda x: lumen_soft(x, 1.5), lambda x: lumen_soft(x, 1.5)),
+        ("InvRed-s1.5", lambda x: blur0(ihc_inv_red(x), 1.5), lambda x: blur0(ihc_inv_red(x), 1.5), lambda x: blur0(ihc_inv_red(x), 1.5)),
+        ("RuifH-InvR-s1.5", lambda x: blur0(hem_od(x), 1.5), lambda x: blur0(hem_od(x), 1.5), lambda x: blur0(ihc_inv_red(x), 1.5)),
+        ("RuifH-BmR-s1.5", lambda x: blur0(hem_od(x), 1.5), lambda x: blur0(hem_od(x), 1.5), lambda x: blur0(blue_excess(x), 1.5)),
+    ]
+    vr_map: dict[str, np.ndarray] = {}
+    vm_map: dict[str, np.ndarray] = {}
+    for nm, fr_fn, fm_fn, fi_fn in ch_specs:
+        vr = vr_cache[nm] if (vr_cache is not None and nm in vr_cache) else disk_ncc_volume(p_ref, p_ihc, fr_fn, fi_fn, ch=1, sza=sza, n_ang=72)
+        vm = overlap_ncc_volume(mid_aligned, mid_masks, p_ihc, fm_fn, fi_fn)
+        vr_map[nm] = vr
+        vm_map[nm] = vm
+        wms = (0.0, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7) if nm == "LAB-L-s1.5" else (0.3, 0.5, 0.7)
+        for wm in wms:
+            vf = (1.0 - wm) * znorm(vr) + wm * znorm(vm)
+            record(
+                f"FUSED-{stage_name}+{nm}(sza={sza},wm={wm})",
+                "chained_3sec",
+                pack_pred(ref_ids, mid_assign, vol_to_hung(vf, ihc_ids)),
+            )
+
+    if not run_full_ens:
+        return vr_map
+
+    core5 = ("GrayInv-s1.5", "LAB-L-s1.5", "LumenSoft-s1.5", "InvRed-s1.5", "RuifH-BmR-s1.5")
+    core6 = ("GrayInv-s1.5", "LAB-L-s1.5", "LumenSoft-s1.5", "InvRed-s1.5", "RuifH-InvR-s1.5", "RuifH-BmR-s1.5")
+    ens_specs: list[tuple[str, tuple[str, ...], Callable[[np.ndarray], np.ndarray]]] = [
+        ("ZEns5", core5, znorm),
+        ("ZEns5-PerRefZ", core5, znorm_per_ref),
+        ("Ens-Core6", core6, znorm),
+        ("RankEns5", core5, rank_norm),
+    ]
+    for enm, keys, nfn in ens_specs:
+        er = np.mean(np.stack([nfn(vr_map[k]) for k in keys], axis=0), axis=0)
+        em = np.mean(np.stack([nfn(vm_map[k]) for k in keys], axis=0), axis=0)
+        for wm in (0.0, 0.3, 0.4, 0.5, 0.6):
+            vf = (1.0 - wm) * nfn(er) + wm * nfn(em)
+            record(
+                f"FUSED-{stage_name}+{enm}(sza={sza},wm={wm})",
+                "ensemble_3sec",
+                pack_pred(ref_ids, mid_assign, vol_to_hung(vf, ihc_ids)),
+            )
+    return vr_map
+
+
 def main() -> int:
     gt = json.loads(GT_PATH.read_text(encoding="utf-8"))
     ref_ids: list[str] = list(gt["ref_ids"])
@@ -448,7 +549,7 @@ def main() -> int:
     p_mid = [np.array(Image.open(ASSETS_DIR / "mid" / f"{m}.png").convert("RGB")) for m in mid_ids]
     p_ihc = [np.array(Image.open(ASSETS_DIR / "ihc" / f"{i}.png").convert("RGB")) for i in ihc_ids]
 
-    results: list[dict[str, object]] = []
+    results: list[dict[str, Any]] = []
 
     def record(name: str, family: str, pred: dict[str, dict[str, object]], note: str = "") -> None:
         rep = grade_prediction(pred)
@@ -587,7 +688,22 @@ def main() -> int:
                 z_m = (vi_ov - vi_ov.mean()) / (vi_ov.std() + 1e-8)
                 record(f"FUSED-LumMid+{nm}-{tag}24(r+m)", "chained_3sec", pack_pred(ref_ids, lum_mid_assign, vol_to_hung(0.5 * z_r + 0.5 * z_m, ihc_ids)))
 
-    # 6. Chained LumMid + NCC (r+m->ihc) with zero-bleed overlap masking (5)
+    # 6. Chained STRONG Stage-1 (Gray1.5Mid & LAB1.5Mid) single-ch, Z-score, & Borda Rank ensembles
+    #    across sza={96, 120, 144} (fixes prior Lum0Mid wiring gap noted in Pre-Astra Blind Review!)
+    gray15_mid_al, gray15_mid_mk = align_stage1_mid(p_mid, mid_ids, gray15_mid_assign)
+    lab15_mid_vol = disk_ncc_volume(p_ref, p_mid, lambda x: lab_l_inv(x, 1.5), lambda x: lab_l_inv(x, 1.5), ch=1, sza=120, n_ang=72)
+    lab15_mid_assign = vol_to_hung(lab15_mid_vol, mid_ids)
+    lab15_mid_al, lab15_mid_mk = align_stage1_mid(p_mid, mid_ids, lab15_mid_assign)
+    vr120 = build_fused_suite("Gray1.5Mid", gray15_mid_assign, gray15_mid_al, gray15_mid_mk, p_ref, p_ihc, ref_ids, ihc_ids, 120, record, pack_pred, run_full_ens=True)
+    build_fused_suite("LAB1.5Mid", lab15_mid_assign, lab15_mid_al, lab15_mid_mk, p_ref, p_ihc, ref_ids, ihc_ids, 120, record, pack_pred, run_full_ens=False, vr_cache=vr120)
+
+    # Multi-resolution robustness check (sza=96 and sza=144 with Gray1.5Mid)
+    for sza_alt in (96, 144):
+        gm_alt = vol_to_hung(disk_ncc_volume(p_ref, p_mid, lambda x: gray_inv(x, 1.5), lambda x: gray_inv(x, 1.5), ch=1, sza=sza_alt, n_ang=72), mid_ids)
+        ga_alt, gk_alt = align_stage1_mid(p_mid, mid_ids, gm_alt)
+        build_fused_suite("Gray1.5Mid", gm_alt, ga_alt, gk_alt, p_ref, p_ihc, ref_ids, ihc_ids, sza_alt, record, pack_pred, run_full_ens=True)
+
+    # Also keep LumMid + NCC (r+m->ihc) baseline for comparison
     for nm, fr_fn, fm_fn, fi_fn in (
         ("LumenSoft-s0", lambda x: lumen_soft(x, 0.0), lambda x: lumen_soft(x, 0.0), lambda x: lumen_soft(x, 0.0)),
         ("GrayInv-s1.5", lambda x: gray_inv(x, 1.5), lambda x: gray_inv(x, 1.5), lambda x: gray_inv(x, 1.5)),
@@ -597,7 +713,7 @@ def main() -> int:
     ):
         vi_r = disk_ncc_volume(p_ref, p_ihc, fr_fn, fi_fn, ch=1, sza=120, n_ang=72)
         vi_m = overlap_ncc_volume(lum_mid_aligned, lum_mid_masks, p_ihc, fm_fn, fi_fn)
-        vf = 0.5 * ((vi_r - vi_r.mean()) / (vi_r.std() + 1e-8)) + 0.5 * ((vi_m - vi_m.mean()) / (vi_m.std() + 1e-8))
+        vf = 0.5 * znorm(vi_r) + 0.5 * znorm(vi_m)
         record(f"FUSED-LumMid+{nm}-NCC(r+m)", "chained_3sec", pack_pred(ref_ids, lum_mid_assign, vol_to_hung(vf, ihc_ids)))
 
     # 7. Tabular ML (HOG+LBP+FFT) + Cheating LOLO LogReg chirality (4)
@@ -644,13 +760,13 @@ def main() -> int:
         pf_m.append((i, mid_ids[i], "unflipped", round(am, 1)))
         pf_i.append((i, ihc_ids[i], "unflipped", round(ai, 1)))
     record("FFT-ResamplingLattice-Attack", "fft_forensic", pack_pred(ref_ids, pf_m, pf_i))
-    pf_or: dict[str, dict[str, object]] = json.loads(json.dumps(gmap))
+    pf_or: dict[str, dict[str, Any]] = json.loads(json.dumps(gmap))
     for rid in ref_ids:
-        g = gmap[rid]
+        g: dict[str, Any] = gmap[rid]  # type: ignore[assignment]
         for pref, imgs_l, ids in (("mid", p_mid, mid_ids), ("ihc", p_ihc, ihc_ids)):
             _, pa = popescu_farid_angle_attack(imgs_l[ids.index(str(g[f"{pref}_id"]))])
             pf_or[rid][f"{pref}_ccw_deg"] = round(pa, 1)
-            tm = float(g[f"{pref}_ccw_deg"]) % 90.0  # type: ignore[arg-type]
+            tm = float(g[f"{pref}_ccw_deg"]) % 90.0
             d1 = min(abs(pa - tm), 90.0 - abs(pa - tm))
             d2 = min(abs(pa - ((90.0 - tm) % 90.0)), 90.0 - abs(pa - ((90.0 - tm) % 90.0)))
             pf_errs.append(round(min(d1, d2), 2))
@@ -658,11 +774,11 @@ def main() -> int:
 
     any_pass = any(r["reward"] == 1 for r in results)
     blind = [r for r in results if r["family"] not in ("tabular_ml_lolo",) and r["method"] != "FFT-ResamplingLattice-OracleID"]
-    strongest = max(blind, key=lambda r: (int(r["full_stack"]), int(r["mid_joint"]) + int(r["ihc_joint"])))  # type: ignore[arg-type]
+    strongest = max(blind, key=lambda r: (int(r["full_stack"]), int(r["mid_joint"]) + int(r["ihc_joint"])))
     summary = {
         "task_id": gt["task_id"],
         "total_attacks": len(results),
-        "attacks_solved_reward_1": sum(int(r["reward"]) for r in results),  # type: ignore[arg-type]
+        "attacks_solved_reward_1": sum(int(r["reward"]) for r in results),
         "any_attack_passed": any_pass,
         "strongest_blind_attack": strongest,
         "fft_oracle_mod90_mean_err_deg": round(float(np.mean(pf_errs)), 2),

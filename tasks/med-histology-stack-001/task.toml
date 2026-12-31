@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/med-histology-stack-001"
 version = "0.2.0"
-description = "Reconstruct the exact 3-section cross-stain sub-field correspondence, mounting chirality (unflipped vs flipped), and canonical alignment rotation (ccw_deg within +-25 deg) locating the 5 true intermediate golden-saffron HES 320x320 um sub-fields (z=+20 um, chosen from 8 shuffled tiles incl. 3 matched-pair distractors) and 5 true distal IHC 320x320 um sub-fields (z=+40 um, chosen from 8 shuffled tiles incl. 3 matched-pair distractors) inside 5 disjoint 480x480 um reference HES human prostate cryosection fields (z=0 um) at uniform 1.25 um/px resolution."
+description = "Reconstruct the exact 3-section cross-stain sub-field correspondence, mounting chirality (unflipped vs flipped), and canonical alignment rotation (ccw_deg within +-25 deg) locating the 5 true intermediate golden-saffron HES 320x320 um sub-fields (z=+20 um, chosen from 12 shuffled tiles incl. 7 matched-pair distractors) and 5 true distal IHC 320x320 um sub-fields (z=+40 um, chosen from 12 shuffled tiles incl. 7 matched-pair distractors) inside 5 disjoint 480x480 um reference HES human prostate cryosection fields (z=0 um) at uniform 1.25 um/px resolution."
 keywords = ["vle", "clinical-medicine", "D02", "computational-pathology", "histopathology", "serial-sections", "3d-stack", "cross-stain-correspondence", "distractors", "chirality", "micro-perception"]
 
 [metadata]
@@ -20,9 +20,9 @@ source_id = "10.5281/zenodo.14931377"
 source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
-image_count = 21
+image_count = 29
 image_resolution = "384x384 (ref), 256x256 (mid, ihc) at 1.25 um/px"
-reward_rule = "binary pass/fail {0, 1}: 1 iff all 5 reference fields map to exact unique true mid and ihc counterparts (two strict injections into 8-tile pools with 3 matched-pair distractors), exact mid and ihc mounting chiralities (unflipped or flipped), and canonical counter-clockwise alignment angles mid_ccw_deg and ihc_ccw_deg each within +-25.0 deg circular error"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 5 reference fields map to exact unique true mid and ihc counterparts (two strict injections into 12-tile pools with 7 matched-pair distractors), exact mid and ihc mounting chiralities (unflipped or flipped), and canonical counter-clockwise alignment angles mid_ccw_deg and ihc_ccw_deg each within +-25.0 deg circular error"
 
 [agent]
 timeout_sec = 5400
