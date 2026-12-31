@@ -1,0 +1,30 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": false,
+  "code_execution": true,
+  "environment": "Offline Docker, terminal and PNG viewing, Codex CLI outside Harbor",
+  "docker_networks": [
+    "none"
+  ],
+  "instruction_sha256": "6e2ebae8bcf934a72885c1d8b7cc666cc48dd7699722d9b576474e65b1d18d92",
+  "images": {
+    "2.jpg": "35c6841f7bee68faf1e57242de16bff7248e440d2ad4580ad7d9ad8b58e79738",
+    "1.jpg": "780c88bed2e0f2eb25a881427ee07a8836970d8a0c91f4e7c868538d72d04e6a"
+  },
+  "answer_sha256": "1d07c58fb6812890b5a8820c31189d5370ad245302f88448c01b3255d6e053f0",
+  "exit": 0,
+  "completed_calls": 57,
+  "reward": 1,
+  "correct": 157,
+  "total": 157,
+  "compatible_histories": 768,
+  "differences_query_ddd_answer": [],
+  "station_correct": [
+    20,
+    43,
+    42,
+    52
+  ],
+  "minimum_edits_for_counts": 0
+}

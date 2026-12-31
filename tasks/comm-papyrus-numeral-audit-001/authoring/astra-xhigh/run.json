@@ -1,0 +1,86 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": false,
+  "instruction_sha256": "f659c4c06843b4d6f960bee46829c005e98e360ae34b9fcc017a87f3546f347a",
+  "harness": "Harbor 0.31.0",
+  "code_execution": true,
+  "network": "disabled in solver container",
+  "completed_trials": 1,
+  "passed_trials": 0,
+  "correct_fields": 19,
+  "total_fields": 33,
+  "differences_position_reference_submitted": [
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      5,
+      0,
+      1
+    ],
+    [
+      9,
+      6,
+      7
+    ],
+    [
+      10,
+      1,
+      2
+    ],
+    [
+      13,
+      -1,
+      -2
+    ],
+    [
+      14,
+      0,
+      -1
+    ],
+    [
+      15,
+      2,
+      1
+    ],
+    [
+      16,
+      0,
+      1
+    ],
+    [
+      18,
+      -4,
+      -5
+    ],
+    [
+      19,
+      -5,
+      -4
+    ],
+    [
+      20,
+      3,
+      2
+    ],
+    [
+      21,
+      -4,
+      -3
+    ],
+    [
+      22,
+      -2,
+      -1
+    ],
+    [
+      25,
+      0,
+      -1
+    ]
+  ],
+  "tested_digest": "sha256:5a35b2898d062211bd05f8ecb6df2ec8c4448a5d2c381ad217a715884b08e3ea"
+}

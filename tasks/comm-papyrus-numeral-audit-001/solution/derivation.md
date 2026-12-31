@@ -1,0 +1,11 @@
+# Recoverable values in an interrupted catalogue
+
+A number is one recorded hieratic group. Sort the boxes by the printed rule, keeping the query index. In panel order, left then right, the four lists have 20, 43, 42 and 52 entries. Read each group once before computing the possible merges. The use of one fixed reading per box matters. Letting a box change value on different paths overstates what was lost.
+
+Compare the extent of the stroke with the key and inspect the ink outside the box for intrusions. For example, Q15 has a short second stroke under its upper hook, as in the example of 50. Compare the simpler top on Q76. Compare Q20 and Q130 across panels at the right end of the long stroke. Both have the small cluster above the return, in a closely repeated context. The transcription records 900 for both. The familiar surroundings help identify the target but should not be counted as part of its group. Compare also the junction in Q64 with the detached ink in Q124.
+
+A state is the four consumed prefix lengths. Start with four zeros. From each reachable state, advance one nonempty queue if its next reading agrees with the surviving token, or unconditionally for a missing token. At a missing position remember the reading carried by each transition. Keep the states at every depth. Start the reverse pass at the four full lengths. Retain an edge only if its start can be reached from zero and its end can reach the terminal state. The set of labels on these surviving edges at each gap is the answer. Every retained edge admits a complete history by concatenating a prefix, the edge and a suffix. Every complete history uses retained edges. Thus no value is lost or added.
+
+For this transcription there are 663,552 histories but 192 distinct ways of filling the 39 gaps. Gaps 1 and 2 each allow 50 and 100. A single placement of those two values does not establish their individual supports. Do not take the independent product of all per-gap sets. Only 25 positions have a unique reading.
+
+The graded reference is derived from DDD and a complete path calculation. The reference shell script replays that result. The authoring directory supplies the computation and independent reverse enumeration. The exactness proof assumes the catalogue readings, and is not a proof that each glyph admits only one possible palaeographic interpretation.

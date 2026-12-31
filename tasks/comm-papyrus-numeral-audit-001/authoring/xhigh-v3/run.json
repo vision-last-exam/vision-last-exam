@@ -1,0 +1,160 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "network": "none",
+  "web_search": false,
+  "completed": true,
+  "harness": "Isolated Docker with terminal and PNG tools, Codex CLI outside Harbor",
+  "instruction_sha256": "a56b45f9aa6272169d63fe04f0f52f65e0ba75adbcf7aeff2f80a87d1babff89",
+  "answer_sha256": "df5f5798f856e7e0409b7eccd4ea872b72cc64c6fb4470910109a727f3896896",
+  "tool_calls": 120,
+  "reward": 0,
+  "correct_sets": 34,
+  "errors": [
+    {
+      "gap": 2,
+      "record": 8,
+      "reference": [
+        50,
+        100
+      ],
+      "model": [
+        50,
+        100,
+        600
+      ],
+      "omitted": [],
+      "extra": [
+        600
+      ]
+    },
+    {
+      "gap": 4,
+      "record": 16,
+      "reference": [
+        900
+      ],
+      "model": [
+        100,
+        500,
+        600
+      ],
+      "omitted": [
+        900
+      ],
+      "extra": [
+        100,
+        500,
+        600
+      ]
+    },
+    {
+      "gap": 5,
+      "record": 20,
+      "reference": [
+        500
+      ],
+      "model": [
+        100,
+        500
+      ],
+      "omitted": [],
+      "extra": [
+        100
+      ]
+    },
+    {
+      "gap": 10,
+      "record": 40,
+      "reference": [
+        3,
+        900
+      ],
+      "model": [
+        3,
+        300
+      ],
+      "omitted": [
+        900
+      ],
+      "extra": [
+        300
+      ]
+    },
+    {
+      "gap": 11,
+      "record": 44,
+      "reference": [
+        3,
+        900
+      ],
+      "model": [
+        3,
+        300
+      ],
+      "omitted": [
+        900
+      ],
+      "extra": [
+        300
+      ]
+    }
+  ],
+  "singleton_correct": 23,
+  "multiple_correct": 11,
+  "correct_queries": 154,
+  "query_errors": [
+    {
+      "query": 20,
+      "reference": 900,
+      "model": 300
+    },
+    {
+      "query": 65,
+      "reference": 300,
+      "model": 600
+    },
+    {
+      "query": 130,
+      "reference": 900,
+      "model": 300
+    }
+  ],
+  "compatible_paths": 1216512,
+  "consistency_with_own_readings": 39,
+  "minimum_gt_corrections_for_right_sets": 3,
+  "minimum_repair_sets": [
+    [
+      20,
+      65,
+      130
+    ]
+  ],
+  "isolated_changes_from_gt": {
+    "20": [
+      2,
+      4,
+      5
+    ],
+    "65": null,
+    "130": [
+      10,
+      11
+    ]
+  },
+  "repair_one_from_model": {
+    "20": null,
+    "65": [
+      2,
+      4,
+      5,
+      10,
+      11
+    ],
+    "130": [
+      2,
+      4,
+      5
+    ]
+  }
+}

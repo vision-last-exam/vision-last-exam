@@ -1,0 +1,16 @@
+{
+  "checked_samples": 190,
+  "queries": 157,
+  "examples": 33,
+  "verified_V1_balances": 33,
+  "paths": 663552,
+  "unique_completions": 192,
+  "gap_sizes": {
+    "2": 11,
+    "1": 25,
+    "3": 3
+  },
+  "surviving": 118,
+  "original_trace_completions": 768,
+  "checked_value_counts": 56
+}

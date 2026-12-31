@@ -1,0 +1,546 @@
+{
+  "histogram": {
+    "within_impossible": 5237,
+    "between_changed": 597,
+    "between_impossible": 4838,
+    "within_changed": 576,
+    "between_same": 117,
+    "within_same": 72,
+    "one_changed": 1553,
+    "one_impossible": 3471
+  },
+  "examples": {
+    "between_changed": {
+      "edit": [
+        1,
+        3
+      ],
+      "affected": [
+        14,
+        15,
+        28
+      ]
+    },
+    "within_changed": {
+      "edit": [
+        1,
+        6
+      ],
+      "affected": [
+        15,
+        35,
+        36,
+        37
+      ]
+    },
+    "between_same": {
+      "edit": [
+        1,
+        139
+      ],
+      "affected": []
+    },
+    "within_same": {
+      "edit": [
+        1,
+        142
+      ],
+      "affected": []
+    },
+    "one_changed": {
+      "edit": [
+        1,
+        10,
+        1
+      ],
+      "affected": [
+        15
+      ]
+    }
+  },
+  "positions_sensitive": 59,
+  "by_query": {
+    "1": {
+      "changed": 32
+    },
+    "2": {
+      "impossible": 32
+    },
+    "3": {
+      "changed": 32
+    },
+    "4": {
+      "impossible": 32
+    },
+    "5": {
+      "impossible": 32
+    },
+    "6": {
+      "changed": 32
+    },
+    "7": {
+      "impossible": 32
+    },
+    "8": {
+      "changed": 32
+    },
+    "9": {
+      "impossible": 32
+    },
+    "10": {
+      "impossible": 32
+    },
+    "11": {
+      "impossible": 32
+    },
+    "12": {
+      "impossible": 32
+    },
+    "13": {
+      "impossible": 32
+    },
+    "14": {
+      "impossible": 32
+    },
+    "15": {
+      "changed": 32
+    },
+    "16": {
+      "impossible": 32
+    },
+    "17": {
+      "impossible": 32
+    },
+    "18": {
+      "changed": 32
+    },
+    "19": {
+      "changed": 32
+    },
+    "20": {
+      "changed": 32
+    },
+    "21": {
+      "impossible": 32
+    },
+    "22": {
+      "impossible": 32
+    },
+    "23": {
+      "impossible": 30,
+      "changed": 2
+    },
+    "24": {
+      "impossible": 32
+    },
+    "25": {
+      "changed": 32
+    },
+    "26": {
+      "changed": 32
+    },
+    "27": {
+      "changed": 32
+    },
+    "28": {
+      "impossible": 32
+    },
+    "29": {
+      "impossible": 32
+    },
+    "30": {
+      "impossible": 32
+    },
+    "31": {
+      "changed": 32
+    },
+    "32": {
+      "changed": 32
+    },
+    "33": {
+      "impossible": 32
+    },
+    "34": {
+      "changed": 32
+    },
+    "35": {
+      "changed": 32
+    },
+    "36": {
+      "impossible": 32
+    },
+    "37": {
+      "changed": 32
+    },
+    "38": {
+      "changed": 32
+    },
+    "39": {
+      "changed": 32
+    },
+    "40": {
+      "impossible": 32
+    },
+    "41": {
+      "impossible": 32
+    },
+    "42": {
+      "impossible": 32
+    },
+    "43": {
+      "impossible": 32
+    },
+    "44": {
+      "changed": 32
+    },
+    "45": {
+      "changed": 32
+    },
+    "46": {
+      "impossible": 32
+    },
+    "47": {
+      "impossible": 32
+    },
+    "48": {
+      "changed": 32
+    },
+    "49": {
+      "impossible": 32
+    },
+    "50": {
+      "impossible": 32
+    },
+    "51": {
+      "impossible": 32
+    },
+    "52": {
+      "impossible": 32
+    },
+    "53": {
+      "changed": 32
+    },
+    "54": {
+      "impossible": 32
+    },
+    "55": {
+      "impossible": 31,
+      "changed": 1
+    },
+    "56": {
+      "impossible": 32
+    },
+    "57": {
+      "changed": 32
+    },
+    "58": {
+      "impossible": 32
+    },
+    "59": {
+      "impossible": 32
+    },
+    "60": {
+      "changed": 32
+    },
+    "61": {
+      "impossible": 32
+    },
+    "62": {
+      "impossible": 32
+    },
+    "63": {
+      "impossible": 32
+    },
+    "64": {
+      "changed": 32
+    },
+    "65": {
+      "impossible": 32
+    },
+    "66": {
+      "impossible": 32
+    },
+    "67": {
+      "impossible": 31,
+      "changed": 1
+    },
+    "68": {
+      "impossible": 32
+    },
+    "69": {
+      "impossible": 32
+    },
+    "70": {
+      "impossible": 32
+    },
+    "71": {
+      "changed": 32
+    },
+    "72": {
+      "changed": 32
+    },
+    "73": {
+      "impossible": 32
+    },
+    "74": {
+      "changed": 1,
+      "impossible": 31
+    },
+    "75": {
+      "impossible": 32
+    },
+    "76": {
+      "impossible": 32
+    },
+    "77": {
+      "changed": 32
+    },
+    "78": {
+      "impossible": 32
+    },
+    "79": {
+      "changed": 32
+    },
+    "80": {
+      "impossible": 32
+    },
+    "81": {
+      "impossible": 32
+    },
+    "82": {
+      "impossible": 32
+    },
+    "83": {
+      "impossible": 30,
+      "changed": 2
+    },
+    "84": {
+      "changed": 32
+    },
+    "85": {
+      "impossible": 32
+    },
+    "86": {
+      "impossible": 32
+    },
+    "87": {
+      "impossible": 32
+    },
+    "88": {
+      "impossible": 32
+    },
+    "89": {
+      "impossible": 32
+    },
+    "90": {
+      "impossible": 32
+    },
+    "91": {
+      "impossible": 31,
+      "changed": 1
+    },
+    "92": {
+      "impossible": 32
+    },
+    "93": {
+      "impossible": 32
+    },
+    "94": {
+      "changed": 32
+    },
+    "95": {
+      "impossible": 32
+    },
+    "96": {
+      "impossible": 32
+    },
+    "97": {
+      "impossible": 32
+    },
+    "98": {
+      "impossible": 32
+    },
+    "99": {
+      "impossible": 32
+    },
+    "100": {
+      "impossible": 32
+    },
+    "101": {
+      "changed": 32
+    },
+    "102": {
+      "impossible": 32
+    },
+    "103": {
+      "impossible": 29,
+      "changed": 3
+    },
+    "104": {
+      "impossible": 32
+    },
+    "105": {
+      "impossible": 32
+    },
+    "106": {
+      "impossible": 32
+    },
+    "107": {
+      "impossible": 32
+    },
+    "108": {
+      "changed": 32
+    },
+    "109": {
+      "impossible": 32
+    },
+    "110": {
+      "impossible": 32
+    },
+    "111": {
+      "impossible": 32
+    },
+    "112": {
+      "changed": 32
+    },
+    "113": {
+      "changed": 32
+    },
+    "114": {
+      "impossible": 30,
+      "changed": 2
+    },
+    "115": {
+      "impossible": 32
+    },
+    "116": {
+      "impossible": 32
+    },
+    "117": {
+      "impossible": 32
+    },
+    "118": {
+      "impossible": 30,
+      "changed": 2
+    },
+    "119": {
+      "impossible": 32
+    },
+    "120": {
+      "impossible": 32
+    },
+    "121": {
+      "changed": 32
+    },
+    "122": {
+      "impossible": 32
+    },
+    "123": {
+      "impossible": 32
+    },
+    "124": {
+      "impossible": 32
+    },
+    "125": {
+      "changed": 32
+    },
+    "126": {
+      "impossible": 32
+    },
+    "127": {
+      "changed": 32
+    },
+    "128": {
+      "impossible": 32
+    },
+    "129": {
+      "impossible": 32
+    },
+    "130": {
+      "changed": 32
+    },
+    "131": {
+      "impossible": 32
+    },
+    "132": {
+      "impossible": 32
+    },
+    "133": {
+      "impossible": 31,
+      "changed": 1
+    },
+    "134": {
+      "impossible": 32
+    },
+    "135": {
+      "changed": 32
+    },
+    "136": {
+      "impossible": 32
+    },
+    "137": {
+      "impossible": 32
+    },
+    "138": {
+      "changed": 32
+    },
+    "139": {
+      "impossible": 32
+    },
+    "140": {
+      "impossible": 32
+    },
+    "141": {
+      "changed": 32
+    },
+    "142": {
+      "impossible": 32
+    },
+    "143": {
+      "changed": 32
+    },
+    "144": {
+      "changed": 32
+    },
+    "145": {
+      "impossible": 31,
+      "changed": 1
+    },
+    "146": {
+      "impossible": 32
+    },
+    "147": {
+      "impossible": 32
+    },
+    "148": {
+      "impossible": 32
+    },
+    "149": {
+      "impossible": 32
+    },
+    "150": {
+      "changed": 32
+    },
+    "151": {
+      "impossible": 32
+    },
+    "152": {
+      "changed": 32
+    },
+    "153": {
+      "impossible": 32
+    },
+    "154": {
+      "impossible": 32
+    },
+    "155": {
+      "changed": 32
+    },
+    "156": {
+      "impossible": 32
+    },
+    "157": {
+      "changed": 32
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "environment/Dockerfile": "bcec3a13c6172d15e712e7a3b09dae688643191c2f3d1756a33fc87ca13f7799",
+  "environment/assets/1.jpg": "780c88bed2e0f2eb25a881427ee07a8836970d8a0c91f4e7c868538d72d04e6a",
+  "environment/assets/2.jpg": "35c6841f7bee68faf1e57242de16bff7248e440d2ad4580ad7d9ad8b58e79738",
+  "instruction.md": "a56b45f9aa6272169d63fe04f0f52f65e0ba75adbcf7aeff2f80a87d1babff89",
+  "solution/solve.sh": "7b2fb8c4ebb44b7c27f73c75bed4b29902918ec37f8037e3c30375c23d566668",
+  "task.toml": "8a5f5ce94ce91cdabd749d3a6c3f341322d202dd8085ac123d478c5122b2ff8f",
+  "tests/evaluate.py": "56c874926c65ebb56f3c05bd40238e4a44fb9173255baa06e44ce01bc16fb0d3",
+  "tests/gt.json": "919b1709456759af0139a6ebb7d9918814273ecc02549472c87b9e6a9d815774",
+  "tests/test.sh": "09ea162058a7ac49e84e2ae890d5b727e5d7f939be00de6eb141614c649ddef5"
+}
