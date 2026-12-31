@@ -1,0 +1,40 @@
+Third-Party Data Attribution and License Notice
+===============================================
+
+Task ID: med-histology-stack-001
+
+Source Dataset:
+  Test dataset for "Spatial Integration of Multi-Omics Data from Serial Sections
+  using the novel Multi-Omics Imaging Integration Toolset (MIIT)"
+  Zenodo Record: https://zenodo.org/records/14931377
+  DOI: 10.5281/zenodo.14931377
+  Publication: Wess, M., Andersen, M. K., Midtbust, E., Guillem, J. C. C.,
+  Viset, T., Storkersen, O., Krossa, S., Rye, M. B., & Tessem, M.-B. (2025).
+  "Spatial integration of multi-omics data from serial sections using the novel
+  Multi-Omics Imaging Integration Toolset." GigaScience, 14, giaf035.
+  DOI: 10.1093/gigascience/giaf035
+
+License:
+  Creative Commons Zero v1.0 Universal (CC0 1.0 Public Domain Dedication)
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+Modifications Made for This Benchmark Task:
+  - Selected 5 strictly disjoint (0.00% polygon pixel overlap across all 3
+    sections), 100%-interior target regions (Pt-98, Pt-39, Pt-54, Pt-116, and
+    Pt-5 with a fixed +140/-30 um Sec 6 anchor offset excluding a bottom-left
+    micro-slit) plus 3 strictly disjoint matched-pair distractor regions
+    (Pt-35, Pt-71, Pt-15; Sec 6 reference withheld) from three serial 10 um
+    human prostate cryosections spanning 40 um in the published MIIT source
+    data: Section 6 (z=0 um, magenta-pink HES, landmarks 06.csv), Section 8
+    (z=+20 um, golden-saffron HES variant, landmarks 08.csv), and Section 10
+    (z=+40 um, hematoxylin-counterstained IHC, landmarks 10.csv).
+  - Applied an identical anti-aliasing pipeline (isotropic Gaussian sigma=0.45,
+    INTER_LANCZOS4 rotation at native 1 um/px scale, 1.25x INTER_AREA
+    downsampling to 1.25 um/px) across all 21 lossless RGB PNGs: 5 reference
+    480x480 um HES fields (ref/ref_01.png-ref_05.png -> 384x384 px), 8 shuffled
+    320x320 um Sec 8 sub-fields (mid/mid_01.png-mid_08.png -> 256x256 px; 5 true
+    off-center targets + 3 matched-pair distractors), and 8 shuffled 320x320 um
+    Sec 10 IHC sub-fields (ihc/ihc_01.png-ihc_08.png -> 256x256 px; 5 true
+    off-center targets + 3 matched-pair distractors).
+  - Stripped all TIFF/EXIF/PNG text metadata (verified strictly {IHDR, IDAT,
+    IEND} chunks on all 21 PNGs).

@@ -1,0 +1,3803 @@
+{
+  "task_id": "med-histology-stack-001",
+  "protocol": {
+    "channels": [
+      "GrayInv",
+      "LAB-L",
+      "LumenSoft",
+      "InvRed",
+      "RuifH-InvR",
+      "GradMag"
+    ],
+    "sigmas_gaussian_0_0": [
+      0.5,
+      1.5,
+      3.0
+    ],
+    "metrics": [
+      "MaskedNCC_inscribed_disk_72ang_full_slide",
+      "NMI24_disk_72ang_step2_full_slide"
+    ],
+    "settings_per_pair": 36,
+    "true_valid_angle_tol_deg": 25.0,
+    "opposite_mirror_search": "unconstrained 0-360 deg x all valid translations inside ref"
+  },
+  "mid_ref": {
+    "ref_01": {
+      "opp_wins_total": 10,
+      "opp_wins_str": "10/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 3,
+        "NMI24": 7
+      },
+      "mean_margin": 0.0509,
+      "min_margin": -0.1587,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.5496,
+          "s_opp_max": 0.3894,
+          "margin": 0.1603,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0451,
+          "s_opp_max": 1.0381,
+          "margin": 0.007,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.6967,
+          "s_opp_max": 0.5153,
+          "margin": 0.1815,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0692,
+          "s_opp_max": 1.0524,
+          "margin": 0.0168,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.785,
+          "s_opp_max": 0.6263,
+          "margin": 0.1586,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.1079,
+          "s_opp_max": 1.0832,
+          "margin": 0.0247,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.5139,
+          "s_opp_max": 0.3963,
+          "margin": 0.1175,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0428,
+          "s_opp_max": 1.0393,
+          "margin": 0.0035,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.6561,
+          "s_opp_max": 0.5253,
+          "margin": 0.1308,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0613,
+          "s_opp_max": 1.0513,
+          "margin": 0.01,
+          "opp_wins": false,
+          "opp_angle_deg": 335.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.7412,
+          "s_opp_max": 0.6345,
+          "margin": 0.1067,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0921,
+          "s_opp_max": 1.083,
+          "margin": 0.0091,
+          "opp_wins": false,
+          "opp_angle_deg": 10.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.5675,
+          "s_opp_max": 0.3403,
+          "margin": 0.2272,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0474,
+          "s_opp_max": 1.0359,
+          "margin": 0.0115,
+          "opp_wins": false,
+          "opp_angle_deg": 35.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.7239,
+          "s_opp_max": 0.4462,
+          "margin": 0.2777,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0812,
+          "s_opp_max": 1.0499,
+          "margin": 0.0313,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.8274,
+          "s_opp_max": 0.5561,
+          "margin": 0.2713,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.1295,
+          "s_opp_max": 1.0752,
+          "margin": 0.0544,
+          "opp_wins": false,
+          "opp_angle_deg": 25.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.3456,
+          "s_opp_max": 0.2856,
+          "margin": 0.0601,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0385,
+          "s_opp_max": 1.0355,
+          "margin": 0.003,
+          "opp_wins": false,
+          "opp_angle_deg": 10.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.4763,
+          "s_opp_max": 0.4267,
+          "margin": 0.0496,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0516,
+          "s_opp_max": 1.0547,
+          "margin": -0.0031,
+          "opp_wins": true,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.6224,
+          "s_opp_max": 0.5544,
+          "margin": 0.068,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0786,
+          "s_opp_max": 1.0881,
+          "margin": -0.0095,
+          "opp_wins": true,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.2508,
+          "s_opp_max": 0.2338,
+          "margin": 0.017,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0344,
+          "s_opp_max": 1.0358,
+          "margin": -0.0014,
+          "opp_wins": true,
+          "opp_angle_deg": 10.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.3642,
+          "s_opp_max": 0.3284,
+          "margin": 0.0357,
+          "opp_wins": false,
+          "opp_angle_deg": 355.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0498,
+          "s_opp_max": 1.0496,
+          "margin": 0.0001,
+          "opp_wins": false,
+          "opp_angle_deg": 10.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.4745,
+          "s_opp_max": 0.4199,
+          "margin": 0.0545,
+          "opp_wins": false,
+          "opp_angle_deg": 355.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.0817,
+          "s_opp_max": 1.0842,
+          "margin": -0.0026,
+          "opp_wins": true,
+          "opp_angle_deg": 325.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1955,
+          "s_opp_max": 0.1988,
+          "margin": -0.0033,
+          "opp_wins": true,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0266,
+          "s_opp_max": 1.0268,
+          "margin": -0.0002,
+          "opp_wins": true,
+          "opp_angle_deg": 55.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.3209,
+          "s_opp_max": 0.3793,
+          "margin": -0.0584,
+          "opp_wins": true,
+          "opp_angle_deg": 120.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0347,
+          "s_opp_max": 1.0411,
+          "margin": -0.0063,
+          "opp_wins": true,
+          "opp_angle_deg": 350.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.3573,
+          "s_opp_max": 0.5159,
+          "margin": -0.1587,
+          "opp_wins": true,
+          "opp_angle_deg": 125.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0643,
+          "s_opp_max": 1.075,
+          "margin": -0.0107,
+          "opp_wins": true,
+          "opp_angle_deg": 330.0
+        }
+      ]
+    },
+    "ref_02": {
+      "opp_wins_total": 11,
+      "opp_wins_str": "11/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 4,
+        "NMI24": 7
+      },
+      "mean_margin": 0.0466,
+      "min_margin": -0.0724,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.5629,
+          "s_opp_max": 0.423,
+          "margin": 0.1399,
+          "opp_wins": false,
+          "opp_angle_deg": 225.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0483,
+          "s_opp_max": 1.0417,
+          "margin": 0.0066,
+          "opp_wins": false,
+          "opp_angle_deg": 225.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.6999,
+          "s_opp_max": 0.5328,
+          "margin": 0.1671,
+          "opp_wins": false,
+          "opp_angle_deg": 230.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0697,
+          "s_opp_max": 1.056,
+          "margin": 0.0137,
+          "opp_wins": false,
+          "opp_angle_deg": 315.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.7947,
+          "s_opp_max": 0.6034,
+          "margin": 0.1914,
+          "opp_wins": false,
+          "opp_angle_deg": 230.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.0956,
+          "s_opp_max": 1.0767,
+          "margin": 0.0189,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.5429,
+          "s_opp_max": 0.4063,
+          "margin": 0.1366,
+          "opp_wins": false,
+          "opp_angle_deg": 255.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0493,
+          "s_opp_max": 1.0411,
+          "margin": 0.0082,
+          "opp_wins": false,
+          "opp_angle_deg": 275.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.6826,
+          "s_opp_max": 0.5128,
+          "margin": 0.1698,
+          "opp_wins": false,
+          "opp_angle_deg": 255.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0686,
+          "s_opp_max": 1.054,
+          "margin": 0.0146,
+          "opp_wins": false,
+          "opp_angle_deg": 315.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.7761,
+          "s_opp_max": 0.5736,
+          "margin": 0.2025,
+          "opp_wins": false,
+          "opp_angle_deg": 255.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0881,
+          "s_opp_max": 1.0748,
+          "margin": 0.0133,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.548,
+          "s_opp_max": 0.4387,
+          "margin": 0.1094,
+          "opp_wins": false,
+          "opp_angle_deg": 225.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0465,
+          "s_opp_max": 1.0404,
+          "margin": 0.0061,
+          "opp_wins": false,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.6823,
+          "s_opp_max": 0.5345,
+          "margin": 0.1477,
+          "opp_wins": false,
+          "opp_angle_deg": 225.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0662,
+          "s_opp_max": 1.0557,
+          "margin": 0.0105,
+          "opp_wins": false,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.7893,
+          "s_opp_max": 0.5908,
+          "margin": 0.1985,
+          "opp_wins": false,
+          "opp_angle_deg": 225.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.1069,
+          "s_opp_max": 1.0793,
+          "margin": 0.0276,
+          "opp_wins": false,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.3057,
+          "s_opp_max": 0.2479,
+          "margin": 0.0579,
+          "opp_wins": false,
+          "opp_angle_deg": 105.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.032,
+          "s_opp_max": 1.0326,
+          "margin": -0.0006,
+          "opp_wins": true,
+          "opp_angle_deg": 115.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.4166,
+          "s_opp_max": 0.3492,
+          "margin": 0.0673,
+          "opp_wins": false,
+          "opp_angle_deg": 115.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0428,
+          "s_opp_max": 1.0422,
+          "margin": 0.0006,
+          "opp_wins": false,
+          "opp_angle_deg": 115.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.4623,
+          "s_opp_max": 0.4692,
+          "margin": -0.0069,
+          "opp_wins": true,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0567,
+          "s_opp_max": 1.062,
+          "margin": -0.0054,
+          "opp_wins": true,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.2956,
+          "s_opp_max": 0.2673,
+          "margin": 0.0284,
+          "opp_wins": false,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0373,
+          "s_opp_max": 1.0352,
+          "margin": 0.002,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.4261,
+          "s_opp_max": 0.358,
+          "margin": 0.0681,
+          "opp_wins": false,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0463,
+          "s_opp_max": 1.0521,
+          "margin": -0.0058,
+          "opp_wins": true,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.5212,
+          "s_opp_max": 0.4894,
+          "margin": 0.0317,
+          "opp_wins": false,
+          "opp_angle_deg": 80.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.063,
+          "s_opp_max": 1.0733,
+          "margin": -0.0103,
+          "opp_wins": true,
+          "opp_angle_deg": 75.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1378,
+          "s_opp_max": 0.1623,
+          "margin": -0.0245,
+          "opp_wins": true,
+          "opp_angle_deg": 325.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0262,
+          "s_opp_max": 1.0268,
+          "margin": -0.0005,
+          "opp_wins": true,
+          "opp_angle_deg": 270.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.3008,
+          "s_opp_max": 0.3276,
+          "margin": -0.0268,
+          "opp_wins": true,
+          "opp_angle_deg": 325.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.035,
+          "s_opp_max": 1.036,
+          "margin": -0.0009,
+          "opp_wins": true,
+          "opp_angle_deg": 185.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.3795,
+          "s_opp_max": 0.4519,
+          "margin": -0.0724,
+          "opp_wins": true,
+          "opp_angle_deg": 325.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0538,
+          "s_opp_max": 1.0619,
+          "margin": -0.008,
+          "opp_wins": true,
+          "opp_angle_deg": 185.0
+        }
+      ]
+    },
+    "ref_03": {
+      "opp_wins_total": 12,
+      "opp_wins_str": "12/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 8,
+        "NMI24": 4
+      },
+      "mean_margin": 0.0458,
+      "min_margin": -0.125,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.4827,
+          "s_opp_max": 0.278,
+          "margin": 0.2047,
+          "opp_wins": false,
+          "opp_angle_deg": 165.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0479,
+          "s_opp_max": 1.0428,
+          "margin": 0.0051,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.6158,
+          "s_opp_max": 0.3685,
+          "margin": 0.2473,
+          "opp_wins": false,
+          "opp_angle_deg": 170.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.075,
+          "s_opp_max": 1.0617,
+          "margin": 0.0133,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.6767,
+          "s_opp_max": 0.4547,
+          "margin": 0.222,
+          "opp_wins": false,
+          "opp_angle_deg": 170.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.1071,
+          "s_opp_max": 1.0806,
+          "margin": 0.0265,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.4162,
+          "s_opp_max": 0.2829,
+          "margin": 0.1333,
+          "opp_wins": false,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0449,
+          "s_opp_max": 1.0406,
+          "margin": 0.0043,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.5355,
+          "s_opp_max": 0.3682,
+          "margin": 0.1672,
+          "opp_wins": false,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0692,
+          "s_opp_max": 1.0569,
+          "margin": 0.0123,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.5742,
+          "s_opp_max": 0.4351,
+          "margin": 0.1392,
+          "opp_wins": false,
+          "opp_angle_deg": 170.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0977,
+          "s_opp_max": 1.0775,
+          "margin": 0.0202,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.5721,
+          "s_opp_max": 0.3051,
+          "margin": 0.267,
+          "opp_wins": false,
+          "opp_angle_deg": 170.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0528,
+          "s_opp_max": 1.0444,
+          "margin": 0.0084,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.7005,
+          "s_opp_max": 0.381,
+          "margin": 0.3194,
+          "opp_wins": false,
+          "opp_angle_deg": 30.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0844,
+          "s_opp_max": 1.0682,
+          "margin": 0.0162,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.7699,
+          "s_opp_max": 0.4696,
+          "margin": 0.3004,
+          "opp_wins": false,
+          "opp_angle_deg": 30.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.1199,
+          "s_opp_max": 1.0891,
+          "margin": 0.0308,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.2448,
+          "s_opp_max": 0.2385,
+          "margin": 0.0063,
+          "opp_wins": false,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0343,
+          "s_opp_max": 1.0309,
+          "margin": 0.0034,
+          "opp_wins": false,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.3043,
+          "s_opp_max": 0.3518,
+          "margin": -0.0476,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0515,
+          "s_opp_max": 1.0453,
+          "margin": 0.0062,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.3949,
+          "s_opp_max": 0.4398,
+          "margin": -0.0449,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0764,
+          "s_opp_max": 1.0729,
+          "margin": 0.0035,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.247,
+          "s_opp_max": 0.2724,
+          "margin": -0.0255,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0391,
+          "s_opp_max": 1.0326,
+          "margin": 0.0065,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.3277,
+          "s_opp_max": 0.3812,
+          "margin": -0.0534,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0517,
+          "s_opp_max": 1.0502,
+          "margin": 0.0015,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.3697,
+          "s_opp_max": 0.4368,
+          "margin": -0.0671,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.074,
+          "s_opp_max": 1.0793,
+          "margin": -0.0053,
+          "opp_wins": true,
+          "opp_angle_deg": 100.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1164,
+          "s_opp_max": 0.1478,
+          "margin": -0.0314,
+          "opp_wins": true,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0258,
+          "s_opp_max": 1.0263,
+          "margin": -0.0006,
+          "opp_wins": true,
+          "opp_angle_deg": 275.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.2062,
+          "s_opp_max": 0.3089,
+          "margin": -0.1027,
+          "opp_wins": true,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0316,
+          "s_opp_max": 1.034,
+          "margin": -0.0024,
+          "opp_wins": true,
+          "opp_angle_deg": 260.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.3663,
+          "s_opp_max": 0.4913,
+          "margin": -0.125,
+          "opp_wins": true,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0555,
+          "s_opp_max": 1.0667,
+          "margin": -0.0112,
+          "opp_wins": true,
+          "opp_angle_deg": 265.0
+        }
+      ]
+    },
+    "ref_04": {
+      "opp_wins_total": 15,
+      "opp_wins_str": "15/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 9,
+        "NMI24": 6
+      },
+      "mean_margin": 0.0238,
+      "min_margin": -0.1742,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.5239,
+          "s_opp_max": 0.3649,
+          "margin": 0.159,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0605,
+          "s_opp_max": 1.0511,
+          "margin": 0.0094,
+          "opp_wins": false,
+          "opp_angle_deg": 115.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.6362,
+          "s_opp_max": 0.4527,
+          "margin": 0.1835,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0773,
+          "s_opp_max": 1.0641,
+          "margin": 0.0133,
+          "opp_wins": false,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.7243,
+          "s_opp_max": 0.5497,
+          "margin": 0.1746,
+          "opp_wins": false,
+          "opp_angle_deg": 145.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.094,
+          "s_opp_max": 1.0887,
+          "margin": 0.0053,
+          "opp_wins": false,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.4874,
+          "s_opp_max": 0.3399,
+          "margin": 0.1475,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0606,
+          "s_opp_max": 1.0513,
+          "margin": 0.0093,
+          "opp_wins": false,
+          "opp_angle_deg": 115.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.5986,
+          "s_opp_max": 0.4289,
+          "margin": 0.1697,
+          "opp_wins": false,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0734,
+          "s_opp_max": 1.0665,
+          "margin": 0.007,
+          "opp_wins": false,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.6881,
+          "s_opp_max": 0.5372,
+          "margin": 0.1508,
+          "opp_wins": false,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0895,
+          "s_opp_max": 1.1008,
+          "margin": -0.0112,
+          "opp_wins": true,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.5746,
+          "s_opp_max": 0.364,
+          "margin": 0.2106,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0611,
+          "s_opp_max": 1.0493,
+          "margin": 0.0118,
+          "opp_wins": false,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.6844,
+          "s_opp_max": 0.4422,
+          "margin": 0.2422,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0781,
+          "s_opp_max": 1.0618,
+          "margin": 0.0163,
+          "opp_wins": false,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.7711,
+          "s_opp_max": 0.5408,
+          "margin": 0.2303,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.1008,
+          "s_opp_max": 1.0827,
+          "margin": 0.0181,
+          "opp_wins": false,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.2399,
+          "s_opp_max": 0.3088,
+          "margin": -0.0689,
+          "opp_wins": true,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0394,
+          "s_opp_max": 1.038,
+          "margin": 0.0014,
+          "opp_wins": false,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.3204,
+          "s_opp_max": 0.4293,
+          "margin": -0.1089,
+          "opp_wins": true,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0541,
+          "s_opp_max": 1.054,
+          "margin": 0.0002,
+          "opp_wins": false,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.4494,
+          "s_opp_max": 0.5323,
+          "margin": -0.0828,
+          "opp_wins": true,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0657,
+          "s_opp_max": 1.0906,
+          "margin": -0.0249,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.2408,
+          "s_opp_max": 0.3193,
+          "margin": -0.0785,
+          "opp_wins": true,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0403,
+          "s_opp_max": 1.039,
+          "margin": 0.0013,
+          "opp_wins": false,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.3295,
+          "s_opp_max": 0.4523,
+          "margin": -0.1228,
+          "opp_wins": true,
+          "opp_angle_deg": 290.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0519,
+          "s_opp_max": 1.0576,
+          "margin": -0.0058,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.4209,
+          "s_opp_max": 0.5951,
+          "margin": -0.1742,
+          "opp_wins": true,
+          "opp_angle_deg": 325.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.0712,
+          "s_opp_max": 1.0911,
+          "margin": -0.0199,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1447,
+          "s_opp_max": 0.1536,
+          "margin": -0.0089,
+          "opp_wins": true,
+          "opp_angle_deg": 25.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0292,
+          "s_opp_max": 1.0293,
+          "margin": -0.0001,
+          "opp_wins": true,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.2326,
+          "s_opp_max": 0.2948,
+          "margin": -0.0622,
+          "opp_wins": true,
+          "opp_angle_deg": 170.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0426,
+          "s_opp_max": 1.042,
+          "margin": 0.0006,
+          "opp_wins": false,
+          "opp_angle_deg": 180.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.2847,
+          "s_opp_max": 0.4155,
+          "margin": -0.1308,
+          "opp_wins": true,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0672,
+          "s_opp_max": 1.0722,
+          "margin": -0.005,
+          "opp_wins": true,
+          "opp_angle_deg": 30.0
+        }
+      ]
+    },
+    "ref_05": {
+      "opp_wins_total": 24,
+      "opp_wins_str": "24/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 9,
+        "NMI24": 15
+      },
+      "mean_margin": -0.0074,
+      "min_margin": -0.1538,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.4096,
+          "s_opp_max": 0.3658,
+          "margin": 0.0438,
+          "opp_wins": false,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0368,
+          "s_opp_max": 1.038,
+          "margin": -0.0012,
+          "opp_wins": true,
+          "opp_angle_deg": 215.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.5238,
+          "s_opp_max": 0.459,
+          "margin": 0.0648,
+          "opp_wins": false,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0513,
+          "s_opp_max": 1.0542,
+          "margin": -0.003,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.5946,
+          "s_opp_max": 0.5651,
+          "margin": 0.0294,
+          "opp_wins": false,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.0846,
+          "s_opp_max": 1.0883,
+          "margin": -0.0037,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.3701,
+          "s_opp_max": 0.3657,
+          "margin": 0.0044,
+          "opp_wins": false,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0361,
+          "s_opp_max": 1.0388,
+          "margin": -0.0026,
+          "opp_wins": true,
+          "opp_angle_deg": 245.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.4787,
+          "s_opp_max": 0.4662,
+          "margin": 0.0125,
+          "opp_wins": false,
+          "opp_angle_deg": 215.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0524,
+          "s_opp_max": 1.055,
+          "margin": -0.0026,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.5207,
+          "s_opp_max": 0.5861,
+          "margin": -0.0654,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0921,
+          "s_opp_max": 1.0873,
+          "margin": 0.0048,
+          "opp_wins": false,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.3617,
+          "s_opp_max": 0.3644,
+          "margin": -0.0027,
+          "opp_wins": true,
+          "opp_angle_deg": 40.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0344,
+          "s_opp_max": 1.0358,
+          "margin": -0.0014,
+          "opp_wins": true,
+          "opp_angle_deg": 275.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.4637,
+          "s_opp_max": 0.4329,
+          "margin": 0.0308,
+          "opp_wins": false,
+          "opp_angle_deg": 40.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0473,
+          "s_opp_max": 1.0502,
+          "margin": -0.0029,
+          "opp_wins": true,
+          "opp_angle_deg": 275.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.5576,
+          "s_opp_max": 0.5096,
+          "margin": 0.0479,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.0742,
+          "s_opp_max": 1.083,
+          "margin": -0.0087,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.2461,
+          "s_opp_max": 0.2726,
+          "margin": -0.0265,
+          "opp_wins": true,
+          "opp_angle_deg": 40.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0327,
+          "s_opp_max": 1.0363,
+          "margin": -0.0036,
+          "opp_wins": true,
+          "opp_angle_deg": 55.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.3673,
+          "s_opp_max": 0.3667,
+          "margin": 0.0006,
+          "opp_wins": false,
+          "opp_angle_deg": 40.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0437,
+          "s_opp_max": 1.049,
+          "margin": -0.0053,
+          "opp_wins": true,
+          "opp_angle_deg": 230.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.507,
+          "s_opp_max": 0.4301,
+          "margin": 0.077,
+          "opp_wins": false,
+          "opp_angle_deg": 45.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0635,
+          "s_opp_max": 1.0774,
+          "margin": -0.0139,
+          "opp_wins": true,
+          "opp_angle_deg": 195.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.2291,
+          "s_opp_max": 0.2923,
+          "margin": -0.0632,
+          "opp_wins": true,
+          "opp_angle_deg": 215.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0378,
+          "s_opp_max": 1.0354,
+          "margin": 0.0024,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.3754,
+          "s_opp_max": 0.4136,
+          "margin": -0.0382,
+          "opp_wins": true,
+          "opp_angle_deg": 215.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.048,
+          "s_opp_max": 1.0489,
+          "margin": -0.0008,
+          "opp_wins": true,
+          "opp_angle_deg": 230.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.5197,
+          "s_opp_max": 0.5258,
+          "margin": -0.0061,
+          "opp_wins": true,
+          "opp_angle_deg": 215.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.0721,
+          "s_opp_max": 1.0712,
+          "margin": 0.0009,
+          "opp_wins": false,
+          "opp_angle_deg": 140.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1187,
+          "s_opp_max": 0.1842,
+          "margin": -0.0655,
+          "opp_wins": true,
+          "opp_angle_deg": 145.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0261,
+          "s_opp_max": 1.0278,
+          "margin": -0.0017,
+          "opp_wins": true,
+          "opp_angle_deg": 195.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.2011,
+          "s_opp_max": 0.2973,
+          "margin": -0.0963,
+          "opp_wins": true,
+          "opp_angle_deg": 165.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0328,
+          "s_opp_max": 1.039,
+          "margin": -0.0062,
+          "opp_wins": true,
+          "opp_angle_deg": 355.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.2627,
+          "s_opp_max": 0.4166,
+          "margin": -0.1538,
+          "opp_wins": true,
+          "opp_angle_deg": 175.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0592,
+          "s_opp_max": 1.0687,
+          "margin": -0.0095,
+          "opp_wins": true,
+          "opp_angle_deg": 345.0
+        }
+      ]
+    }
+  },
+  "ihc_ref": {
+    "ref_01": {
+      "opp_wins_total": 6,
+      "opp_wins_str": "6/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 2,
+        "NMI24": 4
+      },
+      "mean_margin": 0.0456,
+      "min_margin": -0.0108,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.4531,
+          "s_opp_max": 0.3582,
+          "margin": 0.0949,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.043,
+          "s_opp_max": 1.0368,
+          "margin": 0.0063,
+          "opp_wins": false,
+          "opp_angle_deg": 205.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.5978,
+          "s_opp_max": 0.5006,
+          "margin": 0.0973,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0693,
+          "s_opp_max": 1.0594,
+          "margin": 0.0099,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.7214,
+          "s_opp_max": 0.6679,
+          "margin": 0.0535,
+          "opp_wins": false,
+          "opp_angle_deg": 205.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.1127,
+          "s_opp_max": 1.1101,
+          "margin": 0.0026,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.4606,
+          "s_opp_max": 0.3584,
+          "margin": 0.1021,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0445,
+          "s_opp_max": 1.0381,
+          "margin": 0.0064,
+          "opp_wins": false,
+          "opp_angle_deg": 205.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.6136,
+          "s_opp_max": 0.5064,
+          "margin": 0.1072,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0745,
+          "s_opp_max": 1.0594,
+          "margin": 0.0151,
+          "opp_wins": false,
+          "opp_angle_deg": 350.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.7387,
+          "s_opp_max": 0.6665,
+          "margin": 0.0722,
+          "opp_wins": false,
+          "opp_angle_deg": 205.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.1217,
+          "s_opp_max": 1.1153,
+          "margin": 0.0064,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.4345,
+          "s_opp_max": 0.3198,
+          "margin": 0.1147,
+          "opp_wins": false,
+          "opp_angle_deg": 115.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0413,
+          "s_opp_max": 1.0353,
+          "margin": 0.006,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.5606,
+          "s_opp_max": 0.4591,
+          "margin": 0.1014,
+          "opp_wins": false,
+          "opp_angle_deg": 205.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0593,
+          "s_opp_max": 1.0557,
+          "margin": 0.0036,
+          "opp_wins": false,
+          "opp_angle_deg": 210.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.6737,
+          "s_opp_max": 0.6585,
+          "margin": 0.0152,
+          "opp_wins": false,
+          "opp_angle_deg": 205.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.0927,
+          "s_opp_max": 1.0949,
+          "margin": -0.0023,
+          "opp_wins": true,
+          "opp_angle_deg": 210.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.4362,
+          "s_opp_max": 0.3279,
+          "margin": 0.1083,
+          "opp_wins": false,
+          "opp_angle_deg": 175.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0462,
+          "s_opp_max": 1.0358,
+          "margin": 0.0104,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.6405,
+          "s_opp_max": 0.4895,
+          "margin": 0.151,
+          "opp_wins": false,
+          "opp_angle_deg": 175.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0767,
+          "s_opp_max": 1.0585,
+          "margin": 0.0182,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.7762,
+          "s_opp_max": 0.6496,
+          "margin": 0.1265,
+          "opp_wins": false,
+          "opp_angle_deg": 180.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.1205,
+          "s_opp_max": 1.1055,
+          "margin": 0.015,
+          "opp_wins": false,
+          "opp_angle_deg": 185.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.4142,
+          "s_opp_max": 0.3117,
+          "margin": 0.1025,
+          "opp_wins": false,
+          "opp_angle_deg": 175.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0454,
+          "s_opp_max": 1.0372,
+          "margin": 0.0083,
+          "opp_wins": false,
+          "opp_angle_deg": 170.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.6247,
+          "s_opp_max": 0.4812,
+          "margin": 0.1435,
+          "opp_wins": false,
+          "opp_angle_deg": 175.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0758,
+          "s_opp_max": 1.0578,
+          "margin": 0.018,
+          "opp_wins": false,
+          "opp_angle_deg": 350.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.765,
+          "s_opp_max": 0.6525,
+          "margin": 0.1125,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.1194,
+          "s_opp_max": 1.1051,
+          "margin": 0.0143,
+          "opp_wins": false,
+          "opp_angle_deg": 180.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1701,
+          "s_opp_max": 0.1749,
+          "margin": -0.0048,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0262,
+          "s_opp_max": 1.0264,
+          "margin": -0.0002,
+          "opp_wins": true,
+          "opp_angle_deg": 110.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.3224,
+          "s_opp_max": 0.3321,
+          "margin": -0.0097,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.04,
+          "s_opp_max": 1.0422,
+          "margin": -0.0022,
+          "opp_wins": true,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.5152,
+          "s_opp_max": 0.4878,
+          "margin": 0.0274,
+          "opp_wins": false,
+          "opp_angle_deg": 225.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0692,
+          "s_opp_max": 1.0799,
+          "margin": -0.0108,
+          "opp_wins": true,
+          "opp_angle_deg": 120.0
+        }
+      ]
+    },
+    "ref_02": {
+      "opp_wins_total": 8,
+      "opp_wins_str": "8/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 3,
+        "NMI24": 5
+      },
+      "mean_margin": 0.0323,
+      "min_margin": -0.0428,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.3857,
+          "s_opp_max": 0.3255,
+          "margin": 0.0602,
+          "opp_wins": false,
+          "opp_angle_deg": 315.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0475,
+          "s_opp_max": 1.0455,
+          "margin": 0.002,
+          "opp_wins": false,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.5425,
+          "s_opp_max": 0.4509,
+          "margin": 0.0915,
+          "opp_wins": false,
+          "opp_angle_deg": 195.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0586,
+          "s_opp_max": 1.0552,
+          "margin": 0.0033,
+          "opp_wins": false,
+          "opp_angle_deg": 275.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.6771,
+          "s_opp_max": 0.5634,
+          "margin": 0.1137,
+          "opp_wins": false,
+          "opp_angle_deg": 195.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.0801,
+          "s_opp_max": 1.087,
+          "margin": -0.0069,
+          "opp_wins": true,
+          "opp_angle_deg": 10.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.3897,
+          "s_opp_max": 0.3257,
+          "margin": 0.064,
+          "opp_wins": false,
+          "opp_angle_deg": 315.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0456,
+          "s_opp_max": 1.0447,
+          "margin": 0.0009,
+          "opp_wins": false,
+          "opp_angle_deg": 300.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.5538,
+          "s_opp_max": 0.4423,
+          "margin": 0.1115,
+          "opp_wins": false,
+          "opp_angle_deg": 195.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.06,
+          "s_opp_max": 1.0528,
+          "margin": 0.0072,
+          "opp_wins": false,
+          "opp_angle_deg": 280.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.6951,
+          "s_opp_max": 0.5495,
+          "margin": 0.1456,
+          "opp_wins": false,
+          "opp_angle_deg": 195.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0808,
+          "s_opp_max": 1.0855,
+          "margin": -0.0047,
+          "opp_wins": true,
+          "opp_angle_deg": 10.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.3447,
+          "s_opp_max": 0.3118,
+          "margin": 0.0329,
+          "opp_wins": false,
+          "opp_angle_deg": 315.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0421,
+          "s_opp_max": 1.0411,
+          "margin": 0.001,
+          "opp_wins": false,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.4698,
+          "s_opp_max": 0.4185,
+          "margin": 0.0513,
+          "opp_wins": false,
+          "opp_angle_deg": 315.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0569,
+          "s_opp_max": 1.0548,
+          "margin": 0.0021,
+          "opp_wins": false,
+          "opp_angle_deg": 5.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.5799,
+          "s_opp_max": 0.5214,
+          "margin": 0.0584,
+          "opp_wins": false,
+          "opp_angle_deg": 310.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.0767,
+          "s_opp_max": 1.085,
+          "margin": -0.0083,
+          "opp_wins": true,
+          "opp_angle_deg": 5.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.3027,
+          "s_opp_max": 0.268,
+          "margin": 0.0347,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0361,
+          "s_opp_max": 1.0333,
+          "margin": 0.0028,
+          "opp_wins": false,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.4812,
+          "s_opp_max": 0.4072,
+          "margin": 0.074,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0514,
+          "s_opp_max": 1.0428,
+          "margin": 0.0086,
+          "opp_wins": false,
+          "opp_angle_deg": 65.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.6284,
+          "s_opp_max": 0.5175,
+          "margin": 0.1108,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0759,
+          "s_opp_max": 1.0722,
+          "margin": 0.0037,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.2927,
+          "s_opp_max": 0.2474,
+          "margin": 0.0452,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0353,
+          "s_opp_max": 1.0326,
+          "margin": 0.0028,
+          "opp_wins": false,
+          "opp_angle_deg": 280.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.4761,
+          "s_opp_max": 0.3846,
+          "margin": 0.0914,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0515,
+          "s_opp_max": 1.0453,
+          "margin": 0.0062,
+          "opp_wins": false,
+          "opp_angle_deg": 60.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.6326,
+          "s_opp_max": 0.4954,
+          "margin": 0.1372,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.0743,
+          "s_opp_max": 1.0718,
+          "margin": 0.0025,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1702,
+          "s_opp_max": 0.1715,
+          "margin": -0.0013,
+          "opp_wins": true,
+          "opp_angle_deg": 85.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.027,
+          "s_opp_max": 1.0264,
+          "margin": 0.0006,
+          "opp_wins": false,
+          "opp_angle_deg": 250.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.2791,
+          "s_opp_max": 0.3165,
+          "margin": -0.0374,
+          "opp_wins": true,
+          "opp_angle_deg": 325.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0393,
+          "s_opp_max": 1.0403,
+          "margin": -0.0011,
+          "opp_wins": true,
+          "opp_angle_deg": 310.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.3835,
+          "s_opp_max": 0.4263,
+          "margin": -0.0428,
+          "opp_wins": true,
+          "opp_angle_deg": 0.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0617,
+          "s_opp_max": 1.0633,
+          "margin": -0.0016,
+          "opp_wins": true,
+          "opp_angle_deg": 270.0
+        }
+      ]
+    },
+    "ref_03": {
+      "opp_wins_total": 10,
+      "opp_wins_str": "10/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 3,
+        "NMI24": 7
+      },
+      "mean_margin": 0.032,
+      "min_margin": -0.0384,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.2929,
+          "s_opp_max": 0.2117,
+          "margin": 0.0812,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0312,
+          "s_opp_max": 1.0298,
+          "margin": 0.0013,
+          "opp_wins": false,
+          "opp_angle_deg": 65.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.3767,
+          "s_opp_max": 0.2872,
+          "margin": 0.0895,
+          "opp_wins": false,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0422,
+          "s_opp_max": 1.0405,
+          "margin": 0.0017,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.4409,
+          "s_opp_max": 0.3558,
+          "margin": 0.085,
+          "opp_wins": false,
+          "opp_angle_deg": 75.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.0595,
+          "s_opp_max": 1.058,
+          "margin": 0.0015,
+          "opp_wins": false,
+          "opp_angle_deg": 80.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.3039,
+          "s_opp_max": 0.2201,
+          "margin": 0.0838,
+          "opp_wins": false,
+          "opp_angle_deg": 60.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0313,
+          "s_opp_max": 1.0303,
+          "margin": 0.001,
+          "opp_wins": false,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.4028,
+          "s_opp_max": 0.2882,
+          "margin": 0.1146,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0438,
+          "s_opp_max": 1.0411,
+          "margin": 0.0027,
+          "opp_wins": false,
+          "opp_angle_deg": 95.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.4415,
+          "s_opp_max": 0.3461,
+          "margin": 0.0953,
+          "opp_wins": false,
+          "opp_angle_deg": 40.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0571,
+          "s_opp_max": 1.0583,
+          "margin": -0.0011,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.2532,
+          "s_opp_max": 0.2135,
+          "margin": 0.0397,
+          "opp_wins": false,
+          "opp_angle_deg": 320.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0302,
+          "s_opp_max": 1.0302,
+          "margin": -0.0,
+          "opp_wins": true,
+          "opp_angle_deg": 100.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.3302,
+          "s_opp_max": 0.2934,
+          "margin": 0.0368,
+          "opp_wins": false,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0419,
+          "s_opp_max": 1.0406,
+          "margin": 0.0013,
+          "opp_wins": false,
+          "opp_angle_deg": 80.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.417,
+          "s_opp_max": 0.3591,
+          "margin": 0.0579,
+          "opp_wins": false,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.0563,
+          "s_opp_max": 1.0598,
+          "margin": -0.0034,
+          "opp_wins": true,
+          "opp_angle_deg": 165.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.3066,
+          "s_opp_max": 0.2266,
+          "margin": 0.08,
+          "opp_wins": false,
+          "opp_angle_deg": 60.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0324,
+          "s_opp_max": 1.0293,
+          "margin": 0.0032,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.4287,
+          "s_opp_max": 0.3183,
+          "margin": 0.1105,
+          "opp_wins": false,
+          "opp_angle_deg": 60.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.046,
+          "s_opp_max": 1.0403,
+          "margin": 0.0058,
+          "opp_wins": false,
+          "opp_angle_deg": 95.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.4845,
+          "s_opp_max": 0.3687,
+          "margin": 0.1158,
+          "opp_wins": false,
+          "opp_angle_deg": 55.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0597,
+          "s_opp_max": 1.0599,
+          "margin": -0.0003,
+          "opp_wins": true,
+          "opp_angle_deg": 95.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.2858,
+          "s_opp_max": 0.2171,
+          "margin": 0.0688,
+          "opp_wins": false,
+          "opp_angle_deg": 60.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0313,
+          "s_opp_max": 1.0293,
+          "margin": 0.002,
+          "opp_wins": false,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.4064,
+          "s_opp_max": 0.3066,
+          "margin": 0.0998,
+          "opp_wins": false,
+          "opp_angle_deg": 60.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0444,
+          "s_opp_max": 1.0396,
+          "margin": 0.0048,
+          "opp_wins": false,
+          "opp_angle_deg": 95.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.4616,
+          "s_opp_max": 0.3797,
+          "margin": 0.0818,
+          "opp_wins": false,
+          "opp_angle_deg": 75.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.0586,
+          "s_opp_max": 1.0612,
+          "margin": -0.0025,
+          "opp_wins": true,
+          "opp_angle_deg": 95.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1321,
+          "s_opp_max": 0.1604,
+          "margin": -0.0284,
+          "opp_wins": true,
+          "opp_angle_deg": 350.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0249,
+          "s_opp_max": 1.026,
+          "margin": -0.0012,
+          "opp_wins": true,
+          "opp_angle_deg": 245.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.2294,
+          "s_opp_max": 0.2678,
+          "margin": -0.0384,
+          "opp_wins": true,
+          "opp_angle_deg": 200.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0312,
+          "s_opp_max": 1.0327,
+          "margin": -0.0015,
+          "opp_wins": true,
+          "opp_angle_deg": 95.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.3801,
+          "s_opp_max": 0.4182,
+          "margin": -0.0381,
+          "opp_wins": true,
+          "opp_angle_deg": 200.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0538,
+          "s_opp_max": 1.0533,
+          "margin": 0.0005,
+          "opp_wins": false,
+          "opp_angle_deg": 85.0
+        }
+      ]
+    },
+    "ref_04": {
+      "opp_wins_total": 24,
+      "opp_wins_str": "24/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 14,
+        "NMI24": 10
+      },
+      "mean_margin": -0.021,
+      "min_margin": -0.2588,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.2918,
+          "s_opp_max": 0.3212,
+          "margin": -0.0294,
+          "opp_wins": true,
+          "opp_angle_deg": 50.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0497,
+          "s_opp_max": 1.0442,
+          "margin": 0.0055,
+          "opp_wins": false,
+          "opp_angle_deg": 45.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.4069,
+          "s_opp_max": 0.4229,
+          "margin": -0.016,
+          "opp_wins": true,
+          "opp_angle_deg": 50.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0559,
+          "s_opp_max": 1.0564,
+          "margin": -0.0004,
+          "opp_wins": true,
+          "opp_angle_deg": 85.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.5347,
+          "s_opp_max": 0.512,
+          "margin": 0.0227,
+          "opp_wins": false,
+          "opp_angle_deg": 110.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.077,
+          "s_opp_max": 1.0727,
+          "margin": 0.0043,
+          "opp_wins": false,
+          "opp_angle_deg": 125.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.2795,
+          "s_opp_max": 0.3137,
+          "margin": -0.0342,
+          "opp_wins": true,
+          "opp_angle_deg": 50.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0492,
+          "s_opp_max": 1.0456,
+          "margin": 0.0036,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.3943,
+          "s_opp_max": 0.4187,
+          "margin": -0.0244,
+          "opp_wins": true,
+          "opp_angle_deg": 50.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0546,
+          "s_opp_max": 1.0547,
+          "margin": -0.0002,
+          "opp_wins": true,
+          "opp_angle_deg": 85.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.5171,
+          "s_opp_max": 0.4967,
+          "margin": 0.0204,
+          "opp_wins": false,
+          "opp_angle_deg": 110.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0748,
+          "s_opp_max": 1.0795,
+          "margin": -0.0047,
+          "opp_wins": true,
+          "opp_angle_deg": 295.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.3012,
+          "s_opp_max": 0.3059,
+          "margin": -0.0047,
+          "opp_wins": true,
+          "opp_angle_deg": 50.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0428,
+          "s_opp_max": 1.0383,
+          "margin": 0.0046,
+          "opp_wins": false,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.3984,
+          "s_opp_max": 0.3984,
+          "margin": 0.0,
+          "opp_wins": false,
+          "opp_angle_deg": 190.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.0509,
+          "s_opp_max": 1.05,
+          "margin": 0.0008,
+          "opp_wins": false,
+          "opp_angle_deg": 105.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.5186,
+          "s_opp_max": 0.4891,
+          "margin": 0.0295,
+          "opp_wins": false,
+          "opp_angle_deg": 190.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.0734,
+          "s_opp_max": 1.0688,
+          "margin": 0.0046,
+          "opp_wins": false,
+          "opp_angle_deg": 110.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.2101,
+          "s_opp_max": 0.2439,
+          "margin": -0.0338,
+          "opp_wins": true,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0363,
+          "s_opp_max": 1.0354,
+          "margin": 0.0009,
+          "opp_wins": false,
+          "opp_angle_deg": 105.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.2999,
+          "s_opp_max": 0.3402,
+          "margin": -0.0403,
+          "opp_wins": true,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0444,
+          "s_opp_max": 1.0507,
+          "margin": -0.0064,
+          "opp_wins": true,
+          "opp_angle_deg": 110.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.3234,
+          "s_opp_max": 0.4013,
+          "margin": -0.0779,
+          "opp_wins": true,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0688,
+          "s_opp_max": 1.0832,
+          "margin": -0.0144,
+          "opp_wins": true,
+          "opp_angle_deg": 115.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.2092,
+          "s_opp_max": 0.2362,
+          "margin": -0.0269,
+          "opp_wins": true,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0337,
+          "s_opp_max": 1.0336,
+          "margin": 0.0001,
+          "opp_wins": false,
+          "opp_angle_deg": 160.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.3126,
+          "s_opp_max": 0.3368,
+          "margin": -0.0241,
+          "opp_wins": true,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0444,
+          "s_opp_max": 1.0482,
+          "margin": -0.0039,
+          "opp_wins": true,
+          "opp_angle_deg": 105.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.3407,
+          "s_opp_max": 0.4007,
+          "margin": -0.06,
+          "opp_wins": true,
+          "opp_angle_deg": 265.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.0676,
+          "s_opp_max": 1.0754,
+          "margin": -0.0078,
+          "opp_wins": true,
+          "opp_angle_deg": 110.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1107,
+          "s_opp_max": 0.162,
+          "margin": -0.0514,
+          "opp_wins": true,
+          "opp_angle_deg": 305.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0271,
+          "s_opp_max": 1.0278,
+          "margin": -0.0007,
+          "opp_wins": true,
+          "opp_angle_deg": 85.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.1482,
+          "s_opp_max": 0.2737,
+          "margin": -0.1256,
+          "opp_wins": true,
+          "opp_angle_deg": 330.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0403,
+          "s_opp_max": 1.0416,
+          "margin": -0.0013,
+          "opp_wins": true,
+          "opp_angle_deg": 200.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.1316,
+          "s_opp_max": 0.3904,
+          "margin": -0.2588,
+          "opp_wins": true,
+          "opp_angle_deg": 335.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0636,
+          "s_opp_max": 1.0682,
+          "margin": -0.0046,
+          "opp_wins": true,
+          "opp_angle_deg": 230.0
+        }
+      ]
+    },
+    "ref_05": {
+      "opp_wins_total": 18,
+      "opp_wins_str": "18/36",
+      "per_metric_opp_wins": {
+        "MaskedNCC": 7,
+        "NMI24": 11
+      },
+      "mean_margin": 0.0088,
+      "min_margin": -0.1569,
+      "settings": [
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 0.3364,
+          "s_opp_max": 0.3227,
+          "margin": 0.0138,
+          "opp_wins": false,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 0.5,
+          "s_true_valid": 1.0446,
+          "s_opp_max": 1.0451,
+          "margin": -0.0004,
+          "opp_wins": true,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 0.4367,
+          "s_opp_max": 0.4185,
+          "margin": 0.0181,
+          "opp_wins": false,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 1.5,
+          "s_true_valid": 1.0634,
+          "s_opp_max": 1.0663,
+          "margin": -0.0029,
+          "opp_wins": true,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 0.5139,
+          "s_opp_max": 0.5409,
+          "margin": -0.027,
+          "opp_wins": true,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GrayInv",
+          "sigma": 3.0,
+          "s_true_valid": 1.1013,
+          "s_opp_max": 1.1025,
+          "margin": -0.0012,
+          "opp_wins": true,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 0.3611,
+          "s_opp_max": 0.3222,
+          "margin": 0.0389,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 0.5,
+          "s_true_valid": 1.0448,
+          "s_opp_max": 1.0467,
+          "margin": -0.002,
+          "opp_wins": true,
+          "opp_angle_deg": 350.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 0.4766,
+          "s_opp_max": 0.429,
+          "margin": 0.0476,
+          "opp_wins": false,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 1.5,
+          "s_true_valid": 1.0681,
+          "s_opp_max": 1.0662,
+          "margin": 0.0019,
+          "opp_wins": false,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 0.5666,
+          "s_opp_max": 0.5564,
+          "margin": 0.0102,
+          "opp_wins": false,
+          "opp_angle_deg": 10.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LAB-L",
+          "sigma": 3.0,
+          "s_true_valid": 1.0994,
+          "s_opp_max": 1.1039,
+          "margin": -0.0045,
+          "opp_wins": true,
+          "opp_angle_deg": 155.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 0.252,
+          "s_opp_max": 0.3428,
+          "margin": -0.0907,
+          "opp_wins": true,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 0.5,
+          "s_true_valid": 1.0435,
+          "s_opp_max": 1.0414,
+          "margin": 0.0021,
+          "opp_wins": false,
+          "opp_angle_deg": 350.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 0.3113,
+          "s_opp_max": 0.4263,
+          "margin": -0.1149,
+          "opp_wins": true,
+          "opp_angle_deg": 20.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 1.5,
+          "s_true_valid": 1.062,
+          "s_opp_max": 1.0613,
+          "margin": 0.0006,
+          "opp_wins": false,
+          "opp_angle_deg": 150.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 0.3685,
+          "s_opp_max": 0.5254,
+          "margin": -0.1569,
+          "opp_wins": true,
+          "opp_angle_deg": 15.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "LumenSoft",
+          "sigma": 3.0,
+          "s_true_valid": 1.0949,
+          "s_opp_max": 1.0956,
+          "margin": -0.0007,
+          "opp_wins": true,
+          "opp_angle_deg": 245.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 0.3678,
+          "s_opp_max": 0.2763,
+          "margin": 0.0914,
+          "opp_wins": false,
+          "opp_angle_deg": 0.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 0.5,
+          "s_true_valid": 1.0385,
+          "s_opp_max": 1.0412,
+          "margin": -0.0027,
+          "opp_wins": true,
+          "opp_angle_deg": 30.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 0.516,
+          "s_opp_max": 0.3749,
+          "margin": 0.1411,
+          "opp_wins": false,
+          "opp_angle_deg": 0.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 1.5,
+          "s_true_valid": 1.0605,
+          "s_opp_max": 1.0619,
+          "margin": -0.0014,
+          "opp_wins": true,
+          "opp_angle_deg": 30.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 0.5885,
+          "s_opp_max": 0.4605,
+          "margin": 0.128,
+          "opp_wins": false,
+          "opp_angle_deg": 0.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "InvRed",
+          "sigma": 3.0,
+          "s_true_valid": 1.0927,
+          "s_opp_max": 1.0904,
+          "margin": 0.0023,
+          "opp_wins": false,
+          "opp_angle_deg": 350.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 0.3819,
+          "s_opp_max": 0.258,
+          "margin": 0.1239,
+          "opp_wins": false,
+          "opp_angle_deg": 340.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 0.5,
+          "s_true_valid": 1.0429,
+          "s_opp_max": 1.0404,
+          "margin": 0.0025,
+          "opp_wins": false,
+          "opp_angle_deg": 105.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 0.5539,
+          "s_opp_max": 0.3653,
+          "margin": 0.1887,
+          "opp_wins": false,
+          "opp_angle_deg": 335.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 1.5,
+          "s_true_valid": 1.0608,
+          "s_opp_max": 1.0603,
+          "margin": 0.0005,
+          "opp_wins": false,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 0.6639,
+          "s_opp_max": 0.4606,
+          "margin": 0.2033,
+          "opp_wins": false,
+          "opp_angle_deg": 335.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "RuifH-InvR",
+          "sigma": 3.0,
+          "s_true_valid": 1.0897,
+          "s_opp_max": 1.0923,
+          "margin": -0.0026,
+          "opp_wins": true,
+          "opp_angle_deg": 345.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 0.1707,
+          "s_opp_max": 0.2276,
+          "margin": -0.0569,
+          "opp_wins": true,
+          "opp_angle_deg": 250.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 0.5,
+          "s_true_valid": 1.0289,
+          "s_opp_max": 1.0326,
+          "margin": -0.0037,
+          "opp_wins": true,
+          "opp_angle_deg": 235.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 0.2602,
+          "s_opp_max": 0.3516,
+          "margin": -0.0914,
+          "opp_wins": true,
+          "opp_angle_deg": 250.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 1.5,
+          "s_true_valid": 1.0496,
+          "s_opp_max": 1.0501,
+          "margin": -0.0005,
+          "opp_wins": true,
+          "opp_angle_deg": 245.0
+        },
+        {
+          "metric": "MaskedNCC",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 0.3175,
+          "s_opp_max": 0.4586,
+          "margin": -0.1411,
+          "opp_wins": true,
+          "opp_angle_deg": 220.0
+        },
+        {
+          "metric": "NMI24",
+          "channel": "GradMag",
+          "sigma": 3.0,
+          "s_true_valid": 1.0842,
+          "s_opp_max": 1.0795,
+          "margin": 0.0047,
+          "opp_wins": false,
+          "opp_angle_deg": 250.0
+        }
+      ]
+    }
+  },
+  "ihc_from_mid_18_ncc": {
+    "ref_01": {
+      "opp_wins_total": 7,
+      "opp_wins_str": "7/18",
+      "mean_margin": -0.0012
+    },
+    "ref_02": {
+      "opp_wins_total": 9,
+      "opp_wins_str": "9/18",
+      "mean_margin": -0.0001
+    },
+    "ref_03": {
+      "opp_wins_total": 8,
+      "opp_wins_str": "8/18",
+      "mean_margin": 0.0035
+    },
+    "ref_04": {
+      "opp_wins_total": 3,
+      "opp_wins_str": "3/18",
+      "mean_margin": 0.0478
+    },
+    "ref_05": {
+      "opp_wins_total": 18,
+      "opp_wins_str": "18/18",
+      "mean_margin": -0.1061
+    }
+  },
+  "joint_3sec_sum_36": {
+    "ref_01": {
+      "opp_wins_total": 6,
+      "opp_wins_str": "6/36",
+      "mean_combined_margin": 0.0965
+    },
+    "ref_02": {
+      "opp_wins_total": 7,
+      "opp_wins_str": "7/36",
+      "mean_combined_margin": 0.0788
+    },
+    "ref_03": {
+      "opp_wins_total": 7,
+      "opp_wins_str": "7/36",
+      "mean_combined_margin": 0.0778
+    },
+    "ref_04": {
+      "opp_wins_total": 17,
+      "opp_wins_str": "17/36",
+      "mean_combined_margin": 0.0029
+    },
+    "ref_05": {
+      "opp_wins_total": 22,
+      "opp_wins_str": "22/36",
+      "mean_combined_margin": 0.0014
+    }
+  }
+}
