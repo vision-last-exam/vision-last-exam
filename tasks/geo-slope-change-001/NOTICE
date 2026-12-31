@@ -1,0 +1,20 @@
+Radar derivatives
+Antoine Bralet, Emmanuel Trouvé, Jocelyn Chanussot and Abdourrahmane M. Atto.
+Multimodal Remote Sensing Dataset for Landslide Change Detection in Haiti (2024).
+https://doi.org/10.5281/zenodo.14217051
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+The radar images retain this licence. We differenced the ascending Sentinel-1
+polarization channels, quantized and stacked them, removed georeferencing
+and permuted the file order. The authors' annotation masks are not distributed
+or used for scoring.
+
+Optical derivative
+Contains modified Copernicus Sentinel data 2021.
+Sentinel-2A L2A, tile 18QWF, August 4 and August 14. B04 and B08 from the
+Sentinel-2 Cloud-Optimized GeoTIFFs hosted on AWS, maintained by Element 84.
+https://registry.opendata.aws/sentinel-2-l2a-cogs/
+https://dataspace.copernicus.eu/terms-and-conditions
+The red and near-infrared bands were sampled at the selected radar pixel
+centers, quantized and stacked, with identifiers and spatial tags removed.
+Copernicus Sentinel terms apply to these data. No affiliation or endorsement
+by the data providers is implied.
