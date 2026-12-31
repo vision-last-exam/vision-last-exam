@@ -1,0 +1,46 @@
+Lead disagreements (board, table, trick, printed, replay) [(2, 2, 13, 'S', 'N'), (3, 1, 12, 'W', 'E'), (13, 1, 13, 'N', 'S'), (14, 1, 7, 'N', 'W'), (23, 1, 13, 'W', 'N'), (29, 1, 2, 'S', 'N'), (32, 1, 12, 'S', 'W'), (32, 1, 13, 'S', 'W')]
+identity errors per board [7, 7, 7, 7, 7, 7, 7, 7, 5, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 6, 7, 7, 7, 7, 7, 7, 6, 5, 6, 7, 7, 6, 7, 7, 7]
+identity B-H [4, 1, 0, 1, 0, 1, 1] 8 /245 0 complete boards
+file sizes errors per board [7, 4, 5, 7, 5, 7, 7, 5, 7, 7, 7, 7, 7, 7, 7, 7, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 6, 7, 7, 7, 7, 7, 6]
+file sizes B-H [1, 2, 2, 2, 2, 2, 1] 12 /245 0 complete boards
+file sizes parallel pairs /35 [2, 3, 2, 4]
+typography errors per board [6, 5, 6, 6, 6, 7, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 6, 7, 7, 7, 7, 6, 7, 7, 6]
+typography B-H [1, 2, 0, 2, 5, 1, 3] 14 /245 0 complete boards
+typography parallel pairs /35 [2, 4, 8, 5]
+quartets, missing 0..4 [35, 2, 18, 22, 68]
+quartets, missing 0..4 [35, 0, 6, 14, 62]
+parallel with true symbols 0 35
+parallel with true symbols 1 35
+parallel with true symbols 2 31
+parallel with true symbols 3 30
+matched agreements 52 largest wrong 23
+raw errors per board [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+raw B-H [35, 35, 35, 35, 35, 35, 35] 245 /245 35 complete boards
+raw table 1 raw misses as (board,trick,seat) [[1, 8, 2], [2, 3, 3], [3, 7, 4], [3, 9, 3], [11, 6, 1], [12, 7, 1], [13, 7, 4], [15, 7, 1], [18, 1, 3], [18, 10, 4], [21, 13, 3], [22, 12, 2], [22, 12, 4], [23, 6, 3], [23, 10, 1], [30, 3, 3], [32, 9, 4], [33, 9, 2], [35, 3, 1]]
+raw table 2 raw misses as (board,trick,seat) [[1, 7, 2], [2, 9, 3], [3, 12, 4], [5, 13, 2], [7, 12, 2], [7, 12, 4], [8, 6, 1], [10, 7, 4], [10, 12, 4], [11, 11, 1], [13, 12, 4], [14, 6, 4], [16, 5, 1], [17, 3, 2], [17, 11, 4], [18, 13, 4], [20, 11, 4], [21, 11, 1], [25, 4, 1], [26, 7, 2], [27, 2, 4], [27, 8, 1], [29, 2, 4], [34, 9, 2]]
+raw symbol misses 43 {('H7', 'H6'): 16, ('H7', 'H8'): 10, ('H6', 'H7'): 3, ('S5', 'H5'): 1, ('CA', 'HA'): 1, ('D7', 'D6'): 2, ('C2', 'S2'): 1, ('D7', 'D8'): 4, ('DA', 'HA'): 4, ('C4', 'S4'): 1}
+after deck assignment, incorrect [board,table,trick,seat] one-based [[27, 2, 2, 4], [27, 2, 8, 1]]
+adjusted errors per board [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+adjusted B-H [35, 35, 35, 35, 35, 35, 35] 245 /245 35 complete boards
+adjusted table 1 raw misses as (board,trick,seat) [[18, 1, 3], [21, 13, 3]]
+adjusted table 2 raw misses as (board,trick,seat) [[8, 6, 1], [17, 11, 4], [20, 11, 4]]
+adjusted symbol misses 5 {('C2', 'S2'): 1, ('DA', 'HA'): 4}
+after deck assignment, incorrect [board,table,trick,seat] one-based []
+minimum total NCC gap 0.04202061891555786
+wins changed by trusting arrows []
+identity links 445 /1820
+raw-2 errors per board [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+raw-2 B-H [35, 35, 35, 35, 35, 35, 35] 245 /245 35 complete boards
+symbol misses 46 after deck [[2, 2, 2, 4], [2, 2, 9, 3], [3, 1, 8, 2], [3, 1, 9, 3], [3, 1, 10, 3], [3, 1, 13, 1], [20, 2, 5, 1], [20, 2, 8, 1], [30, 2, 10, 1], [30, 2, 13, 1]]
+adjusted-2 errors per board [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+adjusted-2 B-H [35, 35, 35, 35, 35, 35, 35] 245 /245 35 complete boards
+symbol misses 15 after deck []
+blur errors per board [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+blur B-H [35, 35, 35, 35, 35, 35, 35] 245 /245 35 complete boards
+wrong cards conditional on correct packets []
+binary errors per board [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+binary B-H [35, 35, 35, 35, 35, 35, 35] 245 /245 35 complete boards
+wrong cards conditional on correct packets []
+offset errors per board [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+offset B-H [35, 35, 35, 35, 34, 34, 34] 242 /245 34 complete boards
+wrong cards conditional on correct packets [[26, 2, 9, 1], [26, 2, 9, 2]]
