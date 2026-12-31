@@ -1,0 +1,85 @@
+{
+  "task_id": "art-soap-tomography-001",
+  "version": "v4",
+  "evaluated_commit": "a1e335b",
+  "blind_bundle_sha256": "6617f882bcf0e7b9f92ed5fb5a5047f9f16980e817850d8679b85c6a27ade8ef",
+  "model": "Gemini Helium (High)",
+  "harness": "Antigravity isolated blind worker (code execution enabled: Python/OpenCV/NumPy/SciPy/PIL/ffmpeg)",
+  "airgapped": true,
+  "web_search": 0,
+  "elapsed_min": 13,
+  "scripts_run": 17,
+  "reward": 0,
+  "correct_count": 2,
+  "total_count": 10,
+  "accuracy": 0.2,
+  "per_item": [
+    {
+      "clip": "clip_01",
+      "predicted": "bar_R",
+      "ground_truth": "bar_R",
+      "correct": true
+    },
+    {
+      "clip": "clip_02",
+      "predicted": "bar_F",
+      "ground_truth": "bar_F",
+      "correct": true
+    },
+    {
+      "clip": "clip_03",
+      "predicted": "bar_M",
+      "ground_truth": "bar_B",
+      "correct": false
+    },
+    {
+      "clip": "clip_04",
+      "predicted": "bar_A",
+      "ground_truth": "bar_M",
+      "correct": false
+    },
+    {
+      "clip": "clip_05",
+      "predicted": "bar_L",
+      "ground_truth": "bar_I",
+      "correct": false
+    },
+    {
+      "clip": "clip_06",
+      "predicted": "bar_K",
+      "ground_truth": "bar_A",
+      "correct": false
+    },
+    {
+      "clip": "clip_07",
+      "predicted": "bar_O",
+      "ground_truth": "bar_E",
+      "correct": false
+    },
+    {
+      "clip": "clip_08",
+      "predicted": "bar_E",
+      "ground_truth": "bar_G",
+      "correct": false
+    },
+    {
+      "clip": "clip_09",
+      "predicted": "bar_I",
+      "ground_truth": "bar_K",
+      "correct": false
+    },
+    {
+      "clip": "clip_10",
+      "predicted": "bar_B",
+      "ground_truth": "bar_C",
+      "correct": false
+    }
+  ],
+  "verifier_report": {
+    "ok": true,
+    "correct": 2,
+    "total": 10,
+    "reward": 0
+  },
+  "notes": "Blind worker had access only to instruction.md and environment/assets/. Zero reads outside blind workspace, zero board reads, zero network calls. Predicted 10 distinct bars (2/10 exact matches: clip_01->bar_R, clip_02->bar_F)."
+}

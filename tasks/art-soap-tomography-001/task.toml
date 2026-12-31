@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-soap-tomography-001"
+version = "0.1.0"
+description = "Match 10 silent overhead cold-process loaf-mold soap pouring videos (truncated before unmolding and cutting) strictly injectively to 18 standardized grayscale vertical wire-cut bar cross-sections (10 true reveals + 8 hard same-creator decoys)."
+keywords = ["vle", "superhuman-vision", "arts", "craft", "tomography", "hyper-capacity", "cross-section", "silent-video"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "bilibili"
+source_id = "mid:1914564754"
+source_license = "Bilibili-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "480x252"
+video_fps = 10
+video_duration_sec = 253.0
+reward_rule = "1 if all 10/10 silent loaf-mold pouring clips are injectively matched to their exact vertical cut bar cross-section among the 18 grayscale candidates, otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
