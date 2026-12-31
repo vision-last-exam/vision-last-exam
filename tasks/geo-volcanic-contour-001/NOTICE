@@ -1,0 +1,9 @@
+Third-Party Attribution Notice for `geo-volcanic-contour-001`
+
+Source datasets:
+- Topographic elevation grids: U.S. Geological Survey (USGS) 3D Elevation Program (3DEP) 1m/10m LiDAR DEM & NAIP imagery (Public Domain / CC0-1.0, https://www.usgs.gov/3d-elevation-program).
+- Aerial flyover video clips: Public YouTube UAV recordings (YouTube-Standard-Academic-Research; full video IDs and timestamps documented in authoring/PROVENANCE.md).
+
+Modifications applied for VLE evaluation:
+- Aerial segments were trimmed strictly to continuous oblique flyovers (no nadir shots, no subtitles/HUD, zero faces), re-encoded as silent H.264 MP4 clips (640x360, 8 fps, 72 frames), and stripped of container metadata.
+- USGS 3DEP elevation cutouts were independently rotated by random proper 2D angles (preserving chirality), rendered into standardized monochrome 512x512 16-isoline circular contour disks with standard USGS inward depression hachures, and stripped of EXIF/PNG metadata.

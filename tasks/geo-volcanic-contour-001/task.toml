@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-volcanic-contour-001"
+version = "0.1.0"
+description = "Match ten silent oblique aerial UAV flyover videos of Western US volcanic landforms injectively to their randomly rotated 16-isoline USGS 3DEP LiDAR topographic contour disks among eighteen standardized monochrome candidates (ten true landforms plus eight same-field hard decoys)."
+keywords = ["vle", "superhuman-vision", "super-decoding", "geomorphology", "volcanology", "topography", "lidar", "contour-map", "3d-inversion", "injection", "earth-science"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "youtube,usgs_3dep"
+source_id = "gsJqzQatx5k,UQCFeMn5Q-0,yhR6is__aPQ,ZG2Y-sV_ILI,ReP9Q0wkaAM,GiziNJYf0XI,hLAV8x4EFKY,23rKjLA8TKA,DK6H0a2yalU,0t32dPgZvBs,USGS-3DEP-1m-10m"
+source_license = "CC0-1.0 + YouTube-Standard-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x360"
+video_fps = 8
+video_duration_sec = 90.0
+clip_count = 10
+image_count = 18
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10 oblique volcanic UAV flyover videos are matched strictly injectively to their exact rotated 16-isoline USGS 3DEP contour disks among contour_A..contour_R"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
