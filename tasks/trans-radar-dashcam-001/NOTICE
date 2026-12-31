@@ -1,0 +1,37 @@
+Third-Party Data Attribution & License Notice
+=============================================
+
+Task: trans-radar-dashcam-001
+
+Source Dataset:
+  Boreas Autonomous Driving Dataset (University of Toronto, Autonomous Space
+  Robotics Lab — ASRL), public AWS Open Data sequence `boreas-2021-03-30-14-23`
+  (https://boreas.s3.amazonaws.com/ / https://www.boreas.utias.utoronto.ca/).
+
+Citation:
+  Keenan Burnett, David J. Yoon, Yuchen Wu, Andrew Z. Li, Haowei Zhang,
+  Shichen Lu, Jingxing Qian, Wei-Kang Tseng, Andrew Lambert, Keith Y. K. Leung,
+  Angela P. Schoellig, and Timothy D. Barfoot.
+  "Boreas: A Multi-Season Autonomous Driving Dataset."
+  International Journal of Robotics Research (IJRR), 42(1-2):33-42, 2023.
+
+License:
+  Creative Commons Attribution 4.0 International (CC-BY-4.0).
+  https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for VLE:
+  - Selected 12 spatially non-overlapping vehicle locations (>= 187 m pairwise
+    Euclidean separation; zero overlapping radar coverage at R = 75 m) from a
+    single dry-overcast drive (`boreas-2021-03-30-14-23`) verified free of
+    pedestrians/faces (official Boreas privacy anonymization already blurs all
+    vehicle license plates).
+  - Cropped the vehicle hood from the bottom of each front-facing RGB camera
+    frame, resized to 960x696 lossless PNG, and stripped all metadata chunks.
+  - Motion-deskewed each 360-degree Navtech CIR204-H millimeter-wave FMCW radar
+    sweep to the exact camera shutter timestamp using 4 Hz Applanix POS LV
+    RTK-GNSS/INS SE(2) poses over a continuous 3-scan stream with a randomized
+    feathered wrap angle, rendered natively in polar coordinates to a 512x512
+    circularly masked BEV image (R = 75.0 m) rotated by an independent uniform
+    random azimuth, and stripped all metadata chunks.
+  - Independently permuted camera and radar filenames (`cam_01..cam_12.png`,
+    `radar_01..radar_12.png`).
