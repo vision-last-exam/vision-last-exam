@@ -1,0 +1,58 @@
+{
+  "correct": 18,
+  "total": 21,
+  "whole": false,
+  "correct_next": 19,
+  "total_next": 21,
+  "relative_order": 229,
+  "pairs": 231,
+  "details": {
+    "misplaced": [
+      [
+        19,
+        "G",
+        "J"
+      ],
+      [
+        20,
+        "H",
+        "G"
+      ],
+      [
+        21,
+        "J",
+        "H"
+      ]
+    ],
+    "missing": [
+      [
+        "H",
+        "J"
+      ],
+      [
+        "U",
+        "G"
+      ]
+    ],
+    "excess": [
+      [
+        "J",
+        "G"
+      ],
+      [
+        "U",
+        "J"
+      ]
+    ],
+    "inversions": [
+      [
+        "G",
+        "J"
+      ],
+      [
+        "H",
+        "J"
+      ]
+    ]
+  }
+}

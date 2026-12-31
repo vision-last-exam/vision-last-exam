@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/ind-tapestry-order-001"
+version = "10.0.0"
+description = "Restore the order of a textile production record from the changing workpiece and yarn transfers."
+keywords = ["weaving", "manual production", "process history", "occlusion"]
+
+[metadata]
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+audio_removed = true
+video_resolution = "1920x1080"
+video_fps = 1
+video_duration_sec = 134
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.19608054, 10.5281/zenodo.19608455"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+reward_rule = "Exact forward order of the 21 unlabeled excerpts, excluding the fixed reference."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 45
