@@ -1,0 +1,82 @@
+{
+  "visual": {
+    "model": "GPT-6.3 Astra",
+    "effort": "xhigh",
+    "attempts": 1,
+    "web_search": 0,
+    "mode": "Fresh context. Only the prompt and released assets. Local Python and image inspection available. No network use by instruction.",
+    "frozen_utc": "2026-12-29T10:16:27.325469+00:00",
+    "manifest_sha256": "1043786d8b269ac097734128bc2d2d009a648c9da21d3380fd1f877fa1369e8b",
+    "answer_file": "visual.json",
+    "answer_sha256": "cd03025c334a886c94eb9cf72c8da0e4bdcc5cc44341a6f6217a9afdb259431e",
+    "reward": 1,
+    "detail": {
+      "correct": 36,
+      "total": 36
+    },
+    "method": "Separated the price slots, rotated and deskewed the second layer, enlarged protruding strokes and reconciled both bill totals.",
+    "tools": [
+      "PowerShell",
+      "Python",
+      "OpenCV",
+      "NumPy",
+      "image viewing"
+    ],
+    "item_summary": "178/178 line positions and 36/36 bills",
+    "mismatched_keys": [],
+    "gt_sha256": "ecddefe7444a00c9f74fde576900e803553468621af96dcb4e5cc52fbc2da86a",
+    "evaluator_sha256": "6fa63204e98bf37dc0ad4351ca6ccf5ed33fcf5b480cb52b389213689b5ed0f2"
+  },
+  "high": {
+    "effort": "high",
+    "attempts": 1,
+    "tools": [
+      "Python",
+      "Pillow",
+      "OpenCV"
+    ],
+    "frozen_utc": "2026-12-29T13:33:51.973274+00:00",
+    "graded_utc": "2026-12-29T13:47:08.412949+00:00",
+    "answer_sha256": "a1bd88b44786d80e6a5ca549028551ae13e6bc1c59d7554b96aba118563f332e",
+    "reward": 1,
+    "detail": {
+      "correct": 36,
+      "total": 36
+    },
+    "manifest_sha256": "1043786d8b269ac097734128bc2d2d009a648c9da21d3380fd1f877fa1369e8b",
+    "evaluator_sha256": "6fa63204e98bf37dc0ad4351ca6ccf5ed33fcf5b480cb52b389213689b5ed0f2",
+    "gt_sha256": "ecddefe7444a00c9f74fde576900e803553468621af96dcb4e5cc52fbc2da86a",
+    "model": "GPT-6.3 Astra",
+    "mode": "Fresh context with the prompt and released assets. Local tools enabled. Network restricted by the environment and prohibited by instruction.",
+    "answer_file": "high.json",
+    "method": "Enlarged and deskewed the strips, then checked both price lists against the pooled entries and subtotals. The solver flagged faint digits on D13R.",
+    "item_summary": "178/178 line positions and 36/36 bills",
+    "mismatched_keys": []
+  },
+  "text": {
+    "model": "GPT-6.3 Astra",
+    "effort": "xhigh",
+    "attempts": 1,
+    "web_search": 0,
+    "mode": "One fresh context for eight independent prompts with output key ranges. No images or sidecar data. No network use by instruction.",
+    "answer_file": "text.json",
+    "answer_sha256": "608c493c967b3ae94a9d9265e5dcad1fb6a57d104c43f71e7c1b1825aa9d4cf1",
+    "reward": 0,
+    "detail": {
+      "correct": 0,
+      "total": 36
+    },
+    "method": "Sampled common rupiah amounts with 178 entries across the 36 guessed columns."
+  },
+  "sidecar": {
+    "kind": "Deterministic non-image control. Executed on a copy containing JSON sidecars only.",
+    "method": "sidecar.py",
+    "answer_file": "sidecar.json",
+    "answer_sha256": "c3a0ede55a3f7b38ffb8329c78f4589ce9e560a740630e074fc08bd6c5500351",
+    "reward": 0,
+    "detail": {
+      "correct": 1,
+      "total": 36
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "partitions": {
+    "D01": 3,
+    "D02": 1,
+    "D03": 1,
+    "D04": 4,
+    "D05": 1,
+    "D06": 1,
+    "D07": 3,
+    "D08": 1,
+    "D09": 1,
+    "D10": 1,
+    "D11": 1,
+    "D12": 1,
+    "D13": 1,
+    "D14": 1,
+    "D15": 1,
+    "D16": 1,
+    "D17": 1,
+    "D18": 1
+  },
+  "baselines": {
+    "metadata": {
+      "receipts": 1,
+      "lines": 29,
+      "reward": 0
+    },
+    "grayscale": {
+      "receipts": 4,
+      "lines": 54,
+      "reward": 0
+    },
+    "threshold_100": {
+      "receipts": 4,
+      "lines": 45,
+      "reward": 0
+    },
+    "threshold_160": {
+      "receipts": 2,
+      "lines": 48,
+      "reward": 0
+    },
+    "threshold_200": {
+      "receipts": 2,
+      "lines": 36,
+      "reward": 0
+    }
+  }
+}

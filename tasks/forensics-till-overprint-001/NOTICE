@@ -1,0 +1,9 @@
+CORD: A Consolidated Receipt Dataset for Post-OCR Parsing
+Seunghyun Park et al., NAVER CLOVA
+https://github.com/clovaai/cord
+https://huggingface.co/datasets/naver-clova-ix/cord-v2/tree/7f0115a4b758a71d6473b8d085751692da2fef98
+
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Adapted by SelfGala. Price fields were cropped, deskewed and arranged at a constant pitch. Pairs of columns were digitally superposed. Source prices, subtotals and field coordinates are used for audit. Only the selected price patches are reproduced.

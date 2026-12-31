@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-till-overprint-001"
+version = "0.1.0"
+description = "Unmix two oppositely fed columns of real receipt print and restore each order from the superposed strokes."
+keywords = ["vle", "documents", "overprint", "transcription"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Hugging Face"
+source_id = "naver-clova-ix/cord-v2"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 18
+image_resolution = "266 px wide, heights from 230 to 774 px"
+reward_rule = "Every receipt in order, including printed zeros, with no omissions."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"
