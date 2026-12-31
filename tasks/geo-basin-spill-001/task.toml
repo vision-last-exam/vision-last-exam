@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-basin-spill-001"
+version = "0.1.0"
+description = "Restore an unlabeled shadow survey of a prairie elevation grid and find the single obstruction that adds the most closed-basin storage."
+keywords = ["vle", "terrain", "shadow geometry", "spill level", "elevation reconstruction"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+source_platform = "USGS 3DEP 1/3 arc-second DEM, with controlled horizon imaging"
+source_id = "n48w100, USGS 13, 2024-10-24 release"
+source_license = "Public-Domain-US-Government (USGS, see NOTICE)"
+image_count = 384
+image_resolution = "192x192"
+reward_rule = "Exact set of optimal interior obstruction sites and integer storage gain in decimetre-cells."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
