@@ -174,7 +174,7 @@ def coreg_t1_center(
     mm_per_px = (2.0 * r_mm * 0.82) / 80.0
     dx_c = float(np.clip(shift[0] * mm_per_px, -6.0, 6.0))
     dy_c = float(np.clip(-shift[1] * mm_per_px, -6.0, 6.0))
-    return wc + dx_c * e0 - dy_c * e1, best_dz, dx_c, dy_c
+    return wc + dx_c * e0 + dy_c * e1, best_dz, dx_c, dy_c
 
 
 def norm_u8_dither(arr: np.ndarray, mask: np.ndarray, rng: np.random.Generator, noise_std: float = 1.8) -> np.ndarray:
