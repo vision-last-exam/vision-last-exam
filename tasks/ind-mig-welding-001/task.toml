@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/ind-mig-welding-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Audio-visual GMAW (MIG) welding arc diagnostics classifying 8 meter-cropped live welds across three instrumented arc-voltage regimes"
 keywords = ["vle", "industrial-engineering", "mig-welding", "arc-diagnostics", "audio-visual", "D04", "ind"]
 

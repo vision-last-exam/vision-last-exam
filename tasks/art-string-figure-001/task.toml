@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-string-figure-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match ten silent overhead Ayatori string-figure weaving videos (truncated strictly before the final bilateral extension) injectively to their ten true taut planar equilibrium lattices among eighteen hand-free grayscale same-creator candidates (ten true reveals plus eight unused hard decoys)."
 keywords = ["vle", "superhuman-vision", "hyper-capacity", "string-figure", "ayatori", "knot-topology", "planar-lattice", "injection", "art"]
 

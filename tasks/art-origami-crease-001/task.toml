@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-origami-crease-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Complexity-matched & symmetry-matched single-sheet origami crease pattern to 3D folded sculpture bijective inverse decoding"
 keywords = ["vle", "superhuman-vision", "origami", "crease-pattern", "topological-inverse-decoding", "art"]
 

@@ -1,10 +1,12 @@
-# Scale-Invariant Egocentric 3D Manipulation Tortuosity & Rigid Rotation Inversion
+## Task
+
+**Scale-Invariant Egocentric 3D Manipulation Tortuosity & Rigid Rotation Inversion**
 
 You are given **eight shuffled 5-second silent first-person manipulation videos** (`clip_01` through `clip_08`) recorded from a head-mounted camera while a person interacts with everyday household objects on a cluttered tabletop. Throughout every clip, the wearer's head moves freely in 6-DoF while their hands pick up, translate, rotate, shake, or erase with objects—creating simultaneous ego-motion, heavy hand occlusion, and complex 3D object trajectories.
 
-**No 2D pixel annotations, bounding boxes, physical object dimensions (`bbox_xyz`), camera poses, scale bars, or depth maps are provided.** Because global metric scale is not provided, every queried quantity below is **strictly scale-invariant** and uniquely determined by the calibrated camera intrinsics, static-background 3D ego-motion decoupling, and 3D visual tracking of the manipulated objects across the full 5-second clip.
+## Inputs
 
-## Workspace Inputs
+**No 2D pixel annotations, bounding boxes, physical object dimensions (`bbox_xyz`), camera poses, scale bars, or depth maps are provided.** Because global metric scale is not provided, every queried quantity below is **strictly scale-invariant** and uniquely determined by the calibrated camera intrinsics, static-background 3D ego-motion decoupling, and 3D visual tracking of the manipulated objects across the full 5-second clip.
 
 - `/workspace/camera.json` — Undistorted upright pinhole camera intrinsics (`640x640`, `fx = fy = 340.0`, `cx = cy = 319.5`, zero distortion) shared across all 8 clips.
 - `/workspace/objects.json` — Visual naming catalog mapping each household object name to a clean reference thumbnail (`references/<name>.jpg`) so object identities are unambiguous (no metric object sizes or pixel positions are provided).
@@ -14,7 +16,9 @@ You are given **eight shuffled 5-second silent first-person manipulation videos*
   - `present_objects`: sorted list of the 6 named household objects physically present on the tabletop in that clip.
   - `primary_target`: the single asymmetric rigid object from `present_objects` whose full-trajectory 3D path tortuosity and net 3D rotation must be recovered.
 
-## Scale-Invariant 3D Quantities to Compute
+## Requirements
+
+### Scale-Invariant 3D Quantities to Compute
 
 In each clip, let $\mathbf{p}_{\text{world}}(f) \in \mathbb{R}^3$ and $R_{\text{world}}(f) \in SO(3)$ denote the 3D centroid position (up to any arbitrary positive global scale factor) and orientation of an object in the stationary room world frame at video frame $f$:
 
@@ -30,7 +34,7 @@ In each clip, let $\mathbf{p}_{\text{world}}(f) \in \mathbb{R}^3$ and $R_{\text{
 4. `tortuosity_ranking`:
    - List of all 8 clip IDs (`"clip_01"`..`"clip_08"`) sorted in ascending order from **smallest to largest** `path_tortuosity_ratio` of `primary_target`.
 
-## Required Output Format
+## Output Format
 
 Write strict UTF-8 JSON to `/workspace/answer.json` matching the exact schema below (placeholder values shown for format only):
 
@@ -54,7 +58,7 @@ Write strict UTF-8 JSON to `/workspace/answer.json` matching the exact schema be
 
 *(Include all 8 keys `"clip_01"`..`"clip_08"`; numbers and lists above are format placeholders only.)*
 
-## Grading Rules
+## Scoring
 
 Grading is 100% offline, deterministic, and strictly binary (`reward = 1` if and only if **all 25 checks** pass; otherwise `reward = 0`):
 

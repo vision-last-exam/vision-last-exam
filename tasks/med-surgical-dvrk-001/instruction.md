@@ -1,8 +1,12 @@
-# Stereo measurements of two articulated surgical instruments
+## Task
+
+**Stereo measurements of two articulated surgical instruments**
 
 For each of four independent endoscope recordings, measure the 3D separation of the two grippers, the closest projected approach of their tips and the opening of each jaw. A small gap in projection need not mean physical contact. Report measurements of the specified landmarks, not a clinical judgment or a robot joint command.
 
-## Input and coordinates
+## Inputs
+
+### Input and coordinates
 
 Read `/workspace/assets/clip_01.mp4` through `/workspace/assets/clip_04.mp4` and `/workspace/assets/stereo_calibration.json`. Each silent 30 fps frame is a horizontal pair of synchronized, **unrectified** views: left camera first, then right. Split at `eye_width`. Use every decoded frame, numbered locally from 0 to `frame_count - 1` in presentation order. Clips have different dimensions and are not temporally continuous.
 
@@ -10,7 +14,9 @@ For each clip, `clips[clip_id].frame_0_anchors` gives the first-frame `[x,y]` pi
 
 For 3D reconstruction, add the corresponding `left_offset_xy` or `right_offset_xy` to each eye-local observation. The intrinsics `K_left`, `K_right` and distortion vectors `dist_left`, `dist_right` refer to the full sensor, not the crops. Use OpenCV's rational distortion ordering `[k1,k2,p1,p2,k3,k4,k5,k6]`. Undistort to normalized coordinates, then triangulate each corresponding landmark by homogeneous linear DLT using `[I | 0]` and `[R | T]` and divide by the homogeneous fourth coordinate. The convention is `X_right = R @ X_left + T`; use millimeters for the calibration scale (baseline approximately 5.97503 mm). Work in the left camera system.
 
-## Measurements
+## Requirements
+
+### Measurements
 
 Let `A`, `B` be the two reconstructed tip positions of one tool and `H` its reconstructed hinge. Form its midpoint `M = (A+B)/2` **after** triangulation. Define `C(t)` as the Euclidean distance between the two tools' midpoints at frame t. Separately, let `G(t)` be the smallest of the four cross-tool tip-to-tip Euclidean distances in the **original distorted left-eye pixels** at t. Let `t*` be the earliest frame attaining the minimum of G across the clip.
 
@@ -26,7 +32,7 @@ For each clip, return exactly these fields:
 
 Use the non-reflex 3D angle in degrees. `query_frame` is in the calibration entry for each clip and is independent of t*. The reference is computed from stereo image annotations by the stated geometry, not measured encoder angles. Also return `ranking_by_median_3d_clearance`, a permutation of the four clip IDs in **increasing** order of median C. Rank before rounding.
 
-## Output and scoring
+## Output Format
 
 Write one UTF-8 JSON object to `/workspace/answer.json` (regular file, at most 1 MiB). Its only keys must be `ranking_by_median_3d_clearance` (array of four strings) and `clips` (object keyed by `clip_01`, `clip_02`, `clip_03`, `clip_04`, without extensions). Each clip value must contain all five fields above as finite JSON numbers, not booleans or strings. Example of **one fictitious clip value only**:
 
@@ -40,4 +46,8 @@ Write one UTF-8 JSON object to `/workspace/answer.json` (regular file, at most 1
 }
 ```
 
-No extra, repeated or whitespace-padded keys. Reward is 1 only for an exact reference ranking **and** all 20 measurements within the stated closed intervals, without pre-rounding. Otherwise reward is 0.
+No extra, repeated or whitespace-padded keys.
+
+## Scoring
+
+Reward is 1 only for an exact reference ranking **and** all 20 measurements within the stated closed intervals, without pre-rounding. Otherwise reward is 0.

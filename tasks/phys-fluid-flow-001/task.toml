@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-fluid-flow-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Non-monotonic heater wall-temperature inversion across 6 textbook pool-boiling phase-transition regimes (nucleate -> CHF -> transition -> Leidenfrost film boiling)"
 keywords = ["vle", "superhuman-vision", "fluid-physics", "pool-boiling", "leidenfrost", "thermodynamics", "inverse-problem", "D01", "phys"]
 

@@ -1,3 +1,9 @@
+## Task
+
+Each blind clip contains **exactly one** uppercase English letter (`A`–`Z`) keyed cleanly in isolation. Decode the exact letter sent in each blind clip purely from the subtle finger and paddle deflections.
+
+## Inputs
+
 You are given **14 silent, fixed-camera close-up video clips** (`960×540`, `30000/1001 fps`, 38 decoded frames per clip, about `1.268 s` of video each, audio removed) showing an amateur radio operator's right hand sending single **International Morse Code** characters on a dual-lever **Iambic Mode B** electronic keyer paddle (~16 WPM; nominal `dit` ≈ 70 ms, `dah` ≈ 190 ms):
 
 - **2 labeled calibration references** in `/workspace/`:
@@ -6,6 +12,8 @@ You are given **14 silent, fixed-camera close-up video clips** (`960×540`, `300
 - **12 blind test clips** in `/workspace/`:
   - `/workspace/clip_01.mp4` through `/workspace/clip_12.mp4`
 
+## Requirements
+
 **Keying Mechanics (Iambic Mode B):**
 
 In **Iambic Mode B** squeeze keying:
@@ -13,7 +21,9 @@ In **Iambic Mode B** squeeze keying:
 2. **Squeezing both paddles simultaneously** causes the electronic keyer to automatically alternate elements (`dit-dah-dit-dah...` or `dah-dit-dah-dit...`, starting with whichever paddle made contact first).
 3. In the timing model for this task, releasing both paddles together while an element is sounding completes that element and appends **one opposite element**, provided neither paddle is pressed again. For a continuous squeeze starting with a `dah`, releasing during the **second** sounding element (`-.` so far) gives `-.-` (**K**). Releasing during the **third** sounding element (`-.-` so far) gives `-.-.` (**C**). Count sounding elements from one. These examples do not describe releases in the gaps between elements.
 
-Each blind clip contains **exactly one** uppercase English letter (`A`–`Z`) keyed cleanly in isolation. Decode the exact letter sent in each blind clip purely from the subtle finger and paddle deflections.
+- Every key `clip_01` through `clip_12` must be present and map to a single uppercase ASCII letter (`A`–`Z`).
+
+## Output Format
 
 Write a JSON file to `/workspace/answer.json` with the following exact schema:
 
@@ -36,7 +46,6 @@ Write a JSON file to `/workspace/answer.json` with the following exact schema:
 }
 ```
 
-Requirements:
+## Scoring
 
-- Every key `clip_01` through `clip_12` must be present and map to a single uppercase ASCII letter (`A`–`Z`).
 - Binary pass/fail (`1` or `0`): reward is `1` if and only if **all 12 out of 12** blind clips exactly match the audio-verified ground-truth Morse character.

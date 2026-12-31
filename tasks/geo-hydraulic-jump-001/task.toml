@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-hydraulic-jump-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Order 7 laboratory open-channel hydraulic jumps by inflow Froude number (Fr1 = 2.71-10.0) and invert conjugate depth ratios via Belanger's equation."
 keywords = ["hydraulic-jump", "froude-number", "open-channel-hydraulics", "fluid-mechanics", "geo"]
 

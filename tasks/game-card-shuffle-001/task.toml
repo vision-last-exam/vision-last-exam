@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/game-card-shuffle-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Full-deck playing card shuffle identity tracking"
 keywords = ["vle", "superhuman-vision", "identity-tracking", "card-shuffle", "game"]
 

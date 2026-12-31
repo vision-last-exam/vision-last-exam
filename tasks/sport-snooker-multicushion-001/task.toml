@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/sport-snooker-multicushion-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Early-truncated real-match snooker shot outcome prediction (6 pockets + miss)"
 keywords = ["vle", "superhuman-vision", "snooker", "trajectory-prediction", "physics-tracking", "sport"]
 

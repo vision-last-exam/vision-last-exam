@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-wave-height-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Estimate the largest simultaneous water-level difference across eight hidden gauges from six consecutive raw polarimetric frames."
 keywords = ["vle", "phys", "polarimetry", "water-waves", "super-decoding"]
 

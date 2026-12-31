@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-papercut-count-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Predict the number of detached products after two rounds of folding and cutting"
 keywords = ["vle", "superhuman-vision", "fold-and-cut", "piece-counting", "art"]
 

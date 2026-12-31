@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-section-proofread-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reconcile returning neurite branches in one serial electron microscopy reconstruction"
 keywords = ["vle", "superhuman-vision", "serial-sections", "proofreading", "microscopy", "bio", "D03"]
 

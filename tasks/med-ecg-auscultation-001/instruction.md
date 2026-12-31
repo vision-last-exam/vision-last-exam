@@ -1,3 +1,9 @@
+## Task
+
+For each of the 8 clips, determine both its cardiac rhythm class (`rhythm`) and its audio-visual synchronization status (`audio_sync`).
+
+## Inputs
+
 The video `/workspace/input.mp4` (`608×270`, `30 fps`, `44.0 s`, with `48 kHz` auscultation audio) contains 8 consecutive cardiac simulation clips (`Clip 1` through `Clip 8`). Each clip is preceded by a `0.7 s` silent title card followed by `4.8 s` showing an anatomical heart-contraction display (with no surface ECG waveform shown), accompanied by clinical auscultation heart sounds:
 
 - `clip_1`: `0.7s – 5.5s`
@@ -8,6 +14,10 @@ The video `/workspace/input.mp4` (`608×270`, `30 fps`, `44.0 s`, with `48 kHz` 
 - `clip_6`: `28.2s – 33.0s`
 - `clip_7`: `33.7s – 38.5s`
 - `clip_8`: `39.2s – 44.0s`
+
+- Input video (with audio): `/workspace/input.mp4`
+
+## Requirements
 
 Each clip exhibits a distinct cardiac rhythm from the following 8 classes (each class appears **exactly once** across the 8 clips):
 - `normal_sinus_rhythm`
@@ -24,9 +34,8 @@ In addition, while most clips preserve normal physiological synchronization betw
 - `early`: heart sounds occur artificially early relative to visual ventricular systole.
 - `late`: heart sounds occur artificially late relative to visual ventricular systole.
 
-For each of the 8 clips, determine both its cardiac rhythm class (`rhythm`) and its audio-visual synchronization status (`audio_sync`).
+## Output Format
 
-- Input video (with audio): `/workspace/input.mp4`
 - Output file: `/workspace/answer.json`
 
 Write a JSON object to `/workspace/answer.json` with this exact schema:
@@ -45,3 +54,7 @@ Write a JSON object to `/workspace/answer.json` with this exact schema:
   }
 }
 ```
+
+## Scoring
+
+The reward is `1` if every requested entry is correct and `0` otherwise.

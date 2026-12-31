@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-bioscan-cryptic-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Few-shot DNA-barcoded cryptic insect species microscopic ultra-fine-grained discrimination"
 keywords = ["vle", "superhuman-vision", "ultra-fine-grained", "cryptic-species", "microscopy", "bio"]
 

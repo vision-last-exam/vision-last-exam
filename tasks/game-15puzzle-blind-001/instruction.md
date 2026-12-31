@@ -1,6 +1,18 @@
+## Task
+
 Determine the final 4x4 board configuration of the 15-puzzle at the end of the video.
 
+## Inputs
+
 - Input video: `/workspace/input.mp4`
+
+## Requirements
+
+- `grid` must be a 4x4 two-dimensional array of integers representing the 16 cells ordered top-to-bottom (rows 0–3) and left-to-right (columns 0–3).
+- Use integers `1` through `15` for the numbered tiles and `0` for the empty slot.
+
+## Output Format
+
 - Output file: `/workspace/answer.json`
 
 Write a JSON object to `/workspace/answer.json` with the following exact schema:
@@ -16,10 +28,6 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
 }
 ```
 
-Requirements:
-- `grid` must be a 4x4 two-dimensional array of integers representing the 16 cells ordered top-to-bottom (rows 0–3) and left-to-right (columns 0–3).
-- Use integers `1` through `15` for the numbered tiles and `0` for the empty slot.
-
 Example format:
 
 ```json
@@ -32,3 +40,7 @@ Example format:
   ]
 }
 ```
+
+## Scoring
+
+The reward is `1` if every requested entry is correct and `0` otherwise.

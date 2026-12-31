@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-shoal-align-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Align a moving shoal across two unsynchronized edits of a dual-camera recording"
 keywords = ["vle", "vision", "shoal-align", "bio"]
 

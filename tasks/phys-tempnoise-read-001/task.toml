@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-tempnoise-read-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reading a 6-character alphanumeric code hidden in kinetic-coherence dynamic white noise"
 keywords = ["vle", "superhuman-vision", "sub-perceptual-temporal", "kinetic-noise", "temporal-coherence", "phys"]
 

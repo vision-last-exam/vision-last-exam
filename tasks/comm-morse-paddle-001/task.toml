@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/comm-morse-paddle-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent visual decoding of 12 International Morse Code characters keyed via Iambic Mode B dual-paddle squeeze keying from fixed 30fps hand close-ups"
 keywords = ["vle", "superhuman-vision", "morse-code", "cw", "iambic-paddle", "fine-motor", "silent-video", "D08", "comm"]
 

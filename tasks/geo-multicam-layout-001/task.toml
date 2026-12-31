@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-multicam-layout-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Bijective spatial matching between 6 uncalibrated wide-baseline indoor DSLR photographs and 6 labeled camera station pins/orientations on a laser-scanned architectural floor plan"
 keywords = ["vle", "superhuman-vision", "multi-camera", "camera-localization", "3d-to-2d", "spatial-reasoning", "floorplan", "eth3d", "D09", "geo"]
 

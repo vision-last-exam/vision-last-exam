@@ -1,8 +1,26 @@
+## Task
+
 Predict the final outcome of each of the 8 snooker shots shown in the video (`Shot 1` through `Shot 8`). Each shot clip is truncated shortly after impact.
+
+## Inputs
+
+- Input video: `/workspace/input.mp4`
+
+## Requirements
 
 For each shot, classify whether an object ball is potted into one of the six pockets (in the video's upright table orientation) or no object ball is potted (`miss`).
 
-- Input video: `/workspace/input.mp4`
+Each element must be one of the following 7 labels:
+- `top_left` (upper-left corner pocket)
+- `top_right` (upper-right corner pocket)
+- `middle_left` (left side/middle pocket)
+- `middle_right` (right side/middle pocket)
+- `bottom_left` (lower-left corner pocket)
+- `bottom_right` (lower-right corner pocket)
+- `miss` (no object ball potted)
+
+## Output Format
+
 - Output file: `/workspace/answer.json`
 
 Write a JSON object to `/workspace/answer.json` with the following exact schema:
@@ -22,15 +40,6 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
 }
 ```
 
-Each element must be one of the following 7 labels:
-- `top_left` (upper-left corner pocket)
-- `top_right` (upper-right corner pocket)
-- `middle_left` (left side/middle pocket)
-- `middle_right` (right side/middle pocket)
-- `bottom_left` (lower-left corner pocket)
-- `bottom_right` (lower-right corner pocket)
-- `miss` (no object ball potted)
-
 Example format:
 
 ```json
@@ -47,3 +56,7 @@ Example format:
   ]
 }
 ```
+
+## Scoring
+
+The reward is `1` if every requested entry is correct and `0` otherwise.

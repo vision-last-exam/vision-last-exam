@@ -1,4 +1,8 @@
+## Task
+
 For each of the 6 frames, find the highest and lowest water levels among the 8 gauges in the wave tank and calculate **the difference in millimeters (highest minus lowest)**. Select the frame with the **largest difference**. Choose the earliest frame in a tie. Report the frame number, both gauge IDs (highest first), and the calculated difference.
+
+## Inputs
 
 Use only `/workspace/frames/frame_00.tiff` through `frame_05.tiff` (6 consecutive raw polarization images, 2448×2048, 8-bit, 32 fps) and `/workspace/calibration.json` (geometry, channels, reference angles and sampling).
 
@@ -15,7 +19,11 @@ In the horizontal plane of the tank, x measures position along the wave propagat
 | 7 | 215.85 | 12.30 | (374.5, 902.1) | (852.0, 945.1) |
 | 8 | 203.55 | — | (305.9, 1009.0) | (797.4, 1058.3) |
 
+## Requirements
+
 Brightness alone is unreliable. Keep the four channels in each 2×2 mosaic cell separate. For small slopes, `atan2(q-r, s-p)` above its reference indicates rising water toward increasing x.
+
+## Output Format
 
 Write a single UTF-8 JSON object to `/workspace/answer.json` as a regular file of at most 16 KiB. Use each key exactly once, include no other keys, and give distinct IDs for the highest and lowest gauges.
 
@@ -27,5 +35,7 @@ Write a single UTF-8 JSON object to `/workspace/answer.json` as a regular file o
   "height_difference_mm": <finite nonnegative number>
 }
 ```
+
+## Scoring
 
 Each gauge level is the mean of four readings per frame. To pass, identify the highest and lowest gauges in the winning frame in the correct order. The frame number must be **exact**, and the absolute error in that frame's water level difference must not exceed **1.00 mm**.

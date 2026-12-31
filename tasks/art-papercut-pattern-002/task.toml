@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-papercut-pattern-002"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reconstruct the center, border and connections of a folded cutout"
 keywords = ["vle", "superhuman-vision", "fold-and-cut", "pattern-reconstruction", "art"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-canine-attack-anticipation-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Predict whether 8 distinct dogs undergoing standardized Assess-a-Hand food-bowl guarding evaluations will snap/bite or remain calm within 0.4-2.0s after early pre-strike truncation (4 attack_snap + 4 no_attack)."
 keywords = ["animal-ethology", "canine-behavior", "attack-anticipation", "micro-expression", "video-forecasting", "bio"]
 

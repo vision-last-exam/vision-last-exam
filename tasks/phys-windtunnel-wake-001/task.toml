@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-windtunnel-wake-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Inverting hidden upstream airfoil aerodynamic configuration and stall state from occluded wind-tunnel downstream smoke wakes"
 keywords = ["vle", "superhuman-vision", "inverse-physics", "aerodynamics", "wind-tunnel-wake", "phys"]
 

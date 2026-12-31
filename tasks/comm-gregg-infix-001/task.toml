@@ -3,7 +3,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/comm-gregg-infix-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Restore a concordance of Gregg shorthand internal stroke contrasts across two print editions"
 keywords = ["vle", "stenography", "concordance", "shorthand"]
 

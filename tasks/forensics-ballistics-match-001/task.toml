@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/forensics-ballistics-match-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Forensic firearm attribution of 12 randomly rotated, headstamp-masked cartridge case breech-face reflectance microscopy images under ring and oblique side illumination against 4 same-model reference firearms"
 keywords = ["vle", "superhuman-vision", "forensics", "ballistics", "breech-face", "toolmark", "microscopy", "nist-nbtrd", "D12"]
 

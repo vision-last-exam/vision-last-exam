@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/music-penbeat-silent-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Transcribe two-pen percussion from silent video"
 keywords = ["vle", "superhuman-vision", "pen-tapping", "rhythm-transcription", "music"]
 

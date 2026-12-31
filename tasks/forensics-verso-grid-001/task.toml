@@ -3,7 +3,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/forensics-verso-grid-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Recover the binding order of 16 manuscript leaves from facing-page traces in 128 unmarked strips."
 keywords = ["vle", "forensics", "document examination", "show-through", "recto", "verso", "reflection"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/trans-superzoom-text-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Extreme-distance low-pixel multi-frame super-resolution text recovery"
 keywords = ["vle", "superhuman-vision", "super-resolution", "text-recovery", "trans"]
 

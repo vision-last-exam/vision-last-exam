@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/music-erhu-silent-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent fretless erhu visual-to-note transcription"
 keywords = ["vle", "superhuman-vision", "silent-erhu", "fretless-string", "music-transcription", "music"]
 

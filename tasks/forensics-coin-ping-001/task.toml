@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/forensics-coin-ping-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Physical precious-metal coin acoustic ping authentication distinguishing 4 genuine silver coins from 4 counterfeit base-metal replicas"
 keywords = ["vle", "forensics", "material-authentication", "coin-ping", "audio-visual", "D12"]
 

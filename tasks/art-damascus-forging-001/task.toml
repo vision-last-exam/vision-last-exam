@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-damascus-forging-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match ten silent Damascus steel forging videos (truncated before acid etching) strictly injectively into eighteen standardized grayscale acid-etched steel patches (10 true reveals plus 8 same-creator decoys)."
 keywords = ["vle", "superhuman-vision", "hyper-capacity", "damascus-steel", "pattern-welding", "metalworking", "3d-stratigraphy", "injection", "art"]
 

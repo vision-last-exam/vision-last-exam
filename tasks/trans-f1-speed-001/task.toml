@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/trans-f1-speed-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "First-person race car visual odometry instantaneous speed estimation"
 keywords = ["vle", "superhuman-vision", "visual-odometry", "speed-estimation", "trans"]
 

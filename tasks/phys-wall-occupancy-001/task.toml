@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-wall-occupancy-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Estimate how long an unseen walker spends on one side of a room from reflected light."
 keywords = ["vle", "superhuman-vision", "non-line-of-sight", "relay-wall", "time-integration"]
 

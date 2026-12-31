@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-geoloc-dslr-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Zero-text, zero-landmark global geological and terrain geolocation from 5 EXIF-stripped 2048px original DSLR photographs across 5 continents"
 keywords = ["vle", "superhuman-vision", "geospatial", "earth-science", "geolocation", "D05", "geo"]
 

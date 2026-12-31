@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/comm-qwerty-blind-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "High-speed silent blind QWERTY mechanical keyboard typing decoding"
 keywords = ["vle", "superhuman-vision", "keyboard-decoding", "qwerty", "typing", "comm"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-cell-tracking-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Continuous live-cell migration tracking of 6 deforming U373 glioblastoma cells across 115 phase-contrast microscopy frames"
 keywords = ["vle", "superhuman-vision", "biology", "microscopy", "cell-tracking", "D03", "bio"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-rppg-recovery-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Estimate six chest-strap heart rate averages from moving facial video during active recovery"
 keywords = ["vle", "superhuman-vision", "subtle-temporal-modulation", "rppg", "med"]
 

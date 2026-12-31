@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-oct-volume-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Localize and measure retinal fluid in five OCT stacks, identify accompanying structures and rank fluid burden and connected pockets."
 keywords = ["vle", "superhuman-vision", "D02", "retinal-oct", "volumetric-segmentation", "connected-components"]
 

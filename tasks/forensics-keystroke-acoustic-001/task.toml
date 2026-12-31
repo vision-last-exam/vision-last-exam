@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/forensics-keystroke-acoustic-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Recover 15 random English words typed on an occluded mechanical keyboard using a 14-word acoustic calibration segment, 48 kHz keystroke audio, and lower wrist-edge cues."
 keywords = ["forensics", "acoustic-side-channel", "keystroke-recovery", "audio-visual"]
 

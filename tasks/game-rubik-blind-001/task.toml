@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/game-rubik-blind-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "3D non-Abelian Rubik's cube blind state tracking with 100% cube-body occlusion (hands-only kinematic tracking)"
 keywords = ["vle", "superhuman-vision", "identity-tracking", "rubiks-cube", "3d-state-tracking", "blind-tracking", "hands-only", "game"]
 

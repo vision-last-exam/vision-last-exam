@@ -1,6 +1,13 @@
-# Sun-Approaching Comet Tracking in White-Light Coronagraph Sequences
+## Task
 
-## Task Overview
+**Sun-Approaching Comet Tracking in White-Light Coronagraph Sequences**
+
+Your goal is to detect and track **every persistent sun-approaching comet** present throughout each clip and report its pixel position at three temporal anchors:
+- `start`: pixel center `[x, y]` at frame `0`
+- `mid`: pixel center `[x, y]` at frame `T // 2` (integer floor division of the clip's frame count `T`)
+- `end`: pixel center `[x, y]` at frame `T - 1`
+
+## Inputs
 
 You are given **12 silent monochrome astronomical coronagraph video clips** in `/workspace/` (`clip_01.mp4` through `clip_12.mp4`), each captured by the **NASA/ESA SOHO LASCO C3** white-light coronagraph (`768×768`, 8 fps, 20–22 frames per clip, representing ~18–30 hours of real solar observation per sequence).
 
@@ -10,12 +17,9 @@ Each video shows the extended solar corona surrounding a dark central occulting 
 - **Solar coronal streamers and Coronal Mass Ejections (CMEs)** expand radially **outward** away from the central occulting disk.
 - **Zero, one, or more persistent sun-approaching comets** (sungrazer or sunskirting comets) traverse the coronagraph field on coherent non-sidereal, **inward-approaching** orbital trajectories from frame `0` through frame `T - 1`.
 
-Your goal is to detect and track **every persistent sun-approaching comet** present throughout each clip and report its pixel position at three temporal anchors:
-- `start`: pixel center `[x, y]` at frame `0`
-- `mid`: pixel center `[x, y]` at frame `T // 2` (integer floor division of the clip's frame count `T`)
-- `end`: pixel center `[x, y]` at frame `T - 1`
+## Requirements
 
-## What to Include and Exclude
+### What to Include and Exclude
 
 - **Include:** Every compact moving non-sidereal comet that moves coherently **inward toward the central occulting disk** across the clip (present from start to end of the sequence, including faint comets embedded in coronal streamers, dense star fields, or heavy cosmic-ray noise).
 - **Exclude:**
@@ -24,7 +28,7 @@ Your goal is to detect and track **every persistent sun-approaching comet** pres
   - Outward-expanding coronal streamers, plasma knots, and Coronal Mass Ejections (CMEs).
 - If a clip contains **no** persistent sun-approaching comet, report an empty list `[]` for that clip.
 
-## Coordinate Convention
+### Coordinate Convention
 
 - Pixel coordinates `[x, y]` are measured in the decoded `768×768` video frame with `(0.0, 0.0)` at the top-left corner, `+x` rightward (`0 <= x < 768`), and `+y` downward (`0 <= y < 768`).
 - Report finite JSON numbers (integers or decimals; `NaN`/`Infinity` are invalid).
@@ -54,6 +58,7 @@ Write your final predictions to `/workspace/answer.json` using the exact JSON sc
   }
 }
 ```
+
 (Include all 12 keys `"clip_01"` through `"clip_12"` in the `"clips"` object.)
 
 - Top-level JSON must be an object containing only the `"clips"` key.
@@ -61,7 +66,7 @@ Write your final predictions to `/workspace/answer.json` using the exact JSON sc
 - Tracks within a clip's array may appear in any order.
 - Each track object must contain exact keys `"start"`, `"mid"`, and `"end"`, each mapping to a 2-element `[x, y]` numeric array.
 
-## Evaluation
+## Scoring
 
 Grading is deterministic, offline, and binary (`1` or `0`):
 - Every one of the 12 clips must report the **exact number** of persistent sun-approaching comets (including `[]` on zero-comet clips).

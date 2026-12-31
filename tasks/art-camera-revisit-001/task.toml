@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-camera-revisit-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Check which inspection positions a handheld camera revisited on a second pass"
 keywords = ["vle", "vision", "camera-revisit", "art"]
 

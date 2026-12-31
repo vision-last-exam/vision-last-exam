@@ -1,6 +1,17 @@
+## Task
+
 The video shows 6 pouring clips (`Pour 1` through `Pour 6`) with the receiving vessel interior and scale masked out. For each clip, estimate the total mass of water poured during the clip, in grams (`g`).
 
+## Inputs
+
 - Input video: `/workspace/input.mp4`
+
+## Requirements
+
+Each value must be a non-negative number representing the estimated total mass of water poured (in grams) during that clip.
+
+## Output Format
+
 - Output file: `/workspace/answer.json`
 
 Write a JSON object to `/workspace/answer.json` with the following exact schema:
@@ -17,8 +28,6 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   }
 }
 ```
-
-Each value must be a non-negative number representing the estimated total mass of water poured (in grams) during that clip.
 
 Example format:
 

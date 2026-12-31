@@ -3,7 +3,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/comm-kana-collation-001"
-version = "0.3.0"
+version = "0.2.0"
 description = "Recover card orientations, handwritten kana classes and directed links in 36 shuffled circular indexes."
 keywords = ["vle", "vision", "multi-image", "handwriting"]
 

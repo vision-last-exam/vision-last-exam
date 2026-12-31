@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-ultrasound-lesion-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Dynamic uterine fibroid lesion bounding-box tracking across 4 real hospital pelvic ultrasound video sweeps (768x576)"
 keywords = ["vle", "superhuman-vision", "clinical-medicine", "ultrasound", "lesion-tracking", "D02", "med"]
 

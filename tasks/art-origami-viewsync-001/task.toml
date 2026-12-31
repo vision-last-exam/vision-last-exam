@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-origami-viewsync-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Relink 12 shuffled downward bimanual wrist-camera macro origami snippets to their exact top-down overhead folding sessions, wrist side (left/right), and start frame across six consecutive single-rig identical square cream-paper folds."
 keywords = ["vle", "origami", "cross-view", "egocentric-exocentric", "bimanual-craft", "temporal-alignment", "super-decoding"]
 

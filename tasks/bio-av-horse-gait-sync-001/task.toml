@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-av-horse-gait-sync-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match 5 silent outdoor equine gait videos to their 5 shuffled native 44.1 kHz hoofbeat audio recordings via cross-modal temporal rhythm synchronization."
 keywords = ["vle", "superhuman-vision", "audio-visual", "equine-gait", "cross-modal-sync", "bio"]
 

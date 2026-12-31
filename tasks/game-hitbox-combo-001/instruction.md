@@ -1,3 +1,9 @@
+## Task
+
+Each of the 8 clips contains the complete execution of **one distinct** combo trial from the **12 candidate combo recipes (`R01`–`R12`)** listed below (**8 recipes match one clip each bijectively, and 4 recipes are distractors not present in the 8 clips**).
+
+## Inputs
+
 You are given **1 reference button-layout map** and **8 silent, fixed-camera 60 fps overhead handcam clips** (`710×310`, uniform duration `3.60 s` each, audio removed, gameplay and HUD cropped out) of a fighting-game player executing official combo trials on an all-button **HitBox** leverless arcade controller (no button LEDs):
 
 - **Reference button map**: `/workspace/hitbox_button_map.png`
@@ -5,7 +11,7 @@ You are given **1 reference button-layout map** and **8 silent, fixed-camera 60 
   - Right action cluster (2×4): Top row left-to-right `L`, `M`, `H`, `[unassigned]`; bottom row left-to-right `S1`, `S2`, `T`, `[unassigned]`.
 - **8 blind silent handcam clips**: `/workspace/combo_01.mp4` through `/workspace/combo_08.mp4`
 
-Each of the 8 clips contains the complete execution of **one distinct** combo trial from the **12 candidate combo recipes (`R01`–`R12`)** listed below (**8 recipes match one clip each bijectively, and 4 recipes are distractors not present in the 8 clips**).
+## Requirements
 
 **Notation:**
 
@@ -31,6 +37,10 @@ Each of the 8 clips contains the complete execution of **one distinct** combo tr
 - **`R11`**: `IN AIR:` `M` → `H` → `S1` → `S2`
 - **`R12`**: `M` → `H` → `↓ + H` → `M (AIR)` → `H (AIR)` → `S1 (AIR)` → `SUPER 1 (AIR)`
 
+- Every key `combo_01` through `combo_08` must be present and map to a **distinct** recipe ID in `R01`–`R12` (no duplicate recipe IDs).
+
+## Output Format
+
 Write a JSON file to `/workspace/answer.json` mapping each clip `combo_01` through `combo_08` to its unique recipe ID (`R01`–`R12`):
 
 ```json
@@ -48,7 +58,6 @@ Write a JSON file to `/workspace/answer.json` mapping each clip `combo_01` throu
 }
 ```
 
-Requirements:
+## Scoring
 
-- Every key `combo_01` through `combo_08` must be present and map to a **distinct** recipe ID in `R01`–`R12` (no duplicate recipe IDs).
 - Binary pass/fail (`1` or `0`): reward is `1` if and only if **all 8 out of 8** clips match the exact ground-truth recipe ID verified from the source combo-trial HUD.

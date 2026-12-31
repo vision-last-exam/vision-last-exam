@@ -3,7 +3,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/phys-sungrazer-comets-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Detect and track every persistent sun-approaching comet across twelve silent NASA/ESA SOHO LASCO C3 white-light coronagraph sequences amid drifting background star fields, solar energetic particle proton storms, coronal mass ejections, and 180-degree spacecraft rolls, verified against independent NASA JPL Horizons spacecraft ephemerides."
 keywords = ["vle", "astrophysics", "heliophysics", "soho", "lasco", "coronagraph", "sungrazer comet", "micro-perception"]
 

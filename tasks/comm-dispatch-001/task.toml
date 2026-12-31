@@ -3,7 +3,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/comm-dispatch-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Lipread two shuffled performances and reconcile partial logs with action and color counts grouped by digit."
 keywords = ["vle", "vision", "lipreading", "speech", "alignment"]
 

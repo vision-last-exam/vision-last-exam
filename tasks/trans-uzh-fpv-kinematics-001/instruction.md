@@ -1,3 +1,13 @@
+## Task
+
+Recover the following three 3D kinematic quantities of the left camera's optical center from the monocular fisheye flight video:
+
+1. **Instantaneous 3D Euclidean speeds (`speeds_m_s`)**: For each of the 8 dynamic maneuver anchor frames **`30, 80, 130, 180, 230, 280, 330, 380`**, estimate the camera's 3D speed in `m/s` (centered finite-difference speed over `±0.10 s` around that frame's capture timestamp in `/workspace/frame_timestamps.csv`).
+2. **Signed vertical altitude changes (`altitude_changes_m`)**: For each of the 7 anchor frames **`80, 130, 180, 230, 280, 330, 380`**, estimate the signed vertical altitude change $\Delta z_i = z(F_i) - z(30)$ in meters (positive upward, negative downward) relative to the camera's altitude at anchor frame `30`.
+3. **Closest-approach loop revisit (`closest_approach`)**: Relative to the camera's 3D position at reference frame **`135`**, find the later frame `revisit_frame` (integer in `[255, 419]`) where the camera passes closest in 3D Euclidean space to its `frame 135` position, and estimate that minimum 3D Euclidean separation `distance_m` in meters.
+
+## Inputs
+
 You are given a silent monochrome onboard video at `/workspace/input.mp4` (`640×520`, `420` frames indexed `0` through `419`, `0` audio streams) together with exact per-frame capture timestamps in `/workspace/frame_timestamps.csv` (`frame_index,timestamp_sec`).
 
 The video shows a `15.49 s` outdoor aggressive flight of a racing quadrotor flying over a sloped meadow surrounded by trees:
@@ -7,11 +17,11 @@ The video shows a `15.49 s` outdoor aggressive flight of a racing quadrotor flyi
 - **Physical scale anchor:** The straight-line 3D Euclidean distance between the left camera's optical center at `frame 30` and its optical center at `frame 130` is exactly **`14.3563 m`**.
 - **Calibrated gravity-vertical reference:** World vertical altitude `z` is defined positive upward along the true gravity-vertical axis (`+Z` upward, opposite to gravity). Because the outdoor meadow is sloped, the exact world-up (`+Z`) unit vector expressed in the camera's standard right-handed optical frame (`+x` right, `+y` down, `+z` forward along the optical axis) at anchor `frame 30` is provided: **`[0.058587, -0.993218, -0.100422]`**.
 
-Recover the following three 3D kinematic quantities of the left camera's optical center from the monocular fisheye flight video:
+## Requirements
 
-1. **Instantaneous 3D Euclidean speeds (`speeds_m_s`)**: For each of the 8 dynamic maneuver anchor frames **`30, 80, 130, 180, 230, 280, 330, 380`**, estimate the camera's 3D speed in `m/s` (centered finite-difference speed over `±0.10 s` around that frame's capture timestamp in `/workspace/frame_timestamps.csv`).
-2. **Signed vertical altitude changes (`altitude_changes_m`)**: For each of the 7 anchor frames **`80, 130, 180, 230, 280, 330, 380`**, estimate the signed vertical altitude change $\Delta z_i = z(F_i) - z(30)$ in meters (positive upward, negative downward) relative to the camera's altitude at anchor frame `30`.
-3. **Closest-approach loop revisit (`closest_approach`)**: Relative to the camera's 3D position at reference frame **`135`**, find the later frame `revisit_frame` (integer in `[255, 419]`) where the camera passes closest in 3D Euclidean space to its `frame 135` position, and estimate that minimum 3D Euclidean separation `distance_m` in meters.
+Use the specified units for each quantity.
+
+## Output Format
 
 Write your final answer to `/workspace/answer.json` using the exact JSON schema below (synthetic placeholders shown):
 
@@ -43,7 +53,8 @@ Write your final answer to `/workspace/answer.json` using the exact JSON schema 
 }
 ```
 
-Requirements and Pass Rule:
+## Scoring
+
 - Binary pass/fail (`1` or `0`): reward is `1` if and only if ALL of the following hold simultaneously:
   1. Mean Relative Error (`MRE`) across all 8 anchor speeds `<= 10%` (`0.10`),
   2. All `8/8` anchor speeds satisfy `relative_error <= 15%` (`0.15`) OR `abs_error <= 0.50 m/s`,

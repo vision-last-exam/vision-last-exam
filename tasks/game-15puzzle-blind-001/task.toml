@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/game-15puzzle-blind-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Ultra-high-speed 15-Puzzle blind discrete sliding tile state tracking"
 keywords = ["vle", "superhuman-vision", "identity-tracking", "15-puzzle", "blind-tracking", "game"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-fizeau-wavefront-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Self-calibrating unknown-step He-Ne Fizeau interferometry across 4-vane spider-obscured Cassegrain mirrors: signed Zernike decoding, coherent multi-quadrant PV metrology, and buried sub-wavelength pit localization"
 keywords = ["vle", "superhuman-vision", "interferometry", "phase-unwrapping", "zernike", "optical-metrology", "phys"]
 

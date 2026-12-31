@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-knot-topology-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Determine whether ten hands-only 3D cord-tying configurations cinch into persistent knots or completely unravel into straight unknots when both free ends are pulled apart."
 keywords = ["vle", "superhuman-vision", "hyper-capacity", "knot-topology", "unknot", "reidemeister", "phys"]
 

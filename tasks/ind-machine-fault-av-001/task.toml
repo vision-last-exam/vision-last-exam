@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/ind-machine-fault-av-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Audio-visual mechanical fault diagnosis from open-engine-bay 48 kHz real-camera footage with matched post-repair normal controls"
 keywords = ["vle", "superhuman-vision", "audio-visual", "industrial-engineering", "mechanical-fault", "vibration-diagnosis", "D04", "ind"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/sport-tt-spin-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Deceptive table tennis serve spin prediction (topspin vs backspin) across eight normal-speed serves"
 keywords = ["vle", "superhuman-vision", "sub-perceptual-temporal", "table-tennis", "spin-prediction", "sport"]
 

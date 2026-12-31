@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/ind-solder-reflow-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "High-magnification Keyence VHX-7000 optical microscopy diagnosis of 10 SMT/through-hole micro-soldering & reflow defect clips across gull-wing, QFN, and through-hole packages"
 keywords = ["vle", "superhuman-vision", "soldering", "smt-reflow", "ipc-a-610", "microscopy", "industrial-qa", "D23", "II-C-2", "ind"]
 

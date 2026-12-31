@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-shaketable-drift-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Ordering 7 shuffled SDOF shake-table runs by excitation frequency, estimating each run's Hz, and identifying the resonance run of each model building"
 keywords = ["vle", "civil-engineering", "shake-table", "structural-dynamics", "resonance", "D05", "geo"]
 

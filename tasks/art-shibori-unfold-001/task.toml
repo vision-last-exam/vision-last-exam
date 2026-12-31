@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-shibori-unfold-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match ten silent hands-only Japanese indigo Shibori folding, clamping, and dipping videos (truncated strictly before unclamping and unfolding) in a 1-to-1 bijection to their ten shuffled interior unfolded cloth swatches."
 keywords = ["vle", "superhuman-vision", "hyper-capacity", "shibori", "indigo-dyeing", "fold-symmetry", "bijection", "art"]
 

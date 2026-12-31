@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/sport-tennis-serve-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Early-truncated Full-HD (1920x980) real indoor tennis serve video + 48kHz native court audio predicting Hawk-Eye far-court bounce coordinates before ball landing"
 keywords = ["vle", "superhuman-vision", "competitive-sports", "tennis", "video-audio", "hawk-eye", "D07", "sport"]
 

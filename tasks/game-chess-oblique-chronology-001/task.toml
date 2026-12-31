@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/game-chess-oblique-chronology-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Exact chronological ordering and UCI half-move recovery across 20 shuffled free-viewpoint smartphone photographs of 20 consecutive positions from one real over-the-board chess game"
 keywords = ["vle", "superhuman-vision", "chess", "board-state-recognition", "chronology", "multi-view", "occlusion", "D08", "game"]
 

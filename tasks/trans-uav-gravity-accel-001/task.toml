@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/trans-uav-gravity-accel-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Monocular uncalibrated UAV gravity-anchored 3D metric horizontal acceleration inversion across 10 indoor flight clips (EuRoC MAV Vicon + IMU ground truth)"
 keywords = ["vle", "superhuman-vision", "uav", "monocular-3d", "gravity-tilt", "flight-dynamics", "inverse-problem", "D06", "trans"]
 

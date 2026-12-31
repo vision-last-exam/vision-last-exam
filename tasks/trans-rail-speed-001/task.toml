@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/trans-rail-speed-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Estimate five trackside radar speed readings from passing trains with known gauge and two reference passes"
 keywords = ["vle", "superhuman-vision", "trackside-radar", "speed-estimation", "trans"]
 

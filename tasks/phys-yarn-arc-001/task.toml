@@ -3,7 +3,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/phys-yarn-arc-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Recover yarn connectivity and winding from a limited-angle X-ray sweep."
 keywords = ["vle", "xray", "tomography", "micro-ct", "fibers", "winding"]
 

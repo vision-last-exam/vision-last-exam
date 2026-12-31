@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-rppg-seated-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Estimate three chest-strap heart rate averages from a seated speaker in motion"
 keywords = ["vle", "superhuman-vision", "subtle-temporal-modulation", "rppg", "med"]
 

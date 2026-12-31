@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/sport-badminton-tension-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Ordering 7 live indoor badminton smash audiovisual clips by strictly ascending racket string tension (11 lbs to 31 lbs)"
 keywords = ["vle", "superhuman-vision", "competitive-sports", "badminton", "string-tension", "video-audio", "D07", "sport"]
 

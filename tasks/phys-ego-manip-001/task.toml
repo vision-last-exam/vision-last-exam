@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-ego-manip-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Scale-invariant egocentric 3D rigid-body manipulation kinematics across 8 silent HOT3D videos (moving-vs-stationary object classification, full-trajectory 3D path tortuosity, geodesic 3D self-rotation, and tortuosity ranking) against OptiTrack motion-capture ground truth."
 keywords = [
   "vle",

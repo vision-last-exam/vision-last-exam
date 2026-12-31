@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-ecg-auscultation-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Joint cardiac rhythm classification and anatomical contraction-to-auscultation heart-sound physiological phase synchronization verification (surface ECG waveform occluded) across 8 clinical simulation clips"
 keywords = ["vle", "superhuman-vision", "clinical-medicine", "auscultation", "cardiac-rhythm", "video-audio", "phase-alignment", "D02", "med"]
 

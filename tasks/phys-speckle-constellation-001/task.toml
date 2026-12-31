@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-speckle-constellation-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Map a hidden constellation of stationary disks from real speckle measurements through a scattering screen."
 keywords = ["vle", "superhuman-vision", "speckle", "computational-imaging", "scattering"]
 

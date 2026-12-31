@@ -2,7 +2,7 @@ schema_version="1.4"
 artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
 [task]
 name="vle/comm-inscription-register-001"
-version="0.4.0"
+version = "0.2.0"
 description="Reconstruct a diplomatic glyph register for two Greek wall inscriptions"
 keywords=["vle","real","D11","comm"]
 [metadata]

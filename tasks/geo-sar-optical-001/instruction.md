@@ -1,6 +1,14 @@
-# Cross-Modal X-Band SAR Radar to Optical Satellite 4-DoF Similarity Registration
+## Task
 
-## Workspace
+**Cross-Modal X-Band SAR Radar to Optical Satellite 4-DoF Similarity Registration**
+
+For every SAR sub-patch `sar_01` through `sar_16`, determine:
+1. `optical_id`: the exact matching optical scene ID (`"opt_01"` through `"opt_16"`, exact 1-to-1 bijection — each optical ID must appear exactly once),
+2. `center`: `[cx, cy]` in pixels (`0 <= cx <= 360`, `0 <= cy <= 360`) of the SAR sub-patch center inside that optical scene,
+3. `angle_deg`: the continuous clockwise alignment angle in `[0, 360)` degrees, and
+4. `scale`: the continuous relative scale (optical pixels per SAR pixel, `0 < scale <= 4.0`).
+
+## Inputs
 
 In `/workspace/`, you are given multi-sensor Earth-observation imagery over urban and industrial neighborhoods (listed in `/workspace/manifest.json`):
 
@@ -14,7 +22,9 @@ Each SAR sub-patch `sar_i` was extracted from **exactly one** optical scene's co
 
 Note that oblique airborne SAR exhibits multiplicative speckle, non-monotonic radar-to-optical contrast reversal (e.g., dark specular roofs/water, bright double-bounce wall reflections), radar shadows, and building layover along both north-looking and south-looking passes.
 
-## Coordinate, Rotation & Scale Convention
+## Requirements
+
+### Coordinate, Rotation & Scale Convention
 
 Image pixel coordinates use origin `(0, 0)` at the top-left corner, with `x` increasing rightward and `y` increasing downward.
 
@@ -24,14 +34,6 @@ For a SAR sub-patch `sar_i` (center `(88, 88)`) matched to optical scene `opt_k`
   - `x_o = cx + scale * ((x_s - 88) * cos(θ) - (y_s - 88) * sin(θ))`
   - `y_o = cy + scale * ((x_s - 88) * sin(θ) + (y_s - 88) * cos(θ))`
   *(For example, `angle_deg = 90` and `scale = 1.1` means the upward vector `(0, -10)` in `sar_i` maps to the rightward vector `(+11, 0)` in `opt_k`, so a `176 × 176` SAR patch covers a `193.6 × 193.6` optical-pixel square.)*
-
-## Task
-
-For every SAR sub-patch `sar_01` through `sar_16`, determine:
-1. `optical_id`: the exact matching optical scene ID (`"opt_01"` through `"opt_16"`, exact 1-to-1 bijection — each optical ID must appear exactly once),
-2. `center`: `[cx, cy]` in pixels (`0 <= cx <= 360`, `0 <= cy <= 360`) of the SAR sub-patch center inside that optical scene,
-3. `angle_deg`: the continuous clockwise alignment angle in `[0, 360)` degrees, and
-4. `scale`: the continuous relative scale (optical pixels per SAR pixel, `0 < scale <= 4.0`).
 
 ## Output Format
 

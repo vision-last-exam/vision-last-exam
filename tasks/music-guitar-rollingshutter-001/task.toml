@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/music-guitar-rollingshutter-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent guitar pitch sequence transcription from rolling-shutter string standing waves"
 keywords = ["vle", "superhuman-vision", "subtle-temporal-modulation", "rolling-shutter", "guitar-transcription", "music"]
 

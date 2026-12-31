@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-honeycomb-pressure-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Recover paired pressure measurements from a buckled elastomeric honeycomb"
 keywords = ["vle", "vision", "honeycomb-pressure", "phys"]
 

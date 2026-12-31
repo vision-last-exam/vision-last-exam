@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-sar-optical-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Cross-modally match and solve the full 4-DoF similarity transform (scene identity, 2D center, continuous rotation, and unknown relative scale) for 16 shuffled X-band SAR radar sub-patches inside 16 shuffled 0.80 m Maxar optical satellite scenes across Rotterdam."
 keywords = ["vle", "earth observation", "synthetic aperture radar", "SAR", "optical-SAR registration", "similarity transform", "cross-modal", "remote sensing", "super-decoding"]
 

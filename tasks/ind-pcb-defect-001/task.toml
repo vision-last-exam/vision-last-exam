@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/ind-pcb-defect-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Ultra-high-resolution industrial PCB micro-defect classification and pixel localization across 6 factory circuit boards (~6-7 MP macro photography)"
 keywords = ["vle", "superhuman-vision", "industrial-inspection", "pcb-defect", "fine-grained-detection", "D04", "ind"]
 

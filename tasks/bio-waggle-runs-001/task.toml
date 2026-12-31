@@ -3,7 +3,7 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/bio-waggle-runs-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Separate simultaneous honey bee waggle runs and recover each dancer's full interval, position and direction from a crowded comb."
 keywords = ["vle", "bio", "animal behavior", "temporal localization", "motion tracking"]
 

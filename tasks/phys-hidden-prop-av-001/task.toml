@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-hidden-prop-av-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Joint audio-visual hidden liquid fill-fraction inversion across 7 mid-pour clips into 3 opaque vessels of differing heights and cavity geometries (48 kHz native acoustics)"
 keywords = ["vle", "superhuman-vision", "audio-visual", "cross-modal-synergy", "acoustics", "fluid-physics", "pouring", "inverse-problem", "D01", "phys"]
 

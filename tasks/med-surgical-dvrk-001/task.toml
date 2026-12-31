@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-surgical-dvrk-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Track two surgical grippers across cropped binocular recordings and quantify their 3D separation, apparent closest approach and jaw openings."
 keywords = ["vle", "superhuman-vision", "D02", "robotic-surgery", "stereo-endoscopy", "articulated-tracking", "triangulation"]
 

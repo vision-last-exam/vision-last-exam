@@ -3,7 +3,7 @@ artifacts = ["/workspace/answer.json"]
 
 [task]
 name = "vle/ind-steel-microstructure-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Blind cross-microscope metallographic phase classification distinguishing bainite from martensite across 16 complex heat-treated steel micrographs imaged at 50x across three distinct optical microscopes without class-count disclosure."
 keywords = ["metallography", "steel-microstructure", "bainite", "martensite", "microscopy", "micro-perception"]
 

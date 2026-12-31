@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/forensics-av-forgery-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Audio-visual phoneme-viseme forensic authentication across 8 studio clips (4 authentic vs 4 same-speaker studio dubbing forgeries)"
 keywords = ["vle", "superhuman-vision", "forensics", "lip-sync", "dubbing-forgery", "video-audio", "D12"]
 

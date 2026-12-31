@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/comm-lipread-address-fr-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent continuous French lip reading from a public address"
 keywords = ["vle", "superhuman-vision", "lip-reading", "french", "comm"]
 

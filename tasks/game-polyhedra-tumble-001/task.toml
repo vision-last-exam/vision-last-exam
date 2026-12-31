@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/game-polyhedra-tumble-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Continuous, pause-free 3D non-Abelian SO(3) rigid-body orientation and identity tracking of 6 smooth unmarked ivory dice across 15.5 seconds of asynchronous arbitrary-axis mid-air tumbling and slot swapping"
 keywords = ["vle", "superhuman-vision", "hyper-capacity", "3d-rotation", "so3-tracking", "dice", "game"]
 

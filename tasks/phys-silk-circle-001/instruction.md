@@ -1,4 +1,6 @@
-# Light on silk
+## Task
+
+**Light on silk**
 
 A white silk cloth carries a grid of 15 by 15 faint marks. Imagine four
 colored circles fixed on the camera screen while the cloth moves. Whenever
@@ -8,7 +10,7 @@ stays white.
 
 **If you spread the silk flat at the end, what color is each mark?**
 
-## What you have
+## Inputs
 
 The 150 ordinary-light photographs in /workspace/cam02/ run from 000.jpg
 through 149.jpg in time order. The circles and the color changes are
@@ -19,7 +21,9 @@ In /workspace/calibration.json, first_frame_xy lists the centers of all
 flat grid, the next 15 form the second row, and so on. Keep that order
 even as the fabric bends and turns. The marks may be hard to see.
 
-## How to apply the lights
+## Requirements
+
+### How to apply the lights
 
 All four circles have radius **135 pixels**. The file also gives their
 centers and color codes in lights, and the common radius in radius_px.
@@ -39,7 +43,7 @@ motion between photographs. Each mark keeps its last color when it
 leaves a circle. For example, a mark that goes from red to blue and then
 leaves both circles ends up blue.
 
-## Answer and score
+## Output Format
 
 Write /workspace/answer.json as a regular UTF-8 file of at most 16 KiB,
 without a byte order mark or a symlink. The JSON object must have exactly
@@ -47,5 +51,7 @@ one key, "dyed". Its value must be an array of 15 rows of 15 integer
 codes in the order defined above. Use 0 for white and 1 through 4 as in
 the table. Only these five literal integers are accepted. Duplicate or
 extra keys, booleans, floats and strings are invalid.
+
+## Scoring
 
 The score is 1 if all 225 colors are correct and 0 otherwise.

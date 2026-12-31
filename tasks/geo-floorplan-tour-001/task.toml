@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-floorplan-tour-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Cross-modal 1-to-1 matching between 8 silent first-person indoor building walkthrough videos and 12 randomly rotated unlabeled architectural floor plans (including 4 near-isomorphic distractors)"
 keywords = ["vle", "superhuman-vision", "architecture", "spatial-reasoning", "floorplan", "indoor-navigation", "3d-to-2d", "D05", "geo"]
 

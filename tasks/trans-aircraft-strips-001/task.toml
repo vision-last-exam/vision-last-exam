@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/trans-aircraft-strips-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reconstruct 240 halftone photographs from 2400 shuffled pieces and reunite them with 360 recognition drawings"
 keywords = ["vle", "trans", "aircraft", "image-registration", "archival-reconstruction"]
 

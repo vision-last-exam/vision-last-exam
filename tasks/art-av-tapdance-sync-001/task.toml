@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-av-tapdance-sync-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match 5 silent real-camera videos from the same visual category to their 5 shuffled native 44.1 kHz audio recordings via temporal event synchronization."
 keywords = ["audio-visual", "tap-dance", "rhythm", "cross-modal-sync", "performing-arts", "art"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-canadian-smocking-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match ten silent overhead wrong-side Canadian (lattice) smocking videos on solid satin (truncated strictly before flipping the fabric over) injectively to their ten true finished right-side 3D relief grayscale patches among eighteen same-creator candidates (ten true reveals plus eight unused beadless hard decoys)."
 keywords = ["vle", "superhuman-vision", "hyper-capacity", "canadian-smocking", "textile-topology", "cloth-buckling", "injection", "art"]
 

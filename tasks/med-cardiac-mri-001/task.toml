@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-cardiac-mri-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Blind clinical 5-class cardiac pathology diagnosis across 10 anonymized hospital 4D short-axis Cardiac Cine MRI videos (MICCAI ACDC)"
 keywords = ["vle", "superhuman-vision", "clinical-medicine", "cardiac-mri", "cine-mri", "D02", "med"]
 

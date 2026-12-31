@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-chest-xray-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Classify 12 high-resolution clinical chest radiographs into bacterial pneumonia, viral pneumonia, or normal."
 keywords = ["radiology", "chest-xray", "pneumonia", "medical-imaging", "clinical", "med"]
 

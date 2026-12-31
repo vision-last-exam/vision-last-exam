@@ -1,12 +1,14 @@
+## Task
+
 Match the motion of a rover wheel to its instrument records.
+
+## Inputs
 
 Each of 30 clips shows the same instrumented wheel driving through loose soil. The camera moves with the carriage. The test rig logged carriage travel with a string potentiometer and wheel rotation with an inertial sensor. The records and clips have been shuffled separately.
 
 `/workspace/input.mp4` contains 360 frames at 6 fps. Clip 1 is frames 0 through 11, clip 2 is frames 12 through 23, and so on. Within each clip, number the frames 0 through 11 in presentation order. The checkpoints span about two to five seconds per clip. Sampling was irregular. Some intermediate images are out of acquisition order. Keep them in the file's presentation order and allow signed motion.
 
 Each row gives cumulative travel (mm) at frames 4, 8 and 11, followed by rotation (degrees) at frame 11, all relative to frame 0. The table uses the UTC milliseconds displayed on the corresponding source images as its sampling convention. All four checkpoints in each clip advance on that clock. The playback rate does not determine elapsed test time.
-
-For these runs, use an effective wheel radius of 260 mm. Slip distance in millimeters is the difference between the distance implied by rolling and the actual carriage travel, `260 × rotation in radians − travel in mm`. The sensors have measurement noise, and soil close to the wheel can move. Several runs have similar total motion but different histories of slipping.
 
 | Record | Travel at 4 (mm) | Travel at 8 (mm) | Travel at 11 (mm) | Rotation at 11 (deg) |
 | ---: | ---: | ---: | ---: | ---: |
@@ -41,9 +43,13 @@ For these runs, use an effective wheel radius of 260 mm. Slip distance in millim
 | 29 | 22.81 | 58.60 | 71.04 | 19.46 |
 | 30 | 3.82 | 7.87 | 9.63 | 31.01 |
 
-Use only the video and information provided here. Write `/workspace/answer.json` as an object with a single field named `records`. Its value must be a list of 30 integers in clip order. Put the record number for clip 1 first, followed by the record number for clip 2, and so on. Use each integer from 1 through 30 exactly once.
+## Requirements
 
-All 30 matches must be correct to pass.
+For these runs, use an effective wheel radius of 260 mm. Slip distance in millimeters is the difference between the distance implied by rolling and the actual carriage travel, `260 × rotation in radians − travel in mm`. The sensors have measurement noise, and soil close to the wheel can move. Several runs have similar total motion but different histories of slipping.
+
+## Output Format
+
+Use only the video and information provided here. Write `/workspace/answer.json` as an object with a single field named `records`. Its value must be a list of 30 integers in clip order. Put the record number for clip 1 first, followed by the record number for clip 2, and so on. Use each integer from 1 through 30 exactly once.
 
 Write a JSON object to `/workspace/answer.json` with the following exact schema:
 
@@ -52,3 +58,7 @@ Write a JSON object to `/workspace/answer.json` with the following exact schema:
   "records": [<int>, <int>, "... (30 integers)"]
 }
 ```
+
+## Scoring
+
+All 30 matches must be correct to pass.

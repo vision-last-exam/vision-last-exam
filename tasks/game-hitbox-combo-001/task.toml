@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/game-hitbox-combo-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match 8 silent 60fps overhead HitBox all-button fighting-game handcam clips (zero LEDs, uniform 3.60s duration) to 12 candidate combo-trial recipes (8 matches + 4 distractors)"
 keywords = ["vle", "superhuman-vision", "hitbox", "fighting-game", "handcam", "fine-motor", "combo-decoding", "D08", "game"]
 

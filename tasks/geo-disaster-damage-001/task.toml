@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-disaster-damage-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Assess pre/post-disaster Maxar satellite imagery pairs for 12 target buildings across 4 FEMA ordinal damage severity levels (no-damage, minor-damage, major-damage, destroyed)."
 keywords = ["remote-sensing", "satellite", "disaster-assessment", "earth-science", "change-detection", "geo"]
 

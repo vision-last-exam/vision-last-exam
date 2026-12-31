@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/forensics-overlapped-latent-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Separate 10 real 500-ppi black-powder overlapped latent fingerprint lifts (including 2 same-finger double impressions) and attribute each unordered pair of superposed friction-ridge fields to 12 optical live-scan reference templates."
 keywords = ["vle", "superhuman-vision", "micro-perception", "forensics", "fingerprint", "overlapped-latent", "minutiae", "tlofd", "D12"]
 

@@ -1,16 +1,20 @@
-# Overlapped Latent Fingerprint Separation and Attribution
+## Task
+
+**Overlapped Latent Fingerprint Separation and Attribution**
+
+## Inputs
 
 You are given **12 reference plain fingerprints** and **10 blind crime-scene overlapped latent fingerprint lifts** in `/workspace/assets/`:
 
 - **Reference Gallery (12 fingers):** `/workspace/assets/ref_01.png` through `/workspace/assets/ref_12.png`
 - **Blind Overlapped Latent Evidence (10 cases):** `/workspace/assets/case_01.png` through `/workspace/assets/case_10.png`
 
-## Forensic Acquisition & Standardization
+### Forensic Acquisition & Standardization
 
 - **Reference impressions (`ref_01.png` .. `ref_12.png`):** `512 x 640` 8-bit grayscale optical live-scan plain impressions captured at `500 ppi`, centered upright on a uniform white canvas and contrast-standardized across all 12 gallery fingers.
 - **Overlapped latent lifts (`case_01.png` .. `case_10.png`):** `680 x 596` 8-bit grayscale scans captured at the exact same native `500 ppi` physical scale (no rescaling between references and latents). Each image is a real physical double impression created by pressing two fingers over the same area on white paper, developing the superposed friction ridges with black forensic powder and brush, and scanning flat. Dynamic range is standardized across all 10 cases.
 
-## Task
+## Requirements
 
 Each blind overlapped latent image (`case_01` through `case_10`) contains **exactly two physically overlapping finger impressions** from the 12-finger reference gallery (`ref_01` .. `ref_12`), deposited at independent arbitrary positions and in-plane rotations (`0`-`360` deg) with genuine cross-sensor skin elasticity and dense overlapping friction-ridge interference.
 
@@ -43,7 +47,7 @@ Write `/workspace/answer.json` as strict UTF-8 JSON with a single top-level key 
 }
 ```
 
-## Grading Rules
+## Scoring
 
 - The JSON object must contain only the top-level key `"matches"`, with exact case keys `case_01` through `case_10` (no missing, extra, duplicate, or whitespace-padded keys).
 - Every case value must be a JSON array of **exact length 2**, containing lowercase strings strictly from `ref_01` through `ref_12` (no whitespace padding).

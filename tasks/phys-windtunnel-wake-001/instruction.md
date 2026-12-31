@@ -1,4 +1,4 @@
-The video shows six wind-tunnel smoke-streamline clips (`Case 1` through `Case 6`) with airflow moving from left to right. In every case, the entire upstream region containing the airfoil is covered by a black mask on the left, leaving only the downstream wake visible on the right.
+## Task
 
 For each case, identify the aerodynamic configuration and flow state of the hidden upstream airfoil from the following five labels:
 
@@ -8,9 +8,18 @@ For each case, identify the aerodynamic configuration and flow state of the hidd
 - `high_lift_flap`: airfoil with trailing-edge flap deflected at positive angle of attack before stall
 - `stalled_plain`: plain airfoil pitched past stall
 
-Labels may be used zero, one, or multiple times across the six cases.
+## Inputs
+
+The video shows six wind-tunnel smoke-streamline clips (`Case 1` through `Case 6`) with airflow moving from left to right. In every case, the entire upstream region containing the airfoil is covered by a black mask on the left, leaving only the downstream wake visible on the right.
 
 - Input video: `/workspace/input.mp4`
+
+## Requirements
+
+Labels may be used zero, one, or multiple times across the six cases.
+
+## Output Format
+
 - Output file: `/workspace/answer.json`
 
 Write a JSON object to `/workspace/answer.json` with the following exact schema:
@@ -42,3 +51,7 @@ Example format:
   }
 }
 ```
+
+## Scoring
+
+The reward is `1` if every requested entry is correct and `0` otherwise.

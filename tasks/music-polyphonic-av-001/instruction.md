@@ -1,10 +1,4 @@
-You are given a synchronized audio-visual video at `/workspace/input.mp4` (`1280×720`, `29.97 fps`, `53.05 s`, native `48,000 Hz` **mono** audio).
-
-The video contains **10 string-quartet performance excerpts** (`Clip 1` through `Clip 10`), each `4.80 s` long preceded by a `0.50 s` silent dark title card. In every clip, four musicians (two violins, one viola, one cello) play simultaneously in a single **mono** mix, shown chin-down in a **`2×2` grid** whose panel assignments are **independently randomized per clip**:
-- `A` = top-left quadrant
-- `B` = top-right quadrant
-- `C` = bottom-left quadrant
-- `D` = bottom-right quadrant
+## Task
 
 For each of the 10 clips below, identify the exact **scientific pitch notation** (12-TET chromatic pitch with octave, `A4 = 440 Hz`, e.g., `A4`, `F#3`, `Bb4`; enharmonic equivalents such as `A#4`/`Bb4` are accepted) or `"REST"` (if the target player is silent/resting) played by the specified **target panel** at the two query timestamps (`t1` and `t2`, given both relative to the clip start and in absolute video time):
 
@@ -20,6 +14,22 @@ For each of the 10 clips below, identify the exact **scientific pitch notation**
 | `8` | `37.638s – 42.442s` | **D** (bottom-right) | `1.00s` / `38.638s` | `2.90s` / `40.538s` |
 | `9` | `42.943s – 47.748s` | **A** (top-left) | `1.40s` / `44.343s` | `3.20s` / `46.143s` |
 | `10` | `48.248s – 53.053s` | **B** (top-right) | `1.10s` / `49.348s` | `2.70s` / `50.948s` |
+
+## Inputs
+
+You are given a synchronized audio-visual video at `/workspace/input.mp4` (`1280×720`, `29.97 fps`, `53.05 s`, native `48,000 Hz` **mono** audio).
+
+The video contains **10 string-quartet performance excerpts** (`Clip 1` through `Clip 10`), each `4.80 s` long preceded by a `0.50 s` silent dark title card. In every clip, four musicians (two violins, one viola, one cello) play simultaneously in a single **mono** mix, shown chin-down in a **`2×2` grid** whose panel assignments are **independently randomized per clip**:
+- `A` = top-left quadrant
+- `B` = top-right quadrant
+- `C` = bottom-left quadrant
+- `D` = bottom-right quadrant
+
+## Requirements
+
+Use scientific pitch notation for each clip.
+
+## Output Format
 
 Write your final answer to `/workspace/answer.json` in the exact JSON structure below:
 
@@ -42,7 +52,7 @@ Write your final answer to `/workspace/answer.json` in the exact JSON structure 
 
 *(Example pitches shown above are illustrative formatting only.)*
 
-Requirements:
+## Scoring
 
 - Binary pass/fail (`1` or `0`): reward is `1` if and only if **all 20 out of 20** query instants match the exact isolated-stem ground-truth chromatic pitch (exact octave, enharmonic-normalized) or `"REST"`.
 - Detailed accuracy and per-query diagnostics are written to `/logs/verifier/report.json`.

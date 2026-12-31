@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-bubble-onset-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Estimate the first visible rupture column and elapsed frame count from the later motion of a soap film."
 keywords = ["vle", "bubble", "rupture", "schlieren", "inverse-dynamics"]
 

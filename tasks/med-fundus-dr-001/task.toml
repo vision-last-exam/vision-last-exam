@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/med-fundus-dr-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Blind clinical 5-grade Diabetic Retinopathy staging across 10 balanced retinal fundus photographs"
 keywords = ["vle", "superhuman-vision", "clinical-medicine", "ophthalmology", "fundus", "diabetic-retinopathy", "med"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/comm-cw-keyer-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent International Morse Code (CW) message decoding from macro dual-lever iambic paddle finger and contact-arm micro-motion (~19.2 WPM)"
 keywords = ["vle", "superhuman-vision", "morse-code", "cw-keyer", "iambic-paddle", "cross-modal-decoding", "D11", "comm"]
 

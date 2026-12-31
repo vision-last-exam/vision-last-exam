@@ -1,11 +1,15 @@
+## Task
+
 You are inspecting **6 Cassegrain primary mirror blanks** (`mirror_01` through `mirror_06`) measured with an uncalibrated piezo-driven double-pass He-Ne Fizeau interferometer ($\lambda = 632.8\text{ nm}$).
 
-### Input Files
+## Inputs
 
 `/workspace/images/` contains 30 `512x512` 8-bit grayscale interferograms (`5` frames per mirror):
 - `/workspace/images/mirror_01_frame0.png` .. `/workspace/images/mirror_01_frame4.png`
 - ...
 - `/workspace/images/mirror_06_frame0.png` .. `/workspace/images/mirror_06_frame4.png`
+
+## Requirements
 
 ### Optical Setup & Definitions
 
@@ -22,12 +26,12 @@ You are inspecting **6 Cassegrain primary mirror blanks** (`mirror_01` through `
      - `"trefoil_x"`: $+c\,\rho^3\cos(3\theta)$, $c > 0$
   3. One localized sub-wavelength phase-only polishing pit (a negative surface depression of depth ~`20-25 nm`) located inside one of the 4 clear quadrants. Raw images also contain amplitude-only optical dust specks (`A`/`B` attenuation with zero phase change).
 
-### Required Output
-
 For each mirror (`mirror_01` through `mirror_06`), recover:
 1. `aberration`: exact dominant signed Zernike class string from the 6 classes above.
 2. `pv_nm`: tilt-removed Peak-to-Valley surface error (nm) over the clear inner evaluation glass (`62 <= r <= 200 px`, `|x - 256| >= 10 px`, `|y - 256| >= 10 px`) after global piston/tip/tilt removal across all 4 coherently stitched quadrants.
 3. `defect_xy`: `[x, y]` pixel coordinates of the buried phase-only polishing pit center.
+
+## Output Format
 
 Write a single UTF-8 JSON object to `/workspace/answer.json` with exact single top-level key `"mirrors"` (no duplicate keys and no extra keys):
 
@@ -68,6 +72,6 @@ Write a single UTF-8 JSON object to `/workspace/answer.json` with exact single t
 }
 ```
 
-### Scoring Rules
+## Scoring
 
 Strict binary reward (`1` or `0`): `reward = 1` if and only if **all 6 mirrors** simultaneously match `aberration` exactly, `|pv_nm - gt_pv_nm| <= 15.0` nm, and `hypot(x - gt_x, y - gt_y) <= 6.0` px (both inclusive, evaluated before rounding). Otherwise `0`.

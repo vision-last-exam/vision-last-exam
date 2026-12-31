@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/music-piano-silent-002"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent two-hand grand piano transcription from an oblique angle"
 keywords = ["vle", "superhuman-vision", "silent-piano", "music-transcription", "music"]
 

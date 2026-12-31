@@ -1,10 +1,16 @@
-# Measure retinal fluid across five OCT volumes
+## Task
 
-Use the images under `/workspace/assets/vol_01/` through `/workspace/assets/vol_05/`. Each directory contains 19 consecutive grayscale B-scans, `slice_00.png` through `slice_18.png`. Treat each directory as a separate volume. Use the native grid: `z` is the file index (0–18), `x` increases rightward (0–1023) and `y` downward (0–495), starting at the top-left pixel. Do not register or resample the slices, interpolate gaps or convert to physical units.
+**Measure retinal fluid across five OCT volumes**
 
 Estimate the reference segmentation from the scans. **Fluid (FLU)** combines intraretinal and subretinal fluid. Do not count vitreous, shadows or solid subretinal material as fluid. One labeled pixel in one slice counts as one voxel.
 
-## Per-volume measurements
+## Inputs
+
+Use the images under `/workspace/assets/vol_01/` through `/workspace/assets/vol_05/`. Each directory contains 19 consecutive grayscale B-scans, `slice_00.png` through `slice_18.png`. Treat each directory as a separate volume. Use the native grid: `z` is the file index (0–18), `x` increases rightward (0–1023) and `y` downward (0–495), starting at the top-left pixel. Do not register or resample the slices, interpolate gaps or convert to physical units.
+
+## Requirements
+
+### Per-volume measurements
 
 For every volume, report exactly these six fields:
 
@@ -15,7 +21,7 @@ For every volume, report exactly these six fields:
 - `fluid_point_xy`: an integer pair `[x, y]` identifying fluid on **your submitted peak slice**. The point must be in bounds and within **3 pixels** of a reference FLU pixel on that same slice: `(x-u)^2 + (y-v)^2 ≤ 9` for some FLU pixel `[u, v]`. An empty slice cannot yield a hit, even if its index is within tolerance.
 - `max_axial_fluid_span_px`: the longest uninterrupted run of FLU pixels down a single column, maximizing over **all** fixed `(z, x)` pairs. Count both endpoints; a gap ends a run. Report an integer from 1 to 496. Absolute error must be **≤ 6 pixels**.
 
-## Two independent rankings
+### Two independent rankings
 
 Rank all five volume IDs from largest to smallest for each criterion:
 
@@ -24,7 +30,7 @@ Rank all five volume IDs from largest to smallest for each criterion:
 
 Both arrays must match exactly, with every ID appearing once. Break exact ties by ascending volume ID. Do not submit voxel counts.
 
-## Submission and scoring
+## Output Format
 
 Write a regular UTF-8 JSON file `/workspace/answer.json` (at most 1 MiB). Its only top-level keys are `volumes` and the two ranking names above. `volumes` is an object keyed by `vol_01`, `vol_02`, `vol_03`, `vol_04`, `vol_05`. The following is a **fictional example of one volume's value**, not a complete submission:
 
@@ -39,4 +45,8 @@ Write a regular UTF-8 JSON file `/workspace/answer.json` (at most 1 MiB). Its on
 }
 ```
 
-Use JSON booleans for flags and integer literals for all numbers (no decimals or exponents). Object keys must be exact, without duplicates, surrounding whitespace or extra fields. The score is **1** only if all flags, both rankings and every measurement pass; otherwise it is **0**. All tolerances are inclusive, without rounding.
+Use JSON booleans for flags and integer literals for all numbers (no decimals or exponents). Object keys must be exact, without duplicates, surrounding whitespace or extra fields.
+
+## Scoring
+
+The score is **1** only if all flags, both rankings and every measurement pass; otherwise it is **0**. All tolerances are inclusive, without rounding.

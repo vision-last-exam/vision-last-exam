@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/comm-paper-impressions-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Recover the line layout and selected handwriting from impressions on underlying sheets of ruled paper"
 keywords = ["vle", "superhuman-vision", "handwriting-recovery", "paper-impressions", "comm"]
 

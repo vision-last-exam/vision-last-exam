@@ -2,7 +2,7 @@ schema_version="1.4"
 artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
 [task]
 name="vle/forensics-fracture-pose-001"
-version="0.1.0"
+version = "0.2.0"
 description="Reconstruct the orientation and placement of physically joined pottery fragments"
 keywords=["vle","real","D12","forensics"]
 [metadata]

@@ -1,3 +1,9 @@
+## Task
+
+For each of the 10 clips, estimate the UAV's **95th-percentile 3D horizontal linear acceleration magnitude** $a_{h,95}$ (in `m/s²`) over that `4.50 s` clip.
+
+## Inputs
+
 You are given a silent monochrome onboard video at `/workspace/input.mp4` (`720×448`, `20 fps`, `45.0 s`, `0` audio streams).
 
 The video consists of **10 consecutive, non-overlapping `4.50 s` flight clips** (`CLIP_01` through `CLIP_10`, `90` frames each, contiguous from `t = 0.0 s` to `t = 45.0 s`) recorded from a rigidly mounted forward-looking global-shutter pinhole camera on an indoor multirotor UAV flying across two rectangular laboratory rooms:
@@ -21,7 +27,11 @@ The video consists of **10 consecutive, non-overlapping `4.50 s` flight clips** 
 | `CLIP_09` | `36.0 – 40.5` | `720 – 809` |
 | `CLIP_10` | `40.5 – 45.0` | `810 – 899` |
 
-For each of the 10 clips, estimate the UAV's **95th-percentile 3D horizontal linear acceleration magnitude** $a_{h,95}$ (in `m/s²`) over that `4.50 s` clip.
+## Requirements
+
+Report one estimate per clip.
+
+## Output Format
 
 Write your final answer to `/workspace/answer.json` as a JSON object mapping each clip ID (`"1"` through `"10"`, or `"CLIP_01"` through `"CLIP_10"`) to its predicted $a_{h,95}$ in `m/s²`:
 
@@ -42,7 +52,7 @@ Write your final answer to `/workspace/answer.json` as a JSON object mapping eac
 }
 ```
 
-Requirements:
+## Scoring
 
 - Binary pass/fail (`1` or `0`): reward is `1` if and only if:
   1. Mean Relative Error (`MRE`) across all 10 clips `<= 15%`, AND

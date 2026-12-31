@@ -1,3 +1,9 @@
+## Task
+
+Using both the visual vessel geometry/height and the synchronized `48 kHz` pouring acoustics, rank all 7 clips (`Clip 1` through `Clip 7`) in **strictly ascending order of liquid fill fraction $\alpha$ (percentage of vessel height filled with water) at the end of each clip** — from the **least full (lowest fill percentage)** to the **most full (highest fill percentage)**.
+
+## Inputs
+
 You are given a synchronized audio-visual video at `/workspace/input.mp4` (`270×480`, nominally 30 fps, `22.4 s`, native `48,000 Hz` mono audio).
 
 The video contains **7 shuffled mid-pour excerpts** (`Clip 1` through `Clip 7`), each about 2.4 s long and preceded by a dark title card. Each clip is taken from an independent trial pouring room-temperature water at constant flow rate into one of three completely **opaque** vessels resting on the same kitchen countertop:
@@ -17,9 +23,11 @@ Count decoded frames from zero at the start of the file, including title cards i
 | 6 | 503–574 | `[16.800, 19.200)` |
 | 7 | 599–669 | `[20.033, 22.400)` |
 
+## Requirements
+
 Because every vessel is opaque, the liquid surface is completely invisible; every clip begins mid-pour and ends before the water reaches the rim.
 
-Using both the visual vessel geometry/height and the synchronized `48 kHz` pouring acoustics, rank all 7 clips (`Clip 1` through `Clip 7`) in **strictly ascending order of liquid fill fraction $\alpha$ (percentage of vessel height filled with water) at the end of each clip** — from the **least full (lowest fill percentage)** to the **most full (highest fill percentage)**.
+## Output Format
 
 Write your final answer to `/workspace/answer.json` as a JSON object with a single key `"ascending_fill_fraction_order"` containing a permutation of all 7 clip labels:
 
@@ -37,7 +45,7 @@ Write your final answer to `/workspace/answer.json` as a JSON object with a sing
 }
 ```
 
-Requirements:
+## Scoring
 
 - Binary pass/fail (`1` or `0`): reward is `1` if and only if all 7 clips match the exact verified ascending fill-fraction order (`7/7` exact match).
 - Continuous diagnostics (`exact_positions`, `kendall_tau`, `spearman_rho`) are recorded in `/logs/verifier/report.json`.

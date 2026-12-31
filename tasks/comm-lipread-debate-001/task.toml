@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/comm-lipread-debate-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent fast-paced Mandarin Chinese lip reading from public debate"
 keywords = ["vle", "superhuman-vision", "lip-reading", "mandarin", "debate", "comm"]
 

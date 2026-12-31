@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-photoelastic-stress-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Ordering 8 shuffled crossed-polarizer photoelastic macro samples of a V-notched beam by strictly ascending applied bending load"
 keywords = ["vle", "photoelasticity", "birefringence", "stress-concentration", "physical-sciences", "D01", "phys"]
 

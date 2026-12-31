@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/music-pen-click-song-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Identify a tune from silent pen-button presses"
 keywords = ["vle", "superhuman-vision", "silent-percussion", "song-identification", "music"]
 

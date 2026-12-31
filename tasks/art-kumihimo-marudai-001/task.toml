@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-kumihimo-marudai-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match ten silent overhead Japanese Marudai silk kumihimo braiding videos (where the emerging cord forms straight downward inside the dark central wooden hole) injectively into eighteen standardized grayscale finished cord patches (ten true unedited reveals plus eight same-creator decoys)."
 keywords = ["vle", "superhuman-vision", "hyper-capacity", "kumihimo", "marudai", "braid-topology", "injection", "art"]
 

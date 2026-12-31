@@ -1,8 +1,12 @@
-# Match and calibrate ten spatial recordings
+## Task
+
+**Match and calibrate ten spatial recordings**
 
 Match each silent video to a different WAV from the same recording and find where the video starts in that WAV. Recover the camera window for each video and the 3D microphone orientation for each room. For each match, report the first bell onset and the directions of both the bell and the concurrent fan in the **room panorama frame**, including the source outside the video frame.
 
-## Recordings
+## Inputs
+
+### Recordings
 
 Use the files in `/workspace/assets/`:
 
@@ -12,7 +16,9 @@ Use the files in `/workspace/assets/`:
 
 During concurrent bell and fan activity, one of these two sources is in the video window. The other is off-screen: its tracked center is at least 25° beyond a horizontal or vertical boundary in panorama coordinates. The visible center of an object need not coincide with its tracked sound source. Other sounds may overlap the targets.
 
-## Timing and source directions
+## Requirements
+
+### Timing and source directions
 
 Both times are in seconds from the **start of the matched WAV**:
 
@@ -21,7 +27,7 @@ Both times are in seconds from the **start of the matched WAV**:
 
 For each of `bell` and `fan`, report the direction of the mean of that source's optically tracked unit vectors over all 100 ms ticks in the **entire matched WAV** when both sources are active. Directions point toward the source. The panorama axes are +X forward, +Y left and +Z up. Azimuth increases from +X toward +Y; elevation is positive above the horizontal. Report `azimuth_deg` in `(−180, 180]` (use +180 at the seam) and `elevation_deg` in `[−90, 90]`.
 
-## Camera window
+### Camera window
 
 Each room has a 1920 × 960 equirectangular panorama. Coordinates start at the upper-left edge, increase rightward and downward, and wrap horizontally every 1920 pixels. Panorama pixel `(i, j)` has center `(i + 0.5, j + 0.5)`. At panorama coordinates `(x, y)`, azimuth is `180 − 360x/1920` and elevation is `90 − 180y/960`, in degrees.
 
@@ -31,7 +37,7 @@ Each video uses one fixed rectangular window, rescaled equally on both axes and 
 - `crop_x0` and `crop_y0`, the upper-left edge of the unmirrored window in the **full panorama**, not the reference strip. Require `0 ≤ crop_x0 < 1920` and `0 ≤ crop_y0 ≤ 960 − 192/s` using the submitted scale. The center of pixel `(u, v)` in the unmirrored video maps to `(crop_x0 + (u + 0.5)/s, crop_y0 + (v + 0.5)/s)` in the panorama.
 - `video_hflipped`, a JSON boolean that is `true` if the delivered video was mirrored.
 
-## Microphone orientation
+### Microphone orientation
 
 The WAV channel order is ACN/SN3D `[W, Y_obs, Z_obs, X_obs]`. Each room has one fixed, unknown proper 3D rotation `R`, shared by all recordings in that room. Report `R` under `room_mic_rotation_matrix` as an array of three rows of three numbers each. It maps **microphone to panorama** coordinates, with Cartesian components in **X, Y, Z** order and vectors treated as columns:
 
@@ -41,7 +47,7 @@ The WAV channel order is ACN/SN3D `[W, Y_obs, Z_obs, X_obs]`. Each room has one 
 
 This relation applies to the first-order components before dither and PCM requantization. The omnidirectional channel `W` is unchanged.
 
-## Submission
+## Output Format
 
 Write one UTF-8 JSON object to `/workspace/answer.json` as a regular file, not a symlink, at most 1 MiB (1,048,576 bytes). Replace the placeholders below. Include both rooms and **all ten** video basenames, each with exactly the fields shown. Use distinct WAV basenames and omit unused WAVs. Do not include extra, blank, duplicate or whitespace-padded keys. All numbers must be finite JSON numbers, not strings or booleans.
 

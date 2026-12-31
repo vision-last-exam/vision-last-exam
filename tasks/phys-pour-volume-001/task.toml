@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/phys-pour-volume-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Silent visual liquid flow-rate integration and hidden poured water mass estimation"
 keywords = ["vle", "superhuman-vision", "fluid-mechanics", "flow-rate-integration", "mass-estimation", "phys"]
 

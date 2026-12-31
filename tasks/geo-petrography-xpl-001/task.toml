@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/geo-petrography-xpl-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Cross-polarized (XPL) microscope eyepiece localization and stage-rotation recovery against plane-polarized (PPL) rock thin-section overviews"
 keywords = ["vle", "superhuman-vision", "geology", "petrography", "birefringence", "cross-polarized", "cross-modal-registration", "D05", "geo"]
 

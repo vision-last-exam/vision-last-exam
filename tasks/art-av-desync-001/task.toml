@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/art-av-desync-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Sub-second audiovisual desynchronization calibration (exact signed millisecond audio offset) across 6 studio-lit mechanical keystroke clips in a single unified video"
 keywords = ["vle", "superhuman-vision", "video-audio", "av-desync", "temporal-alignment", "art"]
 

@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/bio-watermelon-ripeness-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Audio-visual ripeness classification of 6 field watermelons from synchronized hand-tap kinematics and acoustic cavity resonance"
 keywords = ["vle", "superhuman-vision", "agri-food", "watermelon", "ripeness", "video-audio", "D03", "bio"]
 

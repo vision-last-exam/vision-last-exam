@@ -6,7 +6,7 @@ artifacts = [
 
 [task]
 name = "vle/ind-av-lathe-sync-001"
-version = "0.1.0"
+version = "0.2.0"
 description = "Match 6 silent real-camera industrial lathe/machining workshop videos to their 6 shuffled native 44.1 kHz audio recordings via temporal spindle and tool-contact synchronization."
 keywords = ["audio-visual", "machining", "lathe", "cross-modal-sync", "industrial", "ind"]
 
