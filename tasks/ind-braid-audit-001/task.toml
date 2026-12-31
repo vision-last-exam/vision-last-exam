@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-braid-audit-001"
+version = "0.20.0"
+description = "Recover the primary program of a 32-tow tension controller from scrambled dual-face braid scans and an interferometric diagnostic of the reversing switches."
+keywords = ["vle", "vision", "ind", "textile-inspection", "polarimetry", "occlusion", "braid", "state-tracking"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Original controlled simulation"
+source_id = "bridge-braid-v20, authoring/generate.py"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 181
+image_resolution = "664x664, 1656x1656"
+reward_rule = "Reward 1 requires a valid primary record with all 5,504 program signs correct in course and entry order. Any other result scores 0."
+
+[agent]
+timeout_sec = 1500
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
