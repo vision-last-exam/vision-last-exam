@@ -1,0 +1,16 @@
+geo-runoff-gauge-001: third-party material
+
+Aerial photographs (environment/assets/A.jpg to E.jpg, authoring/evidence/): National Agriculture
+Imagery Program (NAIP), 2024. Credit: U.S. Department of Agriculture, Farm Production and
+Conservation Business Center. Public domain; terms at
+https://www.fpacbc.usda.gov/geospatial-services/customer-services
+Changes: brought to 1 m per pixel, cut out and turned, saved without metadata under neutral names.
+The tiles are listed in authoring/areas.csv.
+
+Reference outlines (tests/gt.json, solution/solve.sh): computed from elevation data of the 3D
+Elevation Program (3DEP). Data available from U.S. Geological Survey, National Geospatial Program.
+Public domain; terms at
+https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+The outlines, streams and shaded surfaces in authoring/evidence/ come from the same elevation data.
+
+Neither agency endorses this task.
