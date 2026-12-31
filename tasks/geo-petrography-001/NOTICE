@@ -1,0 +1,19 @@
+Third-party material in geo-petrography-001
+
+Registered Angular Mineral Segmentation Dataset, v1.0.0
+Jiashun Zhu (annotation) and Jie Yang (supervision)
+https://zenodo.org/records/21704195
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The registered dataset is derived from the Photomicrograph dataset of
+rocks for petrology teaching in Nanjing University by Wen Lai, Jingxin
+Jiang, Jiansheng Qiu, Jinhai Yu and Xiumian Hu.
+https://doi.org/10.11922/sciencedb.j00001.00097
+
+Eight registered photographs from Charnockite-2 and Amphibolite-Schist-3
+in the validation split are renamed without changing the JPEG bytes.
+Original view indices 1, 2, 4 and 6 correspond to task indices 0 to 3.
+The two palette masks supply mineral IDs for the new sparse seed images
+and the sampled, interior-only scoring maps. The full source masks are
+excluded. See solution/derivation.md for source hashes and seed records.

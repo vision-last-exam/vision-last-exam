@@ -1,0 +1,23 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": false,
+  "docker_networks": [],
+  "instruction_sha256": "d8b863ee5cf8f018d9c95829548be9dc4f51d928413a223d02f2ab92e02acaba",
+  "task": "geo-petrography-001",
+  "commit_tested": "74fad8cbd987e2cfb559434fb82a259946459740",
+  "harbor_version": "0.31.0",
+  "harbor_task_checksum": "49a6b97e3b8b7295c14d9d958fbdf7f8ffdd257a18637fca71d8b18c6296ee03",
+  "harbor_lock_digest": "sha256:45f5a9ba92cdb5546fb66435387272b0d5c09935f75a99df53b3c294b713c096",
+  "environment": "docker",
+  "trials": 1,
+  "max_retries": 0,
+  "started_at": "2026-12-27T09:13:16.639346Z",
+  "finished_at": "2026-12-27T09:28:32.204115Z",
+  "agent_exit_code": 0,
+  "agent_tool_calls_completed": 96,
+  "exception_info": null,
+  "reward": 0,
+  "answer_sha256": "e372289a35571b397ee8ced947ab3776575e8579f71a092b09f6b8f1520f58ae",
+  "report_sha256": "c7a3b4f1abf488f77b2a40c058617838fb082869f62806e712cad7a0d9719528"
+}
