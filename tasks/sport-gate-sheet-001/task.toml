@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/sport-gate-sheet-001"
+version = "0.3.0"
+description = "Restore both axes of an anonymous gyro log by matching an eight-lap FPV race video to real gate passages."
+keywords = ["vle", "sport", "hyper-capacity", "drone-racing", "course", "lap-order"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "GitHub / TII Racing"
+source_id = "tii-racing/drone-racing-dataset v3.0.0, piloted/flight-13p-trackRATM, separate calibration on flight-14p-trackRATM"
+source_license = "CC-BY-4.0"
+face_policy = "public_video_exception"
+audio_removed = true
+video_resolution = "640x480"
+video_fps = 120
+video_duration_sec = 44.616667
+reward_rule = "Exact agreement on both permutations of the original measurement sheet. Rows in lap order, columns in gate order. Any other result scores zero."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 90
+environment_mode = "shared"
+user = "root"
