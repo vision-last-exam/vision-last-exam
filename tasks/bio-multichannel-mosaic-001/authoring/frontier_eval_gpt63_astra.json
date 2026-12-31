@@ -1,0 +1,23 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (strictly airgapped Docker with network_mode=no-network + egress firewall, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "high",
+  "web_search": "disabled",
+  "airgapped": true,
+  "valid_format": true,
+  "bijective_slots": true,
+  "cell_correct_count": 1,
+  "full_pose_correct_count": 1,
+  "min_matched_required": 36,
+  "total": 45,
+  "continuous_score": 0.022222,
+  "binary_reward": 0,
+  "usage": {
+    "agent_steps": 241,
+    "runtime_sec": 3701,
+    "input_tokens": 33760300,
+    "cached_input_tokens": 25874277,
+    "output_tokens": 83215
+  },
+  "attribution": "Across 241 steps (61.7 min, 33.76M input tokens), airgapped gpt-6.3-astra produced a valid 45-slot bijection onto ({B1, B2, B3} x {0..3} x {0..3}) \\ seeds, but scored only 1/45 full pose (1/45 cell placement, 2.22% < 36/45 -> binary reward = 0) due to global error cascading across 3 boards, 16-px blind kerfs, and aperiodic proper 3-coloring orthogonal channel stripping."
+}

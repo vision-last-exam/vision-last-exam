@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-multichannel-mosaic-001"
+version = "0.1.0"
+description = "Borderless 45-tile D4 dihedral mosaic reconstruction across three 4x4 fluorescence microscopy grids from single (0,0) corner seeds across 16-px blind kerfs and orthogonal single-channel stripping"
+keywords = ["vle", "superhuman-vision", "biology", "microscopy", "jigsaw", "cross-channel", "hyper-capacity", "D03", "bio"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "broad_cpg"
+source_id = "cpg0010-caie-drugresponse/BBBC021v1"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 48
+image_resolution = "224x224"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 45 shuffled single-channel D4-transformed tiles form a strict bijection onto ({B1, B2, B3} x {0..3} x {0..3}) \\ {(B1,0,0), (B2,0,0), (B3,0,0)} and at least 36 of 45 tiles simultaneously match exact board_id, row, col, mirrored, and rot_cw_deg"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

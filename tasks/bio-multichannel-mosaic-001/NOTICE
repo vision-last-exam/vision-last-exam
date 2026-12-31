@@ -1,0 +1,10 @@
+Data Provenance, Processing, License Grant, and Attribution Notice
+
+The fluorescence microscopy images in this task are derived from Broad Institute BBBC021v1 (uncompressed 16-bit MCF-7 compound-profiling micrographs stained for DNA/DAPI, beta-tubulin, and F-actin), distributed in the Broad Institute Cell Painting Gallery as dataset `cpg0010-caie-drugresponse`:
+- Primary dataset page: https://bbbc.broadinstitute.org/BBBC021
+- Cell Painting Gallery entry (`cpg0010-caie-drugresponse`): https://github.com/broadinstitute/cellpainting-gallery#complete-datasets
+- Applicable redistribution license grant (`CC0-1.0`): https://github.com/broadinstitute/cellpainting-gallery/blob/main/LICENSE ("All data within the Cell Painting Gallery is released with a CC0 1.0 Universal (CC0 1.0) license.")
+- Citations: Caie et al., Molecular Cancer Therapeutics 9(6), 1913–1926 (2010); Ljosa et al., Nature Methods 9(7), 637 (2012); Weisbart et al., Nature Methods 21, 1775–1777 (2024).
+- Modifications applied for this benchmark task:
+  1. Selected top high-confluency 16-bit uncompressed TIFF fields (R=F-actin, G=beta-tubulin, B=DAPI) across three independent plates (`Week3_25421`, `Week4_27801`, `Week3_25681`), applied sigma=1.20 optical low-pass filtering to suppress sensor readout harmonics, and cropped three `960x960` (`4x4` cells of `240x240`) fields.
+  2. Trimmed `8 px` per side (`16 px` inter-tile blind kerf) to form `224x224` patches, retained `(0, 0)` on each board as an upright RGB corner seed (`B1_seed_r0c0.png`–`B3_seed_r0c0.png`), stripped the remaining 45 free patches to single orthogonal channels via aperiodic proper 3-coloring with verified cross-kerf cellular border activity on all 72 internal edges, and applied independent per-tile normalization, random `D_4` dihedral transforms, and shuffling.

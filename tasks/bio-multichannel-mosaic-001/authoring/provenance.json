@@ -1,0 +1,50 @@
+{
+  "dataset": "Broad Institute BBBC021v1 (Cell Painting Gallery cpg0010-caie-drugresponse)",
+  "url": "https://bbbc.broadinstitute.org/BBBC021",
+  "license": "CC0-1.0 (Public Domain)",
+  "citation": "Caie et al., Mol Cancer Ther 9(6):1913-1926 (2010); Ljosa et al., Nat Methods 9(7):637 (2012)",
+  "processing_rule": "Deterministic selection of top 3 high-confluency MCF-7 960x960 FOVs across distinct plates (min cell coverage >= 0.50, min DAPI nuclear coverage >= 0.12), sigma=1.20 optical low-pass suppressing CCD readout harmonics, 4x4 grid of 240x240 cells trimmed by 8 px/side (16-px blind kerf, 224x224 tiles), upright RGB (0,0) seeds, aperiodic proper 3-coloring maximizing cross-kerf cellular border activity, independent per-tile percentile normalization + dither, random D4 transform + shuffle.",
+  "channel_counts": {
+    "F-Actin (R)": 21,
+    "Tubulin (G)": 17,
+    "DAPI (B)": 7
+  },
+  "boards": [
+    {
+      "board_id": "B1",
+      "plate": "Week3_25421",
+      "source_fov": "Week3_25421__Week3_290607_F05_s1",
+      "grid_hw": [
+        4,
+        4
+      ],
+      "cell_pitch_px": 240,
+      "trim_px": 8,
+      "tile_px": 224
+    },
+    {
+      "board_id": "B2",
+      "plate": "Week4_27801",
+      "source_fov": "Week4_27801__G05_s3",
+      "grid_hw": [
+        4,
+        4
+      ],
+      "cell_pitch_px": 240,
+      "trim_px": 8,
+      "tile_px": 224
+    },
+    {
+      "board_id": "B3",
+      "plate": "Week3_25681",
+      "source_fov": "Week3_25681__Week3_290607_E04_s1",
+      "grid_hw": [
+        4,
+        4
+      ],
+      "cell_pitch_px": 240,
+      "trim_px": 8,
+      "tile_px": 224
+    }
+  ]
+}

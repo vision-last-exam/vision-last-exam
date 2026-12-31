@@ -1,0 +1,31 @@
+{
+  "total_free_tiles": 45,
+  "min_matched_required": 36,
+  "kerf_px": 16,
+  "solvability_continuity_proof": {
+    "internal_grid_edges_verified": "72/72 edges across B1-B3 have active cellular morphology on both facing 14-px borders",
+    "min_edge_border_active_fraction": 0.1084,
+    "median_edge_border_active_fraction": 0.7457,
+    "max_non_identity_d4_self_zncc": 0.5345
+  },
+  "baselines": {
+    "0_image_random_bijection_prior": {
+      "expected_full_pose": 0.125,
+      "total": 45,
+      "reward": 0
+    },
+    "greedy_bfs_extrapolated_envelope": {
+      "cell_correct": 2,
+      "full_pose_correct": 0,
+      "total": 45,
+      "reward": 0
+    },
+    "global_qap_simulated_annealing_80k": {
+      "best_energy": 42.1159,
+      "cell_correct": 1,
+      "full_pose_correct": 0,
+      "total": 45,
+      "reward": 0
+    }
+  }
+}
