@@ -1,0 +1,18 @@
+IndEgo, a Dataset of Industrial Scenarios and Collaborative Work for
+Egocentric Assistants (NeurIPS 2025 Datasets and Benchmarks Track)
+Vivek Chavan, Yasmina Imgrund, Tung Dao, Sanwantri Bai, Bosong Wang,
+Ze Lu, Oliver Heimann and Jörg Krüger
+https://neurips.cc/virtual/2025/poster/121501
+
+The media in environment/assets are excerpts from Fraunhofer IPK's
+IndEgo collection. CC BY 4.0 applies to these media.
+https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/datasets/FraunhoferIPK/IndEgo/blob/c822468b5e0c9c42ebbf2939d3be936c2b203704/README.md
+
+Source
+https://huggingface.co/datasets/FraunhoferIPK/IndEgo/blob/c822468b5e0c9c42ebbf2939d3be936c2b203704/1_Disassembly/mp4_480/User_17_User_2_412_1510_1_480.mp4
+https://huggingface.co/datasets/FraunhoferIPK/IndEgo/blob/c822468b5e0c9c42ebbf2939d3be936c2b203704/1_Disassembly/mp4_480/User_2_User_17_412_1510_1_480.mp4
+
+Changes include time selection, fixed spatial crops for privacy, metadata
+removal, video re-encoding and separate mono PCM audio resampled at 16 kHz.
+No endorsement by the original authors is implied.

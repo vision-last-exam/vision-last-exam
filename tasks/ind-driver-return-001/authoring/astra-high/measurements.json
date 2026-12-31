@@ -1,0 +1,33 @@
+{
+  "input_hashes": {
+    "instruction.md": "c1e1cec041209e35e606feae2e3d4675b55d5a51b050f2e07f717a559713a8f8",
+    "workspace/loosen.mp4": "bd95b1a6cbcd8cfce8534ad2e9736c9123aae5299ed503724d4abdaef96b8919",
+    "workspace/loosen.wav": "e5b09a06369ba6aff6e6a33c88170eb468325bcf30694ec75c5c303e157ba4f0",
+    "workspace/tighten.mp4": "17ac5b858ae1cf7da914f346504b29a429e9f51bbebbea9eaf6adfe3648783ee",
+    "workspace/tighten.wav": "8906bbbde283aa4c2d7334b35ec13070ec723d0c6051ef36edcd3e6a43d47872"
+  },
+  "self_evaluation": [
+    {
+      "attempt": "primary",
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "network": "none",
+      "web_search": 0,
+      "code": true,
+      "shell_calls": 18,
+      "seconds": 95.28,
+      "score": 1.0,
+      "result": {
+        "total": 4,
+        "correct": 4,
+        "errors": [],
+        "extra": 0,
+        "edit_distance": 0,
+        "invalid": false,
+        "reward": 1
+      },
+      "answer_sha256": "99486d03de130f60fd3758ce00a0e88ff3eb161bba9cb6a3389c0f8ee6581695",
+      "replay_same_bytes": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/ind-driver-return-001"
+version = "1.1.0"
+description = "Follow eight tabletop holes across a move and recover the order of powered work."
+keywords = ["assembly", "motor sound", "first-person video", "occlusion", "cross-view tracking"]
+
+[metadata]
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+audio_removed = false
+face_policy = "strict_zero_face"
+source_platform = "Hugging Face"
+source_id = "FraunhoferIPK/IndEgo, 1_Disassembly, User_2_User_17_412_1510_1_480 and User_17_User_2_412_1510_1_480"
+source_license = "CC BY 4.0"
+reward_rule = "Exact ordered sequence of hole labels"
+video_fps = 10
+video_resolution = "380x256"
+video_duration_sec = 112.3
+
+[agent]
+timeout_sec = 7200
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
