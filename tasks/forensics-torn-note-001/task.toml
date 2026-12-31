@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/forensics-torn-note-001"
+version = "0.1.0"
+description = "Recover a handwritten line from a photograph of torn paper fragments."
+keywords = ["vle", "superhuman-vision", "forensics", "handwriting", "document-examination", "D12"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Contributor-supplied photograph"
+source_id = "torn-note-12e176067b8d2d75"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "1279x1706"
+reward_rule = "binary pass/fail {0, 1}: exact whole line after NFKC and case folding, ignoring whitespace and Unicode punctuation"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
