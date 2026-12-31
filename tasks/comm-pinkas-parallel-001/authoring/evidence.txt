@@ -1,0 +1,3 @@
+coordinates top (6, 13) (13, 5) strictly better pairs 141635 / 427318
+texture top (8, 27) (24, 46) strictly better pairs 372376 / 427318
+ink profile top (8, 27) (25, 1) strictly better pairs 349211 / 427318

@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-pinkas-parallel-001"
+version = "1.0.0"
+description = "Locate the longest cross-page parallel in a multi-hand communal register"
+keywords = ["vle", "comm", "D11", "Hebrew manuscript collation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.3569694"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "One unordered pair of registered line addresses, exact"
+image_count = 27
+image_resolution = "1043x1527, 1079x720, 1100x1478, 1170x1972, 120x73, 1224x1431, 1231x2101, 1239x1042, 1305x2141, 1323x2203, 1349x1254, 1351x2213, 1377x2273, 1381x2033, 1393x2008, 1406x2334, 1412x2067, 1417x2204, 1417x786, 1433x2281, 1445x2211, 1456x2204, 1493x2188, 1493x2245, 1516x2190, 1529x2094, 997x1449"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
