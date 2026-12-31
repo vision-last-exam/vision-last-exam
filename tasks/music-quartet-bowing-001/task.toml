@@ -1,0 +1,42 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/music-quartet-bowing-001"
+version = "1.0.0"
+description = "Injectively match 8 silent 3.00 s wide-stage string quartet video clips (cropped 1280x576, 30 fps container / ~25 fps native cadence) from a single classical movement into 24 shuffled, exact-size mono (-16 LUFS) 44.1 kHz string quartet audio excerpts including 16 interleaved same-movement hard decoys."
+keywords = [
+    "string-quartet",
+    "audio-visual-matching",
+    "bowing-kinematics",
+    "chamber-music",
+    "cross-modal-injection",
+]
+
+[metadata]
+domain = "D09 Music & Acoustics"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+face_policy = "public_video_exception"
+audio_removed = false
+video_resolution = "1280x576"
+video_fps = 30
+video_duration_sec = 3.0
+source_platform = "Wikimedia Commons (YouTube CC-BY mirror)"
+source_id = "The Danish String Quartet — Haydn Op. 54 No. 2 (CC BY 3.0)"
+source_license = "CC-BY-3.0 (see NOTICE)"
+reward_rule = "binary exact-all: reward = 1 iff /workspace/answer.json contains exactly {\"matches\": {...}} mapping all 8 video_01.mp4..video_08.mp4 keys injectively to their exact ground-truth audio_A.wav..audio_X.wav candidates (no duplicates, no missing or extra keys, no non-standard JSON constants or whitespace-colliding keys); otherwise 0"
+
+[agent]
+timeout_sec = 5400
+
+[verifier]
+timeout_sec = 120
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+network_mode = "public"
+workdir = "/workspace"
