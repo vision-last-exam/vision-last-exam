@@ -1,0 +1,379 @@
+{
+  "task_id": "ind-cycloid-linkage-001",
+  "matches": {
+    "clip_01": "curve_K",
+    "clip_02": "curve_D",
+    "clip_03": "curve_P",
+    "clip_04": "curve_G",
+    "clip_05": "curve_B",
+    "clip_06": "curve_N",
+    "clip_07": "curve_I",
+    "clip_08": "curve_E",
+    "clip_09": "curve_R",
+    "clip_10": "curve_L"
+  },
+  "valid_curves": [
+    "curve_A",
+    "curve_B",
+    "curve_C",
+    "curve_D",
+    "curve_E",
+    "curve_F",
+    "curve_G",
+    "curve_H",
+    "curve_I",
+    "curve_J",
+    "curve_K",
+    "curve_L",
+    "curve_M",
+    "curve_N",
+    "curve_O",
+    "curve_P",
+    "curve_Q",
+    "curve_R"
+  ],
+  "clips": {
+    "clip_01": {
+      "answer": "curve_K",
+      "symmetry_cluster": "k5",
+      "video_title": "Cycloid STEAM 02",
+      "youtube_id": "DiE9PbNEG5A",
+      "source_url": "https://www.youtube.com/watch?v=DiE9PbNEG5A",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        13.5,
+        35.0
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 211.0,
+      "curve_crop_circle": {
+        "cx": 586,
+        "cy": 352,
+        "R": 336,
+        "r_mask_frac": 0.92
+      },
+      "kinematic_cue": "STEAM edition: 37-tooth blue eccentric drive gear + 48-tooth green gear with fixed fulcrum -> 5-fold dense folded-ribbon rosette (minimal 1-gear tooth-swap pair vs clip_09's 50T green gear yielding k=6).",
+      "proof_file": "clip_01_reveal.jpg"
+    },
+    "clip_02": {
+      "answer": "curve_D",
+      "symmetry_cluster": "k3",
+      "video_title": "Center Gear Setup",
+      "youtube_id": "1LSHITituS0",
+      "source_url": "https://www.youtube.com/watch?v=1LSHITituS0",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        394.0,
+        434.5
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 0.05,
+      "curve_crop_circle": {
+        "cx": 304,
+        "cy": 247,
+        "R": 244,
+        "r_mask_frac": 0.905
+      },
+      "kinematic_cue": "Classic Birch: orbiting center gear mounted inside turntable + upper drive gears -> 3-fold wide-span knotted trefoil spanning near full turntable diameter (confirmed both in unedited 0.05s finished preview and end-of-run 669s reveal).",
+      "proof_file": "clip_02_reveal.jpg"
+    },
+    "clip_03": {
+      "answer": "curve_P",
+      "symmetry_cluster": "k11",
+      "video_title": "Cycloid STEAM 08 (Setup 1)",
+      "youtube_id": "RA9adp_V7vE",
+      "source_url": "https://www.youtube.com/watch?v=RA9adp_V7vE",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        66.0,
+        82.4
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 115.0,
+      "curve_crop_circle": {
+        "cx": 566,
+        "cy": 360,
+        "R": 340,
+        "r_mask_frac": 0.92
+      },
+      "kinematic_cue": "STEAM edition: 41-tooth blue crank gear + white gear train + short lever stroke -> compact 11-fold tight inner-ring floral rosette (shares exact k=11 symmetry with decoy curve_H from Setup 2, distinguished by tighter radial envelope and open circular core).",
+      "proof_file": "clip_03_reveal.jpg"
+    },
+    "clip_04": {
+      "answer": "curve_G",
+      "symmetry_cluster": "k3",
+      "video_title": "Moving Fulcrum",
+      "youtube_id": "LxapR3YIozQ",
+      "source_url": "https://www.youtube.com/watch?v=LxapR3YIozQ",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        161.0,
+        175.8
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 0.05,
+      "curve_crop_circle": {
+        "cx": 298,
+        "cy": 238,
+        "R": 226,
+        "r_mask_frac": 0.9
+      },
+      "kinematic_cue": "Classic Birch: large left gear-driven moving fulcrum + right crank gear -> wide 3-sided curved Reuleaux-triangle braided ribbon spanning ~85% turntable diameter (direct minimal pair vs compact pinched-corner decoy curve_F).",
+      "proof_file": "clip_04_reveal.jpg"
+    },
+    "clip_05": {
+      "answer": "curve_B",
+      "symmetry_cluster": "k5",
+      "video_title": "Cycloid STEAM 07",
+      "youtube_id": "adm98bJJPxI",
+      "source_url": "https://www.youtube.com/watch?v=adm98bJJPxI",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        36.0,
+        54.0
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 141.0,
+      "curve_crop_circle": {
+        "cx": 594,
+        "cy": 388,
+        "R": 330,
+        "r_mask_frac": 0.9
+      },
+      "kinematic_cue": "STEAM edition: 75-tooth turntable coupled to 60-tooth green moving-fulcrum gear + long eccentric throw -> wide 5-fold open-petal looping star with five large hollow outer circles (distinguished from folded-ribbon k=5 curve_K and lattice k=5 curve_N).",
+      "proof_file": "clip_05_reveal.jpg"
+    },
+    "clip_06": {
+      "answer": "curve_N",
+      "symmetry_cluster": "k5",
+      "video_title": "Fulcrum on Rod 628",
+      "youtube_id": "EhKuFq8lKYE",
+      "source_url": "https://www.youtube.com/watch?v=EhKuFq8lKYE",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        6.5,
+        13.5
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 0.05,
+      "curve_crop_circle": {
+        "cx": 306,
+        "cy": 242,
+        "R": 226,
+        "r_mask_frac": 0.92
+      },
+      "kinematic_cue": "Classic Birch: secondary linkage rod driving a moving fulcrum directly along the primary slotted rod -> 5-fold dense interwoven multi-loop lattice rosette filling ~80% of turntable radius.",
+      "proof_file": "clip_06_reveal.jpg"
+    },
+    "clip_07": {
+      "answer": "curve_I",
+      "symmetry_cluster": "k3",
+      "video_title": "Cycloid STEAM 05",
+      "youtube_id": "lvevx-bEJq8",
+      "source_url": "https://www.youtube.com/watch?v=lvevx-bEJq8",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        40.0,
+        55.5
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 176.0,
+      "curve_crop_circle": {
+        "cx": 562,
+        "cy": 368,
+        "R": 306,
+        "r_mask_frac": 0.92
+      },
+      "kinematic_cue": "STEAM edition: 41-tooth blue + 48-tooth green gear train with centered T-arm offset -> 3-fold wide-center asymmetric trefoil (minimal triplet with clip_10 curve_L and decoy curve_A using identical 41+48 gears but distinct T-arm/pin leverage).",
+      "proof_file": "clip_07_reveal.jpg"
+    },
+    "clip_08": {
+      "answer": "curve_E",
+      "symmetry_cluster": "k3",
+      "video_title": "LEAFpdx 633",
+      "youtube_id": "I-v5NkgjH8w",
+      "source_url": "https://www.youtube.com/watch?v=I-v5NkgjH8w",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        7.0,
+        14.4
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 0.05,
+      "curve_crop_circle": {
+        "cx": 298,
+        "cy": 235,
+        "R": 186,
+        "r_mask_frac": 0.93
+      },
+      "kinematic_cue": "Classic Birch: right-side stacked compound drive gear + far-left fixed fulcrum -> 3-fold 6-alternating-petal star (3 rounded loops alternating with 3 sharp pointed cusp-loops around an open hexagonal core).",
+      "proof_file": "clip_08_reveal.jpg"
+    },
+    "clip_09": {
+      "answer": "curve_R",
+      "symmetry_cluster": "k6",
+      "video_title": "Cycloid STEAM 03",
+      "youtube_id": "Z-hpFpJ2i6E",
+      "source_url": "https://www.youtube.com/watch?v=Z-hpFpJ2i6E",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        118.0,
+        137.4
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 380.0,
+      "curve_crop_circle": {
+        "cx": 592,
+        "cy": 364,
+        "R": 336,
+        "r_mask_frac": 0.9
+      },
+      "kinematic_cue": "STEAM edition: 37-tooth blue + 50-tooth green gear train (single 2-tooth swap vs clip_01's 48T green gear) -> 6-fold dense folded-ribbon rosette (distinguished from k=6 decoys curve_J open starburst and curve_Q braided rosette).",
+      "proof_file": "clip_09_reveal.jpg"
+    },
+    "clip_10": {
+      "answer": "curve_L",
+      "symmetry_cluster": "k3",
+      "video_title": "Cycloid STEAM 06 (Setup 2)",
+      "youtube_id": "sbJfMWRv0yc",
+      "source_url": "https://www.youtube.com/watch?v=sbJfMWRv0yc",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "setup_window_sec": [
+        150.0,
+        169.2
+      ],
+      "encoded_frames": 72,
+      "reveal_timestamp_sec": 310.0,
+      "curve_crop_circle": {
+        "cx": 562,
+        "cy": 356,
+        "R": 316,
+        "r_mask_frac": 0.92
+      },
+      "kinematic_cue": "STEAM edition: 41-tooth blue + 48-tooth green gear train with shortened T-arm offset -> compact pinched-core 3-fold trefoil (tighter radial span than clip_07 curve_I and narrower lobe overlap than decoy curve_A from Setup 1 of same machine).",
+      "proof_file": "clip_10_reveal.jpg"
+    }
+  },
+  "decoys": {
+    "curve_A": {
+      "symmetry_cluster": "k3",
+      "video_title": "Cycloid STEAM 06 (Setup 1)",
+      "youtube_id": "sbJfMWRv0yc",
+      "source_url": "https://www.youtube.com/watch?v=sbJfMWRv0yc",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 129.8,
+      "curve_crop_circle": {
+        "cx": 607,
+        "cy": 401,
+        "R": 258,
+        "r_mask_frac": 0.92
+      },
+      "description": "Unused hard decoy: 3rd distinct 3-lobe trefoil from same 41B+48G gear train as clip_07 & clip_10 (wider triangular central overlap)."
+    },
+    "curve_C": {
+      "symmetry_cluster": "k5",
+      "video_title": "Cycloid Patterns Showcase",
+      "youtube_id": "jnjOsyv7MRk",
+      "source_url": "https://www.youtube.com/watch?v=jnjOsyv7MRk",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 42.0,
+      "curve_crop_circle": {
+        "cx": 318,
+        "cy": 235,
+        "R": 248,
+        "r_mask_frac": 0.92
+      },
+      "description": "Unused hard decoy: 5-fold toroidal woven ring with open pentagonal center (hard k=5 sibling to clip_01/05/06)."
+    },
+    "curve_F": {
+      "symmetry_cluster": "k3",
+      "video_title": "Moving Fulcrum 2",
+      "youtube_id": "KyqvNGxWmn8",
+      "source_url": "https://www.youtube.com/watch?v=KyqvNGxWmn8",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 0.0,
+      "curve_crop_circle": {
+        "cx": 328,
+        "cy": 233,
+        "R": 220,
+        "r_mask_frac": 0.83
+      },
+      "description": "Unused hard decoy: compact pinched-corner 3-sided moving-fulcrum triangular ribbon (direct minimal pair to clip_04 curve_G)."
+    },
+    "curve_H": {
+      "symmetry_cluster": "k11",
+      "video_title": "Cycloid STEAM 08 (Setup 2)",
+      "youtube_id": "RA9adp_V7vE",
+      "source_url": "https://www.youtube.com/watch?v=RA9adp_V7vE",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 260.0,
+      "curve_crop_circle": {
+        "cx": 585,
+        "cy": 369,
+        "R": 334,
+        "r_mask_frac": 0.92
+      },
+      "description": "Unused hard decoy: 11-fold open-petal spiral-center floral rosette from Setup 2 of STEAM08 (exact k=11 sibling to clip_03 curve_P)."
+    },
+    "curve_J": {
+      "symmetry_cluster": "k6",
+      "video_title": "Cycloid Patterns Showcase",
+      "youtube_id": "jnjOsyv7MRk",
+      "source_url": "https://www.youtube.com/watch?v=jnjOsyv7MRk",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 59.0,
+      "curve_crop_circle": {
+        "cx": 311,
+        "cy": 234,
+        "R": 244,
+        "r_mask_frac": 0.93
+      },
+      "description": "Unused hard decoy: 6-fold open-center starburst rosette (hard k=6 sibling to clip_09 curve_R)."
+    },
+    "curve_M": {
+      "symmetry_cluster": "k3",
+      "video_title": "LEAFpdx 637",
+      "youtube_id": "o_ZIVYtj1jc",
+      "source_url": "https://www.youtube.com/watch?v=o_ZIVYtj1jc",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 0.0,
+      "curve_crop_circle": {
+        "cx": 290,
+        "cy": 242,
+        "R": 200,
+        "r_mask_frac": 0.92
+      },
+      "description": "Unused hard decoy: slim outward-pinched 3-fold trefoil knot (hard k=3 sibling to clip_02 curve_D & clip_08 curve_E)."
+    },
+    "curve_O": {
+      "symmetry_cluster": "k5",
+      "video_title": "Cycloid Patterns Showcase",
+      "youtube_id": "jnjOsyv7MRk",
+      "source_url": "https://www.youtube.com/watch?v=jnjOsyv7MRk",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 67.0,
+      "curve_crop_circle": {
+        "cx": 330,
+        "cy": 238,
+        "R": 242,
+        "r_mask_frac": 0.89
+      },
+      "description": "Unused hard decoy: 5-fold swirling vortex rosette (hard k=5 sibling to clip_01 curve_K & clip_06 curve_N)."
+    },
+    "curve_Q": {
+      "symmetry_cluster": "k6",
+      "video_title": "Cycloid Patterns Showcase",
+      "youtube_id": "jnjOsyv7MRk",
+      "source_url": "https://www.youtube.com/watch?v=jnjOsyv7MRk",
+      "creator": "Joe Freedman (@sarabandepress, Cycloid Drawing Machine)",
+      "reveal_timestamp_sec": 63.0,
+      "curve_crop_circle": {
+        "cx": 312,
+        "cy": 236,
+        "R": 246,
+        "r_mask_frac": 0.93
+      },
+      "description": "Unused hard decoy: 6-fold dense-center braided floral rosette (hard k=6 sibling to clip_09 curve_R)."
+    }
+  }
+}

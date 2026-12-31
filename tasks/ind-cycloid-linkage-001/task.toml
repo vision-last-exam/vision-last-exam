@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-cycloid-linkage-001"
+version = "0.1.0"
+description = "Match ten silent overhead tabletop videos of planar mechanical cycloid drawing machines (truncated strictly on blank white paper before any ink trace appears) injectively to their resulting 1:1 physical-scale monochrome geometric trajectories among eighteen same-apparatus candidates (ten true reveals plus eight hard decoys)."
+keywords = ["vle", "superhuman-vision", "super-decoding", "kinematics", "gear-train", "cycloid", "epitrochoid", "linkage-mechanism", "injection", "industrial-engineering"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "youtube"
+source_id = "DiE9PbNEG5A,1LSHITituS0,RA9adp_V7vE,LxapR3YIozQ,adm98bJJPxI,EhKuFq8lKYE,lvevx-bEJq8,I-v5NkgjH8w,Z-hpFpJ2i6E,sbJfMWRv0yc,jnjOsyv7MRk,KyqvNGxWmn8,o_ZIVYtj1jc"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x360"
+video_fps = 8
+video_duration_sec = 90.0
+clip_count = 10
+image_count = 18
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10 blank-paper cycloid gear-linkage setup videos are matched strictly injectively to their exact finished 1:1 curves among curve_A..curve_R"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
