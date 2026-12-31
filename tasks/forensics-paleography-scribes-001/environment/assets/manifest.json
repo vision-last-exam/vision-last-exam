@@ -4,296 +4,294 @@
     512
   ],
   "normalized_line_pitch_px": 48,
-  "exemplars": [
+  "folios": [
     {
-      "scribe_id": "scribe_01",
-      "path": "exemplars/scribe_01.png"
+      "folio_id": "folio_01",
+      "path": "folios/folio_01.png"
     },
     {
-      "scribe_id": "scribe_02",
-      "path": "exemplars/scribe_02.png"
+      "folio_id": "folio_02",
+      "path": "folios/folio_02.png"
     },
     {
-      "scribe_id": "scribe_03",
-      "path": "exemplars/scribe_03.png"
+      "folio_id": "folio_03",
+      "path": "folios/folio_03.png"
     },
     {
-      "scribe_id": "scribe_04",
-      "path": "exemplars/scribe_04.png"
+      "folio_id": "folio_04",
+      "path": "folios/folio_04.png"
     },
     {
-      "scribe_id": "scribe_05",
-      "path": "exemplars/scribe_05.png"
+      "folio_id": "folio_05",
+      "path": "folios/folio_05.png"
     },
     {
-      "scribe_id": "scribe_06",
-      "path": "exemplars/scribe_06.png"
+      "folio_id": "folio_06",
+      "path": "folios/folio_06.png"
     },
     {
-      "scribe_id": "scribe_07",
-      "path": "exemplars/scribe_07.png"
+      "folio_id": "folio_07",
+      "path": "folios/folio_07.png"
     },
     {
-      "scribe_id": "scribe_08",
-      "path": "exemplars/scribe_08.png"
+      "folio_id": "folio_08",
+      "path": "folios/folio_08.png"
     },
     {
-      "scribe_id": "scribe_09",
-      "path": "exemplars/scribe_09.png"
+      "folio_id": "folio_09",
+      "path": "folios/folio_09.png"
     },
     {
-      "scribe_id": "scribe_10",
-      "path": "exemplars/scribe_10.png"
+      "folio_id": "folio_10",
+      "path": "folios/folio_10.png"
     },
     {
-      "scribe_id": "scribe_11",
-      "path": "exemplars/scribe_11.png"
+      "folio_id": "folio_11",
+      "path": "folios/folio_11.png"
     },
     {
-      "scribe_id": "scribe_12",
-      "path": "exemplars/scribe_12.png"
+      "folio_id": "folio_12",
+      "path": "folios/folio_12.png"
     },
     {
-      "scribe_id": "scribe_13",
-      "path": "exemplars/scribe_13.png"
+      "folio_id": "folio_13",
+      "path": "folios/folio_13.png"
     },
     {
-      "scribe_id": "scribe_14",
-      "path": "exemplars/scribe_14.png"
+      "folio_id": "folio_14",
+      "path": "folios/folio_14.png"
     },
     {
-      "scribe_id": "scribe_15",
-      "path": "exemplars/scribe_15.png"
+      "folio_id": "folio_15",
+      "path": "folios/folio_15.png"
     },
     {
-      "scribe_id": "scribe_16",
-      "path": "exemplars/scribe_16.png"
+      "folio_id": "folio_16",
+      "path": "folios/folio_16.png"
     },
     {
-      "scribe_id": "scribe_17",
-      "path": "exemplars/scribe_17.png"
+      "folio_id": "folio_17",
+      "path": "folios/folio_17.png"
     },
     {
-      "scribe_id": "scribe_18",
-      "path": "exemplars/scribe_18.png"
+      "folio_id": "folio_18",
+      "path": "folios/folio_18.png"
     },
     {
-      "scribe_id": "scribe_19",
-      "path": "exemplars/scribe_19.png"
+      "folio_id": "folio_19",
+      "path": "folios/folio_19.png"
     },
     {
-      "scribe_id": "scribe_20",
-      "path": "exemplars/scribe_20.png"
+      "folio_id": "folio_20",
+      "path": "folios/folio_20.png"
     },
     {
-      "scribe_id": "scribe_21",
-      "path": "exemplars/scribe_21.png"
+      "folio_id": "folio_21",
+      "path": "folios/folio_21.png"
     },
     {
-      "scribe_id": "scribe_22",
-      "path": "exemplars/scribe_22.png"
+      "folio_id": "folio_22",
+      "path": "folios/folio_22.png"
     },
     {
-      "scribe_id": "scribe_23",
-      "path": "exemplars/scribe_23.png"
+      "folio_id": "folio_23",
+      "path": "folios/folio_23.png"
     },
     {
-      "scribe_id": "scribe_24",
-      "path": "exemplars/scribe_24.png"
+      "folio_id": "folio_24",
+      "path": "folios/folio_24.png"
     },
     {
-      "scribe_id": "scribe_25",
-      "path": "exemplars/scribe_25.png"
+      "folio_id": "folio_25",
+      "path": "folios/folio_25.png"
     },
     {
-      "scribe_id": "scribe_26",
-      "path": "exemplars/scribe_26.png"
+      "folio_id": "folio_26",
+      "path": "folios/folio_26.png"
     },
     {
-      "scribe_id": "scribe_27",
-      "path": "exemplars/scribe_27.png"
+      "folio_id": "folio_27",
+      "path": "folios/folio_27.png"
     },
     {
-      "scribe_id": "scribe_28",
-      "path": "exemplars/scribe_28.png"
+      "folio_id": "folio_28",
+      "path": "folios/folio_28.png"
     },
     {
-      "scribe_id": "scribe_29",
-      "path": "exemplars/scribe_29.png"
+      "folio_id": "folio_29",
+      "path": "folios/folio_29.png"
     },
     {
-      "scribe_id": "scribe_30",
-      "path": "exemplars/scribe_30.png"
+      "folio_id": "folio_30",
+      "path": "folios/folio_30.png"
     },
     {
-      "scribe_id": "scribe_31",
-      "path": "exemplars/scribe_31.png"
+      "folio_id": "folio_31",
+      "path": "folios/folio_31.png"
     },
     {
-      "scribe_id": "scribe_32",
-      "path": "exemplars/scribe_32.png"
+      "folio_id": "folio_32",
+      "path": "folios/folio_32.png"
     },
     {
-      "scribe_id": "scribe_33",
-      "path": "exemplars/scribe_33.png"
+      "folio_id": "folio_33",
+      "path": "folios/folio_33.png"
     },
     {
-      "scribe_id": "scribe_34",
-      "path": "exemplars/scribe_34.png"
+      "folio_id": "folio_34",
+      "path": "folios/folio_34.png"
     },
     {
-      "scribe_id": "scribe_35",
-      "path": "exemplars/scribe_35.png"
+      "folio_id": "folio_35",
+      "path": "folios/folio_35.png"
     },
     {
-      "scribe_id": "scribe_36",
-      "path": "exemplars/scribe_36.png"
-    }
-  ],
-  "questioned": [
+      "folio_id": "folio_36",
+      "path": "folios/folio_36.png"
+    },
     {
-      "doc_id": "doc_01",
-      "path": "questioned/doc_01.png"
+      "folio_id": "folio_37",
+      "path": "folios/folio_37.png"
     },
     {
-      "doc_id": "doc_02",
-      "path": "questioned/doc_02.png"
+      "folio_id": "folio_38",
+      "path": "folios/folio_38.png"
     },
     {
-      "doc_id": "doc_03",
-      "path": "questioned/doc_03.png"
+      "folio_id": "folio_39",
+      "path": "folios/folio_39.png"
     },
     {
-      "doc_id": "doc_04",
-      "path": "questioned/doc_04.png"
+      "folio_id": "folio_40",
+      "path": "folios/folio_40.png"
     },
     {
-      "doc_id": "doc_05",
-      "path": "questioned/doc_05.png"
+      "folio_id": "folio_41",
+      "path": "folios/folio_41.png"
     },
     {
-      "doc_id": "doc_06",
-      "path": "questioned/doc_06.png"
+      "folio_id": "folio_42",
+      "path": "folios/folio_42.png"
     },
     {
-      "doc_id": "doc_07",
-      "path": "questioned/doc_07.png"
+      "folio_id": "folio_43",
+      "path": "folios/folio_43.png"
     },
     {
-      "doc_id": "doc_08",
-      "path": "questioned/doc_08.png"
+      "folio_id": "folio_44",
+      "path": "folios/folio_44.png"
     },
     {
-      "doc_id": "doc_09",
-      "path": "questioned/doc_09.png"
+      "folio_id": "folio_45",
+      "path": "folios/folio_45.png"
     },
     {
-      "doc_id": "doc_10",
-      "path": "questioned/doc_10.png"
+      "folio_id": "folio_46",
+      "path": "folios/folio_46.png"
     },
     {
-      "doc_id": "doc_11",
-      "path": "questioned/doc_11.png"
+      "folio_id": "folio_47",
+      "path": "folios/folio_47.png"
     },
     {
-      "doc_id": "doc_12",
-      "path": "questioned/doc_12.png"
+      "folio_id": "folio_48",
+      "path": "folios/folio_48.png"
     },
     {
-      "doc_id": "doc_13",
-      "path": "questioned/doc_13.png"
+      "folio_id": "folio_49",
+      "path": "folios/folio_49.png"
     },
     {
-      "doc_id": "doc_14",
-      "path": "questioned/doc_14.png"
+      "folio_id": "folio_50",
+      "path": "folios/folio_50.png"
     },
     {
-      "doc_id": "doc_15",
-      "path": "questioned/doc_15.png"
+      "folio_id": "folio_51",
+      "path": "folios/folio_51.png"
     },
     {
-      "doc_id": "doc_16",
-      "path": "questioned/doc_16.png"
+      "folio_id": "folio_52",
+      "path": "folios/folio_52.png"
     },
     {
-      "doc_id": "doc_17",
-      "path": "questioned/doc_17.png"
+      "folio_id": "folio_53",
+      "path": "folios/folio_53.png"
     },
     {
-      "doc_id": "doc_18",
-      "path": "questioned/doc_18.png"
+      "folio_id": "folio_54",
+      "path": "folios/folio_54.png"
     },
     {
-      "doc_id": "doc_19",
-      "path": "questioned/doc_19.png"
+      "folio_id": "folio_55",
+      "path": "folios/folio_55.png"
     },
     {
-      "doc_id": "doc_20",
-      "path": "questioned/doc_20.png"
+      "folio_id": "folio_56",
+      "path": "folios/folio_56.png"
     },
     {
-      "doc_id": "doc_21",
-      "path": "questioned/doc_21.png"
+      "folio_id": "folio_57",
+      "path": "folios/folio_57.png"
     },
     {
-      "doc_id": "doc_22",
-      "path": "questioned/doc_22.png"
+      "folio_id": "folio_58",
+      "path": "folios/folio_58.png"
     },
     {
-      "doc_id": "doc_23",
-      "path": "questioned/doc_23.png"
+      "folio_id": "folio_59",
+      "path": "folios/folio_59.png"
     },
     {
-      "doc_id": "doc_24",
-      "path": "questioned/doc_24.png"
+      "folio_id": "folio_60",
+      "path": "folios/folio_60.png"
     },
     {
-      "doc_id": "doc_25",
-      "path": "questioned/doc_25.png"
+      "folio_id": "folio_61",
+      "path": "folios/folio_61.png"
     },
     {
-      "doc_id": "doc_26",
-      "path": "questioned/doc_26.png"
+      "folio_id": "folio_62",
+      "path": "folios/folio_62.png"
     },
     {
-      "doc_id": "doc_27",
-      "path": "questioned/doc_27.png"
+      "folio_id": "folio_63",
+      "path": "folios/folio_63.png"
     },
     {
-      "doc_id": "doc_28",
-      "path": "questioned/doc_28.png"
+      "folio_id": "folio_64",
+      "path": "folios/folio_64.png"
     },
     {
-      "doc_id": "doc_29",
-      "path": "questioned/doc_29.png"
+      "folio_id": "folio_65",
+      "path": "folios/folio_65.png"
     },
     {
-      "doc_id": "doc_30",
-      "path": "questioned/doc_30.png"
+      "folio_id": "folio_66",
+      "path": "folios/folio_66.png"
     },
     {
-      "doc_id": "doc_31",
-      "path": "questioned/doc_31.png"
+      "folio_id": "folio_67",
+      "path": "folios/folio_67.png"
     },
     {
-      "doc_id": "doc_32",
-      "path": "questioned/doc_32.png"
+      "folio_id": "folio_68",
+      "path": "folios/folio_68.png"
     },
     {
-      "doc_id": "doc_33",
-      "path": "questioned/doc_33.png"
+      "folio_id": "folio_69",
+      "path": "folios/folio_69.png"
     },
     {
-      "doc_id": "doc_34",
-      "path": "questioned/doc_34.png"
+      "folio_id": "folio_70",
+      "path": "folios/folio_70.png"
     },
     {
-      "doc_id": "doc_35",
-      "path": "questioned/doc_35.png"
+      "folio_id": "folio_71",
+      "path": "folios/folio_71.png"
     },
     {
-      "doc_id": "doc_36",
-      "path": "questioned/doc_36.png"
+      "folio_id": "folio_72",
+      "path": "folios/folio_72.png"
     }
   ]
 }

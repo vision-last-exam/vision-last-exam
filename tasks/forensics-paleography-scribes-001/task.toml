@@ -6,9 +6,9 @@ artifacts = [
 
 [task]
 name = "vle/forensics-paleography-scribes-001"
-version = "0.1.0"
-description = "Forensic paleographic scribe attribution matching 36 shuffled, line-pitch-normalized binarized historical Latin manuscript folios to 36 distinct Renaissance humanist scribes (one-shot reference-to-questioned bijection) from the Basel University Library archive."
-keywords = ["vle", "forensics", "paleography", "writer identification", "historical manuscripts", "handwriting attribution", "hyper-capacity"]
+version = "0.2.0"
+description = "Unlabeled archival forensic paleography partitioning 72 shuffled, line-pitch-normalized binarized historical Latin manuscript folios into exact same-scribe equivalence classes with unknown scribe count, variable multiplicity (singletons, pairs, and triplets), and zero reference exemplars."
+keywords = ["vle", "forensics", "paleography", "writer clustering", "historical manuscripts", "handwriting attribution", "equivalence partitioning", "hyper-capacity"]
 
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
@@ -22,7 +22,7 @@ face_policy = "strict_zero_face"
 audio_removed = true
 image_count = 72
 image_resolution = "512x512"
-reward_rule = "Binary 1 iff all 36 questioned historical manuscript folios (doc_01..doc_36) are mapped to their exact ground-truth scribe IDs (scribe_01..scribe_36) forming an exact 36-of-36 bijection; otherwise 0."
+reward_rule = "Binary 1 iff the predicted partition of all 72 anonymous historical manuscript folios (folio_01..folio_72) matches the exact ground-truth scribe equivalence classes (permutation-invariant set-of-sets equality, zero false merges and zero false splits); otherwise 0."
 
 [agent]
 timeout_sec = 5400
