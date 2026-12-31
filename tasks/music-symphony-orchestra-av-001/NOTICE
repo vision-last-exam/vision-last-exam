@@ -1,0 +1,23 @@
+Third-Party Media Attribution Notice
+====================================
+
+Task ID: music-symphony-orchestra-av-001
+Assets:  environment/assets/video_01.mp4 .. video_08.mp4
+         environment/assets/audio_01.wav .. audio_08.wav
+
+Source Work:
+  Title:   MYA Symphony Orchestra - Symphonie Fantastique II: Un Bal
+  Creator: Midwest Young Artists Symphony Orchestra (uploaded to Wikimedia Commons)
+  URL:     https://commons.wikimedia.org/wiki/File:MYA_Symphony_Orchestra-_Symphonie_Fantastique_II_Un_Ball.webm
+  License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+           https://creativecommons.org/licenses/by/3.0/
+
+Modifications:
+  Eight disjoint 1.8685-second (56-frame at native 29.97003 fps) static wide-stage
+  excerpts were extracted from the source recording, scaled to 960x540 H.264 silent
+  MP4 videos with container metadata stripped, paired with their corresponding
+  48 kHz mono 16-bit PCM WAV audio segments processed with a transparent zero-phase
+  6th-order Butterworth bandpass filter (60 Hz - 12 kHz) and RMS-normalized to
+  -20 dBFS, and randomly permuted via a fixed derangement. Full reproducible build
+  and verification details are documented in authoring/PROVENANCE_AND_BUILD.md and
+  authoring/build_and_audit.py.

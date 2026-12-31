@@ -1,0 +1,70 @@
+{
+  "task_id": "music-symphony-orchestra-av-001",
+  "version": "v4-8clip-continuous-legato-bp60-12k-native29.97",
+  "n_pairs": 8,
+  "total_payload_bytes": 5603031,
+  "total_payload_mib": 5.34,
+  "clip_duration_sec": 1.8685,
+  "total_duration_sec": 14.95,
+  "native_fps": 29.97003,
+  "raw_loudness_span_dbfs": {
+    "min": -34.35,
+    "max": -29.66,
+    "span_db": 4.69
+  },
+  "gates": {
+    "gate1_audio_only": {
+      "metric": "expected_pair_accuracy",
+      "value": 0.125,
+      "exact_match_chance": 0.0000248,
+      "status": "PASS",
+      "note": "I(Audio; Permutation) = 0 identically; all 8 audio tracks share identical hall acoustics, ensemble, duration, sample count, and -20 dBFS RMS."
+    },
+    "gate2_visual_only": {
+      "metric": "expected_pair_accuracy",
+      "value": 0.125,
+      "exact_match_chance": 0.0000248,
+      "status": "PASS",
+      "note": "I(Visual; Permutation) = 0 identically; all 8 silent videos share identical locked tripod framing, stage, lighting, and 56-frame duration."
+    },
+    "gate3_container_metadata_size": {
+      "hits": 0,
+      "total": 8,
+      "wav_size_bytes_all_identical": 179424,
+      "mp4_frames_all_identical": 56,
+      "metadata_stripped": true,
+      "status": "PASS"
+    },
+    "gate4_classical_av_cross_correlation_hungarian": {
+      "fdiff_x_rms": {"zero_lag_hits": 1, "pm3_lag_hits": 0},
+      "fdiff_x_flux": {"zero_lag_hits": 1, "pm3_lag_hits": 1},
+      "optflow_x_rms": {"zero_lag_hits": 1, "pm3_lag_hits": 1},
+      "optflow_x_flux": {"zero_lag_hits": 0, "pm3_lag_hits": 0},
+      "mog2_x_rms": {"zero_lag_hits": 1, "pm3_lag_hits": 1},
+      "mog2_x_flux": {"zero_lag_hits": 1, "pm3_lag_hits": 0},
+      "max_acc": 0.125,
+      "status": "PASS"
+    },
+    "gate5_within_modality_graph_isomorphism_40320_perms": {
+      "vv_aa_lag_top1_hits": 2,
+      "vv_aa_lag_true_rank": 4500,
+      "vv_aa_rsa_top1_hits": 2,
+      "vv_aa_rsa_true_rank": 20165,
+      "total_permutations": 40320,
+      "status": "PASS"
+    },
+    "gate6_section_roi_multiband_flux_hungarian": {
+      "zero_lag_mean_acc": 0.25,
+      "pm3_lag_mean_acc": 0.1944,
+      "overall_mean_acc": 0.2222,
+      "status": "PASS"
+    },
+    "gate7_noise_floor_and_raw_loudness_rank_inversion": {
+      "optflow_mean_rank_hits": {"fl_sub": 1, "fl_hi": 1, "fl_mid": 1, "raw_db": 1},
+      "fdiff_mean_rank_hits": {"fl_sub": 0, "fl_hi": 2, "fl_mid": 2, "raw_db": 1},
+      "conductor_mean_rank_hits": {"fl_sub": 2, "fl_hi": 1, "fl_mid": 1, "raw_db": 2},
+      "status": "PASS",
+      "note": "Zero-phase 60 Hz - 12 kHz Butterworth bandpass eliminates infrasonic (<60 Hz) and ultrasonic (>12 kHz) hall noise-floor gain inversion."
+    }
+  }
+}
