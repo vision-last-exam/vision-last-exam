@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-wrist-odometry-001"
+version = "0.1.0"
+description = "Reconstruct two three-dimensional wrist paths and their cumulative distances from overhead video"
+keywords = ["vle", "real-video", "ind", "motion", "robotics", "odometry"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Hugging Face"
+source_id = "allenai/25012026-untangle-15 / top camera / chunk 000, files 000 and 001"
+source_license = "Apache-2.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "320x180"
+video_fps = 10.0
+video_duration_sec = 3080.8
+reward_rule = "Both wrists within 25 mm on 90% of seconds overall and 75% per take. All cumulative errors within the larger of 250 mm or 5% of measured total per arm and take."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

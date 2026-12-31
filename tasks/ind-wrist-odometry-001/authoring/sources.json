@@ -1,0 +1,106 @@
+{
+  "id": "allenai/25012026-untangle-15",
+  "revision": "5f8c2e9fd1efd4911d7bb4e1e9dc4676e04236ab",
+  "license": "apache-2.0",
+  "files": [
+    {
+      "path": "data/chunk-000/file-000.parquet",
+      "sha256": "19d1efc1254bf3d3f9f258a656c5661c25852d95f2c0b6af95495c9dd8d9c766",
+      "bytes": 3480837
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-000.parquet",
+      "sha256": "f43888a4cc5dbaa5c11124649956bee9abb1fc108e7474d4efc02077f2a4358f",
+      "bytes": 141165
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-001.parquet",
+      "sha256": "d9a8e228f1b037ce192207fa6436a610b67eb5f8501faa80ba193fe6439247f8",
+      "bytes": 141204
+    },
+    {
+      "path": "meta/episodes/chunk-000/file-002.parquet",
+      "sha256": "2e31a788908a9822a470e6494bd23de8d14504f4e0340f495ffabcac4419fa8a",
+      "bytes": 140964
+    },
+    {
+      "path": "videos/observation.images.top/chunk-000/file-000.mp4",
+      "sha256": "6d85cac7b09bacf9da222204725ac010ba8bb6e148980645dc70db303e6ea3f5",
+      "bytes": 512430447
+    },
+    {
+      "path": "videos/observation.images.top/chunk-000/file-001.mp4",
+      "sha256": "c169a227f73c6f86f774a96549bcdb84eb4168ebf79bfc5bd41376b09e7caafe",
+      "bytes": 493819488
+    },
+    {
+      "path": "data/chunk-000/file-001.parquet",
+      "sha256": "e915fd5c02c6bd3bdf90e431153a5b0650e3e275a47b52e4257f01a251363820",
+      "bytes": 1952893
+    },
+    {
+      "path": "data/chunk-000/file-002.parquet",
+      "sha256": "9b38c52706f993565fda0c633ecd537ec16d358ae68733241dbfa8e974a8e150",
+      "bytes": 2122737
+    },
+    {
+      "path": "meta/info.json",
+      "sha256": "500a8a8c32c1eac27e55175da161196ec468cca5b5b8eb26466ac48f41c56976",
+      "bytes": 4474
+    }
+  ],
+  "fps": 30,
+  "source_counts": [
+    46138,
+    46282
+  ],
+  "keep": "sample 0,3,6,... separately in each source file",
+  "calibration": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "scored": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "channels": [
+    0,
+    1,
+    2,
+    7,
+    8,
+    9
+  ],
+  "media_sha256": "8be9720a01ff2969219b7ea6c601c2f38e9b3f6c3c0aa807687887876388fdc9",
+  "arm_spec": {
+    "url": "https://github.com/i2rt-robotics/i2rt/blob/8ab8d6f4cb74c311c9b9044e4a67650a70d63bc9/i2rt/robot_models/arm/yam/v1/README.md",
+    "blob_sha1": "a8aa5809b86529980746d856f49a607a66aec2cf",
+    "convention": "Nominal dimensions in millimetres. Intersect the pitch axes with the local sagittal plane of the yaw axis. Use the shoulder, elbow and fourth joint."
+  }
+}
