@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-loop-linking-001"
+version = "0.1.0"
+description = "Recover ten unsigned Gauss linking numbers for five entangled braided loops."
+keywords = ["vle", "vision", "game", "topology", "strand-tracing"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Original simulation"
+source_id = "vision-hard-bench-v4/link5_01"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "2200x1650"
+reward_rule = "Exact match on all ten unsigned linking numbers as nonnegative integers."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"
