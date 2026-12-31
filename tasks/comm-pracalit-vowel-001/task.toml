@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-pracalit-vowel-001"
+version = "1.0.0"
+description = "Locate both pure long-a variants in a cross-work Pracalit collation"
+keywords = ["vle", "comm", "D11", "cross-work Sanskrit textual criticism"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.6967421"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Both directed witness pairs, exact"
+image_count = 16
+image_resolution = "2385x886, 2386x758, 2390x707, 2392x778, 2393x713, 2394x899, 2401x779, 2408x900, 2847x2341, 2863x2310, 2874x2174, 2908x1958, 2913x2250, 3008x2404, 3009x2362, 3019x2117"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
