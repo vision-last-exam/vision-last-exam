@@ -1,0 +1,200 @@
+{
+  "task_id": "trans-contrail-adsb-attribution-001",
+  "num_frames": 240,
+  "num_anchored_flights": 24,
+  "num_unanchored_tracks": 35,
+  "camera_projection_model": "rectilinear",
+  "camera_focal_length_px": 136.25,
+  "camera_azimuth_offset_deg": 237.4,
+  "camera_principal_point_xy": [
+    416.0,
+    484.0
+  ],
+  "clock_offset_stn_a_sec": -512.0,
+  "clock_offset_stn_b_sec": 837.0,
+  "anchored_contrail_forming_flights": [
+    "FL-01",
+    "FL-02",
+    "FL-04",
+    "FL-05",
+    "FL-06",
+    "FL-08",
+    "FL-09",
+    "FL-10",
+    "FL-11",
+    "FL-13",
+    "FL-14",
+    "FL-18",
+    "FL-19",
+    "FL-20",
+    "FL-21",
+    "FL-23"
+  ],
+  "anchored_non_forming_high_altitude_flights": [
+    "FL-15",
+    "FL-16",
+    "FL-17",
+    "FL-24"
+  ],
+  "anchored_contrail_peak_frames": {
+    "FL-01": 100,
+    "FL-02": 135,
+    "FL-04": 138,
+    "FL-05": 94,
+    "FL-06": 22,
+    "FL-08": 169,
+    "FL-09": 211,
+    "FL-10": 93,
+    "FL-11": 139,
+    "FL-13": 60,
+    "FL-14": 180,
+    "FL-18": 135,
+    "FL-19": 157,
+    "FL-20": 80,
+    "FL-21": 81,
+    "FL-23": 51
+  },
+  "anchored_transit_windows": {
+    "FL-01": [
+      90,
+      101
+    ],
+    "FL-02": [
+      126,
+      139
+    ],
+    "FL-04": [
+      128,
+      141
+    ],
+    "FL-05": [
+      85,
+      97
+    ],
+    "FL-06": [
+      16,
+      27
+    ],
+    "FL-08": [
+      158,
+      172
+    ],
+    "FL-09": [
+      199,
+      213
+    ],
+    "FL-10": [
+      83,
+      96
+    ],
+    "FL-11": [
+      132,
+      141
+    ],
+    "FL-13": [
+      51,
+      64
+    ],
+    "FL-14": [
+      170,
+      184
+    ],
+    "FL-18": [
+      127,
+      139
+    ],
+    "FL-19": [
+      146,
+      159
+    ],
+    "FL-20": [
+      71,
+      84
+    ],
+    "FL-21": [
+      76,
+      90
+    ],
+    "FL-23": [
+      42,
+      52
+    ]
+  },
+  "anchored_contrail_forming_mean_altitude_ft": 37043.8,
+  "unanchored_entry_time_sec": {
+    "ANON-01": 5836.0,
+    "ANON-02": 6672.0,
+    "ANON-03": 6440.0,
+    "ANON-04": null,
+    "ANON-05": 580.0,
+    "ANON-06": null,
+    "ANON-07": null,
+    "ANON-08": 3141.0,
+    "ANON-09": null,
+    "ANON-10": 2765.0,
+    "ANON-11": 5355.0,
+    "ANON-12": 1114.0,
+    "ANON-13": 2920.0,
+    "ANON-14": 1488.0,
+    "ANON-15": 6603.0,
+    "ANON-16": null,
+    "ANON-17": null,
+    "ANON-18": null,
+    "ANON-19": 30.0,
+    "ANON-20": 6444.0,
+    "ANON-21": null,
+    "ANON-22": 6765.0,
+    "ANON-23": null,
+    "ANON-24": null,
+    "ANON-25": 5282.0,
+    "ANON-26": null,
+    "ANON-27": 4088.0,
+    "ANON-28": null,
+    "ANON-29": null,
+    "ANON-30": null,
+    "ANON-31": 4473.0,
+    "ANON-32": null,
+    "ANON-33": 2440.0,
+    "ANON-34": 5323.0,
+    "ANON-35": 6499.0
+  },
+  "unanchored_inferred_altitude_ft": {
+    "ANON-01": 37000.0,
+    "ANON-02": 36994.4,
+    "ANON-03": 37000.0,
+    "ANON-04": null,
+    "ANON-05": 32000.0,
+    "ANON-06": null,
+    "ANON-07": null,
+    "ANON-08": 35000.0,
+    "ANON-09": null,
+    "ANON-10": 37000.0,
+    "ANON-11": 38991.7,
+    "ANON-12": 33958.3,
+    "ANON-13": 39000.0,
+    "ANON-14": 32000.0,
+    "ANON-15": 37000.0,
+    "ANON-16": null,
+    "ANON-17": null,
+    "ANON-18": null,
+    "ANON-19": 39000.0,
+    "ANON-20": 39000.0,
+    "ANON-21": null,
+    "ANON-22": 37000.0,
+    "ANON-23": null,
+    "ANON-24": null,
+    "ANON-25": 37000.0,
+    "ANON-26": null,
+    "ANON-27": 39000.0,
+    "ANON-28": null,
+    "ANON-29": null,
+    "ANON-30": null,
+    "ANON-31": 37000.0,
+    "ANON-32": null,
+    "ANON-33": 37000.0,
+    "ANON-34": 37000.0,
+    "ANON-35": 39000.0
+  },
+  "late_jet_stream_wind_speed_mps": 73.9,
+  "late_jet_stream_wind_from_radar_azimuth_deg": 51.1
+}

@@ -1,0 +1,20 @@
+Third-Party Dataset Attribution & License Notice
+================================================
+
+Task ID: trans-contrail-adsb-attribution-001
+
+Source Dataset:
+  GVCCS: Ground Visible Camera Contrail Sequences (EUROCONTROL Innovation Hub)
+  Repository / DOI: https://doi.org/10.5281/zenodo.16612390 (Zenodo record 16612390, arXiv:2507.18330)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  License URL: https://creativecommons.org/licenses/by/4.0/
+
+Modifications:
+  240 sequential whole-sky RGB frames (video_id = 6, 30 s native cadence) were cropped
+  off-center to 900x900, stripped of container/EXIF metadata, and encoded as a silent
+  H.264 MP4 (10 fps). Accompanying ADS-B radar tracks were anonymized, stripped of pixel
+  and geographic coordinates, and partitioned into dual-station unsynchronized anchored
+  tracks (STN-A / STN-B) and timestamp-/altitude-stripped Mode-A primary-radar tracks.
+
+All task scaffolding, verifier code, and documentation in this directory are licensed
+under the MIT License (see repository root LICENSE).

@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-contrail-adsb-attribution-001"
+version = "0.9.0"
+description = "Dual-station 7-DOF zenith-camera self-calibration (projection family, focal length, azimuth yaw, off-center zenith principal point, and two independent unsynchronized radar station clock offsets STN-A / STN-B), anchored contrail attribution across 24 flights, globally exclusive 3D-perspective Mode-A reconstruction across 35 timestamp- and altitude-stripped radar tracks (20 contrail-forming + 15 dry decoys), and late-hour jet-stream wind advection metrology across a 2-hour whole-sky time-lapse video"
+keywords = ["vle", "superhuman-vision", "transportation-aerospace", "aviation-meteorology", "contrail-attribution", "ads-b", "mode-a-altitude-inversion", "7dof-camera-self-calibration", "dual-station-clock-sync", "spatiotemporal-video", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "16612390"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "900x900"
+video_fps = 10
+video_duration_sec = 24.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff camera_projection_model matches exactly, camera_focal_length_px <= 3.5 px, circular camera_azimuth_offset_deg <= 1.5 deg, camera_principal_point_xy <= 5.0 px Euclidean, both clock_offset_stn_a_sec and clock_offset_stn_b_sec <= 12.0 s, anchored_contrail_forming_flights F1 == 1.0 (16/16 exact) and anchored_non_forming_high_altitude_flights F1 == 1.0 (4/4 exact) with disjoint valid IDs, anchored_contrail_forming_mean_altitude_ft <= 200.0 ft, anchored peak frames in transit window with median abs err <= 3.0 frames, all 35 Mode-A unanchored tracks exact (15/15 dry decoys null; all 20/20 forming tracks entry_time <= 20.0 s and 3D-inverted altitude <= 2500 ft), late_jet_stream_wind_speed_mps <= 7.0 m/s, and late_jet_stream_wind_from_radar_azimuth_deg <= 12.0 deg (continuous diagnostics logged in report.json)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"
