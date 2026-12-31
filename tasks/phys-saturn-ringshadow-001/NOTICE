@@ -1,0 +1,36 @@
+Third-Party Data Attribution & License Notice
+=============================================
+
+Task: phys-saturn-ringshadow-001
+Dataset: Cassini Imaging Science Subsystem (ISS) Wide Angle Camera (WAC) Calibrated Saturn Observations (COISS_2xxx, CISSCAL 4.0beta I/F products)
+
+Source & Archive:
+- NASA Planetary Data System (PDS) Ring-Moon Systems Node (SETI Institute) — Outer Planets Unified Search (OPUS)
+- Archive URL: https://opus.pds-rings.seti.org/
+- Calibrated Holdings Base: https://opus.pds-rings.seti.org/holdings/calibrated/COISS_2xxx/
+- NASA/JPL Cassini ISS Data Set ID: CO-S-ISSNA/ISSWA-2-EDR-V1.0 (calibrated via CISSCAL 4.0beta; ephemeris geometry via NASA/JPL NAIF SPICE kernels curated by the PDS Ring-Moon Systems Node)
+
+Instrument Credit:
+- NASA / JPL-Caltech / Space Science Institute (Cassini Imaging Science Subsystem)
+- Geometry metadata: NASA PDS Ring-Moon Systems Node (https://pds-rings.seti.org/)
+
+License:
+- Public Domain (United States Government Work under 17 U.S.C. § 105; NASA Media Usage Guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/ and NASA PDS Data Policy: https://pds.nasa.gov/datastandards/about/)
+- Free for unrestricted academic, benchmark, and commercial redistribution without fee or copyright restriction.
+
+Included Observation IDs (12 calibrated Cassini ISS WAC CB2 750 nm captures):
+- co-iss-w1476813509 (2004-10-18)
+- co-iss-w1506936992 (2005-10-02)
+- co-iss-w1558680187 (2007-05-24)
+- co-iss-w1582766090 (2008-02-27)
+- co-iss-w1635263225 (2009-10-26)
+- co-iss-w1657397354 (2010-07-09)
+- co-iss-w1666420436 (2010-10-22)
+- co-iss-w1686500283 (2011-06-11)
+- co-iss-w1718247624 (2012-06-13)
+- co-iss-w1738909717 (2013-02-07)
+- co-iss-w1777937264 (2014-05-04)
+- co-iss-w1834783428 (2016-02-21)
+
+Processing Summary:
+- Official CISSCAL 4.0beta 32-bit float I/F images (*_1_CALIB.IMG) were converted deterministically to 8-bit lossless grayscale PNGs (1024x1024 native sensor grid, zero geometric resampling or cropping) using a single uniform monotonic asinh stretch, with all non-pixel metadata stripped. Exact SHA-256 checksums and direct PDS URLs are recorded in authoring/provenance.json.

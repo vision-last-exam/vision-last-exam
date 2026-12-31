@@ -1,0 +1,211 @@
+{
+  "total_attacks": 29,
+  "any_reward_1": false,
+  "max_exact_matches": 3,
+  "max_abs_tau": 0.4545,
+  "results": [
+    {
+      "attack": "0media_lexicographic",
+      "reward": 0,
+      "exact_matches": 0,
+      "kendall_tau": -0.0303,
+      "spearman_rho": 0.028
+    },
+    {
+      "attack": "0media_reverse",
+      "reward": 0,
+      "exact_matches": 0,
+      "kendall_tau": 0.0303,
+      "spearman_rho": -0.028
+    },
+    {
+      "attack": "0media_random_10k_mean",
+      "reward": 0,
+      "exact_matches": 1.01,
+      "kendall_tau": -0.0013,
+      "spearman_rho": 0.0
+    },
+    {
+      "attack": "0media_png_filesize_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.1515,
+      "spearman_rho": 0.1818
+    },
+    {
+      "attack": "phot_mean_intensity_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.0,
+      "spearman_rho": -0.007
+    },
+    {
+      "attack": "phot_std_intensity_asc",
+      "reward": 0,
+      "exact_matches": 2,
+      "kendall_tau": -0.0606,
+      "spearman_rho": -0.0769
+    },
+    {
+      "attack": "phot_p90_intensity_asc",
+      "reward": 0,
+      "exact_matches": 3,
+      "kendall_tau": -0.0303,
+      "spearman_rho": 0.014
+    },
+    {
+      "attack": "phot_bright_area_frac_asc",
+      "reward": 0,
+      "exact_matches": 2,
+      "kendall_tau": 0.0909,
+      "spearman_rho": 0.1189
+    },
+    {
+      "attack": "phot_dark_gap_ratio_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.0,
+      "spearman_rho": -0.035
+    },
+    {
+      "attack": "phot_shannon_entropy_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.1515,
+      "spearman_rho": 0.1818
+    },
+    {
+      "attack": "edge_sobel_energy_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.2727,
+      "spearman_rho": 0.3077
+    },
+    {
+      "attack": "edge_canny_density_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.4545,
+      "spearman_rho": 0.6294
+    },
+    {
+      "attack": "edge_dog_energy_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.2121,
+      "spearman_rho": 0.2797
+    },
+    {
+      "attack": "fft_highfreq_ratio_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": -0.0303,
+      "spearman_rho": 0.014
+    },
+    {
+      "attack": "fft_directional_anisotropy_asc",
+      "reward": 0,
+      "exact_matches": 2,
+      "kendall_tau": 0.0909,
+      "spearman_rho": 0.1259
+    },
+    {
+      "attack": "geom_pca_aspect_ba_asc",
+      "reward": 0,
+      "exact_matches": 3,
+      "kendall_tau": 0.1212,
+      "spearman_rho": 0.1259
+    },
+    {
+      "attack": "geom_bright_radius_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.3636,
+      "spearman_rho": 0.4615
+    },
+    {
+      "attack": "geom_hull_shadow_cut_frac_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.1212,
+      "spearman_rho": 0.1538
+    },
+    {
+      "attack": "geom_max_dist_transform_asc",
+      "reward": 0,
+      "exact_matches": 3,
+      "kendall_tau": 0.0909,
+      "spearman_rho": 0.1538
+    },
+    {
+      "attack": "geom_bright_hull_centroid_shift_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": -0.3939,
+      "spearman_rho": -0.5734
+    },
+    {
+      "attack": "spectral_ncc_raw",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": -0.303,
+      "spearman_rho": -0.3846
+    },
+    {
+      "attack": "spectral_dog_ncc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": -0.0606,
+      "spearman_rho": -0.042
+    },
+    {
+      "attack": "spectral_clahe_ncc",
+      "reward": 0,
+      "exact_matches": 2,
+      "kendall_tau": -0.3636,
+      "spearman_rho": -0.4266
+    },
+    {
+      "attack": "spectral_mind_ncc",
+      "reward": 0,
+      "exact_matches": 0,
+      "kendall_tau": 0.2424,
+      "spearman_rho": 0.3217
+    },
+    {
+      "attack": "spectral_nmi",
+      "reward": 0,
+      "exact_matches": 0,
+      "kendall_tau": -0.2121,
+      "spearman_rho": -0.2797
+    },
+    {
+      "attack": "spectral_sift_matches",
+      "reward": 0,
+      "exact_matches": 2,
+      "kendall_tau": 0.3333,
+      "spearman_rho": 0.4825
+    },
+    {
+      "attack": "spectral_orb_matches",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": 0.0909,
+      "spearman_rho": 0.1259
+    },
+    {
+      "attack": "spectral_phase_corr",
+      "reward": 0,
+      "exact_matches": 0,
+      "kendall_tau": 0.3939,
+      "spearman_rho": 0.5524
+    },
+    {
+      "attack": "pca_1d_raw_asc",
+      "reward": 0,
+      "exact_matches": 1,
+      "kendall_tau": -0.0909,
+      "spearman_rho": -0.1119
+    }
+  ]
+}
