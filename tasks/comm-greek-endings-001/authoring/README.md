@@ -1,0 +1,1 @@
+Use Python 3.11 with Pillow. Put EPARCHOS 6791 (10) through (13) PNG images and matching PAGE XML files in the working directory. indexgreek.make() returns the four images, source readings and coordinates in anonymized slip order and the expected order vector.

@@ -1,0 +1,3 @@
+Identify each slip in the full-page context. Build an inventory of the scribe's ligatures from repeated stems, resolve the abbreviated letter connections against the surrounding clause, then insert the normalized readings in an index keyed from the right. Check all adjacent suffixes, with particular attention to case endings.
+
+Each directory entry comes from a PAGE word polygon on leaves 10 to 13. Retain complete forms of at least five base letters containing only letters and ordinary punctuation and corroborated by a matching normalized token in the parent line. The reference is the stable sort of those annotated readings by reversed base-letter sequence. Both transcription layers belong to the same edition.

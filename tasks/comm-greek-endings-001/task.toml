@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-greek-endings-001"
+version = "1.0.0"
+description = "Restore a reverse dictionary of inflected forms from manuscript slips"
+keywords = ["vle", "comm", "D11"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "EPARCHOS 6791, manuscript pages 10 through 13"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 4
+image_resolution = "744x828, 627x812, 661x841, 624x802"
+reward_rule = "Exact permutation of the slip identifiers, including tie breaks."
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
