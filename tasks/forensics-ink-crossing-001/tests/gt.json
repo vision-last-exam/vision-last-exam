@@ -1,0 +1,112 @@
+{
+  "case_01": {
+    "junction_xy": [
+      109.32,
+      107.36
+    ],
+    "instruments": [
+      "tool_3",
+      "tool_7"
+    ],
+    "upper_instrument": "tool_7"
+  },
+  "case_02": {
+    "junction_xy": [
+      165.62,
+      142.24
+    ],
+    "instruments": [
+      "tool_8",
+      "tool_1"
+    ],
+    "upper_instrument": "tool_1"
+  },
+  "case_03": {
+    "junction_xy": [
+      146.0,
+      143.48
+    ],
+    "instruments": [
+      "tool_3",
+      "tool_6"
+    ],
+    "upper_instrument": "tool_6"
+  },
+  "case_04": {
+    "junction_xy": [
+      154.96,
+      130.9
+    ],
+    "instruments": [
+      "tool_2",
+      "tool_5"
+    ],
+    "upper_instrument": "tool_2"
+  },
+  "case_05": {
+    "junction_xy": [
+      147.64,
+      109.32
+    ],
+    "instruments": [
+      "tool_7",
+      "tool_3"
+    ],
+    "upper_instrument": "tool_7"
+  },
+  "case_06": {
+    "junction_xy": [
+      126.42,
+      139.0
+    ],
+    "instruments": [
+      "tool_6",
+      "tool_4"
+    ],
+    "upper_instrument": "tool_4"
+  },
+  "case_07": {
+    "junction_xy": [
+      107.4,
+      118.66
+    ],
+    "instruments": [
+      "tool_3",
+      "tool_6"
+    ],
+    "upper_instrument": "tool_3"
+  },
+  "case_08": {
+    "junction_xy": [
+      139.44,
+      148.44
+    ],
+    "instruments": [
+      "tool_2",
+      "tool_5"
+    ],
+    "upper_instrument": "tool_5"
+  },
+  "case_09": {
+    "junction_xy": [
+      112.76,
+      89.38
+    ],
+    "instruments": [
+      "tool_1",
+      "tool_8"
+    ],
+    "upper_instrument": "tool_1"
+  },
+  "case_10": {
+    "junction_xy": [
+      131.02,
+      132.54
+    ],
+    "instruments": [
+      "tool_7",
+      "tool_4"
+    ],
+    "upper_instrument": "tool_7"
+  }
+}

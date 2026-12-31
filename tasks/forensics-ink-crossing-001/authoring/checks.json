@@ -1,0 +1,962 @@
+{
+  "bytes": 1149067,
+  "faces": 0,
+  "sha256": {
+    "case_01/band_1.png": "2df3289ca247e3d4d2b41ca4102744cb94fa3d8ccdd4c7f673f084a8ee5f0710",
+    "case_01/band_2.png": "e6c8b577650e7042b26ce323d2e1dec0b8a3edf108a751e24803299ebe590270",
+    "case_01/band_3.png": "b69c041c8373f6501e32e8742271f2439010db61f7605d74e44d5d5527b649fc",
+    "case_01/band_4.png": "b10c5bfa5e64773782fcf51c82dc663dc94e6dd7a287f76b5b08f0e2b44c3642",
+    "case_01/band_5.png": "4f8955f3481c439f183541cc04d44c8df7e560d152cd63d77623e15eccf0c84c",
+    "case_01/band_6.png": "a5487a82b1bd67587f3bb1f4f5acbfdf6a6bac867d12b6ddcff882acc212d6d0",
+    "case_01/band_7.png": "0b1ee596ecfef5fb6fe913dc57b7ed2ee5da30b85b63f6a0a785a179e5b39bd7",
+    "case_01/band_8.png": "17a99dae175cf00cae19bfc0d5bc8c86d7474b560605e7b0c46c98af71c5653a",
+    "case_02/band_1.png": "fb50120a99aaccbcaab3b10f9fb4e333e7b2ecae83a7c7f2551cd84dde71330f",
+    "case_02/band_2.png": "164c495186fe074cb9f0fa0789a6e11b63d9527549c52c070364ea9489fa302f",
+    "case_02/band_3.png": "206d28df6af424c0f7548c9dce94f9c3859a9a2a516532220025c925ff158ebc",
+    "case_02/band_4.png": "76576d6ab64fe2217f33daf1cccfdf92edac060c9dfafceebf1a4e2106d6cb99",
+    "case_02/band_5.png": "3cbfdde5c82d23d4cb2f2ff7564d7d015896ed5d6e441cf794bacdb109d2f9b1",
+    "case_02/band_6.png": "b23a1cae22c6430641a7e0365ba99f8ee9cf3a1a106159d2bdf6bfcde321f75d",
+    "case_02/band_7.png": "b27e480378690a83420d6b0e88f0e4012e777ae3a7597850617817054fd89a7a",
+    "case_02/band_8.png": "7ae0717dfeaaefe3d7134e4bba6a6e3f41ee26287768f80ddbefb0e558cde069",
+    "case_03/band_1.png": "bd55315c51ed78e59c117cb70d0cbbd6ebd3e3f7a63a9e2031414f8cc96032ba",
+    "case_03/band_2.png": "6a84549215c80cff1aa74860085b2ca4f4e95610512dfde490f7273d3561a8bf",
+    "case_03/band_3.png": "c1e80642b6c73cb9de373f743c1dc6b0b3762ff9d295cb0edcf8505db3af1a47",
+    "case_03/band_4.png": "85504df180f08356e6422297e4eb30e83a095d1c7941e64c75f704ee5a0582da",
+    "case_03/band_5.png": "d8ba3181666c53293389b59681ba7bec85db4556c3f01e7fe6730f3bca054b3b",
+    "case_03/band_6.png": "42c71b61d2a878e072a4e59befc44b6f3746f3eacda45b2fe588980b0f9d5094",
+    "case_03/band_7.png": "aa20c55ce054c2d87b406db503daf0c76f8b75fb993fb1561e93b06cb469532b",
+    "case_03/band_8.png": "93403d6bd2e7d8c9e3e05ebb527945050aba5a156f08c13a11e01c4b1318e523",
+    "case_04/band_1.png": "58d966dbd1d2dbaa74562bf762ae7c20863ec5f84e0de981a338d332759ea77a",
+    "case_04/band_2.png": "50756cf26624644c88dbcae8002fd83c605789b91b8bcffe436f6354d3b9d361",
+    "case_04/band_3.png": "db30baf5e06e760edbdfc473af6af59bede4ddd6a1a14ac7b85824495b7d6949",
+    "case_04/band_4.png": "4a9b0aff118f4ec186c4e51d9c9fe8f853e17135c90ec4b37104a04a6c07f526",
+    "case_04/band_5.png": "fdbaad6b1e9e3d7755a393ad9115fbe48d2e09fb7cab5838f243c3fb4e8889b8",
+    "case_04/band_6.png": "2b3a63b8b1000440ebf4be84fad1cc92fe857252d1be756d750e4e8b3d476c53",
+    "case_04/band_7.png": "04a6e7895563bde272401f8c923c5fbd7dd6c6474f126f9f115eedfdce42b878",
+    "case_04/band_8.png": "f45758aaa10e85d816a7928d2b601d0db637e0e70465f9bb2d75c258c3c72756",
+    "case_05/band_1.png": "f8af18f5ca635713dc3d842424465c49eff35988a8d39c32012e1a93207f45dc",
+    "case_05/band_2.png": "d6ad5444936796dd18e84b963276a5eb1f8ba53c0eaf3fd4152f0d70a315ed96",
+    "case_05/band_3.png": "cfe4f115a0508dc80b46c5e00e28e849ce36fe1b97814dad7e143449f44802ca",
+    "case_05/band_4.png": "e0bb4bd768c369db23971dca009038b0182b141427663e8a7d92ac804a066ea8",
+    "case_05/band_5.png": "5030c8c5dc1cf9b3bed5b0a7fa10b9ee9fbedd0822083b5ecb5eadf31b768e3d",
+    "case_05/band_6.png": "6f8ea4850ee7108e624b04d259c51a6aab06cb9a468f0d178c355f43a568e31e",
+    "case_05/band_7.png": "ef1d611303b0dc1a5a7bae3518c4565e524865d9aa0222f570346f8f803c9318",
+    "case_05/band_8.png": "4b8df25e21a7eb9c249d695bc08290136994c02d7ad95de4bb0b75602f4c5f3e",
+    "case_06/band_1.png": "71ccaa2949fb0d51b52306ee667c6ab9eb9690cbfa620f2fdfdf81aa24f8d05f",
+    "case_06/band_2.png": "d7931c66a813b6be2593164771fde457670e70de8e67d94fcedc1e534d680bed",
+    "case_06/band_3.png": "d4713164edb0ae1d242991fb724c6225e194fcc9772f3d8b691738fbf5069803",
+    "case_06/band_4.png": "684223ccfb6dc48812acbe6eb8a19f6c5d61ef73d6fea04afe0612e4312be4ee",
+    "case_06/band_5.png": "f3aaf5242e741eda2b5e0b5604f52f0edca38b6dcc5db9a240d8b46237481908",
+    "case_06/band_6.png": "d8445650df7203408f54ebbbe0fa8a66a657374e8a6dc3c84b3dfcf4e946c2e9",
+    "case_06/band_7.png": "30b264fc0490a008d90f334c01f284ff37562ec6d2c5efa0200563c019a7ea53",
+    "case_06/band_8.png": "af51a747ad663ebc5980066137ebd3e46b41727f3e474440dc2fec54b689e622",
+    "case_07/band_1.png": "10c220641412442cc979c1efd415baaca5d78e9a130feeaa6426b7579bad8ac5",
+    "case_07/band_2.png": "f7a1a84c5b46a9eb68a71a56635687b757c79c42fb462280a67f15d4d2867bed",
+    "case_07/band_3.png": "951c8e9bb93d7d0d01610486ee92efad027e9434315b00ab4188710d28e6be55",
+    "case_07/band_4.png": "45d1e08e08772dcf84eeb218ef2fe7dcacae6653d70f14b107c6c5e5b051c6b7",
+    "case_07/band_5.png": "8064b7e87def57c5364a01fe06ad9a7dc7f311df43053af44758b0c1923389c9",
+    "case_07/band_6.png": "8b83aa56d352d6aec8358f0ce140fd45a8d08c61bcd2df9de236d5679d1dd0de",
+    "case_07/band_7.png": "8a4b44029c95c9f3bacdbc7cca9e568b656665fa1b50aed11a1c9a2e309a335a",
+    "case_07/band_8.png": "322f5a000decfb6a2fadc226eec8bcff18aec49d282d0dc51baa841acd498c52",
+    "case_08/band_1.png": "a3ae095a6bc4c1b814a2dca3db1451578825d7de57f20a238f0b71889f175a86",
+    "case_08/band_2.png": "42a363531643da00d3b2effb257728dab0dbe9c7ad0c06e71b183af4672ce64f",
+    "case_08/band_3.png": "7dc75e09be8b55de662ed17c28d39377c89b4e8d38832398a913d7714bc2aa67",
+    "case_08/band_4.png": "dd1090324baceddc332a4326b29991d79496f0a9367b39e15c199f7ae0e08113",
+    "case_08/band_5.png": "8a7c02bf7beca36ac54a62faf2f305cd6ebd1531bea71d6791d0bde29630861a",
+    "case_08/band_6.png": "a71572aee498d5ab243d773104223dc93f1a07c028af5ee60d08457a9c28c0db",
+    "case_08/band_7.png": "90866513b4051c3f1cfd7be395228ace7d5a15357d705b73ab95c5cc801b3de9",
+    "case_08/band_8.png": "a4234b4a9edfb3d27d4ec08ce87c148798021c0280e7eeda7c7943a7dc940d1d",
+    "case_09/band_1.png": "e40dfb2a76a5d62bec87c2686e01e91a7357029deed797d4527bec5b378e4d53",
+    "case_09/band_2.png": "652bf1ff105fd178e1237f53ace521e90054d7492c3257bc7ff444216732fb87",
+    "case_09/band_3.png": "6cf201ae7d88dd4a6dd1140d424841225e4bd3101372665e6f190ec4abb5e14e",
+    "case_09/band_4.png": "1bba1ae6b426168c0626079ea5d16ee31b93898e5e7fc606ccea33e54424fb9f",
+    "case_09/band_5.png": "d6aaf7d638f2ec9e243b42b0e4c4951dc769c7600e947e6252953e4e84cacc4f",
+    "case_09/band_6.png": "169f52c063d84f756f5ed87c34f9ae888af1ac90e474c3041619d067e0e1814f",
+    "case_09/band_7.png": "cd3c3c646173c730971b37abe813f3556c18575ad7e83843fa63f4945830d8d3",
+    "case_09/band_8.png": "1adf291211af85245f1c7440a774ae484665b36f64e1db0f7782132d7c585927",
+    "case_10/band_1.png": "df4b8159288c7943bb9858d545947f06779d8fbcf971f8c05b385cbca2367f0f",
+    "case_10/band_2.png": "7176fc34efce6f3e04946b86f9d87af0f7da622f1004960ddeeb6b23a0e679f8",
+    "case_10/band_3.png": "def81aa52d0b456811a457762b98d0493f7ad9b158cd7ae758bc6797c1f8d02f",
+    "case_10/band_4.png": "da3a08ec9d5b443b1964bf0beca8dd1ad7b838c33e593a764bda2b8e7b40f817",
+    "case_10/band_5.png": "b950cc842b03052c4e71fe2424f88b8a4b326ac5a8adec708b86f40bbce3aeca",
+    "case_10/band_6.png": "0cc343910b0f5b87793a8f03b288cfaab9950cb1ba4c8ae8cf6f299e9a6d7f7e",
+    "case_10/band_7.png": "bce3c35f28b1c6263f77cc441a6ecca821c922369fbb11ac26b43579f4f86380",
+    "case_10/band_8.png": "709b5d591f42b7aabff8370447c21d1bdb78eb7a2e0f6440e3740c70a8841f79",
+    "references/tool_1.png": "cfc672697af8848ec1a0ccbecb617cbb67c7bb007d30bdd919f30404dbeff045",
+    "references/tool_2.png": "69f012e72c755e777885f7fd2f3eee1cd5ac38c516640dbe15df98f5d1888067",
+    "references/tool_3.png": "3b01413b2af46cbad109447b7a7b35e01b9997bbb16814bf4d1b2ed8eaea68a3",
+    "references/tool_4.png": "08b7360dbee8dc88111c15f87924267c84b5751cbb66c7d1cdb6568d78ee1dd8",
+    "references/tool_5.png": "33c65c140a7bcba63fba995c90bef1b59f69832853aae38623b6467ad6e49440",
+    "references/tool_6.png": "6c4a2d341091b5177b8a9621bad4d109f675d9e4b2fc1b07fda4150c1202b067",
+    "references/tool_7.png": "5272bd04ebe4572c26062da9cffc8ba72b5f5bbae33a22f34a22599d06db833f",
+    "references/tool_8.png": "fd1c208c52ad5ca8c994f1210385861d181f011a52d6afdcf3a3d37eacb4961b"
+  },
+  "results": {
+    "case_01": {
+      "error": 7.4089196581068055,
+      "assignment_gap": 0.3033922246564452,
+      "horizontal_weight": [
+        0.22727911554435293,
+        0.23087893142570512,
+        0.22319004351067906,
+        0.22335963533199069,
+        0.22144706754006782,
+        0.21305172634991212,
+        0.21100600028715757,
+        0.20696260156737514
+      ],
+      "d4_passes": 8
+    },
+    "case_02": {
+      "error": 11.75302349597144,
+      "assignment_gap": 0.006680389191984683,
+      "horizontal_weight": [
+        -0.028886406166557573,
+        0.09258479617613997,
+        0.052069809271867204,
+        0.12964313494910876,
+        0.15281525358398093,
+        0.17540374800070999,
+        0.15972062078077234,
+        0.23640146918177626
+      ],
+      "d4_passes": 8
+    },
+    "case_03": {
+      "error": 14.944629433015791,
+      "assignment_gap": 0.17858731463555544,
+      "horizontal_weight": [
+        0.35766205977409543,
+        0.3337143661040618,
+        0.3312522044248188,
+        0.32886963881573805,
+        0.32374299330933487,
+        0.3327254568249914,
+        0.3295704411261013,
+        0.3525798914291465
+      ],
+      "d4_passes": 8
+    },
+    "case_04": {
+      "error": 10.7013569799314,
+      "assignment_gap": 0.009498055599097867,
+      "horizontal_weight": [
+        0.9046115652682291,
+        0.9256109258899408,
+        0.9437031048154024,
+        0.9239196228476764,
+        0.9110888153507056,
+        0.9043314744791198,
+        0.8978807123306174,
+        0.9213759380681653
+      ],
+      "d4_passes": 8
+    },
+    "case_05": {
+      "error": 6.120756794474519,
+      "assignment_gap": 0.3382443719836637,
+      "horizontal_weight": [
+        0.7679253700370331,
+        0.7640732449611691,
+        0.7738097932862102,
+        0.7770001010870461,
+        0.7845954664352183,
+        0.7852323683180957,
+        0.7791135993201249,
+        0.779770975606204
+      ],
+      "d4_passes": 8
+    },
+    "case_06": {
+      "error": 0.9744759535703034,
+      "assignment_gap": 0.20331973090232125,
+      "horizontal_weight": [
+        0.3569114463181202,
+        0.35033789242411745,
+        0.3429965330075983,
+        0.3559356549123887,
+        0.4118428939182518,
+        0.43109093508610186,
+        0.4358585636172426,
+        0.45264375878456514
+      ],
+      "d4_passes": 8
+    },
+    "case_07": {
+      "error": 12.565138517216155,
+      "assignment_gap": 0.3519419055206648,
+      "horizontal_weight": [
+        0.5703884189031526,
+        0.5777546538417714,
+        0.5913449363071456,
+        0.5921803498106503,
+        0.5988255973105032,
+        0.5845322100534321,
+        0.5897311459554834,
+        0.5753557720925212
+      ],
+      "d4_passes": 8
+    },
+    "case_08": {
+      "error": 7.758562217234554,
+      "assignment_gap": 0.00889136357641154,
+      "horizontal_weight": [
+        0.27872499540691814,
+        0.2229665005853475,
+        0.22122273438276735,
+        0.2507998901080855,
+        0.246564744617415,
+        0.2685147013820871,
+        0.3309126383516924,
+        0.3392634336909704
+      ],
+      "d4_passes": 8
+    },
+    "case_09": {
+      "error": 14.06560776950289,
+      "assignment_gap": 0.006415803921586599,
+      "horizontal_weight": [
+        0.5674443731058917,
+        0.5455147814417696,
+        0.6193788633158531,
+        0.6407058806681585,
+        0.5714457858960005,
+        0.5913136104479626,
+        0.5280529297249603,
+        0.5601679114380249
+      ],
+      "d4_passes": 8
+    },
+    "case_10": {
+      "error": 7.75562034298215,
+      "assignment_gap": 0.04969483658802286,
+      "horizontal_weight": [
+        0.640261282493245,
+        0.6503891095703194,
+        0.6586164119890895,
+        0.6659998496491819,
+        0.6617259225877629,
+        0.6617104702424658,
+        0.6586137305031036,
+        0.6547379844975647
+      ],
+      "d4_passes": 8
+    }
+  },
+  "controls": {
+    "TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        0,
+        0
+      ],
+      "case_03": [
+        1,
+        1
+      ],
+      "case_04": [
+        0,
+        0
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        0,
+        0
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        0,
+        1
+      ],
+      "case_09": [
+        0,
+        0
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_1": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        0,
+        1
+      ],
+      "case_03": [
+        1,
+        0
+      ],
+      "case_04": [
+        0,
+        0
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        1,
+        1
+      ],
+      "case_08": [
+        0,
+        1
+      ],
+      "case_09": [
+        0,
+        1
+      ],
+      "case_10": [
+        0,
+        0
+      ]
+    },
+    "band_1/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        0,
+        1
+      ],
+      "case_03": [
+        1,
+        1
+      ],
+      "case_04": [
+        0,
+        0
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        1,
+        1
+      ],
+      "case_08": [
+        0,
+        1
+      ],
+      "case_09": [
+        1,
+        1
+      ],
+      "case_10": [
+        0,
+        0
+      ]
+    },
+    "band_2": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        1
+      ],
+      "case_03": [
+        1,
+        1
+      ],
+      "case_04": [
+        1,
+        0
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        1,
+        1
+      ],
+      "case_09": [
+        1,
+        1
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_2/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        1
+      ],
+      "case_03": [
+        1,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        1
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        1,
+        1
+      ],
+      "case_09": [
+        1,
+        0
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_3": {
+      "case_01": [
+        1,
+        0
+      ],
+      "case_02": [
+        1,
+        1
+      ],
+      "case_03": [
+        1,
+        1
+      ],
+      "case_04": [
+        1,
+        0
+      ],
+      "case_05": [
+        1,
+        0
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        1,
+        0
+      ],
+      "case_09": [
+        1,
+        1
+      ],
+      "case_10": [
+        0,
+        0
+      ]
+    },
+    "band_3/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        0
+      ],
+      "case_03": [
+        1,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        1,
+        0
+      ],
+      "case_09": [
+        1,
+        0
+      ],
+      "case_10": [
+        0,
+        0
+      ]
+    },
+    "band_4": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        1
+      ],
+      "case_03": [
+        0,
+        0
+      ],
+      "case_04": [
+        1,
+        0
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        1
+      ],
+      "case_07": [
+        0,
+        1
+      ],
+      "case_08": [
+        1,
+        1
+      ],
+      "case_09": [
+        1,
+        1
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_4/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        1
+      ],
+      "case_03": [
+        1,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        0,
+        0
+      ],
+      "case_08": [
+        1,
+        1
+      ],
+      "case_09": [
+        1,
+        1
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_5": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        0,
+        0
+      ],
+      "case_03": [
+        0,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        1
+      ],
+      "case_07": [
+        0,
+        1
+      ],
+      "case_08": [
+        1,
+        0
+      ],
+      "case_09": [
+        0,
+        0
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_5/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        0
+      ],
+      "case_03": [
+        0,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        1
+      ],
+      "case_07": [
+        0,
+        1
+      ],
+      "case_08": [
+        1,
+        0
+      ],
+      "case_09": [
+        1,
+        0
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_6": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        0,
+        0
+      ],
+      "case_03": [
+        1,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        1
+      ],
+      "case_07": [
+        1,
+        1
+      ],
+      "case_08": [
+        1,
+        0
+      ],
+      "case_09": [
+        0,
+        0
+      ],
+      "case_10": [
+        1,
+        0
+      ]
+    },
+    "band_6/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        0
+      ],
+      "case_03": [
+        0,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        1,
+        1
+      ],
+      "case_07": [
+        1,
+        1
+      ],
+      "case_08": [
+        1,
+        0
+      ],
+      "case_09": [
+        1,
+        0
+      ],
+      "case_10": [
+        1,
+        0
+      ]
+    },
+    "band_7": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        1
+      ],
+      "case_03": [
+        1,
+        1
+      ],
+      "case_04": [
+        1,
+        0
+      ],
+      "case_05": [
+        1,
+        0
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        1,
+        1
+      ],
+      "case_09": [
+        1,
+        1
+      ],
+      "case_10": [
+        1,
+        0
+      ]
+    },
+    "band_7/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        0,
+        1
+      ],
+      "case_03": [
+        1,
+        1
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        0
+      ],
+      "case_06": [
+        1,
+        0
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        1,
+        1
+      ],
+      "case_09": [
+        0,
+        1
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    },
+    "band_8": {
+      "case_01": [
+        1,
+        0
+      ],
+      "case_02": [
+        1,
+        1
+      ],
+      "case_03": [
+        1,
+        1
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        0
+      ],
+      "case_06": [
+        0,
+        0
+      ],
+      "case_07": [
+        1,
+        0
+      ],
+      "case_08": [
+        1,
+        0
+      ],
+      "case_09": [
+        1,
+        1
+      ],
+      "case_10": [
+        1,
+        0
+      ]
+    },
+    "band_8/TIC": {
+      "case_01": [
+        1,
+        1
+      ],
+      "case_02": [
+        1,
+        0
+      ],
+      "case_03": [
+        0,
+        0
+      ],
+      "case_04": [
+        1,
+        1
+      ],
+      "case_05": [
+        1,
+        1
+      ],
+      "case_06": [
+        0,
+        1
+      ],
+      "case_07": [
+        1,
+        1
+      ],
+      "case_08": [
+        0,
+        1
+      ],
+      "case_09": [
+        1,
+        0
+      ],
+      "case_10": [
+        1,
+        1
+      ]
+    }
+  }
+}

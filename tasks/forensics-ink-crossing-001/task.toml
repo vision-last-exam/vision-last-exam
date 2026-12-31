@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/forensics-ink-crossing-001"
+version = "1.0.0"
+description = "Locate crossing traces, identify their tools and recover ink deposition order from spatial TOF-SIMS measurements."
+keywords = ["vle", "forensics", "chemical-imaging", "tof-sims", "ink", "document-examination"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.5957472"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 88
+image_resolution = "256x256"
+reward_rule = "Binary: all 10 ordered tool pairs and upper instruments exact, all junction errors <= 18.0 pixels Euclidean."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
