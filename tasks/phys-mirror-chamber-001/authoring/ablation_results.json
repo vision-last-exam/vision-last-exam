@@ -1,0 +1,114 @@
+{
+  "blind_arena_center": {
+    "matched": 0,
+    "total": 8,
+    "reward": 0,
+    "max_error_cm": 15.728,
+    "per_puck_err_cm": {
+      "1": 11.539,
+      "2": 8.49,
+      "3": 9.767,
+      "4": 15.658,
+      "5": 7.497,
+      "6": 6.597,
+      "7": 12.969,
+      "8": 15.728
+    }
+  },
+  "blind_initial_positions": {
+    "matched": 0,
+    "total": 8,
+    "reward": 0,
+    "max_error_cm": 29.585,
+    "per_puck_err_cm": {
+      "1": 22.516,
+      "2": 16.377,
+      "3": 11.367,
+      "4": 29.585,
+      "5": 16.75,
+      "6": 10.229,
+      "7": 18.567,
+      "8": 4.207
+    }
+  },
+  "classical_bg50_2d_hungarian": {
+    "matched": 0,
+    "total": 8,
+    "reward": 0,
+    "max_error_cm": 29.585,
+    "per_puck_err_cm": {
+      "1": 22.516,
+      "2": 16.377,
+      "3": 11.367,
+      "4": 29.585,
+      "5": 16.75,
+      "6": 10.229,
+      "7": 18.567,
+      "8": 4.207
+    }
+  },
+  "planar_mirror_assumption": {
+    "matched": 0,
+    "total": 8,
+    "reward": 0,
+    "max_error_cm": 29.94,
+    "per_puck_err_cm": {
+      "1": 24.399,
+      "2": 16.704,
+      "3": 15.096,
+      "4": 29.585,
+      "5": 17.843,
+      "6": 15.605,
+      "7": 29.94,
+      "8": 4.207
+    }
+  },
+  "static_curved_mirror_assumption": {
+    "matched": 1,
+    "total": 8,
+    "reward": 0,
+    "max_error_cm": 22.933,
+    "per_puck_err_cm": {
+      "1": 15.166,
+      "2": 15.844,
+      "3": 6.062,
+      "4": 11.263,
+      "5": 10.74,
+      "6": 0.205,
+      "7": 22.933,
+      "8": 5.761
+    }
+  },
+  "dynamic_curved_depth1_only": {
+    "matched": 0,
+    "total": 8,
+    "reward": 0,
+    "max_error_cm": 26.948,
+    "per_puck_err_cm": {
+      "1": 22.917,
+      "2": 15.652,
+      "3": 16.758,
+      "4": 26.948,
+      "5": 16.247,
+      "6": 16.802,
+      "7": 12.91,
+      "8": 12.998
+    }
+  },
+  "full_video_only_dynamic_curved_multi_order": {
+    "matched": 8,
+    "total": 8,
+    "reward": 1,
+    "max_error_cm": 0.413,
+    "per_puck_err_cm": {
+      "1": 0.413,
+      "2": 0.192,
+      "3": 0.066,
+      "4": 0.211,
+      "5": 0.131,
+      "6": 0.053,
+      "7": 0.063,
+      "8": 0.035
+    }
+  }
+}

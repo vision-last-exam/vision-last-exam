@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-mirror-chamber-001"
+version = "0.2.0"
+description = "Track 8 identical matte ceramic pucks across a textured terrazzo floor inside an occluded, continuously articulating 4-curved-mirror optical chamber via 1st-, 2nd-, and 3rd-order non-planar reflections and recover their final physical floor coordinates"
+keywords = ["vle", "vision", "optics", "curved-mirror", "articulated", "multi-bounce", "tracking", "hyper-capacity", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "mitsuba3_physical_optics"
+source_id = "phys-mirror-chamber-001-mitsuba3-v2"
+source_license = "Original-Synthetic-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "960x540"
+video_fps = 24
+video_duration_sec = 15
+reward_rule = "All 8 final puck center coordinates (pucks '1' through '8') must fall within 1.5 cm Euclidean distance of their true physical (x_cm, y_cm) floor positions."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
