@@ -23,19 +23,21 @@ Modifications Made for This Benchmark Task:
     sections), 100%-interior target regions (Pt-98, Pt-39, Pt-54, and interior
     glandular anchors R-2340-2100 at Sec 6 xy=(2340, 2100) and R-810-630 at
     Sec 6 xy=(810, 630), registered from 18 and 21 surrounding MIIT landmarks
-    within r=750 px) plus 7 strictly disjoint matched-pair distractor regions
-    (Pt-71, Pt-15, Pt-120, Pt-61, Pt-34, Pt-114, Pt-90; Sec 6 reference withheld) from three serial 10 um human prostate
-    cryosections spanning 40 um in the published MIIT source data: Section 6
-    (z=0 um, magenta-pink HES, landmarks 06.csv), Section 8 (z=+20 um,
-    golden-saffron HES variant, landmarks 08.csv), and Section 10 (z=+40 um,
+    within r=750 px) plus 13 strictly disjoint matched-pair distractor regions
+    (Pt-71, Pt-15, Pt-120, Pt-61, Pt-34, Pt-114, Pt-90, Pt-35, Pt-84, Pt-108,
+    and interior glandular anchors D-1450-730, D-2050-1810, D-610-2050; Sec 6
+    reference withheld) from three serial 10 um human prostate cryosections
+    spanning 40 um in the published MIIT source data: Section 6 (z=0 um,
+    magenta-pink HES, landmarks 06.csv), Section 8 (z=+20 um, golden-saffron
+    HES variant, landmarks 08.csv), and Section 10 (z=+40 um,
     hematoxylin-counterstained IHC, landmarks 10.csv).
   - Applied an identical anti-aliasing pipeline (isotropic Gaussian sigma=0.45,
     INTER_LANCZOS4 rotation at native 1 um/px scale, 1.25x INTER_AREA
-    downsampling to 1.25 um/px) across all 29 lossless RGB PNGs: 5 reference
-    480x480 um HES fields (ref/ref_01.png-ref_05.png -> 384x384 px), 12 shuffled
-    320x320 um Sec 8 sub-fields (mid/mid_01.png-mid_12.png -> 256x256 px; 5 true
-    off-center targets + 7 matched-pair distractors), and 12 shuffled 320x320 um
-    Sec 10 IHC sub-fields (ihc/ihc_01.png-ihc_12.png -> 256x256 px; 5 true
-    off-center targets + 7 matched-pair distractors).
+    downsampling to 1.25 um/px) across all 41 lossless RGB PNGs: 5 reference
+    480x480 um HES fields (ref/ref_01.png-ref_05.png -> 384x384 px), 18 shuffled
+    320x320 um Sec 8 sub-fields (mid/mid_01.png-mid_18.png -> 256x256 px; 5 true
+    off-center targets + 13 matched-pair distractors), and 18 shuffled 320x320 um
+    Sec 10 IHC sub-fields (ihc/ihc_01.png-ihc_18.png -> 256x256 px; 5 true
+    off-center targets + 13 matched-pair distractors).
   - Stripped all TIFF/EXIF/PNG text metadata (verified strictly {IHDR, IDAT,
-    IEND} chunks on all 29 PNGs).
+    IEND} chunks on all 41 PNGs).

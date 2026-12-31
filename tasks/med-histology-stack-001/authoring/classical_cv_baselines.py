@@ -295,16 +295,30 @@ def overlap_ncc_volume(
     sz: int = 80,
     n_ang: int = 72,
 ) -> np.ndarray:
+    """Exact step=1 zero-bleed valid-overlap Pearson NCC via batched 2D FFT."""
     n_ref, n_tgt = len(ma_al), len(pb)
     fa = [fa_fn(cv2.resize(p, (sz, sz), interpolation=cv2.INTER_AREA)) for p in ma_al]
-    ms = [cv2.resize(m.astype(np.uint8), (sz, sz), interpolation=cv2.INTER_NEAREST) > 0 for m in mask_al]
+    ms = [(cv2.resize(m.astype(np.uint8), (sz, sz), interpolation=cv2.INTER_NEAREST) > 0).astype(np.float32) for m in mask_al]
     fb = [fb_fn(cv2.resize(p, (sz, sz), interpolation=cv2.INTER_AREA)) for p in pb]
-    max_sh = max(2, int(round(sz * 0.25)))
-    step = max(4, sz // 10)
-    shifts = [(sy, sx) for sy in range(-max_sh, max_sh + 1, step) for sx in range(-max_sh, max_sh + 1, step)]
+    pad_n = 128
+    max_sh = max(2, int(round(sz * 0.275)))
     min_ov = 0.40 * float(sz * sz)
+    sh_idx = np.arange(-max_sh, max_sh + 1) % pad_n
+
+    def _pad_batch(arrs: list[np.ndarray]) -> np.ndarray:
+        out = np.zeros((len(arrs), pad_n, pad_n), dtype=np.float32)
+        for k, x in enumerate(arrs):
+            out[k, :sz, :sz] = x
+        return out
+
+    fma_f = np.fft.rfft2(_pad_batch(ms))
+    fa1_f = np.fft.rfft2(_pad_batch([fa[i] * ms[i] for i in range(n_ref)]))
+    fa2_f = np.fft.rfft2(_pad_batch([fa[i] * fa[i] * ms[i] for i in range(n_ref)]))
     angles = np.linspace(0.0, 360.0, n_ang, endpoint=False)
     vol = np.full((n_ref, n_tgt, 2, n_ang), -1e9, dtype=np.float32)
+    buf_m = np.zeros((pad_n, pad_n), dtype=np.float32)
+    buf_1 = np.zeros((pad_n, pad_n), dtype=np.float32)
+    buf_2 = np.zeros((pad_n, pad_n), dtype=np.float32)
 
     for j in range(n_tgt):
         for fi, fl in enumerate((False, True)):
@@ -312,25 +326,24 @@ def overlap_ncc_volume(
             for ai, a in enumerate(angles):
                 mat = cv2.getRotationMatrix2D(((sz - 1) / 2.0, (sz - 1) / 2.0), float(a), 1.0)
                 br = cv2.warpAffine(b0, mat, (sz, sz), flags=cv2.INTER_LINEAR, borderValue=0)
-                mr = cv2.warpAffine(np.ones((sz, sz), np.uint8), mat, (sz, sz), flags=cv2.INTER_NEAREST, borderValue=0) > 0
-                for i in range(n_ref):
-                    mx = -1e9
-                    for sy, sx in shifts:
-                        y0a, y1a = max(0, sy), min(sz, sz + sy)
-                        x0a, x1a = max(0, sx), min(sz, sz + sx)
-                        y0b, y1b = max(0, -sy), min(sz, sz - sy)
-                        x0b, x1b = max(0, -sx), min(sz, sz - sx)
-                        m = ms[i][y0a:y1a, x0a:x1a] & mr[y0b:y1b, x0b:x1b]
-                        if float(m.sum()) < min_ov:
-                            continue
-                        va = fa[i][y0a:y1a, x0a:x1a][m]
-                        vb = br[y0b:y1b, x0b:x1b][m]
-                        va = va - va.mean()
-                        vb = vb - vb.mean()
-                        c = float(np.dot(va, vb) / (float(np.linalg.norm(va)) * float(np.linalg.norm(vb)) + 1e-9))
-                        if c > mx:
-                            mx = c
-                    vol[i, j, fi, ai] = mx
+                mr = (cv2.warpAffine(np.ones((sz, sz), np.uint8), mat, (sz, sz), flags=cv2.INTER_NEAREST, borderValue=0) > 0).astype(np.float32)
+                buf_m[:sz, :sz] = mr
+                buf_1[:sz, :sz] = br * mr
+                buf_2[:sz, :sz] = br * br * mr
+                fmb = np.conj(np.fft.rfft2(buf_m))
+                fb1 = np.conj(np.fft.rfft2(buf_1))
+                fb2 = np.conj(np.fft.rfft2(buf_2))
+                n_ov = np.fft.irfft2(fma_f * fmb, s=(pad_n, pad_n))[:, sh_idx, :][:, :, sh_idx]
+                s_a = np.fft.irfft2(fa1_f * fmb, s=(pad_n, pad_n))[:, sh_idx, :][:, :, sh_idx]
+                s_a2 = np.fft.irfft2(fa2_f * fmb, s=(pad_n, pad_n))[:, sh_idx, :][:, :, sh_idx]
+                s_b = np.fft.irfft2(fma_f * fb1, s=(pad_n, pad_n))[:, sh_idx, :][:, :, sh_idx]
+                s_b2 = np.fft.irfft2(fma_f * fb2, s=(pad_n, pad_n))[:, sh_idx, :][:, :, sh_idx]
+                s_ab = np.fft.irfft2(fa1_f * fb1, s=(pad_n, pad_n))[:, sh_idx, :][:, :, sh_idx]
+                num = s_ab - s_a * s_b / np.maximum(n_ov, 1.0)
+                da = np.maximum(s_a2 - s_a * s_a / np.maximum(n_ov, 1.0), 0.0)
+                db = np.maximum(s_b2 - s_b * s_b / np.maximum(n_ov, 1.0), 0.0)
+                ncc = np.where((n_ov >= min_ov) & (da > 1e-6) & (db > 1e-6), num / np.sqrt(da * db + 1e-12), -1.0)
+                vol[:, j, fi, ai] = np.max(ncc, axis=(1, 2))
     return vol
 
 
@@ -453,6 +466,151 @@ def rank_norm(arr: np.ndarray) -> np.ndarray:
     ranks = np.empty_like(flat, dtype=np.float32)
     ranks[order] = np.linspace(0.0, 1.0, flat.size, dtype=np.float32)
     return ranks.reshape(arr.shape)
+
+
+def rank_norm_per_ref(arr: np.ndarray) -> np.ndarray:
+    return np.stack([rank_norm(arr[i]) for i in range(arr.shape[0])], axis=0)
+
+
+def macenko_h(rgb: np.ndarray) -> np.ndarray:
+    od = -np.log(np.clip(rgb.astype(np.float32) / 255.0, 1.0 / 255.0, 1.0))
+    flat = od.reshape(-1, 3)
+    mask = np.all(flat > 0.10, axis=1)
+    if int(mask.sum()) < 50:
+        return hem_od(rgb)
+    sub = flat[mask]
+    _, _, vt = np.linalg.svd(sub - sub.mean(axis=0), full_matrices=False)
+    plane = vt[:2].T
+    proj = sub @ plane
+    phi = np.arctan2(proj[:, 1], proj[:, 0])
+    lo, hi = np.percentile(phi, [1, 99])
+    v1 = plane @ np.array([math.cos(float(lo)), math.sin(float(lo))], dtype=np.float32)
+    v2 = plane @ np.array([math.cos(float(hi)), math.sin(float(hi))], dtype=np.float32)
+    he = np.stack([v2, v1], axis=1) if v1[0] < v2[0] else np.stack([v1, v2], axis=1)
+    he = he / (np.linalg.norm(he, axis=0, keepdims=True) + 1e-8)
+    conc, _, _, _ = np.linalg.lstsq(he, flat.T, rcond=None)
+    return np.clip(conc[0].reshape(rgb.shape[:2]), 0.0, None).astype(np.float32)
+
+
+def make_hist_ch(rgb: np.ndarray, ch: str, is_ihc: bool, sigma: float) -> np.ndarray:
+    r = rgb[:, :, 0].astype(np.float32) / 255.0
+    g = rgb[:, :, 1].astype(np.float32) / 255.0
+    b = rgb[:, :, 2].astype(np.float32) / 255.0
+    if ch == "GrayInv":
+        x = 1.0 - cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY).astype(np.float32) / 255.0
+    elif ch == "LAB-L":
+        x = 1.0 - cv2.cvtColor(rgb, cv2.COLOR_RGB2LAB)[:, :, 0].astype(np.float32) / 255.0
+    elif ch == "LumenSoft":
+        hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
+        lum = (hsv[:, :, 2].astype(np.float32) / 255.0) * (1.0 - hsv[:, :, 1].astype(np.float32) / 255.0)
+        p10, p95 = np.percentile(lum, [10, 95])
+        x = np.clip((lum - p10) / (p95 - p10 + 1e-6), 0.0, 1.0).astype(np.float32)
+    elif ch == "InvRed":
+        x = 1.0 - r
+    elif ch == "ODRed":
+        x = -np.log(np.clip(r, 1.0 / 255.0, 1.0))
+    elif ch == "RuifH-InvR":
+        x = (1.0 - r) if is_ihc else hem_od(rgb)
+    elif ch == "RuifH-BmR":
+        x = np.clip(b - r, 0.0, 1.0) if is_ihc else hem_od(rgb)
+    elif ch == "HED-H":
+        x = (1.0 - r) if is_ihc else hem_od(rgb, hed_basis=True)
+    elif ch == "MacenkoH":
+        x = (1.0 - r) if is_ihc else macenko_h(rgb)
+    elif ch == "NegLabB":
+        x = -(cv2.cvtColor(rgb, cv2.COLOR_RGB2LAB)[:, :, 2].astype(np.float32) - 128.0) / 128.0
+    elif ch == "2B-R-G":
+        x = 2.0 * b - r - g
+    elif ch == "CLAHEInv":
+        x = 1.0 - cv2.createCLAHE(2.0, (8, 8)).apply(cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)).astype(np.float32) / 255.0
+    elif ch == "InvGreen":
+        x = 1.0 - g
+    elif ch == "ODNorm":
+        x = np.linalg.norm(-np.log(np.clip(rgb.astype(np.float32) / 255.0, 1.0 / 255.0, 1.0)), axis=-1).astype(np.float32)
+    elif ch == "RuifH-Same":
+        x = hem_od(rgb)
+    elif ch == "DoG":
+        gi = 1.0 - cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY).astype(np.float32) / 255.0
+        return blur0(blur0(gi, 1.0) - blur0(gi, 4.0), sigma)
+    elif ch == "LocalZGray":
+        gi = 1.0 - cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY).astype(np.float32) / 255.0
+        mu = blur0(gi, 6.0)
+        sd = np.sqrt(np.maximum(blur0((gi - mu) ** 2, 6.0), 1e-4))
+        x = ((gi - mu) / sd).astype(np.float32)
+    else:
+        raise ValueError(f"Unknown channel: {ch}")
+    return blur0(x.astype(np.float32), sigma)
+
+
+def run_borda_17ch_suite(
+    stage_name: str,
+    mid_assign: list[tuple[int, str, str, float]],
+    mid_aligned: list[np.ndarray],
+    mid_masks: list[np.ndarray],
+    p_ref: list[np.ndarray],
+    p_ihc: list[np.ndarray],
+    ref_ids: list[str],
+    ihc_ids: list[str],
+    record: Callable[..., None],
+    pack_pred: Callable[..., dict[str, dict[str, object]]],
+    vr_sig_cache: dict[float, dict[str, np.ndarray]],
+) -> None:
+    """Comprehensive Round-2 Borda-rank & Z-score 17-channel ensemble red-team suite."""
+    all17 = (
+        "GrayInv", "LAB-L", "LumenSoft", "InvRed", "ODRed", "RuifH-InvR", "RuifH-BmR",
+        "HED-H", "MacenkoH", "NegLabB", "2B-R-G", "CLAHEInv", "InvGreen", "ODNorm",
+        "RuifH-Same", "DoG", "LocalZGray",
+    )
+    subsets: dict[str, tuple[str, ...]] = {
+        "All17": all17,
+        "NoLocalZ16": tuple(c for c in all17 if c != "LocalZGray"),
+        "IntStain10": ("GrayInv", "LAB-L", "LumenSoft", "CLAHEInv", "InvRed", "ODRed", "RuifH-InvR", "RuifH-BmR", "HED-H", "RuifH-Same"),
+        "Core8": ("GrayInv", "LAB-L", "LumenSoft", "InvRed", "ODRed", "RuifH-InvR", "RuifH-BmR", "RuifH-Same"),
+    }
+    aggs: tuple[tuple[str, Callable[[np.ndarray], np.ndarray]], ...] = (
+        ("Rank", rank_norm),
+        ("PerRefRank", rank_norm_per_ref),
+        ("Z", znorm),
+        ("PerRefZ", znorm_per_ref),
+    )
+    for sig in (1.0, 1.5, 2.0):
+        if sig not in vr_sig_cache:
+            vr_sig_cache[sig] = {
+                ch: disk_ncc_volume(
+                    p_ref,
+                    p_ihc,
+                    lambda x, c=ch, s=sig: make_hist_ch(x, c, False, s),
+                    lambda x, c=ch, s=sig: make_hist_ch(x, c, True, s),
+                    ch=1,
+                    sza=120,
+                    n_ang=72,
+                )
+                for ch in all17
+            }
+        vr = vr_sig_cache[sig]
+        vm = {
+            ch: overlap_ncc_volume(
+                mid_aligned,
+                mid_masks,
+                p_ihc,
+                lambda x, c=ch, s=sig: make_hist_ch(x, c, False, s),
+                lambda x, c=ch, s=sig: make_hist_ch(x, c, True, s),
+                sz=80,
+                n_ang=72,
+            )
+            for ch in all17
+        }
+        for sub_nm, chs in subsets.items():
+            for agg_nm, nfn in aggs:
+                er = nfn(np.mean(np.stack([nfn(vr[c]) for c in chs], axis=0), axis=0))
+                em = nfn(np.mean(np.stack([nfn(vm[c]) for c in chs], axis=0), axis=0))
+                for wm in (0.0, 0.1, 0.2, 0.3, 0.4, 0.5):
+                    vf = (1.0 - wm) * er + wm * em
+                    record(
+                        f"BORDA-{stage_name}+{sub_nm}+{agg_nm}(sig={sig},wm={wm})",
+                        "borda_17ch_ensemble",
+                        pack_pred(ref_ids, mid_assign, vol_to_hung(vf, ihc_ids)),
+                    )
 
 
 def align_stage1_mid(
@@ -702,6 +860,11 @@ def main() -> int:
         gm_alt = vol_to_hung(disk_ncc_volume(p_ref, p_mid, lambda x: gray_inv(x, 1.5), lambda x: gray_inv(x, 1.5), ch=1, sza=sza_alt, n_ang=72), mid_ids)
         ga_alt, gk_alt = align_stage1_mid(p_mid, mid_ids, gm_alt)
         build_fused_suite("Gray1.5Mid", gm_alt, ga_alt, gk_alt, p_ref, p_ihc, ref_ids, ihc_ids, sza_alt, record, pack_pred, run_full_ens=True)
+
+    # Full R2-killer 17-channel Borda-rank & Z-score ensemble sweep (sig in {1.0,1.5,2.0}, wm in {0..0.5})
+    vr_sig_cache: dict[float, dict[str, np.ndarray]] = {}
+    run_borda_17ch_suite("Gray1.5Mid", gray15_mid_assign, gray15_mid_al, gray15_mid_mk, p_ref, p_ihc, ref_ids, ihc_ids, record, pack_pred, vr_sig_cache)
+    run_borda_17ch_suite("LAB1.5Mid", lab15_mid_assign, lab15_mid_al, lab15_mid_mk, p_ref, p_ihc, ref_ids, ihc_ids, record, pack_pred, vr_sig_cache)
 
     # Also keep LumMid + NCC (r+m->ihc) baseline for comparison
     for nm, fr_fn, fm_fn, fi_fn in (

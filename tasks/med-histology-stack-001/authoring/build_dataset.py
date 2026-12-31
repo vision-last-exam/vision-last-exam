@@ -10,14 +10,15 @@ uniqueness) across all 5 target fields:
   Pt-98, Pt-39, Pt-54, R-2340-2100, R-810-630 (two interior Sec 6 glandular
   anchors at (2340, 2100) and (810, 630), registered from 18 and 21 surrounding
   MIIT landmarks within r=750 px).
-Seven mutually disjoint matched-pair Sec 8 <-> Sec 10 distractors
+Thirteen mutually disjoint matched-pair Sec 8 <-> Sec 10 distractors
 (Sec 6 withheld, matched 30-50 um / 45-90 um synthetic offsets) are shuffled
-uniformly into the 12-tile mid and ihc pools:
-  Pt-71, Pt-15, Pt-120, Pt-61, Pt-34, Pt-114, Pt-90.
+uniformly into the 18-tile mid and ihc pools:
+  Pt-71, Pt-15, Pt-120, Pt-61, Pt-34, Pt-114, Pt-90, Pt-35, Pt-84, Pt-108,
+  D-1450-730, D-2050-1810, D-610-2050.
 
 Design guarantees verified by assertions:
   1. 100.0% tissue-mask containment across all 5 refs (480x480 square) and
-     all 12 mid / 12 ihc rotated 320x320 sub-fields.
+     all 18 mid / 18 ihc rotated 320x320 sub-fields.
   2. 0.00% polygon pixel overlap across all delivered crops in all 3 sections.
   3. Every 320x320 um sub-field stays strictly inside its 480x480 um ref
      footprint even after adding MIIT LOO non-rigid residual (total |dx|,|dy|
@@ -28,7 +29,7 @@ Design guarantees verified by assertions:
   5. 4-method independent registration validation (WS 8x vs MIIT global rigid,
      LOO-rigid vs local affine, wide-1100, Sec-8 center-disk GrayInv), with
      +-25.0 deg tolerance (>= 4x safety margin).
-  6. Identical 1.25x INTER_AREA + sigma=0.45 anti-aliasing across all 29 PNGs
+  6. Identical 1.25x INTER_AREA + sigma=0.45 anti-aliasing across all 41 PNGs
      suppressing Popescu-Farid 2D FFT resampling lattice peaks, plus strict
      {IHDR, IDAT, IEND} PNG chunk stripping.
 """
@@ -63,12 +64,20 @@ from collections.abc import Callable
 
 SECS = (6, 8, 10)
 REGION_LANDMARKS = ("Pt-98", "Pt-39", "Pt-54", "R-2340-2100", "R-810-630")
-DECOY_LANDMARKS = ("Pt-71", "Pt-15", "Pt-120", "Pt-61", "Pt-34", "Pt-114", "Pt-90")
+DECOY_LANDMARKS = (
+    "Pt-71", "Pt-15", "Pt-120", "Pt-61", "Pt-34", "Pt-114", "Pt-90",
+    "Pt-35", "Pt-84", "Pt-108", "D-1450-730", "D-2050-1810", "D-610-2050",
+)
 # Interior Sec 6 glandular anchors not pinned to a manual landmark label; registered
-# identically from their 18 and 21 surrounding MIIT landmarks inside LOCAL_RADIUS_PX.
+# identically from their surrounding MIIT landmarks inside LOCAL_RADIUS_PX.
 CUSTOM_SEC6_ANCHORS: dict[str, tuple[float, float]] = {
     "R-2340-2100": (2340.0, 2100.0),
     "R-810-630": (810.0, 630.0),
+}
+CUSTOM_DECOY_ANCHORS: dict[str, tuple[float, float]] = {
+    "D-1450-730": (1450.0, 730.0),
+    "D-2050-1810": (2050.0, 1810.0),
+    "D-610-2050": (610.0, 2050.0),
 }
 ANCHOR_OFFSETS_SEC6: dict[str, tuple[float, float]] = {}
 
@@ -728,7 +737,7 @@ def main() -> int:
         break
     assert mid_shifts_by_reg and ihc_shifts_by_reg, "Failed to sample valid balanced sub-FOV shifts!"
 
-    # Sample 7 matched-pair distractor regions (Sec 8 + Sec 10, ref withheld) with
+    # Sample 13 matched-pair distractor regions (Sec 8 + Sec 10, ref withheld) with
     # matched 30-50 um / 45-90 um synthetic shifts and strict mask containment!
     rng_dec = np.random.RandomState(RNG_SEED + 101)
     dec_mid_transforms: dict[str, tuple[np.ndarray, np.ndarray, float]] = {}
@@ -737,8 +746,8 @@ def main() -> int:
     dec_ihc_pose: dict[str, tuple[float, bool]] = {}
     dec_mid_shifts: dict[str, tuple[int, int]] = {}
     dec_ihc_shifts: dict[str, tuple[int, int]] = {}
-    dec_mid_flips = [bool(x) for x in rng_dec.permutation([True, True, True, True, False, False, False])]
-    dec_ihc_flips = [bool(x) for x in rng_dec.permutation([True, True, True, False, False, False, False])]
+    dec_mid_flips = [bool(x) for x in rng_dec.permutation([True] * 7 + [False] * 6)]
+    dec_ihc_flips = [bool(x) for x in rng_dec.permutation([True] * 6 + [False] * 7)]
 
     # Core target polygons for pairwise non-overlap checks during decoy shift sampling
     core_mid_polys = {
@@ -769,8 +778,9 @@ def main() -> int:
     ihc_polys: dict[str, np.ndarray] = dict(core_ihc_polys)
 
     for di, dk in enumerate(DECOY_LANDMARKS):
-        dc6 = np.array(pts[6][dk], dtype=np.float64)
-        nbrs_d = [m for m in common if m != dk and np.linalg.norm(np.array(pts[6][m]) - dc6) <= LOCAL_RADIUS_PX]
+        is_cd = dk in CUSTOM_DECOY_ANCHORS
+        dc6 = np.array(CUSTOM_DECOY_ANCHORS[dk] if is_cd else pts[6][dk], dtype=np.float64)
+        nbrs_d = [m for m in common if (m != dk if not is_cd else True) and np.linalg.norm(np.array(pts[6][m]) - dc6) <= LOCAL_RADIUS_PX]
         src_d = np.array([pts[6][m] for m in nbrs_d], dtype=np.float64)
         r8, t8, a8 = fit_rigid_2d(src_d, np.array([pts[8][m] for m in nbrs_d], dtype=np.float64))
         r10, t10, a10 = fit_rigid_2d(src_d, np.array([pts[10][m] for m in nbrs_d], dtype=np.float64))
@@ -833,13 +843,13 @@ def main() -> int:
                         break
         assert placed, f"Failed to place decoy {dk} inside mask and disjoint!"
 
-    # Shuffle the 12 pool slot IDs independently for mid and ihc (distractors mixed uniformly in 01..12)
+    # Shuffle the 18 pool slot IDs independently for mid and ihc (distractors mixed uniformly in 01..18)
     mid_slot_order = [int(x) for x in rng_dec.permutation(n_pool)]
     ihc_slot_order = [int(x) for x in rng_dec.permutation(n_pool)]
     mid_id_by_src = {src_i: mid_ids[slot_i] for slot_i, src_i in enumerate(mid_slot_order)}
     ihc_id_by_src = {src_i: ihc_ids[slot_i] for slot_i, src_i in enumerate(ihc_slot_order)}
 
-    # Verify exact 0.00% polygon pixel overlap across ALL 5 refs and ALL 12 mid / 12 ihc polygons!
+    # Verify exact 0.00% polygon pixel overlap across ALL 5 refs and ALL 18 mid / 18 ihc polygons!
     ref_polys = {
         k: polygon_in_raw(np.eye(2), np.zeros(2), anchor_c6[k], 0.0, 0.0, 0.0, REF_FOV_UM)
         for k in REGION_LANDMARKS
@@ -848,7 +858,7 @@ def main() -> int:
     assert check_polygons_disjoint(mid_polys, imgs[8].shape[:2]) == 0.0
     assert check_polygons_disjoint(ihc_polys, imgs[10].shape[:2]) == 0.0
 
-    # 4. Write 29 stripped lossless RGB PNGs (5 ref, 12 mid, 12 ihc)
+    # 4. Write 41 stripped lossless RGB PNGs (5 ref, 18 mid, 18 ihc)
     if ASSETS_DIR.exists():
         shutil.rmtree(ASSETS_DIR)
     for sub in ("ref", "mid", "ihc"):
@@ -960,7 +970,7 @@ def main() -> int:
         )
 
     for di, dk in enumerate(DECOY_LANDMARKS):
-        dc6 = np.array(pts[6][dk], dtype=np.float64)
+        dc6 = np.array(CUSTOM_DECOY_ANCHORS[dk] if dk in CUSTOM_DECOY_ANCHORS else pts[6][dk], dtype=np.float64)
         dm_id = mid_id_by_src[n + di]
         di_id = ihc_id_by_src[n + di]
         dm_ang, dm_fl = dec_mid_pose[dk]
