@@ -1,0 +1,555 @@
+{
+  "valid_format": true,
+  "reward": 0,
+  "correct_points": 20,
+  "exact_rows": 21,
+  "fraction": 0.9523809523809523,
+  "bridges": [
+    {
+      "bridge": 1,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 2,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 3,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 4,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 5,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 6,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 7,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 8,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 9,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 10,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 11,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 12,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 13,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 14,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 15,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 16,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 17,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 18,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 19,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 20,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 7,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": true
+    },
+    {
+      "bridge": 21,
+      "picture_parent": true,
+      "sound_parent": true,
+      "picture_hits": 6,
+      "sound_hits": 7,
+      "picture_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "sound_abs_error": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": false
+    }
+  ]
+}

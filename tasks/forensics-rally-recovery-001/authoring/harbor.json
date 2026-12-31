@@ -1,0 +1,73 @@
+{
+  "harbor": "0.31.0",
+  "engine": "rootless Docker",
+  "command": "harbor run -p tasks/forensics-rally-recovery-001 --agent <agent> --cpus ignore --jobs-dir <jobs> --job-name <job>",
+  "memory_mb": 4096,
+  "independent_network_none_input_hashes": {
+    "B.mov": "e6a19d86fbac4b9fc95b49cf8176e5587966b65abffe49760b1f2e96553aa62d",
+    "A.mov": "93fb8c76e65630866528ccb0c8022039991dd34091bd64b98e3a9622d8d45801"
+  },
+  "task_files_sha256": {
+    "NOTICE": "f895b78f5ca4ab82557d627e363e64016aad114bf22f5c5c0d3f13b63f7f2778",
+    "environment/Dockerfile": "de66b26f08c91a6fa87cb6543bae223229bdf5d9c1e921bf4694d0905503bfd5",
+    "environment/assets/A.mov": "93fb8c76e65630866528ccb0c8022039991dd34091bd64b98e3a9622d8d45801",
+    "environment/assets/B.mov": "e6a19d86fbac4b9fc95b49cf8176e5587966b65abffe49760b1f2e96553aa62d",
+    "instruction.md": "1be621a7b90c5a5665a91b100c1409ff375c31e499b0c5b42e07288e750f6569",
+    "solution/recover.py": "b2b0973467073f1675a405fb40d4fb723aa7f0288b340fb6a5d306f0bcb08e2d",
+    "solution/solve.sh": "df93016fde16d16ace1e0399f326ca85c1a9b6f4189e61463e5e7cf66021d8d5",
+    "task.toml": "31f8eb21d8f51fed83fa7eba54a0672923af594cf7d06955107e8872eca0fd6f",
+    "tests/evaluate.py": "dc63f0e9fc2b7574d60f6b24657d58d91b758c060e2ed636364785228947a99c",
+    "tests/gt.json": "7c1f68c1b8cf8958df7163f6eb221f0898418ae30bc076cb439249398c164147",
+    "tests/test.sh": "fe392be363c88cf88a618b4fce49e04b310ef237ed885bc497f267e00a669515"
+  },
+  "jobs": [
+    {
+      "job": "nop-checked1",
+      "agent": "nop",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "07d8a5bbaeedecfdca721680c8eb9773d0c2267402f214a9e9a5f8255e24024d",
+      "correct_points": 0,
+      "skipped_os_check": true,
+      "optional_download_failed": true
+    },
+    {
+      "job": "nop-checked2",
+      "agent": "nop",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "07d8a5bbaeedecfdca721680c8eb9773d0c2267402f214a9e9a5f8255e24024d",
+      "correct_points": 0,
+      "skipped_os_check": true,
+      "optional_download_failed": true
+    },
+    {
+      "job": "oracle-checked1",
+      "agent": "oracle",
+      "mean": 1.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "fe5927dca01c06009d156cefd17a52f5712c15ea28ab163c3f03c494f2672957",
+      "correct_points": 21,
+      "skipped_os_check": true,
+      "optional_download_failed": false
+    },
+    {
+      "job": "oracle-checked2",
+      "agent": "oracle",
+      "mean": 1.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "fe5927dca01c06009d156cefd17a52f5712c15ea28ab163c3f03c494f2672957",
+      "correct_points": 21,
+      "skipped_os_check": true,
+      "optional_download_failed": false
+    }
+  ]
+}

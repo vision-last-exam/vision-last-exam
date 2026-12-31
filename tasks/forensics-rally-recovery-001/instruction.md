@@ -1,0 +1,9 @@
+Reconstruct a damaged recording of a table tennis game. A single handheld camera recorded stereo sound. Two logs from that recording are independently shuffled.
+
+* `/workspace/A.mov` has 22 records, each with 21 frames of an upper crop and 21 slots from one microphone. Each record covers a different time window.
+* `/workspace/B.mov` has 21 records. Each bridges two chronologically consecutive A records, once per boundary. Its picture comes from a lower, nonoverlapping crop of the **earlier** window's same exposures. Its sound comes from the other microphone during the **later** window's same audio slots.
+* In each B record, picture and sound each retain seven disjoint two-slot blocks from their respective 21 slots. The selections and permutations are independent. Picture blocks preserve frame order. Each sound block is a circular buffer read from an unknown sample, wrapping once with no reversal, padding or lost samples within the block. The channels have different filtering and local gain control. No separators remain.
+
+Both files play at 25 fps with mono 48 kHz PCM. One file slot is one frame and 1,920 samples. Each B record thus occupies 14 file slots. Number records separately in file order from 1. Number slots within an A record from 0 to 20.
+
+Write `/workspace/answer.json` as a JSON array of 22 rows in chronological order. The first 21 rows must each have the form `[a, b, picture, sound]`. Here `a` is the A record ID and `b` is the B record ID bridging it to the next A record. Each of `picture` and `sound` is an array of seven original block start slots (0–19), in that B record's stored block order. For sound, report the earlier slot of the original pair regardless of the buffer read position. The last row is just `[a]`. Use every record exactly once. All values must be JSON integers. Only an entirely correct reconstruction scores 1.
