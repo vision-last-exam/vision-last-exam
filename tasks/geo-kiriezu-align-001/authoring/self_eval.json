@@ -1,0 +1,85 @@
+{
+  "task_id": "geo-kiriezu-align-001",
+  "evaluated_commit": "d9c5ead",
+  "blind_bundle_sha256": "bf7329b299b8a8bd3a35716cb35cc30822cebb2077a728b7c1aac60150c40c5c",
+  "model": "Gemini Helium (High)",
+  "harness": "Antigravity isolated blind worker (code execution enabled: Python/OpenCV/NumPy/SciPy/PIL)",
+  "airgapped": true,
+  "web_search": 0,
+  "elapsed_min": 20,
+  "scripts_run": 21,
+  "reward": 0,
+  "correct_count": 4,
+  "total_count": 10,
+  "accuracy": 0.4,
+  "per_item": [
+    {
+      "kiriezu": "kiriezu_01",
+      "predicted": "modern_A",
+      "ground_truth": "modern_I",
+      "correct": false
+    },
+    {
+      "kiriezu": "kiriezu_02",
+      "predicted": "modern_C",
+      "ground_truth": "modern_F",
+      "correct": false
+    },
+    {
+      "kiriezu": "kiriezu_03",
+      "predicted": "modern_G",
+      "ground_truth": "modern_G",
+      "correct": true
+    },
+    {
+      "kiriezu": "kiriezu_04",
+      "predicted": "modern_F",
+      "ground_truth": "modern_C",
+      "correct": false
+    },
+    {
+      "kiriezu": "kiriezu_05",
+      "predicted": "modern_J",
+      "ground_truth": "modern_J",
+      "correct": true
+    },
+    {
+      "kiriezu": "kiriezu_06",
+      "predicted": "modern_I",
+      "ground_truth": "modern_B",
+      "correct": false
+    },
+    {
+      "kiriezu": "kiriezu_07",
+      "predicted": "modern_B",
+      "ground_truth": "modern_D",
+      "correct": false
+    },
+    {
+      "kiriezu": "kiriezu_08",
+      "predicted": "modern_D",
+      "ground_truth": "modern_A",
+      "correct": false
+    },
+    {
+      "kiriezu": "kiriezu_09",
+      "predicted": "modern_H",
+      "ground_truth": "modern_H",
+      "correct": true
+    },
+    {
+      "kiriezu": "kiriezu_10",
+      "predicted": "modern_E",
+      "ground_truth": "modern_E",
+      "correct": true
+    }
+  ],
+  "verifier_report": {
+    "reward": 0,
+    "matched": 4,
+    "total": 10,
+    "exact_match": false,
+    "accuracy": 0.4
+  },
+  "notes": "Blind worker had access only to instruction.md and environment/assets/. Zero reads outside blind workspace, zero board reads, zero network calls. Solved 4/10 distinct topological anchors (kiriezu_03->modern_G curved moat, kiriezu_05->modern_J Hongo estate+pond, kiriezu_09->modern_H Fukagawa canal cross, kiriezu_10->modern_E Shiba/Atago) but fell into a 2-swap (02/04 <-> C/F) and a 4-cycle (01/06/07/08 <-> A/B/D/I) among distorted Edo grid neighborhoods."
+}

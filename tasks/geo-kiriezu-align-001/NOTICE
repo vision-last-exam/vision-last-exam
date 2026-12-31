@@ -1,0 +1,26 @@
+Third-Party Data Attribution and Notices — geo-kiriezu-align-001
+=================================================================
+
+1. Historical Edo Kiriezu Woodblock Maps (kiriezu_01.png .. kiriezu_10.png)
+   - Dataset: Edo Maps Dataset (Owariya Kiriezu, 1849-1854), 10 distinct sheets
+     (sheets 02, 03, 04, 06, 08, 12, 13, 14, 16, 20).
+   - Curation & Georeferencing: Center for Open Data in the Humanities (CODH),
+     Research Organization of Information and Systems (ROIS-DS), Japan.
+     URL: https://codh.rois.ac.jp/edo-maps/
+     License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+   - Original Woodblock Scans: National Diet Library (NDL) Digital Collections,
+     Tokyo, Japan (IIIF manifests 1286660, 1286645, 1286662, 1286659, 1286668,
+     1286670, 1286207, 1286680, 1286679, 1286676; public domain historical prints).
+   - Modifications: Interior square crops extracted, all readable kanji place
+     names, house labels, and family crests erased/inpainted, water/road contrast
+     normalized to 512x512 8-bit grayscale PNGs with metadata stripped.
+
+2. Modern Street & Waterway Network Maps (modern_A.png .. modern_J.png)
+   - Source: OpenStreetMap highway, waterway, and natural=water vector geometries
+     retrieved via the Overpass API.
+   - Attribution: (c) OpenStreetMap contributors.
+     URL: https://www.openstreetmap.org/copyright
+     License: Open Database License 1.0 (ODbL-1.0).
+   - Modifications: Rendered as label-free 512x512 8-bit grayscale monochrome maps
+     (no street names, POIs, compass roses, or watermarks), randomly rotated to
+     arbitrary azimuths, tone-normalized, and stripped of metadata.

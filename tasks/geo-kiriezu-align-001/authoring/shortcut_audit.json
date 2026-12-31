@@ -1,0 +1,119 @@
+{
+  "task_id": "geo-kiriezu-align-001",
+  "attacks": {
+    "constant_answer (all modern_A)": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": null,
+      "note": "rejected as non-bijection"
+    },
+    "identity_order (01->A..10->J)": {
+      "hits": "0/10",
+      "reward": 0,
+      "mean_margin": null
+    },
+    "random_bijection_chance": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": null,
+      "note": "E[hits]=1.0/10, P(10/10)=1/10!=2.76e-7"
+    },
+    "png_byte_size": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -0.2954
+    },
+    "global_mean_std_skew_kurt": {
+      "hits": "0/10",
+      "reward": 0,
+      "mean_margin": -0.9158
+    },
+    "histogram_32bin_corr": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -0.1242
+    },
+    "border_corner_strip_stats": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -0.854
+    },
+    "fft_2d_radial_power_spectrum": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -0.05
+    },
+    "fft_2d_angular_circshift": {
+      "hits": "4/10",
+      "reward": 0,
+      "mean_margin": -0.0602
+    },
+    "edge_density_canny": {
+      "hits": "0/10",
+      "reward": 0,
+      "mean_margin": -0.8535
+    },
+    "water_dark_frac (<140)": {
+      "hits": "2/10",
+      "reward": 0,
+      "mean_margin": -0.7111
+    },
+    "road_pale_frac (>220)": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -0.4905
+    },
+    "laplacian_variance": {
+      "hits": "0/10",
+      "reward": 0,
+      "mean_margin": -1.2124
+    },
+    "connected_comp_dark (<145)": {
+      "hits": "2/10",
+      "reward": 0,
+      "mean_margin": -0.7059
+    },
+    "orb_rotated_12ang_lowe": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -9.2
+    },
+    "sift_rotated_12ang_lowe": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -29.2
+    },
+    "ncc_rot36_scale3_raw_gray": {
+      "hits": "0/10",
+      "reward": 0,
+      "mean_margin": -0.1153
+    },
+    "ncc_rot36_scale3_abs_polarity": {
+      "hits": "0/10",
+      "reward": 0,
+      "mean_margin": -0.0732
+    },
+    "ncc_rot36_scale3_sobel_grad": {
+      "hits": "2/10",
+      "reward": 0,
+      "mean_margin": -0.0711
+    },
+    "ncc_rot36_scale3_canny_blur": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -0.0776
+    },
+    "ncc_rot36_scale3_water_mask": {
+      "hits": "0/10",
+      "reward": 0,
+      "mean_margin": -0.1695
+    },
+    "chamfer_rot36_water_mask": {
+      "hits": "1/10",
+      "reward": 0,
+      "mean_margin": -300000002.6898
+    }
+  },
+  "max_hits": 4,
+  "any_reward_1": false
+}

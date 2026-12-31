@@ -1,0 +1,490 @@
+{
+  "task_id": "geo-kiriezu-align-001",
+  "seed": 2026123123,
+  "sources": [
+    {
+      "name": "CODH Edo Maps Dataset (Owariya Kiriezu, 1849-1854)",
+      "provider": "Center for Open Data in the Humanities (ROIS-DS) / National Diet Library Digital Collections",
+      "url": "https://codh.rois.ac.jp/edo-maps/",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "OpenStreetMap Road & Waterway Vectors via Overpass API",
+      "provider": "OpenStreetMap Contributors",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "asset_spec": {
+    "count": 20,
+    "resolution": "512x512",
+    "mode": "L (8-bit grayscale PNG, metadata stripped)",
+    "total_bytes": 2974559
+  },
+  "spatial_separation": {
+    "min_center_distance_km": 1.59,
+    "bbox_overlaps": []
+  },
+  "items": [
+    {
+      "kiriezu_id": "kiriezu_01",
+      "modern_id": "modern_I",
+      "sheet": "02",
+      "year": 1849,
+      "district": "Tsukiji / Hatchobori",
+      "description_ja": "江戸切絵図「尾張屋版」 築地八町堀日本橋南絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286660/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/02/1849/ndl.json",
+      "crop_px": [
+        2292,
+        970,
+        1498,
+        1498
+      ],
+      "center_lat_lon": [
+        35.67335,
+        139.772864
+      ],
+      "bbox_lat_lon": [
+        35.665743,
+        139.763823,
+        35.680955,
+        139.781898
+      ],
+      "ground_span_km": 1.217,
+      "markers_in_crop": 196,
+      "modern_random_rot_deg": 336.88,
+      "kiriezu_align_rot_deg": -61.2,
+      "kiriezu_sha256": "2A238FE8095184B31184880CD6F729EB593B934C881AB6555EBA86472F39C108",
+      "modern_sha256": "A56DD6E9000A51706D8E880820C7F42376E4331471951D08FF2FE2EDFCE39F4D",
+      "kiriezu_mean_std": [
+        197.5,
+        35.98
+      ],
+      "modern_mean_std": [
+        197.55,
+        36.03
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 230,
+        "red_crests_erased": 11,
+        "erased_pixel_frac": 0.6464,
+        "water_pixel_frac": 0.0452
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_02",
+      "modern_id": "modern_F",
+      "sheet": "12",
+      "year": 1851,
+      "district": "Ichigaya / Ushigome",
+      "description_ja": "江戸切絵図「尾張屋版」 市ヶ谷牛込絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286670/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/12/1851/ndl.json",
+      "crop_px": [
+        1977,
+        1075,
+        2200,
+        2200
+      ],
+      "center_lat_lon": [
+        35.699717,
+        139.730871
+      ],
+      "bbox_lat_lon": [
+        35.693607,
+        139.722891,
+        35.705825,
+        139.738853
+      ],
+      "ground_span_km": 1.055,
+      "markers_in_crop": 132,
+      "modern_random_rot_deg": 0.19,
+      "kiriezu_align_rot_deg": -152.74,
+      "kiriezu_sha256": "65D6C37905E28D2F3CB12D017D55098CDF745E9DF728EAAF72C51A95ABCFAB91",
+      "modern_sha256": "54A6BE9CBF7E1029A2DC61ABEBACEFC6F055404FD84703302CA8FC189232CEAF",
+      "kiriezu_mean_std": [
+        197.89,
+        33.14
+      ],
+      "modern_mean_std": [
+        197.52,
+        36.01
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 153,
+        "red_crests_erased": 5,
+        "erased_pixel_frac": 0.6261,
+        "water_pixel_frac": 0.0001
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_03",
+      "modern_id": "modern_G",
+      "sheet": "06",
+      "year": 1850,
+      "district": "Surugadai / Ogawamachi",
+      "description_ja": "江戸切絵図「尾張屋版」 駿河台小川町絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286659/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/06/1850/ndl.json",
+      "crop_px": [
+        1930,
+        1294,
+        1668,
+        1668
+      ],
+      "center_lat_lon": [
+        35.696212,
+        139.757341
+      ],
+      "bbox_lat_lon": [
+        35.691495,
+        139.751968,
+        35.700927,
+        139.762715
+      ],
+      "ground_span_km": 0.918,
+      "markers_in_crop": 55,
+      "modern_random_rot_deg": 272.37,
+      "kiriezu_align_rot_deg": -173.85,
+      "kiriezu_sha256": "1EF4CEDAC68ADAB7A550ADE873ADF8C0785DBF101EE158B5BA87C0E2C7132AFE",
+      "modern_sha256": "CFE1085D65E1D63EC9D2C32DD0C74DDD7BB3AAB12EFA00A82B400DD85562634D",
+      "kiriezu_mean_std": [
+        197.52,
+        36.01
+      ],
+      "modern_mean_std": [
+        197.5,
+        36.0
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 60,
+        "red_crests_erased": 13,
+        "erased_pixel_frac": 0.6016,
+        "water_pixel_frac": 0.0361
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_04",
+      "modern_id": "modern_C",
+      "sheet": "08",
+      "year": 1850,
+      "district": "Yotsuya",
+      "description_ja": "江戸切絵図「尾張屋版」 四ツ谷絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286668/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/08/1850/ndl.json",
+      "crop_px": [
+        2045,
+        988,
+        1921,
+        1921
+      ],
+      "center_lat_lon": [
+        35.684422,
+        139.721593
+      ],
+      "bbox_lat_lon": [
+        35.678625,
+        139.714394,
+        35.690223,
+        139.728794
+      ],
+      "ground_span_km": 1.181,
+      "markers_in_crop": 172,
+      "modern_random_rot_deg": 191.77,
+      "kiriezu_align_rot_deg": 96.08,
+      "kiriezu_sha256": "D497EC70B3456092B86E34BA7514E3B4BA02F79F7D1C1E81DF5B90A57F5BAC64",
+      "modern_sha256": "CF0239BDADA2F107D40DA0D884F5D341EB3381F56D94257C8A04807BE0E05569",
+      "kiriezu_mean_std": [
+        197.71,
+        34.88
+      ],
+      "modern_mean_std": [
+        197.57,
+        35.6
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 185,
+        "red_crests_erased": 18,
+        "erased_pixel_frac": 0.7398,
+        "water_pixel_frac": 0.0041
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_05",
+      "modern_id": "modern_J",
+      "sheet": "20",
+      "year": 1853,
+      "district": "Hongo / Yushima",
+      "description_ja": "江戸切絵図「尾張屋版」 本郷湯島絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286676/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/20/1853/ndl.json",
+      "crop_px": [
+        2240,
+        1181,
+        2050,
+        2050
+      ],
+      "center_lat_lon": [
+        35.713591,
+        139.760407
+      ],
+      "bbox_lat_lon": [
+        35.706249,
+        139.752079,
+        35.720929,
+        139.768732
+      ],
+      "ground_span_km": 1.532,
+      "markers_in_crop": 146,
+      "modern_random_rot_deg": 320.64,
+      "kiriezu_align_rot_deg": -90.12,
+      "kiriezu_sha256": "12ADA08E9E63B6C0B172A1E405477492E198111D071B3BE603BFAD286BEE57EB",
+      "modern_sha256": "9E54A4CB1F3F9CB2FA2C509E219664C2E519AB3916877A6ACF575B3E5BC3E061",
+      "kiriezu_mean_std": [
+        197.71,
+        34.82
+      ],
+      "modern_mean_std": [
+        197.46,
+        36.0
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 165,
+        "red_crests_erased": 46,
+        "erased_pixel_frac": 0.5919,
+        "water_pixel_frac": 0.0142
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_06",
+      "modern_id": "modern_B",
+      "sheet": "16",
+      "year": 1852,
+      "district": "Honjo",
+      "description_ja": "江戸切絵図「尾張屋版」 本所絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286679/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/16/1852/ndl.json",
+      "crop_px": [
+        1984,
+        1293,
+        2200,
+        2200
+      ],
+      "center_lat_lon": [
+        35.700865,
+        139.806426
+      ],
+      "bbox_lat_lon": [
+        35.693659,
+        139.797028,
+        35.708075,
+        139.81582
+      ],
+      "ground_span_km": 1.561,
+      "markers_in_crop": 237,
+      "modern_random_rot_deg": 321.23,
+      "kiriezu_align_rot_deg": -3.46,
+      "kiriezu_sha256": "4C121D340B654ED35D1AF5F838F5B8C2F695F50A082A1FCB52F656F2366ABF9E",
+      "modern_sha256": "FB367E2C5AAD7587D43BC80D8459B9A66A7B28119A6990FD3DDFB428D2E0EB3D",
+      "kiriezu_mean_std": [
+        197.53,
+        36.02
+      ],
+      "modern_mean_std": [
+        197.5,
+        36.01
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 261,
+        "red_crests_erased": 35,
+        "erased_pixel_frac": 0.8022,
+        "water_pixel_frac": 0.0415
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_07",
+      "modern_id": "modern_D",
+      "sheet": "13",
+      "year": 1851,
+      "district": "Shitaya / Ueno",
+      "description_ja": "江戸切絵図「尾張屋版」 下谷絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286207/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/13/1851/ndl.json",
+      "crop_px": [
+        1915,
+        1316,
+        1762,
+        1762
+      ],
+      "center_lat_lon": [
+        35.707617,
+        139.77639
+      ],
+      "bbox_lat_lon": [
+        35.702448,
+        139.771204,
+        35.712786,
+        139.781566
+      ],
+      "ground_span_km": 0.956,
+      "markers_in_crop": 120,
+      "modern_random_rot_deg": 250.11,
+      "kiriezu_align_rot_deg": -83.69,
+      "kiriezu_sha256": "39FDA94BF42724115FC320C612074FD0465D3F843C219EAF2CD4911A77C560F4",
+      "modern_sha256": "0EAFE3C92CA750E814767884D20AE823DA01C1B7A55D7593F3C054001553E950",
+      "kiriezu_mean_std": [
+        197.55,
+        35.81
+      ],
+      "modern_mean_std": [
+        197.49,
+        35.99
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 128,
+        "red_crests_erased": 8,
+        "erased_pixel_frac": 0.7049,
+        "water_pixel_frac": 0.0202
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_08",
+      "modern_id": "modern_A",
+      "sheet": "03",
+      "year": 1850,
+      "district": "Nihonbashi / Kanda / Hamacho",
+      "description_ja": "江戸切絵図「尾張屋版」 日本橋北神田浜町絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286645/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/03/1850/ndl.json",
+      "crop_px": [
+        2198,
+        1000,
+        1785,
+        1785
+      ],
+      "center_lat_lon": [
+        35.690073,
+        139.77793
+      ],
+      "bbox_lat_lon": [
+        35.684239,
+        139.771032,
+        35.695909,
+        139.784814
+      ],
+      "ground_span_km": 1.131,
+      "markers_in_crop": 165,
+      "modern_random_rot_deg": 9.67,
+      "kiriezu_align_rot_deg": 8.42,
+      "kiriezu_sha256": "CB2D27D17E9562D318382CDD3A983B96719D0CDA3CF065AB4B470BA35DE4C88A",
+      "modern_sha256": "DE159D6CD215A6C0DA55D163191F454C6B82C72386705BF0C51F0495EECC7A3E",
+      "kiriezu_mean_std": [
+        197.65,
+        35.21
+      ],
+      "modern_mean_std": [
+        197.4,
+        36.03
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 188,
+        "red_crests_erased": 6,
+        "erased_pixel_frac": 0.8843,
+        "water_pixel_frac": 0.0194
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_09",
+      "modern_id": "modern_H",
+      "sheet": "14",
+      "year": 1852,
+      "district": "Fukagawa",
+      "description_ja": "江戸切絵図「尾張屋版」 深川絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286680/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/14/1852/ndl.json",
+      "crop_px": [
+        1540,
+        1070,
+        2200,
+        2200
+      ],
+      "center_lat_lon": [
+        35.681872,
+        139.804455
+      ],
+      "bbox_lat_lon": [
+        35.673206,
+        139.795072,
+        35.690537,
+        139.813833
+      ],
+      "ground_span_km": 1.742,
+      "markers_in_crop": 246,
+      "modern_random_rot_deg": 11.84,
+      "kiriezu_align_rot_deg": -3.3,
+      "kiriezu_sha256": "834AAAF06DC9CD1405325F1425134B7A42AF6CF76FB06E016565268152DF666F",
+      "modern_sha256": "8E41D0F6A149F4E27B01CBABD793500CA20C1A22FF62BAB6A8D7B086C8261CDF",
+      "kiriezu_mean_std": [
+        197.49,
+        36.0
+      ],
+      "modern_mean_std": [
+        197.57,
+        36.1
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 260,
+        "red_crests_erased": 11,
+        "erased_pixel_frac": 0.6155,
+        "water_pixel_frac": 0.0734
+      }
+    },
+    {
+      "kiriezu_id": "kiriezu_10",
+      "modern_id": "modern_E",
+      "sheet": "04",
+      "year": 1850,
+      "district": "Shiba / Atago",
+      "description_ja": "江戸切絵図「尾張屋版」 芝愛宕下絵図",
+      "iiif_service": "https://dl.ndl.go.jp/api/iiif/1286662/R0000001",
+      "curation_url": "https://codh.rois.ac.jp/edo-maps/owariya/04/1850/ndl.json",
+      "crop_px": [
+        1744,
+        1084,
+        1758,
+        1758
+      ],
+      "center_lat_lon": [
+        35.662078,
+        139.75021
+      ],
+      "bbox_lat_lon": [
+        35.655387,
+        139.742139,
+        35.668773,
+        139.75828
+      ],
+      "ground_span_km": 1.208,
+      "markers_in_crop": 188,
+      "modern_random_rot_deg": 259.64,
+      "kiriezu_align_rot_deg": 17.42,
+      "kiriezu_sha256": "FD42C0DF21CABDE03982B4CD333D4A772802034DF3A16DCF1357AA3AAB1DEE9E",
+      "modern_sha256": "1386FAD57E4E39CB0F531627CF1CB14E42796001E61CFB1E6A5C27AA7918EDFC",
+      "kiriezu_mean_std": [
+        197.53,
+        35.83
+      ],
+      "modern_mean_std": [
+        197.5,
+        35.96
+      ],
+      "erasure_stats": {
+        "ndl_boxes_in_crop": 205,
+        "red_crests_erased": 77,
+        "erased_pixel_frac": 0.6327,
+        "water_pixel_frac": 0.002
+      }
+    }
+  ]
+}
