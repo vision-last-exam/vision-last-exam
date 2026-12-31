@@ -1,0 +1,6 @@
+Images: EBSD patterns of recrystallised nickel, from the "nickel_ebsd_large" data set.
+Source: https://doi.org/10.5281/zenodo.3265037, as redistributed in https://github.com/pyxem/kikuchipy-data
+(nickel_ebsd_large/patterns_v2.h5, which also holds the refined orientations and pattern centres).
+Please also cite kikuchipy, https://doi.org/10.5281/zenodo.3597646.
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Changes: 36 of the 4125 patterns were selected, renamed and saved as PNG. Pixel values are unchanged.
