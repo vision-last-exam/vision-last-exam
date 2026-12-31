@@ -1,0 +1,2 @@
+blind/claude_r1/out.json 6/16 pred_female 8 binom p 0.895 reward 0
+blind/codex_r1/last.md 6/16 pred_female 8 binom p 0.895 reward 0

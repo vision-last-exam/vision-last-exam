@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b779-48b6-7492-80b5-1cf0fe6a3f96"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"answers\":{\"Q01\":\"female\",\"Q02\":\"female\",\"Q03\":\"male\",\"Q04\":\"female\",\"Q05\":\"female\",\"Q06\":\"male\",\"Q07\":\"male\",\"Q08\":\"female\",\"Q09\":\"female\",\"Q10\":\"male\",\"Q11\":\"female\",\"Q12\":\"male\",\"Q13\":\"male\",\"Q14\":\"male\",\"Q15\":\"male\",\"Q16\":\"female\"}}"}}
+{"type":"turn.completed","usage":{"input_tokens":25967,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":391,"reasoning_output_tokens":302}}

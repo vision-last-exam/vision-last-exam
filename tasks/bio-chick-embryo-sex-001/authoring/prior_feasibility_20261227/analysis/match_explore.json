@@ -1,0 +1,52 @@
+{
+ "random/stats": {
+  "exact_rate": 0.0,
+  "item_acc": 0.20583333333333334,
+  "n_sets": 200
+ },
+ "random/full": {
+  "exact_rate": 0.0,
+  "item_acc": 0.3933333333333333,
+  "n_sets": 200
+ },
+ "random/crop": {
+  "exact_rate": 0.015,
+  "item_acc": 0.42916666666666664,
+  "n_sets": 200
+ },
+ "random/full_ri": {
+  "exact_rate": 0.0,
+  "item_acc": 0.35208333333333336,
+  "n_sets": 200
+ },
+ "random/crop_ri": {
+  "exact_rate": 0.0,
+  "item_acc": 0.38208333333333333,
+  "n_sets": 200
+ },
+ "same_batch/stats": {
+  "exact_rate": 0.0,
+  "item_acc": 0.18333333333333332,
+  "n_sets": 60
+ },
+ "same_batch/full": {
+  "exact_rate": 0.0,
+  "item_acc": 0.3763888888888889,
+  "n_sets": 60
+ },
+ "same_batch/crop": {
+  "exact_rate": 0.0,
+  "item_acc": 0.3888888888888889,
+  "n_sets": 60
+ },
+ "same_batch/full_ri": {
+  "exact_rate": 0.0,
+  "item_acc": 0.36527777777777776,
+  "n_sets": 60
+ },
+ "same_batch/crop_ri": {
+  "exact_rate": 0.0,
+  "item_acc": 0.3861111111111111,
+  "n_sets": 60
+ }
+}

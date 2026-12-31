@@ -1,0 +1,11 @@
+[robustness] PASS empty_file -> exit=0, reward=0
+[robustness] PASS malformed_json -> exit=0, reward=0
+[robustness] PASS null_root -> exit=0, reward=0
+[robustness] PASS wrong_root_type -> exit=0, reward=0
+[robustness] PASS nan_constant -> exit=0, reward=0
+[robustness] PASS inf_constant -> exit=0, reward=0
+[robustness] PASS neg_inf_constant -> exit=0, reward=0
+[robustness] PASS duplicate_json_key -> exit=0, reward=0
+[robustness] PASS nested_duplicate_json_key -> exit=0, reward=0
+[robustness] PASS unpaired_surrogate -> exit=0, reward=0
+[robustness] All verifier robustness probes passed.

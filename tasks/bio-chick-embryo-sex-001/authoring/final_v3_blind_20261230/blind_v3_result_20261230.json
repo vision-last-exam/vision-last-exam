@@ -1,0 +1,43 @@
+{
+  "benchmark": "bio-chick-embryo-sex-001 final V3 blind kit",
+  "timestamp_local": "2026-12-30T07:02:06+08:00",
+  "model_alias_requested": "Antigravity local hub -m pro (prior probe metadata)",
+  "model_metadata": {
+    "modelName": "MODEL_PLACEHOLDER_M562",
+    "apiProvider": "API_PROVIDER_GOOGLE_GEMINI"
+  },
+  "conversation_id": "c1efa604-70fa-4920-990c-4ed23916f986",
+  "kit": "artifacts/vle_response_20261229/sexing/blind_kit_v3",
+  "kit_prompt_sha256": "40364379bc83a7dddd3c368eaeaebd7bc242d711a39cc4830a018e9b1ad8aa1b",
+  "initial_instruction_sha256": "94715b8d2c9e110d3e87a2a361fec99ea0c7e10990f448ce36f6ed5022c54626",
+  "answer": {
+    "female_cohort": {
+      "pair_1": "B",
+      "pair_2": "B",
+      "pair_3": "B",
+      "pair_4": "B",
+      "pair_5": "B"
+    }
+  },
+  "ground_truth_private": {
+    "female_cohort": {
+      "pair_1": "B",
+      "pair_2": "A",
+      "pair_3": "A",
+      "pair_4": "A",
+      "pair_5": "A"
+    }
+  },
+  "per_pair_correct": {
+    "pair_1": true,
+    "pair_2": false,
+    "pair_3": false,
+    "pair_4": false,
+    "pair_5": false
+  },
+  "pairs_correct": 1,
+  "pairs_total": 5,
+  "reward": 0,
+  "final_step_index": 150,
+  "trajectory": "<AUTHOR_LOCAL_PATH>\\default-workspace\\artifacts\\vle_response_20261229\\sexing\\antigravity_v3_pro_final_trajectory_20261230_0702.json"
+}

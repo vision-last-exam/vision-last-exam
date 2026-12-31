@@ -1,0 +1,14 @@
+truth  FMMFMFMMFFFMMFFM
+claude55_r1     FMFMFMMFFMFFMMMF 6 /16
+claude55_r2     MMFMFMMFFMFFMMFF 6 /16
+claude56x_r1    FFFFFMMFFMMMMMMF 6 /16
+codex_astra_r1  FFMFFMFFFMMMMMMF 6 /16
+codex_astra_r2  FFMFFMMFFMFMMMMF 8 /16
+gpt63x_r1       FFFFMMMFFMMFMMMF 6 /16
+claude55_r1 [16, 14, 12, 10, 12, 12]
+claude55_r2 [14, 16, 10, 8, 10, 10]
+claude56x_r1 [12, 10, 16, 14, 14, 14]
+codex_astra_r1 [10, 8, 14, 16, 14, 12]
+codex_astra_r2 [12, 10, 14, 14, 16, 12]
+gpt63x_r1 [12, 10, 14, 12, 12, 16]
+majority-vote correct 6

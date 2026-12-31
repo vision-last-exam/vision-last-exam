@@ -1,0 +1,1 @@
+Continue from where you left off and finish the task. Return only the exact required JSON object with female_cohort answers for pair_1 through pair_5 when done; do not use web or external data. Work only from the local blind kit files.

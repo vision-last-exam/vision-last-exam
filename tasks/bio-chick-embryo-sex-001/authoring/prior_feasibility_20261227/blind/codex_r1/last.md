@@ -1,0 +1,1 @@
+{"answers":{"Q01":"female","Q02":"female","Q03":"male","Q04":"female","Q05":"female","Q06":"male","Q07":"female","Q08":"female","Q09":"female","Q10":"male","Q11":"male","Q12":"male","Q13":"male","Q14":"male","Q15":"male","Q16":"female"}}

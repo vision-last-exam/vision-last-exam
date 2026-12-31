@@ -1,0 +1,11 @@
+{
+ "draw": 2,
+ "ref": "GoogLeNet wide single seed (q_models9 recipe; trained on HH19 only)",
+ "seed": 0,
+ "correct": 178,
+ "n": 300,
+ "acc": 0.5933333333333334,
+ "auc": 0.6027555555555556,
+ "pass_": true,
+ "secs": 44.7
+}

@@ -1,0 +1,15 @@
+{
+ "view": "heart",
+ "seed": 2,
+ "draw": 4,
+ "n_train": 1539,
+ "correct_hh19": 163,
+ "acc_hh19": 0.5433333333333333,
+ "auc_hh19": 0.5825777777777779,
+ "pass_hh19": false,
+ "correct_bothdays": 175,
+ "acc_bothdays": 0.5833333333333334,
+ "auc_bothdays": 0.5901777777777778,
+ "n_with_hh25": 221,
+ "secs": 38.5
+}
