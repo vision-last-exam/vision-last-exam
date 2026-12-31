@@ -3,8 +3,8 @@ artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
 
 [task]
 name = "vle/phys-fiber-redshift-001"
-version = "0.1.0"
-description = "Recover galaxy redshifts from two-arm fiber spectrograph CCD exposures and comparison-lamp images."
+version = "0.2.0"
+description = "Recover a lost fiber crosswalk and galaxy redshifts from blue CCD exposures and an unordered red spectral strip export."
 keywords = ["vle", "D01", "phys", "optical-spectroscopy", "redshift", "wavelength-calibration"]
 
 [metadata]
@@ -13,13 +13,13 @@ domain = "D01 Physical Sciences"
 capability = "III. Super-Decoding"
 modality = "multi_image"
 audio_removed = true
-image_count = 16
-image_resolution = "216x3840"
+image_count = 9
+image_resolution = "8 x 216x3840; 1 x 168x3580"
 source_platform = "Dark Energy Spectroscopic Instrument public data archive"
 source_id = "DESI DR1 iron, 20210507, b0 and r0, exposures 87539 and 87599"
 source_license = "CC-BY-4.0"
 face_policy = "strict_zero_face"
-reward_rule = "1 iff the exact 24-key object contains only finite numeric redshifts and every absolute error is at most 0.00060; otherwise 0."
+reward_rule = "1 iff all 24 [red strip ID, redshift] pairs have the correct integer ID and absolute redshift error at most 0.00060; otherwise 0."
 
 [agent]
 timeout_sec = 7200

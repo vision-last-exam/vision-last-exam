@@ -7,7 +7,6 @@ import struct
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
 
 import numpy as np
 
@@ -23,13 +22,14 @@ EPS = Decimal("0.00060")
 
 def media():
     files = sorted(ASSETS.iterdir())
-    assert len(files) == 16
+    assert len(files) == 9
     total = 0
     for file in files:
         blob = file.read_bytes()
         total += len(blob)
         assert blob[:8] == b"\x89PNG\r\n\x1a\n"
-        assert struct.unpack(">IIBB", blob[16:26]) == (216, 3840, 16, 0)
+        shape = (168, 3580) if file.name == "red.png" else (216, 3840)
+        assert struct.unpack(">IIBB", blob[16:26]) == (*shape, 16, 0)
         i = 8
         while i < len(blob):
             size, tag = struct.unpack(">I4s", blob[i:i+8])
@@ -37,7 +37,7 @@ def media():
             i += size + 12
         assert i == len(blob) and tag == b"IEND"
     assert total <= 30 * 2**20
-    print(f"16 PNGs, IHDR/IDAT/IEND only, {total} bytes")
+    print(f"9 PNGs, IHDR/IDAT/IEND only, {total} bytes")
 
 
 def run(work):
@@ -60,29 +60,38 @@ def run(work):
     subprocess.run(["bash", ROOT / "solution/solve.sh"], env=env, check=True)
     grade(1)
     oracle = json.loads(answer.read_text())
-    errors = [abs(Decimal(str(oracle[k])) - z) for k, z in TRUTH.items()]
+    errors = [abs(Decimal(str(oracle[k][1])) - z) for k, (_, z) in TRUTH.items()]
     print(f"nop=0 oracle=1; max |dz|={max(errors)} median={np.median(errors)}")
 
     k = inv.TARGETS[0]
     rest = json.dumps({a: b for a, b in oracle.items() if a != k})
 
-    def submit(token):
-        return '{"' + k + '":' + token + ',' + rest[1:]
+    def submit(token, slot=str(TRUTH[k][0])):
+        return '{"' + k + '":[' + slot + ',' + token + '],' + rest[1:]
 
     invalid = [b"\xff", "", "{", "[]", "null", "{}", rest, submit("0.3") + "x",
                json.dumps(dict(oracle, extra=1)), b" " * 65537,
                "[" * 2000 + "]" * 2000]
     for key in [k, " " + k, k + " "]:
-        invalid.append('{"' + key + '":' + str(oracle[k]) + ',' + json.dumps(oracle)[1:])
+        invalid.append('{"' + key + '":null,' + json.dumps(oracle)[1:])
     for token in ["true", "false", "null", "NaN", "Infinity", "-Infinity", "1e999",
                   "1e999999999999999999999", "[]", "{}", json.dumps(str(oracle[k]))]:
         invalid.append(submit(token))
+    for slot in ("true", "null", "0", "25", "[]", str(TRUTH[k][0])+".0",
+                 str(TRUTH[k][0])+"e0", json.dumps(str(TRUTH[k][0])), str(TRUTH[inv.TARGETS[1]][0])):
+        invalid.append(submit(str(TRUTH[k][1]), slot))
+    for malformed in (None, oracle[k][1], [oracle[k][0]], oracle[k]+[0], {}):
+        invalid.append(json.dumps({**oracle, k: malformed}))
     for bad in invalid:
         grade(0, bad)
+    compact = json.dumps(oracle).encode()
+    grade(1, compact.ljust(65536))
+    grade(0, compact.ljust(65537))
+    grade(1, json.dumps(dict(reversed(list(oracle.items())))))
     with localcontext() as ctx:
         ctx.prec = 100
         for direction in [-1, 1]:
-            edge = TRUTH[k] + direction * EPS
+            edge = TRUTH[k][1] + direction * EPS
             grade(1, submit(str(edge)))
             grade(1, submit(str(edge - direction * Decimal("1e-58"))))
             grade(0, submit(str(edge + direction * Decimal("1e-58"))))
@@ -90,68 +99,68 @@ def run(work):
     return oracle, grade
 
 
+def alternative_gap(cost, chosen):
+    # Every distinct permutation omits at least one edge in the winner.
+    best = cost[np.arange(len(chosen)), chosen].sum()
+    gaps = []
+    for i, j in enumerate(chosen):
+        forbidden = -cost.copy()
+        forbidden[i, j] = np.inf
+        alternative = inv.linear_sum_assignment(forbidden)
+        gaps.append(best - cost[alternative].sum())
+    return min(gaps)
+
+
 def controls(oracle, grade):
-    def assess(name, predictions):
-        hits = sum(abs(Decimal(str(predictions[k])) - z) <= EPS for k, z in TRUTH.items())
-        grade(int(name == "12-bit"), json.dumps(predictions))
-        print(f"{name}: {hits}/24, reward={int(hits == len(TRUTH))}")
-
-    def reduced_read(assets, field, arm, kind):
-        with inv.Image.open(assets / f"{field}_{arm}_{kind}.png") as im:
-            code = np.rint(np.asarray(im, float) / 16) * 16
-            return 8 * np.sinh((code - 24576) / 4000)
-
     labels = inv.TARGETS
-    assess("text only: prior midpoint", dict.fromkeys(labels, 0.275))
-    assess("cyclic fiber reassignment", dict(zip(labels, (oracle[k] for k in labels[1:] + labels[:1]))))
-    alternatives = {m: {} for m in ("emission", "absorption", "blue", "red", "scrambled",
-                                     "strongest-is-OIII", "straight", "linear", "unmasked", "raw", "12-bit")}
-    rng = np.random.default_rng(253)
+    ids = np.arange(len(labels))
+    truth = np.array([TRUTH[k][0]-1 for k in labels])
+    z = np.array([float(TRUTH[k][1]) for k in labels])
+    assert sorted(truth) == list(ids)
+    records = json.loads((ROOT/"authoring/record.json").read_text())["samples"]
+    assert all(float(records[k]["Z"]) == z[i] for i, k in enumerate(labels))
+
+    def assess(label, slots, values, expected):
+        hit = slots == truth
+        accurate = abs(values-z) <= float(EPS)
+        prediction = {k: [int(s)+1, float(v)] for k, s, v in zip(labels, slots, values, strict=True)}
+        grade(expected, json.dumps(prediction))
+        print(f"{label}: slots {sum(hit)}, shifts {sum(accurate)}, joint {sum(hit & accurate)}/24")
+
+    b, r = inv.channels(ASSETS)
+    slots, shifts, cost = inv.match(b, r)
+    assert all(oracle[k] == [int(j)+1, shifts[i, j]] for i, (k, j) in enumerate(zip(labels, slots)))
+    gap = alternative_gap(cost, slots)
+    assert gap > 0
+    local = cost.argmax(1)
+    print(f"576 pairs; gap to best other permutation {gap:.8f}; local distinct slots {len(set(local))}")
+    assess("local maxima", local, shifts[ids, local], 0)
+    assess("text only", ids, np.full(24, .275), 0)
+    assess("wrong bijection, correct shifts", np.roll(slots, 1), shifts[ids, slots], 0)
+    # Independent-arm line estimates even with the true red association supplied.
+    for arm, data in (("blue", np.c_[b, np.zeros_like(r)]), ("red", np.c_[np.zeros_like(b), r])):
+        estimates = np.array([inv.Z[inv.score(line, arm).argmax()] for line in data])
+        assess(arm+" with privileged pairing", truth, estimates if arm=="blue" else estimates[truth], 0)
+        if arm == "blue":
+            blue_z = estimates
+        else:
+            ranked = np.argsort(estimates)[np.argsort(np.argsort(blue_z))]
+            assess("pair by independently ranked shifts", ranked, blue_z, 0)
     margins = []
-    outside = []
-    stellar = []
-    for field in "ABCD":
-        arrays = {m: inv.spectra(ASSETS, field, m)
-                  for m in ("full", "straight", "linear", "unmasked", "raw")}
-        with patch.object(inv, "read", reduced_read):
-            arrays["12-bit"] = inv.spectra(ASSETS, field)
-        for key in labels:
-            if key[0] != field:
-                continue
-            i = int(key[1:])
-            data = arrays["full"][i]
-            s = inv.score(data)
-            peak = s.argmax()
-            assert inv.Z[peak] == oracle[key]
-            z = float(TRUTH[key])
-            outside.append((s[peak] - s[np.abs(inv.Z - z) > float(EPS)].max(), key))
-            if inv.score(data, "absorption").max() == s[peak]:
-                indices = np.searchsorted(inv.WAVE, np.array(inv.STARS[0][0][:6]) * (1 + z) / .99994)
-                stellar.extend(data[indices])
-            # Independent peaks only, not shoulders of the same line.
-            local = inv.find_peaks(s)[0]
-            remote = local[np.abs(inv.Z[local] - inv.Z[peak]) > .0015]
-            runner = remote[s[remote].argmax()]
-            margins.append((s[peak] - s[runner], key, inv.Z[runner]))
-            for mode, values in alternatives.items():
-                vec = arrays.get(mode, arrays["full"])[i]
-                if mode == "blue":
-                    vec = np.where(inv.WAVE < 5710, vec, 0)
-                if mode == "red":
-                    vec = np.where(inv.WAVE >= 5710, vec, 0)
-                if mode == "scrambled":
-                    vec = rng.permutation(vec)
-                if mode == "strongest-is-OIII":
-                    values[key] = float(inv.WAVE[inv.smooth(vec, 3).argmax()] * .99994/5008.2 - 1)
-                else:
-                    values[key] = float(inv.Z[inv.score(vec, mode).argmax()])
-    margin, key, z = min(margins)
-    print(f"smallest separated peak gap={margin:.5f} on {key}; runner z={z:.5f}")
-    print(f"minimum gap outside acceptance={min(outside)[0]:.5f} on {min(outside)[1]}")
-    print(f"stellar winners={len(stellar)//6}; {sum(abs(v)<1 for v in stellar)}/{len(stellar)} "
-          "individual central samples below one local scale in magnitude")
-    for name, predictions in alternatives.items():
-        assess(name, predictions)
+    for i, j in enumerate(slots):
+        profile = inv.score(np.r_[b[i], r[j]])
+        margins.append(profile.max()-profile[np.abs(inv.Z-z[i]) > float(EPS)].max())
+    assert min(margins) > 0
+    print(f"Minimum correct-edge gap outside tolerance {min(margins):.8f}")
+    for width in (1.1, 1.4):
+        j, grid, merit = inv.match(*inv.channels(ASSETS, width))
+        print(f"width {width} gap {alternative_gap(merit,j):.8f}")
+        assess(f"width {width}", j, grid[ids,j], 1)
+    # A red order permutation must move predicted IDs, not the inferred redshifts.
+    perm = np.random.default_rng(253).permutation(len(ids))
+    j, grid, _ = inv.match(b, r[perm])
+    assess("permuted red, before remapping", j, grid[ids,j], 0)
+    assess("permuted red, after remapping", perm[j], grid[ids,j], 1)
 
 
 if __name__ == "__main__":

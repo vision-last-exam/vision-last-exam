@@ -43,7 +43,15 @@ def audit(cache, arm):
     xmodel, ymodel, wave = model(cache, arm)
     for f, first in zip("ABCD", [0, 475, 50, 425]):
         center = BUNDLES[first]["br".index(arm)]
-        arc = inv.read(ROOT / "environment/assets", f, arm, "arc")
+        if arm == "b":
+            arc = inv.read(ROOT / "environment/assets", f, arm, "arc")
+        else:
+            # Recreate the original calibration crop; red CCD coordinates
+            # deliberately do not accompany the anonymous red export.
+            if f == "A":
+                detector = source(cache, "r39")
+            crop = detector[:, center-108:center+108].astype(float)
+            arc = 8 * np.sinh(np.rint(4000 * np.arcsinh(crop / 8)) / 4000)
         x, lam = inv.calibration(arc, arm)
         y = np.arange(len(arc))
         use = (lam >= (3650 if arm == "b" else 5710)) & (lam < (5710 if arm == "b" else 7500))
@@ -68,9 +76,9 @@ def held_out(cache):
     im = source(cache, "z99")
     grid = np.arange(7500., 9600., 0.5)
     gt = json.loads((ROOT / "tests/gt.json").read_text())
+    blue, red = inv.channels(ROOT / "environment/assets")
     y = np.arange(len(im))
     for f, first in zip("ABCD", [0, 475, 50, 425]):
-        observed = inv.spectra(ROOT / "environment/assets", f)
         traces = []
         for i in range(first, first + 25):
             x = np.interp(y, ymodel[i], xmodel[i])
@@ -81,10 +89,12 @@ def held_out(cache):
         residual = traces - inv.smooth(traces, 40, axis=1)
         residual -= np.median(residual, axis=0)
         for k in BUNDLES[first][2]:
-            if inv.score(observed[k], "emission").max() <= inv.score(observed[k], "absorption").max():
-                continue
             key = f"{f}{k:02d}"
-            expected = (1 + gt[key]) * 6564.6 / .99994
+            slot, z = gt[key]
+            observed = np.r_[blue[inv.TARGETS.index(key)], red[slot-1]]
+            if inv.score(observed, "emission").max() <= inv.score(observed, "absorption").max():
+                continue
+            expected = (1 + z) * 6564.6 / .99994
             if not grid[0] + 10 < expected < grid[-1] - 10:
                 continue
             zsignal = inv.smooth(residual[k], 3)

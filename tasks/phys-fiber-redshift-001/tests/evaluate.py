@@ -23,7 +23,7 @@ def load(path):
     if path.is_symlink() or not path.is_file() or path.stat().st_size > 65536:
         raise ValueError("Missing or oversized file")
     return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique,
-                      parse_int=Decimal, parse_float=Decimal, parse_constant=reject)
+                      parse_int=int, parse_float=Decimal, parse_constant=reject)
 
 
 def evaluate(path):
@@ -32,9 +32,14 @@ def evaluate(path):
         answer = load(path)
         if type(answer) is not dict or answer.keys() != gt.keys():
             return 0
-        for key, center in gt.items():
-            value = answer[key]
-            if type(value) is not Decimal or not value.is_finite():
+        for key, (expected, center) in gt.items():
+            pair = answer[key]
+            if type(pair) is not list or len(pair) != 2:
+                return 0
+            slot, value = pair
+            if type(slot) is not int or slot != expected:
+                return 0
+            if type(value) not in (Decimal, int) or not Decimal(value).is_finite():
                 return 0
             # Only add/subtract on the short, fixed reference decimals, never
             # round a submitted number infinitesimally outside the interval.

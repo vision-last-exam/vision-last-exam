@@ -7,6 +7,7 @@ import numpy as np
 from PIL import Image
 from scipy.ndimage import gaussian_filter1d as smooth, median_filter
 from scipy.signal import find_peaks
+from scipy.optimize import linear_sum_assignment
 
 
 TARGETS = ("A03 D01 D05 B21 B12 D00 A04 A22 A14 C05 A05 B20 "
@@ -105,10 +106,17 @@ def extract(assets, field, arm, mode="full"):
     return norm
 
 
-def spectra(assets, field, mode="full"):
-    blue = extract(assets, field, "b", mode)
-    red = extract(assets, field, "r", mode)
-    return np.where(WAVE < 5710, blue, red)
+def channels(assets, width=1.25):
+    groups = {f: extract(assets, f, "b") for f in "ABCD"}
+    blue = np.stack([groups[k[0]][int(k[1:]), WAVE < 5710] for k in TARGETS])
+    with Image.open(assets / "red.png") as im:
+        codes = np.asarray(im, float).reshape(3580, 24, 7)
+    weights = np.exp(-0.5 * (np.arange(-3, 4) / width)**2)
+    flux = (8 * np.sinh((codes - 24576) / 4000) @ weights).T / (weights @ weights)
+    residual = flux - smooth(flux, 42, axis=1)
+    norm = residual / (smooth(abs(residual), 90, axis=1) + 1)
+    norm /= np.maximum(1, smooth(np.median(abs(norm), axis=0), 2))
+    return blue, np.clip(norm, -5, 7)
 
 
 # Rest wavelengths (vacuum Angstroms) and relative weights of narrow and broad features.
@@ -151,13 +159,22 @@ def score(data, mode="full"):
     return np.max(trials, axis=0)
 
 
+def match(blue, red):
+    merit = np.empty((len(blue), len(red)))
+    shifts = np.empty_like(merit)
+    for i, b in enumerate(blue):
+        for j, r in enumerate(red):
+            profile = score(np.concatenate((b, r)))
+            k = profile.argmax()
+            merit[i, j], shifts[i, j] = profile[k], Z[k]
+    _, slots = linear_sum_assignment(-merit)
+    return slots, shifts, merit
+
+
 def solve(workspace):
-    answer = {}
-    for field in "ABCD":
-        data = spectra(workspace / "assets", field)
-        for label in TARGETS:
-            if label.startswith(field):
-                answer[label] = float(Z[score(data[int(label[1:])]).argmax()])
+    slots, shifts, _ = match(*channels(workspace / "assets"))
+    answer = {k: [int(j)+1, float(shifts[i, j])]
+              for i, (k, j) in enumerate(zip(TARGETS, slots, strict=True))}
     (workspace / "answer.json").write_text(json.dumps(answer) + "\n")
 
 

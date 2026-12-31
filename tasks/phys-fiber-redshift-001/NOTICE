@@ -16,7 +16,8 @@ https://data.desi.lbl.gov/doc/acknowledgments/
 https://creativecommons.org/licenses/by/4.0/
 Changes: extracted primary CCD subarrays from comparison-lamp and on-sky
 observations, transformed intensity to 16-bit PNG, removed metadata and
-relabeled the fields; selected corresponding catalog values. No endorsement
+relabeled the fields; calibrated, resampled, median-subtracted and shuffled
+red trace strips; selected corresponding catalog values. No endorsement
 by DESI, its partners or its funding agencies is implied.
 
 Acknowledgments (DESI):
