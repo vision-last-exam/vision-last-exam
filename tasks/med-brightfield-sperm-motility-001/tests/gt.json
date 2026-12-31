@@ -1,0 +1,166 @@
+{
+  "task_id": "vle/med-brightfield-sperm-motility-001",
+  "source_dataset": "DFL-KamLab/HSMV_A-Dataset-of-Human-Sperm-Microscopy-Videos",
+  "source_modality": "sys-opt",
+  "source_doi": "10.1038/s41597-026-08776-x",
+  "source_license": "CC-BY-4.0",
+  "kinematic_definition": {
+    "fps": 29.97003,
+    "min_track_frames": 15,
+    "motile_min_vcl_px_per_s": 25.0,
+    "motile_min_net_disp_px": 15.0
+  },
+  "motility_ascending_order": [
+    "TEST_03",
+    "TEST_05",
+    "TEST_07",
+    "TEST_06",
+    "TEST_01",
+    "TEST_04",
+    "TEST_02"
+  ],
+  "highest_immotile_clip": "TEST_05",
+  "motility_pct": {
+    "TEST_01": 46.58,
+    "TEST_02": 84.19,
+    "TEST_03": 0.0,
+    "TEST_04": 79.64,
+    "TEST_05": 19.05,
+    "TEST_06": 34.64,
+    "TEST_07": 24.87
+  },
+  "mean_total_sperm_count": {
+    "TEST_01": 69.42,
+    "TEST_02": 145.67,
+    "TEST_03": 29.0,
+    "TEST_04": 88.4,
+    "TEST_05": 115.6,
+    "TEST_06": 90.68,
+    "TEST_07": 27.95
+  },
+  "reference_immotile_count": {
+    "TEST_01": 37.08,
+    "TEST_02": 23.02,
+    "TEST_03": 29.0,
+    "TEST_04": 18.0,
+    "TEST_05": 93.58,
+    "TEST_06": 59.27,
+    "TEST_07": 21.0
+  },
+  "reference_motile_count": {
+    "TEST_01": 32.33,
+    "TEST_02": 122.64,
+    "TEST_03": 0.0,
+    "TEST_04": 70.4,
+    "TEST_05": 22.02,
+    "TEST_06": 31.42,
+    "TEST_07": 6.95
+  },
+  "tolerances": {
+    "motility_mae_max_pp": 6.5,
+    "motility_max_clip_abs_err_pp": 11.0,
+    "total_count_mre_max_pct": 24.0,
+    "total_count_max_clip_rel_err_pct": 40.0
+  },
+  "provenance_clip_map": {
+    "CAL_01": {
+      "role": "calibration",
+      "subject": "HC004",
+      "run": "run-038",
+      "n_motile_tracks": 8,
+      "n_immotile_tracks": 17,
+      "mean_motile_per_frame": 7.35,
+      "mean_immotile_per_frame": 17.0,
+      "mean_total_sperm_count": 24.35,
+      "motility_pct": 30.18
+    },
+    "CAL_02": {
+      "role": "calibration",
+      "subject": "HC017",
+      "run": "run-048",
+      "n_motile_tracks": 73,
+      "n_immotile_tracks": 16,
+      "mean_motile_per_frame": 59.22,
+      "mean_immotile_per_frame": 16.0,
+      "mean_total_sperm_count": 75.22,
+      "motility_pct": 78.73
+    },
+    "TEST_01": {
+      "role": "test",
+      "subject": "HC018",
+      "run": "run-045",
+      "n_motile_tracks": 39,
+      "n_immotile_tracks": 38,
+      "mean_motile_per_frame": 32.33,
+      "mean_immotile_per_frame": 37.08,
+      "mean_total_sperm_count": 69.42,
+      "motility_pct": 46.58
+    },
+    "TEST_02": {
+      "role": "test",
+      "subject": "HC010",
+      "run": "run-049",
+      "n_motile_tracks": 179,
+      "n_immotile_tracks": 27,
+      "mean_motile_per_frame": 122.64,
+      "mean_immotile_per_frame": 23.02,
+      "mean_total_sperm_count": 145.67,
+      "motility_pct": 84.19
+    },
+    "TEST_03": {
+      "role": "test",
+      "subject": "HC020",
+      "run": "run-043",
+      "n_motile_tracks": 0,
+      "n_immotile_tracks": 29,
+      "mean_motile_per_frame": 0.0,
+      "mean_immotile_per_frame": 29.0,
+      "mean_total_sperm_count": 29.0,
+      "motility_pct": 0.0
+    },
+    "TEST_04": {
+      "role": "test",
+      "subject": "HC021",
+      "run": "run-045",
+      "n_motile_tracks": 81,
+      "n_immotile_tracks": 18,
+      "mean_motile_per_frame": 70.4,
+      "mean_immotile_per_frame": 18.0,
+      "mean_total_sperm_count": 88.4,
+      "motility_pct": 79.64
+    },
+    "TEST_05": {
+      "role": "test",
+      "subject": "HC007",
+      "run": "run-041",
+      "n_motile_tracks": 26,
+      "n_immotile_tracks": 96,
+      "mean_motile_per_frame": 22.02,
+      "mean_immotile_per_frame": 93.58,
+      "mean_total_sperm_count": 115.6,
+      "motility_pct": 19.05
+    },
+    "TEST_06": {
+      "role": "test",
+      "subject": "HC005",
+      "run": "run-041",
+      "n_motile_tracks": 36,
+      "n_immotile_tracks": 60,
+      "mean_motile_per_frame": 31.42,
+      "mean_immotile_per_frame": 59.27,
+      "mean_total_sperm_count": 90.68,
+      "motility_pct": 34.64
+    },
+    "TEST_07": {
+      "role": "test",
+      "subject": "HC016",
+      "run": "run-072",
+      "n_motile_tracks": 8,
+      "n_immotile_tracks": 21,
+      "mean_motile_per_frame": 6.95,
+      "mean_immotile_per_frame": 21.0,
+      "mean_total_sperm_count": 27.95,
+      "motility_pct": 24.87
+    }
+  }
+}

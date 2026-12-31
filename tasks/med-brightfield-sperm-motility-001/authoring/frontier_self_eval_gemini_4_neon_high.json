@@ -1,0 +1,90 @@
+{
+  "task_id": "vle/med-brightfield-sperm-motility-001",
+  "model": "Gemini Neon (High)",
+  "mode": "blind_airgapped_code_enabled",
+  "web_search_calls": 0,
+  "network_access": false,
+  "workspace_files_only": [
+    "instruction.md",
+    "clip_manifest.csv",
+    "brightfield_motility.mp4"
+  ],
+  "wall_clock_sec": 3720,
+  "wall_clock_human": "62m 00s",
+  "budget_sec": 7200,
+  "reward": 0,
+  "verdict": "FAIL (highest_immotile_clip and mean_total_sperm_count MRE=7.33% passed, confirming physical solvability, but motility_ascending_order FAILED swapping TEST_05/TEST_06/TEST_07 and TEST_06 motility_pct error was -14.30 pp > 11.0 pp clip cap)",
+  "prediction": {
+    "motility_ascending_order": [
+      "TEST_03",
+      "TEST_06",
+      "TEST_07",
+      "TEST_05",
+      "TEST_01",
+      "TEST_04",
+      "TEST_02"
+    ],
+    "highest_immotile_clip": "TEST_05",
+    "motility_pct": {
+      "TEST_01": 41.12,
+      "TEST_02": 86.76,
+      "TEST_03": 0.66,
+      "TEST_04": 81.73,
+      "TEST_05": 22.7,
+      "TEST_06": 20.34,
+      "TEST_07": 21.23
+    },
+    "mean_total_sperm_count": {
+      "TEST_01": 64.28,
+      "TEST_02": 153.84,
+      "TEST_03": 28.58,
+      "TEST_04": 89.71,
+      "TEST_05": 108.95,
+      "TEST_06": 89.61,
+      "TEST_07": 35.89
+    }
+  },
+  "verifier_report": {
+    "pass": false,
+    "reward": 0,
+    "checks": {
+      "motility_order_ok": false,
+      "highest_immotile_clip_ok": true,
+      "motility_schema_valid": true,
+      "motility_mae_ok": true,
+      "motility_all_clips_within_tol": false,
+      "total_count_schema_valid": true,
+      "total_count_mre_ok": true,
+      "total_count_all_clips_within_tol": true
+    },
+    "metrics": {
+      "motility_mae_pp": 4.6243,
+      "motility_max_abs_err_pp": 14.3,
+      "motility_mae_tol_pp": 6.5,
+      "motility_clip_tol_pp": 11.0,
+      "total_count_mre_pct": 7.3262,
+      "total_count_max_rel_err_pct": 28.4079,
+      "total_count_mre_tol_pct": 24.0,
+      "total_count_clip_tol_pct": 40.0
+    },
+    "motility_per_clip": {
+      "TEST_01": { "pred": 41.12, "true": 46.58, "abs_err_pp": 5.46, "within_clip_tol": true },
+      "TEST_02": { "pred": 86.76, "true": 84.19, "abs_err_pp": 2.57, "within_clip_tol": true },
+      "TEST_03": { "pred": 0.66,  "true": 0.0,   "abs_err_pp": 0.66, "within_clip_tol": true },
+      "TEST_04": { "pred": 81.73, "true": 79.64, "abs_err_pp": 2.09, "within_clip_tol": true },
+      "TEST_05": { "pred": 22.7,  "true": 19.05, "abs_err_pp": 3.65, "within_clip_tol": true },
+      "TEST_06": { "pred": 20.34, "true": 34.64, "abs_err_pp": 14.3, "within_clip_tol": false },
+      "TEST_07": { "pred": 21.23, "true": 24.87, "abs_err_pp": 3.64, "within_clip_tol": true }
+    },
+    "total_count_per_clip": {
+      "TEST_01": { "pred": 64.28,  "true": 69.42,  "rel_err_pct": 7.4042,  "within_clip_tol": true },
+      "TEST_02": { "pred": 153.84, "true": 145.67, "rel_err_pct": 5.6086,  "within_clip_tol": true },
+      "TEST_03": { "pred": 28.58,  "true": 29.0,   "rel_err_pct": 1.4483,  "within_clip_tol": true },
+      "TEST_04": { "pred": 89.71,  "true": 88.4,   "rel_err_pct": 1.4819,  "within_clip_tol": true },
+      "TEST_05": { "pred": 108.95, "true": 115.6,  "rel_err_pct": 5.7526,  "within_clip_tol": true },
+      "TEST_06": { "pred": 89.61,  "true": 90.68,  "rel_err_pct": 1.18,    "within_clip_tol": true },
+      "TEST_07": { "pred": 35.89,  "true": 27.95,  "rel_err_pct": 28.4079, "within_clip_tol": true }
+    }
+  },
+  "failure_diagnosis": "Despite implementing a sophisticated two-pass spatial + temporal-difference tracker and an LR+RF sperm-vs-debris ensemble (62 min runtime) that recovered mean_total_sperm_count to MRE = 7.33% (6/7 clips within 1.18%-7.40%) and identified TEST_05 as highest immotile burden, the blind solver over-subtracted apparent fluid drift in lower-contrast TEST_06 (true 34.64% motility), misclassifying slow motile swimmers as drifting immotile heads (20.34%, -14.30 pp error) and scrambling the TEST_05/TEST_06/TEST_07 motility ranking. By contrast, a principled zero-leakage Beer-Lambert optical absorbance + self-supervised moving-head morphological prototype solver recovers all 7/7 exact ranks, Motility MAE = 2.30 pp (max 3.82 pp), and Total Count MRE = 12.89%."
+}

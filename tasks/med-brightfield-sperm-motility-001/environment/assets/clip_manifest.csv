@@ -1,0 +1,10 @@
+clip_id,role,start_frame,end_frame,fps,microscopy_width,microscopy_height,known_motility_pct,known_mean_total_sperm_count,known_mean_motile_per_frame,known_mean_immotile_per_frame
+CAL_01,calibration,0,119,29.97,1320,1080,30.18,24.35,7.35,17.00
+CAL_02,calibration,120,239,29.97,1320,1080,78.73,75.22,59.22,16.00
+TEST_01,test,240,359,29.97,1320,1080,,,,
+TEST_02,test,360,479,29.97,1320,1080,,,,
+TEST_03,test,480,599,29.97,1320,1080,,,,
+TEST_04,test,600,719,29.97,1320,1080,,,,
+TEST_05,test,720,839,29.97,1320,1080,,,,
+TEST_06,test,840,959,29.97,1320,1080,,,,
+TEST_07,test,960,1079,29.97,1320,1080,,,,

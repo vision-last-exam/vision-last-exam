@@ -1,0 +1,135 @@
+{
+  "video_file": "environment/assets/brightfield_motility.mp4",
+  "sha256": "c1b29b76223e49c2bc35110aecc31657699817296ee38e16698a9f0a46fed3f3",
+  "size_bytes": 21030102,
+  "size_mib": 20.056,
+  "under_25_mib": true,
+  "width": 1320,
+  "height": 1112,
+  "microscopy_roi": [
+    0,
+    0,
+    1320,
+    1080
+  ],
+  "status_bar_roi": [
+    0,
+    1080,
+    1320,
+    1112
+  ],
+  "fps": "30000/1001",
+  "nb_frames": 1080,
+  "duration_sec": 36.036,
+  "audio_stream_count": 0,
+  "format_tags": {
+    "major_brand": "isom",
+    "minor_version": "512",
+    "compatible_brands": "isomiso2avc1mp41",
+    "encoder": "Lavf59.27.100"
+  },
+  "per_clip_optical_stats": {
+    "CAL_01": {
+      "source_subject": "HC004",
+      "source_run": "run-038",
+      "mean": 57.04,
+      "std": 3.2,
+      "p05": 54.0,
+      "p50": 57.0,
+      "p95": 61.0,
+      "border_mean_f0": 58.39
+    },
+    "CAL_02": {
+      "source_subject": "HC017",
+      "source_run": "run-048",
+      "mean": 48.43,
+      "std": 4.17,
+      "p05": 44.0,
+      "p50": 49.0,
+      "p95": 52.0,
+      "border_mean_f0": 49.4
+    },
+    "TEST_01": {
+      "source_subject": "HC018",
+      "source_run": "run-045",
+      "mean": 59.26,
+      "std": 4.6,
+      "p05": 56.0,
+      "p50": 59.0,
+      "p95": 64.0,
+      "border_mean_f0": 60.49
+    },
+    "TEST_02": {
+      "source_subject": "HC010",
+      "source_run": "run-049",
+      "mean": 52.0,
+      "std": 5.52,
+      "p05": 45.0,
+      "p50": 52.0,
+      "p95": 58.0,
+      "border_mean_f0": 52.64
+    },
+    "TEST_03": {
+      "source_subject": "HC020",
+      "source_run": "run-043",
+      "mean": 52.64,
+      "std": 3.35,
+      "p05": 49.0,
+      "p50": 52.0,
+      "p95": 56.0,
+      "border_mean_f0": 53.78
+    },
+    "TEST_04": {
+      "source_subject": "HC021",
+      "source_run": "run-045",
+      "mean": 59.17,
+      "std": 4.96,
+      "p05": 55.0,
+      "p50": 59.0,
+      "p95": 64.0,
+      "border_mean_f0": 59.93
+    },
+    "TEST_05": {
+      "source_subject": "HC007",
+      "source_run": "run-041",
+      "mean": 46.99,
+      "std": 4.89,
+      "p05": 42.0,
+      "p50": 48.0,
+      "p95": 51.0,
+      "border_mean_f0": 47.93
+    },
+    "TEST_06": {
+      "source_subject": "HC005",
+      "source_run": "run-041",
+      "mean": 48.42,
+      "std": 3.97,
+      "p05": 44.0,
+      "p50": 49.0,
+      "p95": 54.0,
+      "border_mean_f0": 48.75
+    },
+    "TEST_07": {
+      "source_subject": "HC016",
+      "source_run": "run-072",
+      "mean": 57.4,
+      "std": 3.91,
+      "p05": 54.0,
+      "p50": 58.0,
+      "p95": 62.0,
+      "border_mean_f0": 58.62
+    }
+  },
+  "gt_summary": {
+    "motility_ascending_order": [
+      "TEST_03",
+      "TEST_05",
+      "TEST_07",
+      "TEST_06",
+      "TEST_01",
+      "TEST_04",
+      "TEST_02"
+    ],
+    "highest_immotile_clip": "TEST_05"
+  }
+}

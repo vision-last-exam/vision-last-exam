@@ -1,0 +1,42 @@
+Third-Party Data Attribution and License Notice
+
+Task: vle/med-brightfield-sperm-motility-001
+
+Source Dataset:
+  HSMV: A Dataset of Human Sperm Microscopy Videos (sys-opt brightfield modality)
+  Hugging Face Repository:
+    https://huggingface.co/datasets/DFL-KamLab/HSMV_A-Dataset-of-Human-Sperm-Microscopy-Videos
+  Dataset DOI: https://doi.org/10.57967/hf/11092
+  Companion Code Repository:
+    https://github.com/DFL-KamLab/HSMV_A-Dataset-of-Human-Sperm-Microscopy-Videos
+  Primary Peer-Reviewed Article:
+    Atilla Sivri, JiWon Choi, Justin Bopp, Albert Anouna, Matthew VerMilyea,
+    Gustave Alkhoury, Omer Onder Hocaoglu, Moshe Kam, and Ludvik Alkhoury.
+    "A Dataset of Human Sperm Microscopy Videos for Detection, Tracking, and
+    Motility Parameter Analysis." Scientific Data (2026).
+    DOI: https://doi.org/10.1038/s41597-026-08776-x
+
+Upstream Clinical Provenance:
+  - Clinical brightfield optical microscopy videos acquired at Ovation Fertility
+    Laboratory (TN) and Sperm and Embryo Bank of New Jersey (SEBNJ) using a
+    Swift M10DB-MP microscope and Fujifilm X-T10 camera at 200x magnification
+    and 59.94 fps under IRB-approved informed-consent protocols (de-identified
+    donor specimens; no personal identity or clinical history collected).
+
+License:
+  Creative Commons Attribution 4.0 International (CC BY 4.0)
+  License URI: https://creativecommons.org/licenses/by/4.0/
+
+Modifications Made for This Benchmark Task:
+  - Extracted 120 uniformly 2x-strided frames (frames 0, 2, ..., 238 = 4.0 s at
+    29.97 fps) from 9 optically matched annotated sys-opt brightfield recordings
+    (HC004 run-038, HC017 run-048, HC018 run-045, HC010 run-049, HC020 run-043,
+    HC021 run-045, HC007 run-041, HC005 run-041, HC016 run-072), cropped 1 px
+    horizontally to 1320x1080, converted to luminance grayscale, appended a
+    32 px bottom clip-ID status strip (1320x1112), and encoded into a single
+    silent H.264 MP4 file (brightfield_motility.mp4) stripped of container
+    metadata and audio streams.
+  - Derived deterministic clip-level motility percentage and motile/immotile
+    sperm counts directly from the dataset's official per-frame manual bounding-
+    box and track-ID ground-truth files without visual fitting or manual adjustment.
+  - No human faces, personally identifiable information, or audio tracks are present.

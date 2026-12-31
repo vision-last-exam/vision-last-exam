@@ -1,0 +1,176 @@
+{
+  "zero_pixel_controls": {
+    "placeholder_reward": 0,
+    "uniform_reward": 0,
+    "monte_carlo_10000_passes": 0
+  },
+  "naive_baselines": {
+    "mean_gray": {
+      "rho_mot": 0.3214,
+      "rho_tot": -0.6071,
+      "reward": 0
+    },
+    "std_gray": {
+      "rho_mot": 0.7857,
+      "rho_tot": 0.7857,
+      "reward": 0
+    },
+    "p50": {
+      "rho_mot": 0.4546,
+      "rho_tot": -0.5092,
+      "reward": 0
+    },
+    "p95": {
+      "rho_mot": 0.5586,
+      "rho_tot": -0.4144,
+      "reward": 0
+    },
+    "border_mean": {
+      "rho_mot": 0.3214,
+      "rho_tot": -0.6071,
+      "reward": 0
+    },
+    "diff_l1": {
+      "rho_mot": 0.75,
+      "rho_tot": 0.1071,
+      "reward": 0
+    },
+    "spatial_grad": {
+      "rho_mot": 0.6429,
+      "rho_tot": 0.5357,
+      "reward": 0
+    },
+    "moving_area": {
+      "rho_mot": 0.9643,
+      "rho_tot": 0.6429,
+      "reward": 0
+    },
+    "static_dark_area": {
+      "rho_mot": -0.6071,
+      "rho_tot": -0.0714,
+      "reward": 0
+    }
+  },
+  "domain_naive_shortcuts": {
+    "temporal_only_tracker_reward": 0,
+    "naive_static_dark_blob_reward": 0
+  },
+  "principled_brightfield_solver": {
+    "reward": 1,
+    "calibrated_d_thresh": 3.3,
+    "checks": {
+      "motility_order_ok": true,
+      "highest_immotile_clip_ok": true,
+      "motility_schema_valid": true,
+      "motility_mae_ok": true,
+      "motility_all_clips_within_tol": true,
+      "total_count_schema_valid": true,
+      "total_count_mre_ok": true,
+      "total_count_all_clips_within_tol": true
+    },
+    "metrics": {
+      "motility_mae_pp": 2.2957,
+      "motility_max_abs_err_pp": 3.82,
+      "motility_mae_tol_pp": 6.5,
+      "motility_clip_tol_pp": 11.0,
+      "total_count_mre_pct": 12.8921,
+      "total_count_max_rel_err_pct": 33.703,
+      "total_count_mre_tol_pct": 24.0,
+      "total_count_clip_tol_pct": 40.0
+    },
+    "safety_margins": {
+      "mot_mae_x": 2.83,
+      "mot_max_x": 2.88,
+      "tot_mre_x": 1.86,
+      "tot_max_x": 1.19
+    },
+    "motility_per_clip": {
+      "TEST_01": {
+        "pred": 48.17,
+        "true": 46.58,
+        "abs_err_pp": 1.59,
+        "within_clip_tol": true
+      },
+      "TEST_02": {
+        "pred": 87.7,
+        "true": 84.19,
+        "abs_err_pp": 3.51,
+        "within_clip_tol": true
+      },
+      "TEST_03": {
+        "pred": 3.82,
+        "true": 0.0,
+        "abs_err_pp": 3.82,
+        "within_clip_tol": true
+      },
+      "TEST_04": {
+        "pred": 80.48,
+        "true": 79.64,
+        "abs_err_pp": 0.84,
+        "within_clip_tol": true
+      },
+      "TEST_05": {
+        "pred": 22.46,
+        "true": 19.05,
+        "abs_err_pp": 3.41,
+        "within_clip_tol": true
+      },
+      "TEST_06": {
+        "pred": 31.94,
+        "true": 34.64,
+        "abs_err_pp": 2.7,
+        "within_clip_tol": true
+      },
+      "TEST_07": {
+        "pred": 25.07,
+        "true": 24.87,
+        "abs_err_pp": 0.2,
+        "within_clip_tol": true
+      }
+    },
+    "total_count_per_clip": {
+      "TEST_01": {
+        "pred": 59.81,
+        "true": 69.42,
+        "rel_err_pct": 13.8433,
+        "within_clip_tol": true
+      },
+      "TEST_02": {
+        "pred": 138.26,
+        "true": 145.67,
+        "rel_err_pct": 5.0868,
+        "within_clip_tol": true
+      },
+      "TEST_03": {
+        "pred": 25.99,
+        "true": 29.0,
+        "rel_err_pct": 10.3793,
+        "within_clip_tol": true
+      },
+      "TEST_04": {
+        "pred": 87.11,
+        "true": 88.4,
+        "rel_err_pct": 1.4593,
+        "within_clip_tol": true
+      },
+      "TEST_05": {
+        "pred": 109.62,
+        "true": 115.6,
+        "rel_err_pct": 5.173,
+        "within_clip_tol": true
+      },
+      "TEST_06": {
+        "pred": 72.0,
+        "true": 90.68,
+        "rel_err_pct": 20.5999,
+        "within_clip_tol": true
+      },
+      "TEST_07": {
+        "pred": 37.37,
+        "true": 27.95,
+        "rel_err_pct": 33.703,
+        "within_clip_tol": true
+      }
+    }
+  }
+}

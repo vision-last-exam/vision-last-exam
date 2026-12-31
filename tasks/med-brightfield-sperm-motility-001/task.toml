@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-brightfield-sperm-motility-001"
+version = "0.1.0"
+description = "Clinical brightfield optical microscopy spermatozoon motility percentage, total count (motile + immotile amidst debris), and immotile-burden peak identification across optically matched 200x specimens (HSMV sys-opt Nature Scientific Data 2026 ground truth)"
+keywords = ["vle", "superhuman-vision", "clinical-medicine", "brightfield-microscopy", "sperm-motility", "immotile-detection", "debris-rejection", "multi-object-tracking", "D02", "med"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "DFL-KamLab/HSMV_A-Dataset-of-Human-Sperm-Microscopy-Videos:sys-opt (Nature Scientific Data 10.1038/s41597-026-08776-x)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1320x1112"
+video_fps = 30
+video_duration_sec = 36
+reward_rule = "binary pass/fail {0, 1}: 1 iff exact ascending motility_pct ranking (7/7) AND exact highest_immotile_clip ID AND all 7 unseen motility_pct satisfy MAE <= 6.5 pp and max clip abs err <= 11.0 pp AND all 7 unseen mean_total_sperm_count satisfy MRE <= 24.0% and max clip rel err <= 40.0%"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
