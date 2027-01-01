@@ -1,0 +1,3 @@
+Flight positions from ADSB.lol contributors, extracted, filtered and reformatted.
+The resulting tracks.csv is available under the Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/

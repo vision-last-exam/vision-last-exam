@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-sky-track-001"
+version = "0.1.0"
+description = "Recover a damaged two-camera observing sequence and identify aircraft and their stellar encounters from night-sky exposures and incomplete horizontal tracks."
+keywords = ["vle", "superhuman-vision", "trans", "D06", "aircraft", "astrometry", "ADS-B", "synchronization"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Global Meteor Network, ADSB.lol, d3-celestial"
+source_id = "DE0004_20261227_160800_773943, DE0005_20261227_160800_339401, v2026.12.27-planes-readsb-prod-0 heatmaps 36-40, ofrohn/d3-celestial@7e720a3de062059d4c5400a379146a601d9010e0 data/stars.6.json"
+source_license = "ADSB.lol ODbL-1.0. GMN relayed operator permission for research use. Station coverage and public redistribution of clips await clarification. d3-celestial BSD-3-Clause, upstream XHIP terms under inquiry. Clips and star data generated locally at build time. See NOTICE."
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1280x688"
+video_fps = 2
+video_duration_sec = 22
+reward_rule = "Binary exact match on both slot sequences, UTC minute, ordered aircraft records and crossing aircraft address. No partial credit."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
