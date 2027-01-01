@@ -3,7 +3,7 @@ Free-ranging rhesus macaques (*Macaca mulatta*) communicate social intent throug
 - Conversely, genuine agonistic threats often appear deceptively mild at a glance (rounded O-shaped parted lips, fixed direct stare, lowered brow, and flattened ears without baring teeth).
 - Rhythmic mouth movement alone is ambiguous between affiliative lip-smacking and routine food mastication.
 
-- `/workspace/input.mp4`: A single silent video (`960×540`, `25 fps`) containing **12 sequential clips** labeled by title cards `Clip 01` through `Clip 12`. Each clip is exactly `2.70 s` long.
+- `/workspace/input.mp4`: A single silent video (`960×540`, `25 fps`) containing **12 sequential clips** labeled by title cards `Clip 01` through `Clip 12`. Each title card lasts 20 frames (0.80 s). The footage that follows lasts 68 frames (2.72 s), except for `Clip 05`, which lasts 65 frames (2.60 s).
 
 For each clip (`clip_01` through `clip_12`), classify the primary focal rhesus macaque's behavior/expression into exactly one of the four ethological categories:
 1. `"aggressive_threat"` — Agonistic threat display (e.g., pant threat or open-mouth stare threat: direct fixed stare, tense lowered brow/pinned ears, forward tension, rounded/parted lips).

@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/phys-chladni-video-001"
 version = "0.1.0"
-description = "Ordering 8 Full-HD live vibrating copper-plate Chladni standing-wave video clips by strictly ascending resonant excitation frequency (534 Hz to 4828 Hz)"
+description = "Ordering 8 live vibrating copper-plate Chladni standing-wave video clips by strictly ascending resonant excitation frequency (534 Hz to 4828 Hz)"
 keywords = ["vle", "superhuman-vision", "physical-sciences", "chladni-plate", "standing-wave-video", "D01", "phys"]
 
 [metadata]

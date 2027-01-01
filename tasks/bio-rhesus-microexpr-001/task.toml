@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/bio-rhesus-microexpr-001"
 version = "0.1.0"
-description = "Classify 12 silent 2.70s Cayo Santiago rhesus macaque telephoto clips into 4 ethological micro-expression classes (aggressive threat, affiliative lipsmack, submissive fear grimace, neutral/non-social oral hard negatives)."
+description = "Classify 12 silent Cayo Santiago rhesus macaque telephoto clips into 4 ethological micro-expression classes (aggressive threat, affiliative lipsmack, submissive fear grimace, neutral/non-social oral hard negatives)."
 keywords = ["animal-ethology", "primate-microexpression", "rhesus-macaque", "behavioral-biology", "video-perception", "bio"]
 
 [metadata]
