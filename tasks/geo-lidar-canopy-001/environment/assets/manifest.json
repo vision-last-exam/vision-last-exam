@@ -1,0 +1,49 @@
+{
+  "task_id": "geo-lidar-canopy-001",
+  "optical_discs": [
+    "optical/opt_01.png",
+    "optical/opt_02.png",
+    "optical/opt_03.png",
+    "optical/opt_04.png",
+    "optical/opt_05.png",
+    "optical/opt_06.png",
+    "optical/opt_07.png",
+    "optical/opt_08.png",
+    "optical/opt_09.png",
+    "optical/opt_10.png",
+    "optical/opt_11.png",
+    "optical/opt_12.png",
+    "optical/opt_13.png",
+    "optical/opt_14.png",
+    "optical/opt_15.png",
+    "optical/opt_16.png"
+  ],
+  "lidar_subrois": [
+    "lidar/lidar_01.png",
+    "lidar/lidar_02.png",
+    "lidar/lidar_03.png",
+    "lidar/lidar_04.png",
+    "lidar/lidar_05.png",
+    "lidar/lidar_06.png",
+    "lidar/lidar_07.png",
+    "lidar/lidar_08.png",
+    "lidar/lidar_09.png",
+    "lidar/lidar_10.png",
+    "lidar/lidar_11.png",
+    "lidar/lidar_12.png",
+    "lidar/lidar_13.png",
+    "lidar/lidar_14.png",
+    "lidar/lidar_15.png",
+    "lidar/lidar_16.png"
+  ],
+  "optical_size_px": 240,
+  "optical_radius_px": 114,
+  "lidar_size_px": 132,
+  "lidar_radius_px": 61,
+  "nominal_optical_gsd_m_per_px": 3.8,
+  "scale_jitter_range": [
+    0.92,
+    1.08
+  ],
+  "convention": "flip_horizontal_first_then_rotate_clockwise"
+}

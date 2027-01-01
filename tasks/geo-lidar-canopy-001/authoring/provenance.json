@@ -1,0 +1,221 @@
+{
+  "task_id": "geo-lidar-canopy-001",
+  "sources": {
+    "lidar_dtm": {
+      "collection": "3dep-lidar-dtm",
+      "provider": "USGS via Microsoft Planetary Computer STAC",
+      "license": "Public Domain (US Federal Government Work)"
+    },
+    "optical_aerial": {
+      "collection": "naip",
+      "provider": "USDA FPAC-BC via Microsoft Planetary Computer STAC",
+      "acquisition_date": "2022-06-25",
+      "license": "Public Domain (US Federal Government Work)"
+    }
+  },
+  "rng_policy": {
+    "geometry_and_shuffle": "os_entropy_unseeded_default",
+    "pixel_dither": "separate_unseeded_os_entropy"
+  },
+  "optics": {
+    "optical_size_px": 240,
+    "optical_radius_px": 114,
+    "lidar_size_px": 132,
+    "lidar_radius_px": 61,
+    "pre_blur_sigma": 0.95,
+    "post_psf_sigma_opt": 0.65,
+    "post_psf_sigma_lidar": 0.65,
+    "dither_std_opt": 1.4,
+    "dither_std_lidar": 1.4,
+    "rrim_mode": "isotropic_chiba_tpi_slope_no_hillshade"
+  },
+  "summary": {
+    "num_sites": 16,
+    "flip_true_count": 8,
+    "flip_false_count": 8,
+    "total_png_bytes": 1409654,
+    "naip_dates": [
+      "2022-06-25"
+    ]
+  },
+  "selected_sites": [
+    {
+      "pool_id": 0,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-2",
+      "naip_id": "pa_m_4107837_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 196.1,
+      "mean_slope_deg": 20.9,
+      "veg_frac": 0.9928
+    },
+    {
+      "pool_id": 1,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-7-0",
+      "naip_id": "pa_m_4107853_ne_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 211.8,
+      "mean_slope_deg": 20.01,
+      "veg_frac": 0.9887
+    },
+    {
+      "pool_id": 2,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-7-1",
+      "naip_id": "pa_m_4107846_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 229.4,
+      "mean_slope_deg": 18.74,
+      "veg_frac": 0.9984
+    },
+    {
+      "pool_id": 3,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-7-0",
+      "naip_id": "pa_m_4107845_se_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 291.1,
+      "mean_slope_deg": 20.39,
+      "veg_frac": 0.9872
+    },
+    {
+      "pool_id": 4,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-2",
+      "naip_id": "pa_m_4107837_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 182.8,
+      "mean_slope_deg": 16.2,
+      "veg_frac": 0.9927
+    },
+    {
+      "pool_id": 5,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-2",
+      "naip_id": "pa_m_4107837_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 279.9,
+      "mean_slope_deg": 18.39,
+      "veg_frac": 0.9884
+    },
+    {
+      "pool_id": 6,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-0",
+      "naip_id": "pa_m_4107853_nw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 154.6,
+      "mean_slope_deg": 14.92,
+      "veg_frac": 0.9917
+    },
+    {
+      "pool_id": 7,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-1",
+      "naip_id": "pa_m_4107845_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 149.9,
+      "mean_slope_deg": 15.07,
+      "veg_frac": 0.9941
+    },
+    {
+      "pool_id": 9,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-2",
+      "naip_id": "pa_m_4107845_nw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 149.9,
+      "mean_slope_deg": 15.69,
+      "veg_frac": 0.9938
+    },
+    {
+      "pool_id": 10,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-0",
+      "naip_id": "pa_m_4107845_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 187.9,
+      "mean_slope_deg": 14.65,
+      "veg_frac": 0.9909
+    },
+    {
+      "pool_id": 11,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-7-1",
+      "naip_id": "pa_m_4107846_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 234.8,
+      "mean_slope_deg": 14.52,
+      "veg_frac": 0.9997
+    },
+    {
+      "pool_id": 13,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-7-1",
+      "naip_id": "pa_m_4107845_ne_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 197.3,
+      "mean_slope_deg": 13.59,
+      "veg_frac": 0.9804
+    },
+    {
+      "pool_id": 14,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-7-2",
+      "naip_id": "pa_m_4107838_sw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 176.3,
+      "mean_slope_deg": 12.62,
+      "veg_frac": 0.9977
+    },
+    {
+      "pool_id": 15,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-7-1",
+      "naip_id": "pa_m_4107845_ne_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 143.7,
+      "mean_slope_deg": 12.44,
+      "veg_frac": 0.9825
+    },
+    {
+      "pool_id": 16,
+      "dtm_id": "PA_Northcentral_B3_2019-dtm-2m-6-1",
+      "naip_id": "pa_m_4107845_nw_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 150.5,
+      "mean_slope_deg": 12.22,
+      "veg_frac": 0.9905
+    },
+    {
+      "pool_id": 19,
+      "dtm_id": "PA_Northcentral_B2_2019-dtm-2m-4-12",
+      "naip_id": "pa_m_4107853_se_17_060_20220625",
+      "naip_date": "2022-06-25",
+      "relief_m": 134.4,
+      "mean_slope_deg": 12.51,
+      "veg_frac": 0.9709
+    }
+  ],
+  "asset_sha256": {
+    "lidar/lidar_01.png": "f09164f8419057dacb631b77256a52636cea8062ce6a80253081fb1a2879fead",
+    "lidar/lidar_02.png": "b7693ebd9e64234d5af5031a4d2be7bb2314193ec877685729369047ade0451b",
+    "lidar/lidar_03.png": "888bfcd9f5d0a4cb86a84ac2ca49342da63edd971961aa6218c5522a2e85f2a9",
+    "lidar/lidar_04.png": "3ceeec7481bf7e687c79837df1758e4408fff4704d6bfed367021f279916f914",
+    "lidar/lidar_05.png": "909d7c31549c7891be233242f854b294dac07e570c7002769137be4a98de99a3",
+    "lidar/lidar_06.png": "8429254e347988a8b9119c6d5fdb8a70815760403a743bc9ee69b3b01cb03570",
+    "lidar/lidar_07.png": "355eaa78def56dff9ab151f5757f513fde45816cb83bcef0238b9c6ee3d9580f",
+    "lidar/lidar_08.png": "cbc671befb45107431a6dcc112a0587ef705af0807a38bec5acbe6900c3f4cdb",
+    "lidar/lidar_09.png": "d32bc9df2451ac6dd8c27f434c7ea8b8ec710ac1328554e651d171b266dc493e",
+    "lidar/lidar_10.png": "e460b7a148cc07ea9f2de4b7cf807732255c6dd3ace9032fedebfc033664170e",
+    "lidar/lidar_11.png": "484da2f182c56a76b58fb8f0828fb6a4ba9c573441b85ef85f9f3124dc1a6781",
+    "lidar/lidar_12.png": "8950aff7ecd511110ad42fc8cca82346ad050539c00bcc1c11a7a4bfb11cfb77",
+    "lidar/lidar_13.png": "e539ad94b28dfee0432c849ec2f3f1eff11b8cbfd087facfb38d2ff74f697c56",
+    "lidar/lidar_14.png": "71112fb1637600d5f7de144af3f9cc7537a5ab0a3903cf3375930bd4d5c51f75",
+    "lidar/lidar_15.png": "a07f5b6ef723e027341ba73f83d5ddb40e377a4483b3ad27836232468d4c702e",
+    "lidar/lidar_16.png": "177bddba21ef9ae23834258685344bf2004d4a5744a5bd119a80dadb0dbefa85",
+    "optical/opt_01.png": "b4988158e2cf2714a4bdfd896b3d68786f055cc6e3fcd5d190a15fbeadcfa848",
+    "optical/opt_02.png": "cc0543061220373939ac09b02233d011d7e0277cdbb9da1b1cda299e684d4214",
+    "optical/opt_03.png": "9f3e369ff3a814408416c69a0648f91c4245d99f30fb85cc84567cf6c0258bca",
+    "optical/opt_04.png": "9a36ea29ea0822f07183c4fd95de400c2a3fb9314d38e620af308d36abc50c5f",
+    "optical/opt_05.png": "369474cf22d6492b067f9e01817daba217f7ab257274e0d212ea401ce489f49b",
+    "optical/opt_06.png": "a0b311645d2f6400a070a623fe431a4f9c3913f2011721336ce158eb7e5cba6d",
+    "optical/opt_07.png": "53541e01140c2f124b8a46ca92ce654906717094b47343ecbf28b484185a28cb",
+    "optical/opt_08.png": "8ceec2a40f8777556e1ba91ac6f9cc8749c197513f634d5ddf03b1f1515bf75d",
+    "optical/opt_09.png": "84cae7805a2e83db3452d1d60941d54a86eade6ae937ba361216515ab2bfc453",
+    "optical/opt_10.png": "178d4d42a90d32284763352d475ba2fdf783462fbe7672ecc248e4596f36f8f8",
+    "optical/opt_11.png": "b3392d91089d549bf38659c5ead6bbececba6c0d9148231f0c5a5da4d2b24582",
+    "optical/opt_12.png": "b709c28c1c2770556b14ae58442c47fff063f184d5a698426f8552ee2e57bb33",
+    "optical/opt_13.png": "64ff4b08349350aad7567a176e6731bb6ab449d92ae79683b60eb1c4c0b78159",
+    "optical/opt_14.png": "478e75f97955861e5ac0eb22e264ecd762699a0fadbd04deaa4f4545cf5b2259",
+    "optical/opt_15.png": "af80b8ea5e906e8f1b6534ed1d92489244d158321b148dfcc36db9ea7815df7e",
+    "optical/opt_16.png": "288b026c3f16f32b703b140fc47d393b6877bfbe7c14b5be6a34b4b4c6dd73bb"
+  }
+}
