@@ -26,7 +26,7 @@ You are inspecting **6 Cassegrain primary mirror blanks** (`mirror_01` through `
 
 For each mirror (`mirror_01` through `mirror_06`), recover:
 1. `aberration`: exact dominant signed Zernike class string from the 6 classes above.
-2. `pv_nm`: tilt-removed Peak-to-Valley surface error (nm) over the clear inner evaluation glass (`62 <= r <= 200 px`, `|x - 256| >= 10 px`, `|y - 256| >= 10 px`) after global piston/tip/tilt removal across all 4 coherently stitched quadrants.
+2. `pv_nm`: tilt-removed Peak-to-Valley surface error (nm) over the clear inner evaluation glass (`62 <= r <= 200 px`, `|x - 256| >= 10 px`, `|y - 256| >= 10 px`). Fit one plane by unweighted least squares to the total surface height at these same pixels across all four coherently stitched quadrants. Subtract that plane and report the maximum minus the minimum residual over those pixels.
 3. `defect_xy`: `[x, y]` pixel coordinates of the buried phase-only polishing pit center.
 
 Write a single UTF-8 JSON object to `/workspace/answer.json` with exact single top-level key `"mirrors"` (no duplicate keys and no extra keys):
