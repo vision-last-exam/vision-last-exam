@@ -1,0 +1,37 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "started": "2026-12-27T20:13:33.315406+00:00",
+  "rc": 0,
+  "time": 1168.58,
+  "end": "2026-12-27T20:33:01.890389+00:00",
+  "recorder_intact": true,
+  "input_intact": true,
+  "answer_sha256": "db1c1b7d9978485828ac8d39fafa73848939c006fa5c8313f75373bd977e743f",
+  "web_search": 0,
+  "solver_network": false,
+  "source": "Codex CLI",
+  "working_inputs": [
+    "input.mp4",
+    "recorder.json"
+  ],
+  "recorder_sha256": "be71f716b3320e42d7cf31137294dcd82e4e02392d040ec9fb37673fd63da51b",
+  "prompt_sha256": "13fb3705026120eb0e9232fca4c0ca99a5101a5b8f687ad6b72aba39f31a2f2d",
+  "input_sha256": "9570d52f0c9afe5d4883ab2a1163b47839c25b593ebd04b01f4ecd5767116d07",
+  "instruction_sha256": "a10427bf40eb8440d1782b0b26bb1514dc8c4500c24befe144afc4951aabf241",
+  "gt_sha256": "2a566c8bacaa21175433f4d6d3c213e1ac9c2de6bdd4d367958b88612baa085b",
+  "grader_sha256": "336cc3dcf0e1dceaffa5a15465f6940d7f3d11ec70f8c6b6f1a711b82338ec5a",
+  "reward": 0,
+  "rows": 28,
+  "correct": 27,
+  "wrong_rows_one_based": [
+    23
+  ],
+  "mismatch_count_by_column": [
+    0,
+    1,
+    1,
+    1,
+    1
+  ]
+}
