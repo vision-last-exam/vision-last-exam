@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-ecg-damaged-001"
+version = "0.1.0"
+description = "Digitize 50 Hz millivolt ECG waveforms (Leads I, II rhythm strip, V1, and V5) from twelve physically creased, stained, mold-degraded, monochrome, and screen-photographed clinical 12-lead ECG pages."
+keywords = ["vle", "clinical-medicine", "ecg", "waveform-digitization", "physionet", "cardiology", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "Emulated-Inc/ecgdig (PhysioNet Digitization of ECG Images Kaggle competition, 12 degraded records across v5..v9)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 12
+image_resolution = "1600x1200 (7), 1600x1232..1240 (4), 1200x1600 (1)"
+reward_rule = "Binary {0, 1}. Using 0.1-sample (+/-0.20s) sinc sub-sample and DC-offset-invariant SNR across Leads I, II, V1, V5 at exact 50 Hz (20 ms intervals, 60 dB cap), every lead must achieve >= 7.0 dB, every record pooled SNR >= 12.0 dB, and mean pooled SNR across all 12 records >= 16.5 dB; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120

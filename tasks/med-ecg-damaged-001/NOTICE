@@ -1,0 +1,6 @@
+Third-Party Data Attribution Notice (`med-ecg-damaged-001`)
+
+Source: PhysioNet Digitization of ECG Images Kaggle competition (https://www.kaggle.com/competitions/physionet-ecg-image-digitization).
+Derived Dataset: Emulated-Inc/ecgdig (Hugging Face, https://huggingface.co/datasets/Emulated-Inc/ecgdig).
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0), https://creativecommons.org/licenses/by/4.0/.
+Modifications: 12 physically degraded uncropped 12-lead ECG images (conditions v5, v6, v7, v8, v9) resized to 1600 px longest edge; EXIF metadata stripped; top-margin synthetic record ID, demographic header text, and QR codes redacted cleanly above the waveform grid so no lookup identifiers remain; paired reference ground-truth voltages sampled at exact 50 Hz (20 ms intervals, t_k = k * 0.02 s) across leads I, II, V1, and V5.
