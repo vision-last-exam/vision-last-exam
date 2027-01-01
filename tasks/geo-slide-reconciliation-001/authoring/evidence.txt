@@ -1,0 +1,85 @@
+window 19 variable gain True
+both common 206 0.21199 IFHBGDECKAJL independent 0.16958 IFHBGDACKEJL
+1 I plan midpoint 206 rms 0.2245
+2 F plan midpoint 166 rms 0.13228
+3 H plan midpoint 206 rms 0.20589
+4 B plan midpoint 202 rms 0.2004
+5 G plan midpoint 194 rms 0.19499
+6 D plan midpoint 190 rms 0.11204
+7 A plan midpoint 174 rms 0.15269
+8 C plan midpoint 186 rms 0.19269
+9 K plan midpoint 186 rms 0.13442
+10 E plan midpoint 210 rms 0.1275
+11 J plan midpoint 182 rms 0.12244
+12 L plan midpoint 162 rms 0.23506
+runner-up (0.17172076349559015, 'HFIBGDACKEJL')
+parallel common 206 0.2107 IFHLKDECGAJB independent 0.16873 IFHGBDACKEJL
+transverse common 194 0.1912 LFHBGDECKAJI independent 0.16631 GFHBIDACKEJL
+none common 194 0.19089 BFHLGDECKAJI independent 0.16193 GFHIBDACKEJL
+16 central band and smoothing settings, exact (common / independent) 0 13
+window 19 variable gain False
+both common 206 0.25551 IFHKGDECBAJL independent 0.21875 HFIBLDACKEJG
+parallel common 206 0.2548 IFHGKDECBAJL independent 0.21477 HFIGLDACKEJB
+transverse common 206 0.25008 IJHKGDECBAFL independent 0.21445 HJGBLDACKEFI
+none common 206 0.24844 IJBLKDECGAFH independent 0.21103 HJBGLDACKEFI
+16 central band and smoothing settings, exact (common / independent) 0 5
+window 15 variable gain True
+both common 206 0.22248 IFHBGDECKAJL independent 0.18013 IFHBGDACKEJL
+parallel common 206 0.22248 IFHBGDECKAJL independent 0.18013 IFHBGDACKEJL
+transverse common 194 0.19972 LFHBGDACKEJI independent 0.17605 GFHBIDACKEJL
+none common 194 0.19875 BFHLGDACKEJI independent 0.17419 GFHIBDACKEJL
+16 central band and smoothing settings, exact (common / independent) 0 14
+window 15 variable gain False
+both common 206 0.25829 IFHKGDECBAJL independent 0.2253 HFIBGDACKEJL
+parallel common 206 0.25753 IFHGKDECBAJL independent 0.21918 HFIGLDACKEJB
+transverse common 206 0.2536 IJHKGDECBAFL independent 0.21888 HJGBIDCLKEFA
+none common 206 0.24979 HJBKIDECGAFL independent 0.21331 HJBGIDCLKEFA
+16 central band and smoothing settings, exact (common / independent) 0 3
+window 23 variable gain True
+both common 194 0.19859 IFHBGDECKAJL independent 0.16343 HFIBGDACKEJL
+parallel common 194 0.19715 IFHLGDECKAJB independent 0.16278 HFIGBDACKEJL
+transverse common 190 0.18848 HFLBGDECKAJI independent 0.15929 GFHBIDACKEJL
+none common 190 0.1879 DFHBGLECKAJI independent 0.15759 GFHKBDACIEJL
+16 central band and smoothing settings, exact (common / independent) 0 9
+window 23 variable gain False
+both common 206 0.25558 IFHKGDECBAJL independent 0.21654 HFIBGDACKEJL
+parallel common 214 0.25495 HFIGBDACKEJL independent 0.21222 HFIGLDACKEJB
+transverse common 214 0.24837 HJIBGDACKEFL independent 0.21145 HJGBLDACKEFI
+none common 214 0.24578 HJIGBDACKEFL independent 0.20828 HJKGLDACIEFB
+16 central band and smoothing settings, exact (common / independent) 0 7
+window 27 variable gain True
+both common 194 0.19058 IFHBGDECKAJL independent 0.15899 HFIBGDACKEJL
+parallel common 194 0.18953 IFHLKDECGAJB independent 0.15654 HFIKBDACGEJL
+transverse common 194 0.18494 HFLBGDECKAJI independent 0.15791 GFHBIDACKEJL
+none common 194 0.18248 DFLBKHECGAJI independent 0.15522 GFHKBDACIEJL
+16 central band and smoothing settings, exact (common / independent) 0 0
+window 27 variable gain False
+both common 214 0.2575 HFIBGDACKEJL independent 0.21164 HFIBGDACKEJL
+parallel common 214 0.25526 HFIGBDACKEJL independent 0.20901 HFIGLDACKEJB
+transverse common 214 0.24558 HJLBGDACKEFI independent 0.2075 HJGBLDACKEFI
+none common 214 0.23699 BADGJHECKLFI independent 0.20332 BJDGLHACKEFI
+16 central band and smoothing settings, exact (common / independent) 0 1
+geometry 0.46 [ 4 10 12  1 23 25 15 26  6 14 16 11] [15, 1, 26, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+geometry 0.47 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+geometry 0.48 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+geometry 0.49 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+geometry 0.5 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+peak 1 [4 6] [0.273  0.1741] [26. 60.]
+peak 2 [10 26] [0.5981 0.1653] [26. 59.]
+peak 3 [12 11] [0.3488 0.1433] [24. 47.]
+peak 4 [5 1] [0.3326 0.155 ] [26. 57.]
+peak 5 [23  5] [0.4342 0.1686] [25. 56.]
+peak 6 [25 26] [0.4366 0.1916] [26. 59.]
+peak 7 [15 11] [0.2179 0.1315] [27. 46.]
+peak 8 [ 7 17] [0.3544 0.1509] [25. 48.]
+peak 9 [ 6 16] [0.2966 0.1446] [25. 49.]
+peak 10 [14 17] [0.2704 0.1283] [27. 48.]
+peak 11 [16 26] [0.4886 0.1883] [26. 51.]
+peak 12 [11 23] [0.4232 0.1475] [25. 57.]
+geometry 0.51 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+geometry 0.52 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+geometry 0.53 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+geometry 0.54 [ 4 10 12  5 23 25 15  7  6 14 16 11] [15, 5, 7, 25, 14, 10, 23, 12, 4, 16, 6, 11]
+variant 1 [ 4 10 12  5 23 25 15  7  6 14 16 11]
+variant 2 [12 10 23  8  6  2  1  3 26 19 16 17]
+variant 3 [ 4 10 12  5 23 25  8  7  6 14 16 11]

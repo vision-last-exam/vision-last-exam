@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/geo-slide-reconciliation-001"
+version = "1.0.0"
+description = "Relink velocities during a fragmenting rockslide to the final deposits in a 3D survey archive"
+keywords = ["vle", "geo", "D05", "rockslide fragmentation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.3685912"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "The final deposit selected for each of the twelve measured velocity profiles must agree with the archive reconciliation. All twelve distinct IDs must be correct."
+image_count = 82
+image_resolution = "1056x828, 1104x1184, 350x192, 640x2736, 640x480"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
