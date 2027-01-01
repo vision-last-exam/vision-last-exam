@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-chess-key-audit-001"
+version = "0.1.0"
+description = "Match historical chess problem diagrams to their printed keys and enumerate every reply and mate continuation."
+keywords = ["vle", "chess", "archival-notation", "chess-composition", "D08", "game"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Library of Congress via Internet Archive and Wikimedia Commons"
+source_id = "chessproblems00carp, George E. Carpenter, Chess Problems, second edition (1886)"
+source_license = "Public Domain (PD-US-expired)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 8
+image_resolution = "1048x1548 (five plates), 618x971, 634x1000 and 624x967 (three key pages)"
+reward_rule = "1 iff all 20 historical key moves and all 120 counts are correct, otherwise 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
