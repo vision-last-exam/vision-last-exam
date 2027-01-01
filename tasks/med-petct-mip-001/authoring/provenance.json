@@ -1,0 +1,348 @@
+{
+  "task_id": "med-petct-mip-001",
+  "dataset": "ENHANCE.PET 1.6k (Scientific Data 2026, DOI 10.1038/s41597-026-07218-y)",
+  "bucket": "s3://enhance-pet-1-6k",
+  "site": "Azienda Ospedaliero Universitaria Careggi",
+  "scanner": "Philips GEMINI TF TOF 16",
+  "license": "CC BY 4.0",
+  "face_policy": "strict_zero_face",
+  "azimuth_tolerance_deg": 16.0,
+  "items": [
+    {
+      "pet_id": "pet_01",
+      "ct_id": "ct_09",
+      "source_patient_id": "1457",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1457.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1457.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1457.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1457.nii.gz"
+      },
+      "z_top_ct_mm": -386.5,
+      "z_bot_ct_mm": -996.0,
+      "z_lung_top_mm": -382.5,
+      "z_blad_bot_mm": -932.5,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "0c2cc23c791ac4a23cdd6a927f61fe889aaa4fa2c4cf17660d986b7fc0efd523",
+      "ct_sha256": "6ada6a2187393e4814d23865b570fdba1e29cd4e175ee8c0f3bbded49412f855"
+    },
+    {
+      "pet_id": "pet_02",
+      "ct_id": "ct_10",
+      "source_patient_id": "1436",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1436.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1436.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1436.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1436.nii.gz"
+      },
+      "z_top_ct_mm": -280.1,
+      "z_bot_ct_mm": -839.2,
+      "z_lung_top_mm": -261.0,
+      "z_blad_bot_mm": -771.0,
+      "dy_coronal_spacing_mm": 35.9,
+      "pet_sha256": "33143426ea84ffd767dce76afb56f03e6bedbca6dd242b9d1bba7585ea82bc7c",
+      "ct_sha256": "5dcf42dc6ddeb0cb7848591fa73a9d6b13bda91e3277e45872facc57311ccf87"
+    },
+    {
+      "pet_id": "pet_03",
+      "ct_id": "ct_04",
+      "source_patient_id": "1426",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1426.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1426.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1426.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1426.nii.gz"
+      },
+      "z_top_ct_mm": -276.0,
+      "z_bot_ct_mm": -860.6,
+      "z_lung_top_mm": -272.0,
+      "z_blad_bot_mm": -802.0,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "bb4f213cc54354303e4c9ddaf4f4a14be9c26ca8232397807f9a2b33a54d0244",
+      "ct_sha256": "63c01884c9254ef8208859417b06749004da39cd65b3961c99a2bcb1ddd6f088"
+    },
+    {
+      "pet_id": "pet_04",
+      "ct_id": "ct_02",
+      "source_patient_id": "1406",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1406.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1406.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1406.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1406.nii.gz"
+      },
+      "z_top_ct_mm": -389.7,
+      "z_bot_ct_mm": -936.8,
+      "z_lung_top_mm": -351.0,
+      "z_blad_bot_mm": -851.0,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "827dce4c0201f632663267cfa3bb678acd3778258ae477f4e7f1b44b34ef65a9",
+      "ct_sha256": "0c680d436ab836972a0e8090dcdd5bcd37540d39459b9002b0bd15ac3fc157e3"
+    },
+    {
+      "pet_id": "pet_05",
+      "ct_id": "ct_12",
+      "source_patient_id": "1418",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1418.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1418.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1418.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1418.nii.gz"
+      },
+      "z_top_ct_mm": -284.5,
+      "z_bot_ct_mm": -896.5,
+      "z_lung_top_mm": -272.5,
+      "z_blad_bot_mm": -822.5,
+      "dy_coronal_spacing_mm": 33.8,
+      "pet_sha256": "351e5acb0f7934f5eebeee742df5bbe5f2829868c230193019a15b318b63a99b",
+      "ct_sha256": "9dec01a605b7c7212414b1944292c22ce19edac7f10be57daf598e6aa6478146"
+    },
+    {
+      "pet_id": "pet_06",
+      "ct_id": "ct_15",
+      "source_patient_id": "1429",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1429.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1429.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1429.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1429.nii.gz"
+      },
+      "z_top_ct_mm": -330.6,
+      "z_bot_ct_mm": -904.4,
+      "z_lung_top_mm": -320.5,
+      "z_blad_bot_mm": -850.5,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "e84a8bb3003ccb3f8075d9b551cf1d411ede5e4a300aa79f68ae1e093cd89b09",
+      "ct_sha256": "4b901fca941689b1a01e797d0ab401ff2dcf979fae5e3063908d13db0b0e76bc"
+    },
+    {
+      "pet_id": "pet_07",
+      "ct_id": "ct_14",
+      "source_patient_id": "1410",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1410.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1410.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1410.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1410.nii.gz"
+      },
+      "z_top_ct_mm": -309.0,
+      "z_bot_ct_mm": -874.0,
+      "z_lung_top_mm": -305.0,
+      "z_blad_bot_mm": -845.0,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "2f1357a62b62c1a6ffd1e87fb413a646c3de3617a920b9aec4c6e088c276ef0e",
+      "ct_sha256": "2d74377cc5bcc0232fece137320f3bbd14ea5f7536c112f49b9f37215efdb034"
+    },
+    {
+      "pet_id": "pet_08",
+      "ct_id": "ct_11",
+      "source_patient_id": "1443",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1443.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1443.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1443.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1443.nii.gz"
+      },
+      "z_top_ct_mm": -311.5,
+      "z_bot_ct_mm": -934.3,
+      "z_lung_top_mm": -307.5,
+      "z_blad_bot_mm": -817.5,
+      "dy_coronal_spacing_mm": 40.0,
+      "pet_sha256": "95cec98f05e80f519bff9c12fd00a170416b60f8602d1c54a7cde9846ded7a5a",
+      "ct_sha256": "85fbc55167406b26fb2b0a15f0f0f283ab0e6724da068cedbf2409ddbbca5e86"
+    },
+    {
+      "pet_id": "pet_09",
+      "ct_id": "ct_03",
+      "source_patient_id": "1404",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1404.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1404.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1404.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1404.nii.gz"
+      },
+      "z_top_ct_mm": -312.6,
+      "z_bot_ct_mm": -851.9,
+      "z_lung_top_mm": -272.0,
+      "z_blad_bot_mm": -832.0,
+      "dy_coronal_spacing_mm": 35.9,
+      "pet_sha256": "a2cf0a45b69227a6d6ec37829f1b29a53ffe87f3c36ad0c883303ff03d3bdf50",
+      "ct_sha256": "8c9efee54555b236b97b1421b24c48d6e62452cbbc597c4193f597523538787c"
+    },
+    {
+      "pet_id": "pet_10",
+      "ct_id": "ct_08",
+      "source_patient_id": "1408",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1408.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1408.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1408.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1408.nii.gz"
+      },
+      "z_top_ct_mm": -323.8,
+      "z_bot_ct_mm": -930.1,
+      "z_lung_top_mm": -309.0,
+      "z_blad_bot_mm": -869.0,
+      "dy_coronal_spacing_mm": 33.8,
+      "pet_sha256": "3bec30b685ef5814f84127833f0c73a0ac6284d1cdf923dc4b6f931d8bc4213c",
+      "ct_sha256": "83ec38fce0e4659055dd10a68bc73b63f89d07d40380dd971d42160a69f0204d"
+    },
+    {
+      "pet_id": "pet_11",
+      "ct_id": "ct_07",
+      "source_patient_id": "1476",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1476.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1476.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1476.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1476.nii.gz"
+      },
+      "z_top_ct_mm": -227.8,
+      "z_bot_ct_mm": -823.4,
+      "z_lung_top_mm": -217.0,
+      "z_blad_bot_mm": -707.0,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "78a303a021a9fe61291558d8a590bd0a87d752eaf401000a29106a5399b005da",
+      "ct_sha256": "097e4a0de8861e5d87a9210b902b9d2ab646c789557b57e8177366f844382ab2"
+    },
+    {
+      "pet_id": "pet_12",
+      "ct_id": "ct_16",
+      "source_patient_id": "1483",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1483.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1483.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1483.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1483.nii.gz"
+      },
+      "z_top_ct_mm": -281.0,
+      "z_bot_ct_mm": -845.0,
+      "z_lung_top_mm": -277.0,
+      "z_blad_bot_mm": -817.0,
+      "dy_coronal_spacing_mm": 35.9,
+      "pet_sha256": "03a2f4184a3023ee90b2c3a6b2651405927948f6d5e2425ba7171129259515c6",
+      "ct_sha256": "b5f4186e9149894fa3e41e60e6303be7ad373d054de76f7586522f44e3a2bcb8"
+    },
+    {
+      "pet_id": "pet_13",
+      "ct_id": "ct_13",
+      "source_patient_id": "1485",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1485.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1485.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1485.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1485.nii.gz"
+      },
+      "z_top_ct_mm": -308.4,
+      "z_bot_ct_mm": -878.6,
+      "z_lung_top_mm": -280.5,
+      "z_blad_bot_mm": -800.5,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "ad3bb5eb66fadbc2e416f9ec8fb11b4efc2a5e4ce00d0b6a5d98b59f395f6a4a",
+      "ct_sha256": "3cf13ba3f5b5a3f7d715955014ef0c744a7350d4789cde3b678104bdccaa0c37"
+    },
+    {
+      "pet_id": "pet_14",
+      "ct_id": "ct_05",
+      "source_patient_id": "1447",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1447.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1447.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1447.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1447.nii.gz"
+      },
+      "z_top_ct_mm": -246.8,
+      "z_bot_ct_mm": -800.4,
+      "z_lung_top_mm": -241.0,
+      "z_blad_bot_mm": -721.0,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "82a4a904272c640a0bcf74b7c8b1873ad50a769e2aa740b452e6394371f9ba83",
+      "ct_sha256": "8c55cceaa4b9b176c1458a0af60c2972df6f3bc4091b713948bc459d2cca2afa"
+    },
+    {
+      "pet_id": "pet_15",
+      "ct_id": "ct_01",
+      "source_patient_id": "1461",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1461.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1461.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1461.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1461.nii.gz"
+      },
+      "z_top_ct_mm": -296.5,
+      "z_bot_ct_mm": -913.3,
+      "z_lung_top_mm": -292.5,
+      "z_blad_bot_mm": -822.5,
+      "dy_coronal_spacing_mm": 30.0,
+      "pet_sha256": "9e2f026535c613d76f892d33a50fe1566948e83f60f9c1a7e54e6388d67cc043",
+      "ct_sha256": "4ae50fa9b1e323bbcc15a72ca431f20a6994a3f770a4b8e41b2640846262e27a"
+    },
+    {
+      "pet_id": "pet_16",
+      "ct_id": "ct_06",
+      "source_patient_id": "1419",
+      "source_center": "Azienda Ospedaliero Universitaria Careggi",
+      "source_scanner": "Philips GEMINI TF TOF 16",
+      "source_license": "CC BY 4.0",
+      "source_urls": {
+        "PT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/PT/1419.nii.gz",
+        "CT": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/images/CT/1419.nii.gz",
+        "Organs": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Organs/1419.nii.gz",
+        "Cardiac": "https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/imaging-data/ground-truth/Cardiac/1419.nii.gz"
+      },
+      "z_top_ct_mm": -263.5,
+      "z_bot_ct_mm": -852.5,
+      "z_lung_top_mm": -259.5,
+      "z_blad_bot_mm": -789.5,
+      "dy_coronal_spacing_mm": 31.6,
+      "pet_sha256": "c76583f055def7c79de9cfe92431f320d2034db0682809f5b19b089f5fbf3390",
+      "ct_sha256": "1edd0d40b4b8ce7e075c07f44f3b165e4a5e84467721a2ed274f6630f48fd503"
+    }
+  ]
+}

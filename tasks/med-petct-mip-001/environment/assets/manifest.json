@@ -1,0 +1,59 @@
+{
+  "task_id": "med-petct-mip-001",
+  "num_patients": 16,
+  "ct_sheets": [
+    "ct/ct_01.png",
+    "ct/ct_02.png",
+    "ct/ct_03.png",
+    "ct/ct_04.png",
+    "ct/ct_05.png",
+    "ct/ct_06.png",
+    "ct/ct_07.png",
+    "ct/ct_08.png",
+    "ct/ct_09.png",
+    "ct/ct_10.png",
+    "ct/ct_11.png",
+    "ct/ct_12.png",
+    "ct/ct_13.png",
+    "ct/ct_14.png",
+    "ct/ct_15.png",
+    "ct/ct_16.png"
+  ],
+  "pet_mips": [
+    "pet/pet_01.png",
+    "pet/pet_02.png",
+    "pet/pet_03.png",
+    "pet/pet_04.png",
+    "pet/pet_05.png",
+    "pet/pet_06.png",
+    "pet/pet_07.png",
+    "pet/pet_08.png",
+    "pet/pet_09.png",
+    "pet/pet_10.png",
+    "pet/pet_11.png",
+    "pet/pet_12.png",
+    "pet/pet_13.png",
+    "pet/pet_14.png",
+    "pet/pet_15.png",
+    "pet/pet_16.png"
+  ],
+  "ct_sheet_resolution": [
+    504,
+    732
+  ],
+  "pet_mip_resolution": [
+    240,
+    332
+  ],
+  "nominal_pixel_spacing_mm": 1.75,
+  "ct_window_hu": {
+    "wl": 45,
+    "ww": 420
+  },
+  "ct_panels": [
+    "CORONAL ANT (R <- -> L)",
+    "CORONAL MID (R <- -> L)",
+    "CORONAL POST (R <- -> L)",
+    "MID-SAGITTAL (A <- -> P)"
+  ]
+}

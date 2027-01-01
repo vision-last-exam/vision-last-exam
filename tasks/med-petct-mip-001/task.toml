@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-petct-mip-001"
+version = "0.1.0"
+description = "Cross-modal 3D-to-2D projective nuclear medicine inversion: match 16 shuffled unknown-azimuth, elevation-tilted orthographic [18F]FDG-PET Maximum Intensity Projections (MIPs) of clinical lung-cancer torsos onto 16 shuffled 4-view orthogonal anatomical CT reference sheets (Anterior/Mid/Posterior Coronal + Mid-Sagittal) and recover each PET MIP's continuous 3D camera orbit azimuth around the craniocaudal axis under independent CT/PET scale, translation, and 3D elevation jitter."
+keywords = ["vle", "nuclear-medicine", "fdg-pet", "pet-ct", "mip", "3d-projection", "tomography", "radiology", "lung-cancer", "enhance-pet", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "aws-s3"
+source_id = "ENHANCE.PET 1.6k Whole-/Total-Body [18F]FDG-PET/CT Dataset — Azienda Ospedaliero Universitaria Careggi Cohort (s3://enhance-pet-1-6k, Scientific Data 2026, DOI 10.1038/s41597-026-07218-y)"
+source_license = "CC BY 4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "504x732"
+reward_rule = "Binary 1 iff all 16 [18F]FDG-PET MIP queries (pet_01..pet_16) form an exact 1-to-1 bijection onto ct_01..ct_16 with continuous 3D projection azimuth within <= 16.0 deg circular error (inclusive) of ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

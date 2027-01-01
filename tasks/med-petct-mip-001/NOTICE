@@ -1,0 +1,53 @@
+Dataset Attribution and License Notice for `med-petct-mip-001`
+
+Source Dataset:
+  ENHANCE.PET 1.6k — Whole-/Total-Body [18F]FDG-PET/CT Dataset with CT-Derived Segmentations
+  Citation: Ferrara, D., Pires, M., Gutschmayer, S., Yu, J., Abdelhafez, Y. G.,
+            Abenavoli, E., Badawi, R. D., Chaudhari, A. J., Chen, M. S.,
+            Cherry, S. R., et al. (2026).
+            "Sharing a whole-/total-body [18F]FDG-PET/CT dataset with CT-derived
+            segmentations: an ENHANCE.PET initiative."
+            Scientific Data, 13 (2026).
+            DOI: https://doi.org/10.1038/s41597-026-07218-y
+  Public Data Bucket: s3://enhance-pet-1-6k (Registry of Open Data on AWS, us-west-2,
+                      anonymous public HTTPS access at
+                      https://enhance-pet-1-6k.s3.us-west-2.amazonaws.com/)
+  Contributing Clinical Center Used Exclusively in This Task:
+    Azienda Ospedaliero Universitaria Careggi (Florence, Italy) — Lung Cancer Cohort,
+    acquired exclusively on a single PET/CT scanner platform (Philips GEMINI TF TOF 16).
+    NOTE: The non-commercial AutoPET Challenge subset (CC BY-NC 4.0) of ENHANCE.PET 1.6k
+          is strictly excluded. Only Careggi scans released under CC BY 4.0 are used.
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0),
+           as documented in ENHANCE.PET 1.6k DATA_CARD.md and Scientific Data (2026).
+
+Privacy & Face Policy:
+  All source volumes in ENHANCE.PET 1.6k are de-identified, defaced clinical NIfTI
+  studies released for open research. In addition, every image in this task is
+  deterministically cropped strictly to the anatomical torso bounding box starting
+  10 mm inferior to the CT-segmented pulmonary apices down 581 mm through the pelvic
+  urinary bladder, excluding 100% of the head, face, chin, neck, and raised extremities
+  (`strict_zero_face`, `audio_removed = true`).
+
+Derivative Processing:
+  From 16 single-scanner Careggi LUNG_CANCER [18F]FDG-PET/CT studies (Philips GEMINI TF
+  TOF 16; 4.0 mm isotropic TOF PET, 5.0 mm CT) accompanied by MOOSE CT organ/cardiac
+  masks used exclusively during authoring to compute consistent anatomical torso crops
+  and liver-normalized SUV windowing:
+  (1) 16 shuffled 4-panel `504 x 732` orthogonal CT anatomical reference sheets
+      (Anterior Coronal, Mid Coronal, Posterior Coronal, and Mid-Sagittal `20 mm` slabs
+      resampled via C2 cubic B-spline interpolation with anti-aliased Z-smoothing and
+      post-render isotropic 2D PSF at nominal `1.75 mm/px` with independent per-sheet
+      framing scale `[0.92, 1.08]` and vertical offset `[-20, +20] mm` clamped below
+      `z_lung_top - 4 mm`, in clinical soft-tissue window `WL = 45 HU`, `WW = 420 HU`,
+      plus subtle +/-1 LSB dither from an unseeded OS-entropy RNG), and
+  (2) 16 independently shuffled `240 x 332` inverse-grayscale [18F]FDG-PET orthographic
+      Maximum Intensity Projections rendered via C2 cubic B-spline ray-marching after
+      isotropic 3D Gaussian PSF harmonization (`sigma = 2.8 mm`) and post-render 2D PSF
+      (`sigma = 0.75 px`, eliminating discrete voxel-grid FFT and `theta mod 90 deg`
+      aliasing) from unknown continuous 3D camera orbit azimuths `azimuth_deg in [0, 360)`
+      and unscored 3D elevation tilts `phi in [-22, -6] U [+6, +22] deg`, with independent
+      unscored isotropic scale jitter (`[0.85, 1.15]`), horizontal/vertical shift jitter
+      (`+/-26 mm`), liver-normalized sub-hepatic background suppression (`>= 0.80 x` liver
+      median SUV, eliminating skin/body-wall silhouette), smooth fixed-canvas top/bottom
+      border fade, and subtle +/-1 LSB dither from a strictly separate unseeded OS-entropy RNG,
+  all stored as metadata-stripped PNG files.
