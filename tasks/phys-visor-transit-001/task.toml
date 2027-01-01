@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-visor-transit-001"
+version = "0.3.0"
+description = "Recover a hand-held wand transit and two hidden color-loss traces from faint indirect changes beside a lit robot visor."
+keywords = ["vle", "optical-occlusion", "indirect-light", "photometry", "calibration", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "original_capture"
+source_id = "capture-934dcf80f75885a3"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "320x272"
+video_fps = 30
+video_duration_sec = 16
+reward_rule = "Binary {0,1}. All 16 directions exact, every crossing within two frames inclusive, relative L2 at most 0.60 per two-zone record and 0.40 jointly."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
