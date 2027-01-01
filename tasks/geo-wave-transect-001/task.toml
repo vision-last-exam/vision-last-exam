@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-wave-transect-001"
+version = "0.1.0"
+description = "Separate two synchronized water-surface surveys and infer section velocity profiles against field acoustic measurements."
+keywords = ["vle", "wave dispersion", "hydrometry", "drone imagery", "flow velocity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+source_platform = "Breskens field campaign, orthorectified water-surface video and independent acoustic Doppler measurements, Zenodo"
+source_id = "10.5281/zenodo.21309008, B1 and B2"
+source_license = "MIT (see NOTICE)"
+image_count = 34
+image_resolution = "1008x896"
+reward_rule = "Exact survey membership at all seventeen station pairs, plus per-profile mean absolute error at most 0.08 and RMS error at most 0.12 m/s against field estimates."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
