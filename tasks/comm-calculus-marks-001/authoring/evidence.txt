@@ -1,0 +1,8 @@
+work (1030, 685, 1850, 830) (23, 168)
+table (1080, 525, 1200, 607) (35, 160)
+table (1035, 680, 1175, 738) (26, 157)
+-t psi {'aaaee': -1, 'aace': -1, 'aabce': -2, 'abcc': -2, 'abee': 2, 'bce': 2} -v omega {'bbbcc': -1, 'bbce': -1, 'abbce': -2, 'abee': -2, 'abcc': 2, 'ace': 2}
+Using literal caption for lower linear term: [[3, 1, 2, '+ceee'], [3, 2, 1, '-ccce'], [2, 2, 2, '-aeee'], [2, 2, 2, '+bccc'], [1, 2, 1, '-aace'], [0, 1, 1, '-abbe'], [0, 1, 1, '+aabc']]
+After emendation: [[3, 1, 2, '+ceee'], [3, 2, 1, '-ccce'], [2, 2, 2, '-aeee'], [2, 2, 2, '+bccc'], [1, 1, 2, '+bbce'], [1, 2, 1, '-aace'], [0, 1, 1, '-abbe'], [0, 1, 1, '+aabc']]
+Other unit-coefficient inverse pairs without matching single marks [[3, 1, 2, '+ceee']]
+Single-tally pairs unsupported by literal caption [[1, 1, 2, '+bbce']]
