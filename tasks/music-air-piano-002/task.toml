@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/music-air-piano-002"
+version = "0.1.0"
+description = "Identify two piano works from silent opening gestures on unmarked surfaces"
+keywords = ["vle", "superhuman-vision", "silent-piano", "work-identification", "music"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "xiaohongshu"
+source_id = "6b1f52980000000015027044,6b1ffd78000000001300b50e"
+# Proposed category only. Redistribution permission has not been verified.
+source_license = "Xiaohongshu-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "666x550"
+video_resolution_b = "576x720"
+video_fps = 30
+video_duration_sec = 10.0
+reward_rule = "Both distinct integer IDs must match the provisional local reference for 1. All other submissions score 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

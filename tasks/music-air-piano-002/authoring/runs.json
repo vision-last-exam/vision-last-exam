@@ -1,0 +1,116 @@
+[
+  {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "medium",
+    "condition": "video",
+    "harness": "Codex agent with docker exec",
+    "code_execution": true,
+    "network_mode": "none",
+    "host_mounts": [],
+    "web_search": 0,
+    "local_video_analysis": true,
+    "sha256": {
+      "A.mp4": "b59a12258c66d59039d31d1d4467fedbc1d6a5c8c755851a7ce0174883f29f1a",
+      "B.mp4": "0dc422913afa820c71b375f3a7ebb2db816777e4f7eafc36aa206e81cc2cc804",
+      "candidates.txt": "4f1c301264f4ce765dd778eb31c8f9ea96c96ee7f888d56810fe74fcaf98518e",
+      "instruction.md": "dbd1d30ab9ee7e0aa5880bf9775ba6000194256b5fa94a54779f32f480ec0fb9"
+    },
+    "prediction": {
+      "A": 84,
+      "B": 203
+    },
+    "verifier": {
+      "reward": 1,
+      "correct": {
+        "A": true,
+        "B": true
+      },
+      "total": 2
+    }
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "condition": "video",
+    "harness": "Codex agent with docker exec",
+    "code_execution": true,
+    "network_mode": "none",
+    "host_mounts": [],
+    "web_search": 0,
+    "local_video_analysis": true,
+    "sha256": {
+      "A.mp4": "b59a12258c66d59039d31d1d4467fedbc1d6a5c8c755851a7ce0174883f29f1a",
+      "B.mp4": "0dc422913afa820c71b375f3a7ebb2db816777e4f7eafc36aa206e81cc2cc804",
+      "candidates.txt": "4f1c301264f4ce765dd778eb31c8f9ea96c96ee7f888d56810fe74fcaf98518e",
+      "instruction.md": "dbd1d30ab9ee7e0aa5880bf9775ba6000194256b5fa94a54779f32f480ec0fb9"
+    },
+    "prediction": {
+      "A": 84,
+      "B": 203
+    },
+    "verifier": {
+      "reward": 1,
+      "correct": {
+        "A": true,
+        "B": true
+      },
+      "total": 2
+    }
+  },
+  {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "condition": "video",
+    "harness": "Codex agent with docker exec",
+    "code_execution": true,
+    "network_mode": "none",
+    "host_mounts": [],
+    "web_search": 0,
+    "local_video_analysis": true,
+    "sha256": {
+      "A.mp4": "b59a12258c66d59039d31d1d4467fedbc1d6a5c8c755851a7ce0174883f29f1a",
+      "B.mp4": "0dc422913afa820c71b375f3a7ebb2db816777e4f7eafc36aa206e81cc2cc804",
+      "candidates.txt": "4f1c301264f4ce765dd778eb31c8f9ea96c96ee7f888d56810fe74fcaf98518e",
+      "instruction.md": "dbd1d30ab9ee7e0aa5880bf9775ba6000194256b5fa94a54779f32f480ec0fb9"
+    },
+    "prediction": {
+      "A": 84,
+      "B": 203
+    },
+    "verifier": {
+      "reward": 1,
+      "correct": {
+        "A": true,
+        "B": true
+      },
+      "total": 2
+    }
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "medium",
+    "condition": "control",
+    "harness": "Codex agent with docker exec",
+    "code_execution": true,
+    "network_mode": "none",
+    "host_mounts": [],
+    "web_search": 0,
+    "local_video_analysis": false,
+    "sha256": {
+      "candidates.txt": "4f1c301264f4ce765dd778eb31c8f9ea96c96ee7f888d56810fe74fcaf98518e",
+      "instruction.md": "dbd1d30ab9ee7e0aa5880bf9775ba6000194256b5fa94a54779f32f480ec0fb9"
+    },
+    "prediction": {
+      "A": 200,
+      "B": 73
+    },
+    "verifier": {
+      "reward": 0,
+      "correct": {
+        "A": false,
+        "B": false
+      },
+      "total": 2
+    }
+  }
+]
