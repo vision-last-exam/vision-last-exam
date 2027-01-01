@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-clem-organelles-001"
+version = "0.1.0"
+description = "Cross-modally match and solve the 5-DoF registration (EM disc identity, off-center 2D localization, cryo-grid chirality flip, and continuous alignment rotation under unknown relative scale jitter) for 16 shuffled dual-color single-molecule Cryo-PALM nanoscopy sub-ROIs (mitochondria + ER) inside 16 shuffled pure-cytoplasm FIB-SEM electron microscopy fields from a cryofixed mammalian COS-7 cell."
+keywords = ["vle", "clem", "correlative-microscopy", "fib-sem", "cryo-palm", "nanoscopy", "organelles", "mitochondria", "cross-modal-registration", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "openorganelle"
+source_id = "jrc_cos7-11 (DOI: 10.25378/janelia.13123385)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "224x224"
+reward_rule = "Binary 1 iff all 16 Cryo-PALM sub-ROIs (palm_01..palm_16) form an exact 1-to-1 bijection onto em_01..em_16 with exact chirality flip (true/false), predicted center within <= 18.0 px Euclidean distance (<= 0.36 um, inclusive), and circular alignment angle within <= 15.0 deg (inclusive) of ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

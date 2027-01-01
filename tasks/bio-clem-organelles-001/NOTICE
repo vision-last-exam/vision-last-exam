@@ -1,0 +1,33 @@
+Dataset Attribution and License Notice for `bio-clem-organelles-001`
+
+Source Dataset:
+  HHMI Janelia OpenOrganelle — jrc_cos7-11 (Correlative Cryo-PALM / Cryo-SIM & 3D FIB-SEM
+  of a mammalian COS-7 cell)
+  DOI: 10.25378/janelia.13123385
+  URL: https://openorganelle.janelia.org/datasets/jrc_cos7-11
+  Public S3 Zarr: s3://janelia-cosem-datasets/jrc_cos7-11/jrc_cos7-11.zarr/recon-1
+  Reference: Hoffman et al. (2020), "Correlative three-dimensional super-resolution and
+  block-face electron microscopy of whole vitreously frozen cells", Science 367(6475):eaaz5357.
+
+License:
+  CC-BY-4.0 (Creative Commons Attribution 4.0 International).
+
+Privacy & Face Policy:
+  Subcellular electron and fluorescence nanoscopy imagery of a cultured mammalian cell line
+  (COS-7). Contains zero human subjects, faces, personally identifiable information, or audio
+  (`strict_zero_face`, `audio_removed = true`).
+
+Derivative Processing:
+  From 20 strictly non-overlapping pure-cytoplasm sites (2D Z-X center-to-center distance
+  >= 5.120 um, zero extracellular resin, zero cell border, zero nuclear envelope) extracted
+  from co-registered 16 nm FIB-SEM (`em/fibsem-uint8/s1`) and 26 nm Cryo-PALM single-molecule
+  fluorescence (`lm/mito_palm`, `lm/er_palm`), this task selects 16 high-detail sites and
+  generates:
+  (1) 16 shuffled circular `224 x 224` grayscale FIB-SEM discs (4.10 um nominal diameter,
+      isotropic PSF-equalized with measured Z/X MTF compensation and subtle additive unseeded dither
+      to eliminate rotation/milling spectral fingerprints, independent +/-8% scale jitter),
+  (2) 16 independently shuffled circular `124 x 124` RGB dual-color Cryo-PALM sub-ROIs
+      (2.30 um nominal diameter, magenta mitochondria + green ER, sqrt-gamma display scaling,
+      isotropic anti-aliasing, random interior off-center placement, random chirality flip,
+      uniform continuous rotation, independent +/-8% scale jitter),
+  all stored as metadata-stripped PNG files.
