@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/sport-lift-wiring-001"
+version = "1.0.0"
+description = "Recover the wiring of twelve wearable motion sensors from two continuous views of one five-lift clean and jerk set."
+keywords = ["vle", "sport", "hyper-capacity", "weightlifting", "sensor-registration", "articulated-motion"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+audio_removed = true
+video_resolution = "720x1280"
+video_fps = 30
+video_duration_sec = 65.133333
+face_policy = "public_video_exception"
+source_platform = "Zenodo"
+source_id = "MM-CleanJerk, doi:10.5281/zenodo.24676946, set_0013, front and side videos and distal IMUs"
+source_license = "CC-BY-4.0"
+reward_rule = "One point for the correct bijection from all twelve named limb segments to the anonymous logger IDs. Zero otherwise."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 90
+environment_mode = "shared"
+user = "root"
