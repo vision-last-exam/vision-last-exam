@@ -1,0 +1,353 @@
+{
+  "task": "vle/med-mri-3d-reslice-001",
+  "source_dataset": "OpenNeuro ds000221 (4 subjects, ses-01, CC0-1.0)",
+  "volume_shape_zyx": [
+    80,
+    208,
+    176
+  ],
+  "voxel_spacing_mm": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "patients": {
+    "P01": {
+      "openneuro_subject": "sub-010005",
+      "crop_ras_origin": [
+        0,
+        12,
+        146
+      ],
+      "interscan_t2_to_t1_rigid": {
+        "translation_mm": [
+          -0.5305,
+          1.5116,
+          -0.8713
+        ],
+        "rotation_deg": [
+          0.0903,
+          0.5222,
+          1.077
+        ]
+      }
+    },
+    "P02": {
+      "openneuro_subject": "sub-010022",
+      "crop_ras_origin": [
+        0,
+        15,
+        166
+      ],
+      "interscan_t2_to_t1_rigid": {
+        "translation_mm": [
+          -0.1444,
+          1.6214,
+          -0.6908
+        ],
+        "rotation_deg": [
+          0.0921,
+          0.6785,
+          0.9714
+        ]
+      }
+    },
+    "P03": {
+      "openneuro_subject": "sub-010023",
+      "crop_ras_origin": [
+        0,
+        12,
+        159
+      ],
+      "interscan_t2_to_t1_rigid": {
+        "translation_mm": [
+          0.5268,
+          -0.8836,
+          0.3782
+        ],
+        "rotation_deg": [
+          0.0158,
+          -0.3655,
+          -0.4328
+        ]
+      }
+    },
+    "P04": {
+      "openneuro_subject": "sub-010024",
+      "crop_ras_origin": [
+        0,
+        17,
+        159
+      ],
+      "interscan_t2_to_t1_rigid": {
+        "translation_mm": [
+          4.4633,
+          -2.3342,
+          -0.9439
+        ],
+        "rotation_deg": [
+          0.6242,
+          0.8279,
+          -0.8556
+        ]
+      }
+    }
+  },
+  "center_tol_mm": 3.0,
+  "angle_tol_deg": 4.0,
+  "scale_tol_mm_per_px": 0.04,
+  "slices": {
+    "Q01": {
+      "patient_id": "P02",
+      "center": [
+        89.3474,
+        97.2201,
+        33.9167
+      ],
+      "u": [
+        0.25022,
+        0.899861,
+        -0.357267
+      ],
+      "v": [
+        -0.088964,
+        0.388813,
+        0.917011
+      ],
+      "scale_mm_per_px": 0.9983,
+      "mirrored_chirality": false,
+      "tilt_from_axial_deg": 79.78
+    },
+    "Q02": {
+      "patient_id": "P04",
+      "center": [
+        92.0754,
+        109.143,
+        42.4469
+      ],
+      "u": [
+        -0.277742,
+        0.640995,
+        0.715531
+      ],
+      "v": [
+        -0.594456,
+        0.470426,
+        -0.652167
+      ],
+      "scale_mm_per_px": 0.9554,
+      "mirrored_chirality": true,
+      "tilt_from_axial_deg": 75.5
+    },
+    "Q03": {
+      "patient_id": "P02",
+      "center": [
+        89.3056,
+        94.1945,
+        39.2752
+      ],
+      "u": [
+        0.92552,
+        -0.371496,
+        -0.073509
+      ],
+      "v": [
+        0.276879,
+        0.796234,
+        -0.537912
+      ],
+      "scale_mm_per_px": 0.8402,
+      "mirrored_chirality": false,
+      "tilt_from_axial_deg": 32.88
+    },
+    "Q04": {
+      "patient_id": "P03",
+      "center": [
+        87.385,
+        106.2286,
+        41.5501
+      ],
+      "u": [
+        0.771473,
+        0.497712,
+        0.396374
+      ],
+      "v": [
+        -0.630539,
+        0.514688,
+        0.580962
+      ],
+      "scale_mm_per_px": 1.1548,
+      "mirrored_chirality": true,
+      "tilt_from_axial_deg": 44.69
+    },
+    "Q05": {
+      "patient_id": "P04",
+      "center": [
+        79.8275,
+        109.0861,
+        39.4987
+      ],
+      "u": [
+        0.636276,
+        0.560606,
+        -0.529976
+      ],
+      "v": [
+        0.498908,
+        0.224969,
+        0.836947
+      ],
+      "scale_mm_per_px": 1.1131,
+      "mirrored_chirality": true,
+      "tilt_from_axial_deg": 82.15
+    },
+    "Q06": {
+      "patient_id": "P01",
+      "center": [
+        79.949,
+        99.4234,
+        37.7594
+      ],
+      "u": [
+        -0.240328,
+        0.879717,
+        0.410293
+      ],
+      "v": [
+        -0.802778,
+        -0.417749,
+        0.42548
+      ],
+      "scale_mm_per_px": 0.8293,
+      "mirrored_chirality": true,
+      "tilt_from_axial_deg": 36.23
+    },
+    "Q07": {
+      "patient_id": "P01",
+      "center": [
+        83.6581,
+        97.6653,
+        40.1283
+      ],
+      "u": [
+        0.510633,
+        0.409987,
+        0.755755
+      ],
+      "v": [
+        -0.221825,
+        0.912052,
+        -0.344898
+      ],
+      "scale_mm_per_px": 1.038,
+      "mirrored_chirality": false,
+      "tilt_from_axial_deg": 56.17
+    },
+    "Q08": {
+      "patient_id": "P03",
+      "center": [
+        91.6904,
+        109.4749,
+        40.8393
+      ],
+      "u": [
+        -0.364522,
+        -0.210951,
+        0.906986
+      ],
+      "v": [
+        0.448311,
+        -0.893451,
+        -0.027625
+      ],
+      "scale_mm_per_px": 1.0453,
+      "mirrored_chirality": true,
+      "tilt_from_axial_deg": 65.15
+    },
+    "Q09": {
+      "patient_id": "P02",
+      "center": [
+        87.7058,
+        109.3505,
+        42.0034
+      ],
+      "u": [
+        -0.625953,
+        -0.376144,
+        -0.683154
+      ],
+      "v": [
+        0.74053,
+        -0.561364,
+        -0.36944
+      ],
+      "scale_mm_per_px": 0.8663,
+      "mirrored_chirality": false,
+      "tilt_from_axial_deg": 50.95
+    },
+    "Q10": {
+      "patient_id": "P04",
+      "center": [
+        87.5645,
+        109.1456,
+        36.2597
+      ],
+      "u": [
+        0.537259,
+        0.199248,
+        -0.819544
+      ],
+      "v": [
+        0.840053,
+        -0.039713,
+        0.541048
+      ],
+      "scale_mm_per_px": 0.9255,
+      "mirrored_chirality": false,
+      "tilt_from_axial_deg": 79.12
+    },
+    "Q11": {
+      "patient_id": "P03",
+      "center": [
+        84.2608,
+        105.2022,
+        47.0984
+      ],
+      "u": [
+        0.432527,
+        0.350779,
+        0.830587
+      ],
+      "v": [
+        0.734771,
+        0.396745,
+        -0.550187
+      ],
+      "scale_mm_per_px": 1.0579,
+      "mirrored_chirality": true,
+      "tilt_from_axial_deg": 85.06
+    },
+    "Q12": {
+      "patient_id": "P01",
+      "center": [
+        88.5195,
+        112.9256,
+        42.325
+      ],
+      "u": [
+        0.128816,
+        0.78939,
+        -0.600225
+      ],
+      "v": [
+        0.774924,
+        0.297551,
+        0.557635
+      ],
+      "scale_mm_per_px": 0.9258,
+      "mirrored_chirality": false,
+      "tilt_from_axial_deg": 55.01
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Attribution and License Notice
+
+## Dataset Source
+- **Dataset**: MPI-Leipzig Mind-Brain-Body Dataset (`ds000221`, subjects `sub-010005`, `sub-010022`, `sub-010023`, `sub-010024`, session `ses-01`, anatomical 3T structural `T1w` MP2RAGE UNI and `T2w` SPACE volumes, 1.0 mm isotropic).
+- **Platform**: OpenNeuro (`https://openneuro.org/datasets/ds000221`, AWS S3 `s3://openneuro.org/ds000221/`).
+- **Citation**: Babayan, A., Erbey, M., Kumral, D., Reinelt, J. D., Reiter, A. M. F., Röbbig, J., Schaare, H. L., Uhlig, M., Anwander, A., Bazin, P.-L., Horstmann, A., Lampe, L., Nikulin, V. V., Okon-Singer, H., Preusser, S., Pampel, A., Rohr, C. S., Sacher, J., Thöne-Otto, A., ... Villringer, A. (2019). *A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults*. Scientific Data, 6, 180308. https://doi.org/10.1038/sdata.2018.308
+- **License**: **CC0 1.0 Universal (Public Domain Dedication)**.
+
+## Privacy & Processing Notes
+- The upstream OpenNeuro `ds000221` release is fully de-identified and defaced.
+- Additionally, every subject volume is cropped strictly to the superior 80 mm intracranial slab (`z_top - 80 .. z_top - 1` in canonical 1.0 mm RAS coordinates, strictly above the orbits and facial skeleton) so zero facial features appear in any video frame or oblique slice (`face_policy = strict_zero_face`).
+- MP2RAGE background air-noise suppression (`vol_t1_clean = np.where(head_mask, vol_t1, 0.0)`) was applied to `volumes/P01.mp4`–`P04.mp4` using a per-slice head mask derived from the co-registered T2w volume (`vol_t2 > 35th percentile`, followed by 2D hole filling and 4-pixel binary dilation; `authoring/build_task.py:190–205`). Because inter-scan 3D rigid resampling of `T2w` into the `T1w` 80-slice slab uses zero boundary padding (`mode="constant", cval=0.0`), slight sub-millimeter/sub-degree axial tilt zeros portions of the slab-edge mask—specifically leaving the central region (including the central 20×20 patch) of inferior boundary frame `0` zeroed in `P02.mp4` and `P04.mp4` (and superior boundary frame `79` in `P03.mp4`). All interior slices (`z = 1..78`) preserve full intracranial anatomy.
+- Oblique `T2w` query disks (`queries/Q01.png`–`Q12.png`, radius `45 px`, 6,376 pixels/disk) are resliced from the co-registered 80-slice `T2w` slab via `scipy.ndimage.map_coordinates(..., order=1, mode="constant", cval=0.0)` and span `41.0–79.0` axial slice intervals inside `z ∈ [0, 79]` (`Q03`: `41.03`, `Q06`: `43.77`, remaining 10 queries: `60.5–79.0`). On six steeply tilted query disks (`Q01`, `Q02`, `Q05`, `Q08`, `Q10`, `Q11`), oblique rays extending past `z < 0` or `z > 79` are zero-padded (2,262 out-of-stack zero-padded samples total across those 6 disks).
+- No audio tracks are present (`audio_removed = true`).

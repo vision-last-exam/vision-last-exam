@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-mri-3d-reslice-001"
+version = "0.1.0"
+description = "Multi-patient 7-DOF Sim(3) + chirality cross-modal 3D brain MRI oblique slice-to-volume inversion: identifying patient volume, 3D oblique plane, viewing chirality, and pixel spacing of 12 T2w slices inside 4 isotropic T1w axial volumes"
+keywords = ["vle", "superhuman-vision", "super-decoding", "clinical-medicine", "neuroimaging", "mri", "t1w", "t2w", "3d-reslicing", "slice-to-volume", "sim3", "cross-modal"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "OpenNeuro"
+source_id = "ds000221/sub-010005_010022_010023_010024"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_duration_sec = 8.0
+video_fps = 10
+video_resolution = "176x208"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 12 oblique T2w query slices (Q01..Q12) match exact patient_id (P01..P04), 3D center <= 3.0 mm, both basis axes (u, v) <= 4.0 deg (enforcing chirality), and pixel scale <= 0.04 mm/px"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

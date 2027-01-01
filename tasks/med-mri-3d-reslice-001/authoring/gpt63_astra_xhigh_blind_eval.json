@@ -1,0 +1,129 @@
+{
+  "task": "med-mri-3d-reslice-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "agent_mode": "airgapped_coding_multimodal",
+  "web_search": 0,
+  "turns_used": 22,
+  "max_turns": 22,
+  "elapsed_sec": 824.38,
+  "total_prompt_tokens": 523889,
+  "total_completion_tokens": 39749,
+  "reward": 0,
+  "verifier_report": {
+    "task": "vle/med-mri-3d-reslice-001",
+    "valid_format": true,
+    "center_tol_mm": 3.0,
+    "angle_tol_deg": 4.0,
+    "scale_tol_mm_per_px": 0.04,
+    "matched_patient": 5,
+    "matched_slices": 0,
+    "total_slices": 12,
+    "max_center_err_mm": 53.6259,
+    "max_u_err_deg": 146.1566,
+    "max_v_err_deg": 168.405,
+    "max_scale_err": 0.1503,
+    "per_slice": {
+      "Q01": {
+        "patient_matched": false,
+        "center_err_mm": 5.9583,
+        "u_err_deg": 5.8407,
+        "v_err_deg": 19.2419,
+        "scale_err": 0.1503,
+        "ok": false
+      },
+      "Q02": {
+        "patient_matched": false,
+        "center_err_mm": 50.7384,
+        "u_err_deg": 72.8876,
+        "v_err_deg": 104.1645,
+        "scale_err": 0.054,
+        "ok": false
+      },
+      "Q03": {
+        "patient_matched": false,
+        "center_err_mm": 50.3615,
+        "u_err_deg": 38.3752,
+        "v_err_deg": 40.6925,
+        "scale_err": 0.0316,
+        "ok": false
+      },
+      "Q04": {
+        "patient_matched": true,
+        "center_err_mm": 47.3025,
+        "u_err_deg": 44.3126,
+        "v_err_deg": 64.6034,
+        "scale_err": 0.0407,
+        "ok": false
+      },
+      "Q05": {
+        "patient_matched": true,
+        "center_err_mm": 9.2162,
+        "u_err_deg": 108.9313,
+        "v_err_deg": 65.9921,
+        "scale_err": 0.0269,
+        "ok": false
+      },
+      "Q06": {
+        "patient_matched": false,
+        "center_err_mm": 22.2183,
+        "u_err_deg": 9.0184,
+        "v_err_deg": 126.8442,
+        "scale_err": 0.0252,
+        "ok": false
+      },
+      "Q07": {
+        "patient_matched": false,
+        "center_err_mm": 48.8339,
+        "u_err_deg": 33.774,
+        "v_err_deg": 168.405,
+        "scale_err": 0.0645,
+        "ok": false
+      },
+      "Q08": {
+        "patient_matched": true,
+        "center_err_mm": 42.3971,
+        "u_err_deg": 146.1566,
+        "v_err_deg": 27.9856,
+        "scale_err": 0.1227,
+        "ok": false
+      },
+      "Q09": {
+        "patient_matched": false,
+        "center_err_mm": 21.706,
+        "u_err_deg": 105.8889,
+        "v_err_deg": 107.5444,
+        "scale_err": 0.017,
+        "ok": false
+      },
+      "Q10": {
+        "patient_matched": true,
+        "center_err_mm": 49.6878,
+        "u_err_deg": 37.1828,
+        "v_err_deg": 106.1684,
+        "scale_err": 0.1141,
+        "ok": false
+      },
+      "Q11": {
+        "patient_matched": true,
+        "center_err_mm": 53.6259,
+        "u_err_deg": 39.5083,
+        "v_err_deg": 37.4034,
+        "scale_err": 0.0263,
+        "ok": false
+      },
+      "Q12": {
+        "patient_matched": false,
+        "center_err_mm": 41.527,
+        "u_err_deg": 7.8185,
+        "v_err_deg": 62.4458,
+        "scale_err": 0.0285,
+        "ok": false
+      }
+    },
+    "passed": false,
+    "reward": 0,
+    "error": null
+  },
+  "failure_summary": "Airgapped GPT-6.3 Astra (reasoning_effort=xhigh) spent 22 turns (824.4s) reconstructing the four 3D T1w volumes and writing multi-patient 7-DOF oblique registration scripts, submitting a schema-valid answer.json (valid_format=true, error=null). It identified only 5/12 patients correctly and matched 0/12 oblique slices within tolerance (max center error 53.63 mm, max axis error 168.41 deg, max scale error 0.1503 mm/px; reward=0), failing due to cross-modal T2w/T1w contrast inversion combined with the 4-patient 7-DOF Sim(3) + chirality search space."
+}
