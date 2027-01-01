@@ -1,0 +1,14 @@
+{
+  "zero_pixel_initial_coords_static": 0,
+  "constant_baseline": 0,
+  "single_frame_area_ratio_otsu": 0,
+  "template_matching_local": 0,
+  "classic_otsu_cc": 0,
+  "classic_otsu_blur3_cc": 0,
+  "classic_otsu_watershed": 0,
+  "classic_adaptive_31_5_cc": 0,
+  "classic_adaptive_21_3_cc": 0,
+  "classic_adaptive_31_5_watershed": 0,
+  "classic_dog_1_3_cc": 0,
+  "classic_dog_1_3_watershed": 0
+}

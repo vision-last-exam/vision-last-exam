@@ -1,0 +1,366 @@
+{
+  "clips": {
+    "clip_01": {
+      "last_frame": 6,
+      "founders": {
+        "F1": {
+          "division_count": 2,
+          "first_division_frame": 4,
+          "final_descendants": 3,
+          "final_centroids": [
+            [
+              198.772,
+              110.873
+            ],
+            [
+              246.757,
+              167.7
+            ],
+            [
+              295.415,
+              268.584
+            ]
+          ]
+        },
+        "F2": {
+          "division_count": 3,
+          "first_division_frame": 3,
+          "final_descendants": 4,
+          "final_centroids": [
+            [
+              245.003,
+              251.899
+            ],
+            [
+              282.539,
+              312.541
+            ],
+            [
+              228.174,
+              191.103
+            ],
+            [
+              183.237,
+              137.401
+            ]
+          ]
+        },
+        "F3": {
+          "division_count": 2,
+          "first_division_frame": 4,
+          "final_descendants": 3,
+          "final_centroids": [
+            [
+              163.73,
+              158.252
+            ],
+            [
+              202.16,
+              215.312
+            ],
+            [
+              242.898,
+              308.013
+            ]
+          ]
+        },
+        "F4": {
+          "division_count": 1,
+          "first_division_frame": 4,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              209.322,
+              317.071
+            ],
+            [
+              161.222,
+              210.049
+            ]
+          ]
+        }
+      }
+    },
+    "clip_02": {
+      "last_frame": 5,
+      "founders": {
+        "F1": {
+          "division_count": 2,
+          "first_division_frame": 1,
+          "final_descendants": 3,
+          "final_centroids": [
+            [
+              114.779,
+              115.766
+            ],
+            [
+              153.243,
+              176.816
+            ],
+            [
+              225.054,
+              234.579
+            ]
+          ]
+        },
+        "F2": {
+          "division_count": 2,
+          "first_division_frame": 3,
+          "final_descendants": 3,
+          "final_centroids": [
+            [
+              153.15,
+              235.509
+            ],
+            [
+              221.195,
+              283.884
+            ],
+            [
+              110.812,
+              152.798
+            ]
+          ]
+        },
+        "F3": {
+          "division_count": 2,
+          "first_division_frame": 4,
+          "final_descendants": 3,
+          "final_centroids": [
+            [
+              342.197,
+              319.948
+            ],
+            [
+              184.834,
+              231.538
+            ],
+            [
+              246.139,
+              275.329
+            ]
+          ]
+        },
+        "F4": {
+          "division_count": 1,
+          "first_division_frame": 1,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              232.452,
+              320.098
+            ],
+            [
+              341.729,
+              342.523
+            ]
+          ]
+        }
+      }
+    },
+    "clip_03": {
+      "last_frame": 4,
+      "founders": {
+        "F1": {
+          "division_count": 1,
+          "first_division_frame": 3,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              197.238,
+              145.204
+            ],
+            [
+              149.322,
+              233.189
+            ]
+          ]
+        },
+        "F2": {
+          "division_count": 2,
+          "first_division_frame": 2,
+          "final_descendants": 3,
+          "final_centroids": [
+            [
+              340.016,
+              206.955
+            ],
+            [
+              299.632,
+              231.972
+            ],
+            [
+              294.324,
+              135.982
+            ]
+          ]
+        },
+        "F3": {
+          "division_count": 1,
+          "first_division_frame": 3,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              145.695,
+              302.007
+            ],
+            [
+              231.332,
+              199.736
+            ]
+          ]
+        },
+        "F4": {
+          "division_count": 1,
+          "first_division_frame": 2,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              218.63,
+              271.958
+            ],
+            [
+              291.361,
+              296.852
+            ]
+          ]
+        }
+      }
+    },
+    "clip_04": {
+      "last_frame": 4,
+      "founders": {
+        "F1": {
+          "division_count": 1,
+          "first_division_frame": 4,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              297.61,
+              236.351
+            ],
+            [
+              374.092,
+              169.339
+            ]
+          ]
+        },
+        "F2": {
+          "division_count": 1,
+          "first_division_frame": 4,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              277.454,
+              214.791
+            ],
+            [
+              345.778,
+              153.163
+            ]
+          ]
+        },
+        "F3": {
+          "division_count": 2,
+          "first_division_frame": 2,
+          "final_descendants": 3,
+          "final_centroids": [
+            [
+              229.288,
+              245.735
+            ],
+            [
+              267.139,
+              276.083
+            ],
+            [
+              168.174,
+              294.367
+            ]
+          ]
+        },
+        "F4": {
+          "division_count": 1,
+          "first_division_frame": 4,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              143.828,
+              272.606
+            ],
+            [
+              238.553,
+              199.547
+            ]
+          ]
+        }
+      }
+    },
+    "clip_05": {
+      "last_frame": 4,
+      "founders": {
+        "F1": {
+          "division_count": 1,
+          "first_division_frame": 3,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              381.164,
+              137.878
+            ],
+            [
+              381.382,
+              230.113
+            ]
+          ]
+        },
+        "F2": {
+          "division_count": 1,
+          "first_division_frame": 3,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              345.395,
+              110.139
+            ],
+            [
+              355.925,
+              182.299
+            ]
+          ]
+        },
+        "F3": {
+          "division_count": 1,
+          "first_division_frame": 3,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              402.033,
+              340.126
+            ],
+            [
+              368.732,
+              276.069
+            ]
+          ]
+        },
+        "F4": {
+          "division_count": 1,
+          "first_division_frame": 3,
+          "final_descendants": 2,
+          "final_centroids": [
+            [
+              365.222,
+              333.252
+            ],
+            [
+              333.296,
+              230.292
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "centroid_tolerance_px": 8
+}

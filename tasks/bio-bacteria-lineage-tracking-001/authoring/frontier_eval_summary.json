@@ -1,0 +1,28 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "harness": "harbor==0.31.0 --agent codex --env docker",
+  "airgapped": true,
+  "web_search": false,
+  "exceptions": 0,
+  "wall_time_sec": 1968,
+  "steps": 54,
+  "reward": 0,
+  "schema_valid": true,
+  "summary": {
+    "founders_fully_passed": 7,
+    "founders_total": 20,
+    "founders_pass_rate": 0.35,
+    "division_count_exact": 11,
+    "first_division_frame_within_1": 17,
+    "final_descendants_exact": 11,
+    "final_centroids_matched_8px": 10
+  },
+  "per_clip_pass": {
+    "clip_01": "1/4 (F4 passed max_err=4.63px; F1/F2/F3 under-counted crowded divisions: predicted 8 vs 12 final descendants)",
+    "clip_02": "0/4 (F2/F3 centroids within 2.46/3.21px but missed first_division_frame by 2-3 frames under fused phase halos; F1/F4 over-split)",
+    "clip_03": "1/4 (F3 passed max_err=5.24px; F1/F2/F4 over-split elongated rods: predicted 14 vs 9 final descendants)",
+    "clip_04": "1/4 (F1 passed max_err=3.05px; F2 centroid swapped 18.68px, F3 missed division, F4 missed first_division_frame by 2 frames)",
+    "clip_05": "4/4 (all four founders exact with final centroid errors 0.89, 1.78, 2.33, 3.03 px — confirming clear specification and coordinate convention)"
+  }
+}

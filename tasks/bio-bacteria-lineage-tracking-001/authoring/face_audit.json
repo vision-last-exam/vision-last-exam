@@ -1,0 +1,57 @@
+[
+  {
+    "file": "clip_01.mp4",
+    "sha256": "46ea0e249a3aeda09d91e82ca87b26cef72105a731a0d99794e00d5e85c36023",
+    "frames": 7,
+    "threshold": 0.5,
+    "scales": [
+      1,
+      2
+    ],
+    "hits": 0
+  },
+  {
+    "file": "clip_02.mp4",
+    "sha256": "d2d8e56e5f3363004a871276a01d4061668ff4d66a414c60f28d821e1b6dd8aa",
+    "frames": 6,
+    "threshold": 0.5,
+    "scales": [
+      1,
+      2
+    ],
+    "hits": 0
+  },
+  {
+    "file": "clip_03.mp4",
+    "sha256": "89830836173104e2c869bc8bf696067b580a1efabc069e648b39411ec6af2e33",
+    "frames": 5,
+    "threshold": 0.5,
+    "scales": [
+      1,
+      2
+    ],
+    "hits": 0
+  },
+  {
+    "file": "clip_04.mp4",
+    "sha256": "8fa9531de648a98f27aecd677c7e7aa4ab4008acdcc491d0bbae433c84008ba8",
+    "frames": 5,
+    "threshold": 0.5,
+    "scales": [
+      1,
+      2
+    ],
+    "hits": 0
+  },
+  {
+    "file": "clip_05.mp4",
+    "sha256": "ffe6e324088eb75e20ea6395f2a08b018a39562484b53f007fd6d80e27440040",
+    "frames": 5,
+    "threshold": 0.5,
+    "scales": [
+      1,
+      2
+    ],
+    "hits": 0
+  }
+]

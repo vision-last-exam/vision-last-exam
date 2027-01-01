@@ -1,0 +1,22 @@
+Third-party dataset notice — bio-bacteria-lineage-tracking-001 v1.0.0
+
+STrack: A tool to Simply Track bacterial cells in microscopy time-lapse images
+Tania Miguel Trabajo, Helena Todorov and Jan Roelof van der Meer,
+Department of Fundamental Microbiology, University of Lausanne.
+Zenodo: https://doi.org/10.5281/zenodo.7670637
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Related tool: https://github.com/Helena-todd/STrack
+
+The archive contains twenty phase-contrast time-lapse sequences with expert
+per-frame instance segmentation masks. Changes: selected five short windows
+from five of the twenty sequences (Pseudomonas veronii, Pseudomonas putida,
+Lysobacter, each from its own time-lapse), cropped a fixed square around the
+annotated microcolony, linearly mapped the 16-bit intensities to 8-bit with a
+single window per clip, resized to 448x448, and re-encoded as silent H.264
+MP4 without source metadata. Founder coordinates and all reference values were
+derived from the expert instance masks; no simulated frames were inserted.
+Files are redistributed under CC BY 4.0; no source endorsement is implied.
+
+Reference values in tests/gt.json were computed from manual_segmentation_masks
+by exact intersection-over-minimum-area linking between consecutive frames.

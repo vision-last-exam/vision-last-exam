@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-bacteria-lineage-tracking-001"
+version = "1.0.0"
+description = "Track four founder bacteria through dense phase-contrast microcolony time-lapses, recovering every lineage's division count, first division frame, final descendant count and final centroids."
+keywords = ["vle", "D03", "bacteria", "microscopy", "lineage-tracking", "binary-fission", "cell-tracking", "silent-video", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.7670637"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "448x448"
+video_fps = 1
+video_duration_sec = 5.6
+reward_rule = "Binary {0,1}: for all 5 clips and all 4 founders, division_count and final_descendants exact, first_division_frame within +-1 frame, and final centroids matched one-to-one within 8 px Euclidean."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
