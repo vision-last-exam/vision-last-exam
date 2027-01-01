@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/comm-microexpr-au-001"
+version = "0.1.0"
+description = "Identify the complete FACS action unit set in each of three brief facial events."
+keywords = ["vle", "micro-expression", "silent-video", "au"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "YouTube and DVTV/Aktualne.cz via MEVIEW"
+source_id = "sub01-1, sub16-2, sub06-1"
+source_license = "F/H: YouTube-Standard-Academic-Research. G: DVTV copyright, upstream access via MEVIEW only, no redistribution grant."
+face_policy = "face_required_physiological"
+audio_removed = true
+# Largest frame and total duration across three files. Per-file values in authoring/PROVENANCE.md.
+video_resolution = "552x552"
+video_duration_sec = 2.266667
+video_fps = 30
+reward_rule = "1 iff all three unordered sets of base AU codes match exactly. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
