@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-dance-uniform-mot-001"
+version = "0.1.0"
+description = "Clone-uniform multi-athlete identity persistence tracking across 16 silent 20 fps formation dance clips (134 identically dressed athletes up to k=14, 1,601 frames) undergoing multi-stage horizontal crossovers and long un-anchored full-body occlusions"
+keywords = ["vle", "superhuman-vision", "sports", "mot", "multi-object-tracking", "dancetrack", "identity-persistence", "D07", "competitive-sports"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "noahcao/dancetrack"
+source_license = "CC-BY-4.0"
+face_policy = "public_video_exception"
+audio_removed = true
+video_resolution = "960x540"
+video_fps = 20
+video_duration_sec = 8.4
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 16/16 silent clone-uniform formation clips recover the exact 1-to-1 identity_mapping from frame-0 A1..Ak to deranged final-frame B1..Bk (134/134 athletes), all 23/23 sparse intermediate checkpoint left-to-right orders, and all 16/16 final left-to-right orders"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

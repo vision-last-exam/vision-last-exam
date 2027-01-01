@@ -1,0 +1,633 @@
+{
+  "clips": {
+    "formation_01": {
+      "identity_mapping": {
+        "A6": "B1",
+        "A5": "B2",
+        "A4": "B3",
+        "A2": "B4",
+        "A1": "B5",
+        "A3": "B6"
+      },
+      "checkpoint_left_to_right_orders": {
+        "15": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A6",
+          "A5"
+        ],
+        "147": [
+          "A3",
+          "A2",
+          "A6",
+          "A1",
+          "A4",
+          "A5"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A3",
+        "A2",
+        "A6",
+        "A4",
+        "A5",
+        "A1"
+      ]
+    },
+    "formation_02": {
+      "identity_mapping": {
+        "A5": "B1",
+        "A4": "B2",
+        "A6": "B3",
+        "A1": "B4",
+        "A7": "B5",
+        "A8": "B6",
+        "A2": "B7",
+        "A3": "B8"
+      },
+      "checkpoint_left_to_right_orders": {
+        "38": [
+          "A1",
+          "A3",
+          "A2",
+          "A5",
+          "A4",
+          "A7",
+          "A6",
+          "A8"
+        ],
+        "76": [
+          "A1",
+          "A3",
+          "A2",
+          "A5",
+          "A4",
+          "A7",
+          "A6",
+          "A8"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A1",
+        "A3",
+        "A5",
+        "A2",
+        "A4",
+        "A7",
+        "A6",
+        "A8"
+      ]
+    },
+    "formation_03": {
+      "identity_mapping": {
+        "A7": "B1",
+        "A6": "B2",
+        "A5": "B3",
+        "A2": "B4",
+        "A3": "B5",
+        "A8": "B6",
+        "A1": "B7",
+        "A4": "B8"
+      },
+      "checkpoint_left_to_right_orders": {
+        "61": [
+          "A2",
+          "A1",
+          "A4",
+          "A3",
+          "A6",
+          "A5",
+          "A8",
+          "A7"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A2",
+        "A1",
+        "A4",
+        "A3",
+        "A6",
+        "A5",
+        "A8",
+        "A7"
+      ]
+    },
+    "formation_04": {
+      "identity_mapping": {
+        "A7": "B1",
+        "A3": "B2",
+        "A5": "B3",
+        "A1": "B4",
+        "A2": "B5",
+        "A8": "B6",
+        "A4": "B7",
+        "A6": "B8"
+      },
+      "checkpoint_left_to_right_orders": {
+        "38": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A1",
+        "A3",
+        "A4",
+        "A2",
+        "A5",
+        "A7",
+        "A6",
+        "A8"
+      ]
+    },
+    "formation_05": {
+      "identity_mapping": {
+        "A8": "B1",
+        "A3": "B2",
+        "A6": "B3",
+        "A7": "B4",
+        "A1": "B5",
+        "A4": "B6",
+        "A5": "B7",
+        "A2": "B8"
+      },
+      "checkpoint_left_to_right_orders": {},
+      "end_left_to_right_order": [
+        "A1",
+        "A2",
+        "A4",
+        "A5",
+        "A7",
+        "A6",
+        "A3",
+        "A8"
+      ]
+    },
+    "formation_06": {
+      "identity_mapping": {
+        "A6": "B1",
+        "A8": "B2",
+        "A7": "B3",
+        "A3": "B4",
+        "A4": "B5",
+        "A1": "B6",
+        "A2": "B7",
+        "A9": "B8",
+        "A5": "B9"
+      },
+      "checkpoint_left_to_right_orders": {},
+      "end_left_to_right_order": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A8",
+        "A9",
+        "A7"
+      ]
+    },
+    "formation_07": {
+      "identity_mapping": {
+        "A4": "B1",
+        "A3": "B2",
+        "A5": "B3",
+        "A8": "B4",
+        "A7": "B5",
+        "A1": "B6",
+        "A6": "B7",
+        "A2": "B8"
+      },
+      "checkpoint_left_to_right_orders": {},
+      "end_left_to_right_order": [
+        "A1",
+        "A3",
+        "A2",
+        "A5",
+        "A4",
+        "A6",
+        "A7",
+        "A8"
+      ]
+    },
+    "formation_08": {
+      "identity_mapping": {
+        "A6": "B1",
+        "A4": "B2",
+        "A5": "B3",
+        "A3": "B4",
+        "A2": "B5",
+        "A1": "B6"
+      },
+      "checkpoint_left_to_right_orders": {
+        "85": [
+          "A1",
+          "A6",
+          "A2",
+          "A4",
+          "A3",
+          "A5"
+        ],
+        "90": [
+          "A6",
+          "A1",
+          "A4",
+          "A2",
+          "A5",
+          "A3"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A4",
+        "A6",
+        "A5",
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    "formation_09": {
+      "identity_mapping": {
+        "A5": "B1",
+        "A4": "B2",
+        "A1": "B3",
+        "A3": "B4",
+        "A8": "B5",
+        "A2": "B6",
+        "A6": "B7",
+        "A7": "B8"
+      },
+      "checkpoint_left_to_right_orders": {},
+      "end_left_to_right_order": [
+        "A2",
+        "A3",
+        "A1",
+        "A4",
+        "A5",
+        "A6",
+        "A8",
+        "A7"
+      ]
+    },
+    "formation_10": {
+      "identity_mapping": {
+        "A2": "B1",
+        "A8": "B2",
+        "A5": "B3",
+        "A3": "B4",
+        "A7": "B5",
+        "A1": "B6",
+        "A4": "B7",
+        "A6": "B8"
+      },
+      "checkpoint_left_to_right_orders": {},
+      "end_left_to_right_order": [
+        "A1",
+        "A2",
+        "A5",
+        "A4",
+        "A3",
+        "A8",
+        "A6",
+        "A7"
+      ]
+    },
+    "formation_11": {
+      "identity_mapping": {
+        "A6": "B1",
+        "A4": "B2",
+        "A2": "B3",
+        "A8": "B4",
+        "A7": "B5",
+        "A3": "B6",
+        "A1": "B7",
+        "A5": "B8"
+      },
+      "checkpoint_left_to_right_orders": {
+        "42": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A8",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "54": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A8",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "78": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A8",
+          "A6",
+          "A5",
+          "A7"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A2",
+        "A1",
+        "A3",
+        "A4",
+        "A6",
+        "A8",
+        "A5",
+        "A7"
+      ]
+    },
+    "formation_12": {
+      "identity_mapping": {
+        "A4": "B1",
+        "A6": "B2",
+        "A7": "B3",
+        "A3": "B4",
+        "A2": "B5",
+        "A1": "B6",
+        "A5": "B7"
+      },
+      "checkpoint_left_to_right_orders": {
+        "92": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "A5"
+        ],
+        "97": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A6",
+          "A7",
+          "A5"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A1",
+        "A2",
+        "A4",
+        "A3",
+        "A6",
+        "A7",
+        "A5"
+      ]
+    },
+    "formation_13": {
+      "identity_mapping": {
+        "A7": "B1",
+        "A5": "B2",
+        "A1": "B3",
+        "A2": "B4",
+        "A3": "B5",
+        "A4": "B6",
+        "A6": "B7"
+      },
+      "checkpoint_left_to_right_orders": {
+        "32": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "56": [
+          "A1",
+          "A4",
+          "A2",
+          "A3",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "74": [
+          "A4",
+          "A1",
+          "A2",
+          "A5",
+          "A3",
+          "A6",
+          "A7"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A1",
+        "A4",
+        "A5",
+        "A2",
+        "A6",
+        "A3",
+        "A7"
+      ]
+    },
+    "formation_14": {
+      "identity_mapping": {
+        "A6": "B1",
+        "A3": "B2",
+        "A4": "B3",
+        "A5": "B4",
+        "A1": "B5",
+        "A7": "B6",
+        "A2": "B7"
+      },
+      "checkpoint_left_to_right_orders": {
+        "28": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7"
+        ],
+        "55": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A7",
+          "A5",
+          "A6"
+        ],
+        "80": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A7",
+          "A5",
+          "A6"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A2",
+        "A3",
+        "A1",
+        "A4",
+        "A7",
+        "A5",
+        "A6"
+      ]
+    },
+    "formation_15": {
+      "identity_mapping": {
+        "A12": "B1",
+        "A1": "B2",
+        "A5": "B3",
+        "A6": "B4",
+        "A2": "B5",
+        "A13": "B6",
+        "A11": "B7",
+        "A9": "B8",
+        "A3": "B9",
+        "A14": "B10",
+        "A8": "B11",
+        "A4": "B12",
+        "A10": "B13",
+        "A7": "B14"
+      },
+      "checkpoint_left_to_right_orders": {
+        "55": [
+          "A1",
+          "A3",
+          "A2",
+          "A5",
+          "A4",
+          "A6",
+          "A8",
+          "A7",
+          "A9",
+          "A10",
+          "A11",
+          "A12",
+          "A13",
+          "A14"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A1",
+        "A3",
+        "A5",
+        "A2",
+        "A8",
+        "A4",
+        "A6",
+        "A7",
+        "A10",
+        "A9",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ]
+    },
+    "formation_16": {
+      "identity_mapping": {
+        "A8": "B1",
+        "A5": "B2",
+        "A10": "B3",
+        "A12": "B4",
+        "A9": "B5",
+        "A1": "B6",
+        "A14": "B7",
+        "A11": "B8",
+        "A4": "B9",
+        "A6": "B10",
+        "A3": "B11",
+        "A13": "B12",
+        "A7": "B13",
+        "A2": "B14"
+      },
+      "checkpoint_left_to_right_orders": {
+        "32": [
+          "A3",
+          "A2",
+          "A1",
+          "A5",
+          "A6",
+          "A7",
+          "A4",
+          "A8",
+          "A10",
+          "A9",
+          "A12",
+          "A11",
+          "A13",
+          "A14"
+        ],
+        "40": [
+          "A3",
+          "A2",
+          "A5",
+          "A1",
+          "A6",
+          "A7",
+          "A4",
+          "A8",
+          "A10",
+          "A9",
+          "A12",
+          "A11",
+          "A13",
+          "A14"
+        ],
+        "103": [
+          "A3",
+          "A2",
+          "A5",
+          "A6",
+          "A1",
+          "A7",
+          "A4",
+          "A8",
+          "A10",
+          "A9",
+          "A12",
+          "A11",
+          "A13",
+          "A14"
+        ]
+      },
+      "end_left_to_right_order": [
+        "A3",
+        "A2",
+        "A5",
+        "A6",
+        "A1",
+        "A7",
+        "A4",
+        "A8",
+        "A10",
+        "A9",
+        "A12",
+        "A11",
+        "A13",
+        "A14"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1160 @@
+{
+  "task_id": "vle/sport-dance-uniform-mot-001",
+  "model": "Gemini Carbon (High)",
+  "execution_environment": {
+    "airgapped": true,
+    "web_search": 0,
+    "docker_network": "none",
+    "attempts_run": 1,
+    "elapsed_wall_time_sec": 4245,
+    "sanitized_trace_path": "authoring/frontier_self_eval_trace.json",
+    "workspace_isolation": "Strictly isolated /workspace containing only environment/assets/ (16 silent 960x540 20 fps clone-uniform H.264 MP4 clips and formations.json) and instruction.md; zero access to tests/, solution/, or external network."
+  },
+  "outcome": {
+    "reward": 0,
+    "valid_format": true,
+    "exact_clips": "10 / 16",
+    "matched_athletes": "122 / 134",
+    "matched_checkpoints": "17 / 23"
+  },
+  "prediction": {
+    "clips": {
+      "formation_01": {
+        "identity_mapping": {
+          "A1": "B5",
+          "A2": "B1",
+          "A3": "B6",
+          "A4": "B3",
+          "A5": "B2",
+          "A6": "B4"
+        },
+        "checkpoint_left_to_right_orders": {
+          "15": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A6",
+            "A5"
+          ],
+          "147": [
+            "A3",
+            "A6",
+            "A2",
+            "A1",
+            "A4",
+            "A5"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A3",
+          "A6",
+          "A2",
+          "A4",
+          "A5",
+          "A1"
+        ]
+      },
+      "formation_02": {
+        "identity_mapping": {
+          "A1": "B4",
+          "A2": "B7",
+          "A3": "B8",
+          "A4": "B2",
+          "A5": "B1",
+          "A6": "B3",
+          "A7": "B5",
+          "A8": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "38": [
+            "A1",
+            "A3",
+            "A2",
+            "A5",
+            "A4",
+            "A7",
+            "A6",
+            "A8"
+          ],
+          "76": [
+            "A1",
+            "A3",
+            "A2",
+            "A5",
+            "A4",
+            "A7",
+            "A6",
+            "A8"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A4",
+          "A7",
+          "A6",
+          "A8"
+        ]
+      },
+      "formation_03": {
+        "identity_mapping": {
+          "A1": "B7",
+          "A2": "B4",
+          "A3": "B5",
+          "A4": "B8",
+          "A5": "B3",
+          "A6": "B2",
+          "A7": "B1",
+          "A8": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "61": [
+            "A2",
+            "A1",
+            "A4",
+            "A3",
+            "A6",
+            "A5",
+            "A8",
+            "A7"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A2",
+          "A1",
+          "A4",
+          "A3",
+          "A6",
+          "A5",
+          "A8",
+          "A7"
+        ]
+      },
+      "formation_04": {
+        "identity_mapping": {
+          "A1": "B4",
+          "A2": "B2",
+          "A3": "B5",
+          "A4": "B7",
+          "A5": "B3",
+          "A6": "B8",
+          "A7": "B1",
+          "A8": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "38": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A5",
+          "A7",
+          "A6",
+          "A8"
+        ]
+      },
+      "formation_05": {
+        "identity_mapping": {
+          "A1": "B5",
+          "A2": "B8",
+          "A3": "B2",
+          "A4": "B6",
+          "A5": "B7",
+          "A6": "B3",
+          "A7": "B4",
+          "A8": "B1"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A5",
+          "A7",
+          "A6",
+          "A3",
+          "A8"
+        ]
+      },
+      "formation_06": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B7",
+          "A3": "B4",
+          "A4": "B5",
+          "A5": "B9",
+          "A6": "B1",
+          "A7": "B3",
+          "A8": "B2",
+          "A9": "B8"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A8",
+          "A9",
+          "A7"
+        ]
+      },
+      "formation_07": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B8",
+          "A3": "B2",
+          "A4": "B1",
+          "A5": "B3",
+          "A6": "B7",
+          "A7": "B5",
+          "A8": "B4"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A3",
+          "A2",
+          "A5",
+          "A4",
+          "A6",
+          "A7",
+          "A8"
+        ]
+      },
+      "formation_08": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B5",
+          "A3": "B4",
+          "A4": "B2",
+          "A5": "B3",
+          "A6": "B1"
+        },
+        "checkpoint_left_to_right_orders": {
+          "85": [
+            "A1",
+            "A6",
+            "A2",
+            "A4",
+            "A3",
+            "A5"
+          ],
+          "90": [
+            "A6",
+            "A1",
+            "A4",
+            "A2",
+            "A5",
+            "A3"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A4",
+          "A6",
+          "A5",
+          "A1",
+          "A2",
+          "A3"
+        ]
+      },
+      "formation_09": {
+        "identity_mapping": {
+          "A1": "B3",
+          "A2": "B6",
+          "A3": "B4",
+          "A4": "B2",
+          "A5": "B1",
+          "A6": "B7",
+          "A7": "B5",
+          "A8": "B8"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8"
+        ]
+      },
+      "formation_10": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B1",
+          "A3": "B4",
+          "A4": "B3",
+          "A5": "B7",
+          "A6": "B8",
+          "A7": "B5",
+          "A8": "B2"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A5",
+          "A3",
+          "A8",
+          "A6",
+          "A7"
+        ]
+      },
+      "formation_11": {
+        "identity_mapping": {
+          "A1": "B7",
+          "A2": "B3",
+          "A3": "B6",
+          "A4": "B2",
+          "A5": "B8",
+          "A6": "B1",
+          "A7": "B4",
+          "A8": "B5"
+        },
+        "checkpoint_left_to_right_orders": {
+          "42": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6",
+            "A8"
+          ],
+          "54": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6",
+            "A8"
+          ],
+          "78": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A6",
+            "A5",
+            "A8"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "A5",
+          "A8"
+        ]
+      },
+      "formation_12": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B5",
+          "A3": "B4",
+          "A4": "B1",
+          "A5": "B2",
+          "A6": "B7",
+          "A7": "B3"
+        },
+        "checkpoint_left_to_right_orders": {
+          "92": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A7",
+            "A6"
+          ],
+          "97": [
+            "A1",
+            "A2",
+            "A4",
+            "A3",
+            "A5",
+            "A7",
+            "A6"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A5",
+          "A7",
+          "A6"
+        ]
+      },
+      "formation_13": {
+        "identity_mapping": {
+          "A1": "B3",
+          "A2": "B4",
+          "A3": "B5",
+          "A4": "B6",
+          "A5": "B2",
+          "A6": "B7",
+          "A7": "B1"
+        },
+        "checkpoint_left_to_right_orders": {
+          "32": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7"
+          ],
+          "56": [
+            "A1",
+            "A4",
+            "A2",
+            "A3",
+            "A5",
+            "A6",
+            "A7"
+          ],
+          "74": [
+            "A4",
+            "A1",
+            "A2",
+            "A5",
+            "A3",
+            "A6",
+            "A7"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A4",
+          "A5",
+          "A2",
+          "A6",
+          "A3",
+          "A7"
+        ]
+      },
+      "formation_14": {
+        "identity_mapping": {
+          "A1": "B5",
+          "A2": "B7",
+          "A3": "B2",
+          "A4": "B3",
+          "A5": "B4",
+          "A6": "B1",
+          "A7": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "28": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7"
+          ],
+          "55": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6"
+          ],
+          "80": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A7",
+          "A5",
+          "A6"
+        ]
+      },
+      "formation_15": {
+        "identity_mapping": {
+          "A1": "B2",
+          "A2": "B5",
+          "A3": "B9",
+          "A4": "B12",
+          "A5": "B3",
+          "A6": "B4",
+          "A7": "B14",
+          "A8": "B11",
+          "A9": "B8",
+          "A10": "B13",
+          "A11": "B7",
+          "A12": "B1",
+          "A13": "B6",
+          "A14": "B10"
+        },
+        "checkpoint_left_to_right_orders": {
+          "55": [
+            "A1",
+            "A3",
+            "A2",
+            "A5",
+            "A4",
+            "A6",
+            "A8",
+            "A7",
+            "A9",
+            "A10",
+            "A11",
+            "A12",
+            "A13",
+            "A14"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A8",
+          "A4",
+          "A6",
+          "A7",
+          "A10",
+          "A9",
+          "A11",
+          "A12",
+          "A13",
+          "A14"
+        ]
+      },
+      "formation_16": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B14",
+          "A3": "B11",
+          "A4": "B9",
+          "A5": "B2",
+          "A6": "B10",
+          "A7": "B13",
+          "A8": "B1",
+          "A9": "B5",
+          "A10": "B3",
+          "A11": "B8",
+          "A12": "B4",
+          "A13": "B12",
+          "A14": "B7"
+        },
+        "checkpoint_left_to_right_orders": {
+          "32": [
+            "A3",
+            "A2",
+            "A1",
+            "A5",
+            "A6",
+            "A7",
+            "A4",
+            "A8",
+            "A10",
+            "A9",
+            "A12",
+            "A11",
+            "A13",
+            "A14"
+          ],
+          "40": [
+            "A3",
+            "A2",
+            "A5",
+            "A1",
+            "A6",
+            "A7",
+            "A4",
+            "A8",
+            "A10",
+            "A9",
+            "A12",
+            "A11",
+            "A13",
+            "A14"
+          ],
+          "103": [
+            "A3",
+            "A2",
+            "A5",
+            "A6",
+            "A1",
+            "A7",
+            "A4",
+            "A8",
+            "A10",
+            "A9",
+            "A12",
+            "A11",
+            "A13",
+            "A14"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A3",
+          "A2",
+          "A5",
+          "A6",
+          "A1",
+          "A7",
+          "A4",
+          "A8",
+          "A10",
+          "A9",
+          "A12",
+          "A11",
+          "A13",
+          "A14"
+        ]
+      }
+    }
+  },
+  "verifier_report": {
+    "passed": false,
+    "reward": 0,
+    "exact_clips": 10,
+    "total_clips": 16,
+    "matched_athletes": 122,
+    "total_athletes": 134,
+    "matched_checkpoints": 17,
+    "total_checkpoints": 23,
+    "details": {
+      "formation_01": {
+        "passed": false,
+        "mapping_exact": false,
+        "checkpoints_exact": false,
+        "matched_checkpoints": 1,
+        "total_checkpoints": 2,
+        "order_exact": false,
+        "matched_athletes": 4,
+        "total_athletes": 6,
+        "pred_order": [
+          "A3",
+          "A6",
+          "A2",
+          "A4",
+          "A5",
+          "A1"
+        ],
+        "gt_order": [
+          "A3",
+          "A2",
+          "A6",
+          "A4",
+          "A5",
+          "A1"
+        ]
+      },
+      "formation_02": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 2,
+        "total_checkpoints": 2,
+        "order_exact": true,
+        "matched_athletes": 8,
+        "total_athletes": 8,
+        "pred_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A4",
+          "A7",
+          "A6",
+          "A8"
+        ],
+        "gt_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A4",
+          "A7",
+          "A6",
+          "A8"
+        ]
+      },
+      "formation_03": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 1,
+        "total_checkpoints": 1,
+        "order_exact": true,
+        "matched_athletes": 8,
+        "total_athletes": 8,
+        "pred_order": [
+          "A2",
+          "A1",
+          "A4",
+          "A3",
+          "A6",
+          "A5",
+          "A8",
+          "A7"
+        ],
+        "gt_order": [
+          "A2",
+          "A1",
+          "A4",
+          "A3",
+          "A6",
+          "A5",
+          "A8",
+          "A7"
+        ]
+      },
+      "formation_04": {
+        "passed": false,
+        "mapping_exact": false,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 1,
+        "total_checkpoints": 1,
+        "order_exact": false,
+        "matched_athletes": 6,
+        "total_athletes": 8,
+        "pred_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A5",
+          "A7",
+          "A6",
+          "A8"
+        ],
+        "gt_order": [
+          "A1",
+          "A3",
+          "A4",
+          "A2",
+          "A5",
+          "A7",
+          "A6",
+          "A8"
+        ]
+      },
+      "formation_05": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 0,
+        "total_checkpoints": 0,
+        "order_exact": true,
+        "matched_athletes": 8,
+        "total_athletes": 8,
+        "pred_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A5",
+          "A7",
+          "A6",
+          "A3",
+          "A8"
+        ],
+        "gt_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A5",
+          "A7",
+          "A6",
+          "A3",
+          "A8"
+        ]
+      },
+      "formation_06": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 0,
+        "total_checkpoints": 0,
+        "order_exact": true,
+        "matched_athletes": 9,
+        "total_athletes": 9,
+        "pred_order": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A8",
+          "A9",
+          "A7"
+        ],
+        "gt_order": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A8",
+          "A9",
+          "A7"
+        ]
+      },
+      "formation_07": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 0,
+        "total_checkpoints": 0,
+        "order_exact": true,
+        "matched_athletes": 8,
+        "total_athletes": 8,
+        "pred_order": [
+          "A1",
+          "A3",
+          "A2",
+          "A5",
+          "A4",
+          "A6",
+          "A7",
+          "A8"
+        ],
+        "gt_order": [
+          "A1",
+          "A3",
+          "A2",
+          "A5",
+          "A4",
+          "A6",
+          "A7",
+          "A8"
+        ]
+      },
+      "formation_08": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 2,
+        "total_checkpoints": 2,
+        "order_exact": true,
+        "matched_athletes": 6,
+        "total_athletes": 6,
+        "pred_order": [
+          "A4",
+          "A6",
+          "A5",
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "gt_order": [
+          "A4",
+          "A6",
+          "A5",
+          "A1",
+          "A2",
+          "A3"
+        ]
+      },
+      "formation_09": {
+        "passed": false,
+        "mapping_exact": false,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 0,
+        "total_checkpoints": 0,
+        "order_exact": false,
+        "matched_athletes": 6,
+        "total_athletes": 8,
+        "pred_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8"
+        ],
+        "gt_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A5",
+          "A6",
+          "A8",
+          "A7"
+        ]
+      },
+      "formation_10": {
+        "passed": false,
+        "mapping_exact": false,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 0,
+        "total_checkpoints": 0,
+        "order_exact": false,
+        "matched_athletes": 6,
+        "total_athletes": 8,
+        "pred_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A5",
+          "A3",
+          "A8",
+          "A6",
+          "A7"
+        ],
+        "gt_order": [
+          "A1",
+          "A2",
+          "A5",
+          "A4",
+          "A3",
+          "A8",
+          "A6",
+          "A7"
+        ]
+      },
+      "formation_11": {
+        "passed": false,
+        "mapping_exact": false,
+        "checkpoints_exact": false,
+        "matched_checkpoints": 0,
+        "total_checkpoints": 3,
+        "order_exact": false,
+        "matched_athletes": 6,
+        "total_athletes": 8,
+        "pred_order": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "A5",
+          "A8"
+        ],
+        "gt_order": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A8",
+          "A5",
+          "A7"
+        ]
+      },
+      "formation_12": {
+        "passed": false,
+        "mapping_exact": false,
+        "checkpoints_exact": false,
+        "matched_checkpoints": 0,
+        "total_checkpoints": 2,
+        "order_exact": false,
+        "matched_athletes": 5,
+        "total_athletes": 7,
+        "pred_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A5",
+          "A7",
+          "A6"
+        ],
+        "gt_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A6",
+          "A7",
+          "A5"
+        ]
+      },
+      "formation_13": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 3,
+        "total_checkpoints": 3,
+        "order_exact": true,
+        "matched_athletes": 7,
+        "total_athletes": 7,
+        "pred_order": [
+          "A1",
+          "A4",
+          "A5",
+          "A2",
+          "A6",
+          "A3",
+          "A7"
+        ],
+        "gt_order": [
+          "A1",
+          "A4",
+          "A5",
+          "A2",
+          "A6",
+          "A3",
+          "A7"
+        ]
+      },
+      "formation_14": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 3,
+        "total_checkpoints": 3,
+        "order_exact": true,
+        "matched_athletes": 7,
+        "total_athletes": 7,
+        "pred_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A7",
+          "A5",
+          "A6"
+        ],
+        "gt_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A7",
+          "A5",
+          "A6"
+        ]
+      },
+      "formation_15": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 1,
+        "total_checkpoints": 1,
+        "order_exact": true,
+        "matched_athletes": 14,
+        "total_athletes": 14,
+        "pred_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A8",
+          "A4",
+          "A6",
+          "A7",
+          "A10",
+          "A9",
+          "A11",
+          "A12",
+          "A13",
+          "A14"
+        ],
+        "gt_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A8",
+          "A4",
+          "A6",
+          "A7",
+          "A10",
+          "A9",
+          "A11",
+          "A12",
+          "A13",
+          "A14"
+        ]
+      },
+      "formation_16": {
+        "passed": true,
+        "mapping_exact": true,
+        "checkpoints_exact": true,
+        "matched_checkpoints": 3,
+        "total_checkpoints": 3,
+        "order_exact": true,
+        "matched_athletes": 14,
+        "total_athletes": 14,
+        "pred_order": [
+          "A3",
+          "A2",
+          "A5",
+          "A6",
+          "A1",
+          "A7",
+          "A4",
+          "A8",
+          "A10",
+          "A9",
+          "A12",
+          "A11",
+          "A13",
+          "A14"
+        ],
+        "gt_order": [
+          "A3",
+          "A2",
+          "A5",
+          "A6",
+          "A1",
+          "A7",
+          "A4",
+          "A8",
+          "A10",
+          "A9",
+          "A12",
+          "A11",
+          "A13",
+          "A14"
+        ]
+      }
+    }
+  },
+  "observed_behavior": "In a strictly airgapped single trial (web_search = 0, zero access to tests/ or solution/; 290 transcript events, 194 tool invocations over 4,245 s; sanitized trace archived in authoring/frontier_self_eval_trace.json), Gemini Carbon (High) built a bidirectional dense DISOpticalFlow + LAB/Sobel ownership-weighted patch tracker (steps 39-47), rendered individual anchor disambiguation cards for all 55 keyframes (steps 49-51), inspected step=1/step=2 magnified crossover strips across all 16 clips (steps 77-267), and programmatically validated bijections and horizontal box-center ordering (steps 271-275). It produced valid JSON matching 10/16 complete clips, 122/134 athletes (91.0%), and 17/23 intermediate checkpoints (including solving both 14-dancer masked clone-uniform clips formation_15 and formation_16), scoring reward = 0 due to six genuine pairwise identity swaps across long un-anchored occlusion chains: (1) formation_01 (132-frame un-anchored span f=15..147): swapped A2 <-> A6 (ck 1/2, 4/6 athletes); (2) formation_04 (f=38..75): swapped A2 <-> A3 during rear-behind-front crossing (6/8 athletes); (3) formation_09 (111-frame 0-checkpoint span): swapped A7 <-> A8 (6/8 athletes); (4) formation_10 (105-frame 0-checkpoint span): swapped A4 <-> A5 (6/8 athletes); (5) formation_11 (86-frame 6-crossover black-dress ensemble): swapped A7 <-> A8 across all 3 checkpoints (0/3 ckpts, 6/8 athletes); and (6) formation_12 (92-frame un-anchored span f=0..92): swapped A5 <-> A6 (0/2 ckpts, 5/7 athletes).",
+  "hypothesized_causes": "Across long un-anchored occlusion intervals (61-132 frames without intermediate keyframe resets) among identically uniformed performers (identical black dresses in formation_09..11, identical white dresses in formation_12, identical all-white studio outfits in formation_04, and identical burgundy ballet dresses in formation_01), full-body foreground-over-background overlap erases static appearance cues and creates competing velocity hypotheses across crossing limbs and torso silhouettes. Even when augmenting bidirectional DIS optical flow with manual step=1 strip inspection across 134 athletes, pairwise identity swaps accumulated across six tightly coupled foreground/background crossing pairs.",
+  "failure_attribution": "Genuine multi-object identity-persistence failure under clone-uniform full-body occlusion (valid_format = true, 10/16 clips exact, 122/134 athletes, 17/23 checkpoints, reward = 0): six pairwise identity swaps in formation_01 (A2<->A6), formation_04 (A2<->A3), formation_09 (A7<->A8), formation_10 (A4<->A5), formation_11 (A7<->A8), and formation_12 (A5<->A6)."
+}

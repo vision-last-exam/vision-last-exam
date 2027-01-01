@@ -1,0 +1,1814 @@
+{
+  "task_id": "vle/sport-dance-uniform-mot-001",
+  "model": "Gemini Carbon (High)",
+  "attempts_summary": {
+    "total_attempts_run": 1,
+    "notes": "Single airgapped blind trial on the final 16-clip pure clone-uniform formation tracking specification (134 athletes up to k=14, 1,601 frames, 23 minimal sparse intermediate checkpoints including five 0-checkpoint clips; web_search = 0, zero access to tests/ or solution/)."
+  },
+  "timing": {
+    "started_at_utc": "2026-12-28T16:41:53Z",
+    "completed_at_utc": "2026-12-28T17:52:38Z",
+    "elapsed_wall_time_sec": 4245,
+    "total_transcript_events": 290,
+    "total_tool_invocations": 194
+  },
+  "tool_calls": [
+    {
+      "step_index": 1,
+      "timestamp_utc": "2026-12-28T16:41:53Z",
+      "tool": "read_file",
+      "summary": "/workspace/instruction.md"
+    },
+    {
+      "step_index": 1,
+      "timestamp_utc": "2026-12-28T16:41:53Z",
+      "tool": "read_file",
+      "summary": "/workspace/formations.json"
+    },
+    {
+      "step_index": 1,
+      "timestamp_utc": "2026-12-28T16:41:53Z",
+      "tool": "run_command",
+      "summary": "List workspace contents"
+    },
+    {
+      "step_index": 5,
+      "timestamp_utc": "2026-12-28T16:42:01Z",
+      "tool": "run_command",
+      "summary": "Inspect formations.json and Python environment"
+    },
+    {
+      "step_index": 7,
+      "timestamp_utc": "2026-12-28T16:42:14Z",
+      "tool": "read_file",
+      "summary": "/workspace/formations.json"
+    },
+    {
+      "step_index": 7,
+      "timestamp_utc": "2026-12-28T16:42:14Z",
+      "tool": "read_file",
+      "summary": "/workspace/formations.json"
+    },
+    {
+      "step_index": 11,
+      "timestamp_utc": "2026-12-28T16:42:18Z",
+      "tool": "read_file",
+      "summary": "/workspace/formations.json"
+    },
+    {
+      "step_index": 13,
+      "timestamp_utc": "2026-12-28T16:42:31Z",
+      "tool": "run_command",
+      "summary": "Render anchor frame overviews for all 16 clips"
+    },
+    {
+      "step_index": 15,
+      "timestamp_utc": "2026-12-28T16:42:57Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_01_anchors.jpg"
+    },
+    {
+      "step_index": 15,
+      "timestamp_utc": "2026-12-28T16:42:57Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_02_anchors.jpg"
+    },
+    {
+      "step_index": 15,
+      "timestamp_utc": "2026-12-28T16:42:57Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_03_anchors.jpg"
+    },
+    {
+      "step_index": 15,
+      "timestamp_utc": "2026-12-28T16:42:57Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_04_anchors.jpg"
+    },
+    {
+      "step_index": 20,
+      "timestamp_utc": "2026-12-28T16:43:06Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_05_anchors.jpg"
+    },
+    {
+      "step_index": 20,
+      "timestamp_utc": "2026-12-28T16:43:06Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_06_anchors.jpg"
+    },
+    {
+      "step_index": 20,
+      "timestamp_utc": "2026-12-28T16:43:06Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_07_anchors.jpg"
+    },
+    {
+      "step_index": 20,
+      "timestamp_utc": "2026-12-28T16:43:06Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_08_anchors.jpg"
+    },
+    {
+      "step_index": 25,
+      "timestamp_utc": "2026-12-28T16:43:15Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_09_anchors.jpg"
+    },
+    {
+      "step_index": 25,
+      "timestamp_utc": "2026-12-28T16:43:15Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_10_anchors.jpg"
+    },
+    {
+      "step_index": 25,
+      "timestamp_utc": "2026-12-28T16:43:15Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_11_anchors.jpg"
+    },
+    {
+      "step_index": 25,
+      "timestamp_utc": "2026-12-28T16:43:15Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_12_anchors.jpg"
+    },
+    {
+      "step_index": 30,
+      "timestamp_utc": "2026-12-28T16:43:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_13_anchors.jpg"
+    },
+    {
+      "step_index": 30,
+      "timestamp_utc": "2026-12-28T16:43:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_14_anchors.jpg"
+    },
+    {
+      "step_index": 30,
+      "timestamp_utc": "2026-12-28T16:43:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_15_anchors.jpg"
+    },
+    {
+      "step_index": 30,
+      "timestamp_utc": "2026-12-28T16:43:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/overview/formation_16_anchors.jpg"
+    },
+    {
+      "step_index": 35,
+      "timestamp_utc": "2026-12-28T16:43:33Z",
+      "tool": "run_command",
+      "summary": "Check horizontal center spacing across all boxes"
+    },
+    {
+      "step_index": 37,
+      "timestamp_utc": "2026-12-28T16:44:33Z",
+      "tool": "run_command",
+      "summary": "Check OpenCV DISOpticalFlow availability"
+    },
+    {
+      "step_index": 39,
+      "timestamp_utc": "2026-12-28T16:45:58Z",
+      "tool": "write_file",
+      "summary": "/workspace/work/tracker.py"
+    },
+    {
+      "step_index": 41,
+      "timestamp_utc": "2026-12-28T16:47:52Z",
+      "tool": "run_command",
+      "summary": "Run bidirectional dense flow and patch tracker on all 16 clips"
+    },
+    {
+      "step_index": 43,
+      "timestamp_utc": "2026-12-28T16:48:18Z",
+      "tool": "run_command",
+      "summary": "Check cv2 DIS constants"
+    },
+    {
+      "step_index": 45,
+      "timestamp_utc": "2026-12-28T16:48:41Z",
+      "tool": "edit_file",
+      "summary": "/workspace/work/tracker.py"
+    },
+    {
+      "step_index": 47,
+      "timestamp_utc": "2026-12-28T16:49:05Z",
+      "tool": "run_command",
+      "summary": "Run bidirectional dense flow and patch tracker on all 16 clips"
+    },
+    {
+      "step_index": 49,
+      "timestamp_utc": "2026-12-28T16:49:38Z",
+      "tool": "write_file",
+      "summary": "/workspace/work/render_anchor_cards.py"
+    },
+    {
+      "step_index": 51,
+      "timestamp_utc": "2026-12-28T16:50:23Z",
+      "tool": "run_command",
+      "summary": "Render per-box disambiguation cards for all 55 anchor frames"
+    },
+    {
+      "step_index": 53,
+      "timestamp_utc": "2026-12-28T16:50:52Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_16_anc0.jpg"
+    },
+    {
+      "step_index": 53,
+      "timestamp_utc": "2026-12-28T16:50:52Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_02_anc3.jpg"
+    },
+    {
+      "step_index": 58,
+      "timestamp_utc": "2026-12-28T16:52:38Z",
+      "tool": "manage_task",
+      "summary": "manage_task(status)"
+    },
+    {
+      "step_index": 60,
+      "timestamp_utc": "2026-12-28T16:53:00Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_01_tracked.mp4"
+    },
+    {
+      "step_index": 60,
+      "timestamp_utc": "2026-12-28T16:53:00Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_04_tracked.mp4"
+    },
+    {
+      "step_index": 63,
+      "timestamp_utc": "2026-12-28T16:53:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_01_tracked.mp4"
+    },
+    {
+      "step_index": 63,
+      "timestamp_utc": "2026-12-28T16:53:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_02_tracked.mp4"
+    },
+    {
+      "step_index": 63,
+      "timestamp_utc": "2026-12-28T16:53:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_03_tracked.mp4"
+    },
+    {
+      "step_index": 63,
+      "timestamp_utc": "2026-12-28T16:53:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_05_tracked.mp4"
+    },
+    {
+      "step_index": 68,
+      "timestamp_utc": "2026-12-28T16:53:52Z",
+      "tool": "manage_task",
+      "summary": "manage_task(status)"
+    },
+    {
+      "step_index": 70,
+      "timestamp_utc": "2026-12-28T16:55:24Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_06_tracked.mp4"
+    },
+    {
+      "step_index": 70,
+      "timestamp_utc": "2026-12-28T16:55:24Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_07_tracked.mp4"
+    },
+    {
+      "step_index": 70,
+      "timestamp_utc": "2026-12-28T16:55:24Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_08_tracked.mp4"
+    },
+    {
+      "step_index": 70,
+      "timestamp_utc": "2026-12-28T16:55:24Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_09_tracked.mp4"
+    },
+    {
+      "step_index": 75,
+      "timestamp_utc": "2026-12-28T16:56:21Z",
+      "tool": "manage_task",
+      "summary": "manage_task(status)"
+    },
+    {
+      "step_index": 77,
+      "timestamp_utc": "2026-12-28T16:57:05Z",
+      "tool": "write_file",
+      "summary": "/workspace/work/render_strips.py"
+    },
+    {
+      "step_index": 79,
+      "timestamp_utc": "2026-12-28T16:57:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_10_tracked.mp4"
+    },
+    {
+      "step_index": 79,
+      "timestamp_utc": "2026-12-28T16:57:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_11_tracked.mp4"
+    },
+    {
+      "step_index": 82,
+      "timestamp_utc": "2026-12-28T16:58:50Z",
+      "tool": "manage_task",
+      "summary": "manage_task(status)"
+    },
+    {
+      "step_index": 84,
+      "timestamp_utc": "2026-12-28T16:59:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_12_tracked.mp4"
+    },
+    {
+      "step_index": 84,
+      "timestamp_utc": "2026-12-28T16:59:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_13_tracked.mp4"
+    },
+    {
+      "step_index": 84,
+      "timestamp_utc": "2026-12-28T16:59:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_14_tracked.mp4"
+    },
+    {
+      "step_index": 88,
+      "timestamp_utc": "2026-12-28T17:01:08Z",
+      "tool": "manage_task",
+      "summary": "manage_task(status)"
+    },
+    {
+      "step_index": 91,
+      "timestamp_utc": "2026-12-28T17:02:32Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_15_tracked.mp4"
+    },
+    {
+      "step_index": 91,
+      "timestamp_utc": "2026-12-28T17:02:32Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/tracker_v1/videos/formation_16_tracked.mp4"
+    },
+    {
+      "step_index": 94,
+      "timestamp_utc": "2026-12-28T17:03:26Z",
+      "tool": "run_command",
+      "summary": "Render high-res zoomed crossover strips for formations 01-04"
+    },
+    {
+      "step_index": 96,
+      "timestamp_utc": "2026-12-28T17:05:04Z",
+      "tool": "run_command",
+      "summary": "Render high-res zoomed crossover strips for formations 01-04"
+    },
+    {
+      "step_index": 98,
+      "timestamp_utc": "2026-12-28T17:06:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_01_s1_0_15.jpg"
+    },
+    {
+      "step_index": 98,
+      "timestamp_utc": "2026-12-28T17:06:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_01_s2a_15_75.jpg"
+    },
+    {
+      "step_index": 98,
+      "timestamp_utc": "2026-12-28T17:06:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_01_s2b_75_147.jpg"
+    },
+    {
+      "step_index": 98,
+      "timestamp_utc": "2026-12-28T17:06:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_01_s3_147_167.jpg"
+    },
+    {
+      "step_index": 103,
+      "timestamp_utc": "2026-12-28T17:07:20Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strips of formation_01 crossovers"
+    },
+    {
+      "step_index": 105,
+      "timestamp_utc": "2026-12-28T17:08:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_01_zoom_15_34.jpg"
+    },
+    {
+      "step_index": 105,
+      "timestamp_utc": "2026-12-28T17:08:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_01_zoom_55_74.jpg"
+    },
+    {
+      "step_index": 108,
+      "timestamp_utc": "2026-12-28T17:09:12Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strip f=35..54 of formation_01"
+    },
+    {
+      "step_index": 110,
+      "timestamp_utc": "2026-12-28T17:09:51Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_01_zoom_35_54.jpg"
+    },
+    {
+      "step_index": 112,
+      "timestamp_utc": "2026-12-28T17:10:26Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_02_s3_84_114.jpg"
+    },
+    {
+      "step_index": 112,
+      "timestamp_utc": "2026-12-28T17:10:26Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_03_s1_38_63.jpg"
+    },
+    {
+      "step_index": 112,
+      "timestamp_utc": "2026-12-28T17:10:26Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_03_s2_61_101.jpg"
+    },
+    {
+      "step_index": 112,
+      "timestamp_utc": "2026-12-28T17:10:26Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_04_s2_38_75.jpg"
+    },
+    {
+      "step_index": 117,
+      "timestamp_utc": "2026-12-28T17:11:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_02_anc1.jpg"
+    },
+    {
+      "step_index": 117,
+      "timestamp_utc": "2026-12-28T17:11:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_02_anc2.jpg"
+    },
+    {
+      "step_index": 117,
+      "timestamp_utc": "2026-12-28T17:11:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_04_s1_0_38.jpg"
+    },
+    {
+      "step_index": 117,
+      "timestamp_utc": "2026-12-28T17:11:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_04_anc2.jpg"
+    },
+    {
+      "step_index": 122,
+      "timestamp_utc": "2026-12-28T17:12:35Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_02_anc0.jpg"
+    },
+    {
+      "step_index": 122,
+      "timestamp_utc": "2026-12-28T17:12:35Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_03_anc1.jpg"
+    },
+    {
+      "step_index": 122,
+      "timestamp_utc": "2026-12-28T17:12:35Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_03_anc2.jpg"
+    },
+    {
+      "step_index": 122,
+      "timestamp_utc": "2026-12-28T17:12:35Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_04_anc1.jpg"
+    },
+    {
+      "step_index": 127,
+      "timestamp_utc": "2026-12-28T17:13:20Z",
+      "tool": "run_command",
+      "summary": "Render zoomed high-res strips for formations 05-08"
+    },
+    {
+      "step_index": 129,
+      "timestamp_utc": "2026-12-28T17:15:54Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_05_anc0.jpg"
+    },
+    {
+      "step_index": 129,
+      "timestamp_utc": "2026-12-28T17:15:54Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_05_anc1.jpg"
+    },
+    {
+      "step_index": 129,
+      "timestamp_utc": "2026-12-28T17:15:54Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_05_s_0_60.jpg"
+    },
+    {
+      "step_index": 129,
+      "timestamp_utc": "2026-12-28T17:15:54Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_06_s_0_63.jpg"
+    },
+    {
+      "step_index": 134,
+      "timestamp_utc": "2026-12-28T17:16:53Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_06_anc0.jpg"
+    },
+    {
+      "step_index": 134,
+      "timestamp_utc": "2026-12-28T17:16:53Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_06_anc1.jpg"
+    },
+    {
+      "step_index": 134,
+      "timestamp_utc": "2026-12-28T17:16:53Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_07_anc0.jpg"
+    },
+    {
+      "step_index": 134,
+      "timestamp_utc": "2026-12-28T17:16:53Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_07_anc1.jpg"
+    },
+    {
+      "step_index": 139,
+      "timestamp_utc": "2026-12-28T17:17:55Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strips for formation_06 start and end jumps"
+    },
+    {
+      "step_index": 141,
+      "timestamp_utc": "2026-12-28T17:18:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_06_zoom_0_11.jpg"
+    },
+    {
+      "step_index": 141,
+      "timestamp_utc": "2026-12-28T17:18:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_06_zoom_48_63.jpg"
+    },
+    {
+      "step_index": 141,
+      "timestamp_utc": "2026-12-28T17:18:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_07_s_0_84.jpg"
+    },
+    {
+      "step_index": 141,
+      "timestamp_utc": "2026-12-28T17:18:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_07_zoom_68_84.jpg"
+    },
+    {
+      "step_index": 146,
+      "timestamp_utc": "2026-12-28T17:19:12Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strips of formation_06 left side"
+    },
+    {
+      "step_index": 148,
+      "timestamp_utc": "2026-12-28T17:20:03Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_06_zoomL_0_11.jpg"
+    },
+    {
+      "step_index": 148,
+      "timestamp_utc": "2026-12-28T17:20:03Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_06_zoomL_48_63.jpg"
+    },
+    {
+      "step_index": 148,
+      "timestamp_utc": "2026-12-28T17:20:03Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_08_s1_0_56.jpg"
+    },
+    {
+      "step_index": 148,
+      "timestamp_utc": "2026-12-28T17:20:03Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_08_zoom_56_104.jpg"
+    },
+    {
+      "step_index": 153,
+      "timestamp_utc": "2026-12-28T17:20:46Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_08_anc1.jpg"
+    },
+    {
+      "step_index": 153,
+      "timestamp_utc": "2026-12-28T17:20:46Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_08_anc2.jpg"
+    },
+    {
+      "step_index": 153,
+      "timestamp_utc": "2026-12-28T17:20:46Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_08_anc3.jpg"
+    },
+    {
+      "step_index": 157,
+      "timestamp_utc": "2026-12-28T17:21:18Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strip f=0..17 of formation_07 center pairs"
+    },
+    {
+      "step_index": 159,
+      "timestamp_utc": "2026-12-28T17:22:05Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_07_zoom_0_17.jpg"
+    },
+    {
+      "step_index": 161,
+      "timestamp_utc": "2026-12-28T17:22:36Z",
+      "tool": "run_command",
+      "summary": "Render 4x magnified step=1 strips of formation_08 f=63..104"
+    },
+    {
+      "step_index": 163,
+      "timestamp_utc": "2026-12-28T17:24:04Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_08_huge_63_85.jpg"
+    },
+    {
+      "step_index": 163,
+      "timestamp_utc": "2026-12-28T17:24:04Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_08_huge_85_104.jpg"
+    },
+    {
+      "step_index": 166,
+      "timestamp_utc": "2026-12-28T17:24:44Z",
+      "tool": "run_command",
+      "summary": "Render zoomed high-res strips for formations 09-12"
+    },
+    {
+      "step_index": 168,
+      "timestamp_utc": "2026-12-28T17:26:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_09_anc0.jpg"
+    },
+    {
+      "step_index": 168,
+      "timestamp_utc": "2026-12-28T17:26:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_09_anc1.jpg"
+    },
+    {
+      "step_index": 168,
+      "timestamp_utc": "2026-12-28T17:26:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_09_s_0_110.jpg"
+    },
+    {
+      "step_index": 168,
+      "timestamp_utc": "2026-12-28T17:26:19Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_09_zoomL_54_96.jpg"
+    },
+    {
+      "step_index": 173,
+      "timestamp_utc": "2026-12-28T17:27:18Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_10_anc0.jpg"
+    },
+    {
+      "step_index": 173,
+      "timestamp_utc": "2026-12-28T17:27:18Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_10_anc1.jpg"
+    },
+    {
+      "step_index": 173,
+      "timestamp_utc": "2026-12-28T17:27:18Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_10_zoomR_0_26.jpg"
+    },
+    {
+      "step_index": 173,
+      "timestamp_utc": "2026-12-28T17:27:18Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_10_s_0_104.jpg"
+    },
+    {
+      "step_index": 178,
+      "timestamp_utc": "2026-12-28T17:28:40Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strip of formation_10 left pair A1-A2"
+    },
+    {
+      "step_index": 180,
+      "timestamp_utc": "2026-12-28T17:29:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_10_zoomL_0_35.jpg"
+    },
+    {
+      "step_index": 180,
+      "timestamp_utc": "2026-12-28T17:29:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_11_s_0_85.jpg"
+    },
+    {
+      "step_index": 180,
+      "timestamp_utc": "2026-12-28T17:29:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_11_anc0.jpg"
+    },
+    {
+      "step_index": 180,
+      "timestamp_utc": "2026-12-28T17:29:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_11_anc1.jpg"
+    },
+    {
+      "step_index": 185,
+      "timestamp_utc": "2026-12-28T17:30:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_11_anc2.jpg"
+    },
+    {
+      "step_index": 185,
+      "timestamp_utc": "2026-12-28T17:30:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_11_anc3.jpg"
+    },
+    {
+      "step_index": 185,
+      "timestamp_utc": "2026-12-28T17:30:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_11_anc4.jpg"
+    },
+    {
+      "step_index": 185,
+      "timestamp_utc": "2026-12-28T17:30:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_12_zoomR_0_23.jpg"
+    },
+    {
+      "step_index": 190,
+      "timestamp_utc": "2026-12-28T17:31:40Z",
+      "tool": "run_command",
+      "summary": "Render zoomed step=2 strip of formation_11 center trio f=24..85"
+    },
+    {
+      "step_index": 192,
+      "timestamp_utc": "2026-12-28T17:32:30Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_11_zoomC_24_85.jpg"
+    },
+    {
+      "step_index": 192,
+      "timestamp_utc": "2026-12-28T17:32:30Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_12_s_20_100.jpg"
+    },
+    {
+      "step_index": 192,
+      "timestamp_utc": "2026-12-28T17:32:30Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_12_anc1.jpg"
+    },
+    {
+      "step_index": 192,
+      "timestamp_utc": "2026-12-28T17:32:30Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_12_anc3.jpg"
+    },
+    {
+      "step_index": 197,
+      "timestamp_utc": "2026-12-28T17:33:13Z",
+      "tool": "run_command",
+      "summary": "Render strip f=0..24 left side of formation_12"
+    },
+    {
+      "step_index": 199,
+      "timestamp_utc": "2026-12-28T17:34:16Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_12_anc0.jpg"
+    },
+    {
+      "step_index": 199,
+      "timestamp_utc": "2026-12-28T17:34:16Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_12_sL_0_24.jpg"
+    },
+    {
+      "step_index": 199,
+      "timestamp_utc": "2026-12-28T17:34:16Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_12_anc2.jpg"
+    },
+    {
+      "step_index": 203,
+      "timestamp_utc": "2026-12-28T17:34:53Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strips for formation_12 pairs (A2,A3) and (A5,A6)"
+    },
+    {
+      "step_index": 205,
+      "timestamp_utc": "2026-12-28T17:35:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_12_zoom23_40_68.jpg"
+    },
+    {
+      "step_index": 205,
+      "timestamp_utc": "2026-12-28T17:35:33Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_12_zoom56_24_71.jpg"
+    },
+    {
+      "step_index": 208,
+      "timestamp_utc": "2026-12-28T17:36:06Z",
+      "tool": "run_command",
+      "summary": "Render high-res strips for formations 13-16"
+    },
+    {
+      "step_index": 210,
+      "timestamp_utc": "2026-12-28T17:37:13Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_13_s1_0_56.jpg"
+    },
+    {
+      "step_index": 210,
+      "timestamp_utc": "2026-12-28T17:37:13Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_13_s2_56_104.jpg"
+    },
+    {
+      "step_index": 210,
+      "timestamp_utc": "2026-12-28T17:37:13Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_13_anc1.jpg"
+    },
+    {
+      "step_index": 210,
+      "timestamp_utc": "2026-12-28T17:37:13Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_13_anc2.jpg"
+    },
+    {
+      "step_index": 215,
+      "timestamp_utc": "2026-12-28T17:37:41Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_13_anc3.jpg"
+    },
+    {
+      "step_index": 215,
+      "timestamp_utc": "2026-12-28T17:37:41Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_13_anc4.jpg"
+    },
+    {
+      "step_index": 215,
+      "timestamp_utc": "2026-12-28T17:37:41Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_14_s1_0_55.jpg"
+    },
+    {
+      "step_index": 215,
+      "timestamp_utc": "2026-12-28T17:37:41Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_14_s2_55_105.jpg"
+    },
+    {
+      "step_index": 220,
+      "timestamp_utc": "2026-12-28T17:38:18Z",
+      "tool": "run_command",
+      "summary": "Render step=1 strip f=27..44 of formation_14"
+    },
+    {
+      "step_index": 222,
+      "timestamp_utc": "2026-12-28T17:38:56Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_14_zoom_27_44.jpg"
+    },
+    {
+      "step_index": 222,
+      "timestamp_utc": "2026-12-28T17:38:56Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_14_anc1.jpg"
+    },
+    {
+      "step_index": 222,
+      "timestamp_utc": "2026-12-28T17:38:56Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_14_anc3.jpg"
+    },
+    {
+      "step_index": 222,
+      "timestamp_utc": "2026-12-28T17:38:56Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_14_anc4.jpg"
+    },
+    {
+      "step_index": 227,
+      "timestamp_utc": "2026-12-28T17:39:26Z",
+      "tool": "run_command",
+      "summary": "Render step=1 zoomed strip of formation_14 right quartet f=68..105"
+    },
+    {
+      "step_index": 229,
+      "timestamp_utc": "2026-12-28T17:40:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_14_anc2.jpg"
+    },
+    {
+      "step_index": 229,
+      "timestamp_utc": "2026-12-28T17:40:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_14_zoomR_68_105.jpg"
+    },
+    {
+      "step_index": 229,
+      "timestamp_utc": "2026-12-28T17:40:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_15_s_0_104.jpg"
+    },
+    {
+      "step_index": 229,
+      "timestamp_utc": "2026-12-28T17:40:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_16_s_0_105.jpg"
+    },
+    {
+      "step_index": 234,
+      "timestamp_utc": "2026-12-28T17:40:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_15_anc0.jpg"
+    },
+    {
+      "step_index": 234,
+      "timestamp_utc": "2026-12-28T17:40:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_15_anc1.jpg"
+    },
+    {
+      "step_index": 234,
+      "timestamp_utc": "2026-12-28T17:40:59Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_15_anc2.jpg"
+    },
+    {
+      "step_index": 238,
+      "timestamp_utc": "2026-12-28T17:42:08Z",
+      "tool": "run_command",
+      "summary": "Render zoomed cards for left cluster of formation_15 end frame"
+    },
+    {
+      "step_index": 240,
+      "timestamp_utc": "2026-12-28T17:43:01Z",
+      "tool": "run_command",
+      "summary": "Render zoomed cards for left cluster of formation_15 end frame"
+    },
+    {
+      "step_index": 242,
+      "timestamp_utc": "2026-12-28T17:43:28Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f15_end_left_zoom.jpg"
+    },
+    {
+      "step_index": 242,
+      "timestamp_utc": "2026-12-28T17:43:28Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_16_anc1.jpg"
+    },
+    {
+      "step_index": 242,
+      "timestamp_utc": "2026-12-28T17:43:28Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_16_anc2.jpg"
+    },
+    {
+      "step_index": 242,
+      "timestamp_utc": "2026-12-28T17:43:28Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_16_anc4.jpg"
+    },
+    {
+      "step_index": 247,
+      "timestamp_utc": "2026-12-28T17:43:47Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/anchor_cards/formation_16_anc3.jpg"
+    },
+    {
+      "step_index": 249,
+      "timestamp_utc": "2026-12-28T17:44:14Z",
+      "tool": "run_command",
+      "summary": "Render 4x zoomed cards for left cluster of formation_16 across all 5 anchors"
+    },
+    {
+      "step_index": 251,
+      "timestamp_utc": "2026-12-28T17:45:09Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_left_anc0.jpg"
+    },
+    {
+      "step_index": 251,
+      "timestamp_utc": "2026-12-28T17:45:09Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_left_anc1.jpg"
+    },
+    {
+      "step_index": 251,
+      "timestamp_utc": "2026-12-28T17:45:09Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_left_anc2.jpg"
+    },
+    {
+      "step_index": 251,
+      "timestamp_utc": "2026-12-28T17:45:09Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_left_anc4.jpg"
+    },
+    {
+      "step_index": 256,
+      "timestamp_utc": "2026-12-28T17:45:35Z",
+      "tool": "run_command",
+      "summary": "Render 4x zoomed left and right wing strips and cards for formation_16"
+    },
+    {
+      "step_index": 258,
+      "timestamp_utc": "2026-12-28T17:46:29Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/formation_16_zoomL_0_32.jpg"
+    },
+    {
+      "step_index": 258,
+      "timestamp_utc": "2026-12-28T17:46:29Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_right_anc0.jpg"
+    },
+    {
+      "step_index": 258,
+      "timestamp_utc": "2026-12-28T17:46:29Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_right_anc4.jpg"
+    },
+    {
+      "step_index": 258,
+      "timestamp_utc": "2026-12-28T17:46:29Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_left_anc3.jpg"
+    },
+    {
+      "step_index": 263,
+      "timestamp_utc": "2026-12-28T17:46:46Z",
+      "tool": "run_command",
+      "summary": "Render subpixel grid zoom of formation_16 left back trio f=0..32"
+    },
+    {
+      "step_index": 265,
+      "timestamp_utc": "2026-12-28T17:47:31Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_micro_left.jpg"
+    },
+    {
+      "step_index": 267,
+      "timestamp_utc": "2026-12-28T17:47:43Z",
+      "tool": "run_command",
+      "summary": "Render 5x stabilized zoom of A2 and A3 in formation_16 f=0..32"
+    },
+    {
+      "step_index": 269,
+      "timestamp_utc": "2026-12-28T17:48:38Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/strips/f16_ultra_A2A3.jpg"
+    },
+    {
+      "step_index": 271,
+      "timestamp_utc": "2026-12-28T17:48:52Z",
+      "tool": "write_file",
+      "summary": "/workspace/work/build_and_verify.py"
+    },
+    {
+      "step_index": 273,
+      "timestamp_utc": "2026-12-28T17:50:38Z",
+      "tool": "run_command",
+      "summary": "Build answer.json and run bijection and velocity checks"
+    },
+    {
+      "step_index": 275,
+      "timestamp_utc": "2026-12-28T17:50:57Z",
+      "tool": "read_file",
+      "summary": "/workspace/answer.json"
+    },
+    {
+      "step_index": 275,
+      "timestamp_utc": "2026-12-28T17:50:57Z",
+      "tool": "run_command",
+      "summary": "Validate answer.json schema, bijections, and strict cx ordering"
+    },
+    {
+      "step_index": 278,
+      "timestamp_utc": "2026-12-28T17:51:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_01_verified.jpg"
+    },
+    {
+      "step_index": 278,
+      "timestamp_utc": "2026-12-28T17:51:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_04_verified.jpg"
+    },
+    {
+      "step_index": 278,
+      "timestamp_utc": "2026-12-28T17:51:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_06_verified.jpg"
+    },
+    {
+      "step_index": 278,
+      "timestamp_utc": "2026-12-28T17:51:23Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_10_verified.jpg"
+    },
+    {
+      "step_index": 283,
+      "timestamp_utc": "2026-12-28T17:51:46Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_11_verified.jpg"
+    },
+    {
+      "step_index": 283,
+      "timestamp_utc": "2026-12-28T17:51:46Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_13_verified.jpg"
+    },
+    {
+      "step_index": 283,
+      "timestamp_utc": "2026-12-28T17:51:46Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_14_verified.jpg"
+    },
+    {
+      "step_index": 283,
+      "timestamp_utc": "2026-12-28T17:51:46Z",
+      "tool": "read_file",
+      "summary": "/workspace/work/final_verify/formation_16_verified.jpg"
+    },
+    {
+      "step_index": 288,
+      "timestamp_utc": "2026-12-28T17:52:07Z",
+      "tool": "send_message",
+      "summary": "Report final /workspace/answer.json summary to harness"
+    }
+  ],
+  "final_prediction": {
+    "clips": {
+      "formation_01": {
+        "identity_mapping": {
+          "A1": "B5",
+          "A2": "B1",
+          "A3": "B6",
+          "A4": "B3",
+          "A5": "B2",
+          "A6": "B4"
+        },
+        "checkpoint_left_to_right_orders": {
+          "15": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A6",
+            "A5"
+          ],
+          "147": [
+            "A3",
+            "A6",
+            "A2",
+            "A1",
+            "A4",
+            "A5"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A3",
+          "A6",
+          "A2",
+          "A4",
+          "A5",
+          "A1"
+        ]
+      },
+      "formation_02": {
+        "identity_mapping": {
+          "A1": "B4",
+          "A2": "B7",
+          "A3": "B8",
+          "A4": "B2",
+          "A5": "B1",
+          "A6": "B3",
+          "A7": "B5",
+          "A8": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "38": [
+            "A1",
+            "A3",
+            "A2",
+            "A5",
+            "A4",
+            "A7",
+            "A6",
+            "A8"
+          ],
+          "76": [
+            "A1",
+            "A3",
+            "A2",
+            "A5",
+            "A4",
+            "A7",
+            "A6",
+            "A8"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A4",
+          "A7",
+          "A6",
+          "A8"
+        ]
+      },
+      "formation_03": {
+        "identity_mapping": {
+          "A1": "B7",
+          "A2": "B4",
+          "A3": "B5",
+          "A4": "B8",
+          "A5": "B3",
+          "A6": "B2",
+          "A7": "B1",
+          "A8": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "61": [
+            "A2",
+            "A1",
+            "A4",
+            "A3",
+            "A6",
+            "A5",
+            "A8",
+            "A7"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A2",
+          "A1",
+          "A4",
+          "A3",
+          "A6",
+          "A5",
+          "A8",
+          "A7"
+        ]
+      },
+      "formation_04": {
+        "identity_mapping": {
+          "A1": "B4",
+          "A2": "B2",
+          "A3": "B5",
+          "A4": "B7",
+          "A5": "B3",
+          "A6": "B8",
+          "A7": "B1",
+          "A8": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "38": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A5",
+          "A7",
+          "A6",
+          "A8"
+        ]
+      },
+      "formation_05": {
+        "identity_mapping": {
+          "A1": "B5",
+          "A2": "B8",
+          "A3": "B2",
+          "A4": "B6",
+          "A5": "B7",
+          "A6": "B3",
+          "A7": "B4",
+          "A8": "B1"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A5",
+          "A7",
+          "A6",
+          "A3",
+          "A8"
+        ]
+      },
+      "formation_06": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B7",
+          "A3": "B4",
+          "A4": "B5",
+          "A5": "B9",
+          "A6": "B1",
+          "A7": "B3",
+          "A8": "B2",
+          "A9": "B8"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A8",
+          "A9",
+          "A7"
+        ]
+      },
+      "formation_07": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B8",
+          "A3": "B2",
+          "A4": "B1",
+          "A5": "B3",
+          "A6": "B7",
+          "A7": "B5",
+          "A8": "B4"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A3",
+          "A2",
+          "A5",
+          "A4",
+          "A6",
+          "A7",
+          "A8"
+        ]
+      },
+      "formation_08": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B5",
+          "A3": "B4",
+          "A4": "B2",
+          "A5": "B3",
+          "A6": "B1"
+        },
+        "checkpoint_left_to_right_orders": {
+          "85": [
+            "A1",
+            "A6",
+            "A2",
+            "A4",
+            "A3",
+            "A5"
+          ],
+          "90": [
+            "A6",
+            "A1",
+            "A4",
+            "A2",
+            "A5",
+            "A3"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A4",
+          "A6",
+          "A5",
+          "A1",
+          "A2",
+          "A3"
+        ]
+      },
+      "formation_09": {
+        "identity_mapping": {
+          "A1": "B3",
+          "A2": "B6",
+          "A3": "B4",
+          "A4": "B2",
+          "A5": "B1",
+          "A6": "B7",
+          "A7": "B5",
+          "A8": "B8"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8"
+        ]
+      },
+      "formation_10": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B1",
+          "A3": "B4",
+          "A4": "B3",
+          "A5": "B7",
+          "A6": "B8",
+          "A7": "B5",
+          "A8": "B2"
+        },
+        "checkpoint_left_to_right_orders": {},
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A5",
+          "A3",
+          "A8",
+          "A6",
+          "A7"
+        ]
+      },
+      "formation_11": {
+        "identity_mapping": {
+          "A1": "B7",
+          "A2": "B3",
+          "A3": "B6",
+          "A4": "B2",
+          "A5": "B8",
+          "A6": "B1",
+          "A7": "B4",
+          "A8": "B5"
+        },
+        "checkpoint_left_to_right_orders": {
+          "42": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6",
+            "A8"
+          ],
+          "54": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6",
+            "A8"
+          ],
+          "78": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A6",
+            "A5",
+            "A8"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A2",
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "A5",
+          "A8"
+        ]
+      },
+      "formation_12": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B5",
+          "A3": "B4",
+          "A4": "B1",
+          "A5": "B2",
+          "A6": "B7",
+          "A7": "B3"
+        },
+        "checkpoint_left_to_right_orders": {
+          "92": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A7",
+            "A6"
+          ],
+          "97": [
+            "A1",
+            "A2",
+            "A4",
+            "A3",
+            "A5",
+            "A7",
+            "A6"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A2",
+          "A4",
+          "A3",
+          "A5",
+          "A7",
+          "A6"
+        ]
+      },
+      "formation_13": {
+        "identity_mapping": {
+          "A1": "B3",
+          "A2": "B4",
+          "A3": "B5",
+          "A4": "B6",
+          "A5": "B2",
+          "A6": "B7",
+          "A7": "B1"
+        },
+        "checkpoint_left_to_right_orders": {
+          "32": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7"
+          ],
+          "56": [
+            "A1",
+            "A4",
+            "A2",
+            "A3",
+            "A5",
+            "A6",
+            "A7"
+          ],
+          "74": [
+            "A4",
+            "A1",
+            "A2",
+            "A5",
+            "A3",
+            "A6",
+            "A7"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A4",
+          "A5",
+          "A2",
+          "A6",
+          "A3",
+          "A7"
+        ]
+      },
+      "formation_14": {
+        "identity_mapping": {
+          "A1": "B5",
+          "A2": "B7",
+          "A3": "B2",
+          "A4": "B3",
+          "A5": "B4",
+          "A6": "B1",
+          "A7": "B6"
+        },
+        "checkpoint_left_to_right_orders": {
+          "28": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7"
+          ],
+          "55": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6"
+          ],
+          "80": [
+            "A2",
+            "A1",
+            "A3",
+            "A4",
+            "A7",
+            "A5",
+            "A6"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A2",
+          "A3",
+          "A1",
+          "A4",
+          "A7",
+          "A5",
+          "A6"
+        ]
+      },
+      "formation_15": {
+        "identity_mapping": {
+          "A1": "B2",
+          "A2": "B5",
+          "A3": "B9",
+          "A4": "B12",
+          "A5": "B3",
+          "A6": "B4",
+          "A7": "B14",
+          "A8": "B11",
+          "A9": "B8",
+          "A10": "B13",
+          "A11": "B7",
+          "A12": "B1",
+          "A13": "B6",
+          "A14": "B10"
+        },
+        "checkpoint_left_to_right_orders": {
+          "55": [
+            "A1",
+            "A3",
+            "A2",
+            "A5",
+            "A4",
+            "A6",
+            "A8",
+            "A7",
+            "A9",
+            "A10",
+            "A11",
+            "A12",
+            "A13",
+            "A14"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A1",
+          "A3",
+          "A5",
+          "A2",
+          "A8",
+          "A4",
+          "A6",
+          "A7",
+          "A10",
+          "A9",
+          "A11",
+          "A12",
+          "A13",
+          "A14"
+        ]
+      },
+      "formation_16": {
+        "identity_mapping": {
+          "A1": "B6",
+          "A2": "B14",
+          "A3": "B11",
+          "A4": "B9",
+          "A5": "B2",
+          "A6": "B10",
+          "A7": "B13",
+          "A8": "B1",
+          "A9": "B5",
+          "A10": "B3",
+          "A11": "B8",
+          "A12": "B4",
+          "A13": "B12",
+          "A14": "B7"
+        },
+        "checkpoint_left_to_right_orders": {
+          "32": [
+            "A3",
+            "A2",
+            "A1",
+            "A5",
+            "A6",
+            "A7",
+            "A4",
+            "A8",
+            "A10",
+            "A9",
+            "A12",
+            "A11",
+            "A13",
+            "A14"
+          ],
+          "40": [
+            "A3",
+            "A2",
+            "A5",
+            "A1",
+            "A6",
+            "A7",
+            "A4",
+            "A8",
+            "A10",
+            "A9",
+            "A12",
+            "A11",
+            "A13",
+            "A14"
+          ],
+          "103": [
+            "A3",
+            "A2",
+            "A5",
+            "A6",
+            "A1",
+            "A7",
+            "A4",
+            "A8",
+            "A10",
+            "A9",
+            "A12",
+            "A11",
+            "A13",
+            "A14"
+          ]
+        },
+        "end_left_to_right_order": [
+          "A3",
+          "A2",
+          "A5",
+          "A6",
+          "A1",
+          "A7",
+          "A4",
+          "A8",
+          "A10",
+          "A9",
+          "A12",
+          "A11",
+          "A13",
+          "A14"
+        ]
+      }
+    }
+  }
+}
