@@ -1,0 +1,74 @@
+{
+  "model": "gpt-6.3-astra",
+  "cli": "codex-cli 0.180.0-alpha.5.1",
+  "effort": "max",
+  "protocol": "One fresh Codex app-server thread, one turn, no retries or grader feedback",
+  "runtime": "WSL Ubuntu 24.04, non-root Linux Docker container, only /workspace mounted",
+  "model_transport": "The host connected to the model service. The Linux execution container had only loopback.",
+  "tools": [
+    "run_bash",
+    "show_image"
+  ],
+  "web_search": "disabled",
+  "isolated_dynamic_tools": true,
+  "inherited_instruction_sources": 0,
+  "solver_network": "none",
+  "interfaces": [
+    "lo"
+  ],
+  "uid": 1000,
+  "root_read_only": true,
+  "software": {
+    "python": "3.11.18",
+    "opencv": "5.1.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pillow": "13.0.0"
+  },
+  "input_sha256": {
+    "chain.mp4": "47a99054e7a94c8356006d532f443b4e4ecc109dd45cb940a339463117407cb3",
+    "demo.json": "f439a0686d52dbb158a2e9b5019ef364529b6efc853a64ef167508de5ee049f2",
+    "instruction.md": "411a192f0afb51a54895984047ab3261a11a90f6349fd72a25affde4675e2c57",
+    "sample_chain.mp4": "3f2d392659c2dcf066636269c33fe80490128daa91e20bce54f94f7267c35365"
+  },
+  "answer_sha256": "0f9beeb69133010ac7f5d187c4145578d482aabb74aaf5824a1067ba700bdc2c",
+  "verifier_sha256": "30806c999804163071d438d4d0569857df01a3bee54aa10908f6922f8f95959b",
+  "ground_truth_sha256": "1f9ecb3aaf8c1e262df9e5cdbb44d3ee43595428fae1e232cfc71ca58b491f0a",
+  "duration_seconds": 1767.2,
+  "code_calls": 88,
+  "images_viewed": 63,
+  "nonzero_exits": 2,
+  "tool_errors": 0,
+  "score": {
+    "reward": 1,
+    "quality": 0.8615133961762705,
+    "steering": {
+      "level": 0.88552782328389,
+      "change": 0.8283022423514554,
+      "intensity": 0.8097979033868338,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9723121104524639,
+      "change": 0.832306465307366,
+      "intensity": 0.7849131813228146,
+      "passed": true
+    }
+  },
+  "secondary_readout": {
+    "reward": 1,
+    "quality": 0.8632651099408594,
+    "steering": {
+      "level": 0.8877628333404974,
+      "change": 0.8313716792166331,
+      "intensity": 0.8159383858017236,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9723121104524639,
+      "change": 0.832306465307366,
+      "intensity": 0.7849131813228146,
+      "passed": true
+    }
+  }
+}

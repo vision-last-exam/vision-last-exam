@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-drift-input-001"
+version = "0.2.0"
+description = "Separate steering reversals and trigger balance from the motion of a drifting car using a disjoint calibration clip."
+keywords = ["vle", "superhuman-vision", "game", "D08", "inverse dynamics", "drift", "controller"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Bilibili"
+source_id = "BV1PrEL6KEy5"
+source_license = "Bilibili-Academic-Research"
+face_policy = "public_video_exception"
+audio_removed = true
+video_resolution = "768x256"
+video_fps = 30
+video_duration_sec = 40.0
+reward_rule = "Binary. Both tracks need level >= 0.65, change >= 0.45 and same-direction intensity >= 0.45, with unrounded mean quality >= 0.80."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

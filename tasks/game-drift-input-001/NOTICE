@@ -1,0 +1,22 @@
+Media provenance for game-drift-input-001
+
+The video is from K2422, 地平线 6 线上漂移赛高分路线合集 S1 四驱,
+part 6, 北部环道, https://www.bilibili.com/video/BV1PrEL6KEy5/?p=6
+This attribution identifies the recording. No record or competition
+standing is asserted.
+
+The calibration excerpt covers [8.436687, 28.445500) seconds of the source
+and the test excerpt covers [62.460438, 82.469250). Only video frames were
+processed. The 768 by 256 road views exclude the controller,
+timer, score, fixed player and platform marks, map and dashboard.
+A fixed mask covers the location of skill notifications. Each clip has
+one video stream and no audio or embedded source identifiers. The two
+lossless clips under authoring/ contain only the controller display.
+The spectators at the roadside are game graphics. No player camera is shown.
+Labels describe what the controller display showed at capture time.
+
+The video, game and on-screen graphics belong to their respective rights
+holders. Bilibili-Academic-Research identifies the source category under
+the VLE contribution guide. No separate redistribution grant is claimed.
+For rights or privacy concerns, use the repository's removal procedure at
+https://github.com/vision-last-exam/vision-last-exam/issues/new/choose

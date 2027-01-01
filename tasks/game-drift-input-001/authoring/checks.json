@@ -1,0 +1,466 @@
+{
+  "reference": {
+    "reward": 1,
+    "quality": 1.0,
+    "steering": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    },
+    "triggers": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    }
+  },
+  "image_only": {
+    "reward": 1,
+    "quality": 0.8006215812263893,
+    "steering": {
+      "level": 0.8471933299471726,
+      "change": 0.6916218206723762,
+      "intensity": 0.631691965541752,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9772003464335697,
+      "change": 0.7992573289414745,
+      "intensity": 0.7670199926007839,
+      "passed": true
+    }
+  },
+  "other_readout": {
+    "reward": 1,
+    "quality": 0.9997664443490095,
+    "steering": {
+      "level": 0.9996731303964809,
+      "change": 0.9995112493512127,
+      "intensity": 0.999338797066009,
+      "passed": true
+    },
+    "triggers": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    }
+  },
+  "image_vs_other": {
+    "reward": 1,
+    "quality": 0.8025976537802246,
+    "steering": {
+      "level": 0.8487067991758214,
+      "change": 0.6941553235758008,
+      "intensity": 0.6415320911418019,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9772003464335697,
+      "change": 0.7992573289414745,
+      "intensity": 0.7670199926007839,
+      "passed": true
+    }
+  },
+  "zero": {
+    "reward": 0,
+    "quality": 0.0,
+    "steering": {
+      "level": 0.0,
+      "change": 0.0,
+      "intensity": 0.0,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.0,
+      "change": 0.0,
+      "intensity": 0.0,
+      "passed": false
+    }
+  },
+  "copy_demo": {
+    "reward": 0,
+    "quality": 0.1722047637779365,
+    "steering": {
+      "level": -0.30110159075799653,
+      "change": -0.10820257957333025,
+      "intensity": -0.3378996576664229,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.8473361683113528,
+      "change": -0.06752069295500918,
+      "intensity": 0.021900240925327368,
+      "passed": false
+    }
+  },
+  "constant_demo": {
+    "reward": 0,
+    "quality": 0.1828634177310409,
+    "steering": {
+      "level": -0.058780514132535884,
+      "change": 0.0,
+      "intensity": 0.0,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.9143170886552044,
+      "change": 0.0,
+      "intensity": 0.0,
+      "passed": false
+    }
+  },
+  "steering_only": {
+    "reward": 0,
+    "quality": 0.5,
+    "steering": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.0,
+      "change": 0.0,
+      "intensity": 0.0,
+      "passed": false
+    }
+  },
+  "triggers_only": {
+    "reward": 0,
+    "quality": 0.5,
+    "steering": {
+      "level": 0.0,
+      "change": 0.0,
+      "intensity": 0.0,
+      "passed": false
+    },
+    "triggers": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    }
+  },
+  "always_accelerate": {
+    "reward": 0,
+    "quality": 0.6815594085615502,
+    "steering": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9077970428077511,
+      "change": 0.0,
+      "intensity": 0.0,
+      "passed": false
+    }
+  },
+  "signs": {
+    "reward": 0,
+    "quality": 0.6050452354500424,
+    "steering": {
+      "level": 0.8671665577748432,
+      "change": 0.7629776817464754,
+      "intensity": 0.0,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.9400237113592153,
+      "change": 0.6290633561005576,
+      "intensity": 0.0,
+      "passed": false
+    }
+  },
+  "one_magnitude_per_track": {
+    "reward": 0,
+    "quality": 0.6214348504066649,
+    "steering": {
+      "level": 0.8977168868321833,
+      "change": 0.8155866649523164,
+      "intensity": 0.0,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.9460405502242641,
+      "change": 0.6283182664498288,
+      "intensity": 0.0,
+      "passed": false
+    }
+  },
+  "both_gates_below_total": {
+    "reward": 0,
+    "quality": 0.7902588591274559,
+    "steering": {
+      "level": 0.7902588484257734,
+      "change": 0.7902588554154609,
+      "intensity": 0.7902589160734659,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.7902588545210104,
+      "change": 0.7902588688978709,
+      "intensity": 0.7902588181926624,
+      "passed": true
+    }
+  },
+  "high_total_missing_gate": {
+    "reward": 0,
+    "quality": 0.8205240292861996,
+    "steering": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.947287241794702,
+      "change": 0.4368885149951325,
+      "intensity": 0.4368887264248879,
+      "passed": false
+    }
+  },
+  "quarters": {
+    "reward": 1,
+    "quality": 0.9957960756928705,
+    "steering": {
+      "level": 0.9973853393529972,
+      "change": 0.9959202266217995,
+      "intensity": 0.992227677752158,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9990191726642866,
+      "change": 0.9940716183279535,
+      "intensity": 0.9939051256334979,
+      "passed": true
+    }
+  },
+  "five_levels": {
+    "reward": 1,
+    "quality": 0.9828466295250063,
+    "steering": {
+      "level": 0.9891696107621681,
+      "change": 0.9794863892716698,
+      "intensity": 0.9693416033551898,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9960064137933742,
+      "change": 0.9777371378966571,
+      "intensity": 0.977036855520336,
+      "passed": true
+    }
+  },
+  "reversed_steering": {
+    "reward": 0,
+    "quality": 0.5,
+    "steering": {
+      "level": -1.0,
+      "change": -1.0,
+      "intensity": -1.0,
+      "passed": false
+    },
+    "triggers": {
+      "level": 1.0,
+      "change": 1.0,
+      "intensity": 1.0,
+      "passed": true
+    }
+  },
+  "swapped_columns": {
+    "reward": 0,
+    "quality": 0.18059740064116886,
+    "steering": {
+      "level": 0.22501106496057122,
+      "change": 0.19747769510330482,
+      "intensity": -0.047726628336480295,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.22501106496057122,
+      "change": 0.19747769510330482,
+      "intensity": 0.17180625096626959,
+      "passed": false
+    }
+  },
+  "one_cell_late": {
+    "reward": 0,
+    "quality": 0.5718763732015988,
+    "steering": {
+      "level": 0.7404152059803828,
+      "change": 0.45801433348122406,
+      "intensity": 0.4872602457121582,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.8975086497479204,
+      "change": 0.26838947405204217,
+      "intensity": 0.45010724018877457,
+      "passed": false
+    }
+  },
+  "every_2_phase_0": {
+    "reward": 1,
+    "quality": 0.8911677019936786,
+    "steering": {
+      "level": 0.9440942723500172,
+      "change": 0.8899657416360598,
+      "intensity": 0.859491245359725,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9666780293134416,
+      "change": 0.7632463295475851,
+      "intensity": 0.8981177882710669,
+      "passed": true
+    }
+  },
+  "every_2_phase_1": {
+    "reward": 1,
+    "quality": 0.8309231648410691,
+    "steering": {
+      "level": 0.9174270492565476,
+      "change": 0.7934109359202083,
+      "intensity": 0.8092034473198775,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9684655877961977,
+      "change": 0.775230720309018,
+      "intensity": 0.6246553334033663,
+      "passed": true
+    }
+  },
+  "every_3_phase_0": {
+    "reward": 0,
+    "quality": 0.7280774406577368,
+    "steering": {
+      "level": 0.8678049325750001,
+      "change": 0.7079180178806243,
+      "intensity": 0.7802795125232805,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9485122570299003,
+      "change": 0.5018014584877081,
+      "intensity": 0.4446252424551084,
+      "passed": false
+    }
+  },
+  "every_3_phase_1": {
+    "reward": 0,
+    "quality": 0.7713930868000435,
+    "steering": {
+      "level": 0.8974703882911673,
+      "change": 0.7471822922228284,
+      "intensity": 0.7205443544197435,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9560645590626818,
+      "change": 0.5803484231830057,
+      "intensity": 0.6264014226462776,
+      "passed": true
+    }
+  },
+  "every_3_phase_2": {
+    "reward": 0,
+    "quality": 0.6590161039715116,
+    "steering": {
+      "level": 0.7724624204014657,
+      "change": 0.49613671673533166,
+      "intensity": 0.606540863629965,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9184025683179602,
+      "change": 0.4297114178164575,
+      "intensity": 0.6640165978185415,
+      "passed": false
+    }
+  },
+  "every_5_phase_0": {
+    "reward": 0,
+    "quality": 0.6207087206010653,
+    "steering": {
+      "level": 0.7972701001468375,
+      "change": 0.5187289829229625,
+      "intensity": 0.5156067054979778,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9183099335524826,
+      "change": 0.3389126140388114,
+      "intensity": 0.5044367696451489,
+      "passed": false
+    }
+  },
+  "every_5_phase_1": {
+    "reward": 0,
+    "quality": 0.6003169021318294,
+    "steering": {
+      "level": 0.7452431848742133,
+      "change": 0.4831997041234482,
+      "intensity": 0.50978777087182,
+      "passed": true
+    },
+    "triggers": {
+      "level": 0.9238034863784548,
+      "change": 0.3127297093339065,
+      "intensity": 0.5079715933382499,
+      "passed": false
+    }
+  },
+  "every_5_phase_2": {
+    "reward": 0,
+    "quality": 0.4963164970654622,
+    "steering": {
+      "level": 0.6421409763726619,
+      "change": 0.3482197170853049,
+      "intensity": 0.4078576359841664,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.9199043616589628,
+      "change": 0.1598249724724269,
+      "intensity": 0.3521392343081072,
+      "passed": false
+    }
+  },
+  "every_5_phase_3": {
+    "reward": 0,
+    "quality": 0.5161986442753489,
+    "steering": {
+      "level": 0.6504759644540511,
+      "change": 0.2733500838938491,
+      "intensity": 0.5581278253956863,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.8940247494318184,
+      "change": 0.156047815069352,
+      "intensity": 0.4991031280412321,
+      "passed": false
+    }
+  },
+  "every_5_phase_4": {
+    "reward": 0,
+    "quality": 0.4683191332557155,
+    "steering": {
+      "level": 0.6997198060143374,
+      "change": 0.4369425316086437,
+      "intensity": 0.5071847460607563,
+      "passed": false
+    },
+    "triggers": {
+      "level": 0.8972982920762947,
+      "change": 0.05172844199132521,
+      "intensity": -0.16042817054597294,
+      "passed": false
+    }
+  }
+}
