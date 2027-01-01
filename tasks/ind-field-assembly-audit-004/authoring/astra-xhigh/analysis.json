@@ -1,0 +1,12 @@
+{
+  "total": 62,
+  "errors": {
+    "X12": "out AH vs A, in FJ vs F",
+    "X13": "in H vs J, open AEL vs AEHL",
+    "X14": "open CEL vs CEHL",
+    "Y25": "out BEJ vs BEK, new L vs HL, open CKL vs CHKL",
+    "Y26": "out ADK vs AD, in CEJ vs CE, open KL vs HKL",
+    "Y27": "open ADL vs ADHL",
+    "Y28": "open ADJL vs ADHJL"
+  }
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "model": "GPT-6.3 Astra High",
+    "key": "4a",
+    "answer_sha256": "6f9bf9fbbb8bcb105324f2602e02dad333c1b785ccb76f138f090a0367332fb9",
+    "reward": 0,
+    "failed": [
+      "Y13",
+      "Y14",
+      "Y15",
+      "Y24",
+      "Y25",
+      "Y26",
+      "Y27",
+      "Y28",
+      "Y29",
+      "Y30"
+    ],
+    "row_allowance": 2
+  },
+  {
+    "model": "GPT-6.3 Astra High",
+    "key": "4b",
+    "answer_sha256": "c5376d25e3b172d436f7b93125b4186ec1bc0bdb5c4517bc61a206628816f881",
+    "reward": 0,
+    "failed": [
+      "X4",
+      "X5",
+      "X6",
+      "X8",
+      "X9",
+      "X10",
+      "X11",
+      "X12",
+      "X13",
+      "X14",
+      "X15",
+      "X16",
+      "X17",
+      "X18",
+      "X19",
+      "X20",
+      "Y1",
+      "Y2",
+      "Y3",
+      "Y4",
+      "Y5",
+      "Y13",
+      "Y14",
+      "Y15",
+      "Y23",
+      "Y24",
+      "Y25",
+      "Y26",
+      "Y"
+    ],
+    "row_allowance": 2
+  }
+]

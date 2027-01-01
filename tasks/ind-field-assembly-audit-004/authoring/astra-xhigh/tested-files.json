@@ -1,0 +1,17 @@
+{
+  "NOTICE": "81727b78f0f2513bd8599843139f5f2148abc739fedfb16d19d4972cd33e0a8b",
+  "authoring/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "authoring/events.json": "15cc4ca07ccf18a26d49c6cbabe0907b5dcb0e1a84eb1cd39cac78739120e530",
+  "authoring/provenance.md": "8d731d10fcb0587526256457c22c01e27796cf25df05b74ffac01188966e1e0d",
+  "environment/Dockerfile": "0bfca0514c09768a87d06236d7ca07b7a5d1fe8e186764b833713e78edf1b308",
+  "environment/assets/kit.png": "7fa2b113218f49e92a424a505478ac50dec153742d324b92098fe8f263fc87ca",
+  "environment/assets/log.mp4": "a453b7d20a47a47a53a91f0dee473d1eacaf3560210c41e73cadf52c655ed809",
+  "environment/assets/position.png": "0153a4d4e9d4bbd0a20c788f85d1f7a2f9b19f309ac5ff2e53c88c908159208b",
+  "instruction.md": "67fb09195050805a1dccbf539897986fdced5c2eb12873094bbbfc8845fd9cd1",
+  "solution/derivation.md": "5fcb95ae5f19e1dbad086c8b917ca2a3b5a51e70dfde0aeff8422a2853606724",
+  "solution/solve.sh": "f2ac9dbaf22f30b0913e4397db52cd97d4fa21b70f4a51311a505c9ef80f9b2e",
+  "task.toml": "70090a9653089ecdc51c762579c1b71049ee73d9bb564d27f8f55a1f36a254d4",
+  "tests/evaluate.py": "773b85e28951dfedb3e5a82c5aa1aebc90ebdb98f666597e2c76475fc8bbc210",
+  "tests/gt.json": "056367455ee2bfe3294ae54df9ff4b9ec37a178e7797519012148ac8f62668ac",
+  "tests/test.sh": "6f8bee8e3430353af64c05a4ff488bd20bda5de0cc31c9e1d14ff469e1025e45"
+}

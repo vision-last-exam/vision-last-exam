@@ -1,0 +1,64 @@
+{
+  "verified_key_rows": 62,
+  "reconstructed_answer_rows": 62,
+  "matching_answer_rows": 55,
+  "matching_post_job_states": 58,
+  "isolated_changes": {
+    "X12": {
+      "replace": "H",
+      "with_parts": "J",
+      "transition": [
+        "X12",
+        "X13"
+      ],
+      "ledger_only": [
+        "X14"
+      ],
+      "other_job": [],
+      "summary": []
+    },
+    "Y25": {
+      "replace": "J",
+      "with_parts": "K",
+      "transition": [
+        "Y25",
+        "Y26"
+      ],
+      "ledger_only": [
+        "Y27",
+        "Y28"
+      ],
+      "other_job": [],
+      "summary": []
+    }
+  },
+  "mismatches": {
+    "transition": [
+      "X12",
+      "X13",
+      "Y25",
+      "Y26"
+    ],
+    "ledger_only": [
+      "X14",
+      "Y27",
+      "Y28"
+    ],
+    "other_job": [],
+    "summary": []
+  },
+  "history_example": {
+    "X2": [
+      "BDEFGHL",
+      "HK"
+    ],
+    "X27": [
+      "BDEFGHL",
+      "BHJ"
+    ]
+  },
+  "changed_ledgers_if_cleared_on_removal": 51,
+  "absent_open_part_step_pairs": 87,
+  "new_violations": 49,
+  "prerequisite_removed_in_same_job": 33
+}

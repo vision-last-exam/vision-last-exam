@@ -1,0 +1,23 @@
+{
+  "media_bytes": 3668167,
+  "checks": [
+    "reference",
+    "invalid-1",
+    "invalid-2",
+    "invalid-3",
+    "invalid-4",
+    "invalid-5",
+    "invalid-6",
+    "invalid-7",
+    "invalid-8",
+    "invalid-9",
+    "reordered",
+    "missing",
+    "duplicate",
+    "extra field"
+  ],
+  "single_row_faults_rejected": 62,
+  "stream_types": [
+    "video"
+  ]
+}
