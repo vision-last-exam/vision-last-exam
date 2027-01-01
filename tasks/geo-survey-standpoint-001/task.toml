@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-survey-standpoint-001"
+version = "0.1.0"
+description = "For eight ground photographs of a land survey, find the matching one of twenty rotated aerial images, the standpoint and the viewing direction"
+keywords = ["vle", "superhuman-vision", "land-survey", "cross-view", "ground-to-aerial", "resection", "localisation", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Eurostat LUCAS 2018; PNOA orthophotos, Instituto Geografico Nacional (Spain)"
+source_id = "10 LUCAS 2018 points and PNOA orthophotos of 20 places, listed in authoring/survey.csv"
+source_license = "CC BY 4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 28
+image_resolution = "1600x1120 (photographs), 2000x2000 (aerial images)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 8/8 photographs have the right aerial image, the position within 64 px and the heading within 12 degrees of the survey record"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

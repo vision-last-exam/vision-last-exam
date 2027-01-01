@@ -1,0 +1,16 @@
+{
+  "aerial_images": 20,
+  "image_size": [2000, 2000],
+  "radius_px": 64,
+  "heading_deg": 12,
+  "photos": {
+    "P01": {"aerial": "A14", "x": 602.6, "y": 982.5, "heading": 287.2},
+    "P02": {"aerial": "A03", "x": 1472.4, "y": 1193.3, "heading": 32.1},
+    "P03": {"aerial": "A04", "x": 1427.4, "y": 1070.5, "heading": 104.4},
+    "P04": {"aerial": "A17", "x": 1385.0, "y": 1029.2, "heading": 145.1},
+    "P05": {"aerial": "A07", "x": 1393.1, "y": 561.7, "heading": 190.4},
+    "P06": {"aerial": "A20", "x": 771.3, "y": 1584.4, "heading": 304.4},
+    "P07": {"aerial": "A16", "x": 863.9, "y": 1323.8, "heading": 138.5},
+    "P08": {"aerial": "A10", "x": 636.9, "y": 800.0, "heading": 176.2}
+  }
+}
