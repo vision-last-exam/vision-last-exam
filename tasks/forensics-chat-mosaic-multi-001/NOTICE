@@ -1,0 +1,40 @@
+Source and attribution
+======================
+
+The six synthetic screenshots and their clean originals were supplied in
+jimmybai666/VLE, commit ab1c123fd6e942afde265ca6bebc7de829d554f2:
+https://github.com/jimmybai666/VLE/tree/ab1c123fd6e942afde265ca6bebc7de829d554f2
+That task declares Original-Synthetic-CC-BY-4.0. Credit for the original case
+and screenshot design belongs to the original contributor(s); this submission
+adds engineering checks and review documentation. This statement records the
+supplied license declaration; the original author must confirm permission to
+redistribute and the final contributor list before this draft is made Ready.
+CC BY 4.0 legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The original author identifies the rendering tool as:
+https://github.com/soloshow-labs/chat-screenshot-generator
+The following MIT notice was inspected at commit
+a5f9474966b844998c09f3e47145fcec5e115b9e (not a claim that this was the original
+rendering version). No renderer source code or third-party fonts are bundled.
+
+MIT License
+
+Copyright (c) 2026 chat-screenshot-generator contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,168 @@
+{
+  "scope": "author-only forward consistency, not inverse solvability",
+  "pillow_version": "13.0.0",
+  "numpy_version": "2.5.5",
+  "coordinate_convention": "[left, top, right, bottom), origin at top left",
+  "grid_convention": "crop-local grid boundaries at -offset + k * block_size",
+  "rounding": "nearest, ties to even; inferred audit reconstruction, original encoder unknown",
+  "asset_count": 6,
+  "asset_total_bytes": 1002945,
+  "files": [
+    {
+      "file": "chat_01.jpg",
+      "sha256": "5f76f4603be1dd5afa5b8dd5ef7a0bb38609b123eab9b308cd27e905bf5efc44",
+      "clean_sha256": "c1c061461ccdabb2f5b9ed0eea303989fb167e0b7fa970cd43ca9fd4d7cf73a3",
+      "size_bytes": 181015,
+      "resolution": [
+        862,
+        1864
+      ],
+      "target_bbox": [
+        390,
+        1268,
+        750,
+        1383
+      ],
+      "block_size": 11,
+      "offset": [
+        2,
+        10
+      ],
+      "exif_entries": 0,
+      "raw_roi_mae": 2.0096215780998388,
+      "reencoded_roi_mae": 1.1897020933977456,
+      "reencoded_whole_image_mae": 0.5110499254818783,
+      "exact_jpeg_reproduction": false
+    },
+    {
+      "file": "chat_02.jpg",
+      "sha256": "7a0b1bfdc4e09bfc540f491b041938f492ccbcf126a26735309f2f9f0626e79a",
+      "clean_sha256": "04fa1ab613408f0fbee3966c94553f21b47531c5c78a70d0fa7417306bbb6987",
+      "size_bytes": 148657,
+      "resolution": [
+        862,
+        1864
+      ],
+      "target_bbox": [
+        110,
+        1006,
+        504,
+        1121
+      ],
+      "block_size": 11,
+      "offset": [
+        1,
+        6
+      ],
+      "exif_entries": 0,
+      "raw_roi_mae": 0.5716545280659163,
+      "reencoded_roi_mae": 0.6036783638637534,
+      "reencoded_whole_image_mae": 0.5074065868044837,
+      "exact_jpeg_reproduction": false
+    },
+    {
+      "file": "chat_03.jpg",
+      "sha256": "74acc2c511680aef7de462114474441fc7d4be8a2841ee24a7d42d43430f0449",
+      "clean_sha256": "3efd10b2a416006fcd86cab6cd3e54614283ee030e459163cc91af81c8da14ac",
+      "size_bytes": 174691,
+      "resolution": [
+        862,
+        1864
+      ],
+      "target_bbox": [
+        367,
+        982,
+        750,
+        1097
+      ],
+      "block_size": 11,
+      "offset": [
+        4,
+        8
+      ],
+      "exif_entries": 0,
+      "raw_roi_mae": 2.0283497937715214,
+      "reencoded_roi_mae": 1.2074696333295494,
+      "reencoded_whole_image_mae": 0.5777104514570035,
+      "exact_jpeg_reproduction": false
+    },
+    {
+      "file": "chat_04.jpg",
+      "sha256": "3e15b934d4d14cc3df1b79b21b0cb3c209888c4269d64dd528619940f67a650c",
+      "clean_sha256": "32c79cd68539e51fe2c10565ab332bd744750d9cdf38abd1364ca76f6426c6a2",
+      "size_bytes": 182778,
+      "resolution": [
+        862,
+        1864
+      ],
+      "target_bbox": [
+        110,
+        1258,
+        523,
+        1373
+      ],
+      "block_size": 11,
+      "offset": [
+        10,
+        6
+      ],
+      "exif_entries": 0,
+      "raw_roi_mae": 0.48640207741165736,
+      "reencoded_roi_mae": 0.49703477559041304,
+      "reencoded_whole_image_mae": 0.6256134467867587,
+      "exact_jpeg_reproduction": false
+    },
+    {
+      "file": "chat_05.jpg",
+      "sha256": "65dbd91892a86d8304d43583920860dc718c3aa274df993d1659c8c4efc4611a",
+      "clean_sha256": "564d41f8d30f07f0e3a6463f217d1034b99f9d4b123d88b8d0100f40c03f3038",
+      "size_bytes": 164490,
+      "resolution": [
+        862,
+        1864
+      ],
+      "target_bbox": [
+        356,
+        1142,
+        750,
+        1257
+      ],
+      "block_size": 11,
+      "offset": [
+        1,
+        3
+      ],
+      "exif_entries": 0,
+      "raw_roi_mae": 2.3020451703082467,
+      "reencoded_roi_mae": 1.4390347973221511,
+      "reencoded_whole_image_mae": 0.5465310901553097,
+      "exact_jpeg_reproduction": false
+    },
+    {
+      "file": "chat_06.jpg",
+      "sha256": "d8ed386d3ba7803d2f04859072fda067db4b20222532ac206595baaa93180421",
+      "clean_sha256": "2ab26a449ade43f1bf70ddca486de38ac8b53ef57466636844d8ca7518b472de",
+      "size_bytes": 151314,
+      "resolution": [
+        862,
+        1864
+      ],
+      "target_bbox": [
+        110,
+        914,
+        470,
+        1029
+      ],
+      "block_size": 11,
+      "offset": [
+        1,
+        6
+      ],
+      "exif_entries": 0,
+      "raw_roi_mae": 0.5569726247987118,
+      "reencoded_roi_mae": 0.5669162640901771,
+      "reencoded_whole_image_mae": 0.4859537904663274,
+      "exact_jpeg_reproduction": false
+    }
+  ]
+}

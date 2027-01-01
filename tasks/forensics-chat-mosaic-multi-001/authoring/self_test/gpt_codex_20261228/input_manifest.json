@@ -1,0 +1,12 @@
+{
+  "source_task": "forensics-chat-mosaic-multi-001",
+  "input_files": {
+    "instruction.md": "f646f7ef7cc729cd447ca13f042c944a16fd994ba6f83e4cd11c5d7ebc6dbd41",
+    "workspace/chat_01.jpg": "5f76f4603be1dd5afa5b8dd5ef7a0bb38609b123eab9b308cd27e905bf5efc44",
+    "workspace/chat_02.jpg": "7a0b1bfdc4e09bfc540f491b041938f492ccbcf126a26735309f2f9f0626e79a",
+    "workspace/chat_03.jpg": "74acc2c511680aef7de462114474441fc7d4be8a2841ee24a7d42d43430f0449",
+    "workspace/chat_04.jpg": "3e15b934d4d14cc3df1b79b21b0cb3c209888c4269d64dd528619940f67a650c",
+    "workspace/chat_05.jpg": "65dbd91892a86d8304d43583920860dc718c3aa274df993d1659c8c4efc4611a",
+    "workspace/chat_06.jpg": "d8ed386d3ba7803d2f04859072fda067db4b20222532ac206595baaa93180421"
+  }
+}

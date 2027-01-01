@@ -1,0 +1,112 @@
+{
+  "expected": {
+    "chat_01.jpg": {
+      "language": "Simplified Chinese",
+      "theme": "dark",
+      "conversation_type": "group",
+      "title": "周末露营小分队",
+      "target_bbox": [
+        390,
+        1268,
+        750,
+        1383
+      ],
+      "block_size": 11,
+      "offset": [
+        2,
+        10
+      ],
+      "resolution": "862x1864"
+    },
+    "chat_02.jpg": {
+      "language": "Simplified Chinese",
+      "theme": "light",
+      "conversation_type": "direct",
+      "title": "房东陈哥",
+      "target_bbox": [
+        110,
+        1006,
+        504,
+        1121
+      ],
+      "block_size": 11,
+      "offset": [
+        1,
+        6
+      ],
+      "resolution": "862x1864"
+    },
+    "chat_03.jpg": {
+      "language": "English",
+      "theme": "dark",
+      "conversation_type": "group",
+      "title": "Launch War Room",
+      "target_bbox": [
+        367,
+        982,
+        750,
+        1097
+      ],
+      "block_size": 11,
+      "offset": [
+        4,
+        8
+      ],
+      "resolution": "862x1864"
+    },
+    "chat_04.jpg": {
+      "language": "English",
+      "theme": "light",
+      "conversation_type": "direct",
+      "title": "Hannah Lin",
+      "target_bbox": [
+        110,
+        1258,
+        523,
+        1373
+      ],
+      "block_size": 11,
+      "offset": [
+        10,
+        6
+      ],
+      "resolution": "862x1864"
+    },
+    "chat_05.jpg": {
+      "language": "Traditional Chinese",
+      "theme": "dark",
+      "conversation_type": "group",
+      "title": "週五吃鍋團",
+      "target_bbox": [
+        356,
+        1142,
+        750,
+        1257
+      ],
+      "block_size": 11,
+      "offset": [
+        1,
+        3
+      ],
+      "resolution": "862x1864"
+    },
+    "chat_06.jpg": {
+      "language": "Traditional Chinese",
+      "theme": "light",
+      "conversation_type": "direct",
+      "title": "設計部 - 吳總監",
+      "target_bbox": [
+        110,
+        914,
+        470,
+        1029
+      ],
+      "block_size": 11,
+      "offset": [
+        1,
+        6
+      ],
+      "resolution": "862x1864"
+    }
+  }
+}

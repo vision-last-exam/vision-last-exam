@@ -1,0 +1,333 @@
+{
+  "scope": "AUTHOR ONLY; uses clean target and GT text; no inverse proof",
+  "target_ink_shape": [
+    27,
+    323
+  ],
+  "results": [
+    {
+      "font": "Arial",
+      "size": 36,
+      "ink_shape": [
+        28,
+        326
+      ],
+      "mae": 0.19399964484771415
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 36,
+      "ink_shape": [
+        28,
+        325
+      ],
+      "mae": 0.21035452129569776
+    },
+    {
+      "font": "Helvetica",
+      "size": 36,
+      "ink_shape": [
+        28,
+        327
+      ],
+      "mae": 0.21678887661078702
+    },
+    {
+      "font": "system",
+      "size": 38,
+      "ink_shape": [
+        28,
+        322
+      ],
+      "mae": 0.22395145880849762
+    },
+    {
+      "font": "system",
+      "size": 39,
+      "ink_shape": [
+        29,
+        330
+      ],
+      "mae": 0.26612029695193995
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 37,
+      "ink_shape": [
+        29,
+        333
+      ],
+      "mae": 0.2671300103348785
+    },
+    {
+      "font": "Arial",
+      "size": 37,
+      "ink_shape": [
+        28,
+        334
+      ],
+      "mae": 0.31186464605802405
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 33,
+      "ink_shape": [
+        26,
+        298
+      ],
+      "mae": 0.33745065812893976
+    },
+    {
+      "font": "system",
+      "size": 35,
+      "ink_shape": [
+        26,
+        296
+      ],
+      "mae": 0.3399574162883821
+    },
+    {
+      "font": "Helvetica",
+      "size": 33,
+      "ink_shape": [
+        26,
+        300
+      ],
+      "mae": 0.34640462919869625
+    },
+    {
+      "font": "system",
+      "size": 37,
+      "ink_shape": [
+        27,
+        314
+      ],
+      "mae": 0.34722212854105444
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 40,
+      "ink_shape": [
+        31,
+        361
+      ],
+      "mae": 0.34735592268063215
+    },
+    {
+      "font": "Helvetica",
+      "size": 37,
+      "ink_shape": [
+        29,
+        336
+      ],
+      "mae": 0.3478298024190519
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 38,
+      "ink_shape": [
+        29,
+        343
+      ],
+      "mae": 0.3479280710642221
+    },
+    {
+      "font": "Arial",
+      "size": 32,
+      "ink_shape": [
+        24,
+        290
+      ],
+      "mae": 0.34890764011142816
+    },
+    {
+      "font": "system",
+      "size": 32,
+      "ink_shape": [
+        23,
+        274
+      ],
+      "mae": 0.3537191048876838
+    },
+    {
+      "font": "Helvetica",
+      "size": 32,
+      "ink_shape": [
+        25,
+        291
+      ],
+      "mae": 0.3543841662338597
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 32,
+      "ink_shape": [
+        25,
+        289
+      ],
+      "mae": 0.3616353883983743
+    },
+    {
+      "font": "Arial",
+      "size": 40,
+      "ink_shape": [
+        31,
+        362
+      ],
+      "mae": 0.36208719333987976
+    },
+    {
+      "font": "Helvetica",
+      "size": 34,
+      "ink_shape": [
+        26,
+        309
+      ],
+      "mae": 0.36218053784981485
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 35,
+      "ink_shape": [
+        27,
+        315
+      ],
+      "mae": 0.362461281573364
+    },
+    {
+      "font": "Arial",
+      "size": 33,
+      "ink_shape": [
+        24,
+        299
+      ],
+      "mae": 0.3638473131866361
+    },
+    {
+      "font": "system",
+      "size": 33,
+      "ink_shape": [
+        24,
+        281
+      ],
+      "mae": 0.3638756423717674
+    },
+    {
+      "font": "Helvetica",
+      "size": 35,
+      "ink_shape": [
+        27,
+        318
+      ],
+      "mae": 0.36403062849571277
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 34,
+      "ink_shape": [
+        26,
+        307
+      ],
+      "mae": 0.3650091095567532
+    },
+    {
+      "font": "Arial",
+      "size": 35,
+      "ink_shape": [
+        27,
+        316
+      ],
+      "mae": 0.36633308676449977
+    },
+    {
+      "font": "Arial",
+      "size": 34,
+      "ink_shape": [
+        25,
+        308
+      ],
+      "mae": 0.36637340713910455
+    },
+    {
+      "font": "Helvetica",
+      "size": 39,
+      "ink_shape": [
+        30,
+        354
+      ],
+      "mae": 0.36744494910330733
+    },
+    {
+      "font": "system",
+      "size": 34,
+      "ink_shape": [
+        25,
+        289
+      ],
+      "mae": 0.3677176194790877
+    },
+    {
+      "font": "Helvetica",
+      "size": 40,
+      "ink_shape": [
+        31,
+        363
+      ],
+      "mae": 0.3677252079184113
+    },
+    {
+      "font": "system",
+      "size": 40,
+      "ink_shape": [
+        30,
+        338
+      ],
+      "mae": 0.3696354307666525
+    },
+    {
+      "font": "Arial",
+      "size": 39,
+      "ink_shape": [
+        30,
+        352
+      ],
+      "mae": 0.3704757130124777
+    },
+    {
+      "font": "system",
+      "size": 36,
+      "ink_shape": [
+        26,
+        305
+      ],
+      "mae": 0.37118472202549174
+    },
+    {
+      "font": "Arial",
+      "size": 38,
+      "ink_shape": [
+        29,
+        344
+      ],
+      "mae": 0.3738251542263524
+    },
+    {
+      "font": "Helvetica Neue",
+      "size": 39,
+      "ink_shape": [
+        30,
+        351
+      ],
+      "mae": 0.3795683667579092
+    },
+    {
+      "font": "Helvetica",
+      "size": 38,
+      "ink_shape": [
+        29,
+        345
+      ],
+      "mae": 0.3995191946510406
+    }
+  ]
+}

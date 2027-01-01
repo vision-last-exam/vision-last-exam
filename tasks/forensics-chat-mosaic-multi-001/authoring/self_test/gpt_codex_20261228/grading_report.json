@@ -1,0 +1,18 @@
+{
+  "task": "vle/forensics-chat-mosaic-multi-001",
+  "valid_format": true,
+  "correct": 0,
+  "total": 6,
+  "min_correct": 6,
+  "per_image": {
+    "chat_01": false,
+    "chat_02": false,
+    "chat_03": false,
+    "chat_04": false,
+    "chat_05": false,
+    "chat_06": false
+  },
+  "passed": false,
+  "reward": 0,
+  "error": null
+}

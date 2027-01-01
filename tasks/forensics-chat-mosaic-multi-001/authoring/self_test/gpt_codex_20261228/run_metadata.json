@@ -1,0 +1,5 @@
+{
+  "runtime_identity": "GPT via Codex subagent; exact model identifier unavailable",
+  "method": "Local visual inspection and Python/Pillow crop enlargement",
+  "limitations": "Coarse mosaic prevents reliable exact transcription; best-effort guesses submitted."
+}

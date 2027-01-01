@@ -1,0 +1,29 @@
+{
+  "scope": "asset-only offline Apple Vision OCR; not blind because agent already read GT, but executable reads only passed JPEG",
+  "results": [
+    {
+      "image": "chat_01",
+      "target_overlapping_ocr": []
+    },
+    {
+      "image": "chat_02",
+      "target_overlapping_ocr": []
+    },
+    {
+      "image": "chat_03",
+      "target_overlapping_ocr": []
+    },
+    {
+      "image": "chat_04",
+      "target_overlapping_ocr": []
+    },
+    {
+      "image": "chat_05",
+      "target_overlapping_ocr": []
+    },
+    {
+      "image": "chat_06",
+      "target_overlapping_ocr": []
+    }
+  ]
+}

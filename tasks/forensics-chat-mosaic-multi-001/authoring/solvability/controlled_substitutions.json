@@ -1,0 +1,1737 @@
+{
+  "scope": "AUTHOR ONLY: GT-labelled glyphs cropped from hidden clean originals, fixed supplied geometry; NOT blind recovery or unrestricted uniqueness",
+  "assumptions": [
+    "34px CJK advance; tile x=44+34*i, y=38:79",
+    "fixed clean background and all other pixels",
+    "replacement alphabet restricted to characters already in the same hidden message plus one blank cell",
+    "raw block average residual; original JPEG encoder not calibrated"
+  ],
+  "tested_positions": 34,
+  "tested_alternatives": 290,
+  "positions_reference_better_than_all_tested": 34,
+  "minimum_margin": 0.7478269085411942,
+  "records": [
+    {
+      "image": "chat_01",
+      "position": 0,
+      "reference_character": "七",
+      "baseline_local_mae": 2.011148904006047,
+      "alternatives": [
+        {
+          "candidate": "在",
+          "mae": 5.002078609221466,
+          "delta_mae": 2.9909297052154193
+        },
+        {
+          "candidate": "合",
+          "mae": 5.006991685563114,
+          "delta_mae": 2.995842781557067
+        },
+        {
+          "candidate": "点",
+          "mae": 5.322940287226001,
+          "delta_mae": 3.3117913832199544
+        },
+        {
+          "candidate": "半",
+          "mae": 5.381613756613756,
+          "delta_mae": 3.3704648526077094
+        },
+        {
+          "candidate": "东",
+          "mae": 5.630291005291006,
+          "delta_mae": 3.6191421012849587
+        },
+        {
+          "candidate": "门",
+          "mae": 6.471749811035525,
+          "delta_mae": 4.4606009070294785
+        },
+        {
+          "candidate": "集",
+          "mae": 7.261432350718065,
+          "delta_mae": 5.250283446712018
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 7.270597127739985,
+          "delta_mae": 5.259448223733939
+        }
+      ]
+    },
+    {
+      "image": "chat_01",
+      "position": 1,
+      "reference_character": "点",
+      "baseline_local_mae": 1.9493575207860923,
+      "alternatives": [
+        {
+          "candidate": "东",
+          "mae": 4.030234315948602,
+          "delta_mae": 2.080876795162509
+        },
+        {
+          "candidate": "在",
+          "mae": 4.1701625094482235,
+          "delta_mae": 2.220804988662131
+        },
+        {
+          "candidate": "合",
+          "mae": 4.357048374905518,
+          "delta_mae": 2.4076908541194255
+        },
+        {
+          "candidate": "半",
+          "mae": 4.378590325018896,
+          "delta_mae": 2.4292328042328037
+        },
+        {
+          "candidate": "七",
+          "mae": 4.951625094482237,
+          "delta_mae": 3.0022675736961446
+        },
+        {
+          "candidate": "集",
+          "mae": 5.223167044595616,
+          "delta_mae": 3.2738095238095237
+        },
+        {
+          "candidate": "门",
+          "mae": 7.274659863945578,
+          "delta_mae": 5.3253023431594855
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 9.409202569916856,
+          "delta_mae": 7.459845049130763
+        }
+      ]
+    },
+    {
+      "image": "chat_01",
+      "position": 2,
+      "reference_character": "半",
+      "baseline_local_mae": 1.9855442176870748,
+      "alternatives": [
+        {
+          "candidate": "点",
+          "mae": 4.247448979591836,
+          "delta_mae": 2.261904761904762
+        },
+        {
+          "candidate": "东",
+          "mae": 4.256802721088436,
+          "delta_mae": 2.271258503401361
+        },
+        {
+          "candidate": "合",
+          "mae": 4.301303854875283,
+          "delta_mae": 2.3157596371882088
+        },
+        {
+          "candidate": "在",
+          "mae": 4.3073507180650035,
+          "delta_mae": 2.321806500377929
+        },
+        {
+          "candidate": "七",
+          "mae": 5.390022675736962,
+          "delta_mae": 3.404478458049887
+        },
+        {
+          "candidate": "集",
+          "mae": 5.558673469387755,
+          "delta_mae": 3.5731292517006805
+        },
+        {
+          "candidate": "门",
+          "mae": 8.282974300831444,
+          "delta_mae": 6.29743008314437
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 8.615079365079366,
+          "delta_mae": 6.629535147392291
+        }
+      ]
+    },
+    {
+      "image": "chat_01",
+      "position": 3,
+      "reference_character": "在",
+      "baseline_local_mae": 2.1531557067271354,
+      "alternatives": [
+        {
+          "candidate": "东",
+          "mae": 3.7777777777777777,
+          "delta_mae": 1.6246220710506423
+        },
+        {
+          "candidate": "合",
+          "mae": 4.274943310657596,
+          "delta_mae": 2.1217876039304606
+        },
+        {
+          "candidate": "七",
+          "mae": 4.558295540438397,
+          "delta_mae": 2.405139833711262
+        },
+        {
+          "candidate": "半",
+          "mae": 5.008219954648526,
+          "delta_mae": 2.8550642479213906
+        },
+        {
+          "candidate": "集",
+          "mae": 5.476284958427816,
+          "delta_mae": 3.3231292517006805
+        },
+        {
+          "candidate": "点",
+          "mae": 5.9660808767951625,
+          "delta_mae": 3.812925170068027
+        },
+        {
+          "candidate": "门",
+          "mae": 8.013227513227513,
+          "delta_mae": 5.860071806500377
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 9.807256235827664,
+          "delta_mae": 7.654100529100528
+        }
+      ]
+    },
+    {
+      "image": "chat_01",
+      "position": 4,
+      "reference_character": "东",
+      "baseline_local_mae": 2.0395880574452003,
+      "alternatives": [
+        {
+          "candidate": "在",
+          "mae": 3.378684807256236,
+          "delta_mae": 1.3390967498110355
+        },
+        {
+          "candidate": "集",
+          "mae": 4.321428571428571,
+          "delta_mae": 2.281840513983371
+        },
+        {
+          "candidate": "合",
+          "mae": 4.645597127739985,
+          "delta_mae": 2.606009070294785
+        },
+        {
+          "candidate": "半",
+          "mae": 4.806500377928949,
+          "delta_mae": 2.766912320483749
+        },
+        {
+          "candidate": "点",
+          "mae": 4.953042328042328,
+          "delta_mae": 2.913454270597128
+        },
+        {
+          "candidate": "七",
+          "mae": 5.2407407407407405,
+          "delta_mae": 3.20115268329554
+        },
+        {
+          "candidate": "门",
+          "mae": 6.731575963718821,
+          "delta_mae": 4.691987906273621
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 10.001889644746788,
+          "delta_mae": 7.962301587301587
+        }
+      ]
+    },
+    {
+      "image": "chat_01",
+      "position": 5,
+      "reference_character": "门",
+      "baseline_local_mae": 1.9506802721088434,
+      "alternatives": [
+        {
+          "candidate": "点",
+          "mae": 5.236111111111111,
+          "delta_mae": 3.2854308390022675
+        },
+        {
+          "candidate": "七",
+          "mae": 5.258597883597884,
+          "delta_mae": 3.3079176114890405
+        },
+        {
+          "candidate": "合",
+          "mae": 5.273053665910809,
+          "delta_mae": 3.322373393801966
+        },
+        {
+          "candidate": "半",
+          "mae": 6.320483749055177,
+          "delta_mae": 4.369803476946334
+        },
+        {
+          "candidate": "东",
+          "mae": 6.363662131519274,
+          "delta_mae": 4.412981859410431
+        },
+        {
+          "candidate": "在",
+          "mae": 6.579648526077097,
+          "delta_mae": 4.628968253968254
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 7.205971277399849,
+          "delta_mae": 5.255291005291006
+        },
+        {
+          "candidate": "集",
+          "mae": 7.781746031746032,
+          "delta_mae": 5.831065759637188
+        }
+      ]
+    },
+    {
+      "image": "chat_01",
+      "position": 6,
+      "reference_character": "集",
+      "baseline_local_mae": 2.1994520030234317,
+      "alternatives": [
+        {
+          "candidate": "东",
+          "mae": 4.558673469387755,
+          "delta_mae": 2.3592214663643234
+        },
+        {
+          "candidate": "在",
+          "mae": 5.012944066515495,
+          "delta_mae": 2.8134920634920637
+        },
+        {
+          "candidate": "点",
+          "mae": 5.02286470143613,
+          "delta_mae": 2.823412698412698
+        },
+        {
+          "candidate": "合",
+          "mae": 5.1519274376417235,
+          "delta_mae": 2.9524754346182918
+        },
+        {
+          "candidate": "半",
+          "mae": 5.751795162509448,
+          "delta_mae": 3.5523431594860164
+        },
+        {
+          "candidate": "七",
+          "mae": 7.695956160241875,
+          "delta_mae": 5.4965041572184425
+        },
+        {
+          "candidate": "门",
+          "mae": 7.985827664399093,
+          "delta_mae": 5.786375661375661
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 12.833427815570673,
+          "delta_mae": 10.633975812547241
+        }
+      ]
+    },
+    {
+      "image": "chat_01",
+      "position": 7,
+      "reference_character": "合",
+      "baseline_local_mae": 1.960222978080121,
+      "alternatives": [
+        {
+          "candidate": "点",
+          "mae": 3.558484504913076,
+          "delta_mae": 1.5982615268329552
+        },
+        {
+          "candidate": "在",
+          "mae": 4.3535525321239605,
+          "delta_mae": 2.3933295540438397
+        },
+        {
+          "candidate": "半",
+          "mae": 4.566326530612245,
+          "delta_mae": 2.606103552532124
+        },
+        {
+          "candidate": "东",
+          "mae": 4.790532879818594,
+          "delta_mae": 2.830309901738473
+        },
+        {
+          "candidate": "集",
+          "mae": 5.034580498866213,
+          "delta_mae": 3.0743575207860925
+        },
+        {
+          "candidate": "七",
+          "mae": 5.097222222222222,
+          "delta_mae": 3.1369992441421015
+        },
+        {
+          "candidate": "门",
+          "mae": 5.231198034769464,
+          "delta_mae": 3.270975056689343
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 9.808956916099774,
+          "delta_mae": 7.848733938019653
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 0,
+      "reference_character": "大",
+      "baseline_local_mae": 0.8432539682539683,
+      "alternatives": [
+        {
+          "candidate": "九",
+          "mae": 5.872543461829176,
+          "delta_mae": 5.029289493575208
+        },
+        {
+          "candidate": "八",
+          "mae": 9.4390589569161,
+          "delta_mae": 8.595804988662131
+        },
+        {
+          "candidate": "三",
+          "mae": 11.63888888888889,
+          "delta_mae": 10.795634920634921
+        },
+        {
+          "candidate": "密",
+          "mae": 12.857237339380196,
+          "delta_mae": 12.013983371126228
+        },
+        {
+          "candidate": "码",
+          "mae": 12.971560846560847,
+          "delta_mae": 12.128306878306878
+        },
+        {
+          "candidate": "是",
+          "mae": 13.151738473167045,
+          "delta_mae": 12.308484504913077
+        },
+        {
+          "candidate": "二",
+          "mae": 15.415816326530612,
+          "delta_mae": 14.572562358276643
+        },
+        {
+          "candidate": "门",
+          "mae": 15.434618291761149,
+          "delta_mae": 14.59136432350718
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 16.900415721844293,
+          "delta_mae": 16.057161753590325
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 1,
+      "reference_character": "门",
+      "baseline_local_mae": 0.9989606953892668,
+      "alternatives": [
+        {
+          "candidate": "二",
+          "mae": 11.487339380196524,
+          "delta_mae": 10.488378684807257
+        },
+        {
+          "candidate": "三",
+          "mae": 12.35827664399093,
+          "delta_mae": 11.359315948601663
+        },
+        {
+          "candidate": "码",
+          "mae": 12.982804232804233,
+          "delta_mae": 11.983843537414966
+        },
+        {
+          "candidate": "八",
+          "mae": 14.435279667422524,
+          "delta_mae": 13.436318972033257
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 15.101190476190476,
+          "delta_mae": 14.10222978080121
+        },
+        {
+          "candidate": "密",
+          "mae": 15.66005291005291,
+          "delta_mae": 14.661092214663643
+        },
+        {
+          "candidate": "九",
+          "mae": 15.763038548752835,
+          "delta_mae": 14.764077853363569
+        },
+        {
+          "candidate": "是",
+          "mae": 18.360449735449734,
+          "delta_mae": 17.361489040060466
+        },
+        {
+          "candidate": "大",
+          "mae": 18.6218820861678,
+          "delta_mae": 17.622921390778533
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 2,
+      "reference_character": "密",
+      "baseline_local_mae": 1.1226379440665155,
+      "alternatives": [
+        {
+          "candidate": "码",
+          "mae": 8.689436885865458,
+          "delta_mae": 7.566798941798942
+        },
+        {
+          "candidate": "是",
+          "mae": 10.818121693121693,
+          "delta_mae": 9.695483749055178
+        },
+        {
+          "candidate": "三",
+          "mae": 11.848450491307634,
+          "delta_mae": 10.72581254724112
+        },
+        {
+          "candidate": "大",
+          "mae": 12.669784580498867,
+          "delta_mae": 11.547146636432352
+        },
+        {
+          "candidate": "九",
+          "mae": 13.720427059712774,
+          "delta_mae": 12.59778911564626
+        },
+        {
+          "candidate": "八",
+          "mae": 15.516250944822373,
+          "delta_mae": 14.393613000755858
+        },
+        {
+          "candidate": "二",
+          "mae": 16.703325774754347,
+          "delta_mae": 15.580687830687832
+        },
+        {
+          "candidate": "门",
+          "mae": 17.47855253212396,
+          "delta_mae": 16.355914588057445
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 26.797996976568406,
+          "delta_mae": 25.67535903250189
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 3,
+      "reference_character": "码",
+      "baseline_local_mae": 1.1434240362811792,
+      "alternatives": [
+        {
+          "candidate": "密",
+          "mae": 7.964096749811035,
+          "delta_mae": 6.820672713529856
+        },
+        {
+          "candidate": "三",
+          "mae": 10.897203325774754,
+          "delta_mae": 9.753779289493576
+        },
+        {
+          "candidate": "大",
+          "mae": 12.305933484504912,
+          "delta_mae": 11.162509448223734
+        },
+        {
+          "candidate": "九",
+          "mae": 12.353741496598639,
+          "delta_mae": 11.21031746031746
+        },
+        {
+          "candidate": "八",
+          "mae": 12.849584278155707,
+          "delta_mae": 11.706160241874528
+        },
+        {
+          "candidate": "门",
+          "mae": 13.410525321239607,
+          "delta_mae": 12.267101284958429
+        },
+        {
+          "candidate": "是",
+          "mae": 13.608654572940287,
+          "delta_mae": 12.465230536659108
+        },
+        {
+          "candidate": "二",
+          "mae": 15.398526077097506,
+          "delta_mae": 14.255102040816327
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 25.26369992441421,
+          "delta_mae": 24.120275888133033
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 4,
+      "reference_character": "是",
+      "baseline_local_mae": 1.0800264550264551,
+      "alternatives": [
+        {
+          "candidate": "密",
+          "mae": 8.272108843537415,
+          "delta_mae": 7.19208238851096
+        },
+        {
+          "candidate": "码",
+          "mae": 11.987244897959183,
+          "delta_mae": 10.907218442932727
+        },
+        {
+          "candidate": "大",
+          "mae": 12.331538170823885,
+          "delta_mae": 11.25151171579743
+        },
+        {
+          "candidate": "九",
+          "mae": 12.776360544217686,
+          "delta_mae": 11.69633408919123
+        },
+        {
+          "candidate": "三",
+          "mae": 13.49395313681028,
+          "delta_mae": 12.413926681783824
+        },
+        {
+          "candidate": "八",
+          "mae": 16.541666666666668,
+          "delta_mae": 15.461640211640212
+        },
+        {
+          "candidate": "二",
+          "mae": 18.862717309145882,
+          "delta_mae": 17.782690854119426
+        },
+        {
+          "candidate": "门",
+          "mae": 20.534202569916857,
+          "delta_mae": 19.4541761148904
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 28.332955404383977,
+          "delta_mae": 27.25292894935752
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 5,
+      "reference_character": "八",
+      "baseline_local_mae": 1.051681783824641,
+      "alternatives": [
+        {
+          "candidate": "九",
+          "mae": 7.582010582010582,
+          "delta_mae": 6.530328798185941
+        },
+        {
+          "candidate": "大",
+          "mae": 9.015778533635677,
+          "delta_mae": 7.964096749811036
+        },
+        {
+          "candidate": "三",
+          "mae": 9.226568405139833,
+          "delta_mae": 8.174886621315192
+        },
+        {
+          "candidate": "二",
+          "mae": 11.33087679516251,
+          "delta_mae": 10.279195011337869
+        },
+        {
+          "candidate": "门",
+          "mae": 12.15239984882842,
+          "delta_mae": 11.100718065003779
+        },
+        {
+          "candidate": "码",
+          "mae": 13.237150415721844,
+          "delta_mae": 12.185468631897203
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 13.475056689342404,
+          "delta_mae": 12.423374905517763
+        },
+        {
+          "candidate": "密",
+          "mae": 16.183956916099774,
+          "delta_mae": 15.132275132275133
+        },
+        {
+          "candidate": "是",
+          "mae": 16.977418745275887,
+          "delta_mae": 15.925736961451246
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 6,
+      "reference_character": "三",
+      "baseline_local_mae": 0.8821806500377929,
+      "alternatives": [
+        {
+          "candidate": "门",
+          "mae": 8.852324263038549,
+          "delta_mae": 7.970143613000756
+        },
+        {
+          "candidate": "二",
+          "mae": 9.377551020408163,
+          "delta_mae": 8.49537037037037
+        },
+        {
+          "candidate": "八",
+          "mae": 10.309618291761149,
+          "delta_mae": 9.427437641723357
+        },
+        {
+          "candidate": "码",
+          "mae": 11.07927059712774,
+          "delta_mae": 10.197089947089948
+        },
+        {
+          "candidate": "密",
+          "mae": 11.12821239606954,
+          "delta_mae": 10.246031746031747
+        },
+        {
+          "candidate": "大",
+          "mae": 11.292044595616025,
+          "delta_mae": 10.409863945578232
+        },
+        {
+          "candidate": "九",
+          "mae": 11.857615268329553,
+          "delta_mae": 10.97543461829176
+        },
+        {
+          "candidate": "是",
+          "mae": 12.946334089191232,
+          "delta_mae": 12.06415343915344
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 16.786848072562357,
+          "delta_mae": 15.904667422524565
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 7,
+      "reference_character": "九",
+      "baseline_local_mae": 1.1075207860922147,
+      "alternatives": [
+        {
+          "candidate": "八",
+          "mae": 7.134353741496598,
+          "delta_mae": 6.026832955404384
+        },
+        {
+          "candidate": "大",
+          "mae": 7.3003590325018894,
+          "delta_mae": 6.192838246409675
+        },
+        {
+          "candidate": "三",
+          "mae": 10.925925925925926,
+          "delta_mae": 9.818405139833711
+        },
+        {
+          "candidate": "码",
+          "mae": 11.163832199546485,
+          "delta_mae": 10.05631141345427
+        },
+        {
+          "candidate": "门",
+          "mae": 12.205215419501133,
+          "delta_mae": 11.097694633408919
+        },
+        {
+          "candidate": "是",
+          "mae": 12.554705215419501,
+          "delta_mae": 11.447184429327287
+        },
+        {
+          "candidate": "密",
+          "mae": 12.912414965986395,
+          "delta_mae": 11.80489417989418
+        },
+        {
+          "candidate": "二",
+          "mae": 14.223733938019652,
+          "delta_mae": 13.116213151927438
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 16.458238851095995,
+          "delta_mae": 15.35071806500378
+        }
+      ]
+    },
+    {
+      "image": "chat_02",
+      "position": 8,
+      "reference_character": "二",
+      "baseline_local_mae": 0.8117913832199547,
+      "alternatives": [
+        {
+          "candidate": "三",
+          "mae": 9.264644746787605,
+          "delta_mae": 8.45285336356765
+        },
+        {
+          "candidate": "门",
+          "mae": 9.829554043839758,
+          "delta_mae": 9.017762660619804
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 11.636810279667422,
+          "delta_mae": 10.825018896447467
+        },
+        {
+          "candidate": "八",
+          "mae": 12.584467120181406,
+          "delta_mae": 11.772675736961451
+        },
+        {
+          "candidate": "大",
+          "mae": 14.648242630385488,
+          "delta_mae": 13.836451247165533
+        },
+        {
+          "candidate": "九",
+          "mae": 14.980725623582767,
+          "delta_mae": 14.168934240362812
+        },
+        {
+          "candidate": "码",
+          "mae": 15.438303099017384,
+          "delta_mae": 14.62651171579743
+        },
+        {
+          "candidate": "密",
+          "mae": 16.464474678760393,
+          "delta_mae": 15.652683295540438
+        },
+        {
+          "candidate": "是",
+          "mae": 17.73828420256992,
+          "delta_mae": 16.926492819349964
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 0,
+      "reference_character": "訂",
+      "baseline_local_mae": 1.6729969765684052,
+      "alternatives": [
+        {
+          "candidate": "位",
+          "mae": 2.9762849584278155,
+          "delta_mae": 1.3032879818594103
+        },
+        {
+          "candidate": "四",
+          "mae": 4.650793650793651,
+          "delta_mae": 2.977796674225246
+        },
+        {
+          "candidate": "代",
+          "mae": 4.871409674981104,
+          "delta_mae": 3.1984126984126986
+        },
+        {
+          "candidate": "八",
+          "mae": 4.907501889644747,
+          "delta_mae": 3.234504913076342
+        },
+        {
+          "candidate": "六",
+          "mae": 4.924697656840514,
+          "delta_mae": 3.2517006802721085
+        },
+        {
+          "candidate": "五",
+          "mae": 4.952664399092971,
+          "delta_mae": 3.2796674225245654
+        },
+        {
+          "candidate": "是",
+          "mae": 5.116307634164777,
+          "delta_mae": 3.4433106575963714
+        },
+        {
+          "candidate": "號",
+          "mae": 5.464663643235072,
+          "delta_mae": 3.791666666666667
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 8.946995464852607,
+          "delta_mae": 7.273998488284202
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 1,
+      "reference_character": "位",
+      "baseline_local_mae": 1.7349773242630386,
+      "alternatives": [
+        {
+          "candidate": "訂",
+          "mae": 3.0416666666666665,
+          "delta_mae": 1.3066893424036279
+        },
+        {
+          "candidate": "代",
+          "mae": 3.685090702947846,
+          "delta_mae": 1.9501133786848073
+        },
+        {
+          "candidate": "五",
+          "mae": 4.472316704459562,
+          "delta_mae": 2.7373393801965236
+        },
+        {
+          "candidate": "四",
+          "mae": 4.7881708238851095,
+          "delta_mae": 3.053193499622071
+        },
+        {
+          "candidate": "六",
+          "mae": 4.792517006802721,
+          "delta_mae": 3.057539682539683
+        },
+        {
+          "candidate": "號",
+          "mae": 4.943688586545729,
+          "delta_mae": 3.2087112622826908
+        },
+        {
+          "candidate": "是",
+          "mae": 5.2577475434618295,
+          "delta_mae": 3.522770219198791
+        },
+        {
+          "candidate": "八",
+          "mae": 5.523904006046863,
+          "delta_mae": 3.788926681783825
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 9.488189720332578,
+          "delta_mae": 7.753212396069539
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 2,
+      "reference_character": "代",
+      "baseline_local_mae": 1.7988473167044596,
+      "alternatives": [
+        {
+          "candidate": "位",
+          "mae": 4.026832955404384,
+          "delta_mae": 2.2279856386999244
+        },
+        {
+          "candidate": "六",
+          "mae": 4.342498110355253,
+          "delta_mae": 2.5436507936507935
+        },
+        {
+          "candidate": "八",
+          "mae": 4.642762660619804,
+          "delta_mae": 2.843915343915344
+        },
+        {
+          "candidate": "訂",
+          "mae": 4.785997732426304,
+          "delta_mae": 2.9871504157218443
+        },
+        {
+          "candidate": "四",
+          "mae": 4.955026455026455,
+          "delta_mae": 3.1561791383219955
+        },
+        {
+          "candidate": "五",
+          "mae": 5.310846560846561,
+          "delta_mae": 3.5119992441421015
+        },
+        {
+          "candidate": "號",
+          "mae": 5.377739984882842,
+          "delta_mae": 3.5788926681783826
+        },
+        {
+          "candidate": "是",
+          "mae": 6.235071806500378,
+          "delta_mae": 4.436224489795919
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 9.027305366591081,
+          "delta_mae": 7.228458049886622
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 3,
+      "reference_character": "號",
+      "baseline_local_mae": 1.7659674981103552,
+      "alternatives": [
+        {
+          "candidate": "四",
+          "mae": 4.391628873771731,
+          "delta_mae": 2.625661375661376
+        },
+        {
+          "candidate": "五",
+          "mae": 4.4283824640967495,
+          "delta_mae": 2.662414965986394
+        },
+        {
+          "candidate": "代",
+          "mae": 4.63869992441421,
+          "delta_mae": 2.8727324263038545
+        },
+        {
+          "candidate": "位",
+          "mae": 4.772675736961451,
+          "delta_mae": 3.006708238851096
+        },
+        {
+          "candidate": "是",
+          "mae": 5.382464096749811,
+          "delta_mae": 3.616496598639456
+        },
+        {
+          "candidate": "訂",
+          "mae": 5.517857142857143,
+          "delta_mae": 3.7518896447467878
+        },
+        {
+          "candidate": "六",
+          "mae": 7.023431594860166,
+          "delta_mae": 5.2574640967498105
+        },
+        {
+          "candidate": "八",
+          "mae": 7.736866969009826,
+          "delta_mae": 5.970899470899471
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 12.34778911564626,
+          "delta_mae": 10.581821617535905
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 4,
+      "reference_character": "是",
+      "baseline_local_mae": 1.7696523053665911,
+      "alternatives": [
+        {
+          "candidate": "位",
+          "mae": 4.679988662131519,
+          "delta_mae": 2.910336356764928
+        },
+        {
+          "candidate": "五",
+          "mae": 4.707388510959939,
+          "delta_mae": 2.937736205593348
+        },
+        {
+          "candidate": "號",
+          "mae": 4.983371126228269,
+          "delta_mae": 3.2137188208616774
+        },
+        {
+          "candidate": "四",
+          "mae": 5.159391534391534,
+          "delta_mae": 3.3897392290249426
+        },
+        {
+          "candidate": "代",
+          "mae": 5.337585034013605,
+          "delta_mae": 3.5679327286470137
+        },
+        {
+          "candidate": "訂",
+          "mae": 5.796579743008315,
+          "delta_mae": 4.0269274376417235
+        },
+        {
+          "candidate": "六",
+          "mae": 7.110544217687075,
+          "delta_mae": 5.340891912320483
+        },
+        {
+          "candidate": "八",
+          "mae": 7.545445956160242,
+          "delta_mae": 5.77579365079365
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 12.261432350718065,
+          "delta_mae": 10.491780045351474
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 5,
+      "reference_character": "六",
+      "baseline_local_mae": 1.7742819349962207,
+      "alternatives": [
+        {
+          "candidate": "八",
+          "mae": 2.860355253212396,
+          "delta_mae": 1.0860733182161755
+        },
+        {
+          "candidate": "代",
+          "mae": 4.162226001511716,
+          "delta_mae": 2.387944066515495
+        },
+        {
+          "candidate": "五",
+          "mae": 4.425453514739229,
+          "delta_mae": 2.6511715797430084
+        },
+        {
+          "candidate": "訂",
+          "mae": 5.297996976568405,
+          "delta_mae": 3.5237150415721845
+        },
+        {
+          "candidate": "位",
+          "mae": 5.46192365835223,
+          "delta_mae": 3.6876417233560095
+        },
+        {
+          "candidate": "四",
+          "mae": 6.12509448223734,
+          "delta_mae": 4.350812547241119
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 6.801114890400605,
+          "delta_mae": 5.026832955404384
+        },
+        {
+          "candidate": "號",
+          "mae": 6.95124716553288,
+          "delta_mae": 5.176965230536659
+        },
+        {
+          "candidate": "是",
+          "mae": 6.960506424792139,
+          "delta_mae": 5.186224489795919
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 6,
+      "reference_character": "四",
+      "baseline_local_mae": 1.7381897203325776,
+      "alternatives": [
+        {
+          "candidate": "號",
+          "mae": 3.1626039304610734,
+          "delta_mae": 1.4244142101284958
+        },
+        {
+          "candidate": "五",
+          "mae": 3.740268329554044,
+          "delta_mae": 2.002078609221466
+        },
+        {
+          "candidate": "是",
+          "mae": 4.016156462585034,
+          "delta_mae": 2.277966742252456
+        },
+        {
+          "candidate": "位",
+          "mae": 4.715986394557823,
+          "delta_mae": 2.977796674225245
+        },
+        {
+          "candidate": "代",
+          "mae": 4.828325774754346,
+          "delta_mae": 3.0901360544217686
+        },
+        {
+          "candidate": "訂",
+          "mae": 5.426209372637944,
+          "delta_mae": 3.688019652305366
+        },
+        {
+          "candidate": "六",
+          "mae": 6.331821617535903,
+          "delta_mae": 4.593631897203325
+        },
+        {
+          "candidate": "八",
+          "mae": 6.874055177626606,
+          "delta_mae": 5.135865457294028
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 11.635298563869993,
+          "delta_mae": 9.897108843537415
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 7,
+      "reference_character": "五",
+      "baseline_local_mae": 1.6073318216175358,
+      "alternatives": [
+        {
+          "candidate": "位",
+          "mae": 2.5269274376417235,
+          "delta_mae": 0.9195956160241876
+        },
+        {
+          "candidate": "四",
+          "mae": 3.569633408919123,
+          "delta_mae": 1.9623015873015872
+        },
+        {
+          "candidate": "代",
+          "mae": 3.5949546485260773,
+          "delta_mae": 1.9876228269085414
+        },
+        {
+          "candidate": "六",
+          "mae": 3.9680650037792895,
+          "delta_mae": 2.360733182161754
+        },
+        {
+          "candidate": "訂",
+          "mae": 4.029856386999244,
+          "delta_mae": 2.422524565381708
+        },
+        {
+          "candidate": "號",
+          "mae": 4.385015117157974,
+          "delta_mae": 2.777683295540438
+        },
+        {
+          "candidate": "是",
+          "mae": 4.390778533635676,
+          "delta_mae": 2.78344671201814
+        },
+        {
+          "candidate": "八",
+          "mae": 4.414493575207861,
+          "delta_mae": 2.807161753590325
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 9.430650037792894,
+          "delta_mae": 7.823318216175358
+        }
+      ]
+    },
+    {
+      "image": "chat_05",
+      "position": 8,
+      "reference_character": "八",
+      "baseline_local_mae": 1.7262849584278155,
+      "alternatives": [
+        {
+          "candidate": "六",
+          "mae": 2.4741118669690096,
+          "delta_mae": 0.7478269085411942
+        },
+        {
+          "candidate": "五",
+          "mae": 4.387849584278156,
+          "delta_mae": 2.6615646258503403
+        },
+        {
+          "candidate": "位",
+          "mae": 4.758597883597884,
+          "delta_mae": 3.0323129251700682
+        },
+        {
+          "candidate": "代",
+          "mae": 4.777305366591081,
+          "delta_mae": 3.0510204081632657
+        },
+        {
+          "candidate": "訂",
+          "mae": 5.457671957671957,
+          "delta_mae": 3.7313869992441417
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 6.285241874527589,
+          "delta_mae": 4.558956916099774
+        },
+        {
+          "candidate": "四",
+          "mae": 6.494520030234316,
+          "delta_mae": 4.768235071806501
+        },
+        {
+          "candidate": "是",
+          "mae": 7.116307634164777,
+          "delta_mae": 5.390022675736962
+        },
+        {
+          "candidate": "號",
+          "mae": 7.4657974300831444,
+          "delta_mae": 5.739512471655329
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 0,
+      "reference_character": "週",
+      "baseline_local_mae": 0.9287603930461074,
+      "alternatives": [
+        {
+          "candidate": "審",
+          "mae": 8.053099017384731,
+          "delta_mae": 7.124338624338624
+        },
+        {
+          "candidate": "評",
+          "mae": 9.174130763416478,
+          "delta_mae": 8.24537037037037
+        },
+        {
+          "candidate": "四",
+          "mae": 9.434807256235828,
+          "delta_mae": 8.50604686318972
+        },
+        {
+          "candidate": "點",
+          "mae": 11.33550642479214,
+          "delta_mae": 10.406746031746032
+        },
+        {
+          "candidate": "三",
+          "mae": 14.037603930461072,
+          "delta_mae": 13.108843537414964
+        },
+        {
+          "candidate": "午",
+          "mae": 15.694916855631142,
+          "delta_mae": 14.766156462585034
+        },
+        {
+          "candidate": "下",
+          "mae": 17.046390778533635,
+          "delta_mae": 16.117630385487526
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 29.172902494331066,
+          "delta_mae": 28.244142101284957
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 1,
+      "reference_character": "四",
+      "baseline_local_mae": 0.998771730914588,
+      "alternatives": [
+        {
+          "candidate": "評",
+          "mae": 7.224584278155707,
+          "delta_mae": 6.2258125472411185
+        },
+        {
+          "candidate": "週",
+          "mae": 10.140778533635677,
+          "delta_mae": 9.142006802721088
+        },
+        {
+          "candidate": "三",
+          "mae": 10.471749811035526,
+          "delta_mae": 9.472978080120939
+        },
+        {
+          "candidate": "點",
+          "mae": 10.84901738473167,
+          "delta_mae": 9.850245653817083
+        },
+        {
+          "candidate": "午",
+          "mae": 11.930933484504912,
+          "delta_mae": 10.932161753590325
+        },
+        {
+          "candidate": "下",
+          "mae": 13.633975812547241,
+          "delta_mae": 12.635204081632654
+        },
+        {
+          "candidate": "審",
+          "mae": 14.2224111866969,
+          "delta_mae": 13.223639455782312
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 26.943972033257747,
+          "delta_mae": 25.94520030234316
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 2,
+      "reference_character": "下",
+      "baseline_local_mae": 0.9650415721844293,
+      "alternatives": [
+        {
+          "candidate": "三",
+          "mae": 6.575396825396825,
+          "delta_mae": 5.610355253212396
+        },
+        {
+          "candidate": "午",
+          "mae": 8.520313681027966,
+          "delta_mae": 7.555272108843537
+        },
+        {
+          "candidate": "評",
+          "mae": 11.312736205593348,
+          "delta_mae": 10.347694633408919
+        },
+        {
+          "candidate": "四",
+          "mae": 13.61432350718065,
+          "delta_mae": 12.649281934996221
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 14.736583522297808,
+          "delta_mae": 13.77154195011338
+        },
+        {
+          "candidate": "週",
+          "mae": 16.465891912320483,
+          "delta_mae": 15.500850340136054
+        },
+        {
+          "candidate": "點",
+          "mae": 17.648809523809526,
+          "delta_mae": 16.683767951625097
+        },
+        {
+          "candidate": "審",
+          "mae": 19.320294784580497,
+          "delta_mae": 18.355253212396068
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 3,
+      "reference_character": "午",
+      "baseline_local_mae": 0.8425925925925926,
+      "alternatives": [
+        {
+          "candidate": "三",
+          "mae": 7.663454270597128,
+          "delta_mae": 6.820861678004535
+        },
+        {
+          "candidate": "評",
+          "mae": 8.964191232048375,
+          "delta_mae": 8.121598639455783
+        },
+        {
+          "candidate": "下",
+          "mae": 9.040343915343914,
+          "delta_mae": 8.197751322751323
+        },
+        {
+          "candidate": "四",
+          "mae": 13.058767951625095,
+          "delta_mae": 12.216175359032501
+        },
+        {
+          "candidate": "週",
+          "mae": 14.708616780045352,
+          "delta_mae": 13.866024187452759
+        },
+        {
+          "candidate": "點",
+          "mae": 15.410714285714286,
+          "delta_mae": 14.568121693121693
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 16.67668178382464,
+          "delta_mae": 15.83408919123205
+        },
+        {
+          "candidate": "審",
+          "mae": 18.378590325018898,
+          "delta_mae": 17.535997732426306
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 4,
+      "reference_character": "三",
+      "baseline_local_mae": 0.7801398337112623,
+      "alternatives": [
+        {
+          "candidate": "下",
+          "mae": 5.834183673469388,
+          "delta_mae": 5.054043839758126
+        },
+        {
+          "candidate": "午",
+          "mae": 7.044690098261527,
+          "delta_mae": 6.264550264550265
+        },
+        {
+          "candidate": "評",
+          "mae": 9.262755102040817,
+          "delta_mae": 8.482615268329555
+        },
+        {
+          "candidate": "四",
+          "mae": 10.584183673469388,
+          "delta_mae": 9.804043839758126
+        },
+        {
+          "candidate": "週",
+          "mae": 13.719198790627361,
+          "delta_mae": 12.9390589569161
+        },
+        {
+          "candidate": "點",
+          "mae": 15.793367346938776,
+          "delta_mae": 15.013227513227514
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 16.703609221466365,
+          "delta_mae": 15.923469387755103
+        },
+        {
+          "candidate": "審",
+          "mae": 17.642573696145124,
+          "delta_mae": 16.86243386243386
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 5,
+      "reference_character": "點",
+      "baseline_local_mae": 1.0454459561602418,
+      "alternatives": [
+        {
+          "candidate": "評",
+          "mae": 9.045634920634921,
+          "delta_mae": 8.00018896447468
+        },
+        {
+          "candidate": "週",
+          "mae": 9.064814814814815,
+          "delta_mae": 8.019368858654573
+        },
+        {
+          "candidate": "審",
+          "mae": 10.029100529100528,
+          "delta_mae": 8.983654572940287
+        },
+        {
+          "candidate": "四",
+          "mae": 10.455498866213151,
+          "delta_mae": 9.41005291005291
+        },
+        {
+          "candidate": "午",
+          "mae": 14.185374149659864,
+          "delta_mae": 13.139928193499623
+        },
+        {
+          "candidate": "三",
+          "mae": 15.330309901738474,
+          "delta_mae": 14.284863945578232
+        },
+        {
+          "candidate": "下",
+          "mae": 18.547146636432352,
+          "delta_mae": 17.50170068027211
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 27.930366591080876,
+          "delta_mae": 26.884920634920633
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 6,
+      "reference_character": "評",
+      "baseline_local_mae": 0.9739229024943311,
+      "alternatives": [
+        {
+          "candidate": "週",
+          "mae": 7.921863189720333,
+          "delta_mae": 6.947940287226002
+        },
+        {
+          "candidate": "午",
+          "mae": 8.101946334089192,
+          "delta_mae": 7.128023431594861
+        },
+        {
+          "candidate": "四",
+          "mae": 9.029761904761905,
+          "delta_mae": 8.055839002267573
+        },
+        {
+          "candidate": "點",
+          "mae": 9.601001511715797,
+          "delta_mae": 8.627078609221465
+        },
+        {
+          "candidate": "三",
+          "mae": 9.63104686318972,
+          "delta_mae": 8.657123960695388
+        },
+        {
+          "candidate": "審",
+          "mae": 10.304421768707483,
+          "delta_mae": 9.330498866213151
+        },
+        {
+          "candidate": "下",
+          "mae": 11.911281179138323,
+          "delta_mae": 10.937358276643991
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 24.31585411942555,
+          "delta_mae": 23.34193121693122
+        }
+      ]
+    },
+    {
+      "image": "chat_06",
+      "position": 7,
+      "reference_character": "審",
+      "baseline_local_mae": 0.8143424036281179,
+      "alternatives": [
+        {
+          "candidate": "週",
+          "mae": 6.495653817082388,
+          "delta_mae": 5.681311413454271
+        },
+        {
+          "candidate": "四",
+          "mae": 8.759448223733939,
+          "delta_mae": 7.945105820105821
+        },
+        {
+          "candidate": "點",
+          "mae": 9.366024187452759,
+          "delta_mae": 8.551681783824641
+        },
+        {
+          "candidate": "評",
+          "mae": 10.031179138321995,
+          "delta_mae": 9.216836734693878
+        },
+        {
+          "candidate": "午",
+          "mae": 15.94501133786848,
+          "delta_mae": 15.130668934240363
+        },
+        {
+          "candidate": "三",
+          "mae": 16.176114890400605,
+          "delta_mae": 15.361772486772487
+        },
+        {
+          "candidate": "下",
+          "mae": 19.11706349206349,
+          "delta_mae": 18.302721088435373
+        },
+        {
+          "candidate": "<blank cell>",
+          "mae": 31.790343915343914,
+          "delta_mae": 30.976001511715797
+        }
+      ]
+    }
+  ]
+}

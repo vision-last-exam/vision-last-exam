@@ -1,0 +1,22 @@
+{
+  "task_id": "forensics-chat-mosaic-multi-001",
+  "source_platform": "synthetic_render",
+  "source_id": "chat_mosaic_multi_synthetic_001",
+  "source": "Original synthetic chat screenshots rendered locally with soloshow-labs/chat-screenshot-generator (MIT), then one bubble per image block-averaged (block 11 px, random grid offset) and JPEG-compressed",
+  "min_correct": 6,
+  "total_images": 6,
+  "scoring": {
+    "mode": "binary_exact_match",
+    "normalization": "strip leading/trailing whitespace only",
+    "case_sensitive": true,
+    "simplified_traditional_merged": false
+  },
+  "answers": {
+    "chat_01": "七点半在东门集合",
+    "chat_02": "大门密码是八三九二",
+    "chat_03": "Roll back to v2.4.1",
+    "chat_04": "Terminal 2 Gate B14",
+    "chat_05": "訂位代號是六四五八",
+    "chat_06": "週四下午三點評審"
+  }
+}
