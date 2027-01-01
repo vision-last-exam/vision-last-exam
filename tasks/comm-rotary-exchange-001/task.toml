@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/comm-rotary-exchange-001"
+version = "0.1.0"
+description = "Recover the switching history of a three-bank line test from optical scans and direct sound of a rotary dial."
+keywords = ["vle", "pulse dialing", "telephony", "electro-optics", "system identification"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+video_resolution = "420x400"
+video_fps = 30
+video_duration_sec = 12.0
+audio_removed = false
+face_policy = "strict_zero_face"
+source_platform = "Wikimedia Commons + controlled electro-optical replay"
+source_id = "File:Rotary Dial, Dialing Back with LEDs.ogv"
+source_license = "CC-BY-3.0"
+reward_rule = "Exact match on all four return logs, including every opening and closing switch in bank order."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

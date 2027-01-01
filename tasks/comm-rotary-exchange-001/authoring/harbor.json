@@ -1,0 +1,67 @@
+{
+  "harbor": "0.31.0",
+  "engine": "rootless Docker",
+  "command": "harbor run -p tasks/comm-rotary-exchange-001 --agent <agent> --cpus ignore --jobs-dir <jobs> --job-name <job>",
+  "memory_mb": 4096,
+  "independent_network_none_input_hashes": {
+    "dial.mkv": "d80f4e6f270bbfefadf8a3371c4e07d9dbb7b2973040a4ecd4bececf8559797c"
+  },
+  "task_files_sha256": {
+    "NOTICE": "d5277616df07e8ffc78b411fbf94c74ffe25c1dfd3fca1e676b68ed6cc826cd5",
+    "environment/Dockerfile": "51f4e32cd301aa5153e2320e3a4c6c643f7d5a9fabc07b571a2fd6bd65e7c379",
+    "environment/assets/dial.mkv": "d80f4e6f270bbfefadf8a3371c4e07d9dbb7b2973040a4ecd4bececf8559797c",
+    "instruction.md": "96d71cb0d6539669913fadb157ba192fc1c38c43ea05c1b120cf38d3acdd70b4",
+    "solution/recover.py": "70e19dd2aa02226d371c0007c0a56219d9fa3ec3f20f0fcd0fe9725c259acb3a",
+    "solution/solve.sh": "24f50c7ef18ff476dc03a51804d7e62d16f94a1e2d344d664dc52fcac68fadb4",
+    "task.toml": "42364e1f1548ddc3c2a1384e6c180450041496208887e76cb4c236db730c4e95",
+    "tests/evaluate.py": "0d29bd78225cb5704262505e3609946148c2ff3f0f1caae38830a5f570b5b37b",
+    "tests/gt.json": "85b4b743d9b02d8452c0f05a15e6d6f5f226b7bd072fabdbf2c71792b021ff53",
+    "tests/test.sh": "ec06904ff15e5d151c777fd2b5b488033bcf021f92d81bd3d7f5fab83f8e8dcc"
+  },
+  "jobs": [
+    {
+      "job": "nop-clock1",
+      "agent": "nop",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "a9a4f89a0d9d9429031bc8d3e300ec1374997bdbfd72d1e6d826b8a717b570fc",
+      "skipped_os_check": true,
+      "optional_download_failed": true
+    },
+    {
+      "job": "nop-clock2",
+      "agent": "nop",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "a9a4f89a0d9d9429031bc8d3e300ec1374997bdbfd72d1e6d826b8a717b570fc",
+      "skipped_os_check": true,
+      "optional_download_failed": true
+    },
+    {
+      "job": "oracle-clock1",
+      "agent": "oracle",
+      "mean": 1.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "4462ca8bfb0e33cf76872f595678caa745ffd9e07c2eb8fd7bb3423970d26f35",
+      "skipped_os_check": true,
+      "optional_download_failed": false
+    },
+    {
+      "job": "oracle-clock2",
+      "agent": "oracle",
+      "mean": 1.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "4462ca8bfb0e33cf76872f595678caa745ffd9e07c2eb8fd7bb3423970d26f35",
+      "skipped_os_check": true,
+      "optional_download_failed": false
+    }
+  ]
+}

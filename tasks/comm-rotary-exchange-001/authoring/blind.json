@@ -1,0 +1,197 @@
+{
+  "model": "OpenAI GPT-6 family (Codex), default effort, no specific API tier asserted",
+  "harness": "Fresh-context coding agents. Remote Python inside network-disabled bubblewrap, isolated writable workspace, NumPy, SciPy, PyAV and Pillow. Instructions supplied separately. No search or external models. The outer controller used SSH.",
+  "web_search": 0,
+  "scope": "Three new runs per variant. Earlier variants are development data. No pooled success-rate estimate.",
+  "development": [
+    {
+      "variant": "signed displacement",
+      "trials": [
+        1,
+        2,
+        3
+      ],
+      "full_matches": 3,
+      "switches_each": 54
+    },
+    {
+      "variant": "rectified displacement",
+      "trials": [
+        4,
+        5,
+        6
+      ],
+      "full_matches": 3,
+      "switches_each": 54
+    },
+    {
+      "variant": "dark port",
+      "trials": [
+        7,
+        8,
+        9
+      ],
+      "full_matches": 3,
+      "switches_each": 54
+    },
+    {
+      "variant": "block latency",
+      "trials": [
+        10,
+        11,
+        12
+      ],
+      "full_matches": 3,
+      "switches_each": 54
+    },
+    {
+      "variant": "three banks and unequal gains",
+      "trials": [
+        13,
+        14,
+        15
+      ],
+      "full_matches": 3,
+      "switches_each": 162
+    },
+    {
+      "variant": "floating reference",
+      "trials": [
+        16,
+        17,
+        18
+      ],
+      "full_matches": 3,
+      "switches_each": 162
+    },
+    {
+      "variant": "25 rows per block",
+      "trials": [
+        19,
+        20,
+        21
+      ],
+      "full_matches": 3,
+      "switches_each": 162
+    },
+    {
+      "variant": "64 possible delays",
+      "trials": [
+        22,
+        23,
+        24
+      ],
+      "full_matches": 3,
+      "switches_each": 162
+    },
+    {
+      "variant": "unknown wiring, before replay clock correction",
+      "trials": [
+        25,
+        26,
+        27
+      ],
+      "full_matches": 3,
+      "switches_each": 162
+    }
+  ],
+  "submission": {
+    "media_sha256": "d80f4e6f270bbfefadf8a3371c4e07d9dbb7b2973040a4ecd4bececf8559797c",
+    "prompt_sha256": "96d71cb0d6539669913fadb157ba192fc1c38c43ea05c1b120cf38d3acdd70b4",
+    "items": {
+      "switches": 162,
+      "edges": 54,
+      "pulses": 27,
+      "returns": 4
+    },
+    "runs": [
+      {
+        "trial": 28,
+        "answer_sha256": "aa39f37d19daf5c54b0d2f85fbb4dc9a68bdc6518344f823bde419fcfd7ac988",
+        "reward": 1,
+        "valid_format": true,
+        "continuous_score": 1.0,
+        "correct_switches": 162,
+        "correct_edges": 54,
+        "correct_pulses": 27,
+        "correct_returns": 4,
+        "by_return": [
+          {
+            "switches": 30,
+            "of": 30
+          },
+          {
+            "switches": 18,
+            "of": 18
+          },
+          {
+            "switches": 60,
+            "of": 60
+          },
+          {
+            "switches": 54,
+            "of": 54
+          }
+        ]
+      },
+      {
+        "trial": 29,
+        "answer_sha256": "e1fe9949101557cb2569761f159051f855ad58b749503803ee29e8c3734f4baf",
+        "reward": 1,
+        "valid_format": true,
+        "continuous_score": 1.0,
+        "correct_switches": 162,
+        "correct_edges": 54,
+        "correct_pulses": 27,
+        "correct_returns": 4,
+        "by_return": [
+          {
+            "switches": 30,
+            "of": 30
+          },
+          {
+            "switches": 18,
+            "of": 18
+          },
+          {
+            "switches": 60,
+            "of": 60
+          },
+          {
+            "switches": 54,
+            "of": 54
+          }
+        ]
+      },
+      {
+        "trial": 30,
+        "answer_sha256": "35b1aa990c3d65f97599b839662bea72c010fa9988ec3479604205de3aa426cb",
+        "reward": 0,
+        "valid_format": true,
+        "continuous_score": 0.04938271604938271,
+        "correct_switches": 8,
+        "correct_edges": 0,
+        "correct_pulses": 0,
+        "correct_returns": 0,
+        "by_return": [
+          {
+            "switches": 2,
+            "of": 30
+          },
+          {
+            "switches": 1,
+            "of": 18
+          },
+          {
+            "switches": 3,
+            "of": 60
+          },
+          {
+            "switches": 2,
+            "of": 54
+          }
+        ]
+      }
+    ]
+  }
+}
