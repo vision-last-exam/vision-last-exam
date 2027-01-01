@@ -1,0 +1,26 @@
+Textile photographs
+
+The Cleveland Museum of Art identifies these collection images as open access.
+Each work is titled Fragment with Inscription.
+
+A.jpg    1968.232    https://www.clevelandart.org/art/1968.232
+B.jpg    1982.17     https://www.clevelandart.org/art/1982.17
+C.jpg    1968.231    https://www.clevelandart.org/art/1968.231
+
+Museum policy    https://www.clevelandart.org/open-access
+CC0 1.0          https://creativecommons.org/publicdomain/zero/1.0/
+
+The photographs were renamed and stripped of JPEG application and comment
+segments. The decoded pixels were preserved. No museum endorsement is implied by
+this exercise. See authoring/SOURCE.md and authoring/provenance.json for the
+source and distributed file digests.
+
+Simulated measurements
+
+chenxz1111 generated the survey geometry, calibration errors, noisy readings
+and displaced samples for this benchmark. These simulated records make no
+claim about the physical condition of the objects. The original task tables
+footprint.csv, readings.csv and targets.csv are shared under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+Code, configuration and documentation follow the repository MIT license.

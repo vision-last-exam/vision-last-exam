@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-textile-register-001"
+version = "0.2.0"
+description = "Calibrate a shared two-head scanner, register unlabeled observations on historical textile plates and recover deformed survey grids."
+keywords = ["vle", "textile", "registration", "deformation", "partial-observations", "calibration", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Cleveland Museum of Art Open Access"
+source_id = "CMA-1968.232+1982.17+1968.231"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 3
+image_resolution = "3400x2748, 2888x3400, 3400x1819"
+reward_rule = "Binary reward 1 iff the 22 shared calibration values are correct and each of eight records has the exact plate ID, misplaced sample ID, intended grid indices, intended plate coordinates and three missing coordinate pairs. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,29 @@
+{
+  "A": {
+    "accession": "1968.232",
+    "original_sha256": "a46f50fe0c90aaf8268ae9e4c199d50b1437b2f50748b9930f052bfb0cccd851",
+    "asset_sha256": "686345b60189920a421e3b6d6ada1282649383d24649e76153f656acbeffbb94",
+    "dimensions": [
+      3400,
+      2748
+    ]
+  },
+  "B": {
+    "accession": "1982.17",
+    "original_sha256": "c8c78807e885407e0abac1a2fba813f6a90411e9853449d368282f43ea51fe70",
+    "asset_sha256": "8bff6b9066c6bc2f6010c9fb9fe5c9d6ba602b9e9c4ddc4a472e69bc879c9406",
+    "dimensions": [
+      2888,
+      3400
+    ]
+  },
+  "C": {
+    "accession": "1968.231",
+    "original_sha256": "4a4a72dcec4c3c276158c5f3609a479b91af67c3727bdd968b54942eff984d5d",
+    "asset_sha256": "91ecd520a363c8333597afc18139356fa45413d1e910faffcc9ce38026940c80",
+    "dimensions": [
+      3400,
+      1819
+    ]
+  }
+}
