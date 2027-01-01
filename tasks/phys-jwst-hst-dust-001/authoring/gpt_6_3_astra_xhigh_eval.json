@@ -1,0 +1,30 @@
+{
+  "task_id": "phys-jwst-hst-dust-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "elapsed_sec": 1500.0,
+  "timed_out": true,
+  "codex_exit_code": 124,
+  "command_executions": 123,
+  "usage": null,
+  "has_answer_json": false,
+  "reward": "0",
+  "report": {
+    "task": "phys-jwst-hst-dust-001",
+    "reward": 0,
+    "continuous_score": 0.0,
+    "pass_count": 0,
+    "parent_hits": 0,
+    "total_count": 0,
+    "is_valid_bijection": false,
+    "error": "Prediction file not found: /workspace_eval/phys-jwst-hst-dust-001/workspace/answer.json"
+  },
+  "prior_non_timeout_calibration_run": {
+    "note": "Earlier pre-CSPRNG build on the same 11 IC 5332 fields completed in 1325.5s (80 commands) with reward=0, 5/11 within tolerance (0.66 to 3.01 px, 0.01 to 0.07 deg), and 7/11 parent hits, confirming unambiguous physical solvability while remaining unsolved at strict binary grading.",
+    "pass_count": 5,
+    "parent_hits": 7,
+    "total_count": 11,
+    "reward": 0
+  }
+}

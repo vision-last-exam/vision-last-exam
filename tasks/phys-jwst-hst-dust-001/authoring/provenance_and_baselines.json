@@ -1,0 +1,215 @@
+{
+  "task_id": "phys-jwst-hst-dust-001",
+  "source_platform": "mast_hlsp",
+  "source_id": "MAST-HLSP-PHANGS-JWST-MIRI-F770W-and-PHANGS-HST-WFC3-F555W-IC5332",
+  "source_license": "Public Domain (NASA/ESA/CSA MAST HLSP)",
+  "n_refs": 2,
+  "n_blind": 11,
+  "fft_resampling_angle_mean_err_mod90_deg": 20.09,
+  "fft_resampling_angle_expected_random_deg": 22.5,
+  "references": {
+    "ref_01_query.png": {
+      "parent": "ref_01_parent.png",
+      "center_x": 101.18,
+      "center_y": 129.75,
+      "rotation_deg": 251.6,
+      "scale": 0.8168
+    },
+    "ref_02_query.png": {
+      "parent": "ref_02_parent.png",
+      "center_x": 132.77,
+      "center_y": 147.82,
+      "rotation_deg": 64.66,
+      "scale": 0.9534
+    }
+  },
+  "items": [
+    {
+      "query": "jwst_04.png",
+      "parent": "hst_01.png",
+      "meta": {
+        "id": "item_09",
+        "ra": 353.608297,
+        "dec": -36.088771,
+        "sub_ra": 353.607816,
+        "sub_dec": -36.089027,
+        "center_x": 144.26,
+        "center_y": 117.43,
+        "rotation_deg": 281.81,
+        "scale": 0.8511,
+        "diam_frac": 0.5875,
+        "fft_err90": 15.2
+      }
+    },
+    {
+      "query": "jwst_11.png",
+      "parent": "hst_02.png",
+      "meta": {
+        "id": "item_13",
+        "ra": 353.623235,
+        "dec": -36.111206,
+        "sub_ra": 353.62337,
+        "sub_dec": -36.11215,
+        "center_x": 123.59,
+        "center_y": 88.42,
+        "rotation_deg": 199.47,
+        "scale": 1.0199,
+        "diam_frac": 0.4902,
+        "fft_err90": 44.5
+      }
+    },
+    {
+      "query": "jwst_01.png",
+      "parent": "hst_03.png",
+      "meta": {
+        "id": "item_05",
+        "ra": 353.609362,
+        "dec": -36.095673,
+        "sub_ra": 353.609635,
+        "sub_dec": -36.095218,
+        "center_x": 118.69,
+        "center_y": 147.12,
+        "rotation_deg": 304.9,
+        "scale": 1.0445,
+        "diam_frac": 0.4787,
+        "fft_err90": 2.1
+      }
+    },
+    {
+      "query": "jwst_07.png",
+      "parent": "hst_04.png",
+      "meta": {
+        "id": "item_02",
+        "ra": 353.608291,
+        "dec": -36.102575,
+        "sub_ra": 353.608923,
+        "sub_dec": -36.102742,
+        "center_x": 106.83,
+        "center_y": 121.02,
+        "rotation_deg": 355.19,
+        "scale": 0.9843,
+        "diam_frac": 0.508,
+        "fft_err90": 30.2
+      }
+    },
+    {
+      "query": "jwst_03.png",
+      "parent": "hst_05.png",
+      "meta": {
+        "id": "item_11",
+        "ra": 353.601887,
+        "dec": -36.098259,
+        "sub_ra": 353.601276,
+        "sub_dec": -36.098618,
+        "center_x": 148.46,
+        "center_y": 113.08,
+        "rotation_deg": 180.51,
+        "scale": 0.9831,
+        "diam_frac": 0.5086,
+        "fft_err90": 38.5
+      }
+    },
+    {
+      "query": "jwst_09.png",
+      "parent": "hst_06.png",
+      "meta": {
+        "id": "item_10",
+        "ra": 353.605085,
+        "dec": -36.110338,
+        "sub_ra": 353.604794,
+        "sub_dec": -36.11149,
+        "center_x": 137.77,
+        "center_y": 79.63,
+        "rotation_deg": 358.09,
+        "scale": 1.043,
+        "diam_frac": 0.4794,
+        "fft_err90": 14.9
+      }
+    },
+    {
+      "query": "jwst_05.png",
+      "parent": "hst_07.png",
+      "meta": {
+        "id": "item_06",
+        "ra": 353.62217,
+        "dec": -36.104304,
+        "sub_ra": 353.62314,
+        "sub_dec": -36.103832,
+        "center_x": 95.43,
+        "center_y": 147.7,
+        "rotation_deg": 354.54,
+        "scale": 0.8216,
+        "diam_frac": 0.6086,
+        "fft_err90": 3.5
+      }
+    },
+    {
+      "query": "jwst_10.png",
+      "parent": "hst_08.png",
+      "meta": {
+        "id": "item_04",
+        "ra": 353.614695,
+        "dec": -36.10689,
+        "sub_ra": 353.615341,
+        "sub_dec": -36.106036,
+        "center_x": 106.31,
+        "center_y": 163.72,
+        "rotation_deg": 225.53,
+        "scale": 0.9679,
+        "diam_frac": 0.5166,
+        "fft_err90": 32.5
+      }
+    },
+    {
+      "query": "jwst_02.png",
+      "parent": "hst_09.png",
+      "meta": {
+        "id": "item_08",
+        "ra": 353.616837,
+        "dec": -36.093087,
+        "sub_ra": 353.617228,
+        "sub_dec": -36.092784,
+        "center_x": 114.81,
+        "center_y": 140.76,
+        "rotation_deg": 282.69,
+        "scale": 0.9393,
+        "diam_frac": 0.5323,
+        "fft_err90": 5.3
+      }
+    },
+    {
+      "query": "jwst_06.png",
+      "parent": "hst_10.png",
+      "meta": {
+        "id": "item_12",
+        "ra": 353.625379,
+        "dec": -36.090501,
+        "sub_ra": 353.626017,
+        "sub_dec": -36.091481,
+        "center_x": 106.39,
+        "center_y": 87.03,
+        "rotation_deg": 298.37,
+        "scale": 1.0013,
+        "diam_frac": 0.4993,
+        "fft_err90": 29.4
+      }
+    },
+    {
+      "query": "jwst_08.png",
+      "parent": "hst_11.png",
+      "meta": {
+        "id": "item_07",
+        "ra": 353.623241,
+        "dec": -36.097402,
+        "sub_ra": 353.622481,
+        "sub_dec": -36.098283,
+        "center_x": 153.64,
+        "center_y": 91.17,
+        "rotation_deg": 182.88,
+        "scale": 1.0494,
+        "diam_frac": 0.4765,
+        "fft_err90": 4.9
+      }
+    }
+  ]
+}
