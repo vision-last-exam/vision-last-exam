@@ -1,0 +1,14 @@
+Dataset Attribution and License Notice
+
+All 256 axial abdominal CT slice images in this task are derived from 16 anonymized clinical
+abdominal CT scans in the official validation split of the AMOS22 dataset:
+
+  Yuanfeng Ji, Haotian Bai, Jie Yang, Chongjian Ge, Ye Zhu, Ruimao Zhang, Zhen Li, Lingyan Zhang,
+  Wanling Ma, Xiang Wan, and Ping Luo.
+  "AMOS: A Large-Scale Abdominal Multi-Organ Benchmark for Versatile Medical Image Segmentation."
+  Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks Track, 2022.
+  arXiv:2206.08023 | https://amos22.grand-challenge.org/
+  Mirror used: https://huggingface.co/datasets/MedOtter/amos22-ct-dataset
+
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+All scans are anonymized abdominal CT volumes containing zero facial regions and zero protected health information.

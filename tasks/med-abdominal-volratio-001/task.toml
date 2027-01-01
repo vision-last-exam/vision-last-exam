@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-abdominal-volratio-001"
+version = "0.1.0"
+description = "Rank 16 clinical abdominal CT patients (mixed non-contrast and contrast-enhanced phases) strictly from smallest to largest 3D Spleen-to-Total-Kidney Volume Ratio via multi-slice Cavalieri volumetric integration"
+keywords = ["vle", "superhuman-vision", "medical", "ct", "abdominal", "volumetry", "spleen", "kidney", "ranking"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "huggingface_amos22"
+source_id = "MedOtter/amos22-ct-dataset (AMOS22 Ji et al. NeurIPS 2022, official valid split)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 256
+image_resolution = "384x384"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 16 abdominal CT patients are ranked in the exact ground-truth order of increasing 3D spleen-to-total-kidney volume ratio"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

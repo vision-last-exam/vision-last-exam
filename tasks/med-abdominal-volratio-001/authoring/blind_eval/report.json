@@ -1,0 +1,11 @@
+{
+  "task": "vle/med-abdominal-volratio-001",
+  "passed": false,
+  "reward": 0,
+  "valid_format": true,
+  "error": null,
+  "exact_position_matches": 10,
+  "total": 16,
+  "kendall_tau": 0.9,
+  "continuous_score": 0.95
+}
