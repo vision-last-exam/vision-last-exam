@@ -1,0 +1,173 @@
+{
+  "task_id": "med-pelvis-ct-mri-ortho-001",
+  "references": {
+    "ref_01_ct.png": {
+      "mri": "ref_01_mri.png",
+      "ct_coronal_y": 111.27,
+      "mri_axial_z": 158.34
+    },
+    "ref_02_ct.png": {
+      "mri": "ref_02_mri.png",
+      "ct_coronal_y": 107.48,
+      "mri_axial_z": 156.15
+    }
+  },
+  "items": [
+    {
+      "ct": "ct_01.png",
+      "mri": "mri_13.png",
+      "meta": {
+        "pat": "1PC032",
+        "s_ct": 0.7848,
+        "s_mr": 0.7654,
+        "ct_coronal_y": 96.76,
+        "mri_axial_z": 159.69,
+        "mri_mid_offset_px": 2.7
+      }
+    },
+    {
+      "ct": "ct_02.png",
+      "mri": "mri_04.png",
+      "meta": {
+        "pat": "1PC039",
+        "s_ct": 0.7948,
+        "s_mr": 0.7199,
+        "ct_coronal_y": 156.07,
+        "mri_axial_z": 144.34,
+        "mri_mid_offset_px": 12.7
+      }
+    },
+    {
+      "ct": "ct_03.png",
+      "mri": "mri_11.png",
+      "meta": {
+        "pat": "1PC045",
+        "s_ct": 0.6681,
+        "s_mr": 0.7193,
+        "ct_coronal_y": 105.03,
+        "mri_axial_z": 122.57,
+        "mri_mid_offset_px": 3.9
+      }
+    },
+    {
+      "ct": "ct_04.png",
+      "mri": "mri_06.png",
+      "meta": {
+        "pat": "1PC078",
+        "s_ct": 0.6339,
+        "s_mr": 0.7777,
+        "ct_coronal_y": 131.13,
+        "mri_axial_z": 110.12,
+        "mri_mid_offset_px": 13.9
+      }
+    },
+    {
+      "ct": "ct_05.png",
+      "mri": "mri_01.png",
+      "meta": {
+        "pat": "1PC018",
+        "s_ct": 0.6898,
+        "s_mr": 0.6769,
+        "ct_coronal_y": 93.56,
+        "mri_axial_z": 157.26,
+        "mri_mid_offset_px": 3.7
+      }
+    },
+    {
+      "ct": "ct_06.png",
+      "mri": "mri_03.png",
+      "meta": {
+        "pat": "1PC024",
+        "s_ct": 0.6846,
+        "s_mr": 0.6823,
+        "ct_coronal_y": 155.01,
+        "mri_axial_z": 134.32,
+        "mri_mid_offset_px": 3.7
+      }
+    },
+    {
+      "ct": "ct_07.png",
+      "mri": "mri_10.png",
+      "meta": {
+        "pat": "1PC080",
+        "s_ct": 0.6466,
+        "s_mr": 0.6205,
+        "ct_coronal_y": 150.78,
+        "mri_axial_z": 111.04,
+        "mri_mid_offset_px": 1.5
+      }
+    },
+    {
+      "ct": "ct_08.png",
+      "mri": "mri_09.png",
+      "meta": {
+        "pat": "1PC044",
+        "s_ct": 0.6696,
+        "s_mr": 0.721,
+        "ct_coronal_y": 136.37,
+        "mri_axial_z": 95.89,
+        "mri_mid_offset_px": 16.1
+      }
+    },
+    {
+      "ct": "ct_09.png",
+      "mri": "mri_05.png",
+      "meta": {
+        "pat": "1PC006",
+        "s_ct": 0.6569,
+        "s_mr": 0.6377,
+        "ct_coronal_y": 147.57,
+        "mri_axial_z": 100.45,
+        "mri_mid_offset_px": 16.5
+      }
+    },
+    {
+      "ct": "ct_10.png",
+      "mri": "mri_07.png",
+      "meta": {
+        "pat": "1PC017",
+        "s_ct": 0.7881,
+        "s_mr": 0.6877,
+        "ct_coronal_y": 120.9,
+        "mri_axial_z": 118.55,
+        "mri_mid_offset_px": 6.5
+      }
+    },
+    {
+      "ct": "ct_11.png",
+      "mri": "mri_02.png",
+      "meta": {
+        "pat": "1PC096",
+        "s_ct": 0.6618,
+        "s_mr": 0.7316,
+        "ct_coronal_y": 103.71,
+        "mri_axial_z": 135.25,
+        "mri_mid_offset_px": 9.2
+      }
+    },
+    {
+      "ct": "ct_12.png",
+      "mri": "mri_08.png",
+      "meta": {
+        "pat": "1PC066",
+        "s_ct": 0.7006,
+        "s_mr": 0.6637,
+        "ct_coronal_y": 150.62,
+        "mri_axial_z": 138.28,
+        "mri_mid_offset_px": 2.8
+      }
+    },
+    {
+      "ct": "ct_13.png",
+      "mri": "mri_12.png",
+      "meta": {
+        "pat": "1PC040",
+        "s_ct": 0.7063,
+        "s_mr": 0.708,
+        "ct_coronal_y": 154.42,
+        "mri_axial_z": 108.42,
+        "mri_mid_offset_px": 15.6
+      }
+    }
+  ]
+}

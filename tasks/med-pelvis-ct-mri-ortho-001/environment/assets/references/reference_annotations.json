@@ -1,0 +1,12 @@
+{
+  "ref_01_ct.png": {
+    "mri": "ref_01_mri.png",
+    "ct_coronal_y": 111.27,
+    "mri_axial_z": 158.34
+  },
+  "ref_02_ct.png": {
+    "mri": "ref_02_mri.png",
+    "ct_coronal_y": 107.48,
+    "mri_axial_z": 156.15
+  }
+}

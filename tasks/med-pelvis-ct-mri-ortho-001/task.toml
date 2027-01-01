@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-pelvis-ct-mri-ortho-001"
+version = "0.1.0"
+description = "Cross-modal orthogonal-plane patient matching and 3D intersection-row localization between variable-FOV Axial CT and Coronal T2-weighted MRI pelvic slices"
+keywords = ["vle", "superhuman-vision", "radiology", "ct", "mri", "orthogonal-planes", "pelvis", "3d-intersection", "D02", "med"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.7260705"
+source_license = "CC-BY-NC-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "256x256"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 13/13 Axial CT pelvic slices match the same patient's perpendicular Coronal MRI slice as a valid bijection with both orthogonal intersection-row errors <= 10.0 px"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
