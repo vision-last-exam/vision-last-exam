@@ -1,0 +1,7 @@
+FROM python:3.12-slim
+
+RUN pip install --no-cache-dir pillow numpy opencv-python-headless
+WORKDIR /workspace
+COPY assets/ /workspace/
+
+CMD ["sleep", "infinity"]

@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-genji-breaks-001"
+version = "0.1.0"
+description = "Collate 24 printed excerpts against 80 handwritten columns from a different copy of The Tale of Genji and recover the column breaks."
+keywords = ["vle", "superhuman-vision", "D11", "comm", "palaeography", "kuzushiji", "collation", "II-Hyper-Capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "National Institute of Japanese Literature / CODH Kuzushiji Dataset"
+source_id = "doi:10.20676/00000340, v2 archives 200003803 and 200010454"
+source_license = "CC-BY-SA-4.0 (source images, transcriptions, adapted plates and derived annotations)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 11
+image_resolution = "1040x1250 (eight manuscript leaves), 1440x1056 (three quotation plates)"
+reward_rule = "1 iff all 24 page, starting column and split count triples are correct, otherwise 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
