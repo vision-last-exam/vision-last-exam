@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-radar-sectors-001"
+version = "0.1.0"
+description = "Restore a storm's 220 anonymous Doppler sectors to five successive volumes and match the sounding."
+keywords = ["vle", "doppler radar", "radiosonde", "wind shear", "azimuth calibration"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+source_platform = "NOAA NEXRAD Level II (Unidata) and NOAA NCEI IGRA v2.2"
+source_id = "KDVN 2024-05-21 23:02:21\u201323:24:30 UTC V06 and USM00074455 IGRA"
+source_license = "Public-Domain-US-Government NOAA/NWS (see NOTICE)"
+image_count = 220
+image_resolution = "240x90"
+reward_rule = "Exact sounding ID and exact 5 by 11 by 4 assignment to time, elevation and azimuth block."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
