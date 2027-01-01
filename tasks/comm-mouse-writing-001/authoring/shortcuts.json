@@ -1,0 +1,51 @@
+{
+  "dictionary_sha256": "f6c94d35691b9c356f7e5072f94d23f127b168cf9b04f0f5b26e0cb1f6ef4414",
+  "audio_only": {
+    "peak_pairs": [
+      18,
+      10,
+      16
+    ],
+    "prediction": {
+      "round1": "atated cats ated",
+      "round2": "matentes",
+      "round3": "catrests thong"
+    },
+    "valid_format": true,
+    "total_rounds": 3,
+    "reward": 0,
+    "exact_round_matches": 0
+  },
+  "aac_packet_sizes": {
+    "peak_pairs": [
+      19,
+      14,
+      20
+    ],
+    "prediction": {
+      "round1": "desterateds ed pat",
+      "round2": "red ts ededered",
+      "round3": "tedededs ste t deres"
+    },
+    "valid_format": true,
+    "total_rounds": 3,
+    "reward": 0,
+    "exact_round_matches": 0
+  },
+  "video_packet_sizes": {
+    "peak_pairs": [
+      18,
+      13,
+      21
+    ],
+    "prediction": {
+      "round1": "s ly s d cad dests mang",
+      "round2": "manges ed ckes",
+      "round3": "ed st ty ss ckatsts s"
+    },
+    "valid_format": true,
+    "total_rounds": 3,
+    "reward": 0,
+    "exact_round_matches": 0
+  }
+}

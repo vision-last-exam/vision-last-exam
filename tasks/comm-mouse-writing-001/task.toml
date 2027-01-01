@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-mouse-writing-001"
+version = "0.1.0"
+description = "Transcribe three samples of hidden handwriting from mouse movements and button sounds."
+keywords = ["vle", "comm", "handwriting", "mouse-tracking", "audiovisual"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "original_capture"
+source_id = "mouse-writing-rounds-1-3"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "1280x720"
+video_fps = 30
+video_duration_sec = 42.0
+reward_rule = "Binary {0, 1}. All three transcriptions must match in word order and spelling after ASCII case and whitespace normalization."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

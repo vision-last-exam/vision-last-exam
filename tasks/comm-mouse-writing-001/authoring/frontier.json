@@ -1,0 +1,108 @@
+{
+  "task": "comm-mouse-writing-001",
+  "version": "0.1.0",
+  "frozen_utc": "2026-12-31T19:06:29.107632+00:00",
+  "sha256": {
+    "instruction.md": "725956ad8fcc97827125a64b0be9598695f12ac89eec2ac7af6d29f436ee7fe6",
+    "environment/assets/input.mp4": "6e40f295f5372062a500014af6d50208fba405d9eee333e7024690eed9955b0d",
+    "task.toml": "b900c94be88bfb866baddabd2c966361f3dc10356f26990f1df6c292a6218fad",
+    "tests/gt.json": "8fd1bc4c10869af2373256c5060d26d11730e37411c8f7f28a48516c2c33fa38",
+    "tests/test.sh": "eca978a1ef58ebb94b7158e7ac8951cf0156f1d762a16e7ab614b92172344ce7",
+    "tests/evaluate.py": "8baae00bdd653031e82d9ce40530cf222948cf17aeadc8cab2dd633c3f2eea4a",
+    "environment/Dockerfile": "c5e8e64ccbc229e66a18133f589f1c5fbcc7f0d46c4dfbddbbf03263fe9864bb"
+  },
+  "blind_zip_sha256": "4e0ad4af51e69fe231bc9bff357f23442b366cc8b823088e3f890c8671b21e8f",
+  "agent": "Codex",
+  "conditions": {
+    "video": [
+      "instruction.md",
+      "environment/assets/input.mp4"
+    ],
+    "text_only": [
+      "instruction.md"
+    ]
+  },
+  "primary": "video",
+  "control": "text_only",
+  "attempts_per_condition": 1,
+  "timeout_sec": 7200,
+  "protocol": "Fresh Codex sessions. No web search or feedback. One final submission per condition. Score both with the unchanged tests/test.sh and report both results.",
+  "video": {
+    "condition": "video",
+    "attempt": 1,
+    "model": "gpt-6.3-astra",
+    "provider": "openai",
+    "reasoning_effort": "xhigh",
+    "codex_version": "0.180.0",
+    "parent_conversation_inherited": false,
+    "web_search": 0,
+    "outer_sandbox_network_access": true,
+    "host_project_name_visible": true,
+    "solver_shell_network": "Bubblewrap --unshare-net, loopback only",
+    "started_utc": "2026-12-31T19:08:18.653Z",
+    "completed_utc": "2026-12-31T19:10:50.211Z",
+    "elapsed_sec": 151.558,
+    "runner_sha256": "75658eba4a3dd7fdc9c9e88928d100d222cc45570633116bb4c05f4562ffe4ce",
+    "answer_sha256": "8fd1bc4c10869af2373256c5060d26d11730e37411c8f7f28a48516c2c33fa38",
+    "submitted_utc": "2026-12-31T19:10:45.130138+00:00",
+    "verifier_exit": 0,
+    "valid_format": true,
+    "total_rounds": 3,
+    "reward": 1,
+    "exact_round_matches": 3,
+    "missed": [],
+    "prediction": {
+      "round1": "vision last exam",
+      "round2": "benchmark",
+      "round3": "chatgpt claude"
+    },
+    "audited_tool_calls": 13,
+    "stroke_plots": {
+      "frontier/round1.png": "58f64ca7c692fca923f2ab9412d5fdd6edb5073c8f84c26b85c9c68078003266",
+      "frontier/round2.png": "a0458082cb3fabf39c6a60fe02dbbb911b484e4feeedc3e313ebf2e61246bb85",
+      "frontier/round3.png": "91bde069b2d4d60694a31eaadbbcae680d36a3d65d2eb4c252c325c6b4f0a98b"
+    },
+    "strokes_per_round": [
+      18,
+      10,
+      16
+    ],
+    "execution_note": "Two shell redirections wrote temporary scripts in the host working directory. The solver recreated them inside the isolated workspace. The tool audit found no host task file reads, external lookups or verifier feedback."
+  },
+  "text_only": {
+    "condition": "text_only",
+    "attempt": 1,
+    "model": "gpt-6.3-astra",
+    "provider": "openai",
+    "reasoning_effort": "xhigh",
+    "codex_version": "0.180.0",
+    "parent_conversation_inherited": false,
+    "web_search": 0,
+    "outer_sandbox_network_access": true,
+    "host_project_name_visible": true,
+    "solver_shell_network": "Bubblewrap --unshare-net, loopback only",
+    "started_utc": "2026-12-31T19:11:09.996Z",
+    "completed_utc": "2026-12-31T19:11:25.844Z",
+    "elapsed_sec": 15.848,
+    "runner_sha256": "72cd6b922ce2b9746b63b71931264f0a5650d87b0f622f62baf84da463b6d677",
+    "answer_sha256": "d445084bb1f82ac462b64981c10cb84bb9ad53d049cd001000c5965028a91b34",
+    "submitted_utc": "2026-12-31T19:11:22.154261+00:00",
+    "verifier_exit": 0,
+    "valid_format": true,
+    "total_rounds": 3,
+    "reward": 0,
+    "exact_round_matches": 0,
+    "missed": [
+      "round1",
+      "round2",
+      "round3"
+    ],
+    "prediction": {
+      "round1": "hello world",
+      "round2": "i love you",
+      "round3": "the quick brown fox jumps over the lazy dog"
+    },
+    "audited_tool_calls": 2
+  },
+  "limitation": "The host project name visible in Codex startup context contains the words of round 1. Credit for this round cannot be attributed solely to the audiovisual evidence."
+}
