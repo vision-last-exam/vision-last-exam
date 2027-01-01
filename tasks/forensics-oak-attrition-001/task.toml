@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/forensics-oak-attrition-001"
+version = "1.0.0"
+description = "Relink air-dried archaeological oak to wet MRI after structural collapse"
+keywords = ["vle", "forensics", "D12", "conservation imaging"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.16535166"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Match the five archived air-dried blocks to distinct wet records including one absent record"
+image_count = 79
+image_resolution = "640x480"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
