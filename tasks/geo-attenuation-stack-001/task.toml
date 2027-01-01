@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-attenuation-stack-001"
+version = "0.1.0"
+description = "Construct a binary stack with the prescribed six optical thickness maps of a laser-surveyed forest volume"
+keywords = ["vle", "discrete tomography", "multi-view consistency", "spatial construction"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.8287792/FORinstance_dataset/TUWIEN/test.las"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 6
+image_resolution = "Three 512x512 and three 1016x512 thickness maps"
+reward_rule = "One binary volume; every one of the 36672 detector counts must match exactly across all six views."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 600
+cpus = 3
+memory_mb = 3072
+storage_mb = 5120
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

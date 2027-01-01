@@ -1,0 +1,74 @@
+{
+  "files": {
+    "tasks/geo-attenuation-stack-001/environment/Dockerfile": "ea9b94847b7d8f47cf494aab53d783a3a57a03ae39e1a59c687beba389fd470f",
+    "tasks/geo-attenuation-stack-001/environment/assets/A.png": "61226aec27fd3789761e27beab07aff9876af30f13c710ec7cdc8116976976ff",
+    "tasks/geo-attenuation-stack-001/environment/assets/B.png": "4863e62619c4032fa9f88a1b040111438ef2b945dc6e8473f95bd37b4d330305",
+    "tasks/geo-attenuation-stack-001/environment/assets/C.png": "caea03a5c1221447e220f42b73aec1598f9212af59d69ae8ebc953d032d907a5",
+    "tasks/geo-attenuation-stack-001/environment/assets/D.png": "429c3fd843263c82d4964c3e130ccb0b1ae2f7c4aeee4000f7ae9d332b08453d",
+    "tasks/geo-attenuation-stack-001/environment/assets/E.png": "6ea41c00bf3cc89f1f397b3dc28f367e926e385669eabc0454ac5be353a14a48",
+    "tasks/geo-attenuation-stack-001/environment/assets/F.png": "3085102fbe15b00a84a7497a63e516a9a54edd9065b650fb075416247709d29d",
+    "tasks/geo-attenuation-stack-001/instruction.md": "be6539d470414dd0539ce1f025acc64339e60b47949274d3acc11654f47c8fe0",
+    "tasks/geo-attenuation-stack-001/task.toml": "da72fc4588efb0351992ca22402044d76d3b5e1d45d25a027caf300ed94e7ed6",
+    "tasks/geo-attenuation-stack-001/tests/evaluate.py": "df5e883180534967253c1da4397535dca35af666ae2f1ad858ee694f8ea45b64",
+    "tasks/geo-attenuation-stack-001/tests/gt.json": "0c6bc15845183dcd539e1b780d8729771e408f73ca5b82c0a8036d6d4c3dc1d3",
+    "tasks/geo-attenuation-stack-001/tests/test.sh": "a96e2eaf323dad758a4165ee3319cd27cc5322aca1ff691b7453e3ddd71f5fb9"
+  },
+  "runs": [
+    {
+      "ordinal": 1,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1834.73,
+      "tools": 245,
+      "answer_sha256": "5f9d5be46c2c09adcc2e629297b8658491b0e15482329dac754bd145c5f0a11f",
+      "reward": 0
+    },
+    {
+      "ordinal": 2,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1897.3,
+      "tools": 225,
+      "answer_sha256": "d8572040ba47a8805825b767678eeb49932e1bc4160a5c35e470a4ed0944fffb",
+      "reward": 0
+    },
+    {
+      "ordinal": 3,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1158.24,
+      "tools": 139,
+      "answer_sha256": "f010f2b05626e719e438024961e91aafc1ad33547d843b738692a4433d930652",
+      "reward": 0
+    },
+    {
+      "ordinal": 4,
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "cli": "codex-cli 0.177.1",
+      "web_search_calls": 0,
+      "network": "none",
+      "readonly_asset_mount": true,
+      "isolated_grading": true,
+      "elapsed_seconds": 1270.8,
+      "tools": 132,
+      "answer_sha256": "0369a0b76be4b4dfb3a1e3e961a1267410fc58044ef42dd64d15958fbf4ac422",
+      "reward": 0
+    }
+  ]
+}

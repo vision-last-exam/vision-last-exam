@@ -1,0 +1,38 @@
+{
+  "valid": true,
+  "reward": 0,
+  "material": 72818,
+  "mismatches": 1502,
+  "views": {
+    "A": {
+      "different": 234,
+      "absolute": 234,
+      "maximum": 1
+    },
+    "B": {
+      "different": 240,
+      "absolute": 240,
+      "maximum": 1
+    },
+    "C": {
+      "different": 204,
+      "absolute": 204,
+      "maximum": 1
+    },
+    "D": {
+      "different": 276,
+      "absolute": 276,
+      "maximum": 1
+    },
+    "E": {
+      "different": 258,
+      "absolute": 258,
+      "maximum": 1
+    },
+    "F": {
+      "different": 290,
+      "absolute": 290,
+      "maximum": 1
+    }
+  }
+}
