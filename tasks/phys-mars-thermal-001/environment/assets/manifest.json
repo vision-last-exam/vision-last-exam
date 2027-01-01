@@ -1,0 +1,50 @@
+{
+  "task_id": "phys-mars-thermal-001",
+  "ctx_discs": [
+    "ctx/ctx_01.png",
+    "ctx/ctx_02.png",
+    "ctx/ctx_03.png",
+    "ctx/ctx_04.png",
+    "ctx/ctx_05.png",
+    "ctx/ctx_06.png",
+    "ctx/ctx_07.png",
+    "ctx/ctx_08.png",
+    "ctx/ctx_09.png",
+    "ctx/ctx_10.png",
+    "ctx/ctx_11.png",
+    "ctx/ctx_12.png",
+    "ctx/ctx_13.png",
+    "ctx/ctx_14.png",
+    "ctx/ctx_15.png",
+    "ctx/ctx_16.png"
+  ],
+  "nir_subrois": [
+    "nir/nir_01.png",
+    "nir/nir_02.png",
+    "nir/nir_03.png",
+    "nir/nir_04.png",
+    "nir/nir_05.png",
+    "nir/nir_06.png",
+    "nir/nir_07.png",
+    "nir/nir_08.png",
+    "nir/nir_09.png",
+    "nir/nir_10.png",
+    "nir/nir_11.png",
+    "nir/nir_12.png",
+    "nir/nir_13.png",
+    "nir/nir_14.png",
+    "nir/nir_15.png",
+    "nir/nir_16.png"
+  ],
+  "ctx_size_px": 240,
+  "ctx_radius_px": 114,
+  "nir_size_px": 104,
+  "nir_radius_px": 48,
+  "ctx_modality": "NASA MRO CTX afternoon daylight visible-wavelength reflectance (grayscale)",
+  "nir_modality": "NASA Mars Odyssey THEMIS Band-9 (12.57 um) pre-dawn ~4 AM nighttime thermal IR (inferno colormap)",
+  "scale_jitter_range": [
+    0.9,
+    1.1
+  ],
+  "convention": "flip_horizontal_first_then_rotate_clockwise"
+}

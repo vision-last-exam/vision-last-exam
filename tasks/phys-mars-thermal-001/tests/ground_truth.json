@@ -1,0 +1,235 @@
+{
+  "task_id": "phys-mars-thermal-001",
+  "ctx_size_px": 240,
+  "nir_size_px": 104,
+  "pos_tolerance_px": 18.0,
+  "angle_tolerance_deg": 15.0,
+  "valid_ctx_ids": [
+    "ctx_01",
+    "ctx_02",
+    "ctx_03",
+    "ctx_04",
+    "ctx_05",
+    "ctx_06",
+    "ctx_07",
+    "ctx_08",
+    "ctx_09",
+    "ctx_10",
+    "ctx_11",
+    "ctx_12",
+    "ctx_13",
+    "ctx_14",
+    "ctx_15",
+    "ctx_16"
+  ],
+  "alignments": {
+    "nir_01": {
+      "ctx_id": "ctx_10",
+      "center": [
+        126.03,
+        79.04
+      ],
+      "flip": false,
+      "angle_deg": 243.94,
+      "rel_scale": 0.9616,
+      "ctx_disc_angle_deg": 45.46,
+      "pool_id": 3,
+      "quad": "MC23_Aeolis"
+    },
+    "nir_02": {
+      "ctx_id": "ctx_08",
+      "center": [
+        94.44,
+        120.78
+      ],
+      "flip": true,
+      "angle_deg": 351.57,
+      "rel_scale": 0.9574,
+      "ctx_disc_angle_deg": 38.15,
+      "pool_id": 7,
+      "quad": "MC16_Memnonia"
+    },
+    "nir_03": {
+      "ctx_id": "ctx_15",
+      "center": [
+        115.52,
+        139.86
+      ],
+      "flip": true,
+      "angle_deg": 224.23,
+      "rel_scale": 1.0999,
+      "ctx_disc_angle_deg": 72.09,
+      "pool_id": 15,
+      "quad": "MC22_MareTyrrhenum"
+    },
+    "nir_04": {
+      "ctx_id": "ctx_07",
+      "center": [
+        81.57,
+        95.38
+      ],
+      "flip": false,
+      "angle_deg": 318.49,
+      "rel_scale": 0.9184,
+      "ctx_disc_angle_deg": 128.17,
+      "pool_id": 14,
+      "quad": "MC22_MareTyrrhenum"
+    },
+    "nir_05": {
+      "ctx_id": "ctx_01",
+      "center": [
+        103.67,
+        154.57
+      ],
+      "flip": true,
+      "angle_deg": 150.3,
+      "rel_scale": 1.0619,
+      "ctx_disc_angle_deg": 358.51,
+      "pool_id": 13,
+      "quad": "MC23_Aeolis"
+    },
+    "nir_06": {
+      "ctx_id": "ctx_14",
+      "center": [
+        91.2,
+        118.75
+      ],
+      "flip": false,
+      "angle_deg": 140.34,
+      "rel_scale": 1.0289,
+      "ctx_disc_angle_deg": 15.7,
+      "pool_id": 2,
+      "quad": "MC18_Coprates"
+    },
+    "nir_07": {
+      "ctx_id": "ctx_04",
+      "center": [
+        159.34,
+        139.35
+      ],
+      "flip": true,
+      "angle_deg": 150.17,
+      "rel_scale": 0.9594,
+      "ctx_disc_angle_deg": 252.74,
+      "pool_id": 1,
+      "quad": "MC16_Memnonia"
+    },
+    "nir_08": {
+      "ctx_id": "ctx_02",
+      "center": [
+        143.57,
+        90.4
+      ],
+      "flip": true,
+      "angle_deg": 143.72,
+      "rel_scale": 1.0578,
+      "ctx_disc_angle_deg": 26.96,
+      "pool_id": 8,
+      "quad": "MC23_Aeolis"
+    },
+    "nir_09": {
+      "ctx_id": "ctx_05",
+      "center": [
+        154.37,
+        110.72
+      ],
+      "flip": true,
+      "angle_deg": 116.65,
+      "rel_scale": 1.0673,
+      "ctx_disc_angle_deg": 251.05,
+      "pool_id": 10,
+      "quad": "MC16_Memnonia"
+    },
+    "nir_10": {
+      "ctx_id": "ctx_13",
+      "center": [
+        147.71,
+        83.53
+      ],
+      "flip": false,
+      "angle_deg": 220.01,
+      "rel_scale": 1.0997,
+      "ctx_disc_angle_deg": 24.11,
+      "pool_id": 0,
+      "quad": "MC16_Memnonia"
+    },
+    "nir_11": {
+      "ctx_id": "ctx_12",
+      "center": [
+        154.19,
+        91.83
+      ],
+      "flip": false,
+      "angle_deg": 170.74,
+      "rel_scale": 1.0609,
+      "ctx_disc_angle_deg": 166.1,
+      "pool_id": 6,
+      "quad": "MC23_Aeolis"
+    },
+    "nir_12": {
+      "ctx_id": "ctx_09",
+      "center": [
+        109.73,
+        100.09
+      ],
+      "flip": true,
+      "angle_deg": 50.56,
+      "rel_scale": 0.9283,
+      "ctx_disc_angle_deg": 261.87,
+      "pool_id": 11,
+      "quad": "MC22_MareTyrrhenum"
+    },
+    "nir_13": {
+      "ctx_id": "ctx_11",
+      "center": [
+        87.76,
+        142.93
+      ],
+      "flip": false,
+      "angle_deg": 26.54,
+      "rel_scale": 1.0005,
+      "ctx_disc_angle_deg": 31.25,
+      "pool_id": 5,
+      "quad": "MC22_MareTyrrhenum"
+    },
+    "nir_14": {
+      "ctx_id": "ctx_16",
+      "center": [
+        94.38,
+        118.26
+      ],
+      "flip": true,
+      "angle_deg": 252.71,
+      "rel_scale": 1.0825,
+      "ctx_disc_angle_deg": 38.01,
+      "pool_id": 9,
+      "quad": "MC22_MareTyrrhenum"
+    },
+    "nir_15": {
+      "ctx_id": "ctx_06",
+      "center": [
+        150.06,
+        116.5
+      ],
+      "flip": false,
+      "angle_deg": 73.18,
+      "rel_scale": 0.9117,
+      "ctx_disc_angle_deg": 99.11,
+      "pool_id": 4,
+      "quad": "MC22_MareTyrrhenum"
+    },
+    "nir_16": {
+      "ctx_id": "ctx_03",
+      "center": [
+        110.28,
+        98.98
+      ],
+      "flip": false,
+      "angle_deg": 4.46,
+      "rel_scale": 1.0326,
+      "ctx_disc_angle_deg": 139.48,
+      "pool_id": 12,
+      "quad": "MC18_Coprates"
+    }
+  }
+}

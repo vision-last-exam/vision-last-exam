@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-mars-thermal-001"
+version = "0.1.0"
+description = "Cross-modally match and solve the 5-DoF registration (daylight optical disc identity, off-center 2D localization, chirality flip, and continuous alignment rotation under unknown relative scale jitter) for 16 shuffled pre-dawn (~4 AM) Mars Odyssey THEMIS Nighttime Thermal Infrared (12.57 um) sub-ROIs inside 16 shuffled afternoon Mars Reconnaissance Orbiter (MRO) CTX visible-wavelength optical discs."
+keywords = ["vle", "planetary-science", "mars", "thermal-infrared", "themis", "mro-ctx", "thermal-inertia", "cross-modal-registration", "remote-sensing", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "aws-s3"
+source_id = "USGS Astrogeology NASA MRO CTX Controlled Equatorial Mosaics (Robbins et al., 6 m/px) & NASA Mars Odyssey THEMIS Controlled Nighttime Thermal IR Mosaics (100 m/px, MC16/MC18/MC22/MC23)"
+source_license = "Public Domain"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "240x240"
+reward_rule = "Binary 1 iff all 16 nighttime thermal-infrared sub-ROIs (nir_01..nir_16) form an exact 1-to-1 bijection onto ctx_01..ctx_16 with exact chirality flip (true/false), predicted center within <= 18.0 px Euclidean distance (inclusive), and circular alignment angle within <= 15.0 deg (inclusive) of ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

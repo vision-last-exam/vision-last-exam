@@ -1,0 +1,186 @@
+{
+  "task_id": "phys-mars-thermal-001",
+  "source": {
+    "ctx_dataset": "NASA MRO CTX Controlled Equatorial Mosaics (Robbins et al. 2023, 6 m/px)",
+    "nir_dataset": "NASA Mars Odyssey THEMIS Controlled Nighttime Thermal IR Mosaics (Band 9, 12.57 um, 100 m/px)",
+    "bucket": "s3://asc-pds-services/mosaic/Mars/",
+    "crs": "Equirectangular Mars (R=3396190m, central_meridian=180E)",
+    "license": "Public Domain"
+  },
+  "rng_policy": {
+    "geometry_and_shuffle": "os_entropy_unseeded_default",
+    "pixel_dither": "separate_unseeded_os_entropy"
+  },
+  "optics": {
+    "ctx_size_px": 240,
+    "ctx_radius_px": 114,
+    "nir_size_px": 104,
+    "nir_radius_px": 48,
+    "pre_blur_sigma": 0.85,
+    "pre_blur_sigma_nir": 2.4,
+    "post_psf_sigma": 0.65,
+    "dither_std": 1.4,
+    "nir_colormap": "inferno",
+    "luminance_norm": "per_disc_equalized_mean_std"
+  },
+  "summary": {
+    "num_sites": 16,
+    "quadrangles_used": [
+      "MC16_Memnonia",
+      "MC18_Coprates",
+      "MC22_MareTyrrhenum",
+      "MC23_Aeolis"
+    ],
+    "flip_true_count": 8,
+    "flip_false_count": 8,
+    "total_png_bytes": 936382
+  },
+  "selected_sites": [
+    {
+      "pool_id": 0,
+      "quad": "MC16_Memnonia",
+      "x0_m": 1576419.9,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 1,
+      "quad": "MC16_Memnonia",
+      "x0_m": 120000.0,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 2,
+      "quad": "MC18_Coprates",
+      "x0_m": 5940192.8,
+      "y0_m": -120000.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 3,
+      "quad": "MC23_Aeolis",
+      "x0_m": -2547365.6,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 4,
+      "quad": "MC22_MareTyrrhenum",
+      "x0_m": -4729252.4,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 5,
+      "quad": "MC22_MareTyrrhenum",
+      "x0_m": -4243779.2,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 6,
+      "quad": "MC23_Aeolis",
+      "x0_m": -1090946.2,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 7,
+      "quad": "MC16_Memnonia",
+      "x0_m": 605473.3,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 8,
+      "quad": "MC23_Aeolis",
+      "x0_m": -120000.0,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 9,
+      "quad": "MC22_MareTyrrhenum",
+      "x0_m": -5214725.6,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 10,
+      "quad": "MC16_Memnonia",
+      "x0_m": 1576419.9,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 11,
+      "quad": "MC22_MareTyrrhenum",
+      "x0_m": -4243779.2,
+      "y0_m": -120000.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 12,
+      "quad": "MC18_Coprates",
+      "x0_m": 6911139.2,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 13,
+      "quad": "MC23_Aeolis",
+      "x0_m": -2547365.6,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 14,
+      "quad": "MC22_MareTyrrhenum",
+      "x0_m": -4729252.4,
+      "y0_m": -120000.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 15,
+      "quad": "MC22_MareTyrrhenum",
+      "x0_m": -3272832.8,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    }
+  ],
+  "asset_sha256": {
+    "ctx/ctx_01.png": "f85301798aa401e55e917dc7fc3935525a4292995e27fdb10fdd752f8381c904",
+    "ctx/ctx_02.png": "22af137e20c8229aee8c55f69c2017849eea64c211dbe4f0401240e2226dc4de",
+    "ctx/ctx_03.png": "5627d5b94849654890f0b717a271754ffb3bc7b50376f4675e13e6b9414bf183",
+    "ctx/ctx_04.png": "95041a7b80590c7b13f3d24bf475095dddb22bdaec953a5629a557df5d352627",
+    "ctx/ctx_05.png": "f3285f04239c4754a154c7792d1c5cec3447ac880b10d4792d032630c451efb3",
+    "ctx/ctx_06.png": "9fe525164ea2e1f54465086bb32fdc842d4c5617c9285f8a8dae2d04fc7baca6",
+    "ctx/ctx_07.png": "9fe9ceda1a7eb13c1d574aa9ff759c9f607ecfff89fada7914a32a24d6e8e469",
+    "ctx/ctx_08.png": "75b74f1910f2dde8c54746014a3b64512b5a05f511f4ec820858d8c5c3a2f610",
+    "ctx/ctx_09.png": "3afd92c1864b8f40edc6dab41296175fc0bfc610759b20cd66f0294ae54fea1e",
+    "ctx/ctx_10.png": "6a1cb06e3c7bf380724b1bbd3f137f7b8471491c047a7bf21eb6f1fab917a685",
+    "ctx/ctx_11.png": "03483e3e38dd1b9cf346a51f041b2cec656262c04d81308912deafccab8ab4bc",
+    "ctx/ctx_12.png": "2cb5f361446ef31471a4e2538d04d18f0b53c5f587f291807b4ea15ea6b566f2",
+    "ctx/ctx_13.png": "a94fda6b27d0551514d522cf1e5af173de08c0e45f5de264aa9c5160d10eceb5",
+    "ctx/ctx_14.png": "e523c48f6c1a7a5fbe580b30fbcabd8bfbb08a27e1506a325313eeb9d6174e18",
+    "ctx/ctx_15.png": "f2726e9828582d525b4bba0094f5f4b4c68b110f9e395db3648d4b0b930eca54",
+    "ctx/ctx_16.png": "bbf1010070c9aeeb8faa7382d6cc7b84d3ffc413a5ee5c153d0197780a66affb",
+    "nir/nir_01.png": "e675dc9c78d66877de3141e7a5848ca08a986e100b302439ae0d21f8cc75b9f1",
+    "nir/nir_02.png": "269afc4e77282d561c782a462a90a5c6b33484b458a99c6fa1f2001bc1a9d7d4",
+    "nir/nir_03.png": "5056c86b7e74df36cabf2c073bd0d3160508958d44a921edf90ff5c72c95d1dc",
+    "nir/nir_04.png": "53eb75f5e5c6c9c8db7dfbe8c236c677da73dfc914a4ad4908c23a055321e551",
+    "nir/nir_05.png": "3225b24b9266b4f8c823e071d1e9c79f9572abb82ffcef0aa295e304c680815f",
+    "nir/nir_06.png": "42b8b15106a43d3026d552701e3b041fd552776edb4678b54b3d4e419da70911",
+    "nir/nir_07.png": "517dcc5498111fbc5f6595f95066d04960858898684645d16441ad45f9a56103",
+    "nir/nir_08.png": "59979dc641af1e8f470c501f5de117db2f8c95b0bba18210674a15bb23053cb6",
+    "nir/nir_09.png": "3f92cfa34eb9c323002a45702e43820d9f5f0f8c71bf3f9dd6bd39699b2450a5",
+    "nir/nir_10.png": "eb46f6076ece09a0ddfa2499b980be108ff00401395d561bb2306f4e278281f2",
+    "nir/nir_11.png": "30ca589eadf061dbc1af98bde8c56d39814ef38bdb09e4e2424fd69a1f5b38c9",
+    "nir/nir_12.png": "0d350e7156364d875f9f6c6d7d0a1aa63195b0faab409405267e6094ec0963da",
+    "nir/nir_13.png": "6ca758189a53e9bc63f8ad3a4a6d832a0bd91932994b617900c3371e73151531",
+    "nir/nir_14.png": "7f09f6e0f59b04d0ba189225212c9306ca13a4ce3d25376dab873a128c5c6431",
+    "nir/nir_15.png": "5f4588d2e66054e97a52d337e946be2674a0289a1da73fa4eaca929e43a2c832",
+    "nir/nir_16.png": "33c20b1b580a1cb7e20745db88d7387f1c7508fc7ce579e28e602b6f1c2d34b0"
+  }
+}

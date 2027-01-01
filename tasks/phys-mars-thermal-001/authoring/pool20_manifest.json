@@ -1,0 +1,209 @@
+{
+  "source_bucket": "https://asc-pds-services.s3.us-west-2.amazonaws.com",
+  "crs": "Equirectangular Mars (R=3396190m, central_meridian=180E)",
+  "ctx_native_resolution_m": 6.0,
+  "nir_native_resolution_m": 100.0,
+  "fetch_size_px": 480,
+  "sites": [
+    {
+      "pool_id": 0,
+      "default_selected": true,
+      "quad": "MC16_Memnonia",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC16_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Memnonia_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_Memnonia_30S180E_100mpp.tif",
+      "x0_m": 1576419.9,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 1,
+      "default_selected": true,
+      "quad": "MC16_Memnonia",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC16_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Memnonia_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_Memnonia_30S180E_100mpp.tif",
+      "x0_m": 120000.0,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 2,
+      "default_selected": true,
+      "quad": "MC18_Coprates",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC18_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Coprates_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Coprates_30S270E_100mpp.tif",
+      "x0_m": 5940192.8,
+      "y0_m": -120000.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 3,
+      "default_selected": true,
+      "quad": "MC23_Aeolis",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC23_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Aeolis_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Aeolis_30S135E_100mpp.tif",
+      "x0_m": -2547365.6,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 4,
+      "default_selected": true,
+      "quad": "MC22_MareTyrrhenum",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC22_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/MareTyrrhenum_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_MareTyrrhenum_30S090E_100mpp.tif",
+      "x0_m": -4729252.4,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 5,
+      "default_selected": true,
+      "quad": "MC22_MareTyrrhenum",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC22_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/MareTyrrhenum_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_MareTyrrhenum_30S090E_100mpp.tif",
+      "x0_m": -4243779.2,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 6,
+      "default_selected": true,
+      "quad": "MC23_Aeolis",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC23_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Aeolis_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Aeolis_30S135E_100mpp.tif",
+      "x0_m": -1090946.2,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 7,
+      "default_selected": true,
+      "quad": "MC16_Memnonia",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC16_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Memnonia_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_Memnonia_30S180E_100mpp.tif",
+      "x0_m": 605473.3,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 8,
+      "default_selected": true,
+      "quad": "MC23_Aeolis",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC23_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Aeolis_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Aeolis_30S135E_100mpp.tif",
+      "x0_m": -120000.0,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 9,
+      "default_selected": true,
+      "quad": "MC22_MareTyrrhenum",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC22_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/MareTyrrhenum_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_MareTyrrhenum_30S090E_100mpp.tif",
+      "x0_m": -5214725.6,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 10,
+      "default_selected": true,
+      "quad": "MC16_Memnonia",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC16_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Memnonia_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_Memnonia_30S180E_100mpp.tif",
+      "x0_m": 1576419.9,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 11,
+      "default_selected": true,
+      "quad": "MC22_MareTyrrhenum",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC22_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/MareTyrrhenum_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_MareTyrrhenum_30S090E_100mpp.tif",
+      "x0_m": -4243779.2,
+      "y0_m": -120000.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 12,
+      "default_selected": true,
+      "quad": "MC18_Coprates",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC18_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Coprates_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Coprates_30S270E_100mpp.tif",
+      "x0_m": 6911139.2,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 13,
+      "default_selected": true,
+      "quad": "MC23_Aeolis",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC23_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Aeolis_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Aeolis_30S135E_100mpp.tif",
+      "x0_m": -2547365.6,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 14,
+      "default_selected": true,
+      "quad": "MC22_MareTyrrhenum",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC22_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/MareTyrrhenum_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_MareTyrrhenum_30S090E_100mpp.tif",
+      "x0_m": -4729252.4,
+      "y0_m": -120000.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 15,
+      "default_selected": true,
+      "quad": "MC22_MareTyrrhenum",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC22_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/MareTyrrhenum_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_MareTyrrhenum_30S090E_100mpp.tif",
+      "x0_m": -3272832.8,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 16,
+      "default_selected": false,
+      "quad": "MC23_Aeolis",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC23_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Aeolis_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Aeolis_30S135E_100mpp.tif",
+      "x0_m": -605473.1,
+      "y0_m": -632748.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 17,
+      "default_selected": false,
+      "quad": "MC23_Aeolis",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC23_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Aeolis_NightIR_31Jan2014/THEMIS_NightIR_ControlledMosaic_Aeolis_30S135E_100mpp.tif",
+      "x0_m": -2547365.6,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 18,
+      "default_selected": false,
+      "quad": "MC16_Memnonia",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC16_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Memnonia_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_Memnonia_30S180E_100mpp.tif",
+      "x0_m": 120000.0,
+      "y0_m": -1658244.0,
+      "half_m": 5000.0
+    },
+    {
+      "pool_id": 19,
+      "default_selected": false,
+      "quad": "MC16_Memnonia",
+      "ctx_key": "mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/MC16_6mpp.16bit.tif",
+      "nir_key": "mosaic/Mars/THEMIS_controlled_mosaics/Memnonia_NightIR_15April2016/THEMIS_NightIR_ControlledMosaic_Memnonia_30S180E_100mpp.tif",
+      "x0_m": 605473.3,
+      "y0_m": -1145496.0,
+      "half_m": 5000.0
+    }
+  ]
+}
