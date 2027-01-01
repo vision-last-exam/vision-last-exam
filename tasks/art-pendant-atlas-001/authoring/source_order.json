@@ -1,0 +1,38 @@
+{
+ "objects": {
+  "A": 5,
+  "B": 6,
+  "C": 7,
+  "D": 1,
+  "E": 9,
+  "F": 10,
+  "G": 8,
+  "H": 2,
+  "I": 4
+ },
+ "fields": [
+  "O1_microwear_3.jpg",
+  "O1_microwear_5.jpg",
+  "O4_microwear_3.jpg",
+  "O10-microwear_2.jpg",
+  "O7-microwear_2.jpg",
+  "O6-microwear_2.jpg",
+  "O4_microwear_1.jpg",
+  "O1_microwear_4.jpg",
+  "O4_microwear_2.jpg",
+  "O9-microwear_1.jpg",
+  "O1_microwear_1.jpg",
+  "O6-microwear_1.jpg",
+  "O8-microwear_1.jpg",
+  "O5-microwear_1.jpg",
+  "O1_microwear_2.jpg",
+  "O10-microwear_1.jpg",
+  "O2_microwear_3.jpg",
+  "O7-microwear_1.jpg",
+  "O8-microwear_2.jpg",
+  "O8-microwear_3.jpg",
+  "O2_microwear_1.jpg",
+  "O2_microwear_2.jpg",
+  "O9-microwear_2.jpg"
+ ]
+}

@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/art-pendant-atlas-001"
+version = "1.0.0"
+description = "Reunite the complete microwear register of nine Viking-Age pendants"
+keywords = ["vle", "art", "D10", "archaeological microwear"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.17132665"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "One complete field-to-object correspondence satisfying the inventory. Exact letters in microscope field order."
+image_count = 41
+image_resolution = "1100x914, 1100x918, 316x466, 358x533, 407x609, 450x678, 478x714, 489x729, 588x466, 607x486, 668x531, 732x482, 738x597, 755x605, 760x609, 810x640, 836x674, 892x718, 913x650, 915x650, 916x650, 918x650, 919x650, 920x641, 920x646, 920x647, 920x648, 920x650"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
