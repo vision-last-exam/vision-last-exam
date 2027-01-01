@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-mri-oblique-001"
+version = "0.1.0"
+description = "Cross-modal 3D oblique brain MRI super-decoding matching 16 shuffled rotated axial FLAIR intracranial slices to 16 3D-oblique T1w MPRAGE references from healthy young adults while decoding each scan's anatomical Anterior orientation and 3D superior tilt quadrant."
+keywords = ["vle", "clinical medicine", "neuroradiology", "brain MRI", "T1w", "FLAIR", "cross-modal", "3D oblique", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "openneuro"
+source_id = "ds003592"
+source_license = "CC0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "144x144"
+reward_rule = "Binary 1 iff all 16 FLAIR scans (scan_01..scan_16) match their exact ground-truth patient_id (forming a valid 16-of-16 bijection across patient_01..patient_16), circular anterior_angle_deg error <= 10.0 deg, and exact superior_quadrant; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
