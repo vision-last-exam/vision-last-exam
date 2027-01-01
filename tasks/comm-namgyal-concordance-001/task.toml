@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-namgyal-concordance-001"
+version = "1.0.0"
+description = "Restore an unpaginated Tibetan mantra concordance from its local contexts"
+keywords = ["vle", "comm", "D11", "manuscript concordance restoration"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.14247731"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Exact set of mixed plates in the full repeated-form concordance"
+image_count = 33
+image_resolution = "3000x583, 3000x585, 3000x590, 3000x596, 3000x598, 3000x601, 3000x604, 3000x605, 3000x608, 3000x609, 3000x610, 3000x611, 3000x612, 3000x613, 3000x617, 3000x619, 3000x622, 3000x624, 3000x625, 3000x628, 3000x631, 3000x633, 3000x634, 3000x635, 3000x638, 3000x640, 3000x645, 3000x648, 3000x680"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
