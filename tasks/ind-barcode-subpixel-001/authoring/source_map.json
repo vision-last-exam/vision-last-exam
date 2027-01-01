@@ -1,0 +1,158 @@
+{
+ "label_01": {
+  "photo": "Dataset2/Foto(574).jpg",
+  "scale": 0.2951,
+  "crop_xy": [
+   450,
+   365
+  ],
+  "crop_wh": [
+   263,
+   125
+  ],
+  "rotated_180": true
+ },
+ "label_02": {
+  "photo": "Dataset2/Foto(536).jpg",
+  "scale": 0.3231,
+  "crop_xy": [
+   549,
+   344
+  ],
+  "crop_wh": [
+   241,
+   139
+  ],
+  "rotated_180": false
+ },
+ "label_03": {
+  "photo": "Dataset2/Foto(516).jpg",
+  "scale": 0.2554,
+  "crop_xy": [
+   429,
+   305
+  ],
+  "crop_wh": [
+   300,
+   166
+  ],
+  "rotated_180": false
+ },
+ "label_04": {
+  "photo": "Dataset2/Foto(558).jpg",
+  "scale": 0.3729,
+  "crop_xy": [
+   460,
+   356
+  ],
+  "crop_wh": [
+   215,
+   92
+  ],
+  "rotated_180": true
+ },
+ "label_05": {
+  "photo": "Dataset2/Foto(563).jpg",
+  "scale": 0.3207,
+  "crop_xy": [
+   473,
+   341
+  ],
+  "crop_wh": [
+   247,
+   122
+  ],
+  "rotated_180": true
+ },
+ "label_06": {
+  "photo": "Dataset2/Foto(714).jpg",
+  "scale": 0.2225,
+  "crop_xy": [
+   404,
+   315
+  ],
+  "crop_wh": [
+   333,
+   136
+  ],
+  "rotated_180": false
+ },
+ "label_07": {
+  "photo": "Dataset2/Foto(427).jpg",
+  "scale": 0.2184,
+  "crop_xy": [
+   377,
+   277
+  ],
+  "crop_wh": [
+   335,
+   209
+  ],
+  "rotated_180": false
+ },
+ "label_08": {
+  "photo": "Dataset2/Foto(484).jpg",
+  "scale": 0.235,
+  "crop_xy": [
+   470,
+   416
+  ],
+  "crop_wh": [
+   321,
+   65
+  ],
+  "rotated_180": true
+ },
+ "label_09": {
+  "photo": "Dataset2/Foto(568).jpg",
+  "scale": 0.2928,
+  "crop_xy": [
+   420,
+   370
+  ],
+  "crop_wh": [
+   264,
+   107
+  ],
+  "rotated_180": true
+ },
+ "label_10": {
+  "photo": "Dataset2/Foto(539).jpg",
+  "scale": 0.362,
+  "crop_xy": [
+   505,
+   389
+  ],
+  "crop_wh": [
+   221,
+   84
+  ],
+  "rotated_180": false
+ },
+ "label_11": {
+  "photo": "Dataset2/Foto(556).jpg",
+  "scale": 0.3382,
+  "crop_xy": [
+   489,
+   301
+  ],
+  "crop_wh": [
+   235,
+   109
+  ],
+  "rotated_180": true
+ },
+ "label_12": {
+  "photo": "Dataset2/Foto(533).jpg",
+  "scale": 0.2757,
+  "crop_xy": [
+   496,
+   384
+  ],
+  "crop_wh": [
+   280,
+   76
+  ],
+  "rotated_180": false
+ }
+}

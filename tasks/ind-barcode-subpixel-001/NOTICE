@@ -1,0 +1,6 @@
+Images: crops of photographs from the Medium Barcode 1D Collection, Dataset2 (camera without autofocus).
+Authors: Alessandro Zamberletti, Ignazio Gallo, Moreno Carullo, Elisabetta Binaghi, ArTe-Lab, University of Insubria.
+Reference: "Neural Image Restoration for Decoding 1-D Barcodes using Common Camera Phones", VISAPP 2010, https://doi.org/10.5220/0002811600050011
+Copy used: https://github.com/kamilkrzywanski/barcode-pro-datasets (artelab-medium-barcode-1d)
+License: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+Changes: cropped to the bars, reduced in size by area averaging, some crops turned by 180 degrees, renamed, saved as PNG.
