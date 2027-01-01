@@ -1,0 +1,101 @@
+{
+  "task_id": "med-ct-nodule-001",
+  "case": "LIDC-IDRI-0850",
+  "checksums": {
+    "validate_tasks.py": "b4703e2e0b9c82e254f3eaaf3ea78872c8f7296aaf97b03f7c20530179bbc1ee",
+    "check_verifier_robustness.py": "788c9070b469ee7874ae10310ab56486026850f2a6239426e4c1ac400604fce2",
+    "v02_compliance_checker.py": "dd6dc6adcd1f457d0c45a403435f0f29c6775cb9799d8397bc9db68384312085"
+  },
+  "stage": "Snapshot copied into tasks/med-ct-nodule-001, with identical environment, verifier, oracle, instructions and TOML.",
+  "compliance": "PASS",
+  "validation": {
+    "checked": 1,
+    "warnings": 0,
+    "registry": 122
+  },
+  "robustness": {
+    "network": "none",
+    "exit_0_reward_0": [
+      "empty_file",
+      "malformed_json",
+      "null_root",
+      "wrong_root_type",
+      "nan_constant",
+      "inf_constant",
+      "neg_inf_constant",
+      "duplicate_json_key",
+      "huge_integer"
+    ]
+  },
+  "extra_checks": "check_gates.py",
+  "harbor_version": "0.31.0",
+  "harbor_jobs": {
+    "oracle": {
+      "id": "2c954524-0f44-4b4b-94b1-da1bcadc6efa",
+      "started_at": "2026-12-31T20:07:49.839208",
+      "finished_at": "2026-12-31T20:08:00.600200",
+      "trials": 1,
+      "errors": 0,
+      "reward": 1.0,
+      "result_sha256": "5c97115d1c4c4769b5d6a45ecd322d11e7792e3a13bb647c684abe958620f0a6"
+    },
+    "nop": {
+      "id": "37d0bac2-10fe-4804-b516-117da89ddd87",
+      "started_at": "2026-12-31T20:08:10.600228",
+      "finished_at": "2026-12-31T20:08:19.669512",
+      "trials": 1,
+      "errors": 0,
+      "reward": 0.0,
+      "result_sha256": "da8676323b2bff35b38d2d42574c5cc6ec236515536e07d5b7feff83500b4e4e"
+    }
+  },
+  "isolated_oracle": {
+    "network": "none",
+    "cpus": 2,
+    "memory_mib": 2048,
+    "elapsed_seconds": 1.33,
+    "reward": 1
+  },
+  "file_hashes": {
+    "environment/Dockerfile": "baf0dc30b06ae01f2103aa88dcf2dc9532d71081e6f22f82f37059c4e346c53e",
+    "environment/assets/z_00.png": "92739ef88e8e39120d860d80325afa20556522a74fc3b9b9fa31fcf72bee51a4",
+    "environment/assets/z_01.png": "275e5e2785c32011171833f44ec437fd7517cd5b48dc0b8825d07bc9b7e34e47",
+    "environment/assets/z_02.png": "658fa536c04a0f769c09ce08d263a1bed959957dd960cd0be709c2a51fc3ca1b",
+    "environment/assets/z_03.png": "782501255c1e89ed1cc4191ce2b705b01e1400d74f50a25f8f17b350b3a595cf",
+    "environment/assets/z_04.png": "9ad1f8b8bbce135928a0675ee068cd09c0a2723590de47495fc12bf37cb8be2b",
+    "environment/assets/z_05.png": "d743e5a8af08d10bff17ba23a801d6aea2fb766275a45c800a649a5121f5c2a3",
+    "environment/assets/z_06.png": "45a7443bae57b7264dde027b5740f2c988bff9c21d1760fad00bf1cb78e76ef4",
+    "environment/assets/z_07.png": "b5f7595f9c1680ff514a5014ab57481edc80c8eb77279266421dd7d1de15f276",
+    "environment/assets/z_08.png": "540e8d5d4d661d21ba157f85b43487d3739e6f1c2e1191adceaeb8e1ab909d0a",
+    "environment/assets/z_09.png": "7232466589708249ff616f3be4dce009f85598fd9ad0601dfd67400bda1394fd",
+    "environment/assets/z_10.png": "d304478c6e19257df1eea1c7845eb0840a474c3dd2f12b6de7bc6b2b45dce612",
+    "environment/assets/z_11.png": "127f066908c58bf4b7617a4a99178ee70d07788f5cc0873495b7ccf708a5dc6e",
+    "environment/assets/z_12.png": "eba754d0325812b55bb93c2bdb763b8b44ad910587013c0688e29a5c0d5ae7f2",
+    "environment/assets/z_13.png": "d4942bdbc985530f0b28ffff632d60609b570af5dde138e34eccc01d66dc7340",
+    "environment/assets/z_14.png": "5e3301de25bd8b2103e8fec810fb34d0f97fa778b5267eb39031eef306b56a13",
+    "environment/assets/z_15.png": "5b531563444718e754c3a15659e59b4bf3f67434c064f0f57c918eb67bb247f1",
+    "environment/assets/z_16.png": "03040a04ac992591f3d3d6cca77da7191cb646990274e468e03a5c22c68d2bae",
+    "environment/assets/z_17.png": "414cb4ff5f33c5f5d6f7b95f055d40e9a5e2d5f3b4c819fa184ae778eabb80e1",
+    "environment/assets/z_18.png": "152a234d73e18bf688c923a8464f9561b918278579cdf4e6f3d9dad47276f9aa",
+    "environment/assets/z_19.png": "20a9ffa6b52d8f8eca978a192df796e4b9abf852dfc2eb6c14bba85d94d51b99",
+    "environment/assets/z_20.png": "d357da8bcdfb64558a86b400f4289a52bc856dffcf48d092c01d7d7748b77cff",
+    "environment/assets/z_21.png": "d14b5f573af9889f48c8f77d8d743a8acbc87f6dcd88678dfd9648fbd53c3006",
+    "environment/assets/z_22.png": "8034fcd5fbcdaece83bdaa4090b444ebf52b78167223fcf39f1a79beea22f220",
+    "environment/assets/z_23.png": "bcddd2bfc3d7223b72f151156a72a3140b6c08adc9054e563d7e1e05d54e5791",
+    "environment/assets/z_24.png": "940c14d7c34cb9716c8ab70c108c5e5e4495c7b31d171d6112e8b1913486811d",
+    "environment/assets/z_25.png": "7963bb4f8420109bab904b5a0577a94d62fd5301090cd3d436ef5004220709ce",
+    "environment/assets/z_26.png": "6ec242b3b3f372137e9eeaba3a089ca9a7516fb6be5a0e95ef0279f86e488221",
+    "environment/assets/z_27.png": "5ad74d1951df1cf1d51b21b53ec75fb0efb4ddfe7716510dc34eee16a8ecee1e",
+    "environment/assets/z_28.png": "b8a8513d08c54ccdf4cdadc16d889e0cd04bd6768ef5d89fab69f999e6e0f0b7",
+    "environment/assets/z_29.png": "542334c751e86b3f8f37b5c9b6f61179b4220ebdf3a511b202f5ce1da34e4a91",
+    "environment/assets/z_30.png": "095948de32a5bff4548d153adda697fa4485a05d50502c61baa1dd348b346fb0",
+    "environment/assets/z_31.png": "9a8a0d2905438c6602bd7aea63d738c0af208e06fc1a35fcbb28158e75204eac",
+    "tests/expected.json": "f5c7b5205b64937e9dcc48ec3d019190be3bef4a43d250fd75d2bf7ddad8b2ac",
+    "tests/evaluate.py": "f28d36e98ca44ca3410926a381dc7194735fac72d43e9ea6fd0e6b3948153af3",
+    "tests/test.sh": "4c0e0740a5d7d68c3bf9e2d4e53a82a5cce72c181b54aaccde2bc4a6d7298bf4",
+    "solution/solve.sh": "63c943c827367096054d8f42c2e953f318b056c7b229dd63daa16a21adb042bc",
+    "solution/solve.py": "0ecd35dc2ad6de6b3c4ebbb05e5711fa10716a9bc75b831a5fe347f106045ea4",
+    "task.toml": "056a42f2116461c56b754b38be9a7f588206a1d82dd1ced8561d5d513b2b7542",
+    "instruction.md": "71881f6b9649fd3b4c9b53fc24706f7f86d68ba2a41d5e946ac22f600dcde3e9"
+  }
+}

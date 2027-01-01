@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/med-ct-nodule-001"
+version = "1.0.0"
+description = "Localize a small pulmonary nodule among branching structures in one contiguous chest CT slab."
+keywords = ["chest CT", "volumetric localization", "pulmonary nodule", "vessel continuity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+image_count = 32
+image_resolution = "384x384"
+source_platform = "The Cancer Imaging Archive / NCI Imaging Data Commons"
+source_id = "10.7937/K9/TCIA.2015.LO9QL9SX / LIDC-IDRI-0850"
+source_license = "CC-BY-3.0"
+face_policy = "strict_zero_face"
+reward_rule = "One in-bounds integer xyz point within 8 pixels Euclidean in plane and 2 sections axially of the rounded majority-mask centroid, inclusive, earns 1. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

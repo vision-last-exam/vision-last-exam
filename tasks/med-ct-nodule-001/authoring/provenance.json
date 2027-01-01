@@ -1,0 +1,807 @@
+{
+  "is_synthetic": false,
+  "case": "LIDC-IDRI-0850",
+  "license": "CC-BY-3.0",
+  "upstream_sources": [
+    "https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX",
+    "https://www.cancerimagingarchive.net/wp-content/uploads/LIDC-XML-only.zip",
+    "https://idc-open-data.s3.amazonaws.com/3dfe71a5-af29-4138-bcf9-fa16bb0947b9/",
+    "https://idc-open-data.s3.amazonaws.com/?list-type=2&prefix=3dfe71a5-af29-4138-bcf9-fa16bb0947b9/"
+  ],
+  "ground_truth_citation": "Armato et al., Medical Physics (2011), doi:10.1118/1.3528204. TCIA LIDC-IDRI final XML reading sessions, tcia-lidc-xml/188/255.xml",
+  "series_count": 240,
+  "spacing_xyz_mm": [
+    0.626953,
+    0.626953,
+    1.25
+  ],
+  "transform": "Sort by increasing ImagePositionPatient[2], zero-based. Read [118:150, 54:438, 41:425] in z,y,x. Apply DICOM slope and intercept exactly, rotate 180 degrees in plane, store HU+32768 as unsigned 16-bit grayscale PNG without metadata.",
+  "majority_axial_span_mm": 6.752490462654797,
+  "consensus_rule": "Rasterize interiors excluding contour pixels. Use >=3 votes. Centroid in voxel indices rounded to nearest integer on each axis.",
+  "marks": [
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5396",
+      "source_indices": [
+        228
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5397",
+      "source_indices": [
+        215
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5398",
+      "source_indices": [
+        214
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5399",
+      "source_indices": [
+        204
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5400",
+      "source_indices": [
+        193
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5401",
+      "source_indices": [
+        166
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5402",
+      "source_indices": [
+        158
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5390",
+      "source_indices": [
+        88
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5403",
+      "source_indices": [
+        72
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5384",
+      "source_indices": [
+        55,
+        54,
+        53,
+        52,
+        51,
+        50,
+        49,
+        48,
+        47,
+        46,
+        45,
+        44,
+        43
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5391",
+      "source_indices": [
+        100
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5393",
+      "source_indices": [
+        190
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "unblindedReadNodule",
+      "id": "5418",
+      "source_indices": [
+        141,
+        140
+      ],
+      "in_crop": true,
+      "texture": 1,
+      "subtlety": 1,
+      "center_xyz": [
+        297.609,
+        148.672,
+        22.0
+      ]
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5404",
+      "source_indices": [
+        177
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5405",
+      "source_indices": [
+        173
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5406",
+      "source_indices": [
+        142
+      ],
+      "point": [
+        69,
+        128,
+        24
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5407",
+      "source_indices": [
+        142
+      ],
+      "point": [
+        84,
+        113,
+        24
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5408",
+      "source_indices": [
+        142
+      ],
+      "point": [
+        273,
+        100,
+        24
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5409",
+      "source_indices": [
+        120
+      ],
+      "point": [
+        294,
+        116,
+        2
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5410",
+      "source_indices": [
+        114
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5411",
+      "source_indices": [
+        80
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5412",
+      "source_indices": [
+        63
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5394",
+      "source_indices": [
+        133
+      ],
+      "point": [
+        46,
+        149,
+        15
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 1,
+      "category": "nonNodule",
+      "id": "5395",
+      "source_indices": [
+        164
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03632",
+      "source_indices": [
+        55,
+        54,
+        53,
+        52,
+        51,
+        50,
+        49,
+        48,
+        47,
+        46,
+        45,
+        44,
+        43,
+        42
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03643",
+      "source_indices": [
+        190
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03642",
+      "source_indices": [
+        100
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03647",
+      "source_indices": [
+        215
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03648",
+      "source_indices": [
+        214
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03650",
+      "source_indices": [
+        193
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03652",
+      "source_indices": [
+        158
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03873",
+      "source_indices": [
+        89
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "03874",
+      "source_indices": [
+        80
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "unblindedReadNodule",
+      "id": "20120",
+      "source_indices": [
+        140,
+        139
+      ],
+      "in_crop": true,
+      "texture": 5,
+      "subtlety": 3,
+      "center_xyz": [
+        296.709,
+        149.224,
+        21.567
+      ]
+    },
+    {
+      "session": 2,
+      "category": "nonNodule",
+      "id": "03644",
+      "source_indices": [
+        133
+      ],
+      "point": [
+        46,
+        149,
+        15
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 2,
+      "category": "nonNodule",
+      "id": "03645",
+      "source_indices": [
+        164
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "nonNodule",
+      "id": "03655",
+      "source_indices": [
+        173
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 2,
+      "category": "nonNodule",
+      "id": "03657",
+      "source_indices": [
+        142
+      ],
+      "point": [
+        84,
+        113,
+        24
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 3,
+      "category": "unblindedReadNodule",
+      "id": "IL057_196144",
+      "source_indices": [
+        55,
+        54,
+        53,
+        52,
+        51,
+        50,
+        49,
+        49,
+        48,
+        47,
+        46,
+        45,
+        44,
+        43,
+        42
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 3,
+      "category": "unblindedReadNodule",
+      "id": "IL057_196148",
+      "source_indices": [
+        90,
+        89
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 3,
+      "category": "unblindedReadNodule",
+      "id": "IL057_196153",
+      "source_indices": [
+        100
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 3,
+      "category": "unblindedReadNodule",
+      "id": "IL057_196154",
+      "source_indices": [
+        190
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 3,
+      "category": "unblindedReadNodule",
+      "id": "IL057_196164",
+      "source_indices": [
+        72
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 3,
+      "category": "unblindedReadNodule",
+      "id": "IL057_201243",
+      "source_indices": [
+        140,
+        139
+      ],
+      "in_crop": true,
+      "texture": 5,
+      "subtlety": 1,
+      "center_xyz": [
+        295.607,
+        149.644,
+        21.711
+      ]
+    },
+    {
+      "session": 3,
+      "category": "nonNodule",
+      "id": "IL057_196155",
+      "source_indices": [
+        133
+      ],
+      "point": [
+        46,
+        149,
+        15
+      ],
+      "in_crop": true
+    },
+    {
+      "session": 3,
+      "category": "nonNodule",
+      "id": "IL057_196156",
+      "source_indices": [
+        164
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 4,
+      "category": "unblindedReadNodule",
+      "id": "Nodule 001",
+      "source_indices": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 4,
+      "category": "unblindedReadNodule",
+      "id": "Nodule 007",
+      "source_indices": [
+        139,
+        140
+      ],
+      "in_crop": true,
+      "texture": 5,
+      "subtlety": 3,
+      "center_xyz": [
+        297.801,
+        150.656,
+        21.575
+      ]
+    },
+    {
+      "session": 4,
+      "category": "unblindedReadNodule",
+      "id": "Nodule 002",
+      "source_indices": [
+        89
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 4,
+      "category": "unblindedReadNodule",
+      "id": "Nodule 003",
+      "source_indices": [
+        100
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 4,
+      "category": "unblindedReadNodule",
+      "id": "Nodule 004",
+      "source_indices": [
+        72
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 4,
+      "category": "unblindedReadNodule",
+      "id": "Nodule 005",
+      "source_indices": [
+        166
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 4,
+      "category": "unblindedReadNodule",
+      "id": "Nodule 006",
+      "source_indices": [
+        190
+      ],
+      "in_crop": false
+    },
+    {
+      "session": 4,
+      "category": "nonNodule",
+      "id": "_Non-nodule 001",
+      "source_indices": [
+        63
+      ],
+      "in_crop": false
+    }
+  ],
+  "agreement_counts": {
+    "1": 104,
+    "2": 31,
+    "3": 51,
+    "4": 50
+  },
+  "centroid_xyz": [
+    296.94059405940595,
+    149.54455445544554,
+    21.663366336633665
+  ],
+  "raw_sha256": {
+    "XML.zip": "644557a3aa305602609c718b0cae33a93be762e8901a80bcd9df735b0ec6ab90",
+    "tcia-lidc-xml/188/255.xml": "fe312a48f3f57af4b5355f3319e105fccc2eae5dbea220113312d8b5204cc5a7",
+    "861be398-2380-4372-8ee5-068a1cf1f0d5.dcm": "c9d9a137a291c58e554e4cdc9efe9793e0cf119292a439c1dc22ac31d9ee2715",
+    "9a4dac50-2ed1-4799-8d69-a55ed747f17d.dcm": "872bb299ce89ab2f04d7e099d6cc84d136eb69b89178f54eb6594098e807eb7b",
+    "304b6bc1-faf6-4971-8d0e-0fa20bd39618.dcm": "db4dd41af7d5bdf98254fae555b8f88da442ef654c5d0da372af20fcfbbb84fc",
+    "76be68a8-058b-4bc7-9699-2b1ce0b636c3.dcm": "2460c51d6b115ed70990dbb3b59bab4742d9658b6ca76526f175509804cd0a76",
+    "6d7bb2d6-a100-4b4b-b267-c8d6515866e5.dcm": "89077e13299ec11f00d8bd88c8aa2e5d95afc7a3858e7b66d9ae54cda0978f8f",
+    "728a22d2-a719-4192-9dae-ccbe34cd30ef.dcm": "7ef3c8ec3fbc040372e83078d9f04686da619ae8e8c7dc94fcbf41162f9832af",
+    "8077e379-4304-4a7f-b1c8-779500abbfbb.dcm": "e2fe34a161e0b93cb747d207edb8a23d1c15afadb62ba7c9a99904fefe173161",
+    "1049dafd-1f91-465b-8c24-cfd824d1337c.dcm": "a3ebb07cfd36fab695bc0b5fd435be859df6ad56236b6efa1710c67c59e000a3",
+    "a2edd088-bb9d-466a-b9f1-94ea3878f43f.dcm": "15ee93c73c5836e6ac571c7a76750a5798b6af1809f8f94f1e1f6a4ebd869656",
+    "c847cd0c-ed97-496b-96b1-4601e2604101.dcm": "ce99439c88de8bb7b72a308b07e0e06481664d1f4c667d960d77247da6c04847",
+    "c0278067-599c-4fd7-9b0a-897c79cb5862.dcm": "94a24a6344d4d4bf4b3a95e7c2c3de9039d9a3ee253c6bb3784cc428df55fd35",
+    "e954db1b-4165-4bb4-a6f1-70cfd5a99976.dcm": "d6b26db02e275407f13547a7bfd2d41ada36c2fec48aed3adaa6aa2f674b7212",
+    "b61b206a-5b39-41ff-82ba-2d035a713779.dcm": "feb3dfb4991019bce851a224df277abd2391baa3edc375a57f3291b134a93666",
+    "bf588df5-b66f-4086-8cd4-e9273ed7dd8c.dcm": "e1c65b7e2fad9c7a0454a28fc898e1fa31c4de63366b4e6a665f992021d4ca19",
+    "00cf99ba-ee67-40e0-86b9-8082f11f2e04.dcm": "417235ef96cff770dab9b04fa050d25490535111617728a7e5e1e38edf186432",
+    "010d3530-ae4b-44a8-b17c-e45b3ef7974a.dcm": "475b8ed1b3cd7b9e6b94b988e39eeb2066476ccef0ce882ad3eb8bfbc495aa78",
+    "2729c40a-7fa2-4e54-915a-2f51aee94c2e.dcm": "b0f506c6c9d690c661d356b83f58a55da75f993f44c9b8bb6ade5a89a29309d7",
+    "650e86a0-9815-4a0a-b3c9-95c66c97d9b6.dcm": "ccb847fc57c9706ab834efaa916d9a4b4561b11058ef397b6e83f841694d682a",
+    "4f3d4fc1-062a-49db-8b77-1229a820832b.dcm": "97487fee63901c13255d4fcd93d967c7a7f47a1a5f02ee14af3739c0f38f9546",
+    "04d3b1a3-3c32-4b63-beae-11e25c32d22f.dcm": "3c33a683664f4906d9aca01c49059ecc44ddf023f0d95514e595cdbd4e37cf61",
+    "8968f681-aa43-4c67-810e-d5caa282c4d7.dcm": "3762ef437de04e7e178d0fb75481375a4f50f8e78932b58c5c66d3b7c400f228",
+    "6c980ead-4bdb-4ede-8c4f-50b3e155035b.dcm": "c4fa19edb62741ff92e7d93400c077f34a273468465db520f4aadd273b147fad",
+    "0810472b-c7c3-49ce-a09e-6b9d6f2fd6f0.dcm": "4204e572bb9c78592e64c1dc1f9adf88cde8a1d5da17d333308e5d6c579cec67",
+    "61fd59b2-48eb-4e54-bd27-10d38e274510.dcm": "283c199d8d0497c16dd3e956b8fa23a9e46c1176e2d31be7af683bdbed58924d",
+    "37c85b28-340f-46de-849f-b2fc06940f45.dcm": "eac3c747673b11e89e7fc289c487de42d47ab23d15695380ff9d7b55340044b8",
+    "fe533046-6e65-441f-9cd6-11f01cb16a96.dcm": "386f76e99c154897851ee925b9635f7a5a699ed5e8d694c7a9c3171e42d075ce",
+    "4878e2b6-8c6f-4f7a-bc52-72829f7e0aa9.dcm": "1c463dc47b3ad6e13694b95b51bf08490b34d991738ece12cec4bc999a89c9aa",
+    "fe7a521e-9faa-4cca-89c1-620f0bb2adef.dcm": "ffde2ba8cb818ef3d7bda57722f39bee2d0020063d0e76316d621fae78d9980b",
+    "63675061-dac3-45af-bf9c-382ff839bf8b.dcm": "0e3e6ae94ad323a3befc6fe4826701d9e690cc89b9d65c70a8a42ac20f2cb3c7",
+    "f57f2659-1348-41b6-a5a8-b670c80e5601.dcm": "e1af38f4d008468d52af852a65f4f8724bc3bbd5ac3ac208c52d591335f46ef6",
+    "ae328b22-f7f1-4429-9919-e7306c701acf.dcm": "e579c4e00cff2ca6c93af645cff24220379351645685ac71d9fefb6920ce2d5d",
+    "7973a4b3-871d-4730-b72a-585d8ae47d7b.dcm": "9e98f8c48b4531324ae34c17b8d7c39d6ca85cdb9ed3a97e5ea4fca0c9d7b704"
+  },
+  "outputs": {
+    "z_00.png": {
+      "input": "861be398-2380-4372-8ee5-068a1cf1f0d5.dcm",
+      "sha256": "92739ef88e8e39120d860d80325afa20556522a74fc3b9b9fa31fcf72bee51a4"
+    },
+    "z_01.png": {
+      "input": "9a4dac50-2ed1-4799-8d69-a55ed747f17d.dcm",
+      "sha256": "275e5e2785c32011171833f44ec437fd7517cd5b48dc0b8825d07bc9b7e34e47"
+    },
+    "z_02.png": {
+      "input": "304b6bc1-faf6-4971-8d0e-0fa20bd39618.dcm",
+      "sha256": "658fa536c04a0f769c09ce08d263a1bed959957dd960cd0be709c2a51fc3ca1b"
+    },
+    "z_03.png": {
+      "input": "76be68a8-058b-4bc7-9699-2b1ce0b636c3.dcm",
+      "sha256": "782501255c1e89ed1cc4191ce2b705b01e1400d74f50a25f8f17b350b3a595cf"
+    },
+    "z_04.png": {
+      "input": "6d7bb2d6-a100-4b4b-b267-c8d6515866e5.dcm",
+      "sha256": "9ad1f8b8bbce135928a0675ee068cd09c0a2723590de47495fc12bf37cb8be2b"
+    },
+    "z_05.png": {
+      "input": "728a22d2-a719-4192-9dae-ccbe34cd30ef.dcm",
+      "sha256": "d743e5a8af08d10bff17ba23a801d6aea2fb766275a45c800a649a5121f5c2a3"
+    },
+    "z_06.png": {
+      "input": "8077e379-4304-4a7f-b1c8-779500abbfbb.dcm",
+      "sha256": "45a7443bae57b7264dde027b5740f2c988bff9c21d1760fad00bf1cb78e76ef4"
+    },
+    "z_07.png": {
+      "input": "1049dafd-1f91-465b-8c24-cfd824d1337c.dcm",
+      "sha256": "b5f7595f9c1680ff514a5014ab57481edc80c8eb77279266421dd7d1de15f276"
+    },
+    "z_08.png": {
+      "input": "a2edd088-bb9d-466a-b9f1-94ea3878f43f.dcm",
+      "sha256": "540e8d5d4d661d21ba157f85b43487d3739e6f1c2e1191adceaeb8e1ab909d0a"
+    },
+    "z_09.png": {
+      "input": "c847cd0c-ed97-496b-96b1-4601e2604101.dcm",
+      "sha256": "7232466589708249ff616f3be4dce009f85598fd9ad0601dfd67400bda1394fd"
+    },
+    "z_10.png": {
+      "input": "c0278067-599c-4fd7-9b0a-897c79cb5862.dcm",
+      "sha256": "d304478c6e19257df1eea1c7845eb0840a474c3dd2f12b6de7bc6b2b45dce612"
+    },
+    "z_11.png": {
+      "input": "e954db1b-4165-4bb4-a6f1-70cfd5a99976.dcm",
+      "sha256": "127f066908c58bf4b7617a4a99178ee70d07788f5cc0873495b7ccf708a5dc6e"
+    },
+    "z_12.png": {
+      "input": "b61b206a-5b39-41ff-82ba-2d035a713779.dcm",
+      "sha256": "eba754d0325812b55bb93c2bdb763b8b44ad910587013c0688e29a5c0d5ae7f2"
+    },
+    "z_13.png": {
+      "input": "bf588df5-b66f-4086-8cd4-e9273ed7dd8c.dcm",
+      "sha256": "d4942bdbc985530f0b28ffff632d60609b570af5dde138e34eccc01d66dc7340"
+    },
+    "z_14.png": {
+      "input": "00cf99ba-ee67-40e0-86b9-8082f11f2e04.dcm",
+      "sha256": "5e3301de25bd8b2103e8fec810fb34d0f97fa778b5267eb39031eef306b56a13"
+    },
+    "z_15.png": {
+      "input": "010d3530-ae4b-44a8-b17c-e45b3ef7974a.dcm",
+      "sha256": "5b531563444718e754c3a15659e59b4bf3f67434c064f0f57c918eb67bb247f1"
+    },
+    "z_16.png": {
+      "input": "2729c40a-7fa2-4e54-915a-2f51aee94c2e.dcm",
+      "sha256": "03040a04ac992591f3d3d6cca77da7191cb646990274e468e03a5c22c68d2bae"
+    },
+    "z_17.png": {
+      "input": "650e86a0-9815-4a0a-b3c9-95c66c97d9b6.dcm",
+      "sha256": "414cb4ff5f33c5f5d6f7b95f055d40e9a5e2d5f3b4c819fa184ae778eabb80e1"
+    },
+    "z_18.png": {
+      "input": "4f3d4fc1-062a-49db-8b77-1229a820832b.dcm",
+      "sha256": "152a234d73e18bf688c923a8464f9561b918278579cdf4e6f3d9dad47276f9aa"
+    },
+    "z_19.png": {
+      "input": "04d3b1a3-3c32-4b63-beae-11e25c32d22f.dcm",
+      "sha256": "20a9ffa6b52d8f8eca978a192df796e4b9abf852dfc2eb6c14bba85d94d51b99"
+    },
+    "z_20.png": {
+      "input": "8968f681-aa43-4c67-810e-d5caa282c4d7.dcm",
+      "sha256": "d357da8bcdfb64558a86b400f4289a52bc856dffcf48d092c01d7d7748b77cff"
+    },
+    "z_21.png": {
+      "input": "6c980ead-4bdb-4ede-8c4f-50b3e155035b.dcm",
+      "sha256": "d14b5f573af9889f48c8f77d8d743a8acbc87f6dcd88678dfd9648fbd53c3006"
+    },
+    "z_22.png": {
+      "input": "0810472b-c7c3-49ce-a09e-6b9d6f2fd6f0.dcm",
+      "sha256": "8034fcd5fbcdaece83bdaa4090b444ebf52b78167223fcf39f1a79beea22f220"
+    },
+    "z_23.png": {
+      "input": "61fd59b2-48eb-4e54-bd27-10d38e274510.dcm",
+      "sha256": "bcddd2bfc3d7223b72f151156a72a3140b6c08adc9054e563d7e1e05d54e5791"
+    },
+    "z_24.png": {
+      "input": "37c85b28-340f-46de-849f-b2fc06940f45.dcm",
+      "sha256": "940c14d7c34cb9716c8ab70c108c5e5e4495c7b31d171d6112e8b1913486811d"
+    },
+    "z_25.png": {
+      "input": "fe533046-6e65-441f-9cd6-11f01cb16a96.dcm",
+      "sha256": "7963bb4f8420109bab904b5a0577a94d62fd5301090cd3d436ef5004220709ce"
+    },
+    "z_26.png": {
+      "input": "4878e2b6-8c6f-4f7a-bc52-72829f7e0aa9.dcm",
+      "sha256": "6ec242b3b3f372137e9eeaba3a089ca9a7516fb6be5a0e95ef0279f86e488221"
+    },
+    "z_27.png": {
+      "input": "fe7a521e-9faa-4cca-89c1-620f0bb2adef.dcm",
+      "sha256": "5ad74d1951df1cf1d51b21b53ec75fb0efb4ddfe7716510dc34eee16a8ecee1e"
+    },
+    "z_28.png": {
+      "input": "63675061-dac3-45af-bf9c-382ff839bf8b.dcm",
+      "sha256": "b8a8513d08c54ccdf4cdadc16d889e0cd04bd6768ef5d89fab69f999e6e0f0b7"
+    },
+    "z_29.png": {
+      "input": "f57f2659-1348-41b6-a5a8-b670c80e5601.dcm",
+      "sha256": "542334c751e86b3f8f37b5c9b6f61179b4220ebdf3a511b202f5ce1da34e4a91"
+    },
+    "z_30.png": {
+      "input": "ae328b22-f7f1-4429-9919-e7306c701acf.dcm",
+      "sha256": "095948de32a5bff4548d153adda697fa4485a05d50502c61baa1dd348b346fb0"
+    },
+    "z_31.png": {
+      "input": "7973a4b3-871d-4730-b72a-585d8ae47d7b.dcm",
+      "sha256": "9a8a0d2905438c6602bd7aea63d738c0af208e06fc1a35fcbb28158e75204eac"
+    }
+  }
+}
