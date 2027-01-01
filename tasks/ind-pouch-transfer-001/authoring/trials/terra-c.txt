@@ -1,0 +1,4 @@
+Model: GPT-6; exact model variant is not independently exposed in this session.
+Method: Extracted every video frame using OpenCV, compared contact sheets and pouch folds across stages, and evaluated SIFT feature matching and image template correlations. Computed frame-to-frame motion of the pouch and RMS envelopes of the 24 kHz audio, then aligned repeated motion/audio patterns subject to the stated timing constraints. Chose one-to-one assignments jointly. Scripts and plots are in scratch/.
+Uncertainty: Flight-to-placement links F1-D5, F2-D2 and F5-D4 are supported by matching visual features; the remaining links and especially pickup-to-flight links are less certain. Audio synchronization is approximate because visible movement and sound peaks need not coincide exactly, and unrelated audio peaks are present. All-or-nothing correctness is uncertain.
+External information: None. Only the three supplied files were read, and local processing was performed.

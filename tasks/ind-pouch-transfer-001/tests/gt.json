@@ -1,0 +1,39 @@
+{
+  "cycles": {
+    "P1": {
+      "place": "D3",
+      "flight": "F3",
+      "sound": "S5",
+      "pickup_sample": 16000,
+      "placement_sample": 136000
+    },
+    "P2": {
+      "place": "D2",
+      "flight": "F4",
+      "sound": "S2",
+      "pickup_sample": 31200,
+      "placement_sample": 146440
+    },
+    "P3": {
+      "place": "D5",
+      "flight": "F1",
+      "sound": "S4",
+      "pickup_sample": 1600,
+      "placement_sample": 112000
+    },
+    "P4": {
+      "place": "D1",
+      "flight": "F2",
+      "sound": "S1",
+      "pickup_sample": 28040,
+      "placement_sample": 152840
+    },
+    "P5": {
+      "place": "D4",
+      "flight": "F5",
+      "sound": "S3",
+      "pickup_sample": 16800,
+      "placement_sample": 146400
+    }
+  }
+}

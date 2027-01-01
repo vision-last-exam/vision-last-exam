@@ -1,0 +1,9 @@
+{
+  "cycles": {
+    "P1": {"flight": "F4", "place": "D5", "sound": "S5", "pickup_ms": 650, "placement_ms": 5700},
+    "P2": {"flight": "F5", "place": "D4", "sound": "S2", "pickup_ms": 1280, "placement_ms": 6330},
+    "P3": {"flight": "F2", "place": "D2", "sound": "S4", "pickup_ms": 80, "placement_ms": 4680},
+    "P4": {"flight": "F1", "place": "D3", "sound": "S1", "pickup_ms": 1140, "placement_ms": 6090},
+    "P5": {"flight": "F3", "place": "D1", "sound": "S3", "pickup_ms": 700, "placement_ms": 5550}
+  }
+}

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-pouch-transfer-001"
+version = "0.4.1"
+description = "Reconstruct five interrupted robot transfers from three camera queues and high-band microphone records of pouch deformation."
+keywords = ["vle", "industrial-inspection", "grasping", "occlusion", "acoustic-transients", "ind"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "I. Micro-Perception"
+modality = "audio_visual"
+source_platform = "original_capture"
+source_id = "capture-af095148c06dfce8"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "288x128"
+video_fps = 30
+video_duration_sec = 23
+reward_rule = "Binary {0,1}. All five flight, placement and sound assignments exact, and every pickup and placement start within 70 ms inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

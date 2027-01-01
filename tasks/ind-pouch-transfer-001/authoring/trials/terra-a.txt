@@ -1,0 +1,5 @@
+Model identity: GPT-6 (the runtime instructions identify the assistant as GPT-6; the requested GPT-6.1 Terra variant is not independently confirmed).
+
+I examined sampled frames, extracted visual frame-difference signals, computed SIFT feature correspondences between clips, and compared audio energy envelopes with visible pickup deformation and placement/release movements. The first-exposure estimates use the matching transient and local video frame number. The strongest flight/placement feature matches were F2-D2 and F5-D4; F1-D5 was supported more weakly. F3-D3 and F4-D1 were assigned using remaining visual/temporal continuity and are particularly uncertain. The times are estimates from motion/audio alignment, also uncertain; loud unrelated sounds and deformation preceding or following sound limit precision.
+
+Outside information: none. Only instruction.md, bench.mp4 and microphone.wav from the supplied folder were read as task data. Local Python/OpenCV/SciPy processing was used.

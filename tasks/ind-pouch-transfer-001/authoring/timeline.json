@@ -1,0 +1,92 @@
+[
+  {
+    "pick": "P2",
+    "place": "D2",
+    "flight": "F4",
+    "sound": "S2",
+    "origin": 143,
+    "sample": 114400,
+    "pick_first": 182,
+    "flight_first": 275,
+    "place_first": 326,
+    "max_clock_error_ms": 1.6667,
+    "ticks_600hz": {
+      "origin": 2860,
+      "pick_first": 3640,
+      "flight_first": 5501,
+      "place_first": 6521
+    }
+  },
+  {
+    "pick": "P3",
+    "place": "D5",
+    "flight": "F1",
+    "sound": "S4",
+    "origin": 871,
+    "sample": 696880,
+    "pick_first": 873,
+    "flight_first": 963,
+    "place_first": 1011,
+    "max_clock_error_ms": 0.0,
+    "ticks_600hz": {
+      "origin": 17422,
+      "pick_first": 17462,
+      "flight_first": 19262,
+      "place_first": 20222
+    }
+  },
+  {
+    "pick": "P1",
+    "place": "D3",
+    "flight": "F3",
+    "sound": "S5",
+    "origin": 1807,
+    "sample": 1445760,
+    "pick_first": 1827,
+    "flight_first": 1923,
+    "place_first": 1977,
+    "max_clock_error_ms": 0.0,
+    "ticks_600hz": {
+      "origin": 36144,
+      "pick_first": 36544,
+      "flight_first": 38464,
+      "place_first": 39544
+    }
+  },
+  {
+    "pick": "P5",
+    "place": "D4",
+    "flight": "F5",
+    "sound": "S3",
+    "origin": 2771,
+    "sample": 2217040,
+    "pick_first": 2792,
+    "flight_first": 2894,
+    "place_first": 2954,
+    "max_clock_error_ms": 0.0,
+    "ticks_600hz": {
+      "origin": 55426,
+      "pick_first": 55846,
+      "flight_first": 57886,
+      "place_first": 59086
+    }
+  },
+  {
+    "pick": "P4",
+    "place": "D1",
+    "flight": "F2",
+    "sound": "S1",
+    "origin": 3680,
+    "sample": 2944280,
+    "pick_first": 3715,
+    "flight_first": 3814,
+    "place_first": 3871,
+    "max_clock_error_ms": 1.6667,
+    "ticks_600hz": {
+      "origin": 73607,
+      "pick_first": 74308,
+      "flight_first": 76288,
+      "place_first": 77428
+    }
+  }
+]
