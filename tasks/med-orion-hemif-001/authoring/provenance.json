@@ -1,0 +1,193 @@
+{
+  "task_id": "med-orion-hemif-001",
+  "source": {
+    "dataset": "ORION-CRC Same-Section H&E and 19-Channel Multiplex Immunofluorescence Atlas",
+    "citation": "Lin et al., Nature Cancer 4:1036-1052 (2023), DOI 10.1038/s43018-023-00576-1",
+    "bucket": "s3://lin-2023-orion-crc/data",
+    "scan_batch_date": "2022-01-06",
+    "license": "CC BY 4.0"
+  },
+  "rng_policy": {
+    "geometry_and_shuffle": "os_entropy_unseeded_default",
+    "pixel_dither": "separate_unseeded_os_entropy"
+  },
+  "optics": {
+    "he_size_px": 240,
+    "he_radius_px": 114,
+    "mif_size_px": 104,
+    "mif_radius_px": 48,
+    "pre_blur_sigma": 0.85,
+    "post_psf_sigma": 0.65,
+    "dither_std": 1.4,
+    "mif_pedestal": 12.0,
+    "mif_read_noise": 3.0,
+    "mif_marker": "single-marker AF1-subtracted CD45 (pan-leukocyte) rendered with viridis LUT",
+    "excluded_channels": [
+      "Hoechst (all nuclei)",
+      "Pan-CK (epithelium)",
+      "Ki-67 (proliferating nuclei)",
+      "SMA (smooth muscle)",
+      "AF1 (autofluorescence, regressed out)"
+    ],
+    "he_color_norm": "reinhard_lab_chromaticity_equalization"
+  },
+  "summary": {
+    "num_sites": 16,
+    "slides_used": [
+      "CRC02",
+      "CRC03",
+      "CRC04"
+    ],
+    "flip_true_count": 8,
+    "flip_false_count": 8,
+    "total_png_bytes": 1457280
+  },
+  "selected_sites": [
+    {
+      "pool_id": 0,
+      "slide": "CRC02",
+      "cx": 27136,
+      "cy": 12544,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 1,
+      "slide": "CRC02",
+      "cx": 42496,
+      "cy": 14848,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 4,
+      "slide": "CRC02",
+      "cx": 31744,
+      "cy": 22528,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 5,
+      "slide": "CRC02",
+      "cx": 5632,
+      "cy": 24064,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 6,
+      "slide": "CRC03",
+      "cx": 54016,
+      "cy": 7936,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 8,
+      "slide": "CRC03",
+      "cx": 46336,
+      "cy": 33280,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 9,
+      "slide": "CRC03",
+      "cx": 4096,
+      "cy": 26368,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 10,
+      "slide": "CRC03",
+      "cx": 15616,
+      "cy": 25600,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 12,
+      "slide": "CRC04",
+      "cx": 64000,
+      "cy": 5632,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 13,
+      "slide": "CRC04",
+      "cx": 70144,
+      "cy": 6400,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 14,
+      "slide": "CRC04",
+      "cx": 73984,
+      "cy": 12544,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 15,
+      "slide": "CRC04",
+      "cx": 80896,
+      "cy": 29440,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 16,
+      "slide": "CRC02",
+      "cx": 34816,
+      "cy": 17152,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 17,
+      "slide": "CRC03",
+      "cx": 54784,
+      "cy": 31744,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 18,
+      "slide": "CRC04",
+      "cx": 38656,
+      "cy": 11776,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 19,
+      "slide": "CRC04",
+      "cx": 50176,
+      "cy": 11776,
+      "win_native": 3072
+    }
+  ],
+  "asset_sha256": {
+    "he/he_01.png": "6a4b849086eb3e4e1d26d46f71579abffbe0aefa238467caafb3738217d7b1a7",
+    "he/he_02.png": "5380cdb4ec37966be22b615ffa35013be8127a15a701dfcd758a45fdb14b7f02",
+    "he/he_03.png": "0e9bbd1925f74ce2f9ee39969f9d802d9e1111849e5aaf0bd1d2b263faa0d158",
+    "he/he_04.png": "5c9ae7280bfb6046bf6a7c571f43e7927d557001aa4751a9d9d8de86f86b3809",
+    "he/he_05.png": "99f63019e07fdf3b1a06ac7826a92de48be98a5fc5d4e4d5d829428cbed13019",
+    "he/he_06.png": "837d697daed81abf85096b7f823a703358f340603c2d1592e6af34191b2d59a6",
+    "he/he_07.png": "36fe944b72f7b35be3ceead6c45059955d69b9fd68062ea5bf6a6d9d50aa0ada",
+    "he/he_08.png": "e400f5f6f6c3d54b54cab18c9918e1ca2889b09122f150897fb51772cab3ac06",
+    "he/he_09.png": "c2ee64970d911b3dfca198cf58ce8191061efd8af2527e067121a407cdba090b",
+    "he/he_10.png": "98eef7482c7b2a9265728d9df2eae258ae495c4e9d7d31c68ec42a99f9929f95",
+    "he/he_11.png": "43d55de69457e1084b95b91b6c0bc735ce7ddd0bb8e0ccf7dd2eaf17a0e5472a",
+    "he/he_12.png": "fab95c5be65f27806edbe4c02e4b4e9547f317dd2f3a48c9e4671566e80d5482",
+    "he/he_13.png": "8d85efcce1c166dad62204d1bf4a06fcb9b2842f36261d1b8fa7137e1cdb6ce9",
+    "he/he_14.png": "270ef34dc0f25c559b75b399e8de93f52743f6060a3587b4770851be78aa765a",
+    "he/he_15.png": "4eaf8eb4d7a9eb3bfa3946974273ebab0a29e4cd051fb5f2b1868c0efb8f70cb",
+    "he/he_16.png": "91d7f9b087e7fd80beddbe26e050384d0318915836ba70805772dd48e6d9ee6f",
+    "mif/mif_01.png": "d6f64e9276f0fad3242753ab4c83c81b9d5c2b8d489b1f7191153f3b4fe027a4",
+    "mif/mif_02.png": "9fa7c7bd711dedccf552712898a6891e194b1af442040faa3641b82de5e45ba5",
+    "mif/mif_03.png": "75994101c7ba49de5f5baae1dfb9b574fe535697f2a0e5c554ef5cffe5528826",
+    "mif/mif_04.png": "2dc10cf4ce2333759d35ea692f521a113988712d66d76eea960d4a23ddf7f8db",
+    "mif/mif_05.png": "b66312d4d8497a192bd4de2eaa179f0415ff241ae1773d97c7058e79ae087acf",
+    "mif/mif_06.png": "0bec2391e9e14f401a2813c00a99db565d4486c0c4d11373de230e362a611088",
+    "mif/mif_07.png": "a5ff6ecdc3eecfe3b71c313ceca6ec70f36d177a8e82e41064e16e4df14de400",
+    "mif/mif_08.png": "5eff3257cee81d381a80d90a891f697a44f051e3d760b5ff420c2ea36328e620",
+    "mif/mif_09.png": "ef7e5176332f801204d634137cbc45dbd15cd6de6df32f9677eca49d6bbf01e0",
+    "mif/mif_10.png": "3e6185bfa5fe085a02f093e21808cfc9d53a47f59056fc781b27897fdb30b260",
+    "mif/mif_11.png": "136d5a0eed29537019ff9441744216c59b148fbdfe83fd0602d5538c0849127e",
+    "mif/mif_12.png": "25855aae14434494dbfbcf2e12a885c56d2a136a662c9413d9ef3ad726dd60cb",
+    "mif/mif_13.png": "8620426a4b72d4874edabfa533c47e1190294b7233e95cb54dc65861fbdc12d4",
+    "mif/mif_14.png": "d0c46f594ff46afa1e4e67d1e0cb8bb6f0330bd91abe2b115f395e0d446f0538",
+    "mif/mif_15.png": "b4ea9fb993fe9e34e7acbb118d749fb5eeb8261d165c0fdb47237acdb1ee7cca",
+    "mif/mif_16.png": "4b061fb29ab5e3d9e0a6d1317017a14aaa5d4d610e09dc005a00c094cdc767bc"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "task_id": "med-orion-hemif-001",
+  "he_size_px": 240,
+  "mif_size_px": 104,
+  "pos_tolerance_px": 18.0,
+  "angle_tolerance_deg": 15.0,
+  "valid_he_ids": [
+    "he_01",
+    "he_02",
+    "he_03",
+    "he_04",
+    "he_05",
+    "he_06",
+    "he_07",
+    "he_08",
+    "he_09",
+    "he_10",
+    "he_11",
+    "he_12",
+    "he_13",
+    "he_14",
+    "he_15",
+    "he_16"
+  ],
+  "alignments": {
+    "mif_01": {
+      "he_id": "he_15",
+      "center": [
+        161.1,
+        135.58
+      ],
+      "flip": true,
+      "angle_deg": 322.33,
+      "rel_scale": 0.9155,
+      "he_disc_angle_deg": 218.14,
+      "pool_id": 5,
+      "slide": "CRC02"
+    },
+    "mif_02": {
+      "he_id": "he_09",
+      "center": [
+        138.75,
+        93.63
+      ],
+      "flip": false,
+      "angle_deg": 259.21,
+      "rel_scale": 1.0828,
+      "he_disc_angle_deg": 102.34,
+      "pool_id": 14,
+      "slide": "CRC04"
+    },
+    "mif_03": {
+      "he_id": "he_13",
+      "center": [
+        136.13,
+        77.11
+      ],
+      "flip": true,
+      "angle_deg": 3.09,
+      "rel_scale": 0.912,
+      "he_disc_angle_deg": 227.69,
+      "pool_id": 4,
+      "slide": "CRC02"
+    },
+    "mif_04": {
+      "he_id": "he_07",
+      "center": [
+        144.84,
+        119.47
+      ],
+      "flip": false,
+      "angle_deg": 161.53,
+      "rel_scale": 0.9128,
+      "he_disc_angle_deg": 7.78,
+      "pool_id": 18,
+      "slide": "CRC04"
+    },
+    "mif_05": {
+      "he_id": "he_05",
+      "center": [
+        84.62,
+        91.86
+      ],
+      "flip": true,
+      "angle_deg": 139.61,
+      "rel_scale": 0.9996,
+      "he_disc_angle_deg": 287.22,
+      "pool_id": 19,
+      "slide": "CRC04"
+    },
+    "mif_06": {
+      "he_id": "he_14",
+      "center": [
+        149.4,
+        87.73
+      ],
+      "flip": true,
+      "angle_deg": 345.35,
+      "rel_scale": 1.0544,
+      "he_disc_angle_deg": 0.74,
+      "pool_id": 10,
+      "slide": "CRC03"
+    },
+    "mif_07": {
+      "he_id": "he_04",
+      "center": [
+        147.95,
+        87.51
+      ],
+      "flip": false,
+      "angle_deg": 311.3,
+      "rel_scale": 1.0774,
+      "he_disc_angle_deg": 235.95,
+      "pool_id": 9,
+      "slide": "CRC03"
+    },
+    "mif_08": {
+      "he_id": "he_01",
+      "center": [
+        145.86,
+        102.9
+      ],
+      "flip": false,
+      "angle_deg": 84.15,
+      "rel_scale": 0.9775,
+      "he_disc_angle_deg": 11.06,
+      "pool_id": 8,
+      "slide": "CRC03"
+    },
+    "mif_09": {
+      "he_id": "he_03",
+      "center": [
+        147.39,
+        92.51
+      ],
+      "flip": true,
+      "angle_deg": 6.02,
+      "rel_scale": 1.0329,
+      "he_disc_angle_deg": 215.53,
+      "pool_id": 16,
+      "slide": "CRC02"
+    },
+    "mif_10": {
+      "he_id": "he_11",
+      "center": [
+        162.6,
+        135.66
+      ],
+      "flip": true,
+      "angle_deg": 281.77,
+      "rel_scale": 1.0058,
+      "he_disc_angle_deg": 194.68,
+      "pool_id": 0,
+      "slide": "CRC02"
+    },
+    "mif_11": {
+      "he_id": "he_02",
+      "center": [
+        83.48,
+        140.33
+      ],
+      "flip": false,
+      "angle_deg": 79.26,
+      "rel_scale": 0.9469,
+      "he_disc_angle_deg": 68.44,
+      "pool_id": 12,
+      "slide": "CRC04"
+    },
+    "mif_12": {
+      "he_id": "he_10",
+      "center": [
+        135.51,
+        102.73
+      ],
+      "flip": false,
+      "angle_deg": 184.85,
+      "rel_scale": 1.0459,
+      "he_disc_angle_deg": 98.52,
+      "pool_id": 6,
+      "slide": "CRC03"
+    },
+    "mif_13": {
+      "he_id": "he_12",
+      "center": [
+        157.6,
+        104.5
+      ],
+      "flip": true,
+      "angle_deg": 106.68,
+      "rel_scale": 1.0951,
+      "he_disc_angle_deg": 241.16,
+      "pool_id": 15,
+      "slide": "CRC04"
+    },
+    "mif_14": {
+      "he_id": "he_08",
+      "center": [
+        141.06,
+        152.1
+      ],
+      "flip": false,
+      "angle_deg": 133.14,
+      "rel_scale": 1.0575,
+      "he_disc_angle_deg": 220.69,
+      "pool_id": 17,
+      "slide": "CRC03"
+    },
+    "mif_15": {
+      "he_id": "he_06",
+      "center": [
+        143.9,
+        115.33
+      ],
+      "flip": false,
+      "angle_deg": 135.34,
+      "rel_scale": 1.0103,
+      "he_disc_angle_deg": 193.21,
+      "pool_id": 1,
+      "slide": "CRC02"
+    },
+    "mif_16": {
+      "he_id": "he_16",
+      "center": [
+        117.8,
+        83.14
+      ],
+      "flip": true,
+      "angle_deg": 287.64,
+      "rel_scale": 0.9149,
+      "he_disc_angle_deg": 78.7,
+      "pool_id": 13,
+      "slide": "CRC04"
+    }
+  }
+}

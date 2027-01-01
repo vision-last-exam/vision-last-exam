@@ -1,0 +1,214 @@
+{
+  "source_bucket": "https://lin-2023-orion-crc.s3.amazonaws.com",
+  "batch_date": "2022-01-06",
+  "channels": {
+    "AF1": 2,
+    "CD45": 4,
+    "Ki67": 17,
+    "PanCK": 18,
+    "SMA": 19
+  },
+  "fetch_size_px": 480,
+  "sites": [
+    {
+      "pool_id": 0,
+      "default_selected": true,
+      "slide": "CRC02",
+      "he_key": "data/CRC02/18459_LSP10364_US_SCAN_OR_001__092347-registered.ome.tif",
+      "mif_key": "data/CRC02/P37_S30_A24_C59kX_E15_20220106_014319_409148-zlib.ome.tiff",
+      "cx": 27136,
+      "cy": 12544,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 1,
+      "default_selected": true,
+      "slide": "CRC02",
+      "he_key": "data/CRC02/18459_LSP10364_US_SCAN_OR_001__092347-registered.ome.tif",
+      "mif_key": "data/CRC02/P37_S30_A24_C59kX_E15_20220106_014319_409148-zlib.ome.tiff",
+      "cx": 42496,
+      "cy": 14848,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 2,
+      "default_selected": false,
+      "slide": "CRC02",
+      "he_key": "data/CRC02/18459_LSP10364_US_SCAN_OR_001__092347-registered.ome.tif",
+      "mif_key": "data/CRC02/P37_S30_A24_C59kX_E15_20220106_014319_409148-zlib.ome.tiff",
+      "cx": 20992,
+      "cy": 18688,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 3,
+      "default_selected": false,
+      "slide": "CRC02",
+      "he_key": "data/CRC02/18459_LSP10364_US_SCAN_OR_001__092347-registered.ome.tif",
+      "mif_key": "data/CRC02/P37_S30_A24_C59kX_E15_20220106_014319_409148-zlib.ome.tiff",
+      "cx": 9472,
+      "cy": 11008,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 4,
+      "default_selected": true,
+      "slide": "CRC02",
+      "he_key": "data/CRC02/18459_LSP10364_US_SCAN_OR_001__092347-registered.ome.tif",
+      "mif_key": "data/CRC02/P37_S30_A24_C59kX_E15_20220106_014319_409148-zlib.ome.tiff",
+      "cx": 31744,
+      "cy": 22528,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 5,
+      "default_selected": true,
+      "slide": "CRC02",
+      "he_key": "data/CRC02/18459_LSP10364_US_SCAN_OR_001__092347-registered.ome.tif",
+      "mif_key": "data/CRC02/P37_S30_A24_C59kX_E15_20220106_014319_409148-zlib.ome.tiff",
+      "cx": 5632,
+      "cy": 24064,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 6,
+      "default_selected": true,
+      "slide": "CRC03",
+      "he_key": "data/CRC03/18459_LSP10375_US_SCAN_OR_001__092147-registered.ome.tif",
+      "mif_key": "data/CRC03/P37_S31_A24_C59kX_E15_20220106_014409_014236-zlib.ome.tiff",
+      "cx": 54016,
+      "cy": 7936,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 7,
+      "default_selected": false,
+      "slide": "CRC03",
+      "he_key": "data/CRC03/18459_LSP10375_US_SCAN_OR_001__092147-registered.ome.tif",
+      "mif_key": "data/CRC03/P37_S31_A24_C59kX_E15_20220106_014409_014236-zlib.ome.tiff",
+      "cx": 18688,
+      "cy": 14080,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 8,
+      "default_selected": true,
+      "slide": "CRC03",
+      "he_key": "data/CRC03/18459_LSP10375_US_SCAN_OR_001__092147-registered.ome.tif",
+      "mif_key": "data/CRC03/P37_S31_A24_C59kX_E15_20220106_014409_014236-zlib.ome.tiff",
+      "cx": 46336,
+      "cy": 33280,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 9,
+      "default_selected": true,
+      "slide": "CRC03",
+      "he_key": "data/CRC03/18459_LSP10375_US_SCAN_OR_001__092147-registered.ome.tif",
+      "mif_key": "data/CRC03/P37_S31_A24_C59kX_E15_20220106_014409_014236-zlib.ome.tiff",
+      "cx": 4096,
+      "cy": 26368,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 10,
+      "default_selected": true,
+      "slide": "CRC03",
+      "he_key": "data/CRC03/18459_LSP10375_US_SCAN_OR_001__092147-registered.ome.tif",
+      "mif_key": "data/CRC03/P37_S31_A24_C59kX_E15_20220106_014409_014236-zlib.ome.tiff",
+      "cx": 15616,
+      "cy": 25600,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 11,
+      "default_selected": false,
+      "slide": "CRC04",
+      "he_key": "data/CRC04/18459_LSP10388_US_SCAN_OR_001__091155-registered.ome.tif",
+      "mif_key": "data/CRC04/P37_S32_A24_C59kX_E15_20220106_014630_553652-zlib.ome.tiff",
+      "cx": 23296,
+      "cy": 13312,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 12,
+      "default_selected": true,
+      "slide": "CRC04",
+      "he_key": "data/CRC04/18459_LSP10388_US_SCAN_OR_001__091155-registered.ome.tif",
+      "mif_key": "data/CRC04/P37_S32_A24_C59kX_E15_20220106_014630_553652-zlib.ome.tiff",
+      "cx": 64000,
+      "cy": 5632,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 13,
+      "default_selected": true,
+      "slide": "CRC04",
+      "he_key": "data/CRC04/18459_LSP10388_US_SCAN_OR_001__091155-registered.ome.tif",
+      "mif_key": "data/CRC04/P37_S32_A24_C59kX_E15_20220106_014630_553652-zlib.ome.tiff",
+      "cx": 70144,
+      "cy": 6400,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 14,
+      "default_selected": true,
+      "slide": "CRC04",
+      "he_key": "data/CRC04/18459_LSP10388_US_SCAN_OR_001__091155-registered.ome.tif",
+      "mif_key": "data/CRC04/P37_S32_A24_C59kX_E15_20220106_014630_553652-zlib.ome.tiff",
+      "cx": 73984,
+      "cy": 12544,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 15,
+      "default_selected": true,
+      "slide": "CRC04",
+      "he_key": "data/CRC04/18459_LSP10388_US_SCAN_OR_001__091155-registered.ome.tif",
+      "mif_key": "data/CRC04/P37_S32_A24_C59kX_E15_20220106_014630_553652-zlib.ome.tiff",
+      "cx": 80896,
+      "cy": 29440,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 16,
+      "default_selected": true,
+      "slide": "CRC02",
+      "he_key": "data/CRC02/18459_LSP10364_US_SCAN_OR_001__092347-registered.ome.tif",
+      "mif_key": "data/CRC02/P37_S30_A24_C59kX_E15_20220106_014319_409148-zlib.ome.tiff",
+      "cx": 34816,
+      "cy": 17152,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 17,
+      "default_selected": true,
+      "slide": "CRC03",
+      "he_key": "data/CRC03/18459_LSP10375_US_SCAN_OR_001__092147-registered.ome.tif",
+      "mif_key": "data/CRC03/P37_S31_A24_C59kX_E15_20220106_014409_014236-zlib.ome.tiff",
+      "cx": 54784,
+      "cy": 31744,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 18,
+      "default_selected": true,
+      "slide": "CRC04",
+      "he_key": "data/CRC04/18459_LSP10388_US_SCAN_OR_001__091155-registered.ome.tif",
+      "mif_key": "data/CRC04/P37_S32_A24_C59kX_E15_20220106_014630_553652-zlib.ome.tiff",
+      "cx": 38656,
+      "cy": 11776,
+      "win_native": 3072
+    },
+    {
+      "pool_id": 19,
+      "default_selected": true,
+      "slide": "CRC04",
+      "he_key": "data/CRC04/18459_LSP10388_US_SCAN_OR_001__091155-registered.ome.tif",
+      "mif_key": "data/CRC04/P37_S32_A24_C59kX_E15_20220106_014630_553652-zlib.ome.tiff",
+      "cx": 50176,
+      "cy": 11776,
+      "win_native": 3072
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-orion-hemif-001"
+version = "0.1.0"
+description = "Cross-modally match and solve the 5-DoF registration (H&E brightfield disc identity, off-center 2D localization, chirality flip, and continuous alignment rotation under unknown relative scale jitter) for 16 shuffled same-section single-marker pan-leukocyte (CD45) darkfield immunofluorescence sub-ROIs inside 16 shuffled colorectal cancer H&E brightfield histology discs."
+keywords = ["vle", "pathology", "histology", "immunofluorescence", "orion", "htan", "h-and-e", "cross-modal-registration", "proteomics", "colorectal-cancer", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "aws-s3"
+source_id = "HTAN Harvard LSP ORION-CRC Whole-Slide Atlas (s3://lin-2023-orion-crc/data, Nature Cancer 2023, DOI 10.1038/s43018-023-00576-1)"
+source_license = "CC BY 4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "240x240"
+reward_rule = "Binary 1 iff all 16 pan-leukocyte (CD45) immunofluorescence sub-ROIs (mif_01..mif_16) form an exact 1-to-1 bijection onto he_01..he_16 with exact chirality flip (true/false), predicted center within <= 18.0 px Euclidean distance (inclusive), and circular alignment angle within <= 15.0 deg (inclusive) of ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
