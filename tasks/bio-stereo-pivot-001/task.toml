@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-stereo-pivot-001"
+version = "0.1.0"
+description = "Locate a virtual pivot of two moving pigeon marker rigs from a stereo video and incomplete motion capture."
+keywords = ["vle", "vision", "kinematics", "stereo", "orientation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.7892951"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "768x280"
+video_fps = 50.0
+video_duration_sec = 2.400000
+reward_rule = "Euclidean error at most 7 mm against the least-squares point from the optical log after rejection of isolated flips."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
