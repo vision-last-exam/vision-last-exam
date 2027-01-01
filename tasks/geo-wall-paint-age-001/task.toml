@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-wall-paint-age-001"
+version = "0.1.0"
+description = "Estimate elapsed years since an interior wall was last painted from one close-up photograph."
+keywords = ["vle", "interior wall", "paint finish", "visual estimation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Contributor photography"
+source_id = "painted-wall-closeup-73f5b59bbb73"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "864x1536"
+reward_rule = "Exact match to the contributor-reported whole-year estimate. No rounding or tolerance."
+
+[agent]
+timeout_sec = 900
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 2048
+storage_mb = 2048
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"
