@@ -1,0 +1,10 @@
+{
+  "reward": 1,
+  "checks": {
+    "inventory": true,
+    "quarantine": true,
+    "source_jobs": true,
+    "downtime": true,
+    "route": true
+  }
+}

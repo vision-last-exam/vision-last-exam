@@ -1,0 +1,58 @@
+[
+  {
+    "case": "4a",
+    "blind_input_matches": false,
+    "archived_reward": 0,
+    "replayed": {
+      "reward": 0,
+      "checks": {
+        "inventory": true,
+        "quarantine": false,
+        "source_jobs": false,
+        "downtime": true,
+        "route": false
+      }
+    },
+    "answer_sha256": "f1221a5cba8a3a6db94349493704f94bd8a537af97cc69a825f8c088e3c9f97f",
+    "instruction_sha256": "57d01ca10c74acc76a0594d07f549155b5981e82c8b8af87f0676f01d6d87bf9",
+    "answer": "HOLD CEFGHKL EK 10,5 KFGCE 34",
+    "original": {
+      "reward": 0,
+      "checks": {
+        "inventory": true,
+        "quarantine": false,
+        "source_jobs": false,
+        "downtime": true,
+        "route": false
+      }
+    }
+  },
+  {
+    "case": "4b",
+    "blind_input_matches": false,
+    "archived_reward": 1,
+    "replayed": {
+      "reward": 1,
+      "checks": {
+        "inventory": true,
+        "quarantine": true,
+        "source_jobs": true,
+        "downtime": true,
+        "route": true
+      }
+    },
+    "answer_sha256": "b0b2649c63df1495935d3767110502ea7ee743f011ffe490ab75cea2451b0b69",
+    "instruction_sha256": "57d01ca10c74acc76a0594d07f549155b5981e82c8b8af87f0676f01d6d87bf9",
+    "answer": "HOLD CEFGHKL EKL 10,5,7 KGLHE 34",
+    "original": {
+      "reward": 1,
+      "checks": {
+        "inventory": true,
+        "quarantine": true,
+        "source_jobs": true,
+        "downtime": true,
+        "route": true
+      }
+    }
+  }
+]

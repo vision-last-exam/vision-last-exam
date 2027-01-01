@@ -1,0 +1,34 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.txt", destination="answer.txt"}]
+[task]
+name="vle/ind-rework-frontier-004"
+version="1.0.0"
+description="Recover latent commissioning faults and minimize corrective teardown"
+keywords=["vle","industrial-inspection","cad","D04","ind"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D04 Industrial Engineering"
+capability="II. Hyper-Capacity"
+modality="silent_video"
+source_platform="github"
+source_id="SO100-rework-frontier-10"
+source_license="Apache-2.0"
+face_policy="strict_zero_face"
+audio_removed=true
+video_resolution="1280x712"
+video_fps=10
+video_duration_sec=11
+reward_rule="Pass the explicit acceptance rules in instruction.md"
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"
