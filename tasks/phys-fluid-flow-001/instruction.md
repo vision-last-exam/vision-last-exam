@@ -1,8 +1,8 @@
 You are given a silent high-speed laboratory shadowgraph video at `/workspace/input.mp4` (`640×480`, `30 fps`, `39.6 s`, `0` audio streams).
 
-All 6 shuffled clips (`Clip 1` through `Clip 6`, each `6.0 s` preceded by a `0.6 s` title card) were recorded with the same backlit shadowgraph camera (`152.68 fps` native capture played back at `30 fps`, ~`5.09×` slow motion) viewing saturated deionized water boiling at atmospheric pressure (`101.3 kPa`, saturation temperature `100.0 °C`) on the exact same flat copper heater surface.
+All 6 shuffled clips (`Clip 1` through `Clip 6`, each `6.0 s` preceded by a `0.6 s` title card) come from the same backlit high-speed recording of saturated deionized water boiling on a flat copper surface at nominal atmospheric pressure. The benchmark uses approximately `152.68` source frames per second of thermal data, played back at `30 fps`.
 
-The 6 clips span distinct regimes along the pool-boiling curve, from incipient boiling just above `100 °C` through high-superheat film boiling above `170 °C`. During the experiment, four vertically embedded Type-K thermocouples inside the copper block continuously measured the heater wall temperature $T_w$; all four thermocouples agree strictly on the ascending temperature ordering of the 6 clips.
+The clips span different stages of transient pool boiling, with estimated heater wall temperatures from just above `100 °C` to above `170 °C`. For each clip, $T_w$ denotes the mean surface temperature estimated by extrapolating a linear fit to four thermocouple readings from inside the copper block over the corresponding active window. Each thermocouple's own mean readings give the same strict ordering across the six clips.
 
 Rank all 6 clips (`Clip 1` through `Clip 6`) in **strictly ascending order of heater wall temperature $T_w$** — from the **lowest wall temperature (coolest)** to the **highest wall temperature (hottest)**.
 
@@ -23,5 +23,5 @@ Write your final answer to `/workspace/answer.json` as a JSON object with a sing
 
 Requirements:
 
-- Binary pass/fail (`1` or `0`): reward is `1` if and only if all 6 clips match the exact thermocouple-verified ascending wall-temperature order (`6/6` exact match).
+- Binary pass/fail (`1` or `0`): reward is `1` if and only if all 6 clips match the exact ascending order of the six estimated mean wall temperatures (`6/6` exact match).
 - Continuous diagnostics (`exact_positions`, `kendall_tau`, `spearman_rho`) are recorded in `/logs/verifier/report.json`.
