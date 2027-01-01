@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-charter-agreement-001"
+version = "1.0.0"
+description = "Recover paired agreement tables for the duplicate medieval charters of Fontenay"
+keywords = ["vle", "comm", "D11", "diplomatic collation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.6507963"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Exact counts of both short, both full and the sorted pair of directional disagreements for every witness pair."
+image_count = 8
+image_resolution = "2740x2337, 2779x2093, 2818x4000, 2854x4000, 2900x1477, 2900x1480, 2900x2336, 2900x2788"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+

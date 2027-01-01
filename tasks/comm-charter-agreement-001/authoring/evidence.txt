@@ -1,0 +1,5 @@
+A correct [69, 61, 1, 5] cyclic misalignment [62, 54, 8, 12] upper bound from per-word marginals 69
+B correct [35, 33, 0, 1] cyclic misalignment [33, 31, 2, 3] upper bound from per-word marginals 35
+C correct [9, 41, 2, 10] cyclic misalignment [6, 38, 5, 13] upper bound from per-word marginals 9
+D correct [9, 11, 1, 5] cyclic misalignment [9, 11, 1, 5] upper bound from per-word marginals 9
+Influential single changes 586
