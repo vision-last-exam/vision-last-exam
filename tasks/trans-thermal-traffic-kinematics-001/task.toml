@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-thermal-traffic-kinematics-001"
+version = "0.2.0"
+description = "Perspective-consistent airborne LWIR thermal drone ego-motion compensation, exact physical-vehicle counting, and Edie space-mean, fastest, and slowest highway speed recovery across 12 silent infrared freeway clips (DARTS-thermal)"
+keywords = ["vle", "superhuman-vision", "thermal-infrared", "lwir", "uav", "ego-motion", "traffic-kinematics", "highway", "D06", "transportation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "marviiinnn123/DARTS-thermal"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x512"
+video_fps = 25
+video_duration_sec = 6.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 12/12 clips recover exact physical vehicle_count, carriageway-depth airborne drone ego-speed (<=1.6 km/h), physical-vehicle Edie space-mean speed (<=2.4 km/h), fastest and slowest physical vehicle speeds (<=3.0 km/h), exact traffic direction, exact regime, and exact fastest_clip (85 simultaneous checks)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

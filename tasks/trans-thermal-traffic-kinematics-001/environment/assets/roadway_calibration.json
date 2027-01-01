@@ -1,0 +1,179 @@
+{
+  "dataset_calibration_notes": "Aerial LWIR thermal highway sequences recorded at 25.0 fps (640x512 px) along standard US interstate lanes (12 ft = 3.6576 m lane width). Horizontal ground-sampling scale meters_per_pixel is calibrated specifically within each clip's roadway_roi_xyxy; background regions outside roadway_roi_xyxy may exhibit oblique pitch perspective gradients, opposing-carriageway traffic, or elevated gantry/overpass parallax.",
+  "regime_thresholds_kmh": {
+    "congested_upper_exclusive": 26.95,
+    "moderate_lower_inclusive": 26.95,
+    "moderate_upper_exclusive": 80.5,
+    "free_flow_lower_inclusive": 80.5
+  },
+  "clips": {
+    "highway_01": {
+      "video_path": "/workspace/clips/highway_01.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        20,
+        186,
+        560,
+        292
+      ],
+      "meters_per_pixel": 0.04877
+    },
+    "highway_02": {
+      "video_path": "/workspace/clips/highway_02.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        245,
+        136,
+        625,
+        440
+      ],
+      "meters_per_pixel": 0.04304
+    },
+    "highway_03": {
+      "video_path": "/workspace/clips/highway_03.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        20,
+        232,
+        620,
+        340
+      ],
+      "meters_per_pixel": 0.05487
+    },
+    "highway_04": {
+      "video_path": "/workspace/clips/highway_04.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        20,
+        65,
+        530,
+        158
+      ],
+      "meters_per_pixel": 0.07035
+    },
+    "highway_05": {
+      "video_path": "/workspace/clips/highway_05.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        100,
+        100,
+        620,
+        400
+      ],
+      "meters_per_pixel": 0.04877
+    },
+    "highway_06": {
+      "video_path": "/workspace/clips/highway_06.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        20,
+        232,
+        460,
+        340
+      ],
+      "meters_per_pixel": 0.05487
+    },
+    "highway_07": {
+      "video_path": "/workspace/clips/highway_07.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        20,
+        130,
+        620,
+        430
+      ],
+      "meters_per_pixel": 0.04304
+    },
+    "highway_08": {
+      "video_path": "/workspace/clips/highway_08.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        20,
+        208,
+        415,
+        340
+      ],
+      "meters_per_pixel": 0.05487
+    },
+    "highway_09": {
+      "video_path": "/workspace/clips/highway_09.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        20,
+        65,
+        550,
+        158
+      ],
+      "meters_per_pixel": 0.07035
+    },
+    "highway_10": {
+      "video_path": "/workspace/clips/highway_10.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        120,
+        152,
+        620,
+        440
+      ],
+      "meters_per_pixel": 0.04304
+    },
+    "highway_11": {
+      "video_path": "/workspace/clips/highway_11.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        110,
+        65,
+        620,
+        158
+      ],
+      "meters_per_pixel": 0.07035
+    },
+    "highway_12": {
+      "video_path": "/workspace/clips/highway_12.mp4",
+      "fps": 25.0,
+      "width": 640,
+      "height": 512,
+      "num_frames": 150,
+      "roadway_roi_xyxy": [
+        85,
+        65,
+        615,
+        158
+      ],
+      "meters_per_pixel": 0.07035
+    }
+  }
+}

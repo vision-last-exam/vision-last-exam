@@ -1,0 +1,119 @@
+{
+  "tolerances": {
+    "drone_speed_abs_kmh": 1.6,
+    "traffic_speed_abs_kmh": 2.4,
+    "fastest_vehicle_speed_abs_kmh": 3.0,
+    "slowest_vehicle_speed_abs_kmh": 3.0
+  },
+  "clips": {
+    "highway_01": {
+      "vehicle_count": 3,
+      "drone_speed_kmh": 15.0,
+      "traffic_ground_speed_kmh": 37.84,
+      "fastest_vehicle_speed_kmh": 50.06,
+      "slowest_vehicle_speed_kmh": 30.77,
+      "traffic_direction": "left_to_right",
+      "regime": "moderate_flow"
+    },
+    "highway_02": {
+      "vehicle_count": 5,
+      "drone_speed_kmh": 13.52,
+      "traffic_ground_speed_kmh": 88.83,
+      "fastest_vehicle_speed_kmh": 102.19,
+      "slowest_vehicle_speed_kmh": 82.46,
+      "traffic_direction": "left_to_right",
+      "regime": "free_flow"
+    },
+    "highway_03": {
+      "vehicle_count": 2,
+      "drone_speed_kmh": -17.2,
+      "traffic_ground_speed_kmh": 16.32,
+      "fastest_vehicle_speed_kmh": 18.75,
+      "slowest_vehicle_speed_kmh": 14.33,
+      "traffic_direction": "left_to_right",
+      "regime": "queued_jam"
+    },
+    "highway_04": {
+      "vehicle_count": 4,
+      "drone_speed_kmh": -16.22,
+      "traffic_ground_speed_kmh": 121.61,
+      "fastest_vehicle_speed_kmh": 135.75,
+      "slowest_vehicle_speed_kmh": 112.11,
+      "traffic_direction": "right_to_left",
+      "regime": "free_flow"
+    },
+    "highway_05": {
+      "vehicle_count": 8,
+      "drone_speed_kmh": 15.02,
+      "traffic_ground_speed_kmh": 74.39,
+      "fastest_vehicle_speed_kmh": 106.56,
+      "slowest_vehicle_speed_kmh": 62.36,
+      "traffic_direction": "left_to_right",
+      "regime": "moderate_flow"
+    },
+    "highway_06": {
+      "vehicle_count": 4,
+      "drone_speed_kmh": -16.96,
+      "traffic_ground_speed_kmh": 11.69,
+      "fastest_vehicle_speed_kmh": 12.69,
+      "slowest_vehicle_speed_kmh": 10.88,
+      "traffic_direction": "left_to_right",
+      "regime": "queued_jam"
+    },
+    "highway_07": {
+      "vehicle_count": 2,
+      "drone_speed_kmh": 13.46,
+      "traffic_ground_speed_kmh": 84.01,
+      "fastest_vehicle_speed_kmh": 87.15,
+      "slowest_vehicle_speed_kmh": 81.15,
+      "traffic_direction": "left_to_right",
+      "regime": "free_flow"
+    },
+    "highway_08": {
+      "vehicle_count": 4,
+      "drone_speed_kmh": -17.3,
+      "traffic_ground_speed_kmh": 13.17,
+      "fastest_vehicle_speed_kmh": 13.57,
+      "slowest_vehicle_speed_kmh": 12.61,
+      "traffic_direction": "left_to_right",
+      "regime": "queued_jam"
+    },
+    "highway_09": {
+      "vehicle_count": 3,
+      "drone_speed_kmh": -15.6,
+      "traffic_ground_speed_kmh": 100.9,
+      "fastest_vehicle_speed_kmh": 119.97,
+      "slowest_vehicle_speed_kmh": 91.19,
+      "traffic_direction": "right_to_left",
+      "regime": "free_flow"
+    },
+    "highway_10": {
+      "vehicle_count": 6,
+      "drone_speed_kmh": 13.82,
+      "traffic_ground_speed_kmh": 72.91,
+      "fastest_vehicle_speed_kmh": 90.52,
+      "slowest_vehicle_speed_kmh": 66.55,
+      "traffic_direction": "left_to_right",
+      "regime": "moderate_flow"
+    },
+    "highway_11": {
+      "vehicle_count": 9,
+      "drone_speed_kmh": -15.13,
+      "traffic_ground_speed_kmh": 96.01,
+      "fastest_vehicle_speed_kmh": 108.03,
+      "slowest_vehicle_speed_kmh": 89.47,
+      "traffic_direction": "right_to_left",
+      "regime": "free_flow"
+    },
+    "highway_12": {
+      "vehicle_count": 5,
+      "drone_speed_kmh": -15.81,
+      "traffic_ground_speed_kmh": 90.21,
+      "fastest_vehicle_speed_kmh": 94.52,
+      "slowest_vehicle_speed_kmh": 83.72,
+      "traffic_direction": "right_to_left",
+      "regime": "free_flow"
+    }
+  },
+  "fastest_clip": "highway_04"
+}

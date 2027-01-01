@@ -1,0 +1,9 @@
+Third-Party Attribution Notice for `trans-thermal-traffic-kinematics-001`
+
+This task incorporates twelve 6.0-second silent Long-Wave Infrared (LWIR) thermal video excerpts (`clips/highway_01.mp4` through `clips/highway_12.mp4`, 640x512 at 25 fps, 150 frames each, zero audio streams, stripped container metadata) derived from the DARTS Thermal Traffic Monitoring Dataset:
+
+- Dataset: DARTS-thermal (`marviiinnn123/DARTS-thermal`)
+- Source Platform: Hugging Face (`https://huggingface.co/datasets/marviiinnn123/DARTS-thermal`)
+- Original Creators: Smart Urban Mobility Laboratory, University of South Florida (aerial LWIR recordings over Florida Interstates I-75 and I-275: `cong2`, `cong3`, `free1`, `free2`, `inc1`)
+- License: Creative Commons Attribution 4.0 International (`CC-BY-4.0`)
+- Modifications: Extracted twelve strictly disjoint 6.0-second (150-frame) excerpts, removed all container metadata and audio tracks (`-an -map_metadata -1 -fflags +bitexact`), and paired them with metric ground-scale and carriageway ROI calibration (`roadway_calibration.json`) without modifying the underlying thermal imagery.
