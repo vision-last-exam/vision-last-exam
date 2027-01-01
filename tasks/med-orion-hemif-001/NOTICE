@@ -1,0 +1,48 @@
+Dataset Attribution and License Notice for `med-orion-hemif-001`
+
+Source Dataset:
+  ORION Colorectal Cancer (CRC) Same-Section Multiplex Immunofluorescence and H&E Atlas
+  Citation: Lin, J.-R., Chen, Y.-A., Campton, D., Cooper, J., Coy, S., Yapp, C.,
+            Tefft, J. B., McCarty, E., Ligon, K. L., Rodig, S. J., Reese, S.,
+            George, T., Santagata, S., & Sorger, P. K. (2023).
+            "High-plex immunofluorescence imaging and traditional histology of the
+            same tissue section for discovering image-based biomarkers."
+            Nature Cancer, 4, 1036–1052.
+            DOI: https://doi.org/10.1038/s43018-023-00576-1 (PMCID: PMC10368530)
+  Provider: Laboratory of Systems Pharmacology, Harvard Medical School /
+            NCI Human Tumor Atlas Network (HTAN)
+  Public Data Bucket: s3://lin-2023-orion-crc/data (anonymous public access)
+  Companion Index / Code: https://doi.org/10.5281/zenodo.7637655
+                          https://github.com/labsyspharm/orion-crc (MIT License)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0),
+           in accordance with NCI HTAN open-access imaging release terms.
+
+Privacy & Face Policy:
+  De-identified microscopic FFPE colorectal histopathology tissue sections (~1.0 mm
+  fields of view) acquired under IRB-approved HTAN de-identification protocols.
+  Contains zero human faces, patient identifiers, or audio
+  (`strict_zero_face`, `audio_removed = true`).
+
+Derivative Processing:
+  From strictly non-overlapping, full-tissue microscopic fields (minimum pairwise
+  center-to-center separation >= 5,200 full-res pixels vs. 3,072 px field width ->
+  >= 2,128 px empty tissue buffer; zero glass-slide margins or surgical ink) drawn from
+  the single same-day clinical scanning batch (2022-01-06, slides CRC02 / CRC03 / CRC04)
+  of same-section co-registered brightfield H&E and 19-channel ORION fluorescence
+  whole-slide OME-TIFFs, this task selects 16 immune-rich histological fields and
+  generates:
+  (1) 16 shuffled circular `240 x 240` RGB brightfield H&E histology discs (~4.2 um/px
+      nominal with independent +/-8% scale jitter, uniform random continuous rotation,
+      Reinhard Lab chromaticity equalization across slides to prevent slide-tint
+      shortcuts, matched isotropic post-warp PSF, and subtle additive dither from a
+      strictly separate unseeded OS-entropy RNG),
+  (2) 16 independently shuffled circular `104 x 104` single-marker pan-leukocyte (CD45)
+      darkfield immunofluorescence sub-ROIs constructed from the per-slide AF1
+      autofluorescence-subtracted CD45 fluorescence channel with realistic sCMOS
+      dark-current pedestal and unseeded OS-entropy read-noise dither, rendered with
+      the perceptually uniform viridis colormap (explicitly excluding Hoechst/DAPI
+      pan-nuclear DNA stain, Pan-CK epithelial cytokeratin, Ki-67 proliferative nuclei,
+      SMA smooth muscle actin, and raw AF1 autofluorescence), with off-center
+      placement, balanced 8/8 chirality flips, uniform continuous rotation, independent
+      +/-10% relative scale jitter, and matched post-warp PSF,
+  all stored as metadata-stripped PNG files.

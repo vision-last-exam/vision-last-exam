@@ -1,0 +1,49 @@
+{
+  "task_id": "med-orion-hemif-001",
+  "he_discs": [
+    "he/he_01.png",
+    "he/he_02.png",
+    "he/he_03.png",
+    "he/he_04.png",
+    "he/he_05.png",
+    "he/he_06.png",
+    "he/he_07.png",
+    "he/he_08.png",
+    "he/he_09.png",
+    "he/he_10.png",
+    "he/he_11.png",
+    "he/he_12.png",
+    "he/he_13.png",
+    "he/he_14.png",
+    "he/he_15.png",
+    "he/he_16.png"
+  ],
+  "mif_subrois": [
+    "mif/mif_01.png",
+    "mif/mif_02.png",
+    "mif/mif_03.png",
+    "mif/mif_04.png",
+    "mif/mif_05.png",
+    "mif/mif_06.png",
+    "mif/mif_07.png",
+    "mif/mif_08.png",
+    "mif/mif_09.png",
+    "mif/mif_10.png",
+    "mif/mif_11.png",
+    "mif/mif_12.png",
+    "mif/mif_13.png",
+    "mif/mif_14.png",
+    "mif/mif_15.png",
+    "mif/mif_16.png"
+  ],
+  "he_size_px": 240,
+  "he_radius_px": 114,
+  "mif_size_px": 104,
+  "mif_radius_px": 48,
+  "mif_modality": "single-marker AF1-subtracted pan-leukocyte immune-infiltrate immunofluorescence (CD45), viridis colormap",
+  "scale_jitter_range": [
+    0.9,
+    1.1
+  ],
+  "convention": "flip_horizontal_first_then_rotate_clockwise"
+}
