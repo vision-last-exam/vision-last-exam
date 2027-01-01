@@ -1,0 +1,1 @@
+Astra 6.3 High, one fresh context. Projected the tabletop boundary into all 48 frames, refined it on gradients and compared frame groups. Flagged low contrast in B and G. The response is preserved as submitted.

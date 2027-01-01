@@ -1,0 +1,67 @@
+Mitre — RWLinno, 2026
+
+The ten silent videos, survey, source pose records and reviewer
+illustrations are released with permission under Creative Commons
+Attribution 4.0. Third-party credits and original terms appear below.
+https://creativecommons.org/licenses/by/4.0/
+
+Knowin, prepared home interiors and spatial motion video renders.
+Blender Cycles camera sweeps, with the original compressed images retained.
+RWLinno transformed the camera poses into local survey coordinates and
+added the straightedge task, measurements, captions and overlays.
+The silent authoring/mitre.mp4 is a reviewer walkthrough.
+The scene archives and original third-party meshes are not distributed.
+
+Scene credits, including props outside the field of view
+
+* Google LLC, Google Scanned Objects, CC BY 4.0.
+  https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/
+* RoboCasa Team, curation and distribution of RoboCasa Objaverse assets,
+  CC BY 4.0. The archive identifies these background props by collection
+  keys and supplies no individual creator names for these entries.
+  https://github.com/robocasa/robocasa#license
+  https://huggingface.co/datasets/robocasa/robocasa-assets/tree/1b92c3d02ca4354984fec961357db0bff7b32166
+* Poly Haven contributors, CC0 1.0.
+  https://polyhaven.com/license
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+Prepared interiors, clips A through J
+  A   bedroom_01   cool_studio
+  B   kitchen_01   light_wood
+  C   kitchen_01   green_room
+  D   living_01   light_wood
+  E   living_01   light_wood
+  F   living_01   white_lab
+  G   living_01   light_wood
+  H   bedroom_02   green_room
+  I   bedroom_02   white_lab
+  J   kitchen_02   cool_studio
+
+RoboCasa
+  apple_11, apple_20, apple_22, avocado_1, bagged_food_0, banana_5, beer_1,
+  beer_3, bowl_7, can_13, candle_10, cupcake_14, cutting_board_1,
+  cutting_board_12, cutting_board_16, egg_13, fish_6, kiwi_0, ladle_0,
+  ladle_1, mango_10, mango_12, mushroom_11, onion_2, orange_3, teapot_4,
+  tray_0, tray_4, tray_7, water_bottle_23, yogurt_2
+
+Google Scanned Objects
+  android_lego, animal_crossing_new_leaf_nintendo_3ds_game, beta_glucan,
+  connect_4_launchers, coq10, crayola_crayons_24_count,
+  crayola_model_magic_modeling_material_single_packs_6_pack_05_oz_packs,
+  don_franciscos_gourmet_coffee_medium_decaf_100_colombian_12_oz_340_g,
+  down_to_earth_orchid_pot_ceramic_red, fruit_veggie_domino_gradient,
+  geometric_sorting_board_mni4rbuz9vj, hammer_ball,
+  kid_icarus_uprising_nintendo_3ds_game,
+  melissa_doug_jumbo_knob_puzzles_barnyard_animals,
+  nescafe_momento_mocha_specialty_coffee_mix_8_ct,
+  nestle_pure_life_exotics_sparkling_water_strawberry_dragon_fruit_8_count_12_fl_oz_can,
+  office_depot_hp_564xl_remanufactured_ink_cartridges_color_cyan_magenta_yellow_3_count,
+  office_depot_hp_96_remanufactured_ink_cartridge_black, perricone_md_ovm,
+  pok_mon_yellow_special_pikachu_edition_nintendo_game_boy_color,
+  qabsorb_coq10, stacking_bear_v04kkggbn2a,
+  thomas_friends_wooden_railway_porter_5jzrhmm3a9o,
+  twinlab_premium_creatine_fuel_powder,
+  whey_protein_3_flavor_variety_pack_12_packets
+
+Poly Haven
+  portable_cassette_player, sweet_potato, wall_clock, yellow_onion
