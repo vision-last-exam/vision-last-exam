@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-coral-labyrinth-001"
+version = "0.1.0"
+description = "Match ten silent shallow axial CT peel videos inside Bermuda brain coral skeletal drill cores injectively to their hidden deep vertical meridional cross-sections (across a 20.0 mm solid-carbonate blind wall) among eighteen candidates (ten true matches plus eight disjoint colony hard decoys)."
+keywords = ["vle", "superhuman-vision", "super-decoding", "marine-geology", "coral-core", "sclerochronology", "ct-tomography", "cross-section", "injection", "earth-science"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.17208911"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "448x384"
+video_fps = 6
+video_duration_sec = 61.67
+clip_count = 10
+image_count = 18
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10 shallow axial brain-coral CT peel videos are matched strictly injectively to their exact deep vertical meridional cross-sections among section_A..section_R"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

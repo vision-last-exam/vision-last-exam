@@ -1,0 +1,44 @@
+{
+  "task_id": "geo-coral-labyrinth-001",
+  "evaluation_setting": "airgapped (web_search=0, no network, local Python/OpenCV/FFmpeg/PIL enabled; isolated workspace with instruction.md and 28 media assets only)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "run_id": "mine-d0016fb1",
+      "exit_code": 0,
+      "reward": 0,
+      "correct": 4,
+      "total": 10,
+      "accuracy": 0.4,
+      "is_injective": true,
+      "error": null,
+      "predictions": {
+        "clip_01": "section_N",
+        "clip_02": "section_H",
+        "clip_03": "section_O",
+        "clip_04": "section_I",
+        "clip_05": "section_J",
+        "clip_06": "section_K",
+        "clip_07": "section_F",
+        "clip_08": "section_L",
+        "clip_09": "section_P",
+        "clip_10": "section_A"
+      },
+      "failure_attribution": "Zero schema, injection, or timeout errors. Scored 4/10 (40.0%, reward=0): matched clip_03->O, clip_04->I, clip_06->K, and clip_09->P while missing 6/10 across all three morphological clusters. Every single one of the six errors chose an unused disjoint hard decoy from the same Bermuda reef CT survey (clip_01->N, clip_02->H, clip_05->J, clip_07->F, clip_08->L, clip_10->A), confirming 3D meandroid skeletal morphogenesis across a 20.0 mm blind wall defeats both visual estimation and Python heuristics."
+    }
+  ],
+  "non_visual_and_cv_baselines": {
+    "prompt_only_alphabetical": {
+      "correct": 0,
+      "total": 10,
+      "reward": 0
+    },
+    "classical_and_domain_adversarial_cv": {
+      "max_correct": 2,
+      "total": 10,
+      "reward": 0,
+      "note": "17 classical CV and custom 3D coral-CT adversarial baselines (luminance, 32-bin full/ROI histogram, 2D radial FFT, NCC, Sobel, ORB, Hu moments, 1D exact cut-line/band-avg/meander-FFT, 3D Farneback optical-flow advection, 2D synthetic optflow cross-section NCC, linear wall-drift extrapolation, 2D structure-tensor dip angle, bright-wall peak tracking, and 5-zone species proxy) all score 0/10 to 2/10 (max 20%, reward=0)."
+    }
+  }
+}

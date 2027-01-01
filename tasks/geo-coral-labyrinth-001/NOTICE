@@ -1,0 +1,11 @@
+Third-Party Attribution Notice for `geo-coral-labyrinth-001`
+
+Source dataset (CC-BY-4.0, Zenodo / CoralCache Archive):
+- T. M. DeCarlo et al., "CoralCache: An open-access repository of coral core CT scans,"
+  Limnology and Oceanography: Methods 23(2), 97-116 (2025), https://doi.org/10.1002/lom3.10661
+- Zenodo archive: https://doi.org/10.5281/zenodo.17208911 (Bermuda reef survey, hd1/Bermuda/*, GE Medical Systems CT BONE reconstructions).
+
+Modifications applied for VLE evaluation:
+- 18 strictly disjoint brain coral cores (9 Diploria labyrinthiformis, 9 Pseudodiploria strigosa) were rigidly aligned to vertical growth axes and resampled to uniform 0.25 mm isotropic voxels with canonical coral-CT histogram matching.
+- Shallow axial interior peels (d = 0.00-9.00 mm, 37 slices, 34 mm interior circular disk excluding outer core-barrel rims) were rendered with border transect markers into silent H.264 MP4 clips (448x384, 6 fps) with stripped container metadata.
+- Deep meridional slices (d = 29.00-59.00 mm, separated by a 20.00 mm blind wall) were cropped strictly inside the solid carbonate core (30x30 mm, 360x360 8-bit grayscale PNGs) and stripped of EXIF/PNG metadata.
