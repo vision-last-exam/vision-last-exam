@@ -8,8 +8,14 @@ from sync_pr_queue import unique_open_pr
 
 def resolve(event_name, event, context, repo):
     if event_name == "workflow_dispatch":
-        raw = event.get("inputs", {}).get("pr_number", "")
-        return int(raw) if raw.isascii() and raw.isdecimal() else None
+        raw = (event.get("inputs") or {}).get("pr_number")
+        if not isinstance(raw, str):
+            return None
+        value = raw.strip()
+        if not (value.isascii() and value.isdecimal()):
+            return None
+        number = int(value)
+        return number if number > 0 else None
     run = event.get("workflow_run") or {}
     path = run.get("path", "").split("@")[0]
     source = (run.get("name"), run.get("event"), path)

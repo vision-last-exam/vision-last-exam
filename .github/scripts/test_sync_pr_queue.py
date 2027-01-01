@@ -173,6 +173,11 @@ class RoutingScriptTests(unittest.TestCase):
             self.assertEqual(key(bridge), 42)
             self.assertEqual(key(check), 42)
             self.assertEqual(resolve_queue_pr.resolve("workflow_dispatch", {"inputs": {"pr_number": "042"}}, context, REPO), 42)
+            self.assertEqual(resolve_queue_pr.resolve("workflow_dispatch", {"inputs": {"pr_number": " 42 "}}, context, REPO), 42)
+            self.assertIsNone(resolve_queue_pr.resolve("workflow_dispatch", {"inputs": None}, context, REPO))
+            self.assertIsNone(resolve_queue_pr.resolve("workflow_dispatch", {"inputs": {"pr_number": None}}, context, REPO))
+            self.assertIsNone(resolve_queue_pr.resolve("workflow_dispatch", {"inputs": {"pr_number": "0"}}, context, REPO))
+            self.assertIsNone(resolve_queue_pr.resolve("workflow_dispatch", {"inputs": {"pr_number": True}}, context, REPO))
             self.assertEqual(key(dict(ci(associated=43), name="ci")), 43)
             with patch.object(resolve_queue_pr, "unique_open_pr", return_value=42):
                 self.assertEqual(key(dict(check, pull_requests=[])), 42)
