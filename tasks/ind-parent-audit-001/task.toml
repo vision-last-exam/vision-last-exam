@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/ind-parent-audit-001"
+version = "1.0.0"
+description = "Audit lost twin relationships across the full steel reconstruction from a sparse hot scan"
+keywords = ["vle", "ind", "D04", "annealing twin reconstruction"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.10469461"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "The full discrepancy map must attain a Dice overlap of at least two thirds against the independent dense hot measurement."
+image_count = 4
+image_resolution = "1047x349, 1396x1396, 3498x1166, 349x349"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
