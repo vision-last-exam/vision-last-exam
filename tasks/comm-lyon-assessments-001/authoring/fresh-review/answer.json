@@ -1,0 +1,40 @@
+{
+  "A": [
+    ["de Genas", 0, 60],
+    ["les belletes", 0, 5],
+    ["de Symeu", 35, 0],
+    ["en Junchet", 0, 16],
+    ["la Rogation", 0, 16]
+  ],
+  "B": [
+    ["Jeanes Charnis", 60, 80],
+    ["en Sereins", 60, 80],
+    ["de laumone", 0, 50],
+    ["Beneit lessaunier", 0, 30],
+    ["de Nuys reuendeur", 0, 60],
+    ["fontaine de Gourgoillon", 0, 30],
+    ["Coson", 0, 20],
+    ["a Francheuille", 0, 20]
+  ],
+  "C": [
+    ["en Sereins", 0, 160],
+    ["Teuenin Veyront", 0, 400],
+    ["Clericout", 0, 120],
+    ["Martin Guiart", 0, 32],
+    ["en Veysa", 0, 160]
+  ],
+  "D": [
+    ["Escerchibuef", 0, 30],
+    ["Rue Charlemen", 0, 30],
+    ["Pierre de Vacieu", 0, 75],
+    ["du treue Bessal", 0, 80],
+    ["Teuenet de Cruis", 0, 45],
+    ["saint Nizier", 0, 912],
+    ["petit Pierre", 0, 20],
+    ["Mategay", 0, 40],
+    ["curtil Martignaz", 0, 15],
+    ["Ayme de Neiro", 0, 80],
+    ["Francois Gobet", 0, 80],
+    ["Larberi", 0, 60]
+  ]
+}

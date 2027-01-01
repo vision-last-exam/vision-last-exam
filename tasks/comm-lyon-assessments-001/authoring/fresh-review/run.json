@@ -1,0 +1,244 @@
+{
+  "commit": "03718ba48eedc620d73a1d3ffe9a3c2a5881e062",
+  "version": "0.10.0",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": false,
+  "container_networks": [],
+  "completed_tool_calls": {
+    "item.completed/tool_call": 85,
+    "item.completed/mcp_tool_call": 155
+  },
+  "sha256": {
+    "NOTICE": "ac140fa7518d5e67e85951167316d5f09c72f3cb55112ad45c32190f05a5c3ac",
+    "environment/Dockerfile": "bcec3a13c6172d15e712e7a3b09dae688643191c2f3d1756a33fc87ca13f7799",
+    "environment/assets/A.jpg": "593b178519678a77fcae06fd8b1c66ca3a066b23a97e76a503766077601a17ed",
+    "environment/assets/B.jpg": "499902f65c2d62701138381336921993f9899630b8b8eafce74c2029dc2e724c",
+    "environment/assets/C.jpg": "7ebe6b8627b42f7235a0e24c07dfe995445f33c626000393b46c02cbeab70de2",
+    "environment/assets/D.jpg": "d9c730523e96f0073c761f8899c000c9db321148b13301665d68d08f13ee2dfe",
+    "instruction.md": "acc5ba8d32d427d90a95a3f67f2a3e0ddec576f9b77c48adaa8831cd4b5f2de1",
+    "solution/derivation.md": "c4be4542b0b368b604265ff4ea23845e44dbc1b863e939c417b38d40a277dcbc",
+    "solution/solve.sh": "a7891549201f92cbc4e76cfbc1fc8d3e380c1e17122e12d433902a19ff2869d7",
+    "task.toml": "a7fb4e61832a26fbcabbb42c1a19287674837c50522f20afa1d95439f9421c63",
+    "tests/evaluate.py": "2b85a1610d4807bbf43184150d5d9b6250289f566c5a50f4f290cd6466a74da8",
+    "tests/gt.json": "9dc521605556f72e5193cd4ef498b3b77b732f70fb2b8855c269f671743b1835",
+    "tests/judge.py": "40b7d9cb98567df4950425db7dae350be945261792f873cc75bbb4662aa1a1d4",
+    "tests/test.sh": "8fa6e873c56429567044a3b8f8b142d748e9bf8b6c4d52c7bcc7684775c16162"
+  },
+  "answer_sha256": "3e84efea46855f332e270560ce5a629098d2690c21d332a3619f09b3cf081db7",
+  "rows": {
+    "A1": {
+      "submitted": "de Genas",
+      "archive": "de Genas",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "A2": {
+      "submitted": "les belletes",
+      "archive": "les belletes",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "A3": {
+      "submitted": "de Symeu",
+      "archive": "de syureu",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "A4": {
+      "submitted": "en Junchet",
+      "archive": "en Ianchet",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "A5": {
+      "submitted": "la Rogation",
+      "archive": "la Rogateri",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "B1": {
+      "submitted": "Jeanes Charnis",
+      "archive": "Acaries charnis",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "B2": {
+      "submitted": "en Sereins",
+      "archive": "en sereins",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "B3": {
+      "submitted": "de laumone",
+      "archive": "de larmone",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "B4": {
+      "submitted": "Beneit lessaunier",
+      "archive": "benoit lessaneur",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "B5": {
+      "submitted": "de Nuys reuendeur",
+      "archive": "de nuys Reuendeur",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "B6": {
+      "submitted": "fontaine de Gourgoillon",
+      "archive": "fontaine de gourgoillan",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "B7": {
+      "submitted": "Coson",
+      "archive": "Coson",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "B8": {
+      "submitted": "a Francheuille",
+      "archive": "a franchiuille",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "C1": {
+      "submitted": "en Sereins",
+      "archive": "en sereins",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "C2": {
+      "submitted": "Teuenin Veyront",
+      "archive": "Tenouin neyrout",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "C3": {
+      "submitted": "Clericout",
+      "archive": "clericout",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "C4": {
+      "submitted": "Martin Guiart",
+      "archive": "martin guiart",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "C5": {
+      "submitted": "en Veysa",
+      "archive": "en veysa",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "D1": {
+      "submitted": "Escerchibuef",
+      "archive": "escorchibuef",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "D2": {
+      "submitted": "Rue Charlemen",
+      "archive": "Rue charbonneri",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "D3": {
+      "submitted": "Pierre de Vacieu",
+      "archive": "pierre de uacieu",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": true
+    },
+    "D4": {
+      "submitted": "du treue Bessal",
+      "archive": "du treue bessal",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "D5": {
+      "submitted": "Teuenet de Cruis",
+      "archive": "Teuenet de cruis",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "D6": {
+      "submitted": "saint Nizier",
+      "archive": "saint nizies",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "D7": {
+      "submitted": "petit Pierre",
+      "archive": "petit pierre",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "D8": {
+      "submitted": "Mategay",
+      "archive": "mategay",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "D9": {
+      "submitted": "curtil Martignaz",
+      "archive": "curtil martignaz",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "D10": {
+      "submitted": "Ayme de Neiro",
+      "archive": "ayme de neuro",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    },
+    "D11": {
+      "submitted": "Francois Gobet",
+      "archive": "francois gobet",
+      "hits": 2,
+      "exact": true,
+      "fold_uv": true
+    },
+    "D12": {
+      "submitted": "Larberi",
+      "archive": "lerberi",
+      "hits": 2,
+      "exact": false,
+      "fold_uv": false
+    }
+  },
+  "old_grader_hits": 23,
+  "old_grader_reward": 0,
+  "old_grader_sha256": "7a330b8b108f119c3d4ddc67cd07161ef2f320bdd60bf3e74e3443085a8e1f8c"
+}

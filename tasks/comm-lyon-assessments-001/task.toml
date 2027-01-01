@@ -1,0 +1,33 @@
+schema_version="1.4"
+artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
+[task]
+name="vle/comm-lyon-assessments-001"
+version="0.10.0"
+description="Reconcile names and assessments in the Lyon property register of 1388"
+keywords=["vle","real","D11","comm"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D11 Human Communication"
+capability="III. Super-Decoding"
+modality="multi_image"
+source_platform="Archives municipales de Lyon and DReMAR, Zenodo"
+source_id="10.5281/zenodo.13757090, AML CC1, mss2"
+source_license="CC-BY-4.0"
+face_policy="strict_zero_face"
+audio_removed=true
+image_count=4
+image_resolution="1559x948..1669x1523..1563x1462..1693x2232"
+reward_rule="All 30 text fields must match word for word after the stated case, punctuation and space normalization. All 60 integer amounts must match exactly."
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"
