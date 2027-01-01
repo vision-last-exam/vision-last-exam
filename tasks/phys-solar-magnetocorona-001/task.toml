@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-solar-magnetocorona-001"
+version = "0.1.0"
+description = "Cross-modally match and solve the 5-DoF registration (magnetogram disc identity, off-center 2D localization, heliographic chirality flip, and continuous alignment rotation under unknown relative scale jitter) for 16 shuffled NASA SDO AIA 94 A (Fe XVIII, ~6.3 MK) hot coronal loop sub-ROIs inside 16 shuffled co-temporal SDO HMI line-of-sight photospheric magnetograms of Solar Cycle 25 multipolar active regions."
+keywords = ["vle", "solar-physics", "heliophysics", "nasa-sdo", "hmi-magnetogram", "aia-94", "coronal-loops", "active-regions", "cross-modal-registration", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "nasa-sdo-jsoc"
+source_id = "hmi.M_720s & aia.lev1_euv_12s[94] (10 Solar Cycle 25 epochs, 2023-05 to 2025-02)"
+source_license = "Public Domain (US Government Work / NASA SDO Open Data)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 32
+image_resolution = "224x224"
+reward_rule = "Binary 1 iff all 16 AIA 94 A hot coronal sub-ROIs (aia_01..aia_16) form an exact 1-to-1 bijection onto hmi_01..hmi_16 with exact chirality flip (true/false), predicted center within <= 18.0 px Euclidean distance (<= 22.5 arcsec, inclusive), and circular alignment angle within <= 15.0 deg (inclusive) of ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
