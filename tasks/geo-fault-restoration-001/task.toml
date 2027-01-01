@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-fault-restoration-001"
+version = "1.0.0"
+description = "Restore a beheaded channel across a strike-slip fault in airborne lidar terrain."
+keywords = ["geomorphology", "fault", "drainage", "lidar"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+audio_removed = true
+image_count = 3
+image_resolution = "2048x2048"
+source_platform = "USGS 3DEP"
+source_id = "CA_FEMAR9Estrella_2019_D20 x74y396"
+source_license = "Public Domain"
+face_policy = "strict_zero_face"
+reward_rule = "Correct slip sense and in-bounds integer position within 18 pixels Euclidean distance inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "local_time": "18:44:29 through 18:51:05 Asia/Shanghai",
+  "runner": "Windows Codex CLI 0.177.1, ephemeral workspace-write, Python PowerShell tool loop",
+  "requested_model": "gpt-6.3-astra",
+  "model_reasoning_effort": "xhigh",
+  "web_search": 0,
+  "sandbox_workspace_write_network_access": false,
+  "tools": "Apps, multi_agent and configured MCP servers disabled. Model inference used HTTPS after a WebSocket transport failure. No web requests or external lookups in the tool trace.",
+  "inputs": "Only instruction.md and the three assets in a fresh directory. Paths mapped from /workspace to cwd. Input hashes verified against final task.",
+  "instruction_sha256": "d75e7528ae9a6b30f96acc40db6dcec34e477eff89cdf04255a62e980c855527",
+  "prompt": "This is an offline benchmark with local Python and shell tools. Treat the current directory as /workspace. Read instruction.md here, solve it from the supplied files and write answer.json here. Do not access anything outside this task, use the network or search the web. You may use installed Python libraries.",
+  "completed_commands": 24,
+  "all_commands_exit_zero": true,
+  "answer": {
+    "downstream_channel_xy": [
+      1025,
+      1090
+    ],
+    "slip_sense": "right_lateral"
+  },
+  "euclidean_error_px": 67.20863039818622,
+  "verifier": {
+    "reward": 0
+  },
+  "failure": "The model identified the modern route and considered the correct trough. It chose the next trough at s=138 because it saw no upstream feeder there and its grade was similar to U. This neglects capture by an adjacent drainage and the projected bed-height mismatch.",
+  "local_raw_trace_sha256": "f431b1523710cf361572a5397460d47e0a9f4f20e15b8f954396b0ec8eaf4d5c",
+  "trace_note": "Local UTF-16 trace excluded from distribution. It contains machine paths and large intermediate raster dumps.",
+  "runs": 1
+}

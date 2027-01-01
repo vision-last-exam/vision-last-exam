@@ -1,0 +1,21 @@
+Terrain data
+
+U.S. Geological Survey, 3D Elevation Program (3DEP), 1 meter Digital Elevation Models,
+USGS_1M_10_x74y396_CA_FEMAR9Estrella_2019_D20.tif. Public domain.
+The federal catalog states “All 3DEP products are public domain.”
+https://catalog.data.gov/dataset/1-meter-digital-elevation-models-dems-usgs-national-map-3dep-downloadable-data-collection
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_FEMAR9Estrella_2019_D20/TIFF/USGS_1M_10_x74y396_CA_FEMAR9Estrella_2019_D20.tif
+
+This task crops, rotates, resamples and encodes relative elevations and derives two
+hillshades. The authoring figure uses those elevations. USGS does not endorse this task.
+
+Scientific reference
+
+O. Zielke, J R. Arrowsmith, L. Grant Ludwig and S. O. Akciz (2012).
+High-Resolution Topography-Derived Offsets along the 1857 Fort Tejon Earthquake
+Rupture Trace, San Andreas Fault. BSSA 102, 1135–1154.
+https://doi.org/10.1785/0120110230
+Electronic supplement Table S1, measurement 16, Lk35b.
+https://www.seismosoc.org/Publications/BSSA_html/bssa_102-3/2011230-esupp/Lk35b/index.html
+The external article and supplement figures are cited for measured facts.
+No publisher images are included.

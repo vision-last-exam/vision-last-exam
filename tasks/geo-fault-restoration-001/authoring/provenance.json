@@ -1,0 +1,96 @@
+{
+  "is_synthetic": false,
+  "upstream_sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_FEMAR9Estrella_2019_D20/TIFF/USGS_1M_10_x74y396_CA_FEMAR9Estrella_2019_D20.tif",
+    "https://catalog.data.gov/dataset/1-meter-digital-elevation-models-dems-usgs-national-map-3dep-downloadable-data-collection",
+    "https://doi.org/10.1785/0120110230",
+    "https://www.seismosoc.org/Publications/BSSA_html/bssa_102-3/2011230-esupp/",
+    "https://www.seismosoc.org/Publications/BSSA_html/bssa_102-3/2011230-esupp/Lk35b/index.html",
+    "https://www.seismosoc.org/Publications/BSSA_html/bssa_102-3/2011230-esupp/Lk35b/images/Lk35b_PrfLoc.jpg",
+    "https://www.seismosoc.org/Publications/BSSA_html/bssa_102-3/2011230-esupp/Lk35b/images/Lk35b_Prof.jpg"
+  ],
+  "license": "Public Domain (USGS 3DEP terrain). Publisher figures used as references only.",
+  "raw_sha256": {
+    "USGS_1M_10_x74y396_CA_FEMAR9Estrella_2019_D20.tif": "3cf8faa3c2951595b64a310874d6f19d2ab14b6e2ab9f8098e846e3b8068dfc0",
+    "Lk35b_PrfLoc.jpg": "8e895f1e879810910fccf92fb7b76c5ceca46056053cc4448f5ac56a9e213916",
+    "Lk35b_Prof.jpg": "51d8d98c20e322f264a6b4c169a9df16cf7bdeabcc0756a1bee3b72f1efd723f"
+  },
+  "ground_truth_citation": "Zielke, Arrowsmith, Grant Ludwig & Akciz (2012), BSSA 102, 1135–1154, DOI 10.1785/0120110230. Supplement Table S1 #16 Lk35b and linked profile-location and goodness-of-fit figures.",
+  "catalog": {
+    "site_lat_lon": [
+      35.71487,
+      -120.27111
+    ],
+    "reference_distance_km": 2.61,
+    "quality": "High-Moderate",
+    "offset_m": 57.8,
+    "range_m": [
+      55,
+      60
+    ],
+    "marker": "Beheaded channel",
+    "coordinate_source": "One WGS84 site in S1. Two profile crossings measured from the published map, then tied to USGS terrain. No separate tabulated U and D coordinates.",
+    "profile_map_pixels_U_D": [
+      [
+        507.537,
+        348.824
+      ],
+      [
+        860.341,
+        472.753
+      ]
+    ],
+    "registered_epsg26910_U_D_m": [
+      [
+        746820.46,
+        3955766.02
+      ],
+      [
+        746894.71,
+        3955744.94
+      ]
+    ],
+    "registered_asset_U_D_px": [
+      [
+        1142.49,
+        1168.56
+      ],
+      [
+        1071.15,
+        1139.09
+      ]
+    ],
+    "reported_point": "DEM thalweg on h=32 at s=71. Rounded P(s) agrees with the independently transferred downstream profile crossing."
+  },
+  "transform": {
+    "source_crs": "EPSG:26910",
+    "source_pixel_reference": "Integer centres, x east, y south, one metre.",
+    "read_window_xywh": [
+      5200,
+      2600,
+      3400,
+      3400
+    ],
+    "source_center_index_at_anchor": [
+      6825.4,
+      4239.1
+    ],
+    "anchor_xy": [
+      1143,
+      1169
+    ],
+    "output_wh": [
+      2048,
+      2048
+    ],
+    "clockwise_degrees": 186.6,
+    "operation": "Subtract anchor from output XY, rotate by -186.6 degrees in y-down coordinates, add source center index at anchor. Bilinear interpolation of float32 samples. All source pixels in bounds and valid. No fill, reflection, channel edits or vertical exaggeration.",
+    "relative_m_per_dn": 0.004,
+    "hillshade": "Unit normals from gradient of encoded metres. Light altitude 35 degrees, image azimuths -125 and -35 degrees clockwise from +x. Clamp dot to [0,1] then round to 8 bits."
+  },
+  "asset_sha256": {
+    "dem.png": "e215b548846c0e27aa56a2c96805c8775553295f00ef4806bd71fb32060bde34",
+    "hillshade_a.png": "4747c5242d9ba11411554dff4c2d31cff6a70baedfa25d2fa17fcd47353bf6f9",
+    "hillshade_b.png": "a897426e89d5b9ed230e9f3bbfe171a0cb4eda7435a7b75928d4ee8509906b79"
+  }
+}
