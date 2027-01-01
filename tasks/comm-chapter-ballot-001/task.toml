@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-chapter-ballot-001"
+version = "1.0.0"
+description = "Reconcile proxy votes in the Paris cathedral chapter’s episcopal election"
+keywords = ["vle", "comm", "D11", "medieval electoral records"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.7575693"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Recover all three columns of the election register, including which votes were cast by proxy."
+image_count = 42
+image_resolution = "2156x172, 2156x193, 2156x196, 2156x197, 2156x199, 2156x202, 2156x203, 2156x204, 2156x205, 2156x210, 2156x212, 2156x213, 2156x223, 2156x228, 2156x242, 2174x1004, 2174x1122, 2174x190, 2174x193, 2174x195, 2174x196, 2174x201, 2174x206, 2174x208, 2174x211, 2174x213, 2174x214, 2174x216, 2174x220, 2174x222, 2174x225, 2174x226, 2174x232, 2174x242, 2174x267, 2174x270, 2174x449"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+

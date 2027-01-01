@@ -1,0 +1,7 @@
+Reconstruct the voting register for a medieval episcopal election in Paris. The chapter's roll and the record of the scrutiny have been filed separately.
+
+* `electors.webp` is the roll. Read the three columns **downwards**, from left to right. There are 16, 17 and 14 names. A principal represented by another person has a separate place in the roll.
+* `record_01.webp` through `record_41.webp` are unordered clippings from the public reading of that scrutiny. The long passage contains several consecutive declarations. Short clippings may include fragments of adjacent lines. Count a declaration once. Names appear in different grammatical forms, and some people are identified by office. The men taking another elector's oath are not casting votes in that capacity.
+* Include both elections and postulations. A person making a choice both for himself and as another's proxy supplies a choice for each. Attribute one to his own place and the other to the represented person's place.
+
+Write `/workspace/answer.json` with the single key `columns`. Its value must be a list of three strings in roll order, one character per name. Encode the choice as **G** for Gobaille, **P** for Poncher, **H** for Hacqueville or **R** for Rely. Use the lowercase form only for a principal whose vote was cast by someone else. A vote recorded away from the meeting but given personally is uppercase. All three columns must be exact.

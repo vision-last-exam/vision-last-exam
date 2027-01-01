@@ -1,0 +1,266 @@
+{
+ "record_31.webp": [
+  {
+   "speaker": "Cantor Vaudetar",
+   "recipient": "Gobaille"
+  },
+  {
+   "speaker": "Picart",
+   "recipient": "Gobaille"
+  },
+  {
+   "speaker": "Louet",
+   "recipient": "Gobaille",
+   "for": "Rochechouart"
+  },
+  {
+   "speaker": "Luillier",
+   "recipient": "Gobaille"
+  },
+  {
+   "speaker": "L du Belloy",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_05.webp": [
+  {
+   "speaker": "Henry",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_21.webp": [
+  {
+   "speaker": "A Cambray",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_07.webp": [
+  {
+   "speaker": "Quentin",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_09.webp": [
+  {
+   "speaker": "Meleun",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_33.webp": [
+  {
+   "speaker": "Louviers",
+   "recipient": "Poncher",
+   "for": "Pompadour"
+  }
+ ],
+ "record_11.webp": [
+  {
+   "speaker": "Cerisay",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_03.webp": [
+  {
+   "speaker": "Samxon",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_12.webp": [
+  {
+   "speaker": "Lenfant",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_16.webp": [
+  {
+   "speaker": "Chasteaupers",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_22.webp": [
+  {
+   "speaker": "Condurier",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_37.webp": [
+  {
+   "speaker": "Compains",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_23.webp": [
+  {
+   "speaker": "Simonis",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_29.webp": [
+  {
+   "speaker": "G Cambray",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_40.webp": [
+  {
+   "speaker": "Bourcier",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_20.webp": [
+  {
+   "speaker": "Hacqueville",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_24.webp": [
+  {
+   "speaker": "Garin",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_25.webp": [
+  {
+   "speaker": "Legay",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_18.webp": [
+  {
+   "speaker": "Lailly",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_19.webp": [
+  {
+   "speaker": "Saulay",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_32.webp": [
+  {
+   "speaker": "M du Bellay",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_10.webp": [
+  {
+   "speaker": "Reffuge",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_35.webp": [
+  {
+   "speaker": "Fabry",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_41.webp": [
+  {
+   "speaker": "Boucart",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_36.webp": [
+  {
+   "speaker": "Michel",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_08.webp": [
+  {
+   "speaker": "Ruz\u00e9",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_30.webp": [
+  {
+   "speaker": "Gannay",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_04.webp": [
+  {
+   "speaker": "Besan\u00e7on",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_01.webp": [
+  {
+   "speaker": "Parpas",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_27.webp": [
+  {
+   "speaker": "Gaignon",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_38.webp": [
+  {
+   "speaker": "Brissonnet",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_06.webp": [
+  {
+   "speaker": "Poncher",
+   "recipient": "Hacqueville"
+  }
+ ],
+ "record_17.webp": [
+  {
+   "speaker": "Gobaille",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_13.webp": [
+  {
+   "speaker": "Emery",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_26.webp": [
+  {
+   "speaker": "Paris",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_28.webp": [
+  {
+   "speaker": "Prevost",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_39.webp": [
+  {
+   "speaker": "Chambon",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_14.webp": [
+  {
+   "speaker": "Juvenel",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_02.webp": [
+  {
+   "speaker": "Mesnart",
+   "recipient": "Poncher"
+  }
+ ],
+ "record_15.webp": [
+  {
+   "speaker": "Basin",
+   "recipient": "Gobaille"
+  }
+ ],
+ "record_34.webp": [
+  {
+   "speaker": "Courcellis",
+   "recipient": "Rely"
+  }
+ ]
+}

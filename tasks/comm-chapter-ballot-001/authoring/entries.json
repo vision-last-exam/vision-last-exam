@@ -1,0 +1,272 @@
+{
+ "13": {
+  "6": [
+   {
+    "speaker": "Cantor Vaudetar",
+    "recipient": "Gobaille"
+   },
+   {
+    "speaker": "Picart",
+    "recipient": "Gobaille"
+   },
+   {
+    "speaker": "Louet",
+    "recipient": "Gobaille",
+    "for": "Rochechouart"
+   },
+   {
+    "speaker": "Luillier",
+    "recipient": "Gobaille"
+   },
+   {
+    "speaker": "L du Belloy",
+    "recipient": "Gobaille"
+   }
+  ],
+  "23": [
+   {
+    "speaker": "Henry",
+    "recipient": "Gobaille"
+   }
+  ],
+  "25": [
+   {
+    "speaker": "A Cambray",
+    "recipient": "Gobaille"
+   }
+  ],
+  "27": [
+   {
+    "speaker": "Quentin",
+    "recipient": "Gobaille"
+   }
+  ],
+  "29": [
+   {
+    "speaker": "Meleun",
+    "recipient": "Gobaille"
+   }
+  ],
+  "31": [
+   {
+    "speaker": "Louviers",
+    "recipient": "Poncher",
+    "for": "Pompadour"
+   }
+  ],
+  "34": [
+   {
+    "speaker": "Cerisay",
+    "recipient": "Poncher"
+   }
+  ],
+  "36": [
+   {
+    "speaker": "Samxon",
+    "recipient": "Poncher"
+   }
+  ]
+ },
+ "14": {
+  "3": [
+   {
+    "speaker": "Lenfant",
+    "recipient": "Gobaille"
+   }
+  ],
+  "5": [
+   {
+    "speaker": "Chasteaupers",
+    "recipient": "Gobaille"
+   }
+  ],
+  "7": [
+   {
+    "speaker": "Condurier",
+    "recipient": "Gobaille"
+   }
+  ],
+  "9": [
+   {
+    "speaker": "Compains",
+    "recipient": "Poncher"
+   }
+  ],
+  "11": [
+   {
+    "speaker": "Simonis",
+    "recipient": "Poncher"
+   }
+  ],
+  "13": [
+   {
+    "speaker": "G Cambray",
+    "recipient": "Poncher"
+   }
+  ],
+  "15": [
+   {
+    "speaker": "Bourcier",
+    "recipient": "Gobaille"
+   }
+  ],
+  "17": [
+   {
+    "speaker": "Hacqueville",
+    "recipient": "Poncher"
+   }
+  ],
+  "19": [
+   {
+    "speaker": "Garin",
+    "recipient": "Gobaille"
+   }
+  ],
+  "21": [
+   {
+    "speaker": "Legay",
+    "recipient": "Gobaille"
+   }
+  ],
+  "23": [
+   {
+    "speaker": "Lailly",
+    "recipient": "Poncher"
+   }
+  ],
+  "25": [
+   {
+    "speaker": "Saulay",
+    "recipient": "Poncher"
+   }
+  ],
+  "27": [
+   {
+    "speaker": "M du Bellay",
+    "recipient": "Gobaille"
+   }
+  ],
+  "29": [
+   {
+    "speaker": "Reffuge",
+    "recipient": "Poncher"
+   }
+  ],
+  "31": [
+   {
+    "speaker": "Fabry",
+    "recipient": "Gobaille"
+   }
+  ],
+  "33": [
+   {
+    "speaker": "Boucart",
+    "recipient": "Poncher"
+   }
+  ],
+  "35": [
+   {
+    "speaker": "Michel",
+    "recipient": "Gobaille"
+   }
+  ],
+  "37": [
+   {
+    "speaker": "Ruzé",
+    "recipient": "Poncher"
+   }
+  ]
+ },
+ "15": {
+  "2": [
+   {
+    "speaker": "Gannay",
+    "recipient": "Poncher"
+   }
+  ],
+  "4": [
+   {
+    "speaker": "Besançon",
+    "recipient": "Gobaille"
+   }
+  ],
+  "6": [
+   {
+    "speaker": "Parpas",
+    "recipient": "Poncher"
+   }
+  ],
+  "8": [
+   {
+    "speaker": "Gaignon",
+    "recipient": "Gobaille"
+   }
+  ],
+  "10": [
+   {
+    "speaker": "Brissonnet",
+    "recipient": "Poncher"
+   }
+  ],
+  "12": [
+   {
+    "speaker": "Poncher",
+    "recipient": "Hacqueville"
+   }
+  ],
+  "14": [
+   {
+    "speaker": "Gobaille",
+    "recipient": "Poncher"
+   }
+  ],
+  "16": [
+   {
+    "speaker": "Emery",
+    "recipient": "Poncher"
+   }
+  ],
+  "18": [
+   {
+    "speaker": "Paris",
+    "recipient": "Poncher"
+   }
+  ],
+  "20": [
+   {
+    "speaker": "Prevost",
+    "recipient": "Gobaille"
+   }
+  ],
+  "22": [
+   {
+    "speaker": "Chambon",
+    "recipient": "Poncher"
+   }
+  ],
+  "24": [
+   {
+    "speaker": "Juvenel",
+    "recipient": "Gobaille"
+   }
+  ],
+  "26": [
+   {
+    "speaker": "Mesnart",
+    "recipient": "Poncher"
+   }
+  ],
+  "28": [
+   {
+    "speaker": "Basin",
+    "recipient": "Gobaille"
+   }
+  ],
+  "30": [
+   {
+    "speaker": "Courcellis",
+    "recipient": "Rely"
+   }
+  ]
+ }
+}

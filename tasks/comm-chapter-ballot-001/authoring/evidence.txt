@@ -1,0 +1,5 @@
+cards / declarations / roll 41 45 47
+count without proxy expansion [('Gobaille', 23), ('Hacqueville', 1), ('Poncher', 20), ('Rely', 1)]
+after expansion [('G', 24), ('H', 1), ('P', 21), ('R', 1)] proxy marks 2
+distinct single direct-vote swaps preserving all totals and proxy positions 547
+choices {'columns': ['GGGRGGGGPpGPPGGG', 'PPPGgGPGGPPGPGPGP', 'PGPGPHPPPGPGPG']}

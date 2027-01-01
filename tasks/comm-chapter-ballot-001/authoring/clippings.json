@@ -1,0 +1,576 @@
+[
+ {
+  "record": "record_31.webp",
+  "image": 13,
+  "lines": [
+   6,
+   22
+  ],
+  "bounds": [
+   0,
+   477,
+   2174,
+   1599
+  ]
+ },
+ {
+  "record": "record_05.webp",
+  "image": 13,
+  "lines": [
+   23,
+   24
+  ],
+  "bounds": [
+   0,
+   1514,
+   2174,
+   1727
+  ]
+ },
+ {
+  "record": "record_21.webp",
+  "image": 13,
+  "lines": [
+   25,
+   26
+  ],
+  "bounds": [
+   0,
+   1640,
+   2174,
+   1851
+  ]
+ },
+ {
+  "record": "record_07.webp",
+  "image": 13,
+  "lines": [
+   27,
+   28
+  ],
+  "bounds": [
+   0,
+   1768,
+   2174,
+   1988
+  ]
+ },
+ {
+  "record": "record_09.webp",
+  "image": 13,
+  "lines": [
+   29,
+   30
+  ],
+  "bounds": [
+   0,
+   1899,
+   2174,
+   2107
+  ]
+ },
+ {
+  "record": "record_33.webp",
+  "image": 13,
+  "lines": [
+   31,
+   33
+  ],
+  "bounds": [
+   0,
+   2037,
+   2174,
+   2307
+  ]
+ },
+ {
+  "record": "record_11.webp",
+  "image": 13,
+  "lines": [
+   34,
+   35
+  ],
+  "bounds": [
+   0,
+   2229,
+   2174,
+   2454
+  ]
+ },
+ {
+  "record": "record_03.webp",
+  "image": 13,
+  "lines": [
+   36,
+   37
+  ],
+  "bounds": [
+   0,
+   2367,
+   2174,
+   2593
+  ]
+ },
+ {
+  "record": "record_12.webp",
+  "image": 14,
+  "lines": [
+   3,
+   4
+  ],
+  "bounds": [
+   0,
+   242,
+   2156,
+   465
+  ]
+ },
+ {
+  "record": "record_16.webp",
+  "image": 14,
+  "lines": [
+   5,
+   6
+  ],
+  "bounds": [
+   0,
+   387,
+   2156,
+   599
+  ]
+ },
+ {
+  "record": "record_22.webp",
+  "image": 14,
+  "lines": [
+   7,
+   8
+  ],
+  "bounds": [
+   0,
+   534,
+   2156,
+   706
+  ]
+ },
+ {
+  "record": "record_37.webp",
+  "image": 14,
+  "lines": [
+   9,
+   10
+  ],
+  "bounds": [
+   0,
+   634,
+   2156,
+   833
+  ]
+ },
+ {
+  "record": "record_23.webp",
+  "image": 14,
+  "lines": [
+   11,
+   12
+  ],
+  "bounds": [
+   0,
+   757,
+   2156,
+   961
+  ]
+ },
+ {
+  "record": "record_29.webp",
+  "image": 14,
+  "lines": [
+   13,
+   14
+  ],
+  "bounds": [
+   0,
+   880,
+   2156,
+   1085
+  ]
+ },
+ {
+  "record": "record_40.webp",
+  "image": 14,
+  "lines": [
+   15,
+   16
+  ],
+  "bounds": [
+   0,
+   1012,
+   2156,
+   1214
+  ]
+ },
+ {
+  "record": "record_20.webp",
+  "image": 14,
+  "lines": [
+   17,
+   18
+  ],
+  "bounds": [
+   0,
+   1127,
+   2156,
+   1330
+  ]
+ },
+ {
+  "record": "record_24.webp",
+  "image": 14,
+  "lines": [
+   19,
+   20
+  ],
+  "bounds": [
+   0,
+   1248,
+   2156,
+   1444
+  ]
+ },
+ {
+  "record": "record_25.webp",
+  "image": 14,
+  "lines": [
+   21,
+   22
+  ],
+  "bounds": [
+   0,
+   1377,
+   2156,
+   1570
+  ]
+ },
+ {
+  "record": "record_18.webp",
+  "image": 14,
+  "lines": [
+   23,
+   24
+  ],
+  "bounds": [
+   0,
+   1495,
+   2156,
+   1705
+  ]
+ },
+ {
+  "record": "record_19.webp",
+  "image": 14,
+  "lines": [
+   25,
+   26
+  ],
+  "bounds": [
+   0,
+   1618,
+   2156,
+   1815
+  ]
+ },
+ {
+  "record": "record_32.webp",
+  "image": 14,
+  "lines": [
+   27,
+   28
+  ],
+  "bounds": [
+   0,
+   1733,
+   2156,
+   1935
+  ]
+ },
+ {
+  "record": "record_10.webp",
+  "image": 14,
+  "lines": [
+   29,
+   30
+  ],
+  "bounds": [
+   0,
+   1854,
+   2156,
+   2056
+  ]
+ },
+ {
+  "record": "record_35.webp",
+  "image": 14,
+  "lines": [
+   31,
+   32
+  ],
+  "bounds": [
+   0,
+   1964,
+   2156,
+   2177
+  ]
+ },
+ {
+  "record": "record_41.webp",
+  "image": 14,
+  "lines": [
+   33,
+   34
+  ],
+  "bounds": [
+   0,
+   2080,
+   2156,
+   2303
+  ]
+ },
+ {
+  "record": "record_36.webp",
+  "image": 14,
+  "lines": [
+   35,
+   36
+  ],
+  "bounds": [
+   0,
+   2201,
+   2156,
+   2429
+  ]
+ },
+ {
+  "record": "record_08.webp",
+  "image": 14,
+  "lines": [
+   37,
+   38
+  ],
+  "bounds": [
+   0,
+   2343,
+   2156,
+   2585
+  ]
+ },
+ {
+  "record": "record_30.webp",
+  "image": 15,
+  "lines": [
+   2,
+   3
+  ],
+  "bounds": [
+   0,
+   237,
+   2174,
+   504
+  ]
+ },
+ {
+  "record": "record_04.webp",
+  "image": 15,
+  "lines": [
+   4,
+   5
+  ],
+  "bounds": [
+   0,
+   387,
+   2174,
+   601
+  ]
+ },
+ {
+  "record": "record_01.webp",
+  "image": 15,
+  "lines": [
+   6,
+   7
+  ],
+  "bounds": [
+   0,
+   512,
+   2174,
+   754
+  ]
+ },
+ {
+  "record": "record_27.webp",
+  "image": 15,
+  "lines": [
+   8,
+   9
+  ],
+  "bounds": [
+   0,
+   635,
+   2174,
+   867
+  ]
+ },
+ {
+  "record": "record_38.webp",
+  "image": 15,
+  "lines": [
+   10,
+   11
+  ],
+  "bounds": [
+   0,
+   749,
+   2174,
+   971
+  ]
+ },
+ {
+  "record": "record_06.webp",
+  "image": 15,
+  "lines": [
+   12,
+   13
+  ],
+  "bounds": [
+   0,
+   875,
+   2174,
+   1091
+  ]
+ },
+ {
+  "record": "record_17.webp",
+  "image": 15,
+  "lines": [
+   14,
+   15
+  ],
+  "bounds": [
+   0,
+   997,
+   2174,
+   1198
+  ]
+ },
+ {
+  "record": "record_13.webp",
+  "image": 15,
+  "lines": [
+   16,
+   17
+  ],
+  "bounds": [
+   0,
+   1122,
+   2174,
+   1318
+  ]
+ },
+ {
+  "record": "record_26.webp",
+  "image": 15,
+  "lines": [
+   18,
+   19
+  ],
+  "bounds": [
+   0,
+   1245,
+   2174,
+   1440
+  ]
+ },
+ {
+  "record": "record_28.webp",
+  "image": 15,
+  "lines": [
+   20,
+   21
+  ],
+  "bounds": [
+   0,
+   1362,
+   2174,
+   1555
+  ]
+ },
+ {
+  "record": "record_39.webp",
+  "image": 15,
+  "lines": [
+   22,
+   23
+  ],
+  "bounds": [
+   0,
+   1480,
+   2174,
+   1675
+  ]
+ },
+ {
+  "record": "record_14.webp",
+  "image": 15,
+  "lines": [
+   24,
+   25
+  ],
+  "bounds": [
+   0,
+   1602,
+   2174,
+   1792
+  ]
+ },
+ {
+  "record": "record_02.webp",
+  "image": 15,
+  "lines": [
+   26,
+   27
+  ],
+  "bounds": [
+   0,
+   1722,
+   2174,
+   1923
+  ]
+ },
+ {
+  "record": "record_15.webp",
+  "image": 15,
+  "lines": [
+   28,
+   29
+  ],
+  "bounds": [
+   0,
+   1834,
+   2174,
+   2040
+  ]
+ },
+ {
+  "record": "record_34.webp",
+  "image": 15,
+  "lines": [
+   30,
+   35
+  ],
+  "bounds": [
+   0,
+   1957,
+   2174,
+   2406
+  ]
+ }
+]
