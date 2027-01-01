@@ -1,0 +1,18 @@
+Linux arm64 Docker / Python 3.12 / NumPy 2.2.6 SciPy 1.15.3 Pillow 11.2.1
+9 PNGs, IHDR/IDAT/IEND only, 13274825 bytes
+nop=0 oracle=1; max |dz|=0.00028273963507165 median=0.00007371543300611
+39 malformed/wrong inputs and 6 precision checks passed
+576 pairs; gap to best other permutation 0.84264266; local distinct slots 17
+local maxima: slots 17, shifts 17, joint 17/24
+text only: slots 0, shifts 0, joint 0/24
+wrong bijection, correct shifts: slots 0, shifts 24, joint 0/24
+blue with privileged pairing: slots 24, shifts 20, joint 20/24
+red with privileged pairing: slots 24, shifts 13, joint 13/24
+pair by independently ranked shifts: slots 3, shifts 20, joint 1/24
+Minimum correct-edge gap outside tolerance 0.32893945
+width 1.1 gap 0.72648403
+width 1.1: slots 24, shifts 24, joint 24/24
+width 1.4 gap 0.95702431
+width 1.4: slots 24, shifts 24, joint 24/24
+permuted red, before remapping: slots 2, shifts 24, joint 2/24
+permuted red, after remapping: slots 24, shifts 24, joint 24/24

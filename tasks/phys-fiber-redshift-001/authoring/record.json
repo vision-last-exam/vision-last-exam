@@ -1,0 +1,225 @@
+{
+  "production": "DESI DR1 iron",
+  "night": 20210507,
+  "arc": 87539,
+  "science": 87599,
+  "tile": 497,
+  "files": [
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/preproc/20210507/00087539/preproc-b0-00087539.fits.gz",
+      "downloaded_bytes": 59000000,
+      "sha256": "2cce1ab9902bec03e3dc283bf879969ba15d3876e9e73f626b5b639143ed3066"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/preproc/20210507/00087599/preproc-b0-00087599.fits.gz",
+      "downloaded_bytes": 68000000,
+      "sha256": "0cc9efe648721cd8a2ed997803e46e61feff9a8ca49a0790bc12a5c208a9110d"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/preproc/20210507/00087539/preproc-r0-00087539.fits.gz",
+      "downloaded_bytes": 59000000,
+      "sha256": "f3cdffd08abc3d1b1727d425ef8f7de68e74764ffc3b474478f512f292b46334"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/preproc/20210507/00087599/preproc-r0-00087599.fits.gz",
+      "downloaded_bytes": 68000000,
+      "sha256": "975a1860715b9d44ae9bfb607fdb1c2b277d689af57ca2a761c55b663ee2eb79"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/tiles/cumulative/497/20210507/redrock-0-497-thru20210507.fits",
+      "downloaded_bytes": 475200,
+      "sha256": "22fddb3d3772c22437462e2ca65f9ad9338c2aa99356ff1c3f0a46e893dc75af"
+    }
+  ],
+  "samples": {
+    "A03": {
+      "fiber": 3,
+      "TARGETID": "39628346094520369",
+      "Z": "0.18815867095308647",
+      "ZERR": "5.24211891783752e-05",
+      "DELTACHI2": "650.2117086853832"
+    },
+    "D01": {
+      "fiber": 426,
+      "TARGETID": "39628357150703932",
+      "Z": "0.26241061801132165",
+      "ZERR": "9.934912281746362e-05",
+      "DELTACHI2": "444.64918707311153"
+    },
+    "D05": {
+      "fiber": 430,
+      "TARGETID": "39628357146514163",
+      "Z": "0.39896370993981023",
+      "ZERR": "1.5422849055903956e-05",
+      "DELTACHI2": "1081.3543902635574"
+    },
+    "B21": {
+      "fiber": 496,
+      "TARGETID": "39628329434747791",
+      "Z": "0.27334069161412294",
+      "ZERR": "6.065890771293688e-05",
+      "DELTACHI2": "621.9541640505195"
+    },
+    "B12": {
+      "fiber": 487,
+      "TARGETID": "39628335004780328",
+      "Z": "0.39271880571741086",
+      "ZERR": "9.668806607105566e-05",
+      "DELTACHI2": "639.5219734497368"
+    },
+    "D00": {
+      "fiber": 425,
+      "TARGETID": "39628357146514618",
+      "Z": "0.3212193246881491",
+      "ZERR": "5.402521208583881e-05",
+      "DELTACHI2": "983.1208444028161"
+    },
+    "A04": {
+      "fiber": 4,
+      "TARGETID": "39628346094521640",
+      "Z": "0.3271273541641288",
+      "ZERR": "1.1614181293716638e-05",
+      "DELTACHI2": "817.4435185194016"
+    },
+    "A22": {
+      "fiber": 22,
+      "TARGETID": "39628346090327607",
+      "Z": "0.1312215046802402",
+      "ZERR": "6.199290124072638e-06",
+      "DELTACHI2": "1670.0516394972801"
+    },
+    "A14": {
+      "fiber": 14,
+      "TARGETID": "39628346094519216",
+      "Z": "0.43162588345187636",
+      "ZERR": "3.331828987252562e-05",
+      "DELTACHI2": "829.301105260849"
+    },
+    "C05": {
+      "fiber": 55,
+      "TARGETID": "39628340553843597",
+      "Z": "0.30999353390226936",
+      "ZERR": "5.561340032534034e-05",
+      "DELTACHI2": "1071.3992479322478"
+    },
+    "A05": {
+      "fiber": 5,
+      "TARGETID": "39628346090327975",
+      "Z": "0.24381726036492835",
+      "ZERR": "3.115056251872531e-05",
+      "DELTACHI2": "1129.946233132854"
+    },
+    "B20": {
+      "fiber": 495,
+      "TARGETID": "39628335000586633",
+      "Z": "0.12492668568211145",
+      "ZERR": "6.133747597571987e-05",
+      "DELTACHI2": "667.8414809422102"
+    },
+    "C22": {
+      "fiber": 72,
+      "TARGETID": "39628340553843891",
+      "Z": "0.3169027361543517",
+      "ZERR": "7.658630935559978e-06",
+      "DELTACHI2": "2757.1867940425873"
+    },
+    "A19": {
+      "fiber": 19,
+      "TARGETID": "39628340549650602",
+      "Z": "0.132508646991124",
+      "ZERR": "8.69109902315374e-06",
+      "DELTACHI2": "435.7216691970825"
+    },
+    "B09": {
+      "fiber": 484,
+      "TARGETID": "39628329438940188",
+      "Z": "0.2178244642769937",
+      "ZERR": "5.645827352437517e-05",
+      "DELTACHI2": "462.64014335535467"
+    },
+    "C12": {
+      "fiber": 62,
+      "TARGETID": "39628340553845674",
+      "Z": "0.1627594254568843",
+      "ZERR": "4.04535858110849e-05",
+      "DELTACHI2": "1022.0100123202428"
+    },
+    "C07": {
+      "fiber": 57,
+      "TARGETID": "39628340553843063",
+      "Z": "0.208047028403947",
+      "ZERR": "6.334478270551579e-06",
+      "DELTACHI2": "842.9422180652618"
+    },
+    "B16": {
+      "fiber": 491,
+      "TARGETID": "39628335000587299",
+      "Z": "0.26988188932496865",
+      "ZERR": "1.1113919011826663e-05",
+      "DELTACHI2": "763.3993482589722"
+    },
+    "B22": {
+      "fiber": 497,
+      "TARGETID": "39628329438938241",
+      "Z": "0.454674129756298",
+      "ZERR": "9.920277780513698e-06",
+      "DELTACHI2": "645.3422973155975"
+    },
+    "D13": {
+      "fiber": 438,
+      "TARGETID": "39628357150704907",
+      "Z": "0.24733738329240415",
+      "ZERR": "2.684868003739654e-05",
+      "DELTACHI2": "639.9503509439528"
+    },
+    "C18": {
+      "fiber": 68,
+      "TARGETID": "39628340558037987",
+      "Z": "0.07420300888429006",
+      "ZERR": "8.354256328894378e-06",
+      "DELTACHI2": "1915.1530484373216"
+    },
+    "B06": {
+      "fiber": 481,
+      "TARGETID": "39628340558041030",
+      "Z": "0.3543295293367658",
+      "ZERR": "5.156134840540676e-05",
+      "DELTACHI2": "865.1231873743236"
+    },
+    "D19": {
+      "fiber": 444,
+      "TARGETID": "39628351622615483",
+      "Z": "0.2766498823851344",
+      "ZERR": "8.274276661764445e-06",
+      "DELTACHI2": "2237.6701941490173"
+    },
+    "B10": {
+      "fiber": 485,
+      "TARGETID": "39628329434746809",
+      "Z": "0.2000990315522846",
+      "ZERR": "1.3464865967028334e-05",
+      "DELTACHI2": "582.0655914843082"
+    }
+  },
+  "held_out_audit": [
+    "A b max |dx|=0.235px |dl|=0.177A scale=0.558..0.621A/px max bend=19.11px center-fiber max lamp offset=0.104A",
+    "B b max |dx|=0.124px |dl|=0.200A scale=0.558..0.620A/px max bend=16.54px center-fiber max lamp offset=0.100A",
+    "C b max |dx|=0.214px |dl|=0.224A scale=0.559..0.620A/px max bend=15.57px center-fiber max lamp offset=0.123A",
+    "D b max |dx|=0.135px |dl|=0.252A scale=0.559..0.621A/px max bend=14.38px center-fiber max lamp offset=0.126A",
+    "A r max |dx|=0.181px |dl|=0.428A scale=0.495..0.566A/px max bend=12.54px center-fiber max lamp offset=0.108A",
+    "B r max |dx|=0.354px |dl|=0.328A scale=0.495..0.566A/px max bend=10.32px center-fiber max lamp offset=0.284A",
+    "C r max |dx|=0.360px |dl|=0.506A scale=0.495..0.565A/px max bend=10.81px center-fiber max lamp offset=0.150A",
+    "D r max |dx|=0.394px |dl|=0.374A scale=0.494..0.565A/px max bend=10.67px center-fiber max lamp offset=0.196A",
+    "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/preproc/20210507/00087599/preproc-z0-00087599.fits.gz 68000000 5255235a9960859229a3819ddc1b05681b09c0cefa6e838be4f222318237d917",
+    "A04 held-out H-alpha offset=-0.08A peak/local robust scale=24.6",
+    "A05 held-out H-alpha offset=-2.15A peak/local robust scale=7.2",
+    "A14 held-out H-alpha offset=-3.12A peak/local robust scale=10.8",
+    "B10 held-out H-alpha offset=-0.14A peak/local robust scale=8.0",
+    "B16 held-out H-alpha offset=-0.27A peak/local robust scale=25.5",
+    "B22 held-out H-alpha offset=+0.07A peak/local robust scale=9.8",
+    "C07 held-out H-alpha offset=-0.32A peak/local robust scale=5.0",
+    "C22 held-out H-alpha offset=+0.54A peak/local robust scale=32.4",
+    "D05 held-out H-alpha offset=-1.19A peak/local robust scale=15.3",
+    "D19 held-out H-alpha offset=+0.30A peak/local robust scale=40.2"
+  ]
+}
