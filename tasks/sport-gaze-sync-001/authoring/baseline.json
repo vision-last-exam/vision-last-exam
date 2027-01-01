@@ -1,0 +1,38 @@
+{
+  "input_manifest": "manifest.json",
+  "visual_trials": [
+    {
+      "run": 1,
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "xhigh",
+      "history": "fresh",
+      "web_search": 0,
+      "protocol": "Local-only instructions. The solver received instruction.md, eyes.mp4 and reference.mp4. No prior answers, timing labels or feedback.",
+      "network_isolation_log": null,
+      "prediction": {
+        "start_seconds": 364.130433,
+        "last_apex_seconds": 369.135433
+      },
+      "reward": 0,
+      "reason": "timing",
+      "observation": "The solver aligned the eyes to a different point ending in a real toss at frame 11063. Both predicted times passed the output and interval checks."
+    }
+  ],
+  "text_only": {
+    "prediction": {
+      "start_seconds": 37.5,
+      "last_apex_seconds": 63.2
+    },
+    "reward": 0,
+    "reason": "timing",
+    "source": "Retained prompt-only prediction, regraded against this revision. The prompt is unchanged."
+  },
+  "media_replay": {
+    "prediction": {
+      "start_seconds": 22.36461,
+      "last_apex_seconds": 27.5275
+    },
+    "reward": 1,
+    "reason": "match"
+  }
+}

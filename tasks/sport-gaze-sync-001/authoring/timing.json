@@ -1,0 +1,30 @@
+{
+  "format": "vle-clip-timing/1",
+  "task": "sport-gaze-sync-001",
+  "generated_by": "VLE Matcher",
+  "operation": "timeline_conversion",
+  "anchor_source": "Contributor-supplied time of the first eye frame in the viewing edit.",
+  "eye_frame_0_edit_seconds": 8.72,
+  "synchronized_playback_log": false,
+  "measured_device_latency_seconds": null,
+  "eye_capture": {
+    "first_frame": 313,
+    "stop_frame_exclusive": 478,
+    "first_pts": 939174,
+    "stop_pts_exclusive": 1434266,
+    "ticks_per_second": 90000
+  },
+  "viewing_edit_fps": 30,
+  "registration_first_edit_frame": 568,
+  "registration_last_edit_frame": 746,
+  "reference_sha256": "94a10873fb14f20ed8ce4c6cb2d3053e477c067963df08949591f29016816167",
+  "derived": {
+    "matched_frames": 179,
+    "local_frame_offset": 102,
+    "edit_crop_start_seconds": 19.155267,
+    "reference_fps": "30000/1001",
+    "reference_start_seconds": 22.577822,
+    "reference_end_exclusive_seconds": 28.077822
+  },
+  "method": "Interpolate the local frame mapping in registration.csv at the first retained eye timestamp. Use 165 frames at 30 fps for the released interval."
+}

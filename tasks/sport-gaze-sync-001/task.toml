@@ -1,0 +1,46 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-gaze-sync-001"
+version = "0.1.0"
+description = "Localize silent viewer eye motion in a table tennis match and identify the final observed service toss."
+keywords = ["vle", "eye-motion", "table-tennis", "temporal-localization", "cross-video"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "youtube"
+source_id = "_vhi4l86KWg"
+source_license = "YouTube-Standard-Academic-Research"
+eye_source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "face_required_physiological"
+audio_removed = true
+video_resolution = "960x432"
+video_fps = 29.97002997002997
+video_duration_sec = 779.9792
+eye_resolution = "800x240"
+eye_fps = 30
+eye_duration_sec = 5.5
+reward_rule = "Binary 1 iff the valid pair has start error <= 1.10 s and last apex error <= 0.10 s and the apex belongs to the reported interval. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"
