@@ -1,0 +1,26 @@
+Data attribution
+
+Pierros Papadeas (Hellenic Amateur Astronomy Association), 2020.
+WASP-74b transit 2020-07-28. Zenodo.
+https://doi.org/10.5281/zenodo.3989223
+
+Source data are licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The distributed image and observation data are adapted under the same license.
+Changes: selected stellar windows, removed identifying metadata, transformed
+orientation and window order, summed native ADC values in 3 x 3 spatial bins,
+constructed bias and dark masters, estimated a smooth illumination response
+from the science frames, built six smoothed and reprojected median-stack
+plates, changed window orientations and tracking subsets at each pointing,
+encoded repeated calibration tiles by reference, packaged arrays as grayscale
+PNGs and converted exposure times to relative seconds. No synthetic transit
+or companion was added. No endorsement by the observer or archive is implied.
+
+The anonymous tangent-plane coordinates are derived from Gaia DR3 via NASA/IPAC
+IRSA. This work has made use of data from the European Space Agency (ESA)
+mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data
+Processing and Analysis Consortium (DPAC, https://www.cosmos.esa.int/web/gaia/dpac/consortium).
+Funding for the DPAC has been provided by national institutions, in particular
+the institutions participating in the Gaia Multilateral Agreement.
+Gaia Collaboration et al. (2023), A&A 674, A1, doi:10.1051/0004-6361/202243940.

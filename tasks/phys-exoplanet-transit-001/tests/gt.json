@@ -1,0 +1,24 @@
+{
+  "target": {
+    "deblended_mag_diff": {
+      "S33_minus_S07": 4.778544,
+      "S17_minus_S07": 5.354339,
+      "S29_minus_S07": 5.625236,
+      "S05_minus_S07": 5.890192
+    },
+    "transit": {
+      "transit_star_id": "S37",
+      "t_ingress_sec": 2371.870903,
+      "t_mid_sec": 6369.041036,
+      "t_egress_sec": 10348.654353,
+      "transit_depth_ppm": 11448.05682
+    }
+  },
+  "tolerance": {
+    "deblended_mag_diff": 0.012,
+    "t_ingress_sec": 420,
+    "t_mid_sec": 200,
+    "t_egress_sec": 420,
+    "transit_depth_ppm": 1500
+  }
+}

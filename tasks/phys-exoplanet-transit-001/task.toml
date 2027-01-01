@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-exoplanet-transit-001"
+version = "0.4.0"
+description = "Recover five repointings, register six unordered plates to a 45-star sky catalog, resolve four visual pairs and measure a planetary transit in 353 CMOS exposures; report the four deblended contrasts and five core transit parameters"
+keywords = ["vle", "superhuman-vision", "astrometry", "PSF", "deblending", "photometry", "transit", "radiometry", "D01", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.3989223"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 359
+image_resolution = "160x640 (353 exposures), 1280x1280 (six median-stack plates)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff the transit host ID is exact and all four deblended contrasts, contacts, midpoint and depth satisfy the stated tolerances"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

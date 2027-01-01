@@ -1,0 +1,35 @@
+{
+  "task_id": "phys-exoplanet-transit-001",
+  "version": "0.4.0",
+  "model": "openai/gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "harness": "harbor==0.31.0 --agent codex --env docker",
+  "airgapped": true,
+  "web_search": false,
+  "exceptions": 0,
+  "wall_time_sec": 1052,
+  "steps": 71,
+  "n_input_tokens": 5337773,
+  "n_cache_tokens": 5201529,
+  "n_output_tokens": 27180,
+  "reward": 0,
+  "schema_valid": true,
+  "summary": {
+    "checks_passed": 8,
+    "checks_total": 9,
+    "failed_checks": [
+      "deblended_mag_diff.S29_minus_S07"
+    ]
+  },
+  "residuals": {
+    "deblended_mag_diff.S33_minus_S07": {"pred": 4.775, "gt": 4.778544, "err": -0.003544, "tol": 0.012, "pass": true},
+    "deblended_mag_diff.S17_minus_S07": {"pred": 5.345, "gt": 5.354339, "err": -0.009339, "tol": 0.012, "pass": true},
+    "deblended_mag_diff.S29_minus_S07": {"pred": 5.641, "gt": 5.625236, "err": 0.015764, "tol": 0.012, "pass": false},
+    "deblended_mag_diff.S05_minus_S07": {"pred": 5.897, "gt": 5.890192, "err": 0.006808, "tol": 0.012, "pass": true},
+    "transit.transit_star_id": {"pred": "S37", "gt": "S37", "pass": true},
+    "transit.t_ingress_sec": {"pred": 2595.8, "gt": 2371.870903, "err": 223.929097, "tol": 420, "pass": true},
+    "transit.t_mid_sec": {"pred": 6381.3, "gt": 6369.041036, "err": 12.258964, "tol": 200, "pass": true},
+    "transit.t_egress_sec": {"pred": 10166.8, "gt": 10348.654353, "err": -181.854353, "tol": 420, "pass": true},
+    "transit.transit_depth_ppm": {"pred": 11610.4, "gt": 11448.05682, "err": 162.34318, "tol": 1500, "pass": true}
+  }
+}
