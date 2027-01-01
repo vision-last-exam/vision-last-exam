@@ -1,0 +1,479 @@
+{
+  "task_id": "phys-granular-strata-001",
+  "matches": {
+    "clip_01": "section_M",
+    "clip_02": "section_D",
+    "clip_03": "section_Q",
+    "clip_04": "section_G",
+    "clip_05": "section_B",
+    "clip_06": "section_O",
+    "clip_07": "section_I",
+    "clip_08": "section_E",
+    "clip_09": "section_R",
+    "clip_10": "section_K"
+  },
+  "valid_sections": [
+    "section_A",
+    "section_B",
+    "section_C",
+    "section_D",
+    "section_E",
+    "section_F",
+    "section_G",
+    "section_H",
+    "section_I",
+    "section_J",
+    "section_K",
+    "section_L",
+    "section_M",
+    "section_N",
+    "section_O",
+    "section_P",
+    "section_Q",
+    "section_R"
+  ],
+  "clips": {
+    "clip_01": {
+      "answer": "section_M",
+      "cluster": "A_parallel_platform",
+      "experiment": "2026_Model01",
+      "stamped_card": "D117 S07",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1362101.JPG",
+        "P1362161.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1362169.JPG",
+      "section_file": "P1362500.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 1545,
+      "transect_y_video_px": 292,
+      "section_crop_raw": [
+        95,
+        1720,
+        2930,
+        2350
+      ],
+      "physics_cue": "0-deg parallel brittle quartz sand; transect S07 across central Western Platform cuts 3 in-sequence steep fore-thrust scarps with back-thrusts.",
+      "proof_file": "clip_01_reveal.jpg"
+    },
+    "clip_02": {
+      "answer": "section_D",
+      "cluster": "B_oblique_crossing",
+      "experiment": "2026_Model03",
+      "stamped_card": "D119 S14",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1393216.JPG",
+        "P1393276.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1393283.JPG",
+      "section_file": "P1393567.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 2135,
+      "transect_y_video_px": 165,
+      "section_crop_raw": [
+        95,
+        1705,
+        3335,
+        2425
+      ],
+      "physics_cue": "20-deg oblique brittle quartz sand (underfilled); transect S14 crosses Western Platform -> oblique Eastern Basin -> Eastern Platform with lateral thrust ramp.",
+      "proof_file": "clip_02_reveal.jpg"
+    },
+    "clip_03": {
+      "answer": "section_Q",
+      "cluster": "C_basin_interior",
+      "experiment": "2026_Model08",
+      "stamped_card": "D123 S03",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1444724.JPG",
+        "P1444784.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1444790.JPG",
+      "section_file": "P1444841.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 930,
+      "transect_y_video_px": 425,
+      "section_crop_raw": [
+        125,
+        1655,
+        3005,
+        2295
+      ],
+      "physics_cue": "0-deg parallel filled weak glass-bead basins; transect S03 runs straight through Western Basin showing dense closely spaced imbricate thrust scarps.",
+      "proof_file": "clip_03_reveal.jpg"
+    },
+    "clip_04": {
+      "answer": "section_G",
+      "cluster": "A_parallel_platform",
+      "experiment": "2026_Model05",
+      "stamped_card": "D126 S09",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1456174.JPG",
+        "P1456246.JPG"
+      ],
+      "source_frame_count": 73,
+      "encoded_frames": 61,
+      "pinmap_file": "P1456252.JPG",
+      "section_file": "P1456514.JPG",
+      "video_crop_raw": [
+        2220,
+        675,
+        4380,
+        2900
+      ],
+      "transect_y_raw": 1672,
+      "transect_y_video_px": 265,
+      "section_crop_raw": [
+        95,
+        1620,
+        3043,
+        2275
+      ],
+      "physics_cue": "0-deg parallel viscous PDMS silicone ductile base; transect S09 across Western Platform shows broad smooth double-vergent fold ridges and wide uplift spacing.",
+      "proof_file": "clip_04_reveal.jpg"
+    },
+    "clip_05": {
+      "answer": "section_B",
+      "cluster": "B_oblique_crossing",
+      "experiment": "2026_Model12",
+      "stamped_card": "D120 S14",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1393829.JPG",
+        "P1393889.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1393896.JPG",
+      "section_file": "P1404217.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 2263,
+      "transect_y_video_px": 137,
+      "section_crop_raw": [
+        95,
+        1740,
+        3065,
+        2400
+      ],
+      "physics_cue": "20-deg oblique filled feldspar basins; transect S14 crosses Western Platform into oblique Eastern Basin with strong localized basin-margin fault reactivation.",
+      "proof_file": "clip_05_reveal.jpg"
+    },
+    "clip_06": {
+      "answer": "section_O",
+      "cluster": "A_parallel_platform",
+      "experiment": "2025_Model04",
+      "stamped_card": "D127 S08",
+      "source_url": "https://doi.org/10.5880/fidgeo.2025.111",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1476264.JPG",
+        "P1476324.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1476330.JPG",
+      "section_file": "P1476525.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 1630,
+      "transect_y_video_px": 274,
+      "section_crop_raw": [
+        95,
+        1750,
+        3043,
+        2405
+      ],
+      "physics_cue": "0-deg parallel brittle quartz with buried rigid basal plate; transect S08 across Western Platform stays undeformed behind a single abrupt far-field pop-up ridge.",
+      "proof_file": "clip_06_reveal.jpg"
+    },
+    "clip_07": {
+      "answer": "section_I",
+      "cluster": "B_oblique_crossing",
+      "experiment": "2026_Model07",
+      "stamped_card": "D129 S18",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1497095.JPG",
+        "P1497169.JPG"
+      ],
+      "source_frame_count": 75,
+      "encoded_frames": 61,
+      "pinmap_file": "P1497181.JPG",
+      "section_file": "P1497799.JPG",
+      "video_crop_raw": [
+        2240,
+        310,
+        4460,
+        2760
+      ],
+      "transect_y_raw": 2043,
+      "transect_y_video_px": 140,
+      "section_crop_raw": [
+        115,
+        1745,
+        2927,
+        2370
+      ],
+      "physics_cue": "20-deg oblique viscous PDMS silicone ductile base; transect S18 crosses the oblique Eastern Basin margin with broad smooth ductile uplift ridges.",
+      "proof_file": "clip_07_reveal.jpg"
+    },
+    "clip_08": {
+      "answer": "section_E",
+      "cluster": "C_basin_interior",
+      "experiment": "2026_Model11",
+      "stamped_card": "D121 S03",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1423963.JPG",
+        "P1424023.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1424030.JPG",
+      "section_file": "P1424102.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 1030,
+      "transect_y_video_px": 403,
+      "section_crop_raw": [
+        95,
+        1705,
+        3200,
+        2395
+      ],
+      "physics_cue": "20-deg oblique filled weak glass-bead basins; transect S03 slices along the oblique Western Basin displaying intense tightly packed multi-thrust imbrication.",
+      "proof_file": "clip_08_reveal.jpg"
+    },
+    "clip_09": {
+      "answer": "section_R",
+      "cluster": "A_parallel_platform",
+      "experiment": "2026_Model04",
+      "stamped_card": "D124 S08",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1445194.JPG",
+        "P1445254.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1445262.JPG",
+      "section_file": "P1445421.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 1612,
+      "transect_y_video_px": 278,
+      "section_crop_raw": [
+        95,
+        1620,
+        3200,
+        2310
+      ],
+      "physics_cue": "0-deg parallel low-friction glass-bead basal decollement; transect S08 across Western Platform shows 2 widely spaced, long-wavelength low-taper fore-thrusts.",
+      "proof_file": "clip_09_reveal.jpg"
+    },
+    "clip_10": {
+      "answer": "section_K",
+      "cluster": "B_oblique_crossing",
+      "experiment": "2026_Model02",
+      "stamped_card": "D118 S12",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "source_frame_range": [
+        "P1373078.JPG",
+        "P1373138.JPG"
+      ],
+      "source_frame_count": 61,
+      "encoded_frames": 61,
+      "pinmap_file": "P1373148.JPG",
+      "section_file": "P1373466.JPG",
+      "video_crop_raw": [
+        2200,
+        675,
+        4360,
+        2900
+      ],
+      "transect_y_raw": 2160,
+      "transect_y_video_px": 159,
+      "section_crop_raw": [
+        95,
+        1715,
+        2773,
+        2310
+      ],
+      "physics_cue": "10-deg oblique brittle quartz sand (underfilled); transect S12 starts on Western Platform and crosses obliquely at 10 deg into the narrower Eastern Basin.",
+      "proof_file": "clip_10_reveal.jpg"
+    }
+  },
+  "decoys": {
+    "section_A": {
+      "cluster": "A_parallel_platform",
+      "experiment": "2026_Model09",
+      "stamped_card": "D125 S07",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1455880.JPG",
+      "section_crop_raw": [
+        150,
+        1595,
+        3300,
+        2295
+      ],
+      "description": "Unused hard decoy: 0-deg parallel glass-bead base & filled basin, Western Platform (D125 S07)"
+    },
+    "section_C": {
+      "cluster": "B_oblique_crossing",
+      "experiment": "2026_Model06",
+      "stamped_card": "D122 S15",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1434985.JPG",
+      "section_crop_raw": [
+        95,
+        1715,
+        3267,
+        2420
+      ],
+      "description": "Unused hard decoy: 20-deg oblique low-friction glass-bead base crossing (D122 S15)"
+    },
+    "section_F": {
+      "cluster": "C_basin_interior",
+      "experiment": "2026_Model09",
+      "stamped_card": "D125 S03",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1455800.JPG",
+      "section_crop_raw": [
+        95,
+        1655,
+        3380,
+        2385
+      ],
+      "description": "Unused hard decoy: 0-deg parallel glass-bead base & filled glass-bead Western Basin (D125 S03)"
+    },
+    "section_H": {
+      "cluster": "A_parallel_platform",
+      "experiment": "2025_Model01",
+      "stamped_card": "D106 S03",
+      "source_url": "https://doi.org/10.5880/fidgeo.2025.111",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1235544.JPG",
+      "section_crop_raw": [
+        125,
+        1675,
+        2465,
+        2195
+      ],
+      "description": "Unused hard decoy: 0-deg parallel brittle quartz reference model, Western Platform (D106 S03)"
+    },
+    "section_J": {
+      "cluster": "B_oblique_crossing",
+      "experiment": "2026_Model10",
+      "stamped_card": "D128 S16",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1487313.JPG",
+      "section_crop_raw": [
+        95,
+        1810,
+        2930,
+        2440
+      ],
+      "description": "Unused hard decoy: 20-deg oblique filled quartz-sand basin crossing (D128 S16)"
+    },
+    "section_L": {
+      "cluster": "A_parallel_platform",
+      "experiment": "2025_Model02",
+      "stamped_card": "D107 S04",
+      "source_url": "https://doi.org/10.5880/fidgeo.2025.111",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1246150.JPG",
+      "section_crop_raw": [
+        125,
+        1735,
+        2870,
+        2345
+      ],
+      "description": "Unused hard decoy: 0-deg parallel stiff rear platform domain, steep localized wedge (D107 S04)"
+    },
+    "section_N": {
+      "cluster": "B_oblique_crossing",
+      "experiment": "2025_Model03",
+      "stamped_card": "D108 S03",
+      "source_url": "https://doi.org/10.5880/fidgeo.2025.111",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1246693.JPG",
+      "section_crop_raw": [
+        115,
+        1670,
+        2567,
+        2215
+      ],
+      "description": "Unused hard decoy: tapered triangular platform-to-basin lateral crossing (D108 S03)"
+    },
+    "section_P": {
+      "cluster": "C_basin_interior",
+      "experiment": "2026_Model06",
+      "stamped_card": "D122 S03",
+      "source_url": "https://doi.org/10.5880/fidgeo.2026.031",
+      "creator": "Sieberer et al. (Utrecht University TecLab, CC-BY-4.0)",
+      "section_file": "P1424722.JPG",
+      "section_crop_raw": [
+        95,
+        1605,
+        3740,
+        2415
+      ],
+      "description": "Unused hard decoy: 20-deg oblique glass-bead base, underfilled Western Basin (D122 S03)"
+    }
+  }
+}

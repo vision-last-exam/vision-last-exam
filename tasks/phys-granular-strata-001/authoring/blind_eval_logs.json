@@ -1,0 +1,35 @@
+{
+  "task_id": "phys-granular-strata-001",
+  "evaluation_setting": "airgapped (web_search=0, no network, local Python/OpenCV/FFmpeg/PIL enabled; isolated workspace with instruction.md and 28 media assets only)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "run_id": "mine-8fecd4b2",
+      "exit_code": 0,
+      "reward": 0,
+      "correct": 2,
+      "total": 10,
+      "accuracy": 0.2,
+      "is_injective": true,
+      "error": null,
+      "predictions": {
+        "clip_01": "section_A",
+        "clip_02": "section_D",
+        "clip_03": "section_F",
+        "clip_04": "section_O",
+        "clip_05": "section_E",
+        "clip_06": "section_H",
+        "clip_07": "section_I",
+        "clip_08": "section_P",
+        "clip_09": "section_G",
+        "clip_10": "section_Q"
+      },
+      "failure_attribution": "Zero schema, injection, or timeout errors. Scored 2/10 (20.0%, reward=0): matched only clip_02->D and clip_07->I while missing 8/10 across all 3 structural clusters. Four misses chose unused disjoint hard decoys (clip_01->A, clip_03->F, clip_06->H, clip_08->P), two swapped Cluster A sections (clip_04->O, clip_09->G), and two confused oblique crossings with basin interiors (clip_05->E, clip_10->Q), confirming overhead-to-vertical subsurface stratigraphy inversion is the core bottleneck."
+    }
+  ],
+  "non_visual_and_cv_baselines": {
+    "prompt_only_alphabetical": {"correct": 0, "total": 10, "reward": 0},
+    "classical_and_1d_adversarial_cv_10_methods": {"max_correct": 3, "total": 10, "reward": 0, "note": "Luminance, 32-bin hist (strip/ROI), 2D FFT, NCC, Sobel, ORB, and 3 custom 1D thrust-front/wedge-aspect/envelope attacks all score 0-3/10 (reward=0)."}
+  }
+}

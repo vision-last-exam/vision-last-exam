@@ -1,0 +1,10 @@
+Third-Party Attribution Notice for `phys-granular-strata-001`
+
+Source datasets (CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/, GFZ Data Services):
+- Sieberer et al., Utrecht University TecLab granular sandbox experiments:
+  - https://doi.org/10.5880/fidgeo.2026.031 (May 2026)
+  - https://doi.org/10.5880/fidgeo.2025.111 (Dec 2025)
+
+Modifications applied for VLE evaluation:
+- Overhead time-lapse frames cropped inside the sand pack, rotated 180 degrees, annotated with border transect markers, encoded as silent H.264 MP4 clips, and stripped of container metadata.
+- Vertical cross-section photographs cropped strictly inside the granular slab, converted to contrast-normalized 8-bit grayscale PNGs, and stripped of EXIF/PNG metadata.
