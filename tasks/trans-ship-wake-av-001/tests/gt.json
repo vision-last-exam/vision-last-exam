@@ -1,0 +1,14 @@
+{
+  "task_id": "trans-ship-wake-av-001",
+  "n_items": 8,
+  "mapping": {
+    "video_01": "audio_05",
+    "video_02": "audio_06",
+    "video_03": "audio_07",
+    "video_04": "audio_01",
+    "video_05": "audio_04",
+    "video_06": "audio_08",
+    "video_07": "audio_02",
+    "video_08": "audio_03"
+  }
+}

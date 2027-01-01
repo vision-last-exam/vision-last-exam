@@ -1,0 +1,22 @@
+THIRD-PARTY MEDIA ATTRIBUTION NOTICE (trans-ship-wake-av-001)
+
+All 8 audiovisual source recordings in this task are openly licensed works
+from Wikimedia Commons by 8 strictly independent original authors.
+Each clip was trimmed to a 5.60-second exterior cruising segment, separated
+into a muted 1280x720@25fps H.264 MP4 and a 44.1 kHz mono 16-bit PCM WAV
+(60-9200 Hz zero-phase bandpass, -20.00 dBFS RMS), and anonymized.
+
+Task-level compatible distribution license: CC-BY-3.0 (compatible with all
+constituent CC0 and CC BY 3.0 works listed below; no NC/ND/SA restrictions).
+
+Source Attribution Table (Video -> Ground-Truth Audio):
+- video_01.mp4 / audio_05.wav (c1): File:Towboat IRIS-2 Danube-Black sea Canal ,2011.08.17..mts.webm | Author: Спасимир | License: CC BY 3.0 | Segment start: t0=110.0s
+- video_02.mp4 / audio_06.wav (c6): File:Gotlandsfärjan 2.webm | Author: Jan Ainali | License: CC BY 3.0 | Segment start: t0=4.0s
+- video_03.mp4 / audio_07.wav (c3): File:110-01-21重載運輸船 BigLift Shipping HAPPY ROVER 首航高雄 (S1進港有鳴笛→1035碼頭) 船籍荷蘭 NLD 兩隻吊桿各別荷重400噸.webm | Author: 火車柏 | License: CC BY 3.0 | Segment start: t0=50.0s
+- video_04.mp4 / audio_01.wav (c2): File:FähreKreuzlingen.webm | Author: FkMohr | License: CC BY 3.0 de | Segment start: t0=0.5s
+- video_05.mp4 / audio_04.wav (c7): File:High-speed trains in crisis, Speedboats, Speedboats run with real fast, 60fps.webm | Author: Hương Lúa . MT | License: CC BY 3.0 | Segment start: t0=188.0s
+- video_06.mp4 / audio_08.wav (c4): File:Goodbye Helsinki! (2010) - Cruise Ship NORWEGIAN SUN.webm | Author: Kauko Helavuo | License: CC BY 3.0 | Segment start: t0=65.0s
+- video_07.mp4 / audio_02.wav (c8): File:Bateau à Flic-en-Flac (2018).webm | Author: Benoît Prieur | License: CC0 | Segment start: t0=15.3s
+- video_08.mp4 / audio_03.wav (c5): File:Foilcat passing slower ferry in Hong Kong.webm | Author: Leonhard Weese | License: CC BY 3.0 | Segment start: t0=10.5s
+
+Wikimedia Commons source pages: https://commons.wikimedia.org/wiki/<Title>

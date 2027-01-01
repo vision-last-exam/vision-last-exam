@@ -1,0 +1,112 @@
+{
+  "task_id": "trans-ship-wake-av-001",
+  "domain": "D06 Transportation & Aerospace",
+  "modality": "audio_visual",
+  "n_items": 8,
+  "duration_sec": 5.6,
+  "bandpass_hz": [
+    60.0,
+    9200.0
+  ],
+  "target_rms_dbfs": -20.0,
+  "total_package_mib": 7.3798,
+  "zero_fixed_point_derangement": true,
+  "ground_truth_mapping": {
+    "video_01": "audio_05",
+    "video_02": "audio_06",
+    "video_03": "audio_07",
+    "video_04": "audio_01",
+    "video_05": "audio_04",
+    "video_06": "audio_08",
+    "video_07": "audio_02",
+    "video_08": "audio_03"
+  },
+  "all_12_gates_pass": true,
+  "gates": {
+    "gate1_2_unimodal_random": "PASS (exact 8! bijective permutation, I=0)",
+    "gate3_3b_container_uniformity": {
+      "pass": true,
+      "wav_bytes": 493964,
+      "mp4_meta": [
+        140,
+        1280,
+        720,
+        25.0,
+        "0.000000"
+      ],
+      "total_mib": 7.3798
+    },
+    "gate3c_mic_fingerprint": {
+      "pass": true,
+      "unique_authors": 8,
+      "max_abs_r": 0.2874,
+      "top_pair": [
+        "c2",
+        "c7",
+        0.2874
+      ]
+    },
+    "gate3d_stationarity": {
+      "pass": true,
+      "max_clip_pct": 0.0,
+      "max_crest": 6.33,
+      "max_estd_db": 2.495
+    },
+    "gate4_flux_env": {
+      "pass": true,
+      "zero_lag": 2,
+      "max_lag": 1
+    },
+    "gate5_rsa_8fact": {
+      "pass": true,
+      "acc": 0,
+      "best_r": 0.5795
+    },
+    "gate6_roi_multiband": {
+      "pass": true,
+      "acc": 1
+    },
+    "gate7_loudness_nf_rank": {
+      "pass": true,
+      "checks": {
+        "bp_vs_flux": 2,
+        "bp_vs_luma": 1,
+        "nf_vs_flux": 1,
+        "nf_vs_luma": 2
+      },
+      "raw_bp_span_db": 12.37
+    },
+    "gate8_kymograph_clock": {
+      "pass": true,
+      "mod": 1,
+      "acf": 1,
+      "dom_peak": 1,
+      "rsa": 1
+    },
+    "gate9_lloyds_mirror_cepstral": {
+      "pass": true,
+      "elev_tau": 0,
+      "scale_tau": 1,
+      "slope_e": 1,
+      "slope_s": 2,
+      "notch_e": 1,
+      "notch_s": 1,
+      "rsa": 1
+    },
+    "all_12_gates_pass": true
+  },
+  "dual_flagship_blind": {
+    "claude_opus_5_6_xhigh": {
+      "hits": 3,
+      "pair_accuracy": 0.375,
+      "em": 0
+    },
+    "gpt_6_3_astra_xhigh": {
+      "hits": 3,
+      "pair_accuracy": 0.375,
+      "em": 0
+    },
+    "union_hits": 5,
+    "inter_model_agreement": 2
+  }
+}
