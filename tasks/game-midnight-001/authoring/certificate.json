@@ -1,0 +1,80 @@
+{
+  "HARE": {
+    "weight": 1,
+    "columns": [
+      2,
+      3,
+      1
+    ],
+    "repair": "BF",
+    "addresses": [
+      2,
+      6
+    ],
+    "near": "L",
+    "red": "342",
+    "yellow": "313",
+    "depths": [
+      2,
+      3
+    ],
+    "chains": 32,
+    "red_only": 4,
+    "yellow_only": 2,
+    "chain": "51236135011440334",
+    "strip": "13650443",
+    "inverted_strip": "15036443"
+  },
+  "IBIS": {
+    "weight": 2,
+    "columns": [
+      1,
+      2,
+      2
+    ],
+    "repair": "BG",
+    "addresses": [
+      2,
+      7
+    ],
+    "near": "U",
+    "red": "232",
+    "yellow": "331",
+    "depths": [
+      2,
+      1
+    ],
+    "chains": 14,
+    "red_only": 8,
+    "yellow_only": 3,
+    "chain": "00214451032562466",
+    "strip": "14403252",
+    "inverted_strip": "20141252"
+  },
+  "LYNX": {
+    "weight": 3,
+    "columns": [
+      3,
+      1,
+      3
+    ],
+    "repair": "HF",
+    "addresses": [
+      8,
+      6
+    ],
+    "near": "U",
+    "red": "221",
+    "yellow": "443",
+    "depths": [
+      1,
+      3
+    ],
+    "chains": 28,
+    "red_only": 7,
+    "yellow_only": 4,
+    "chain": "32200433160145305",
+    "strip": "22046453",
+    "inverted_strip": "31620453"
+  }
+}
