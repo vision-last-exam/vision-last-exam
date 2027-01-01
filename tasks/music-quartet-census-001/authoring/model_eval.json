@@ -1,0 +1,150 @@
+{
+  "requested_model": "gpt-6.3-astra",
+  "reasoning_effort_requested": "high",
+  "max_output_tokens": 64000,
+  "web_search": 0,
+  "tools": [],
+  "instructions": "Solve the task from the supplied images and instructions. The files are provided inline with their filenames. Return the exact JSON object requested for answer.json as your final answer, without Markdown or commentary. Return a complete best-effort submission even if uncertain. Reserve enough tokens for your entire final response.",
+  "task_text": "instruction.md",
+  "image_order": [
+    "score-02.png",
+    "score-03.png",
+    "score-04.png",
+    "score-05.png",
+    "score-06.png",
+    "score-07.png",
+    "score-08.png"
+  ],
+  "input_sha256": {
+    "instruction.md": "d89db38d385641394dc262b3b8ad0b3446ff347386179c373f5c118d13f14fe2",
+    "score-02.png": "76d942f8ea4bad98b4ee71905f24e3754f160d26adee2dfcddcc49abe3ce7189",
+    "score-03.png": "601507323f73473f5fb9f3501577cf955bc10e3a4ee32d3817b2df898ee69132",
+    "score-04.png": "8fda113683caa9fdebaa81e4e5b3c98c6c294e38c228b2f9e69ec2478ff5fa7b",
+    "score-05.png": "4116ccd13230665efec1d43ae39be02611868ba7e00de7ef36fec02d267ced4e",
+    "score-06.png": "f7180acd48d88eff7e50b710f15d9b243b6f33a69b626f014d2f2e24d9f24b69",
+    "score-07.png": "5172dde0d2606a554125ae0876029fa42143941a431e0b8b3352dd021adda91e",
+    "score-08.png": "4cc67625f558c70b3a345d27532909c7872388e08c4b1800c8c6a41a8f8da7d6"
+  },
+  "stream": true,
+  "deployment_alias_matched": true,
+  "reasoning_effort_echo": "high",
+  "response_status": "completed",
+  "elapsed_seconds": 1197.8,
+  "input_tokens": 13123,
+  "output_tokens_total": 41313,
+  "reasoning_tokens": 41191,
+  "report": {
+    "reward": 0,
+    "valid": true,
+    "correct": 0,
+    "total": 7,
+    "fields_correct": 5,
+    "fields_total": 49
+  },
+  "prediction": {
+    "02": [
+      170,
+      58,
+      173,
+      306,
+      234,
+      291,
+      104
+    ],
+    "03": [
+      243,
+      42,
+      140,
+      279,
+      260,
+      320,
+      78
+    ],
+    "04": [
+      121,
+      22,
+      92,
+      183,
+      187,
+      115,
+      70
+    ],
+    "05": [
+      242,
+      38,
+      126,
+      287,
+      250,
+      249,
+      80
+    ],
+    "06": [
+      317,
+      25,
+      207,
+      421,
+      397,
+      322,
+      99
+    ],
+    "07": [
+      208,
+      91,
+      174,
+      402,
+      308,
+      350,
+      137
+    ],
+    "08": [
+      296,
+      26,
+      145,
+      313,
+      212,
+      273,
+      107
+    ]
+  },
+  "mode": "Direct answer from the full text and images. No code execution.",
+  "pages_with_matching_totals": 2,
+  "interpretation": "7 页中有 2 页音对总数正确，0 页的七类计数全部正确。最初的 24,000 token 请求截断，未参与判分。这里使用提高上限后的完整答卷。",
+  "unscored_attempts": [
+    {
+      "requested_model": "gpt-6.3-astra",
+      "reasoning_effort_requested": "high",
+      "max_output_tokens": 24000,
+      "web_search": 0,
+      "tools": [],
+      "instructions": "Solve the task from the supplied images and instructions. The files are provided inline with their filenames. Return the exact JSON object requested for answer.json as your final answer, without Markdown or commentary.",
+      "task_text": "instruction.md",
+      "image_order": [
+        "score-02.png",
+        "score-03.png",
+        "score-04.png",
+        "score-05.png",
+        "score-06.png",
+        "score-07.png",
+        "score-08.png"
+      ],
+      "input_sha256": {
+        "instruction.md": "d89db38d385641394dc262b3b8ad0b3446ff347386179c373f5c118d13f14fe2",
+        "score-02.png": "76d942f8ea4bad98b4ee71905f24e3754f160d26adee2dfcddcc49abe3ce7189",
+        "score-03.png": "601507323f73473f5fb9f3501577cf955bc10e3a4ee32d3817b2df898ee69132",
+        "score-04.png": "8fda113683caa9fdebaa81e4e5b3c98c6c294e38c228b2f9e69ec2478ff5fa7b",
+        "score-05.png": "4116ccd13230665efec1d43ae39be02611868ba7e00de7ef36fec02d267ced4e",
+        "score-06.png": "f7180acd48d88eff7e50b710f15d9b243b6f33a69b626f014d2f2e24d9f24b69",
+        "score-07.png": "5172dde0d2606a554125ae0876029fa42143941a431e0b8b3352dd021adda91e",
+        "score-08.png": "4cc67625f558c70b3a345d27532909c7872388e08c4b1800c8c6a41a8f8da7d6"
+      },
+      "stream": true,
+      "deployment_alias_matched": true,
+      "reasoning_effort_echo": "high",
+      "response_status": "incomplete",
+      "elapsed_seconds": 626.6,
+      "input_tokens": 13103,
+      "output_tokens_total": 24000,
+      "reasoning_tokens": 24000
+    }
+  ]
+}
