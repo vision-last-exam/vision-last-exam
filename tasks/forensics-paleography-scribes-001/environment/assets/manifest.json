@@ -1,0 +1,297 @@
+{
+  "image_size": [
+    512,
+    512
+  ],
+  "normalized_line_pitch_px": 48,
+  "folios": [
+    {
+      "folio_id": "folio_01",
+      "path": "folios/folio_01.png"
+    },
+    {
+      "folio_id": "folio_02",
+      "path": "folios/folio_02.png"
+    },
+    {
+      "folio_id": "folio_03",
+      "path": "folios/folio_03.png"
+    },
+    {
+      "folio_id": "folio_04",
+      "path": "folios/folio_04.png"
+    },
+    {
+      "folio_id": "folio_05",
+      "path": "folios/folio_05.png"
+    },
+    {
+      "folio_id": "folio_06",
+      "path": "folios/folio_06.png"
+    },
+    {
+      "folio_id": "folio_07",
+      "path": "folios/folio_07.png"
+    },
+    {
+      "folio_id": "folio_08",
+      "path": "folios/folio_08.png"
+    },
+    {
+      "folio_id": "folio_09",
+      "path": "folios/folio_09.png"
+    },
+    {
+      "folio_id": "folio_10",
+      "path": "folios/folio_10.png"
+    },
+    {
+      "folio_id": "folio_11",
+      "path": "folios/folio_11.png"
+    },
+    {
+      "folio_id": "folio_12",
+      "path": "folios/folio_12.png"
+    },
+    {
+      "folio_id": "folio_13",
+      "path": "folios/folio_13.png"
+    },
+    {
+      "folio_id": "folio_14",
+      "path": "folios/folio_14.png"
+    },
+    {
+      "folio_id": "folio_15",
+      "path": "folios/folio_15.png"
+    },
+    {
+      "folio_id": "folio_16",
+      "path": "folios/folio_16.png"
+    },
+    {
+      "folio_id": "folio_17",
+      "path": "folios/folio_17.png"
+    },
+    {
+      "folio_id": "folio_18",
+      "path": "folios/folio_18.png"
+    },
+    {
+      "folio_id": "folio_19",
+      "path": "folios/folio_19.png"
+    },
+    {
+      "folio_id": "folio_20",
+      "path": "folios/folio_20.png"
+    },
+    {
+      "folio_id": "folio_21",
+      "path": "folios/folio_21.png"
+    },
+    {
+      "folio_id": "folio_22",
+      "path": "folios/folio_22.png"
+    },
+    {
+      "folio_id": "folio_23",
+      "path": "folios/folio_23.png"
+    },
+    {
+      "folio_id": "folio_24",
+      "path": "folios/folio_24.png"
+    },
+    {
+      "folio_id": "folio_25",
+      "path": "folios/folio_25.png"
+    },
+    {
+      "folio_id": "folio_26",
+      "path": "folios/folio_26.png"
+    },
+    {
+      "folio_id": "folio_27",
+      "path": "folios/folio_27.png"
+    },
+    {
+      "folio_id": "folio_28",
+      "path": "folios/folio_28.png"
+    },
+    {
+      "folio_id": "folio_29",
+      "path": "folios/folio_29.png"
+    },
+    {
+      "folio_id": "folio_30",
+      "path": "folios/folio_30.png"
+    },
+    {
+      "folio_id": "folio_31",
+      "path": "folios/folio_31.png"
+    },
+    {
+      "folio_id": "folio_32",
+      "path": "folios/folio_32.png"
+    },
+    {
+      "folio_id": "folio_33",
+      "path": "folios/folio_33.png"
+    },
+    {
+      "folio_id": "folio_34",
+      "path": "folios/folio_34.png"
+    },
+    {
+      "folio_id": "folio_35",
+      "path": "folios/folio_35.png"
+    },
+    {
+      "folio_id": "folio_36",
+      "path": "folios/folio_36.png"
+    },
+    {
+      "folio_id": "folio_37",
+      "path": "folios/folio_37.png"
+    },
+    {
+      "folio_id": "folio_38",
+      "path": "folios/folio_38.png"
+    },
+    {
+      "folio_id": "folio_39",
+      "path": "folios/folio_39.png"
+    },
+    {
+      "folio_id": "folio_40",
+      "path": "folios/folio_40.png"
+    },
+    {
+      "folio_id": "folio_41",
+      "path": "folios/folio_41.png"
+    },
+    {
+      "folio_id": "folio_42",
+      "path": "folios/folio_42.png"
+    },
+    {
+      "folio_id": "folio_43",
+      "path": "folios/folio_43.png"
+    },
+    {
+      "folio_id": "folio_44",
+      "path": "folios/folio_44.png"
+    },
+    {
+      "folio_id": "folio_45",
+      "path": "folios/folio_45.png"
+    },
+    {
+      "folio_id": "folio_46",
+      "path": "folios/folio_46.png"
+    },
+    {
+      "folio_id": "folio_47",
+      "path": "folios/folio_47.png"
+    },
+    {
+      "folio_id": "folio_48",
+      "path": "folios/folio_48.png"
+    },
+    {
+      "folio_id": "folio_49",
+      "path": "folios/folio_49.png"
+    },
+    {
+      "folio_id": "folio_50",
+      "path": "folios/folio_50.png"
+    },
+    {
+      "folio_id": "folio_51",
+      "path": "folios/folio_51.png"
+    },
+    {
+      "folio_id": "folio_52",
+      "path": "folios/folio_52.png"
+    },
+    {
+      "folio_id": "folio_53",
+      "path": "folios/folio_53.png"
+    },
+    {
+      "folio_id": "folio_54",
+      "path": "folios/folio_54.png"
+    },
+    {
+      "folio_id": "folio_55",
+      "path": "folios/folio_55.png"
+    },
+    {
+      "folio_id": "folio_56",
+      "path": "folios/folio_56.png"
+    },
+    {
+      "folio_id": "folio_57",
+      "path": "folios/folio_57.png"
+    },
+    {
+      "folio_id": "folio_58",
+      "path": "folios/folio_58.png"
+    },
+    {
+      "folio_id": "folio_59",
+      "path": "folios/folio_59.png"
+    },
+    {
+      "folio_id": "folio_60",
+      "path": "folios/folio_60.png"
+    },
+    {
+      "folio_id": "folio_61",
+      "path": "folios/folio_61.png"
+    },
+    {
+      "folio_id": "folio_62",
+      "path": "folios/folio_62.png"
+    },
+    {
+      "folio_id": "folio_63",
+      "path": "folios/folio_63.png"
+    },
+    {
+      "folio_id": "folio_64",
+      "path": "folios/folio_64.png"
+    },
+    {
+      "folio_id": "folio_65",
+      "path": "folios/folio_65.png"
+    },
+    {
+      "folio_id": "folio_66",
+      "path": "folios/folio_66.png"
+    },
+    {
+      "folio_id": "folio_67",
+      "path": "folios/folio_67.png"
+    },
+    {
+      "folio_id": "folio_68",
+      "path": "folios/folio_68.png"
+    },
+    {
+      "folio_id": "folio_69",
+      "path": "folios/folio_69.png"
+    },
+    {
+      "folio_id": "folio_70",
+      "path": "folios/folio_70.png"
+    },
+    {
+      "folio_id": "folio_71",
+      "path": "folios/folio_71.png"
+    },
+    {
+      "folio_id": "folio_72",
+      "path": "folios/folio_72.png"
+    }
+  ]
+}

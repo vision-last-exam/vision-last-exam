@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-paleography-scribes-001"
+version = "0.2.0"
+description = "Unlabeled archival forensic paleography partitioning 72 shuffled, line-pitch-normalized binarized historical Latin manuscript folios into exact same-scribe equivalence classes with unknown scribe count, variable multiplicity (singletons, pairs, and triplets), and zero reference exemplars."
+keywords = ["vle", "forensics", "paleography", "writer clustering", "historical manuscripts", "handwriting attribution", "equivalence partitioning", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "zenodo:1324999"
+source_license = "CC-BY-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 72
+image_resolution = "512x512"
+reward_rule = "Binary 1 iff the predicted partition of all 72 anonymous historical manuscript folios (folio_01..folio_72) matches the exact ground-truth scribe equivalence classes (permutation-invariant set-of-sets equality, zero false merges and zero false splits); otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
