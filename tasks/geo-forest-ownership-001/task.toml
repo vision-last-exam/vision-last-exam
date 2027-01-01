@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-forest-ownership-001"
+version = "1.0.0"
+description = "Recover 115 individual trees in a multilayer alluvial forest by partitioning a 3D UAV lidar survey into stems and their attached crowns."
+keywords = ["vle", "forest-inventory", "lidar", "3d-instance-segmentation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.8287792, TUWIEN/train.las"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 381
+image_resolution = "800x1024"
+reward_rule = "One-to-one matching must recover at least 110 of 115 trees at raw-return intersection over union of at least 0.50 each."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 6144
+storage_mb = 8192
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,13 @@
+Adapted from Stefano Puliti, Grant Pearse, Peter Surový, Luke Wallace,
+Markus Hollaus, Maciej Wielgosz and Rasmus Astrup, FOR-instance: a UAV laser
+scanning benchmark dataset for semantic and instance segmentation of individual
+trees, version 1, Zenodo, TUWIEN/train.las.
+https://doi.org/10.5281/zenodo.8287792
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The changes include filtering unassigned returns, shifting the origin,
+voxelization, intensity quantization, slice rendering, removing attributes,
+reindexing individual tree annotations and extracting sparse landmarks.
+No endorsement is implied.

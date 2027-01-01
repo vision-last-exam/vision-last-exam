@@ -1,0 +1,11 @@
+{
+  "reward": 0,
+  "metrics": {
+    "matched_trees": 75,
+    "reference_trees": 115,
+    "required_trees": 110,
+    "median_best_iou": 0.64489,
+    "lowest_best_iou": 0.007988,
+    "trees_below_0.25_iou": 17
+  }
+}
