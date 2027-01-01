@@ -1,0 +1,7 @@
+Wall Walk uses NLOS-Track by Wang et al., "Propagate and Calibrate: Real-Time Passive Non-Line-of-Sight Tracking", CVPR 2023.
+Project and recording protocol https://againstentropy.github.io/NLOS-Track/
+Dataset by AgainstEntropy1 https://www.kaggle.com/datasets/againstentropy1/nlos-track
+The source data and adaptations are licensed under CC BY-NC 4.0 for noncommercial use.
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Walk A uses real-shot/0011 and walk B uses real-shot/0022. Each adaptation enlarges the 250 relay-wall frames in video_128.npy, adds a clock and an overhead map with four positions from route.mat, and appends a six-second drawing legend. The hidden targets are sampled from the synchronized overhead measurements.

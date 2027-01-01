@@ -1,0 +1,53 @@
+{
+  "start": "2027-01-01T02:45:18.572194+00:00",
+  "flags": [
+    "--ignore-user-config",
+    "--no-read-memories",
+    "--disable",
+    "apps",
+    "--disable",
+    "plugins",
+    "--disable",
+    "image_generation",
+    "--enable",
+    "skip_host_skill_discovery",
+    "--disable",
+    "multi_agent",
+    "--web-search",
+    "disabled",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "-m",
+    "gpt-6.3-astra",
+    "--effort",
+    "xhigh",
+    "-s",
+    "workspace-write",
+    "-c",
+    "windows.sandbox=elevated",
+    "-c",
+    "sandbox_workspace_write.network_access=false",
+    "-c",
+    "approval_policy=never",
+    "--no-subagents",
+    "--json"
+  ],
+  "prompt": "Complete the task in instruction.md independently. Treat the current directory as /workspace; use relative paths for inputs and outputs on Windows. Use only the supplied files and local computation. Network access and web search are disabled. Stay inside this working directory and do not consult outside data, other attempts or solutions. The task Python interpreter is <HOME>\\Downloads\\VLE-Astra-eval\\runtime\\1\\Scripts\\python.exe. Use it for the installed packages. You may use shell commands, scripts, and view_image. You have up to 7200 seconds. Write the requested output files, check them, then briefly explain your method and any remaining uncertainties.",
+  "inputs": {
+    "instruction.md": "d4fdf594a38c22ebda1ed2c64aa1396f699f9bfa3c8e2bc40ae38c65eace6c23",
+    "walk_a.mp4": "4816968d8c624f23941c062877071aaadcf1806abc72a2bf1a4884e230889177",
+    "walk_b.mp4": "e6308fbf30606bf89f1fb043a34be04b3a34df85960fd792bae9234109b667cb"
+  },
+  "exit": 0,
+  "end": "2027-01-01T03:06:59.732112+00:00",
+  "answer_sha256": {
+    "walk_a.png": "baf93f33a290c49f8bc160799d6ea70fec0980bbfb6e14b873545d6d8be184d3",
+    "walk_b.png": "f69614b7cc4ce4f0331c925d8deaa512c4a29f3fa459f860af52bd2812954193"
+  },
+  "probe": [
+    "codexsandboxoffline 3.11.18 2.3.5",
+    "1.1.1.1 10013",
+    "8.8.8.8 10013"
+  ],
+  "redactions": "User home, shell installation path and session ID normalized for publication."
+}

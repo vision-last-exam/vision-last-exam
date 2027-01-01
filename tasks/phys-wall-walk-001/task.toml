@@ -1,0 +1,42 @@
+schema_version = "1.4"
+artifacts = [
+  { source = "/workspace/walk_a.png", destination = "walk_a.png" },
+  { source = "/workspace/walk_b.png", destination = "walk_b.png" }
+]
+
+[task]
+name = "vle/phys-wall-walk-001"
+version = "0.1.0"
+description = "Draw two hidden walks from silent recordings of a relay wall and four position fixes per walk."
+keywords = ["vle", "non-line-of-sight", "optics", "trajectory"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Kaggle"
+source_id = "againstentropy1/nlos-track, real-shot 0011 and 0022"
+source_license = "CC-BY-NC-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1280x720"
+video_duration_sec = 16.0
+video_fps = 25
+reward_rule = "All six legs must beat straight interpolation on pairwise shape error and pixel-adjusted signed turn error. Each predicted step must be strictly within 45 degrees of its measured direction."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "separate"
+user = "root"
