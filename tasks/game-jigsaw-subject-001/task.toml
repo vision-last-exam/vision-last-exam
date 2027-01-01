@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-jigsaw-subject-001"
+version = "0.3.0"
+description = "Identify the hidden subject of each painting from four original images with an unknown shared 4 by 4 jigsaw rearrangement."
+keywords = ["vle", "jigsaw", "visual-anagram", "spatial-reasoning", "rotation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+image_count = 4
+image_resolution = "1024x1024"
+audio_removed = true
+face_policy = "public_video_exception"
+source_platform = "Visual Anagrams project website and GitHub"
+source_id = "visual_anagrams/jigsaw: 13, 19, 04, 00"
+source_license = "CC-BY-SA-4.0 (project website), MIT (piece masks). See NOTICE."
+reward_rule = "1 for four correct choices from a shared vocabulary of 48, after Unicode case folding and whitespace normalization. Otherwise 0."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"
