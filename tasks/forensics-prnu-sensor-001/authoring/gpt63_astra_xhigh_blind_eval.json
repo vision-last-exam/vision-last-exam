@@ -1,0 +1,118 @@
+{
+  "task_id": "forensics-prnu-sensor-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "agent_mode": "airgapped_coding_multimodal",
+  "web_search": 0,
+  "max_turns": 22,
+  "turns_used": 22,
+  "elapsed_sec": 962.58,
+  "total_prompt_tokens": 223190,
+  "total_completion_tokens": 21811,
+  "reward": 0,
+  "valid_format": true,
+  "error": null,
+  "passed": 0,
+  "total": 12,
+  "camera_hits": 3,
+  "mirrored_hits": 5,
+  "failure_analysis": "Model inspected both flatfields and evidence images via Python and view_image, attempted high-pass Gaussian filtering (q - gaussian_filter) and 2x/4x spatial downsampling (320x320 and 160x160) with a coarse (1.0 deg, 0.02 scale) search. Downsampling annihilated pixel-level white silicon PRNU energy while Gaussian high-pass leaked scene-edge and CFA/JPEG periodic artifacts, collapsing all 4-camera correlations to noise (r ~ 0.07-0.15) and yielding 0/12 passed (3/12 camera_id = exact 25% random chance).",
+  "per_evidence": {
+    "E01": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": false,
+      "center_err_px": 119.4079,
+      "angle_err_deg": 90.15,
+      "scale_err": 0.066
+    },
+    "E02": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": false,
+      "center_err_px": 135.0231,
+      "angle_err_deg": 89.2,
+      "scale_err": 0.142
+    },
+    "E03": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": false,
+      "center_err_px": 29.7027,
+      "angle_err_deg": 1.35,
+      "scale_err": 0.196
+    },
+    "E04": {
+      "pass": false,
+      "camera_ok": true,
+      "mirrored_ok": true,
+      "center_err_px": 20.5973,
+      "angle_err_deg": 178.1,
+      "scale_err": 0.186
+    },
+    "E05": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": false,
+      "center_err_px": 125.0,
+      "angle_err_deg": 89.45,
+      "scale_err": 0.138
+    },
+    "E06": {
+      "pass": false,
+      "camera_ok": true,
+      "mirrored_ok": true,
+      "center_err_px": 78.5016,
+      "angle_err_deg": 174.1,
+      "scale_err": 0.092
+    },
+    "E07": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": true,
+      "center_err_px": 110.5,
+      "angle_err_deg": 89.05,
+      "scale_err": 0.176
+    },
+    "E08": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": false,
+      "center_err_px": 123.4555,
+      "angle_err_deg": 177.65,
+      "scale_err": 0.016
+    },
+    "E09": {
+      "pass": false,
+      "camera_ok": true,
+      "mirrored_ok": false,
+      "center_err_px": 37.4833,
+      "angle_err_deg": 91.8,
+      "scale_err": 0.038
+    },
+    "E10": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": true,
+      "center_err_px": 46.3519,
+      "angle_err_deg": 88.1,
+      "scale_err": 0.083
+    },
+    "E11": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": true,
+      "center_err_px": 36.773,
+      "angle_err_deg": 178.25,
+      "scale_err": 0.054
+    },
+    "E12": {
+      "pass": false,
+      "camera_ok": false,
+      "mirrored_ok": false,
+      "center_err_px": 29.0388,
+      "angle_err_deg": 1.7,
+      "scale_err": 0.105
+    }
+  }
+}

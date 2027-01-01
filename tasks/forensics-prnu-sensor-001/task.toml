@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-prnu-sensor-001"
+version = "0.1.0"
+description = "Blind CMOS silicon Photo-Response Non-Uniformity (PRNU) source-camera attribution and 5-DOF geometric crop/rotation/tilt/scale/chirality inversion across four identical-generation Apple iPhone 5/5c physical sensors"
+keywords = ["vle", "superhuman-vision", "super-decoding", "forensics", "prnu", "sensor-fingerprint", "camera-attribution", "sim2", "D12"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "VISION-Dataset"
+source_id = "D05_Apple_iPhone5c_D14_Apple_iPhone5c_D18_Apple_iPhone5c_D29_Apple_iPhone5"
+source_license = "CC-BY-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 76
+image_resolution = "640x640 (flatfields); 384x384 (evidence)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 12 evidence crops (E01..E12) match exact camera_id (CAM_01..CAM_04), exact mirrored boolean, sensor center Euclidean error <= 2.5 px, circular angle error <= 0.6 deg, and isotropic scale error <= 0.01"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

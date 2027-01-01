@@ -1,0 +1,46 @@
+Attribution and Licensing Notice for `forensics-prnu-sensor-001`
+
+All flat-field calibration frames and natural evidence photographs in this task
+are adapted from the official VISION Dataset (Video and Image Source
+Identification):
+
+  Copyright (c) CSP Lab. (Communications & Signal Processing Laboratory),
+  Dept. Information Engineering, University of Florence, 2017.
+
+  Shullani, D., Fontani, M., Iuliani, M., Al Shaya, O., & Piva, A. (2017).
+  "VISION: a video and image dataset for source identification."
+  EURASIP Journal on Information Security, 2017(1), 15.
+  DOI: https://doi.org/10.1186/s13635-017-0067-2
+  Source URL: https://lesc.dinfo.unifi.it/VISION/
+  Official README & License Statement: https://lesc.dinfo.unifi.it/VISION/README.txt
+
+Source Dataset License:
+  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+ShareAlike Terms for Adapted Images:
+  In compliance with the ShareAlike (SA) requirement of CC BY-SA 4.0, all
+  derived/adapted flat-field and natural evidence PNG images packaged under
+  `environment/assets/` in this task are redistributed under the same
+  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  license (https://creativecommons.org/licenses/by-sa/4.0/), retaining full
+  attribution to CSP Lab., University of Florence (2017) and Shullani et al.
+  (2017). Any further adaptations or redistributions of these images must carry
+  appropriate attribution, indicate changes made, and be distributed under the
+  same CC BY-SA 4.0 (or compatible) license.
+
+Physical Devices Used (4 identical-generation non-OIS Apple iPhone 5/5c units):
+  - D05_Apple_iPhone5c (flat + nat subsets)
+  - D14_Apple_iPhone5c (flat + nat subsets)
+  - D18_Apple_iPhone5c (flat + nat subsets)
+  - D29_Apple_iPhone5  (flat + nat subsets)
+
+Modifications Made:
+  - Decoded native raw JPEG sensor buffers ignoring EXIF orientation to preserve
+    native physical CMOS pixel alignment across portrait and landscape shots.
+  - Cropped fixed central 640x640 native-sensor calibration windows for flat
+    frames and 384x384 similarity-transformed (rotated, zoomed, optionally
+    mirrored) interior crops for unseen natural scenes, converted to EXIF-stripped
+    lossless 8-bit grayscale PNGs.
+  - All natural evidence frames were visually audited to verify strict zero-face
+    and zero-PII content.
