@@ -1,0 +1,19 @@
+This task adapts the SNEMI3D dataset under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+Ignacio Arganda-Carreras, H. Sebastian Seung, Ashwin Vishwanathan and
+Daniel R. Berger (2013). SNEMI3D: 3D Segmentation of neurites in EM images.
+Zenodo. https://doi.org/10.5281/zenodo.7142003
+
+The Lichtman Lab at Harvard University produced the images. The dataset
+credits Daniel R. Berger, Richard Schalek, Narayanan Kasthuri, Juan-Carlos
+Tapia, Kenneth Hayworth and Jeff W. Lichtman for imaging and Daniel R.
+Berger for the manual delineations. See also Kasthuri et al., Saturated
+Reconstruction of a Volume of Neocortex, Cell 162 (2015), 648–661.
+https://doi.org/10.1016/j.cell.2015.06.054
+
+This adaptation selects 41 images, converts them to lossless grayscale
+PNG without the original metadata, and derives interior probe locations,
+a connectivity key, local mask interiors and inter-section barriers from
+the expert annotations. The task and its grading criteria are independent
+of the original challenge. The authors have not endorsed this adaptation.

@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-cortex-partition-001"
+version = "1.0.0"
+description = "Recover the connectivity of 252 probes by tracing branching cell processes through 41 registered images of mouse cortex."
+keywords = ["vle", "vision", "connectomics", "electron-microscopy", "serial-sections", "neurite-tracing"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.7142003"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 41
+image_resolution = "1024x1024"
+reward_rule = "Exact partition of all 252 probes into 111 processes, ignoring order within and between groups."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 6144
+storage_mb = 8192
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

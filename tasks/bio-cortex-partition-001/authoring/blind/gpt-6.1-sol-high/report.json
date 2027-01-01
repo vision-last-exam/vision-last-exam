@@ -1,0 +1,12 @@
+{
+  "reward": 0,
+  "metrics": {
+    "exact_groups": 45,
+    "total_groups": 111,
+    "probes_in_exact_groups": 90,
+    "total_probes": 252,
+    "correct_links": 79,
+    "extra_links": 98,
+    "missing_links": 132
+  }
+}
