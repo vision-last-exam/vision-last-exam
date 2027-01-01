@@ -1,0 +1,33 @@
+schema_version="1.4"
+artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
+[task]
+name="vle/art-pompeii-fresco-001"
+version="0.1.0"
+description="Reassemble two shattered real-world Pompeii Roman wall frescoes from 29 eroded rotated fragments"
+keywords=["vle","real","D10","art","hyper-capacity","archaeology"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D10 Arts & Media"
+capability="II. Hyper-Capacity"
+modality="multi_image"
+source_platform="Zenodo"
+source_id="10.5281/zenodo.15800029 (RePAIR Pompeii Fresco Dataset, puzzle_0000016_RP_group_15 & puzzle_0000003_RP_group_3)"
+source_license="CC-BY-SA-4.0"
+face_policy="strict_zero_face"
+audio_removed=true
+image_count=29
+image_resolution="450x426"
+reward_rule="All 27 non-anchor fragments across panel_a (16) and panel_b (11) within 15.0 deg circular angle error and 45.0 px centroid offset error."
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"

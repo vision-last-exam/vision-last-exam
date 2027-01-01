@@ -1,0 +1,407 @@
+{
+  "method": "Single-pass native-resolution isotropic Gaussian anti-aliasing (sigma_pre=1.65 raw px) + order-3 inverse affine warp (scale=0.4) + isotropic RGB sensor dither (sigma=1.5 gray levels) applied identically to all 29 fragments (including anchors a_01 and b_01).",
+  "roundtrip_mae_255": {
+    "panel_a": 2.044,
+    "panel_b": 1.998
+  },
+  "astra_signal_py_scale_1.0": {
+    "before": {
+      "a_02": {
+        "gt_mod90": 79.2,
+        "peak_deg": 79.2,
+        "peak_s": 2.1,
+        "s_at_gt": 2.1,
+        "err_deg": 0.0
+      },
+      "a_03": {
+        "gt_mod90": 79.1,
+        "peak_deg": 79.1,
+        "peak_s": 1.66,
+        "s_at_gt": 1.66,
+        "err_deg": 0.0
+      },
+      "a_04": {
+        "gt_mod90": 65.5,
+        "peak_deg": 65.5,
+        "peak_s": 3.07,
+        "s_at_gt": 3.07,
+        "err_deg": 0.0
+      },
+      "a_05": {
+        "gt_mod90": 59.1,
+        "peak_deg": 59.1,
+        "peak_s": 3.7,
+        "s_at_gt": 3.7,
+        "err_deg": 0.0
+      },
+      "a_06": {
+        "gt_mod90": 76.2,
+        "peak_deg": 76.25,
+        "peak_s": 1.82,
+        "s_at_gt": 1.82,
+        "err_deg": 0.05
+      },
+      "a_07": {
+        "gt_mod90": 72.6,
+        "peak_deg": 29.3,
+        "peak_s": 1.39,
+        "s_at_gt": 1.25,
+        "err_deg": 43.3
+      },
+      "a_08": {
+        "gt_mod90": 81.3,
+        "peak_deg": 81.35,
+        "peak_s": 1.72,
+        "s_at_gt": 1.72,
+        "err_deg": 0.05
+      },
+      "a_09": {
+        "gt_mod90": 60.5,
+        "peak_deg": 60.5,
+        "peak_s": 3.75,
+        "s_at_gt": 3.75,
+        "err_deg": 0.0
+      },
+      "a_10": {
+        "gt_mod90": 54.7,
+        "peak_deg": 7.7,
+        "peak_s": 1.54,
+        "s_at_gt": 1.2,
+        "err_deg": 43.0
+      },
+      "a_11": {
+        "gt_mod90": 31.3,
+        "peak_deg": 61.0,
+        "peak_s": 1.52,
+        "s_at_gt": 1.31,
+        "err_deg": 29.7
+      },
+      "a_12": {
+        "gt_mod90": 7.0,
+        "peak_deg": 9.3,
+        "peak_s": 1.9,
+        "s_at_gt": 1.44,
+        "err_deg": 2.3
+      },
+      "a_13": {
+        "gt_mod90": 14.7,
+        "peak_deg": 14.7,
+        "peak_s": 2.43,
+        "s_at_gt": 2.43,
+        "err_deg": 0.0
+      },
+      "a_14": {
+        "gt_mod90": 24.3,
+        "peak_deg": 24.3,
+        "peak_s": 4.05,
+        "s_at_gt": 4.05,
+        "err_deg": 0.0
+      },
+      "a_15": {
+        "gt_mod90": 54.6,
+        "peak_deg": 30.65,
+        "peak_s": 1.47,
+        "s_at_gt": 1.01,
+        "err_deg": 23.95
+      },
+      "a_16": {
+        "gt_mod90": 63.9,
+        "peak_deg": 83.85,
+        "peak_s": 1.68,
+        "s_at_gt": 1.6,
+        "err_deg": 19.95
+      },
+      "a_17": {
+        "gt_mod90": 28.0,
+        "peak_deg": 28.0,
+        "peak_s": 2.21,
+        "s_at_gt": 2.21,
+        "err_deg": 0.0
+      },
+      "b_02": {
+        "gt_mod90": 80.2,
+        "peak_deg": 80.2,
+        "peak_s": 1.66,
+        "s_at_gt": 1.66,
+        "err_deg": 0.0
+      },
+      "b_03": {
+        "gt_mod90": 38.7,
+        "peak_deg": 38.7,
+        "peak_s": 3.68,
+        "s_at_gt": 3.68,
+        "err_deg": 0.0
+      },
+      "b_04": {
+        "gt_mod90": 19.3,
+        "peak_deg": 19.35,
+        "peak_s": 2.38,
+        "s_at_gt": 2.38,
+        "err_deg": 0.05
+      },
+      "b_05": {
+        "gt_mod90": 57.8,
+        "peak_deg": 57.85,
+        "peak_s": 2.04,
+        "s_at_gt": 2.04,
+        "err_deg": 0.05
+      },
+      "b_06": {
+        "gt_mod90": 4.7,
+        "peak_deg": 12.45,
+        "peak_s": 1.83,
+        "s_at_gt": 1.38,
+        "err_deg": 7.75
+      },
+      "b_07": {
+        "gt_mod90": 88.0,
+        "peak_deg": 83.6,
+        "peak_s": 1.58,
+        "s_at_gt": 0.66,
+        "err_deg": 4.4
+      },
+      "b_08": {
+        "gt_mod90": 63.1,
+        "peak_deg": 63.1,
+        "peak_s": 1.56,
+        "s_at_gt": 1.56,
+        "err_deg": 0.0
+      },
+      "b_09": {
+        "gt_mod90": 5.2,
+        "peak_deg": 5.35,
+        "peak_s": 1.53,
+        "s_at_gt": 1.53,
+        "err_deg": 0.15
+      },
+      "b_10": {
+        "gt_mod90": 16.5,
+        "peak_deg": 16.5,
+        "peak_s": 2.69,
+        "s_at_gt": 2.69,
+        "err_deg": 0.0
+      },
+      "b_11": {
+        "gt_mod90": 28.8,
+        "peak_deg": 28.8,
+        "peak_s": 3.18,
+        "s_at_gt": 3.18,
+        "err_deg": 0.0
+      },
+      "b_12": {
+        "gt_mod90": 25.6,
+        "peak_deg": 25.6,
+        "peak_s": 2.97,
+        "s_at_gt": 2.97,
+        "err_deg": 0.0
+      }
+    },
+    "after": {
+      "a_02": {
+        "gt_mod90": 79.2,
+        "peak_deg": 24.25,
+        "peak_s": 1.51,
+        "s_at_gt": 1.12,
+        "err_deg": 35.05
+      },
+      "a_03": {
+        "gt_mod90": 79.1,
+        "peak_deg": 6.0,
+        "peak_s": 1.49,
+        "s_at_gt": 1.35,
+        "err_deg": 16.9
+      },
+      "a_04": {
+        "gt_mod90": 65.5,
+        "peak_deg": 49.55,
+        "peak_s": 1.6,
+        "s_at_gt": 1.32,
+        "err_deg": 15.95
+      },
+      "a_05": {
+        "gt_mod90": 59.1,
+        "peak_deg": 36.6,
+        "peak_s": 1.59,
+        "s_at_gt": 1.19,
+        "err_deg": 22.5
+      },
+      "a_06": {
+        "gt_mod90": 76.2,
+        "peak_deg": 55.3,
+        "peak_s": 1.55,
+        "s_at_gt": 1.03,
+        "err_deg": 20.9
+      },
+      "a_07": {
+        "gt_mod90": 72.6,
+        "peak_deg": 6.15,
+        "peak_s": 1.49,
+        "s_at_gt": 1.07,
+        "err_deg": 23.55
+      },
+      "a_08": {
+        "gt_mod90": 81.3,
+        "peak_deg": 58.05,
+        "peak_s": 1.52,
+        "s_at_gt": 1.09,
+        "err_deg": 23.25
+      },
+      "a_09": {
+        "gt_mod90": 60.5,
+        "peak_deg": 6.45,
+        "peak_s": 1.44,
+        "s_at_gt": 1.12,
+        "err_deg": 35.95
+      },
+      "a_10": {
+        "gt_mod90": 54.7,
+        "peak_deg": 7.75,
+        "peak_s": 1.57,
+        "s_at_gt": 1.01,
+        "err_deg": 43.05
+      },
+      "a_11": {
+        "gt_mod90": 31.3,
+        "peak_deg": 81.25,
+        "peak_s": 1.4,
+        "s_at_gt": 0.98,
+        "err_deg": 40.05
+      },
+      "a_12": {
+        "gt_mod90": 7.0,
+        "peak_deg": 6.1,
+        "peak_s": 1.49,
+        "s_at_gt": 1.23,
+        "err_deg": 0.9
+      },
+      "a_13": {
+        "gt_mod90": 14.7,
+        "peak_deg": 55.7,
+        "peak_s": 1.48,
+        "s_at_gt": 0.94,
+        "err_deg": 41.0
+      },
+      "a_14": {
+        "gt_mod90": 24.3,
+        "peak_deg": 82.0,
+        "peak_s": 1.51,
+        "s_at_gt": 1.13,
+        "err_deg": 32.3
+      },
+      "a_15": {
+        "gt_mod90": 54.6,
+        "peak_deg": 29.3,
+        "peak_s": 1.38,
+        "s_at_gt": 1.04,
+        "err_deg": 25.3
+      },
+      "a_16": {
+        "gt_mod90": 63.9,
+        "peak_deg": 84.0,
+        "peak_s": 1.6,
+        "s_at_gt": 1.0,
+        "err_deg": 20.1
+      },
+      "a_17": {
+        "gt_mod90": 28.0,
+        "peak_deg": 6.55,
+        "peak_s": 1.49,
+        "s_at_gt": 1.19,
+        "err_deg": 21.45
+      },
+      "b_02": {
+        "gt_mod90": 80.2,
+        "peak_deg": 83.65,
+        "peak_s": 1.65,
+        "s_at_gt": 0.91,
+        "err_deg": 3.45
+      },
+      "b_03": {
+        "gt_mod90": 38.7,
+        "peak_deg": 83.5,
+        "peak_s": 1.69,
+        "s_at_gt": 1.22,
+        "err_deg": 44.8
+      },
+      "b_04": {
+        "gt_mod90": 19.3,
+        "peak_deg": 7.1,
+        "peak_s": 1.52,
+        "s_at_gt": 0.98,
+        "err_deg": 12.2
+      },
+      "b_05": {
+        "gt_mod90": 57.8,
+        "peak_deg": 5.15,
+        "peak_s": 1.48,
+        "s_at_gt": 1.08,
+        "err_deg": 37.35
+      },
+      "b_06": {
+        "gt_mod90": 4.7,
+        "peak_deg": 59.5,
+        "peak_s": 1.47,
+        "s_at_gt": 1.25,
+        "err_deg": 35.2
+      },
+      "b_07": {
+        "gt_mod90": 88.0,
+        "peak_deg": 83.75,
+        "peak_s": 1.54,
+        "s_at_gt": 0.55,
+        "err_deg": 4.25
+      },
+      "b_08": {
+        "gt_mod90": 63.1,
+        "peak_deg": 5.95,
+        "peak_s": 1.56,
+        "s_at_gt": 1.02,
+        "err_deg": 32.85
+      },
+      "b_09": {
+        "gt_mod90": 5.2,
+        "peak_deg": 62.15,
+        "peak_s": 1.55,
+        "s_at_gt": 1.42,
+        "err_deg": 33.05
+      },
+      "b_10": {
+        "gt_mod90": 16.5,
+        "peak_deg": 57.75,
+        "peak_s": 1.49,
+        "s_at_gt": 1.02,
+        "err_deg": 41.25
+      },
+      "b_11": {
+        "gt_mod90": 28.8,
+        "peak_deg": 7.8,
+        "peak_s": 1.47,
+        "s_at_gt": 1.16,
+        "err_deg": 21.0
+      },
+      "b_12": {
+        "gt_mod90": 25.6,
+        "peak_deg": 8.05,
+        "peak_s": 1.54,
+        "s_at_gt": 0.96,
+        "err_deg": 17.55
+      }
+    }
+  },
+  "multiscale_after_hits_err1deg_s1.6": {
+    "f=0.5": "1/27",
+    "f=0.8": "0/27",
+    "f=1.0": "0/27",
+    "f=1.25": "0/27",
+    "f=2.5": "0/27"
+  },
+  "summary": {
+    "before_hits_err1deg_s1.6": "17/27",
+    "after_hits_err1deg_s1.6": "0/27",
+    "after_alpha_only_hits_err1deg_s1.6": "0/27",
+    "before_max_s_at_gt": 4.05,
+    "after_max_s_at_gt": 1.42,
+    "before_median_s_at_gt": 1.82,
+    "after_median_s_at_gt": 1.08
+  }
+}

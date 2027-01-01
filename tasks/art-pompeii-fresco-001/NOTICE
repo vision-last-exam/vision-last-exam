@@ -1,0 +1,19 @@
+Third-Party Data Attribution & License Notice
+===========================================
+
+Dataset: Re-assembling the past: The RePAIR dataset and benchmark for real world 2D and 3D puzzle solving
+Project: RePAIR (Reconstructing the Past: Artificial Intelligence and Robotics), Italian Institute of Technology (IIT) & Pompeii Archaeological Park
+Venue: NeurIPS 2024 Datasets and Benchmarks Track
+Source: Zenodo Record 15800029 (https://doi.org/10.5281/zenodo.15800029)
+        Website: https://repairproject.github.io/RePAIR_dataset/
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)
+         https://creativecommons.org/licenses/by-sa/4.0/
+
+Included puzzles:
+  - panel_a: SOLVED/puzzle_0000016_RP_group_15 (17 Pompeii Roman fresco fragments, RPf_00093..RPf_00109)
+  - panel_b: SOLVED/puzzle_0000003_RP_group_3  (12 Pompeii Roman fresco fragments, RPf_00018..RPf_00029)
+
+Processing applied for Vision's Last Exam (VLE):
+  - Rotated non-anchor fragments clockwise by continuous angles in [18, 342] deg directly at native 2.5x high resolution with isotropic Gaussian anti-aliasing and single-pass 0.40x uniform downsampling (plus subtle isotropic sensor dither applied identically to anchors and non-anchors) to keep total asset size compact (2.27 MiB) while eliminating 2D FFT resampling-grid artifacts.
+  - Kept anchor fragment 01 in upright orientation and tight-cropped all RGBA PNGs with all metadata stripped.
+  - Derivative assets in this task package are distributed under CC-BY-SA-4.0 in compliance with the upstream license.
