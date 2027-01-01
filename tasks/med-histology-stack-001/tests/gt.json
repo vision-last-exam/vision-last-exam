@@ -1,0 +1,101 @@
+{
+  "task_id": "med-histology-stack-001",
+  "ref_ids": [
+    "ref_01",
+    "ref_02",
+    "ref_03",
+    "ref_04",
+    "ref_05"
+  ],
+  "mid_ids": [
+    "mid_01",
+    "mid_02",
+    "mid_03",
+    "mid_04",
+    "mid_05",
+    "mid_06",
+    "mid_07",
+    "mid_08",
+    "mid_09",
+    "mid_10",
+    "mid_11",
+    "mid_12",
+    "mid_13",
+    "mid_14",
+    "mid_15",
+    "mid_16",
+    "mid_17",
+    "mid_18",
+    "mid_19",
+    "mid_20"
+  ],
+  "ihc_ids": [
+    "ihc_01",
+    "ihc_02",
+    "ihc_03",
+    "ihc_04",
+    "ihc_05",
+    "ihc_06",
+    "ihc_07",
+    "ihc_08",
+    "ihc_09",
+    "ihc_10",
+    "ihc_11",
+    "ihc_12",
+    "ihc_13",
+    "ihc_14",
+    "ihc_15",
+    "ihc_16",
+    "ihc_17",
+    "ihc_18",
+    "ihc_19",
+    "ihc_20"
+  ],
+  "valid_chiralities": [
+    "unflipped",
+    "flipped"
+  ],
+  "angle_tolerance_deg": 25.0,
+  "ground_truth": {
+    "ref_01": {
+      "mid_id": "mid_03",
+      "mid_chirality": "flipped",
+      "mid_ccw_deg": 151.9,
+      "ihc_id": "ihc_11",
+      "ihc_chirality": "flipped",
+      "ihc_ccw_deg": 19.3
+    },
+    "ref_02": {
+      "mid_id": "mid_18",
+      "mid_chirality": "unflipped",
+      "mid_ccw_deg": 152.7,
+      "ihc_id": "ihc_19",
+      "ihc_chirality": "unflipped",
+      "ihc_ccw_deg": 163.8
+    },
+    "ref_03": {
+      "mid_id": "mid_06",
+      "mid_chirality": "unflipped",
+      "mid_ccw_deg": 290.4,
+      "ihc_id": "ihc_20",
+      "ihc_chirality": "unflipped",
+      "ihc_ccw_deg": 201.2
+    },
+    "ref_04": {
+      "mid_id": "mid_16",
+      "mid_chirality": "unflipped",
+      "mid_ccw_deg": 205.5,
+      "ihc_id": "ihc_01",
+      "ihc_chirality": "flipped",
+      "ihc_ccw_deg": 223.1
+    },
+    "ref_05": {
+      "mid_id": "mid_02",
+      "mid_chirality": "flipped",
+      "mid_ccw_deg": 252.7,
+      "ihc_id": "ihc_08",
+      "ihc_chirality": "flipped",
+      "ihc_ccw_deg": 293.6
+    }
+  }
+}
