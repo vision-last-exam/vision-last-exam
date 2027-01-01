@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/bio-newt-ledger-001"
+version = "1.0.0"
+description = "Reconcile a great crested newt survey ledger with its photographic archive"
+keywords = ["vle", "bio", "D03", "wildlife capture histories"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.18000809"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Exact unordered multi-survey groups, ignoring internal order"
+image_count = 414
+image_resolution = "101x440, 102x440, 104x440, 105x440, 107x440, 109x440, 110x440, 111x440, 113x440, 114x440, 115x440, 116x440, 118x440, 121x440, 122x440, 124x440, 125x440, 126x440, 127x440, 128x440, 129x440, 130x440, 131x440, 132x440, 133x440, 134x440, 135x440, 136x440, 137x440, 138x440, 139x440, 140x440, 141x440, 142x440, 143x440, 144x440, 145x440, 146x440, 147x440, 148x440, 149x440, 150x440, 151x440, 152x440, 153x440, 154x440, 155x440, 156x440, 157x440, 158x440, 159x440, 160x440, 161x440, 162x440, 163x440, 164x440, 165x440, 166x440, 167x440, 168x440, 169x440, 170x440, 171x440, 172x440, 173x440, 174x440, 175x440, 176x440, 177x440, 178x440, 179x440, 180x440, 181x440, 182x440, 183x440, 184x440, 185x440, 186x440, 187x440, 188x440, 189x440, 191x440, 192x440, 193x440, 194x440, 195x440, 196x440, 197x440, 198x440, 199x440, 200x440, 201x440, 203x440, 204x440, 205x440, 206x440, 207x440, 209x440, 211x440, 212x440, 213x440, 214x440, 216x440, 217x440, 218x440, 219x440, 221x440, 222x440, 223x440, 224x440, 225x440, 227x440, 228x440, 229x440, 230x440, 231x440, 232x440, 233x440, 234x440, 235x440, 236x440, 239x440, 241x440, 242x440, 243x440, 245x440, 247x440, 248x440, 249x440, 251x440, 252x440, 253x440, 258x440, 259x440, 261x440, 262x440, 263x440, 266x440, 270x440, 273x440, 274x440, 275x440, 282x440, 283x440, 284x440, 288x440, 289x440, 290x440, 292x440, 299x440, 301x440, 302x440, 309x440, 317x440, 324x440, 326x440, 328x440, 332x440, 333x440, 335x440, 339x440, 344x440, 345x440, 352x440, 378x440, 388x440, 399x440, 421x440, 440x117, 440x124, 440x145, 440x150, 440x153, 440x154, 440x155, 440x164, 440x169, 440x171, 440x177, 440x186, 440x188, 440x192, 440x200, 440x213, 440x217, 440x233, 440x237, 440x277, 440x299, 440x324, 440x373, 48x440, 83x440, 87x440, 89x440, 90x440, 91x440, 95x440, 97x440, 99x440"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
