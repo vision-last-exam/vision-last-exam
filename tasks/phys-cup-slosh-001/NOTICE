@@ -1,0 +1,7 @@
+Roberto Di Leva, Marco Carricato, Hubert Gattringer and Andreas Mueller. Sloshing Dynamics Estimation for Liquid-filled Containers Performing 3-Dimensional Motions: Modeling and Experimental Validation.
+https://zenodo.org/records/18800898
+
+Used all 15 trials. In each trial, resized 24 consecutive colour frames, cropped the left window on alternate frames and the right window on the remaining frames, and tiled each sequence losslessly as a PNG. Retained command time and acceleration columns. Removed trial names and shuffled all three banks independently.
+
+CC-BY-4.0
+https://creativecommons.org/licenses/by/4.0/

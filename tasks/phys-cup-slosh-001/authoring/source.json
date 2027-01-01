@@ -1,0 +1,246 @@
+{
+  "record": "https://zenodo.org/records/18800898",
+  "paper": "https://doi.org/10.1007/s11044-022-09841-0",
+  "license": "CC-BY-4.0",
+  "origin": "All 15 original takes, retaining the 24-frame intervals of e5b628e. Count frames from zero relative to start_frame. The left window uses 0,2,...,22 and the right window uses 1,3,...,23. The two windows have no frame in common.",
+  "takes": [
+    {
+      "take": "c3_high",
+      "start_frame": 118,
+      "end_frame_inclusive": 141,
+      "capture": "c3_high.MP4",
+      "video_sha256": "2d357d3c4be67a693668af6d62f6bbf2313e7ce454899c374add892d9b141077",
+      "command": "c3_high.csv",
+      "track_sha256": "01c138e1e6853e88cebebbb6891e2e6d4aafa7daf6bc95d840df01aedafd242a",
+      "L": "L10",
+      "R": "R13",
+      "M": "M10"
+    },
+    {
+      "take": "c3_med",
+      "start_frame": 118,
+      "end_frame_inclusive": 141,
+      "capture": "c3_med.MP4",
+      "video_sha256": "64df1e3fbbade3ac4d897acd03ac4c957a7b0547269ae92344c71501b092fbcd",
+      "command": "c3_med.csv",
+      "track_sha256": "e52d5541323cdec274227d598b837e17bf777613542b407088c9ad86f70f68c9",
+      "L": "L13",
+      "R": "R15",
+      "M": "M03"
+    },
+    {
+      "take": "c_high",
+      "start_frame": 171,
+      "end_frame_inclusive": 194,
+      "capture": "c_high.MP4",
+      "video_sha256": "feb5b4c628ee391694ee1cedbc6fd50a012f2ebf23afe9571ac17c3a2b8dd9e5",
+      "command": "c_high.csv",
+      "track_sha256": "2132476816bee59577de4ad762cd08a4afce27755062e4ede5c892b0efdced42",
+      "L": "L04",
+      "R": "R11",
+      "M": "M04"
+    },
+    {
+      "take": "c_low",
+      "start_frame": 378,
+      "end_frame_inclusive": 401,
+      "capture": "c_low.MP4",
+      "video_sha256": "3b2cc4b6fe36b946ea83c634f7a879fa9f486b045dd9afebc59179de1a026dd3",
+      "command": "c_low.csv",
+      "track_sha256": "ae82408caf5b6896350de63a945bc34de1dda03600377d23d474fc0885c404fd",
+      "L": "L06",
+      "R": "R06",
+      "M": "M09"
+    },
+    {
+      "take": "c_med",
+      "start_frame": 167,
+      "end_frame_inclusive": 190,
+      "capture": "c_med.MP4",
+      "video_sha256": "aa9c9de72645838e135dbfad115bf7987500b9e400aeaac82b74553cdaec83e6",
+      "command": "c_med.csv",
+      "track_sha256": "de7637f4e230de4aac1077689d9571b0b54a564fe0b5ee1853e225779e2d7c57",
+      "L": "L01",
+      "R": "R05",
+      "M": "M02"
+    },
+    {
+      "take": "e3_high",
+      "start_frame": 142,
+      "end_frame_inclusive": 165,
+      "capture": "e3_high.MP4",
+      "video_sha256": "8476bb092d3d4a67ceca3fc9b282c5223bf5e025ac80b435aa6f7e5cd6559b97",
+      "command": "e3_high.csv",
+      "track_sha256": "f2358dd0a7b2fcf003ae44c3304b817b078fcd0115da56470c7ba61cbc6edcfa",
+      "L": "L03",
+      "R": "R08",
+      "M": "M12"
+    },
+    {
+      "take": "e3_med",
+      "start_frame": 139,
+      "end_frame_inclusive": 162,
+      "capture": "e3_med.MP4",
+      "video_sha256": "9a809b0c510bbca0d28f5c27fd5627d23939f618ec9cc371786d1bfa99e2a1a6",
+      "command": "e3_med.csv",
+      "track_sha256": "c506a59bbe1cea37847156c32b3ba7308b6598e59baeb1c41f2d8e677d007efd",
+      "L": "L09",
+      "R": "R04",
+      "M": "M08"
+    },
+    {
+      "take": "e_high",
+      "start_frame": 151,
+      "end_frame_inclusive": 174,
+      "capture": "e_high.MP4",
+      "video_sha256": "9821d202ffae93ad23b325a70e0ac186ce9344efdadd655bc59e1a5e96c2bc49",
+      "command": "e_high.csv",
+      "track_sha256": "289417760ec62d66c29260857fa73848a60c7b436e29964692a6dd2d61fc0b4f",
+      "L": "L14",
+      "R": "R01",
+      "M": "M15"
+    },
+    {
+      "take": "e_low",
+      "start_frame": 281,
+      "end_frame_inclusive": 304,
+      "capture": "e_low.MP4",
+      "video_sha256": "fa4c52f09d21598875c5040ec702d2f2d18dda089cfb935b79ba2b9f5e0caaf5",
+      "command": "e_low.csv",
+      "track_sha256": "ffcf145871f517ebb33543ddedf6d31d1644a3cc7d820e3cd6645a96d4c0c35a",
+      "L": "L11",
+      "R": "R03",
+      "M": "M14"
+    },
+    {
+      "take": "e_med",
+      "start_frame": 160,
+      "end_frame_inclusive": 183,
+      "capture": "e_med.MP4",
+      "video_sha256": "856c91cb9c7d0d4ddaf808743665a61c0ff25b88df21ab4ca57c15d29b23e533",
+      "command": "e_med.csv",
+      "track_sha256": "250954b149d9cbeeb90c622b42f9672fd4885614de519eecf05f847b274d1260",
+      "L": "L08",
+      "R": "R14",
+      "M": "M11"
+    },
+    {
+      "take": "l3_high",
+      "start_frame": 146,
+      "end_frame_inclusive": 169,
+      "capture": "l3_high.MP4",
+      "video_sha256": "fd73a41c13f1ec0baf4a731670fce40795285db9edf1de73ba70c09f9c489bad",
+      "command": "l3_high.csv",
+      "track_sha256": "3827ea2efb199fd040e07b65aea79f9d7b65311b87602889e0026a6b419dc8b1",
+      "L": "L05",
+      "R": "R07",
+      "M": "M01"
+    },
+    {
+      "take": "l3_med",
+      "start_frame": 243,
+      "end_frame_inclusive": 266,
+      "capture": "l3_med.MP4",
+      "video_sha256": "46aa2b0439ce1c7bc346c86991a6c00f37d73719b5104118b29827fdbe928487",
+      "command": "l3_med.csv",
+      "track_sha256": "5d45cf6a4dba17f9858499c6ff78d4187c6143070e7ce362dd2f7adc32c86b9d",
+      "L": "L02",
+      "R": "R09",
+      "M": "M06"
+    },
+    {
+      "take": "l_high",
+      "start_frame": 137,
+      "end_frame_inclusive": 160,
+      "capture": "l_high.MP4",
+      "video_sha256": "d8ac333a1e5c89b8d55ba454394bd8d2c840f007ef600747a4e410a27c3d1c66",
+      "command": "l_high.csv",
+      "track_sha256": "0d4413b496455a7c26f1aeb9eeb0b0d9c97e6726f55c97116ad1120a26413fdd",
+      "L": "L07",
+      "R": "R12",
+      "M": "M05"
+    },
+    {
+      "take": "l_low",
+      "start_frame": 155,
+      "end_frame_inclusive": 178,
+      "capture": "l_low.MP4",
+      "video_sha256": "32b99ebaf558379b69613329715249eaa12e36b7399bb9461361eb3a84a55da7",
+      "command": "l_low.csv",
+      "track_sha256": "11bff86ffc7c2174e8c219867a055b08f0f720d944d0bae934bee857d33957b5",
+      "L": "L12",
+      "R": "R02",
+      "M": "M07"
+    },
+    {
+      "take": "l_med",
+      "start_frame": 137,
+      "end_frame_inclusive": 160,
+      "capture": "l_med.MP4",
+      "video_sha256": "761b170f79b40820ad1ca723fb01d1f83e6c18038eb67d352891cc598960acf1",
+      "command": "l_med.csv",
+      "track_sha256": "6f10e22d84c20f4c91e095801cc7b946b9836cda9fcbc1e710ad40b97a34149c",
+      "L": "L15",
+      "R": "R10",
+      "M": "M13"
+    }
+  ],
+  "frame_geometry_px": {
+    "source_resize": [
+      480,
+      270
+    ],
+    "left_xywh": [
+      186,
+      32,
+      30,
+      124
+    ],
+    "right_xywh": [
+      330,
+      32,
+      30,
+      124
+    ]
+  },
+  "relative_frames": {
+    "L": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "R": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23
+    ]
+  },
+  "sheet_layout": {
+    "tile_wh": [
+      30,
+      124
+    ],
+    "columns": 6,
+    "rows": 2,
+    "order": "row-major"
+  },
+  "parent": "e5b628e7767735fdcd0300f6539a2ee26b505d24"
+}
