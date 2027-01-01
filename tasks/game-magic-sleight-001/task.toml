@@ -1,0 +1,43 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-magic-sleight-001"
+version = "0.1.0"
+description = "Distinguish genuine single-coin hand-to-hand transfers from deceptive retention vanishes and classic-palm steals across ten 50-60 fps close-up hands-only clips truncated before reveal."
+keywords = ["vle", "superhuman-vision", "micro-perception", "coin-magic", "sleight-of-hand", "retention-vanish", "game"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "youtube"
+source_id = "nzjbVBskNvQ,oQkTPZSz8-s,fYKlITqs7zM"
+source_license = "YouTube-Standard-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1280x720"
+video_fps = 59.94
+video_duration_sec = 17.28
+clip_count = 10
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10/10 single-coin transfer clips match exact ground truth (transferred vs retained)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

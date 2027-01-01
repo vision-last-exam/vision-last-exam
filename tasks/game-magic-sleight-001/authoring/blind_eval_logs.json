@@ -1,0 +1,73 @@
+{
+  "task_id": "game-magic-sleight-001",
+  "evaluation_setting": "airgapped (web_search=0, no network access, local Python/OpenCV/FFmpeg/frame inspection enabled)",
+  "runs": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "revision": "post_clip09_replacement",
+      "reward": 1,
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0,
+      "tokens_used": 324298,
+      "duration_sec": 740,
+      "predictions": {
+        "clip_01": "retained",
+        "clip_02": "retained",
+        "clip_03": "transferred",
+        "clip_04": "retained",
+        "clip_05": "retained",
+        "clip_06": "transferred",
+        "clip_07": "transferred",
+        "clip_08": "retained",
+        "clip_09": "transferred",
+        "clip_10": "transferred"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (12m20s, 324k tokens, multi-pass zoomed 1-frame contact sheets). Solved 10/10 (reward=1) on this run while noting clips 06 and 08 remained least certain due to occlusion, directly confirming objective visual solvability of the replacement clip_09 (f=32-35) alongside prior xhigh/high failures (4/10 and 3/10) on the same core 9 clips."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "revision": "pre_clip09_replacement",
+      "reward": 0,
+      "correct": 4,
+      "total": 10,
+      "accuracy": 0.4,
+      "predictions": {
+        "clip_01": "transferred",
+        "clip_02": "transferred",
+        "clip_03": "transferred",
+        "clip_04": "transferred",
+        "clip_05": "transferred",
+        "clip_06": "transferred",
+        "clip_07": "transferred",
+        "clip_08": "transferred",
+        "clip_09": "retained",
+        "clip_10": "transferred"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~23 min frame-by-frame inspection). Fooled on 5/5 deceptive Retention Vanishes (clip_01, clip_02, clip_04, clip_05, clip_08 all predicted transferred) and misclassified clip_09 (classic-palm pick-up steal with 60 ms silver rim flash at f=60-62) as retained despite citing it as highest confidence."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "reward": 0,
+      "correct": 3,
+      "total": 10,
+      "accuracy": 0.3,
+      "predictions": {
+        "clip_01": "retained",
+        "clip_02": "transferred",
+        "clip_03": "retained",
+        "clip_04": "transferred",
+        "clip_05": "retained",
+        "clip_06": "transferred",
+        "clip_07": "retained",
+        "clip_08": "transferred",
+        "clip_09": "retained",
+        "clip_10": "retained"
+      },
+      "failure_attribution": "Zero schema, formatting, or timeout errors (~9 min full-frame zoom analysis). Fooled on 3/5 false transfers (clip_02 POV retention, clip_04 fingertip retention, clip_08 thumb-pinch retention) and 4/5 genuine transfers/steals (clip_03, clip_07, clip_09, clip_10)."
+    }
+  ]
+}
