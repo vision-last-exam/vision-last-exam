@@ -1,0 +1,18 @@
+Linux-7.0.0-48-generic-aarch64-with-glibc2.41 2.2.6 1.15.3 11.2.1
+native nop=0 oracle=1
+invalid=42; boundaries=12; exact file-size limit: passed
+text-only=0
+traces / pairs: 317 2489
+singular values: [118.81449386  49.1152896    2.17611884] tie costs: [0.03918418 0.05459907]
+abs delay residual median / p90 / count > 1s: [0.09283063 0.30910258] 16
+max component / circular error: 7.685390779079299 3.439947329500285
+min station separation (L-inf): 26.073804
+min beam gap beyond 10 degrees: 0.18556658388222239
+max beam-only error: 5.001002999999997
+leave-one-event-out: all ties correct, worst coordinate: 7.805433027929766
+12 one-column lag perturbations, worst errors: [7.87166845 3.69918673]
+absolute peak bearings within tolerance: 7 reward=0
+one reference bearings within tolerance: 17 reward=0
+row shuffle bearings within tolerance: 1 reward=0
+no beam bearings within tolerance: 18 reward=0
+event order shuffled, reward=0

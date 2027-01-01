@@ -1,0 +1,318 @@
+{
+  "station_query": {
+    "url": "https://service.ncedc.org/fdsnws/station/1/query?net=NC&cha=HHZ&level=channel&format=text&starttime=2024-06-01T00:00:00&endtime=2026-01-01T00:00:00",
+    "sha256": "0db2f720a7aedf880b44ebd63072e4c3bc853f28ca49e9031365c5586a5367c2"
+  },
+  "event_query": {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-06-01&endtime=2026-01-01&minmagnitude=6",
+    "sha256": "be90f3fe5993bbcd4325b227ecc09bc39b8f9a55e555260c2c6a3f629a5cbcae"
+  },
+  "stations": {
+    "MHD": {
+      "location": "01",
+      "latitude": "37.11708",
+      "longitude": "-119.89496"
+    },
+    "GBB": {
+      "location": "01",
+      "latitude": "39.80127",
+      "longitude": "-122.34559"
+    },
+    "JLO": {
+      "location": "01",
+      "latitude": "37.1014",
+      "longitude": "-121.87728"
+    },
+    "NSM": {
+      "location": "01",
+      "latitude": "38.34882",
+      "longitude": "-122.57793"
+    },
+    "KMR": {
+      "location": "",
+      "latitude": "40.202175",
+      "longitude": "-123.708633"
+    },
+    "NMTB": {
+      "location": "01",
+      "latitude": "38.805685",
+      "longitude": "-122.447567"
+    },
+    "LTC": {
+      "location": "03",
+      "latitude": "40.20852",
+      "longitude": "-122.12562"
+    },
+    "GDXB": {
+      "location": "",
+      "latitude": "38.807968",
+      "longitude": "-122.795303"
+    },
+    "BBGB": {
+      "location": "",
+      "latitude": "36.578484",
+      "longitude": "-121.039566"
+    },
+    "KCPC": {
+      "location": "01",
+      "latitude": "39.68555",
+      "longitude": "-123.58183"
+    },
+    "GWKB": {
+      "location": "01",
+      "latitude": "39.05254",
+      "longitude": "-122.49228"
+    },
+    "MDPB": {
+      "location": "",
+      "latitude": "37.632267",
+      "longitude": "-119.079353"
+    },
+    "LDH": {
+      "location": "",
+      "latitude": "40.511902",
+      "longitude": "-121.581596"
+    },
+    "PMPB": {
+      "location": "",
+      "latitude": "36.215904",
+      "longitude": "-120.801262"
+    },
+    "MCUC": {
+      "location": "01",
+      "latitude": "37.97342",
+      "longitude": "-120.6161"
+    },
+    "AFD": {
+      "location": "",
+      "latitude": "38.945961",
+      "longitude": "-120.968971"
+    },
+    "JCD": {
+      "location": "01",
+      "latitude": "37.030943",
+      "longitude": "-122.176488"
+    }
+  },
+  "control_sites": [
+    "KMR",
+    "MDPB",
+    "GBB",
+    "PMPB",
+    "AFD",
+    "GWKB",
+    "LDH",
+    "JCD"
+  ],
+  "events": {
+    "us6000q3nw": {
+      "time": "2025-04-03T14:09:29.739Z",
+      "latitude": "52.4538",
+      "longitude": "-32.1071",
+      "depth": "10",
+      "mag": "6.9",
+      "locationSource": "us",
+      "horizontalError": "8.4",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-04-03T14:18:32&endtime=2025-04-03T14:21:27",
+      "sha256": "a8d39d33807e5866b3bdd3e3e85af0cb82d8bc73a0c71acc3313e40f815e6f58"
+    },
+    "us6000pfw7": {
+      "time": "2024-12-27T12:47:37.696Z",
+      "latitude": "47.2996",
+      "longitude": "151.236",
+      "depth": "146",
+      "mag": "6.8",
+      "locationSource": "us",
+      "horizontalError": "8.35",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-12-27T12:56:31&endtime=2024-12-27T12:59:26",
+      "sha256": "bec13a898fb54d8c730baaa55e049968d7ae8b9e7fbabb1c29418f3a4b5231ef"
+    },
+    "us7000pntq": {
+      "time": "2025-03-30T12:18:50.362Z",
+      "latitude": "-20.3036",
+      "longitude": "-174.0718",
+      "depth": "29",
+      "mag": "7",
+      "locationSource": "us",
+      "horizontalError": "4.83",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-03-30T12:29:33&endtime=2025-03-30T12:32:28",
+      "sha256": "b3a583ae24902fde5f4572caf156910537d75f2b1b4956ae35dec2f15f9fc03a"
+    },
+    "us7000n7n8": {
+      "time": "2024-08-17T19:10:26.820Z",
+      "latitude": "52.9308",
+      "longitude": "160.1331",
+      "depth": "29",
+      "mag": "7",
+      "locationSource": "us",
+      "horizontalError": "6.98",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-08-17T19:18:41&endtime=2024-08-17T19:21:36",
+      "sha256": "32897dd871ef45058b9eff7b589a6f8a1f08f55bee8975c48b4bafad48f2b30e"
+    },
+    "us6000pxvx": {
+      "time": "2025-03-10T02:33:14.609Z",
+      "latitude": "71.176",
+      "longitude": "-8.1733",
+      "depth": "10",
+      "mag": "6.5",
+      "locationSource": "us",
+      "horizontalError": "6.68",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-03-10T02:42:21&endtime=2025-03-10T02:45:16",
+      "sha256": "182dc06aca847a40bb19bd043b8bd7d0e02ce9c04a14e0b8c22730cb8a772314"
+    },
+    "us7000qx2g": {
+      "time": "2025-09-18T18:58:14.939Z",
+      "latitude": "53.1426",
+      "longitude": "160.7206",
+      "depth": "27",
+      "mag": "7.8",
+      "locationSource": "us",
+      "horizontalError": "7.91",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-09-18T19:06:26&endtime=2025-09-18T19:09:21",
+      "sha256": "8724f40a13a71996648673c62bc16c4aa897830f8d62b01e5487348c9f0dc4c8"
+    },
+    "us6000rtdt": {
+      "time": "2025-12-08T14:15:09.896Z",
+      "latitude": "40.9984",
+      "longitude": "142.1836",
+      "depth": "40.72",
+      "mag": "7.6",
+      "locationSource": "us",
+      "horizontalError": "9.62",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-12-08T14:25:11&endtime=2025-12-08T14:28:06",
+      "sha256": "cdb9de41943f1b157990405705c47aab1616b894c57bd25aff6f01f2377c6216"
+    },
+    "us6000n8tq": {
+      "time": "2024-06-28T05:36:36.902Z",
+      "latitude": "-15.8277",
+      "longitude": "-74.454",
+      "depth": "24",
+      "mag": "7.2",
+      "locationSource": "us",
+      "horizontalError": "8.89",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-06-28T05:46:40&endtime=2024-06-28T05:49:35",
+      "sha256": "e716ce7327299709b176f14fc8a2b105a1fbc90f8198d9c4f078f60203ed475a"
+    },
+    "us6000q41n": {
+      "time": "2025-04-04T20:04:38.129Z",
+      "latitude": "-6.3025",
+      "longitude": "151.6257",
+      "depth": "9",
+      "mag": "6.9",
+      "locationSource": "us",
+      "horizontalError": "5.87",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-04-04T20:16:39&endtime=2025-04-04T20:19:34",
+      "sha256": "a02d0e52bbad3b4dcaa7345c0321f4285627088c17774f8b42a45683c35e03bb"
+    },
+    "us6000qw1a": {
+      "time": "2025-07-29T17:53:40.918Z",
+      "latitude": "-23.4497",
+      "longitude": "178.858",
+      "depth": "553",
+      "mag": "6.6",
+      "locationSource": "us",
+      "horizontalError": "10.13",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-07-29T18:04:04&endtime=2025-07-29T18:06:59",
+      "sha256": "a7a2f190872015246b8e4c61e197a22871cf35ea827046d006ab128685511d3b"
+    },
+    "us7000n9dt": {
+      "time": "2024-08-25T23:29:07.544Z",
+      "latitude": "-19.8125",
+      "longitude": "-175.0711",
+      "depth": "96",
+      "mag": "6.9",
+      "locationSource": "us",
+      "horizontalError": "9.43",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-08-25T23:39:43&endtime=2024-08-25T23:42:38",
+      "sha256": "38a056090c02425e4df8ce8dfc1e5ba5466addb288e0cb963e533ef85819c897"
+    },
+    "us7000pcdl": {
+      "time": "2025-02-08T23:23:14.697Z",
+      "latitude": "17.6506",
+      "longitude": "-82.395",
+      "depth": "14.326",
+      "mag": "7.6",
+      "locationSource": "us",
+      "horizontalError": "6.99",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-02-08T23:29:43&endtime=2025-02-08T23:32:38",
+      "sha256": "d746aa9518191bb3fce96e98f05ecc941e6bf0dcda4d08308212dba3d648495c"
+    },
+    "us7000nzf3": {
+      "time": "2024-12-17T01:47:25.741Z",
+      "latitude": "-17.6914",
+      "longitude": "168.0842",
+      "depth": "54.372",
+      "mag": "7.3",
+      "locationSource": "us",
+      "horizontalError": "6.75",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-12-17T01:58:57&endtime=2024-12-17T02:01:52",
+      "sha256": "9de434de2a320f1963da3bed3f76674779f344ebac7a0e6cce2d6eaddc83f661"
+    },
+    "us6000quy1": {
+      "time": "2025-07-24T23:37:56.601Z",
+      "latitude": "-14.9093",
+      "longitude": "-175.7016",
+      "depth": "314.151",
+      "mag": "6.6",
+      "locationSource": "us",
+      "horizontalError": "8.43",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-07-24T23:47:50&endtime=2025-07-24T23:50:45",
+      "sha256": "aa5cf4ba21d9729d59638c2ece258c00772dda96b5a20a8db311dd785f415dc3"
+    },
+    "us6000nith": {
+      "time": "2024-08-08T07:42:55.206Z",
+      "latitude": "31.7599",
+      "longitude": "131.5021",
+      "depth": "24",
+      "mag": "7.1",
+      "locationSource": "us",
+      "horizontalError": "6.71",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-08-08T07:54:09&endtime=2024-08-08T07:57:04",
+      "sha256": "8fbd824b80995118b6cac55300ef6db542398fb11bff1ea4ab78f2129a12e009"
+    },
+    "us7000n05d": {
+      "time": "2024-07-19T01:50:48.571Z",
+      "latitude": "-23.0791",
+      "longitude": "-67.8404",
+      "depth": "127.291",
+      "mag": "7.4",
+      "locationSource": "us",
+      "horizontalError": "7.08",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-07-19T02:01:35&endtime=2024-07-19T02:04:30",
+      "sha256": "360fda8101d6b732744074771973aa6635c6530fd97e84142b1b32fa1aeaf7b6"
+    },
+    "us7000qd1y": {
+      "time": "2025-07-16T20:37:41.667Z",
+      "latitude": "54.5652",
+      "longitude": "-160.4689",
+      "depth": "38",
+      "mag": "7.3",
+      "locationSource": "us",
+      "horizontalError": "5.86",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-07-16T20:42:47&endtime=2025-07-16T20:45:42",
+      "sha256": "d8d515b25152a541c3875647f64842b44bbd4c249755bb02180af6c5ddc7c6ca"
+    },
+    "us6000pjny": {
+      "time": "2025-01-13T12:19:32.252Z",
+      "latitude": "31.8326",
+      "longitude": "131.5525",
+      "depth": "39",
+      "mag": "6.8",
+      "locationSource": "us",
+      "horizontalError": "3.7",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2025-01-13T12:30:44&endtime=2025-01-13T12:33:39",
+      "sha256": "f4dbd2bb550d32b58206441cf67a7852cd5806bf6eaf17d9bc9e9cdf4ff70d6c"
+    },
+    "us7000nr0v": {
+      "time": "2024-11-10T16:49:50.426Z",
+      "latitude": "19.7974",
+      "longitude": "-77.0506",
+      "depth": "14",
+      "mag": "6.8",
+      "locationSource": "us",
+      "horizontalError": "3.76",
+      "url": "https://service.ncedc.org/fdsnws/dataselect/1/query?net=NC&sta=AFD,BBGB,CMW,GBB,GDXB,GSR,GWKB,JCD,JLO,KCPC,KCT,KHBB,KMR,LDH,LTC,MCUC,MDPB,MHD,NCO,NMTB,NSM,PMPB&cha=HHZ&starttime=2024-11-10T16:56:41&endtime=2024-11-10T16:59:36",
+      "sha256": "031aa526a60340ca421cc4ed373fae674e4d7ce8dd4e1173af61be29bf343723"
+    }
+  }
+}
