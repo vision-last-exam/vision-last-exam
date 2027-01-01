@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-card-trajectories-001"
+version = "0.2.0"
+description = "Restore the order and direction of 152 video fragments and track 32 playing cards through eight real occluded shuffles."
+keywords = ["vle", "cards", "shuffle", "occlusion", "object-permanence", "silent-video"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+video_resolution = "896x504"
+video_fps = 30
+video_duration_sec = 19.0
+source_platform = "Google DeepMind Perception Test"
+source_id = "test_videos.zip generation 1690971039025620 (video_70, video_7311, video_7830, video_9075), valid_videos.zip generation 1685479088600941 (video_595, video_7766, video_8196, video_10567)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "All 152 signed block positions and all 32 final card positions must be correct. Otherwise zero."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

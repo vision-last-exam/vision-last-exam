@@ -1,0 +1,424 @@
+{
+  "distinct_metadata": 1,
+  "files": {
+    "A": {
+      "byte_mean": 127.36091954336344,
+      "bytes": 3668125,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.999464302342638,
+      "sha256": "0e757689751771f176e2b80743687bece47ae43fd61115623de97f347348ddb2"
+    },
+    "B": {
+      "byte_mean": 127.29623985711831,
+      "bytes": 3684727,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.999412775856101,
+      "sha256": "c46b5dbfef3ca4ab976fd1578cbd74c46ebd7dd30ae488024555b7c9008f6841"
+    },
+    "C": {
+      "byte_mean": 127.29291138740746,
+      "bytes": 3748632,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.999431507617267,
+      "sha256": "f1f32a00e19709fd318ea63f112d8b58871532322cf4f6baa9ef20a65eab5d02"
+    },
+    "D": {
+      "byte_mean": 127.29324830618276,
+      "bytes": 3575799,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.999392888867645,
+      "sha256": "af2d996b323453b270e09840196ec5620ca8c19431c7dcadbfc3876e41de6937"
+    },
+    "E": {
+      "byte_mean": 127.31063603845747,
+      "bytes": 3698943,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.9994024888984825,
+      "sha256": "4bd15d08812efb190467dcaf39589153ddc5225684020ba831f77f48983b65e6"
+    },
+    "F": {
+      "byte_mean": 127.25099950350099,
+      "bytes": 3842908,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.999380992905811,
+      "sha256": "4dabbc3ba6a9d590c31a19c818e8e9e95a4b089e6a2ae689a2ce1fd4bd9100b0"
+    },
+    "G": {
+      "byte_mean": 127.3348606886877,
+      "bytes": 4071744,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.999499055297413,
+      "sha256": "6c2a816ba8823c4366f1749bdaf5967e02287f5c6d9f851b2e85319c93938ce2"
+    },
+    "H": {
+      "byte_mean": 127.35860600657489,
+      "bytes": 3664551,
+      "container": {
+        "codec": "h264",
+        "duration": 291840,
+        "frames": 570,
+        "rate": "30",
+        "size": [
+          896,
+          504
+        ],
+        "start": 0,
+        "streams": [
+          "video"
+        ],
+        "tags": {
+          "compatible_brands": "isomiso2avc1mp41",
+          "major_brand": "isom",
+          "minor_version": "512"
+        },
+        "time_base": "1/15360",
+        "video_tags": {
+          "handler_name": "VideoHandler",
+          "language": "und",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      "entropy_bits": 7.999424671262064,
+      "sha256": "8beccf89cbf8b0f8a355cd1faf956f1076f099ecd3f029b0b8f7244bc07e5bc4"
+    }
+  },
+  "scores": {
+    "byte_only": {
+      "by_clip": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "H": 0
+      },
+      "complete": 0,
+      "positions": 1,
+      "reward": 0
+    },
+    "byte_size_rotation": {
+      "by_clip": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 0,
+        "G": 1,
+        "H": 1
+      },
+      "complete": 0,
+      "positions": 5,
+      "reward": 0
+    },
+    "center_displacement": {
+      "by_clip": {
+        "A": 2,
+        "B": 0,
+        "C": 0,
+        "D": 2,
+        "E": 1,
+        "F": 0,
+        "G": 1,
+        "H": 2
+      },
+      "complete": 0,
+      "positions": 8,
+      "reward": 0
+    },
+    "color_histogram": {
+      "by_clip": {
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 1,
+        "E": 0,
+        "F": 1,
+        "G": 2,
+        "H": 0
+      },
+      "complete": 0,
+      "positions": 8,
+      "reward": 0
+    },
+    "lucas_kanade": {
+      "by_clip": {
+        "A": 0,
+        "B": 2,
+        "C": 0,
+        "D": 0,
+        "E": 1,
+        "F": 1,
+        "G": 1,
+        "H": 0
+      },
+      "complete": 0,
+      "positions": 5,
+      "reward": 0
+    },
+    "metadata_only": {
+      "by_clip": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "H": 1
+      },
+      "complete": 0,
+      "positions": 2,
+      "reward": 0
+    },
+    "metadata_rotation": {
+      "by_clip": {
+        "A": 0,
+        "B": 2,
+        "C": 2,
+        "D": 0,
+        "E": 1,
+        "F": 2,
+        "G": 1,
+        "H": 0
+      },
+      "complete": 0,
+      "positions": 8,
+      "reward": 0
+    },
+    "opening_order": {
+      "by_clip": {
+        "A": 2,
+        "B": 0,
+        "C": 0,
+        "D": 2,
+        "E": 1,
+        "F": 0,
+        "G": 1,
+        "H": 2
+      },
+      "complete": 0,
+      "positions": 8,
+      "reward": 0
+    },
+    "prompt_only": {
+      "by_clip": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0,
+        "H": 0
+      },
+      "complete": 0,
+      "positions": 0,
+      "reward": 0
+    },
+    "reverse_order": {
+      "by_clip": {
+        "A": 2,
+        "B": 0,
+        "C": 2,
+        "D": 2,
+        "E": 1,
+        "F": 0,
+        "G": 1,
+        "H": 0
+      },
+      "complete": 0,
+      "positions": 8,
+      "reward": 0
+    },
+    "texture_correlation": {
+      "by_clip": {
+        "A": 1,
+        "B": 2,
+        "C": 0,
+        "D": 2,
+        "E": 0,
+        "F": 2,
+        "G": 2,
+        "H": 1
+      },
+      "complete": 0,
+      "positions": 10,
+      "reward": 0
+    }
+  },
+  "uniform_permutation_null": {
+    "exact_probability": 9.084689037553822e-12,
+    "expected_correct_positions": 8
+  }
+}

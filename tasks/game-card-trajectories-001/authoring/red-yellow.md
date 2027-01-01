@@ -1,0 +1,25 @@
+# Manual review of four real card washes
+
+The authoring agent examined the decoded videos from the Perception Test validation archive in two passes, first sampling the opening and withheld displays and then inspecting the crossing intervals more closely. All four local files matched their source_ranges.json SHA-256 values. The public archive generation is 1685479088600941. Frame references below count displayed frames from zero and include both endpoints. All originals are 1920 by 1080 pixels.
+
+We use ABCD for the four cards as initially laid out from screen left to screen right. Letter strings below are current left-to-right orders at sampled frames. We assign the opening and closing cards to the position from which each one was lifted. A held card can be presented well away from its starting position. Labels use rank followed by suit. The display frame numbers follow the *slot* order, even if the actor lifted the cards in reverse order.
+
+| Source | fps | retained interval | motion window | opening cards and frames | withheld cards and frames | final order |
+|---|---|---|---|---|---|---|
+| 595 | 29729/1000 | 129-678 | 463-675 | 2C@423 QC@357 4D@271 4S@185 | QC@927 2C@860 4D@812 4S@722 | BACD |
+| 7766 | 29713/1000 | 109-550 | 402-545 | QC@379 4S@314 2C@235 4D@154 | 4S@840 4D@763 QC@696 2C@592 | BDAC |
+| 10567 | 3753/125 | 0-432 | 210-429 | 5H@188 2D@154 4D@112 6C@70 | 5H@616 6C@574 2D@531-536 4D@462 | ADBC |
+| 8196 | 30023/1000 | 80-516 | 304-513 | 2D@250 6C@205 5H@160 4D@130 | 5H@565 2D@625 4D@685 6C@735 | CADB |
+
+These intervals end before a final card is turned. In 10567 the actor is already reaching for the rightmost card when all four backs settle. During its third-slot withheld display the upper pip is covered and glare obscures the corner numeral. The remaining diamond is visible. The other three clear displays, including 4D, leave 2D as the unique remaining card. The initial 2D display is clear. Use this explicit qualification if quoting the checks.
+
+## Motion review
+
+- **595.** At 463-503 the two middle cards slide toward the camera. Each passes its outer neighbor on the near side. C passes D by 507 and B passes A by 517. The two inner cards are brought toward the middle, then A comes around the front of B at about 593. D passes C on the near side around 629. At 651-663 B passes A on the near side again. The row stays BACD through 678. At the closest approach of B to the camera around 509 the lower card edge approaches y=925 on the source grid.
+- **7766.** A moves forward and to the right over 410-434 while B moves left behind it. The right pair repeats this type of swap over 450-470, producing BADC. At 494-510 the second card A moves toward the camera and then to the right, while D moves left behind it. At 502 the projected horizontal centers almost coincide but their vertical coordinates differ by about 47 pixels on the 640 by 360 grid. Subsequent repositioning preserves BDAC.
+- **10567.** The moving camera changes the apparent table angle. The mug remains at the left edge of the row. C passes D on the near side by 231. D passes B by 251 and A by 269. A then travels behind B, yielding DBAC by 295. A next passes to the right of C at the front of the table, giving DBCA by 323. B passes behind C at 331-339, giving DCBA by 343. At 355-369 the performer moves C to the far right along the near side and A leftward behind B. The middle card B remains between their paths, giving DABC. D and A finally exchange places at 397-405, with D moving right on the near side. The actor squares up ADBC.
+- **8196.** The low viewpoint compresses differences in depth. Card-edge separation and simultaneous fingertip contacts remain visible. Follow C in front of D to ABDC by 324, D in front of B to ADBC by 345 and A around the front of D to DABC by 372. The leftmost pass approaches source x=290 around 359. B passes A by 387, A passes C by 408, C passes B by 429 and D passes C by 450, leaving CDBA. Watch 455-490 at native resolution. D is pushed onto the rear edge of B. A passes both cards in the foreground from right to left. The hand moving right pushes the pair and then separates D back toward the left, as the opposite hand drags the lower B to the right. This gives CADB by 495. The final alignment leaves the order unchanged.
+
+## Visible content and framing
+
+The review found no real person's face in the sampled sequences, nor any readable personal phone screen. The court-card artwork is printed illustration. Other visible items include clothing, jewelry, mugs, a book, a covered phone and furniture. A passing shadow is visible outside. The review found no conspicuous card-specific writing or added markings. The yellow deck has naturally uneven curvature, a possible appearance cue. These observations do not exclude microscopic blemishes. The camera moves substantially in 595 and 10567. Full-frame scaling retains the most context. If cropping, conservative source x and y half-open intervals are 595 [288,1680) [240,956), 7766 [410,1510) [190,910), 10567 [260,1460) [56,800) and 8196 [270,1470) [100,930).

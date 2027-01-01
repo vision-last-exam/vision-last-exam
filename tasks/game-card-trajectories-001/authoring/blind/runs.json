@@ -1,0 +1,78 @@
+{
+  "model": "gpt-6.3-astra",
+  "sandbox": "You are the solver in a blind offline multimodal benchmark. Solve the task in the user message, using your own reasoning and experiments. You have a persistent working directory /workspace in an isolated offline Linux sandbox with Python 3.11, OpenCV, NumPy, SciPy, Pillow and PyAV (av), one CPU, 4 GiB RAM. The only initial files are the unmodified video files specified below. Do not use the web, network, outside data, or hidden files. Leave all initial files untouched. No reference code, grading, or correctness feedback is available. To use Python reply with one fenced python code block. The block is executed in a fresh interpreter with all previous files retained, so you can save scripts and arrays and import your own files. Printed stdout and stderr are returned, truncated above 16000 characters. You can return an image for inspection by printing VIEW followed by a space and a PNG or JPEG basename on a line by itself (up to 2 per round, each up to 16 MiB, previews scaled to at most 1920 pixels per side). The combined task budget is 7200 wall seconds including model calls and at most 32 Python rounds. The per-call Python limit is 600 seconds. Save progress between calls if necessary. Use as many rounds as you need within the budget. Write the required answer.json and respond DONE when finished, or provide the final JSON object directly. Only your final answer file or direct final JSON will be graded. This is Python without shell commands or a compiler. Save your best estimates even if uncertain before you run out of rounds.",
+  "web_search": 0,
+  "assets": {
+    "A.mp4": "0e757689751771f176e2b80743687bece47ae43fd61115623de97f347348ddb2",
+    "B.mp4": "c46b5dbfef3ca4ab976fd1578cbd74c46ebd7dd30ae488024555b7c9008f6841",
+    "C.mp4": "f1f32a00e19709fd318ea63f112d8b58871532322cf4f6baa9ef20a65eab5d02",
+    "D.mp4": "af2d996b323453b270e09840196ec5620ca8c19431c7dcadbfc3876e41de6937",
+    "E.mp4": "4bd15d08812efb190467dcaf39589153ddc5225684020ba831f77f48983b65e6",
+    "F.mp4": "4dabbc3ba6a9d590c31a19c818e8e9e95a4b089e6a2ae689a2ce1fd4bd9100b0",
+    "G.mp4": "6c2a816ba8823c4366f1749bdaf5967e02287f5c6d9f851b2e85319c93938ce2",
+    "H.mp4": "8beccf89cbf8b0f8a355cd1faf956f1076f099ecd3f029b0b8f7244bc07e5bc4"
+  },
+  "prompt_sha256": "40c2beb5b17c38090288164b276bcff2fa33e4359619423082d482f95451fa18",
+  "trials": {
+    "high1": {
+      "reported_model": "gpt-6.3-astra",
+      "effort": "high",
+      "calls": 33,
+      "python_rounds": 32,
+      "exit_counts": {
+        "0": 31,
+        "1": 1
+      },
+      "images": 55,
+      "total_wall_sec": 1919.92,
+      "sandbox_sec": 241.33,
+      "stop": "direct",
+      "answer_sha256": "df7db47a7f66582724ccfcbb0b7ff2e5f79f10a6d2bc7187d91160fc3366362e",
+      "valid": true,
+      "positions": 27,
+      "signed": 152,
+      "complete": 6,
+      "reward": 0,
+      "by_take": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 4,
+        "E": 1,
+        "F": 4,
+        "G": 4,
+        "H": 4
+      }
+    },
+    "xhigh1": {
+      "reported_model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "calls": 33,
+      "python_rounds": 32,
+      "exit_counts": {
+        "0": 31,
+        "1": 1
+      },
+      "images": 58,
+      "total_wall_sec": 3136.28,
+      "sandbox_sec": 337.61,
+      "stop": "direct",
+      "answer_sha256": "1c3ce8c0cc2c3ee9dc8d4d0c3bf2e4f2f7342aaebd47491350c930e135cb57de",
+      "valid": true,
+      "positions": 30,
+      "signed": 152,
+      "complete": 7,
+      "reward": 0,
+      "by_take": {
+        "A": 4,
+        "B": 4,
+        "C": 2,
+        "D": 4,
+        "E": 4,
+        "F": 4,
+        "G": 4,
+        "H": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "A": {
+    "keyframes": 22,
+    "gap": 9.577695846557617,
+    "blocks": 16,
+    "exact_crop": 16,
+    "max_registration_change": 1,
+    "coordinates_changed": 1,
+    "centers": 4,
+    "rectified": 4,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 100,
+      "1": 100,
+      "2": 100
+    }
+  },
+  "B": {
+    "keyframes": 45,
+    "gap": 4.265007972717285,
+    "blocks": 16,
+    "exact_crop": 16,
+    "max_registration_change": 1,
+    "coordinates_changed": 1,
+    "centers": 4,
+    "rectified": 4,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 100,
+      "1": 100,
+      "2": 100
+    }
+  },
+  "C": {
+    "keyframes": 45,
+    "gap": 10.482423782348633,
+    "blocks": 16,
+    "exact_crop": 16,
+    "max_registration_change": 1,
+    "coordinates_changed": 2,
+    "centers": 2,
+    "rectified": 2,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 83,
+      "1": 69,
+      "2": 42
+    }
+  },
+  "D": {
+    "keyframes": 28,
+    "gap": 1.5935304164886475,
+    "blocks": 16,
+    "exact_crop": 16,
+    "max_registration_change": 1,
+    "coordinates_changed": 1,
+    "centers": 4,
+    "rectified": 4,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 100,
+      "1": 100,
+      "2": 100
+    }
+  },
+  "E": {
+    "keyframes": 50,
+    "gap": 12.674047470092773,
+    "blocks": 16,
+    "exact_crop": 16,
+    "max_registration_change": 1,
+    "coordinates_changed": 2,
+    "centers": 2,
+    "rectified": 2,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 100,
+      "1": 96,
+      "2": 44
+    }
+  },
+  "F": {
+    "keyframes": 79,
+    "gap": 10.860405921936035,
+    "blocks": 24,
+    "exact_crop": 24,
+    "max_registration_change": 0,
+    "coordinates_changed": 0,
+    "centers": 4,
+    "rectified": 4,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 100,
+      "1": 100,
+      "2": 94
+    }
+  },
+  "G": {
+    "keyframes": 74,
+    "gap": 15.783638000488281,
+    "blocks": 24,
+    "exact_crop": 24,
+    "max_registration_change": 0,
+    "coordinates_changed": 0,
+    "centers": 4,
+    "rectified": 4,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 100,
+      "1": 100,
+      "2": 95
+    }
+  },
+  "H": {
+    "keyframes": 68,
+    "gap": 14.81529188156128,
+    "blocks": 24,
+    "exact_crop": 24,
+    "max_registration_change": 1,
+    "coordinates_changed": 4,
+    "centers": 4,
+    "rectified": 4,
+    "linked": 4,
+    "full_matches_per_100": {
+      "0.5": 100,
+      "1": 100,
+      "2": 100
+    }
+  }
+}
