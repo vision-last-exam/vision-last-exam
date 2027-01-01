@@ -1,0 +1,55 @@
+{
+  "gt": {
+    "disguised_to_writer": {
+      "disguised_1": "writer_4",
+      "disguised_2": "writer_6",
+      "disguised_3": "writer_2",
+      "disguised_4": "writer_3",
+      "disguised_5": "writer_5",
+      "disguised_6": "writer_1",
+      "disguised_7": "writer_7",
+      "disguised_8": "writer_8"
+    },
+    "uppercase_to_writer": {
+      "uppercase_1": "writer_1",
+      "uppercase_2": "writer_5",
+      "uppercase_3": "writer_8",
+      "uppercase_4": "writer_7",
+      "uppercase_5": "writer_3",
+      "uppercase_6": "writer_6",
+      "uppercase_7": "writer_2",
+      "uppercase_8": "writer_4"
+    }
+  },
+  "known_order": [
+    "421",
+    "160",
+    "473",
+    "516",
+    "427",
+    "158",
+    "172",
+    "420"
+  ],
+  "disg_order": [
+    "516",
+    "158",
+    "160",
+    "473",
+    "427",
+    "421",
+    "172",
+    "420"
+  ],
+  "caps_order": [
+    "421",
+    "427",
+    "420",
+    "172",
+    "473",
+    "158",
+    "160",
+    "516"
+  ],
+  "v2_note": "Uppercase pages repurposed from standalone graded permutation (uppercase_1..8.png) to known block-capital reference exemplars (writer_1_c.png..writer_8_c.png); task grades disguised_to_writer only."
+}

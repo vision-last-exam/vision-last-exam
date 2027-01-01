@@ -1,0 +1,22 @@
+{
+  "RootSIFT_ab_r0.75": {
+    "correct": 1,
+    "total": 8,
+    "reward": 0
+  },
+  "RootSIFT_ab_r0.8": {
+    "correct": 1,
+    "total": 8,
+    "reward": 0
+  },
+  "RootSIFT_abc_r0.75": {
+    "correct": 1,
+    "total": 8,
+    "reward": 0
+  },
+  "RootSIFT_abc_r0.8": {
+    "correct": 2,
+    "total": 8,
+    "reward": 0
+  }
+}

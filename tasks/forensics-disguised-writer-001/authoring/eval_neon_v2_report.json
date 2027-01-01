@@ -1,0 +1,17 @@
+{
+  "reward": 0,
+  "schema_valid": true,
+  "errors": [],
+  "disguised_correct": 3,
+  "disguised_total": 8,
+  "disguised_details": {
+    "disguised_1": false,
+    "disguised_2": true,
+    "disguised_3": true,
+    "disguised_4": false,
+    "disguised_5": false,
+    "disguised_6": true,
+    "disguised_7": false,
+    "disguised_8": false
+  }
+}

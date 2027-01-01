@@ -1,0 +1,25 @@
+Third-Party Data Attribution & License Notice
+===========================================
+
+Dataset: Firemaker image collection for benchmarking forensic writer identification using image-based pattern recognition
+Creators: Lambert Schomaker (University of Groningen) and Louis Vuurpijl (Radboud University Nijmegen)
+Source: Zenodo Record 1194612 (https://doi.org/10.5281/zenodo.1194612)
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+         https://creativecommons.org/licenses/by/4.0/
+
+Citation:
+  M. Bulacu, L. Schomaker, and L. Vuurpijl (2003).
+  "Writer Identification Using Edge-Based Directional Features."
+  Proceedings of the 7th International Conference on Document Analysis and
+  Recognition (ICDAR '03), pp. 937-941. IEEE Computer Society.
+
+Processing applied for Vision's Last Exam (VLE):
+  - Selected 8 writers from a tightly matched pen-width / ink-intensity cluster
+    (32 scanned 300 dpi grayscale pages across conditions p1, p2, p3, p4).
+  - Strictly cropped below the printed "NICI datacollectie 1999" header and
+    above the bottom writer-code/checkbox strip so zero printed identifiers,
+    birthdates, house numbers, or page markers remain.
+  - Scaled uniformly to 0.65x (~195 dpi) and centered on identical 1440x1152
+    white canvases with all TIFF/PNG metadata stripped. Derivative assets are
+    distributed under the upstream CC-BY-4.0 license terms with no additional
+    restrictions.

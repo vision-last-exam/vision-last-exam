@@ -1,0 +1,33 @@
+schema_version="1.4"
+artifacts=[{source="/workspace/answer.json",destination="answer.json"}]
+[task]
+name="vle/forensics-disguised-writer-001"
+version="0.1.0"
+description="Forensic attribution of eight deliberately disguised handwriting passages to known writers using natural cursive, spontaneous free-text, and block-capital reference exemplars"
+keywords=["vle","real","D12","forensics","micro-perception","handwriting","disguise"]
+[metadata]
+benchmark="Vision's Last Exam (VLE)"
+domain="D12 Forensics & Authentication"
+capability="I. Micro-Perception"
+modality="multi_image"
+source_platform="Zenodo"
+source_id="10.5281/zenodo.1194612 (Firemaker NFI Handwriting Corpus)"
+source_license="CC-BY-4.0"
+face_policy="strict_zero_face"
+audio_removed=true
+image_count=32
+image_resolution="1440x1152"
+reward_rule="Exact 1-to-1 bijection match across all 8 deliberately disguised passages (disguised_1..disguised_8 -> writer_1..writer_8; random guess 1/8! = 0.00248%)."
+[agent]
+timeout_sec=7200
+[environment]
+build_timeout_sec=600
+cpus=4
+memory_mb=8192
+storage_mb=10240
+workdir="/workspace"
+network_mode="public"
+[verifier]
+timeout_sec=120
+environment_mode="shared"
+user="root"
