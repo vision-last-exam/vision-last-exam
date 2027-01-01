@@ -1,0 +1,11 @@
+Public Domain Imagery and Telemetry Attribution Notice
+
+All 36 Martian surface rover images and traverse records in this task are U.S. Government
+public-domain data from NASA / JPL-Caltech (Mars 2020 Perseverance Rover, per JPL Image Use Policy
+for NASA Mars 2020 mission imagery):
+- Pre-drive forward views: FRONT_HAZCAM_LEFT_A (full-frame 5120x3840 sensor browse images, 800x600)
+- Post-drive backward views: REAR_HAZCAM_LEFT (full-frame 5120x3840 sensor browse images, 800x600)
+- Waypoint & traverse verification: NASA/JPL Mars 2020 Rover Waypoints (M20_waypoints.json)
+  and Traverse Polylines (M20_traverse.json)
+
+Credit: NASA/JPL-Caltech. License: Public Domain (US Government Work, 17 U.S.C. § 105).

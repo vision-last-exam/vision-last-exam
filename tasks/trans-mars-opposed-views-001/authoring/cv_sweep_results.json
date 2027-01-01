@@ -1,0 +1,225 @@
+{
+  "total_configs": 36,
+  "configs_passing": 0,
+  "best_matched": 6,
+  "total_pairs": 18,
+  "best_config": "hist_HSV:mid_ground_cosine",
+  "results": [
+    {
+      "family": "hist_BGR",
+      "config": "full_cosine",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "hist_BGR",
+      "config": "full_chi2",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "hist_BGR",
+      "config": "center_ground_cosine",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "hist_BGR",
+      "config": "center_ground_chi2",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "hist_BGR",
+      "config": "mid_ground_cosine",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "hist_BGR",
+      "config": "mid_ground_chi2",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "hist_HSV",
+      "config": "full_cosine",
+      "matched": 4,
+      "reward": 0
+    },
+    {
+      "family": "hist_HSV",
+      "config": "full_chi2",
+      "matched": 4,
+      "reward": 0
+    },
+    {
+      "family": "hist_HSV",
+      "config": "center_ground_cosine",
+      "matched": 3,
+      "reward": 0
+    },
+    {
+      "family": "hist_HSV",
+      "config": "center_ground_chi2",
+      "matched": 2,
+      "reward": 0
+    },
+    {
+      "family": "hist_HSV",
+      "config": "mid_ground_cosine",
+      "matched": 6,
+      "reward": 0
+    },
+    {
+      "family": "hist_HSV",
+      "config": "mid_ground_chi2",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "hist_LAB",
+      "config": "full_cosine",
+      "matched": 3,
+      "reward": 0
+    },
+    {
+      "family": "hist_LAB",
+      "config": "full_chi2",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "hist_LAB",
+      "config": "center_ground_cosine",
+      "matched": 2,
+      "reward": 0
+    },
+    {
+      "family": "hist_LAB",
+      "config": "center_ground_chi2",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "hist_LAB",
+      "config": "mid_ground_cosine",
+      "matched": 3,
+      "reward": 0
+    },
+    {
+      "family": "hist_LAB",
+      "config": "mid_ground_chi2",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "direct_r0.75",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "direct_r0.85",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "hflip_r0.75",
+      "matched": 5,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "hflip_r0.85",
+      "matched": 2,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "rot180_r0.75",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "rot180_r0.85",
+      "matched": 2,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "direct_r0.75",
+      "matched": 3,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "direct_r0.85",
+      "matched": 4,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "hflip_r0.75",
+      "matched": 3,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "hflip_r0.85",
+      "matched": 2,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "rot180_r0.75",
+      "matched": 3,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "rot180_r0.85",
+      "matched": 4,
+      "reward": 0
+    },
+    {
+      "family": "template_ncc",
+      "config": "direct_gray_ncc",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "template_ncc",
+      "config": "direct_sobel_ncc",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "template_ncc",
+      "config": "hflip_gray_ncc",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "template_ncc",
+      "config": "hflip_sobel_ncc",
+      "matched": 0,
+      "reward": 0
+    },
+    {
+      "family": "template_ncc",
+      "config": "rot180_gray_ncc",
+      "matched": 1,
+      "reward": 0
+    },
+    {
+      "family": "template_ncc",
+      "config": "rot180_sobel_ncc",
+      "matched": 1,
+      "reward": 0
+    }
+  ]
+}
