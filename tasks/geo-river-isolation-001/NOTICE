@@ -1,0 +1,27 @@
+This task uses a subset of National Hydrography Dataset Plus (NHDPlusV2)
+flowlines and network attributes. Credit to the U.S. Environmental Protection
+Agency (EPA) and the U.S. Geological Survey (USGS), the originating agencies.
+The team retrieved the data on 2026-12-28 from the USGS National Hydrologic
+Geospatial Fabric Feature Data Service, collection nhdflowline_network.
+The selection, rendering, tile transformations, annotations and evaluation
+are the task authors' work. This is an educational reconstruction of a map
+network. No government endorsement or warranty is implied.
+
+The USGS service lists CC0 1.0 in its OpenAPI terms and license.
+https://api.water.usgs.gov/fabric/pygeoapi/openapi?f=json
+https://creativecommons.org/publicdomain/zero/1.0/
+The underlying EPA/USGS NHDPlusV2 metadata (edition 2.10, 2012) lists
+no access or use constraints and requests acknowledgment of both agencies.
+https://dmap-data-commons-ow.s3.amazonaws.com/NHDPlusV21/Documentation/Metadata/NHDPlusV2_metadata.htm
+https://edg.epa.gov/epa_data_license.html
+
+Collection and the two references designated by the service
+https://api.water.usgs.gov/fabric/pygeoapi/collections/nhdflowline_network?f=json
+https://www.epa.gov/waterdata/nhdplus-national-hydrography-dataset-plus
+https://www.sciencebase.gov/catalog/item/67aba8d3d34e329fb20457cb
+
+Technical reference
+McKay, L., Bondelid, T., Dewald, T., Johnston, J., Moore, R., and Rea, A.
+(2012). NHDPlus Version 2: User Guide. Data Model Version 2.1, revised
+March 13, 2019. See the PlusFlowlineVAA field definitions.
+https://www.epa.gov/system/files/documents/2023-04/NHDPlusV2_User_Guide.pdf#page=53
