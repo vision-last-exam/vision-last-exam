@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-gull-interception-001"
+version = "0.1.0"
+description = "Distinguish sustained aerial food captures by gulls from dropped pieces and off-screen trajectories."
+keywords = ["bio", "interception", "gulls", "object-binding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "original capture by contributor"
+source_id = "sha256:79b20bfcef2ec25893948b85433632d5fcd147bad9f81c04888ba134a8b558df"
+source_license = "Original-Capture-CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "720x1280"
+video_fps = 30
+video_duration_sec = 16.5
+reward_rule = "Exact outcomes and count with localized bill interceptions"
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,554 @@
+[
+  {
+    "trial": 1,
+    "model": "devcloud/codex/gpt-6.3-astra",
+    "mode": "selected",
+    "raw": "{\"count\":3,\"outcomes\":[\"exit\",\"held\",\"dropped\",\"exit\",\"held\",\"exit\",\"held\"],\"contacts\":[null,[112,557,321],[163,206,493],null,[318,153,238],null,[469,576,99]]}",
+    "reward": 1,
+    "regions": [
+      [
+        98,
+        260,
+        150,
+        260,
+        230
+      ],
+      [
+        108,
+        220,
+        210,
+        410,
+        220
+      ],
+      [
+        156,
+        95,
+        375,
+        230,
+        240
+      ],
+      [
+        167,
+        60,
+        460,
+        235,
+        350
+      ],
+      [
+        218,
+        0,
+        490,
+        410,
+        520
+      ],
+      [
+        313,
+        0,
+        70,
+        300,
+        330
+      ],
+      [
+        324,
+        0,
+        230,
+        240,
+        330
+      ],
+      [
+        401,
+        380,
+        130,
+        325,
+        285
+      ],
+      [
+        450,
+        150,
+        0,
+        495,
+        410
+      ],
+      [
+        461,
+        0,
+        0,
+        475,
+        400
+      ]
+    ],
+    "count_correct": true,
+    "outcomes_correct": true,
+    "contacts_correct": true
+  },
+  {
+    "trial": 2,
+    "model": "devcloud/codex/gpt-6.3-astra",
+    "mode": "selected",
+    "raw": "{\"count\":3,\"outcomes\":[\"exit\",\"held\",\"dropped\",\"exit\",\"held\",\"exit\",\"held\"],\"contacts\":[null,[112,558,322],[163,205,493],null,[319,154,241],null,[469,581,97]]}",
+    "reward": 1,
+    "regions": [
+      [
+        8,
+        0,
+        360,
+        245,
+        420
+      ],
+      [
+        99,
+        260,
+        145,
+        275,
+        230
+      ],
+      [
+        110,
+        175,
+        225,
+        455,
+        200
+      ],
+      [
+        156,
+        65,
+        365,
+        235,
+        235
+      ],
+      [
+        168,
+        45,
+        475,
+        210,
+        330
+      ],
+      [
+        218,
+        0,
+        530,
+        355,
+        480
+      ],
+      [
+        317,
+        0,
+        100,
+        260,
+        440
+      ],
+      [
+        402,
+        365,
+        155,
+        330,
+        265
+      ],
+      [
+        450,
+        200,
+        0,
+        410,
+        700
+      ],
+      [
+        462,
+        0,
+        0,
+        465,
+        450
+      ]
+    ],
+    "count_correct": true,
+    "outcomes_correct": true,
+    "contacts_correct": true
+  },
+  {
+    "trial": 3,
+    "model": "devcloud/codex/gpt-6.3-astra",
+    "mode": "selected",
+    "raw": "{\"count\":3,\"outcomes\":[\"exit\",\"held\",\"dropped\",\"exit\",\"held\",\"exit\",\"held\"],\"contacts\":[null,[112,557,320],[163,206,492],null,[318,153,238],null,[470,557,107]]}",
+    "reward": 1,
+    "regions": [
+      [
+        98,
+        270,
+        150,
+        260,
+        230
+      ],
+      [
+        110,
+        230,
+        210,
+        420,
+        240
+      ],
+      [
+        157,
+        100,
+        370,
+        250,
+        240
+      ],
+      [
+        169,
+        30,
+        460,
+        265,
+        370
+      ],
+      [
+        218,
+        0,
+        590,
+        410,
+        460
+      ],
+      [
+        313,
+        0,
+        75,
+        280,
+        345
+      ],
+      [
+        325,
+        0,
+        260,
+        240,
+        330
+      ],
+      [
+        404,
+        360,
+        145,
+        330,
+        280
+      ],
+      [
+        450,
+        240,
+        0,
+        450,
+        460
+      ],
+      [
+        462,
+        0,
+        0,
+        470,
+        410
+      ]
+    ],
+    "count_correct": true,
+    "outcomes_correct": true,
+    "contacts_correct": true
+  },
+  {
+    "trial": 4,
+    "model": "devcloud/codex/gpt-6.3-astra",
+    "mode": "all",
+    "raw": "{\"count\":3,\"outcomes\":[\"exit\",\"held\",\"dropped\",\"exit\",\"held\",\"exit\",\"held\"],\"contacts\":[null,[112,552,322],[163,207,489],null,[318,151,239],null,[469,582,100]]}",
+    "reward": 1,
+    "count_correct": true,
+    "outcomes_correct": true,
+    "contacts_correct": true
+  },
+  {
+    "trial": 5,
+    "model": "devcloud/codex/gpt-6.3-astra",
+    "mode": "all",
+    "raw": "{\"count\":3,\"outcomes\":[\"exit\",\"held\",\"dropped\",\"exit\",\"held\",\"exit\",\"held\"],\"contacts\":[null,[112,553,322],[163,205,488],null,[318,153,240],null,[469,574,95]]}",
+    "reward": 1,
+    "count_correct": true,
+    "outcomes_correct": true,
+    "contacts_correct": true
+  },
+  {
+    "trial": 6,
+    "model": "devcloud/codex/gpt-6.3-astra",
+    "mode": "all",
+    "raw": "{\"count\":3,\"outcomes\":[\"exit\",\"held\",\"dropped\",\"exit\",\"held\",\"exit\",\"held\"],\"contacts\":[null,[113,558,325],[163,204,488],null,[318,151,239],null,[470,561,98]]}",
+    "reward": 1,
+    "count_correct": true,
+    "outcomes_correct": true,
+    "contacts_correct": true
+  },
+  {
+    "trial": 1,
+    "model": "devcloud/aihub/gemini-4-neon",
+    "mode": "selected",
+    "raw": "{\"count\": 2, \"outcomes\": [\"exit\", \"held\", \"dropped\", \"exit\", \"held\", \"exit\", \"exit\"], \"contacts\": [null, [112, 560, 332], [163, 208, 498], null, [318, 153, 244], null, null]}",
+    "reward": 0,
+    "regions": [
+      [
+        21,
+        100,
+        180,
+        560,
+        500
+      ],
+      [
+        95,
+        80,
+        0,
+        560,
+        560
+      ],
+      [
+        106,
+        120,
+        150,
+        560,
+        480
+      ],
+      [
+        151,
+        0,
+        100,
+        520,
+        600
+      ],
+      [
+        161,
+        40,
+        200,
+        480,
+        480
+      ],
+      [
+        223,
+        80,
+        250,
+        580,
+        500
+      ],
+      [
+        305,
+        0,
+        0,
+        550,
+        450
+      ],
+      [
+        315,
+        0,
+        100,
+        520,
+        450
+      ],
+      [
+        401,
+        220,
+        120,
+        500,
+        420
+      ],
+      [
+        454,
+        180,
+        120,
+        540,
+        520
+      ]
+    ],
+    "count_correct": false,
+    "outcomes_correct": false,
+    "contacts_correct": false
+  },
+  {
+    "trial": 2,
+    "model": "devcloud/aihub/gemini-4-neon",
+    "mode": "selected",
+    "raw": "{\"count\": 4, \"outcomes\": [\"exit\", \"held\", \"held\", \"held\", \"held\", \"exit\", \"exit\"], \"contacts\": [null, [112, 557, 325], [162, 204, 480], [226, 484, 392], [318, 156, 234], null, null]}",
+    "reward": 0,
+    "regions": [
+      [
+        19,
+        120,
+        150,
+        580,
+        550
+      ],
+      [
+        31,
+        50,
+        250,
+        600,
+        500
+      ],
+      [
+        102,
+        150,
+        100,
+        550,
+        500
+      ],
+      [
+        114,
+        100,
+        150,
+        600,
+        500
+      ],
+      [
+        160,
+        50,
+        100,
+        550,
+        550
+      ],
+      [
+        226,
+        100,
+        150,
+        600,
+        550
+      ],
+      [
+        308,
+        0,
+        0,
+        650,
+        450
+      ],
+      [
+        320,
+        0,
+        50,
+        500,
+        500
+      ],
+      [
+        402,
+        200,
+        50,
+        520,
+        450
+      ],
+      [
+        454,
+        120,
+        100,
+        600,
+        550
+      ]
+    ],
+    "count_correct": false,
+    "outcomes_correct": false,
+    "contacts_correct": false
+  },
+  {
+    "trial": 3,
+    "model": "devcloud/aihub/gemini-4-neon",
+    "mode": "selected",
+    "raw": "{\"count\": 3, \"outcomes\": [\"exit\", \"held\", \"held\", \"exit\", \"held\", \"exit\", \"exit\"], \"contacts\": [null, [112, 559, 326], [162, 210, 480], null, [318, 156, 240], null, null]}",
+    "reward": 0,
+    "regions": [
+      [
+        15,
+        0,
+        150,
+        720,
+        650
+      ],
+      [
+        27,
+        0,
+        200,
+        650,
+        600
+      ],
+      [
+        96,
+        100,
+        0,
+        620,
+        600
+      ],
+      [
+        108,
+        100,
+        100,
+        620,
+        550
+      ],
+      [
+        158,
+        50,
+        150,
+        550,
+        600
+      ],
+      [
+        220,
+        0,
+        150,
+        720,
+        750
+      ],
+      [
+        232,
+        100,
+        200,
+        600,
+        550
+      ],
+      [
+        308,
+        0,
+        0,
+        600,
+        500
+      ],
+      [
+        402,
+        200,
+        50,
+        520,
+        550
+      ],
+      [
+        454,
+        50,
+        50,
+        670,
+        700
+      ]
+    ],
+    "count_correct": true,
+    "outcomes_correct": false,
+    "contacts_correct": false
+  },
+  {
+    "trial": 4,
+    "model": "devcloud/aihub/gemini-4-neon",
+    "mode": "all",
+    "raw": "{\"count\": 5, \"outcomes\": [\"exit\", \"held\", \"held\", \"exit\", \"held\", \"held\", \"held\"], \"contacts\": [null, [117, 482, 330], [162, 238, 520], null, [318, 166, 282], [407, 547, 307], [453, 475, 288]]}",
+    "reward": 0,
+    "count_correct": false,
+    "outcomes_correct": false,
+    "contacts_correct": false
+  },
+  {
+    "trial": 5,
+    "model": "devcloud/aihub/gemini-4-neon",
+    "mode": "all",
+    "raw": "{\"count\": 4, \"outcomes\": [\"exit\", \"held\", \"held\", \"exit\", \"held\", \"held\", \"exit\"], \"contacts\": [null, [117, 488, 340], [162, 210, 518], null, [321, 122, 237], [408, 526, 276], null]}",
+    "reward": 0,
+    "count_correct": false,
+    "outcomes_correct": false,
+    "contacts_correct": false
+  },
+  {
+    "trial": 6,
+    "model": "devcloud/aihub/gemini-4-neon",
+    "mode": "all",
+    "raw": "{\"count\": 4, \"outcomes\": [\"exit\", \"held\", \"held\", \"exit\", \"held\", \"held\", \"exit\"], \"contacts\": [null, [117, 475, 333], [162, 220, 525], null, [319, 178, 275], [407, 545, 285], null]}",
+    "reward": 0,
+    "count_correct": false,
+    "outcomes_correct": false,
+    "contacts_correct": false
+  }
+]
