@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-flow-mri-rheology-001"
+version = "0.1.0"
+description = "Infer a shear-viscosity curve from calibrated experimental axisymmetric flow MRI via pressure-independent inverse momentum balance"
+keywords = ["vle", "rheology", "fluid-mechanics", "phase-contrast-mri", "inverse-problem"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "University of Cambridge Apollo"
+source_id = "10.17863/CAM.113320"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 3
+image_resolution = "285x139"
+reward_rule = "binary {0, 1}; four viscosity predictions compared with independently fitted rheometry at physically justified absolute tolerances"
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,35 @@
+{
+  "provenance": "Contributor-reported terminal output, answer.json and verifier/report.json; answer independently rescored locally using unchanged verifier",
+  "model": "openai/gpt-6.3-astra",
+  "agent": "codex",
+  "reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "environment_network_mode": "public (not verified fully network-isolated)",
+  "task_id": "phys-flow-mri-rheology-001",
+  "job_timestamp_utc": "2027-01-01T16:50:06Z",
+  "trial_count": 1,
+  "exceptions": 0,
+  "wall_time_seconds": 820,
+  "configured_agent_timeout_seconds": 1800,
+  "answer": {
+    "viscosity_mpa_s": {
+      "50": 19.1,
+      "75": 15.4,
+      "125": 12.3,
+      "175": 10.9
+    }
+  },
+  "verifier": {
+    "reward": 1,
+    "valid": true,
+    "correct": 4,
+    "total": 4,
+    "per_rate": {
+      "50": true,
+      "75": true,
+      "125": true,
+      "175": true
+    }
+  },
+  "interpretation": "One successful trial, no demonstrated frontier failure; no post-hoc budget restriction or scoring change."
+}
