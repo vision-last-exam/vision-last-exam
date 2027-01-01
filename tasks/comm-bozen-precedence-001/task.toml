@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-bozen-precedence-001"
+version = "1.0.0"
+description = "Recover changes in recorded precedence across 42 handwritten Bozen council rolls"
+keywords = ["vle", "comm", "D11", "archival order collation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.1164045"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Recover all pairs recorded in both directions, with the majority order, majority count and complete minority roll set for each. The order of records and of minority roll numbers is immaterial."
+image_count = 42
+image_resolution = "960x1007, 960x1013, 960x1015, 960x1093, 960x1104, 960x1123, 960x1130, 960x1135, 960x1146, 960x1164, 960x1185, 960x1203, 960x1215, 960x1223, 960x1251, 960x1262, 960x1337, 960x1370, 960x1376, 960x1399, 960x1439, 960x1446, 960x1524, 960x1525, 960x1577, 960x1586, 960x1608, 960x1676, 960x1719, 960x1720, 960x1738, 960x1756, 960x2048, 960x2222, 960x548, 960x874, 960x895, 960x904, 960x946, 960x959, 960x984"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+

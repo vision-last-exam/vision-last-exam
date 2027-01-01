@@ -1,0 +1,13 @@
+mentions 522 distinct 521
+full {'changes': [['A', 'B', 12, [10]], ['A', 'F', 9, [28]], ['B', 'J', 9, [17, 28]], ['C', 'G', 11, [38]]]}
+use first instead {'changes': [['A', 'B', 12, [10]], ['A', 'F', 9, [28]], ['B', 'J', 9, [17, 28]], ['C', 'G', 10, [1, 38]]]}
+delete duplicate mentions {'changes': [['A', 'B', 12, [10]], ['A', 'F', 9, [28]], ['B', 'J', 9, [17, 28]], ['C', 'G', 10, [38]]]}
+same attendance and all co-occurrences, adjacent swap, still correct? Counter({False: 477, True: 2})
+single entry deleted, still correct? Counter({True: 443, False: 78})
+roll 10 omitted {'changes': [['A', 'F', 9, [28]], ['B', 'J', 9, [17, 28]], ['C', 'G', 11, [38]]]}
+roll 28 omitted {'changes': [['A', 'B', 11, [10]], ['B', 'J', 9, [17]], ['C', 'G', 11, [38]]]}
+roll 38 omitted {'changes': [['A', 'B', 12, [10]], ['A', 'F', 9, [28]], ['B', 'J', 8, [17, 28]]]}
+A B usual [1, 6, 9, 12, 15, 17, 23, 28, 30, 31, 34, 42] reverse [10]
+A F usual [1, 6, 12, 13, 30, 34, 36, 41, 42] reverse [28]
+B J usual [4, 6, 11, 12, 15, 31, 38, 40, 42] reverse [17, 28]
+C G usual [1, 4, 5, 15, 30, 31, 33, 34, 37, 39, 42] reverse [38]
