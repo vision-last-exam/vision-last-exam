@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-lens-counterimages-001"
+version = "0.1.0"
+description = "Reconstruct a multiply-imaged galaxy from scattered observations and find two incomplete counterparts"
+keywords = ["vle", "gravitational lensing", "image parity", "partial arc discovery"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "MAST Hubble Frontier Fields"
+source_id = "MACS J1149.5+2223 ACS 30mas selfcal v1.0-epoch2 F606W"
+source_license = "MAST HLSP data use policy, CC BY 4.0 attribution in authoring/NOTICE.md"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 1
+image_resolution = "1024x1024"
+reward_rule = "1 iff 33 distinct missing positions are assigned to the correct features and views with Euclidean errors <= 4.5 pixels."
+
+[agent]
+timeout_sec = 1800
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"
