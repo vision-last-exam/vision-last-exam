@@ -1,0 +1,110 @@
+{
+ "summary": "68/81 correct, 6 sign and 7 context errors (overlap possible)",
+ "example": "A1.14 `oqVtu` → `oqMtu`, A4.6 `xuMoa` → `xuMte`",
+ "mismatches": [
+  {
+   "item": "A1.14",
+   "expected": "oqMtu",
+   "submitted": "oqVtu",
+   "difference": [
+    "sign"
+   ]
+  },
+  {
+   "item": "A4.6",
+   "expected": "xuMte",
+   "submitted": "xuMoa",
+   "difference": [
+    "context"
+   ]
+  },
+  {
+   "item": "B1.8",
+   "expected": "stVmp",
+   "submitted": "stUmp",
+   "difference": [
+    "sign"
+   ]
+  },
+  {
+   "item": "B1.9",
+   "expected": "mpMsi",
+   "submitted": "mpVsi",
+   "difference": [
+    "sign"
+   ]
+  },
+  {
+   "item": "B1.10",
+   "expected": "icMpd",
+   "submitted": "icUpd",
+   "difference": [
+    "sign"
+   ]
+  },
+  {
+   "item": "B1.11",
+   "expected": "cpUdc",
+   "submitted": "cpMdc",
+   "difference": [
+    "sign"
+   ]
+  },
+  {
+   "item": "B2.7",
+   "expected": "anVsb",
+   "submitted": "anMsb",
+   "difference": [
+    "sign"
+   ]
+  },
+  {
+   "item": "B2.8",
+   "expected": "irMpu",
+   "submitted": "atMpu",
+   "difference": [
+    "context"
+   ]
+  },
+  {
+   "item": "B2.9",
+   "expected": "uiMza",
+   "submitted": "uzMat",
+   "difference": [
+    "context"
+   ]
+  },
+  {
+   "item": "B2.10",
+   "expected": "nsEde",
+   "submitted": "isEde",
+   "difference": [
+    "context"
+   ]
+  },
+  {
+   "item": "B4.1",
+   "expected": "tuMre",
+   "submitted": "nuMre",
+   "difference": [
+    "context"
+   ]
+  },
+  {
+   "item": "B4.3",
+   "expected": "ceMhe",
+   "submitted": "ceMho",
+   "difference": [
+    "context"
+   ]
+  },
+  {
+   "item": "B4.4",
+   "expected": "ceEhe",
+   "submitted": "ceEho",
+   "difference": [
+    "context"
+   ]
+  }
+ ]
+}
