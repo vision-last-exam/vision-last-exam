@@ -4,27 +4,27 @@ You are given 12 enclosing **3D reflection seismic fence diagrams** (`/workspace
 
 ## Geometry & Pixel Layout
 
-Each fence diagram corresponds to a disjoint `128 x 128 x 128` 3D seismic sub-volume rescaled from the pre-clipped 8-bit marine reflection amplitude survey, with coordinates:
-- `x` in `0..127` (West to East)
-- `y` in `0..127` (North to South)
+Each fence diagram corresponds to a disjoint `96 x 96 x 128` 3D seismic sub-volume rescaled from the pre-clipped 8-bit marine reflection amplitude survey, with coordinates:
+- `x` in `0..95` (West to East)
+- `y` in `0..95` (North to South)
 - `t` in `0..127` (vertical two-way travel time / depth, top to bottom)
 
-Each `/workspace/fence_XX.png` is a lossless `352 x 400` 8-bit grayscale PNG containing the four outer vertical walls pasted at **native 1:1 voxel resolution** with zero resampling and zero overlay on the seismic pixels (panel borders and 1-pixel `t*` ticks sit strictly outside the data boxes). All four walls of a given block share a single joint linear z-score normalization (`mean = 128, std = 48`, clipped to `[0, 255]`), preserving relative amplitudes and exact shared corner traces (`N[t, 0] == W[t, 0]`, `N[t, 127] == E[t, 0]`, `S[t, 0] == W[t, 127]`, `S[t, 127] == E[t, 127]`):
+Each `/workspace/fence_XX.png` is a lossless `288 x 400` 8-bit grayscale PNG containing the four outer vertical walls pasted at **native 1:1 voxel resolution** with zero resampling and zero overlay on the seismic pixels (panel borders and 1-pixel `t*` ticks sit strictly outside the data boxes). All four walls of a given block share a single joint linear z-score normalization (`mean = 128, std = 48`, clipped to `[0, 255]`), preserving relative amplitudes and exact shared corner traces (`N[t, 0] == W[t, 0]`, `N[t, 95] == E[t, 0]`, `S[t, 0] == W[t, 95]`, `S[t, 95] == E[t, 95]`):
 
-- **North wall `N` (`y = 0`)**: horizontal axis = `x` (`0..127`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=24, y=52)` (`cols 24..151`, `rows 52..179`).
-- **South wall `S` (`y = 127`)**: horizontal axis = `x` (`0..127`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=200, y=52)` (`cols 200..327`, `rows 52..179`).
-- **West wall `W` (`x = 0`)**: horizontal axis = `y` (`0..127`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=24, y=248)` (`cols 24..151`, `rows 248..375`).
-- **East wall `E` (`x = 127`)**: horizontal axis = `y` (`0..127`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=200, y=248)` (`cols 200..327`, `rows 248..375`).
+- **North wall `N` (`y = 0`)**: horizontal axis = `x` (`0..95`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=24, y=52)` (`cols 24..119`, `rows 52..179`).
+- **South wall `S` (`y = 95`)**: horizontal axis = `x` (`0..95`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=168, y=52)` (`cols 168..263`, `rows 52..179`).
+- **West wall `W` (`x = 0`)**: horizontal axis = `y` (`0..95`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=24, y=248)` (`cols 24..119`, `rows 248..375`).
+- **East wall `E` (`x = 95`)**: horizontal axis = `y` (`0..95`), vertical axis = `t` (`0..127`), top-left corner at pixel `(x=168, y=248)` (`cols 168..263`, `rows 248..375`).
 
-The target depth is **`t* = 64`** (exact local row index `64` within each `128 x 128` wall, marked by the 1-pixel external `t*` ticks at canvas rows `116` for `N`/`S` and `312` for `W`/`E`).
+The target depth is **`t* = 64`** (exact local row index `64` within each `96 x 128` wall, marked by the 1-pixel external `t*` ticks at canvas rows `116` for `N`/`S` and `312` for `W`/`E`).
 
-Each candidate `/workspace/slice_X.png` is a raw `56 x 56` 8-bit grayscale PNG showing an interior horizontal slice cropped strictly to **`x in 36..91` (columns `0..55`, West to East)** and **`y in 36..91` (rows `0..55`, North to South)** — leaving a **36-voxel blind margin on all four sides** (zero shared pixels with the outer walls). Each candidate slice is independently z-score normalized (`mean = 128, std = 48`, clipped to `[0, 255]`).
+Each candidate `/workspace/slice_X.png` is a raw `56 x 56` 8-bit grayscale PNG showing an interior horizontal slice cropped strictly to **`x in 20..75` (columns `0..55`, West to East)** and **`y in 20..75` (rows `0..55`, North to South)** — leaving a **20-voxel blind margin on all four sides** (zero shared pixels with the outer walls). Each candidate slice is independently z-score normalized (`mean = 128, std = 48`, clipped to `[0, 255]`).
 
 ## Task
 
 Determine the unique interior horizontal time-slice at exact target depth **`t* = 64`** belonging to each of the 12 seismic blocks:
 - Exactly **12** of the 24 candidates (`slice_A` .. `slice_X`) are the true interior slices at `t* = 64`, one per fence (**strictly injective**: no candidate may be assigned to two fences).
-- The remaining **12** candidates are **off-depth decoys** extracted from the exact same interior `[36:92, 36:92]` footprint of these 12 blocks at depths different from `t* = 64`.
+- The remaining **12** candidates are **off-depth decoys** extracted from the exact same interior `[20:76, 20:76]` footprint of these 12 blocks at depths different from `t* = 64`.
 
 ## Output Format
 

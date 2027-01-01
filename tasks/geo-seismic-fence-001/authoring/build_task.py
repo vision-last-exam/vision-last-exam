@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""Deterministic builder for geo-seismic-fence-001.
+"""Deterministic builder for geo-seismic-fence-001 (B2_L96_G20_dt28 geometry).
 
-Constructs 12 non-adjacent 128x128x128 crustal seismic blocks from the public
+Constructs 12 non-adjacent 96x96x128 crustal seismic blocks from the public
 Parihaka-3D survey (Taranaki Basin, New Zealand; NZP&M Crown Copyright open
 reproduction with attribution; processed amplitude array redistributed under
 CC-BY-4.0 by AdaSemSeg, Saha & Whitaker 2025).
 
 Selection rule (100% pre-registered, zero solver-score filtering):
-  - Fixed depth window: t in [100, 228) -> block height B=128, target mid-depth t*=64
-  - Regular non-overlapping (r, c) grid with stride 128 across (x, y) (4x6 = 24 cells)
-  - Checkerboard parity (r + c) % 2 == 0 (12 strictly non-adjacent cubes; 128-voxel rock separation)
+  - Fixed depth window: t in [100, 228) -> block height B_T=128, target mid-depth t*=64
+  - Regular non-overlapping (r, c) coarse grid with stride S_XY=128 across (x, y) (4x6 = 24 cells)
+  - Checkerboard parity (r + c) % 2 == 0 (12 strictly non-adjacent cubes)
+  - Centered lateral sub-block inside each 128x128 cell: B_XY=96 (offset +16 on x and y;
+    >= 160-voxel axial rock separation, >= 32-voxel diagonal clearance, zero shared faces/edges)
   - Quality filter: clipping fraction (val==0 or 255) < 0.25 and std > 10.0 (12 of 12 kept; 0 dropped)
-  - Target interior slice: [36:92, 36:92, 64] (G=36 voxel blind margin on all 4 sides, 56x56 native 1:1)
-  - Off-depth decoy per block: [36:92, 36:92, 64 +/- 20] (random sign per block, shuffled into flat pool)
+  - Target interior slice: [20:76, 20:76, 64] (G=20 voxel blind margin on all 4 sides, 56x56 native 1:1)
+  - Off-depth decoy per block: [20:76, 20:76, 64 +/- 28] (random sign per block, shuffled into flat pool)
 
 Reproduce source array:
   Obtain `Parihaka/parihaka_facies_train_images.npy` from HuggingFace dataset
@@ -38,12 +40,15 @@ AUTHORING_DIR = TASK_DIR / "authoring"
 
 DEFAULT_SRC_NPY = Path(os.environ.get("PARIHAKA_NPY", "/Volumes/SSD/tmp/vle_task11/seismic/parihaka_seismic.npy"))
 
-# Pre-registered geometric parameters
+# Pre-registered geometric parameters (B2_L96_G20_dt28)
 T0 = 100
-B = 128
-TM = B // 2  # 64
-G = 36  # blind rim on all 4 sides -> 56x56 interior slice
-DT_DECOY = 20
+S_XY = 128  # coarse checkerboard cell stride
+B_XY = 96  # lateral fence width (x and y in 0..95)
+OFFSET_XY = (S_XY - B_XY) // 2  # 16 (centered in each 128x128 cell)
+B_T = 128  # vertical depth window (t in 0..127)
+TM = B_T // 2  # 64
+G = 20  # blind rim on all 4 sides -> 56x56 interior slice
+DT_DECOY = 28
 MAX_CLIP_FRAC = 0.25
 MIN_STD = 10.0
 SHUFFLE_SEED = 20261231
@@ -53,15 +58,15 @@ PAD = 24
 HEADER = 28
 GAP_X = 48
 GAP_Y = 40
-CANVAS_W = PAD + B + GAP_X + B + PAD  # 352
-CANVAS_H = PAD + HEADER + B + GAP_Y + HEADER + B + PAD  # 400
+CANVAS_W = PAD + B_XY + GAP_X + B_XY + PAD  # 288
+CANVAS_H = PAD + HEADER + B_T + GAP_Y + HEADER + B_T + PAD  # 400
 
-# Top-left (x, y) pixel coords of each 128x128 wall inside fence_XX.png (row = t, col = lateral)
+# Top-left (x, y) pixel coords of each 96x128 wall (width=96 lateral, height=128 depth t) inside fence_XX.png
 PANEL_BOXES = {
-    "N": (PAD, PAD + HEADER),  # (24, 52)   -> y=0,     horiz=x (0..127), vert=t (0..127)
-    "S": (PAD + B + GAP_X, PAD + HEADER),  # (200, 52)  -> y=127,   horiz=x (0..127), vert=t (0..127)
-    "W": (PAD, PAD + HEADER + B + GAP_Y + HEADER),  # (24, 248)  -> x=0,     horiz=y (0..127), vert=t (0..127)
-    "E": (PAD + B + GAP_X, PAD + HEADER + B + GAP_Y + HEADER),  # (200, 248) -> x=127,   horiz=y (0..127), vert=t (0..127)
+    "N": (PAD, PAD + HEADER),  # (24, 52)   -> y=0,   horiz=x (0..95), vert=t (0..127)
+    "S": (PAD + B_XY + GAP_X, PAD + HEADER),  # (168, 52)  -> y=95,  horiz=x (0..95), vert=t (0..127)
+    "W": (PAD, PAD + HEADER + B_T + GAP_Y + HEADER),  # (24, 248)  -> x=0,   horiz=y (0..95), vert=t (0..127)
+    "E": (PAD + B_XY + GAP_X, PAD + HEADER + B_T + GAP_Y + HEADER),  # (168, 248) -> x=95,  horiz=y (0..95), vert=t (0..127)
 }
 
 
@@ -96,24 +101,24 @@ def load_font(size: int = 11) -> ImageFont.ImageFont | ImageFont.FreeTypeFont:
 
 
 def render_fence_png(walls: dict[str, np.ndarray], font: ImageFont.ImageFont | ImageFont.FreeTypeFont) -> Image.Image:
-    """Render 4 native 128x128 wall panels (row=t, col=lateral) on clean white canvas with external ticks."""
+    """Render 4 native 96x128 wall panels (row=t, col=lateral) on clean white canvas with external ticks."""
     canvas = Image.new("L", (CANVAS_W, CANVAS_H), 255)
     draw = ImageDraw.Draw(canvas)
 
     labels = {
         "N": "N (y=0, horiz=x)",
-        "S": "S (y=127, horiz=x)",
+        "S": f"S (y={B_XY - 1}, horiz=x)",
         "W": "W (x=0, horiz=y)",
-        "E": "E (x=127, horiz=y)",
+        "E": f"E (x={B_XY - 1}, horiz=y)",
     }
 
     for key, (px, py) in PANEL_BOXES.items():
-        # Paste exact raw 1:1 uint8 panel transposed so rows = depth t (top=0, bottom=127), cols = lateral
+        # Paste exact raw 1:1 uint8 panel transposed so rows = depth t (top=0, bottom=127), cols = lateral (0..95)
         panel_img = Image.fromarray(walls[key].T, mode="L")
         canvas.paste(panel_img, (px, py))
 
-        # 1-pixel exterior border strictly outside panel data [px-1 .. px+B, py-1 .. py+B]
-        draw.rectangle([px - 1, py - 1, px + B, py + B], outline=0, width=1)
+        # 1-pixel exterior border strictly outside panel data [px-1 .. px+B_XY, py-1 .. py+B_T]
+        draw.rectangle([px - 1, py - 1, px + B_XY, py + B_T], outline=0, width=1)
 
         # Panel label strictly above top border
         draw.text((px, py - 18), labels[key], fill=0, font=font)
@@ -121,7 +126,7 @@ def render_fence_png(walls: dict[str, np.ndarray], font: ImageFont.ImageFont | I
         # Exact 1-pixel external target-depth ticks strictly outside left and right borders at row = py + TM
         ty = py + TM
         draw.line([(px - 8, ty), (px - 2, ty)], fill=0, width=1)
-        draw.line([(px + B + 2, ty), (px + B + 8, ty)], fill=0, width=1)
+        draw.line([(px + B_XY + 2, ty), (px + B_XY + 8, ty)], fill=0, width=1)
         draw.text((px - 22, ty - 6), "t*", fill=0, font=font)
 
     return canvas
@@ -149,17 +154,20 @@ def main() -> None:
 
     blocks = []
     dropped = []
-    for r, x in enumerate(range(0, nx - B + 1, B)):
-        for c, y in enumerate(range(0, ny - B + 1, B)):
+    for r, cell_x in enumerate(range(0, nx - S_XY + 1, S_XY)):
+        for c, cell_y in enumerate(range(0, ny - S_XY + 1, S_XY)):
             if (r + c) % 2 != 0:
                 continue
-            cube = vol[x : x + B, y : y + B, T0 : T0 + B]
+            x0 = cell_x + OFFSET_XY
+            y0 = cell_y + OFFSET_XY
+            cube = vol[x0 : x0 + B_XY, y0 : y0 + B_XY, T0 : T0 + B_T]
             clip_frac = float(np.mean((cube == 0) | (cube == 255)))
             std_val = float(cube.std())
             info = {
                 "grid": [r, c],
-                "origin_xy": [x, y],
-                "t_range": [T0, T0 + B],
+                "cell_origin_xy": [cell_x, cell_y],
+                "origin_xy": [x0, y0],
+                "t_range": [T0, T0 + B_T],
                 "clip_frac": round(clip_frac, 4),
                 "std": round(std_val, 2),
             }
@@ -183,9 +191,9 @@ def main() -> None:
         info, cube = blocks[int(bi)]
 
         N_raw = cube[:, 0, :]
-        S_raw = cube[:, B - 1, :]
+        S_raw = cube[:, B_XY - 1, :]
         W_raw = cube[0, :, :]
-        E_raw = cube[B - 1, :, :]
+        E_raw = cube[B_XY - 1, :, :]
         assert np.array_equal(N_raw[0, :], W_raw[0, :])
         assert np.array_equal(N_raw[-1, :], E_raw[0, :])
         assert np.array_equal(S_raw[0, :], W_raw[-1, :])
@@ -205,10 +213,10 @@ def main() -> None:
         fence_img.save(fence_path, format="PNG", optimize=True)
 
         # True interior slice (row = y, col = x so top=N, left=W)
-        true_raw = cube[G : B - G, G : B - G, TM].T
+        true_raw = cube[G : B_XY - G, G : B_XY - G, TM].T
         sgn = int(decoy_signs[fi])
         dec_t = TM + sgn * DT_DECOY
-        dec_raw = cube[G : B - G, G : B - G, dec_t].T
+        dec_raw = cube[G : B_XY - G, G : B_XY - G, dec_t].T
 
         candidate_records.append({
             "kind": "true",
@@ -269,20 +277,6 @@ def main() -> None:
     }
     (TESTS_DIR / "gt.json").write_text(json.dumps(gt_payload, indent=2) + "\n", encoding="utf-8")
 
-    # Sync solution/solve.sh directly from gt_mapping so solve.sh and gt.json cannot diverge
-    solve_sh = TASK_DIR / "solution" / "solve.sh"
-    solve_body = (
-        "#!/usr/bin/env bash\n"
-        "set -euo pipefail\n\n"
-        'WORKSPACE_DIR="${VLE_WORKSPACE_DIR:-/workspace}"\n'
-        'mkdir -p "$WORKSPACE_DIR"\n\n'
-        'cat <<\'EOF\' > "$WORKSPACE_DIR/answer.json"\n'
-        + json.dumps(gt_mapping, indent=2)
-        + "\nEOF\n"
-    )
-    solve_sh.write_text(solve_body, encoding="utf-8")
-    solve_sh.chmod(0o755)
-
     provenance = {
         "task_id": "geo-seismic-fence-001",
         "source_dataset": "Parihaka-3D (Taranaki Basin, New Zealand)",
@@ -292,18 +286,21 @@ def main() -> None:
         "volume_shape": list(vol.shape),
         "parameters": {
             "t0": T0,
-            "block_size_B": B,
+            "coarse_grid_stride_xy": S_XY,
+            "block_size_xy": B_XY,
+            "cell_center_offset_xy": OFFSET_XY,
+            "block_size_t": B_T,
             "target_depth_local_tm": TM,
             "target_depth_global": T0 + TM,
             "blind_margin_G": G,
-            "interior_slice_size": B - 2 * G,
+            "interior_slice_size": B_XY - 2 * G,
             "decoy_depth_shift_dt": DT_DECOY,
             "checkerboard_parity": 0,
             "max_clip_frac": MAX_CLIP_FRAC,
             "min_std": MIN_STD,
             "shuffle_seed": SHUFFLE_SEED,
         },
-        "panel_boxes_xy": {k: [v[0], v[1], B, B] for k, v in PANEL_BOXES.items()},
+        "panel_boxes_xy": {k: [v[0], v[1], B_XY, B_T] for k, v in PANEL_BOXES.items()},
         "canvas_wh": [CANVAS_W, CANVAS_H],
         "dropped_blocks": dropped,
         "fences": fence_records,
@@ -313,6 +310,7 @@ def main() -> None:
     (AUTHORING_DIR / "provenance.json").write_text(json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
 
     import matplotlib
+
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
@@ -339,7 +337,7 @@ def main() -> None:
     plt.close()
 
     total_bytes = sum(p.stat().st_size for p in ASSETS_DIR.glob("*.png"))
-    print(f"Built geo-seismic-fence-001: {len(fence_records)} fences + {len(cand_provenance)} slices = {total_bytes/1024:.1f} KiB")
+    print(f"Built geo-seismic-fence-001 (B2_L96_G20_dt28): {len(fence_records)} fences + {len(cand_provenance)} slices = {total_bytes/1024:.1f} KiB")
     print(f"Dropped blocks: {dropped}")
     print(f"GT mapping: {gt_mapping}")
     print(f"Saved {sheet_path}")

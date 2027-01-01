@@ -45,9 +45,10 @@ Citation:
 
 Modifications Performed
 -----------------------
-Cropped 12 non-adjacent 128x128x128 crustal sub-volumes from depth range
-t=[100, 228), extracted native 1:1 orthogonal outer vertical walls (N, S, W,
-E) with per-block joint z-score scaling and 56x56 interior horizontal slices
-(36-voxel blind margin, per-slice z-score scaling), added off-depth decoys
-from the same sub-volumes, rendered external margin labels/ticks without
-data overlay, and stripped all file metadata chunks.
+Cropped 12 non-adjacent 96x96x128 crustal sub-volumes centered inside
+checkerboard-parity 128x128 cells from depth range t=[100, 228), extracted
+native 1:1 orthogonal outer vertical walls (N, S, W, E) with per-block joint
+z-score scaling and 56x56 interior horizontal slices (20-voxel blind margin,
+per-slice z-score scaling), added off-depth decoys from the same sub-volumes,
+rendered external margin labels/ticks without data overlay, and stripped all
+file metadata chunks.
