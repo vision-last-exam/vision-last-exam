@@ -33,10 +33,14 @@ def read_answer(path):
 def normalize(key, value):
     if not isinstance(value, str):
         raise ValueError(f"{key} requires string entries")
+    form = "NFKC"
     if key == "D":
         # Expand superscripts before compatibility normalization loses their position.
         value = value.replace("³", "^3")
-    s = unicodedata.normalize("NFKC", value)
+        # Keep other indices in position. For example, ⁻ˣ must not become −x.
+        if any(unicodedata.decomposition(c).startswith(("<super>", "<sub>")) for c in value):
+            form = "NFC"
+    s = unicodedata.normalize(form, value)
     if key in ("A", "B"):
         s = "".join(c for c in s if not c.isspace()
                     and not unicodedata.category(c).startswith("P"))
