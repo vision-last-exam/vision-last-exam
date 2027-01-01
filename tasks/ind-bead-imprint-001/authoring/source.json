@@ -1,0 +1,83 @@
+{
+  "url": "https://huggingface.co/datasets/joehjhuang/TactileTracking",
+  "paper": "https://arxiv.org/abs/2412.09617",
+  "revision": "5a00ee2f17c96db6bb6de03912f254036720850e",
+  "license": "MIT",
+  "independent": "OptiTrack tracking of sensor mount, exported per-frame pose matrices",
+  "calibration": "bead0",
+  "calibration_frames": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90
+  ],
+  "takes": {
+    "calibration": {
+      "take": "bead0",
+      "count": 94,
+      "files": {
+        "contact_masks.npy": "ae876dca69d22e4163c39c2600dcb2ea90d0fc430237c3c85f51086d9e03d116",
+        "gelsight.avi": "8581879f5462d8f154b08f366a0e28e6c78f55ff87a2f3992f871faf023bad0d",
+        "gradient_maps.npy": "996b516848184fcb8a51e52a859f0fe339bc13e43afaa765cbc5d0ad64dffda1",
+        "true_start_T_currs.npy": "cf436c1c2f4d4ca97dff4cd7962af84e40c066d22272c073edab6fa9d6da5fd2"
+      }
+    },
+    "A": {
+      "take": "bead1",
+      "count": 77,
+      "files": {
+        "contact_masks.npy": "6825aa1fd4581c55d56dd2208d8ae91d0cb28ce32b3e65ebef732cce701b7349",
+        "gelsight.avi": "e138b27a3f769f05199ddacbd9d480edbff7aa7f84660cbef3802dcbd1d1fe35",
+        "true_start_T_currs.npy": "fa8791d192c42f9b0d82cc3c3d567c36943c14bd5d4aecf6d99cefe659be5c11"
+      }
+    },
+    "B": {
+      "take": "bead2",
+      "count": 106,
+      "files": {
+        "contact_masks.npy": "2fec4e489089ee76cd0ef18e541e1beb9af755dad578f3fc2030fd9cd61c0edc",
+        "gelsight.avi": "62f02bb1542433dc56dc76788a035d392a6f454219ff7d703da0d449894714b7",
+        "true_start_T_currs.npy": "e2d5ace2f287aec2549c3fdb3b2ab72c3171c104ba05ffaa45e866847dbbb790"
+      }
+    },
+    "C": {
+      "take": "bead3",
+      "count": 80,
+      "files": {
+        "contact_masks.npy": "6cc6340b633275e503716eb9fb4e9490ca4b230a8ef8e1153521d1cedd05572e",
+        "gelsight.avi": "c030d1cb5d5188642e02e04599339d69f98fc99a419e5cafd73171ed22700650",
+        "true_start_T_currs.npy": "fca061a328e58234bfd44b8f555b0919994276a23aade1fa5531bfd7a149058b"
+      }
+    },
+    "D": {
+      "take": "bead4",
+      "count": 65,
+      "files": {
+        "contact_masks.npy": "2af8d5936000e01a6729d57eec2027b5d1840d3bb4a710eee2ae75516e6f5706",
+        "gelsight.avi": "6b7a923d835d44237efe464e6c23d21b4e78e7269f40bea1c1147dd6d4e74835",
+        "true_start_T_currs.npy": "6cc4669fc29abce49c9dcb8326cc05f9b52f7bac8d88b6167dd728a6e9d0c4f6"
+      }
+    },
+    "E": {
+      "take": "bead5",
+      "count": 69,
+      "files": {
+        "contact_masks.npy": "bb13ed581d166f327dfadc5c6617f06904cc65caa9db20bd5b087fbde97295e5",
+        "gelsight.avi": "34640e84ec1bdd483e29294db970ef898d7ba6ce2c6b24cf4acb17c0fa1b887e",
+        "true_start_T_currs.npy": "8e3b6b0b4ad30a469b860d1e6de68d0e80f2cb9bd3d378959ab7bede6ffe1c51"
+      }
+    },
+    "F": {
+      "take": "bead6",
+      "count": 55,
+      "files": {
+        "contact_masks.npy": "d9b7afd15e9e02e4e93052b27ab0536fe6975cccb2461636277912a335138f54",
+        "gelsight.avi": "2f9f15f46f20038844213d67cfd14b6f847df0980d2699152aa6129d23ddf199",
+        "true_start_T_currs.npy": "bc9cb980ea9ed84a6acfc14ad2a5cd15b6c5eca2a525c669753a642f4622256f"
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "adjacent": {
+    "within_8": 389,
+    "total": 446,
+    "rms_deg": 4.82165,
+    "peak_deg": 13.15715,
+    "peak_frame": "C070"
+  },
+  "to_start": {
+    "within_8": 435,
+    "total": 446,
+    "rms_deg": 3.01466,
+    "peak_deg": 13.23282,
+    "peak_frame": "E059"
+  },
+  "overlaps": {
+    "within_8": 446,
+    "total": 446,
+    "rms_deg": 2.63502,
+    "peak_deg": 6.94062,
+    "peak_frame": "B090"
+  },
+  "runs": {
+    "A": {
+      "adjacent": {
+        "within_8": 76,
+        "total": 76,
+        "rms_deg": 4.04215,
+        "peak_deg": 6.63036,
+        "peak_frame": "A054"
+      },
+      "to_start": {
+        "within_8": 76,
+        "total": 76,
+        "rms_deg": 3.32426,
+        "peak_deg": 5.3612,
+        "peak_frame": "A054"
+      },
+      "overlaps": {
+        "within_8": 76,
+        "total": 76,
+        "rms_deg": 3.39548,
+        "peak_deg": 5.51497,
+        "peak_frame": "A054"
+      }
+    },
+    "B": {
+      "adjacent": {
+        "within_8": 105,
+        "total": 105,
+        "rms_deg": 2.40595,
+        "peak_deg": 5.5954,
+        "peak_frame": "B018"
+      },
+      "to_start": {
+        "within_8": 99,
+        "total": 105,
+        "rms_deg": 4.00389,
+        "peak_deg": 11.30768,
+        "peak_frame": "B033"
+      },
+      "overlaps": {
+        "within_8": 105,
+        "total": 105,
+        "rms_deg": 3.51512,
+        "peak_deg": 6.94062,
+        "peak_frame": "B090"
+      }
+    },
+    "C": {
+      "adjacent": {
+        "within_8": 53,
+        "total": 79,
+        "rms_deg": 6.98214,
+        "peak_deg": 13.15715,
+        "peak_frame": "C070"
+      },
+      "to_start": {
+        "within_8": 75,
+        "total": 79,
+        "rms_deg": 2.89776,
+        "peak_deg": 11.53439,
+        "peak_frame": "C056"
+      },
+      "overlaps": {
+        "within_8": 79,
+        "total": 79,
+        "rms_deg": 1.93989,
+        "peak_deg": 4.5092,
+        "peak_frame": "C023"
+      }
+    },
+    "D": {
+      "adjacent": {
+        "within_8": 62,
+        "total": 64,
+        "rms_deg": 3.41339,
+        "peak_deg": 11.00367,
+        "peak_frame": "D064"
+      },
+      "to_start": {
+        "within_8": 64,
+        "total": 64,
+        "rms_deg": 2.00649,
+        "peak_deg": 4.40709,
+        "peak_frame": "D061"
+      },
+      "overlaps": {
+        "within_8": 64,
+        "total": 64,
+        "rms_deg": 1.86215,
+        "peak_deg": 5.33808,
+        "peak_frame": "D061"
+      }
+    },
+    "E": {
+      "adjacent": {
+        "within_8": 68,
+        "total": 68,
+        "rms_deg": 3.64242,
+        "peak_deg": 7.58982,
+        "peak_frame": "E059"
+      },
+      "to_start": {
+        "within_8": 67,
+        "total": 68,
+        "rms_deg": 2.17271,
+        "peak_deg": 13.23282,
+        "peak_frame": "E059"
+      },
+      "overlaps": {
+        "within_8": 68,
+        "total": 68,
+        "rms_deg": 1.29552,
+        "peak_deg": 2.79459,
+        "peak_frame": "E051"
+      }
+    },
+    "F": {
+      "adjacent": {
+        "within_8": 25,
+        "total": 54,
+        "rms_deg": 7.47842,
+        "peak_deg": 10.54456,
+        "peak_frame": "F028"
+      },
+      "to_start": {
+        "within_8": 54,
+        "total": 54,
+        "rms_deg": 2.31012,
+        "peak_deg": 4.91014,
+        "peak_frame": "F043"
+      },
+      "overlaps": {
+        "within_8": 54,
+        "total": 54,
+        "rms_deg": 2.31648,
+        "peak_deg": 4.08999,
+        "peak_frame": "F041"
+      }
+    }
+  },
+  "at_adjacent_peak_deg": {
+    "adjacent": 13.15715,
+    "to_start": 2.72606,
+    "overlaps": 2.31891
+  }
+}

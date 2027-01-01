@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-bead-imprint-001"
+version = "0.1.0"
+description = "Recover 446 relative 3D sensor orientations from six complete runs of optical tactile images."
+keywords = ["vle", "visuotactile", "robotics", "rotation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Hugging Face"
+source_id = "joehjhuang/TactileTracking@5a00ee2f17c96db6bb6de03912f254036720850e"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 925
+image_resolution = "320x240"
+reward_rule = "1 for 446 relative rotations with maximum geodesic error at most 8 degrees and pooled RMS error at most 3 degrees. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"
