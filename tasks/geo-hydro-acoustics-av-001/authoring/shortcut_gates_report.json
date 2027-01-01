@@ -1,0 +1,193 @@
+{
+  "task_id": "geo-hydro-acoustics-av-001",
+  "N": 8,
+  "total_media_mib": 6.667,
+  "gate1_audio_only_chance": 0.125,
+  "gate2_visual_only_chance": 0.125,
+  "gate3_container_uniformity": {
+    "pass": true,
+    "wav_bytes": 546884,
+    "video_frames": 186,
+    "video_fps": 30.0
+  },
+  "gate3b_vui_and_motion": {
+    "vui_stream_identical": true,
+    "canonical_stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 640x360 [SAR 1:1 DAR 16:9], XXX kb/s, 30 fps, 30 tbr, 15360 tbn (default)",
+    "max_dup_frac": 0.0216,
+    "static_camera_motion_px_per_frame": {
+      "video_01.mp4": [
+        0.394,
+        0.231
+      ],
+      "video_02.mp4": [
+        0.539,
+        0.226
+      ],
+      "video_03.mp4": [
+        0.127,
+        0.282
+      ],
+      "video_04.mp4": [
+        0.165,
+        0.09
+      ],
+      "video_05.mp4": [
+        0.251,
+        0.236
+      ],
+      "video_06.mp4": [
+        0.058,
+        0.032
+      ],
+      "video_07.mp4": [
+        0.064,
+        0.155
+      ],
+      "video_08.mp4": [
+        0.351,
+        0.288
+      ]
+    }
+  },
+  "gate3c_device_decorrelation": {
+    "distinct_uploaders": 8,
+    "max_abs_r_sigma500hz": 0.3259,
+    "max_abs_r_sigma1000hz": 0.6025,
+    "pass_r500_lt_035": true
+  },
+  "gate3d_tonal_voice_fade_stationarity": {
+    "per_audio": {
+      "audio_01.wav": {
+        "fade_db": -0.2,
+        "max_ton_db": 16.97,
+        "p995_ton_db": 9.71,
+        "std05_db": 0.24,
+        "fc_hz": 4351.3
+      },
+      "audio_02.wav": {
+        "fade_db": -0.09,
+        "max_ton_db": 16.26,
+        "p995_ton_db": 9.59,
+        "std05_db": 0.14,
+        "fc_hz": 2370.0
+      },
+      "audio_03.wav": {
+        "fade_db": -0.35,
+        "max_ton_db": 17.24,
+        "p995_ton_db": 9.59,
+        "std05_db": 0.21,
+        "fc_hz": 2935.5
+      },
+      "audio_04.wav": {
+        "fade_db": 0.12,
+        "max_ton_db": 15.28,
+        "p995_ton_db": 9.53,
+        "std05_db": 0.35,
+        "fc_hz": 730.4
+      },
+      "audio_05.wav": {
+        "fade_db": -0.31,
+        "max_ton_db": 16.5,
+        "p995_ton_db": 9.72,
+        "std05_db": 0.27,
+        "fc_hz": 2169.6
+      },
+      "audio_06.wav": {
+        "fade_db": 0.37,
+        "max_ton_db": 16.78,
+        "p995_ton_db": 10.1,
+        "std05_db": 0.25,
+        "fc_hz": 354.4
+      },
+      "audio_07.wav": {
+        "fade_db": 0.39,
+        "max_ton_db": 16.3,
+        "p995_ton_db": 9.6,
+        "std05_db": 0.37,
+        "fc_hz": 605.7
+      },
+      "audio_08.wav": {
+        "fade_db": -0.11,
+        "max_ton_db": 16.16,
+        "p995_ton_db": 9.72,
+        "std05_db": 0.35,
+        "fc_hz": 1913.5
+      }
+    },
+    "max_abs_fade_db": 0.39,
+    "max_tonal_peak_db": 17.24,
+    "max_std05_db": 0.37,
+    "pass": true
+  },
+  "gate4_av_xcorr_12": {
+    "metrics": {
+      "fdiffxrms_lag0": 0.125,
+      "fdiffxrms_lag3": 0.125,
+      "fdiffxflux_lag0": 0.25,
+      "fdiffxflux_lag3": 0.125,
+      "optflowxrms_lag0": 0.125,
+      "optflowxrms_lag3": 0.25,
+      "optflowxflux_lag0": 0.25,
+      "optflowxflux_lag3": 0.25,
+      "mog2xrms_lag0": 0.125,
+      "mog2xrms_lag3": 0.0,
+      "mog2xflux_lag0": 0.125,
+      "mog2xflux_lag3": 0.0
+    },
+    "max_acc": 0.25,
+    "pass_le_25pct": true
+  },
+  "gate5_rsa_exact_8_factorial": {
+    "feature_acc": 0.0,
+    "feature_r": 0.7198,
+    "lag_graph_acc": 0.0,
+    "lag_graph_r": 0.7182,
+    "pass_le_25pct": true
+  },
+  "gate6_roi_subband_onset": {
+    "max_acc": 0.125,
+    "top3_acc": 0.125,
+    "pass_le_25pct": true
+  },
+  "gate7_floor_inversion": {
+    "oob_and_lsb_vs_raw_rms": {
+      "oob_<40Hz": {
+        "rho_vs_raw_rms": -0.2619,
+        "rank_acc_asc": 0.125,
+        "rank_acc_desc": 0.125
+      },
+      "oob_>10.5kHz": {
+        "rho_vs_raw_rms": -0.4286,
+        "rank_acc_asc": 0.0,
+        "rank_acc_desc": 0.0
+      },
+      "LSB_parity": {
+        "rho_vs_raw_rms": -0.1429,
+        "rank_acc_asc": 0.125,
+        "rank_acc_desc": 0.25
+      },
+      "p01_50ms": {
+        "rho_vs_raw_rms": -0.2381,
+        "rank_acc_asc": 0.0,
+        "rank_acc_desc": 0.0
+      }
+    },
+    "oracle_raw_rms_vs_visual": {
+      "acc": 0.25,
+      "pair": "mean_optflow_vs_rawRMS_desc"
+    },
+    "pass_le_25pct": true
+  },
+  "extra_envelope_sync_audit": {
+    "metrics": {
+      "brightxrms_dB": 0.125,
+      "brightxhf_dB": 0.0,
+      "whitexrms_dB": 0.125,
+      "whitexhf_dB": 0.0,
+      "fdiff_smxrms_dB": 0.125,
+      "fdiff_smxhf_dB": 0.0
+    },
+    "max_acc": 0.125,
+    "pass_le_25pct": true
+  }
+}

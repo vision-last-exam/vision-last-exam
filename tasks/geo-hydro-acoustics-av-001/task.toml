@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-hydro-acoustics-av-001"
+version = "0.1.0"
+description = "Match 8 silent stationary inland hydrological video excerpts (dams, weirs, creeks, cascades, waterfalls, and karst chutes, 30.00 fps) to their 8 shuffled native 44.1 kHz mono audio recordings via cross-modal fluid-acoustics reasoning."
+keywords = ["audio-visual", "hydrology", "fluid-acoustics", "earth-sciences", "civil-engineering", "waterfalls", "spillway", "cross-modal"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "I. Micro-Perception"
+modality = "audio_visual"
+source_platform = "wikimedia_commons"
+source_id = "multi_source_8_wikimedia_commons_hydro_clips"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "640x360"
+video_fps = 30.0
+video_duration_sec = 6.2
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 8 silent inland hydrological videos are matched 1-to-1 to their exact synchronously recorded audio tracks"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

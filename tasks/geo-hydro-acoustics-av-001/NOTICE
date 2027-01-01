@@ -1,0 +1,81 @@
+Third-Party Media Attribution Notice
+====================================
+
+Task ID: geo-hydro-acoustics-av-001
+Assets:  environment/assets/video_01.mp4 .. video_08.mp4
+         environment/assets/audio_01.wav .. audio_08.wav
+
+This task combines eight real-world inland hydrological recordings from eight
+distinct Wikimedia Commons uploaders under permissive open licenses (CC0,
+Public Domain, CC BY 3.0, and CC BY 4.0; combined task distribution license:
+CC-BY-4.0).
+
+Source Works:
+
+1. video_01.mp4 / audio_02.wav (McConnell's Mill State Park Dam)
+   Title:   File:McConnell's Mill State Park Dam.webm
+   Creator: Rivadavia.vila (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:McConnell%27s_Mill_State_Park_Dam.webm
+   License: Creative Commons CC0 1.0 Universal Public Domain Dedication (CC0)
+            https://creativecommons.org/publicdomain/zero/1.0/
+
+2. video_02.mp4 / audio_03.wav (Running Creek)
+   Title:   File:Running Creek.ogv
+   Creator: Shiftchange (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:Running_Creek.ogv
+   License: Creative Commons CC0 1.0 Universal Public Domain Dedication (CC0)
+            https://creativecommons.org/publicdomain/zero/1.0/
+
+3. video_03.mp4 / audio_08.wav (Franklin Falls, King County, Washington)
+   Title:   File:2022-08-01, Franklin Falls (King County, Washington), video02.webm
+   Creator: Senapa (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:2022-08-01,_Franklin_Falls_(King_County,_Washington),_video02.webm
+   License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+            https://creativecommons.org/licenses/by/3.0/
+
+4. video_04.mp4 / audio_06.wav (Schraubenfall Hintertux)
+   Title:   File:Schraubenfall Hintertux.webm
+   Creator: Hungerburg (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:Schraubenfall_Hintertux.webm
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+            https://creativecommons.org/licenses/by/4.0/
+
+5. video_05.mp4 / audio_01.wav (Nijimi-no-taki, Tochigi, Japan)
+   Title:   File:Nijiminotaki-tochigi-2014-10-26.webm
+   Creator: Nesnad (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:Nijiminotaki-tochigi-2014-10-26.webm
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+            https://creativecommons.org/licenses/by/4.0/
+
+6. video_06.mp4 / audio_04.wav (Merikoski Dam, Oulu, Finland)
+   Title:   File:Merikoski Dam Oulu 20201031.webm
+   Creator: Estormiz (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:Merikoski_Dam_Oulu_20201031.webm
+   License: Creative Commons CC0 1.0 Universal Public Domain Dedication (CC0)
+            https://creativecommons.org/publicdomain/zero/1.0/
+
+7. video_07.mp4 / audio_05.wav (Grande Cascade du Mont-Dore, France)
+   Title:   File:Video de la grande cascade du Mont-Dore.ogv
+   Creator: Tangopaso (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:Video_de_la_grande_cascade_du_Mont-Dore.ogv
+   License: Public Domain (PD-self / author dedication on Wikimedia Commons)
+
+8. video_08.mp4 / audio_07.wav (Sahalie Falls during Winter, Oregon)
+   Title:   File:Sahalie Falls during Winter jm1101.webm
+   Creator: CubanMojitoCrisis69 (Wikimedia Commons)
+   URL:     https://commons.wikimedia.org/wiki/File:Sahalie_Falls_during_Winter_jm1101.webm
+   License: Creative Commons CC0 1.0 Universal Public Domain Dedication (CC0)
+            https://creativecommons.org/publicdomain/zero/1.0/
+
+Modifications:
+  One stationary 6.20-second (186-frame at 30.00 fps) excerpt was extracted from
+  each source recording, scaled/cropped to 640x360 silent H.264 MP4 with uniform
+  bt709/SAR-1:1 signaling and container metadata stripped, paired with its
+  corresponding 44.1 kHz 16-bit mono PCM WAV audio processed via 30 ms cosine
+  edge tapering, zero-phase FFT brickwall bandpass filtering (60 Hz - 9.0 kHz),
+  RMS normalization to -22.0 dBFS, and 1-LSB TPDF dithering, and randomly
+  permuted via a fixed derangement. Full reproducible build, ten-gate audit,
+  physical solvability, and frontier self-evaluation documentation are provided
+  in authoring/PROVENANCE_AND_BUILD.md, authoring/build_and_audit.py,
+  authoring/shortcut_gates_report.json, authoring/solvability_8pairs.md, and
+  authoring/frontier_eval_report.md.
