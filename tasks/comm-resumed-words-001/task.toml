@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-resumed-words-001"
+version = "1.0.0"
+description = "Recover delayed word restarts under the cancellation strokes of a Gothic cursive hand"
+keywords = ["vle", "comm", "D11", "diplomatic palaeography"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.17978574"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Exact register of single-word cancellations with a non-adjacent return on the same written line. Order, long s, capitalization and equivalent i/j and u/v forms in the returned word are immaterial."
+image_count = 22
+image_resolution = "1926x2829, 1934x2829, 1935x2829, 1938x2829, 1954x2829, 1955x2829"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+
