@@ -1,0 +1,225 @@
+{
+  "description": "Blind benthic photo-quadrat evaluation probes (20 balanced interior probes across 14 quadrats; 0-indexed image coordinates x in [0, 1600), y in [0, 1066))",
+  "classes": [
+    "CCA",
+    "CORAL",
+    "MA",
+    "TURF"
+  ],
+  "total_quadrats": 14,
+  "total_probes": 20,
+  "quadrats": [
+    {
+      "quadrat_id": "Q01",
+      "image_path": "/workspace/assets/quadrats/Q01.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q01_p01",
+          "x": 1154,
+          "y": 400
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q02",
+      "image_path": "/workspace/assets/quadrats/Q02.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q02_p01",
+          "x": 545,
+          "y": 571
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q03",
+      "image_path": "/workspace/assets/quadrats/Q03.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q03_p01",
+          "x": 335,
+          "y": 182
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q04",
+      "image_path": "/workspace/assets/quadrats/Q04.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q04_p01",
+          "x": 1161,
+          "y": 146
+        },
+        {
+          "probe_id": "Q04_p02",
+          "x": 503,
+          "y": 301
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q05",
+      "image_path": "/workspace/assets/quadrats/Q05.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q05_p01",
+          "x": 455,
+          "y": 148
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q06",
+      "image_path": "/workspace/assets/quadrats/Q06.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q06_p01",
+          "x": 1074,
+          "y": 427
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q07",
+      "image_path": "/workspace/assets/quadrats/Q07.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q07_p01",
+          "x": 440,
+          "y": 248
+        },
+        {
+          "probe_id": "Q07_p02",
+          "x": 768,
+          "y": 791
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q08",
+      "image_path": "/workspace/assets/quadrats/Q08.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q08_p01",
+          "x": 623,
+          "y": 377
+        },
+        {
+          "probe_id": "Q08_p02",
+          "x": 1224,
+          "y": 397
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q09",
+      "image_path": "/workspace/assets/quadrats/Q09.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q09_p01",
+          "x": 276,
+          "y": 813
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q10",
+      "image_path": "/workspace/assets/quadrats/Q10.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q10_p01",
+          "x": 1194,
+          "y": 110
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q11",
+      "image_path": "/workspace/assets/quadrats/Q11.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q11_p01",
+          "x": 126,
+          "y": 375
+        },
+        {
+          "probe_id": "Q11_p02",
+          "x": 1267,
+          "y": 752
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q12",
+      "image_path": "/workspace/assets/quadrats/Q12.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q12_p01",
+          "x": 843,
+          "y": 394
+        },
+        {
+          "probe_id": "Q12_p02",
+          "x": 474,
+          "y": 822
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q13",
+      "image_path": "/workspace/assets/quadrats/Q13.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q13_p01",
+          "x": 820,
+          "y": 178
+        }
+      ]
+    },
+    {
+      "quadrat_id": "Q14",
+      "image_path": "/workspace/assets/quadrats/Q14.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "Q14_p01",
+          "x": 1157,
+          "y": 245
+        },
+        {
+          "probe_id": "Q14_p02",
+          "x": 795,
+          "y": 916
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-coral-benthic-001"
+version = "0.1.0"
+description = "Exact-match four-class marine benthic substrate identification across 20 balanced interior point probes in 14 underwater coral reef photo-quadrats from the 2025 NOAA Pacific survey"
+keywords = ["vle", "coral-reef", "benthic", "oceanography", "noaa", "micro-texture", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "huggingface"
+source_id = "Emulated-Inc/sci-coral-reef-benthic-cover-new-island (derived from NOAA NCRMP PIFSC 2025 Guam/Mariana benthic survey, NOAA NCEI)"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 20
+image_resolution = "1600x1066"
+reward_rule = "binary exact match {0, 1}: 1 iff all 20 blind point probes (5 CCA, 5 CORAL, 5 MA, 5 TURF) exactly match the NOAA human Tier-1 ground-truth labels (20/20); otherwise 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

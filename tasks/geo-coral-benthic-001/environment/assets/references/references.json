@@ -1,0 +1,418 @@
+{
+  "classes": {
+    "CORAL": "Scleractinian / hard stony coral",
+    "CCA": "Crustose coralline algae (smooth calcified encrusting red/pink/lavender algae)",
+    "MA": "Upright or fleshy macroalgae",
+    "TURF": "Filamentous turf algae growing on hard reef substrate or rubble"
+  },
+  "references": [
+    {
+      "reference_id": "ref_01",
+      "image_path": "/workspace/assets/references/ref_01.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "ref_01_p01",
+          "x": 1072,
+          "y": 146,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_01_p02",
+          "x": 1378,
+          "y": 299,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_01_p03",
+          "x": 265,
+          "y": 360,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_01_p04",
+          "x": 364,
+          "y": 371,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_01_p05",
+          "x": 752,
+          "y": 402,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_01_p06",
+          "x": 769,
+          "y": 582,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_01_p07",
+          "x": 1504,
+          "y": 674,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_01_p08",
+          "x": 1093,
+          "y": 739,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_01_p09",
+          "x": 173,
+          "y": 796,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_01_p10",
+          "x": 591,
+          "y": 972,
+          "label": "CORAL"
+        }
+      ]
+    },
+    {
+      "reference_id": "ref_02",
+      "image_path": "/workspace/assets/references/ref_02.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "ref_02_p01",
+          "x": 333,
+          "y": 120,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_02_p02",
+          "x": 643,
+          "y": 196,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_02_p03",
+          "x": 971,
+          "y": 263,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_02_p04",
+          "x": 814,
+          "y": 363,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_02_p05",
+          "x": 1512,
+          "y": 434,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_02_p06",
+          "x": 1479,
+          "y": 540,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_02_p07",
+          "x": 270,
+          "y": 549,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_02_p08",
+          "x": 1192,
+          "y": 651,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_02_p09",
+          "x": 680,
+          "y": 868,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_02_p10",
+          "x": 559,
+          "y": 1002,
+          "label": "MA"
+        }
+      ]
+    },
+    {
+      "reference_id": "ref_03",
+      "image_path": "/workspace/assets/references/ref_03.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "ref_03_p01",
+          "x": 1300,
+          "y": 70,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_03_p02",
+          "x": 1251,
+          "y": 87,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_03_p03",
+          "x": 659,
+          "y": 181,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_03_p04",
+          "x": 116,
+          "y": 395,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_03_p05",
+          "x": 591,
+          "y": 395,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_03_p06",
+          "x": 914,
+          "y": 536,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_03_p07",
+          "x": 1463,
+          "y": 576,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_03_p08",
+          "x": 490,
+          "y": 773,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_03_p09",
+          "x": 242,
+          "y": 998,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_03_p10",
+          "x": 1047,
+          "y": 1009,
+          "label": "TURF"
+        }
+      ]
+    },
+    {
+      "reference_id": "ref_04",
+      "image_path": "/workspace/assets/references/ref_04.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "ref_04_p01",
+          "x": 798,
+          "y": 160,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_04_p02",
+          "x": 1111,
+          "y": 283,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_04_p03",
+          "x": 87,
+          "y": 330,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_04_p04",
+          "x": 382,
+          "y": 467,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_04_p05",
+          "x": 1317,
+          "y": 503,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_04_p06",
+          "x": 420,
+          "y": 653,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_04_p07",
+          "x": 765,
+          "y": 704,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_04_p08",
+          "x": 1226,
+          "y": 774,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_04_p09",
+          "x": 1384,
+          "y": 858,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_04_p10",
+          "x": 215,
+          "y": 993,
+          "label": "CORAL"
+        }
+      ]
+    },
+    {
+      "reference_id": "ref_05",
+      "image_path": "/workspace/assets/references/ref_05.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "ref_05_p01",
+          "x": 1002,
+          "y": 58,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_05_p02",
+          "x": 1512,
+          "y": 72,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_05_p03",
+          "x": 642,
+          "y": 128,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_05_p04",
+          "x": 273,
+          "y": 343,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_05_p05",
+          "x": 931,
+          "y": 454,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_05_p06",
+          "x": 354,
+          "y": 571,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_05_p07",
+          "x": 333,
+          "y": 611,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_05_p08",
+          "x": 1413,
+          "y": 798,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_05_p09",
+          "x": 1012,
+          "y": 861,
+          "label": "TURF"
+        },
+        {
+          "probe_id": "ref_05_p10",
+          "x": 871,
+          "y": 893,
+          "label": "CCA"
+        }
+      ]
+    },
+    {
+      "reference_id": "ref_06",
+      "image_path": "/workspace/assets/references/ref_06.jpg",
+      "width": 1600,
+      "height": 1066,
+      "probes": [
+        {
+          "probe_id": "ref_06_p01",
+          "x": 58,
+          "y": 186,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_06_p02",
+          "x": 873,
+          "y": 311,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_06_p03",
+          "x": 1238,
+          "y": 335,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_06_p04",
+          "x": 1259,
+          "y": 433,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_06_p05",
+          "x": 430,
+          "y": 445,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_06_p06",
+          "x": 126,
+          "y": 735,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_06_p07",
+          "x": 1156,
+          "y": 783,
+          "label": "MA"
+        },
+        {
+          "probe_id": "ref_06_p08",
+          "x": 749,
+          "y": 820,
+          "label": "CCA"
+        },
+        {
+          "probe_id": "ref_06_p09",
+          "x": 460,
+          "y": 903,
+          "label": "CORAL"
+        },
+        {
+          "probe_id": "ref_06_p10",
+          "x": 1512,
+          "y": 1020,
+          "label": "CCA"
+        }
+      ]
+    }
+  ]
+}

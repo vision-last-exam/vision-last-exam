@@ -1,0 +1,6 @@
+Third-Party Data Attribution Notice (`geo-coral-benthic-001`)
+
+Source Dataset: NOAA National Coral Reef Monitoring Program (NCRMP), Pacific Islands Fisheries Science Center (Ecosystem Sciences Division), 2025 Guam / Mariana Archipelago benthic photo-quadrat survey (sites GUA-2814, GUA-2816, GUA-2953), archived by NOAA National Centers for Environmental Information (NCEI).
+Repackaged Mirror: Emulated-Inc/sci-coral-reef-benthic-cover-new-island (Hugging Face).
+License: Creative Commons Zero v1.0 Universal (CC0-1.0, Public Domain U.S. Government Work), https://creativecommons.org/publicdomain/zero/1.0/.
+Modifications: 20 underwater strobe-lit photo-quadrats (6 references with 60 strictly human-annotated points; 14 blind quadrats with 20 balanced visually audited interior human-annotated probes across CORAL, CCA, MA, and TURF) resized proportionally from 2189x1459 to 1600x1066 EXIF-stripped JPEGs (sx=1600/2189, sy=1066/1459, max rounding residual 0.67 px).
