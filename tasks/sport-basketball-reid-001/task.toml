@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+[task]
+name = "vle/sport-basketball-reid-001"
+version = "0.25.0"
+description = "Reconstruct five basketball sequences from 240 grayscale crops. Recover shared native grayscale intensities, privacy masks and their source players, overlap geometry and paired identities across occlusions, determine the order and axis orientations of the snapshots, and link the opening lineups across four gaps."
+keywords = ["vle","sports","basketball","sequence-reconstruction","appearance","temporal-correspondence","occlusion"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "21303900"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 240
+image_resolution = "79 by 97 grayscale thumbnails"
+reward_rule = "Binary 1 iff shared-sample PSNR reaches 59 dB, each of the 240 mask unions differs by at most eight native pixels and all mask owners, 20 axis codes, 163 positioned sizes, phase indices and kernels, 20 snapshot placements, ten final lineup identities and the frame, root, player, partner, phase indices, horizontal and vertical resampling kernels, reflections, native dimensions and two pixel offsets of all 77 overlaps match exactly."
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

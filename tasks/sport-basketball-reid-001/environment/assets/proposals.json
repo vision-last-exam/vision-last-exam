@@ -1,0 +1,1797 @@
+{
+  "anchors": {
+    "clip_01": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            50,
+            64
+          ],
+          "crop": "clip_01_0_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            100,
+            -64
+          ],
+          "crop": "clip_01_0_B.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            200,
+            -64
+          ],
+          "crop": "clip_01_0_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -250,
+            -32
+          ],
+          "crop": "clip_01_0_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            -50,
+            0
+          ],
+          "crop": "clip_01_0_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            0,
+            64
+          ],
+          "crop": "clip_01_0_G.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            0,
+            -128
+          ],
+          "crop": "clip_01_0_I.jpg"
+        }
+      ]
+    },
+    "clip_02": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            150,
+            -32
+          ],
+          "crop": "clip_02_0_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "clip_02_0_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -50,
+            64
+          ],
+          "crop": "clip_02_0_C.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            50,
+            64
+          ],
+          "crop": "clip_02_0_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            -50,
+            -32
+          ],
+          "crop": "clip_02_0_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            100,
+            64
+          ],
+          "crop": "clip_02_0_H.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "clip_02_0_I.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            -100,
+            96
+          ],
+          "crop": "clip_02_0_J.jpg"
+        }
+      ]
+    },
+    "clip_03": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            50,
+            0
+          ],
+          "crop": "clip_03_0_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            100,
+            -96
+          ],
+          "crop": "clip_03_0_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -150,
+            -32
+          ],
+          "crop": "clip_03_0_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "clip_03_0_D.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            -50,
+            -64
+          ],
+          "crop": "clip_03_0_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            100,
+            0
+          ],
+          "crop": "clip_03_0_H.jpg"
+        }
+      ]
+    },
+    "clip_04": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            0,
+            0
+          ],
+          "crop": "clip_04_0_A.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -100,
+            -64
+          ],
+          "crop": "clip_04_0_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            0,
+            96
+          ],
+          "crop": "clip_04_0_D.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "clip_04_0_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            100,
+            96
+          ],
+          "crop": "clip_04_0_G.jpg"
+        }
+      ]
+    },
+    "clip_05": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            0,
+            96
+          ],
+          "crop": "clip_05_0_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "clip_05_0_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -200,
+            32
+          ],
+          "crop": "clip_05_0_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            0,
+            32
+          ],
+          "crop": "clip_05_0_D.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            150,
+            64
+          ],
+          "crop": "clip_05_0_F.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "clip_05_0_H.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            50,
+            -64
+          ],
+          "crop": "clip_05_0_I.jpg"
+        }
+      ]
+    }
+  },
+  "snapshots": {
+    "S01": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -50,
+            -64
+          ],
+          "crop": "S01_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            50,
+            -64
+          ],
+          "crop": "S01_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -100,
+            64
+          ],
+          "crop": "S01_C.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            100,
+            64
+          ],
+          "crop": "S01_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            -200,
+            64
+          ],
+          "crop": "S01_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            50,
+            0
+          ],
+          "crop": "S01_G.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            150,
+            96
+          ],
+          "crop": "S01_I.jpg"
+        }
+      ]
+    },
+    "S02": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -50,
+            32
+          ],
+          "crop": "S02_A.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            100,
+            32
+          ],
+          "crop": "S02_C.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            50,
+            -64
+          ],
+          "crop": "S02_F.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            -50,
+            -64
+          ],
+          "crop": "S02_H.jpg"
+        }
+      ]
+    },
+    "S03": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            100,
+            -96
+          ],
+          "crop": "S03_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            0,
+            32
+          ],
+          "crop": "S03_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -100,
+            32
+          ],
+          "crop": "S03_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -50,
+            -32
+          ],
+          "crop": "S03_D.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            -50,
+            64
+          ],
+          "crop": "S03_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            50,
+            -32
+          ],
+          "crop": "S03_G.jpg"
+        }
+      ]
+    },
+    "S04": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            0,
+            -64
+          ],
+          "crop": "S04_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            50,
+            0
+          ],
+          "crop": "S04_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -100,
+            32
+          ],
+          "crop": "S04_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            100,
+            -32
+          ],
+          "crop": "S04_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            150,
+            128
+          ],
+          "crop": "S04_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            0,
+            64
+          ],
+          "crop": "S04_F.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            -150,
+            0
+          ],
+          "crop": "S04_I.jpg"
+        }
+      ]
+    },
+    "S05": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -100,
+            -96
+          ],
+          "crop": "S05_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "S05_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -250,
+            -32
+          ],
+          "crop": "S05_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            150,
+            -64
+          ],
+          "crop": "S05_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            0,
+            0
+          ],
+          "crop": "S05_E.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            100,
+            -32
+          ],
+          "crop": "S05_G.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            100,
+            32
+          ],
+          "crop": "S05_I.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            0,
+            -64
+          ],
+          "crop": "S05_J.jpg"
+        }
+      ]
+    },
+    "S06": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            0,
+            -64
+          ],
+          "crop": "S06_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            100,
+            64
+          ],
+          "crop": "S06_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            50,
+            -96
+          ],
+          "crop": "S06_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -200,
+            0
+          ],
+          "crop": "S06_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -50,
+            -32
+          ],
+          "crop": "S06_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            150,
+            -32
+          ],
+          "crop": "S06_F.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "S06_H.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            100,
+            -32
+          ],
+          "crop": "S06_I.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            -150,
+            32
+          ],
+          "crop": "S06_J.jpg"
+        }
+      ]
+    },
+    "S07": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -150,
+            64
+          ],
+          "crop": "S07_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            100,
+            96
+          ],
+          "crop": "S07_B.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -50,
+            -64
+          ],
+          "crop": "S07_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            50,
+            -64
+          ],
+          "crop": "S07_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            150,
+            0
+          ],
+          "crop": "S07_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            0,
+            96
+          ],
+          "crop": "S07_G.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "S07_J.jpg"
+        }
+      ]
+    },
+    "S08": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -50,
+            64
+          ],
+          "crop": "S08_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            100,
+            -64
+          ],
+          "crop": "S08_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            0,
+            -32
+          ],
+          "crop": "S08_C.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -150,
+            64
+          ],
+          "crop": "S08_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            0,
+            -96
+          ],
+          "crop": "S08_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "S08_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            100,
+            32
+          ],
+          "crop": "S08_H.jpg"
+        }
+      ]
+    },
+    "S09": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -50,
+            -64
+          ],
+          "crop": "S09_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "S09_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            100,
+            0
+          ],
+          "crop": "S09_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            150,
+            0
+          ],
+          "crop": "S09_D.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            -200,
+            -32
+          ],
+          "crop": "S09_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            -100,
+            -96
+          ],
+          "crop": "S09_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "S09_H.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            150,
+            64
+          ],
+          "crop": "S09_J.jpg"
+        }
+      ]
+    },
+    "S10": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            100,
+            0
+          ],
+          "crop": "S10_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            -150,
+            -96
+          ],
+          "crop": "S10_B.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            150,
+            -32
+          ],
+          "crop": "S10_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            -100,
+            64
+          ],
+          "crop": "S10_F.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            0,
+            -32
+          ],
+          "crop": "S10_H.jpg"
+        }
+      ]
+    },
+    "S11": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -50,
+            32
+          ],
+          "crop": "S11_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            0,
+            64
+          ],
+          "crop": "S11_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            0,
+            0
+          ],
+          "crop": "S11_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            150,
+            32
+          ],
+          "crop": "S11_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            100,
+            32
+          ],
+          "crop": "S11_E.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            -150,
+            128
+          ],
+          "crop": "S11_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            -100,
+            0
+          ],
+          "crop": "S11_H.jpg"
+        }
+      ]
+    },
+    "S12": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            0,
+            64
+          ],
+          "crop": "S12_A.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            200,
+            32
+          ],
+          "crop": "S12_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -50,
+            64
+          ],
+          "crop": "S12_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            200,
+            0
+          ],
+          "crop": "S12_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            -150,
+            -32
+          ],
+          "crop": "S12_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            -100,
+            -96
+          ],
+          "crop": "S12_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            -200,
+            -32
+          ],
+          "crop": "S12_H.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            50,
+            -96
+          ],
+          "crop": "S12_I.jpg"
+        }
+      ]
+    },
+    "S13": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            50,
+            64
+          ],
+          "crop": "S13_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            -50,
+            96
+          ],
+          "crop": "S13_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            50,
+            96
+          ],
+          "crop": "S13_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -50,
+            -32
+          ],
+          "crop": "S13_D.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            0,
+            -32
+          ],
+          "crop": "S13_F.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "S13_I.jpg"
+        }
+      ]
+    },
+    "S14": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            100,
+            -64
+          ],
+          "crop": "S14_A.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -50,
+            -64
+          ],
+          "crop": "S14_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            50,
+            0
+          ],
+          "crop": "S14_D.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            100,
+            32
+          ],
+          "crop": "S14_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            -200,
+            -32
+          ],
+          "crop": "S14_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            200,
+            -32
+          ],
+          "crop": "S14_H.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            -150,
+            32
+          ],
+          "crop": "S14_J.jpg"
+        }
+      ]
+    },
+    "S15": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            50,
+            -32
+          ],
+          "crop": "S15_A.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            150,
+            64
+          ],
+          "crop": "S15_C.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -50,
+            0
+          ],
+          "crop": "S15_E.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            -100,
+            0
+          ],
+          "crop": "S15_I.jpg"
+        }
+      ]
+    },
+    "S16": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            50,
+            -32
+          ],
+          "crop": "S16_A.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -50,
+            0
+          ],
+          "crop": "S16_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            100,
+            64
+          ],
+          "crop": "S16_E.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            -100,
+            0
+          ],
+          "crop": "S16_H.jpg"
+        }
+      ]
+    },
+    "S17": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            0,
+            64
+          ],
+          "crop": "S17_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            150,
+            -64
+          ],
+          "crop": "S17_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            -50,
+            -64
+          ],
+          "crop": "S17_C.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -150,
+            -96
+          ],
+          "crop": "S17_E.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            100,
+            32
+          ],
+          "crop": "S17_G.jpg"
+        },
+        {
+          "label": "I",
+          "location_xy": [
+            -50,
+            0
+          ],
+          "crop": "S17_I.jpg"
+        }
+      ]
+    },
+    "S18": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            -200,
+            -32
+          ],
+          "crop": "S18_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            100,
+            64
+          ],
+          "crop": "S18_B.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -100,
+            0
+          ],
+          "crop": "S18_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -50,
+            -32
+          ],
+          "crop": "S18_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            100,
+            0
+          ],
+          "crop": "S18_F.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            50,
+            64
+          ],
+          "crop": "S18_G.jpg"
+        },
+        {
+          "label": "H",
+          "location_xy": [
+            150,
+            0
+          ],
+          "crop": "S18_H.jpg"
+        }
+      ]
+    },
+    "S19": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            0,
+            96
+          ],
+          "crop": "S19_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            50,
+            128
+          ],
+          "crop": "S19_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            100,
+            32
+          ],
+          "crop": "S19_C.jpg"
+        },
+        {
+          "label": "D",
+          "location_xy": [
+            -150,
+            64
+          ],
+          "crop": "S19_D.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "S19_E.jpg"
+        },
+        {
+          "label": "G",
+          "location_xy": [
+            150,
+            0
+          ],
+          "crop": "S19_G.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            -50,
+            64
+          ],
+          "crop": "S19_J.jpg"
+        }
+      ]
+    },
+    "S20": {
+      "proposals": [
+        {
+          "label": "A",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "S20_A.jpg"
+        },
+        {
+          "label": "B",
+          "location_xy": [
+            50,
+            32
+          ],
+          "crop": "S20_B.jpg"
+        },
+        {
+          "label": "C",
+          "location_xy": [
+            150,
+            -32
+          ],
+          "crop": "S20_C.jpg"
+        },
+        {
+          "label": "E",
+          "location_xy": [
+            -100,
+            64
+          ],
+          "crop": "S20_E.jpg"
+        },
+        {
+          "label": "F",
+          "location_xy": [
+            -100,
+            -32
+          ],
+          "crop": "S20_F.jpg"
+        },
+        {
+          "label": "J",
+          "location_xy": [
+            0,
+            -32
+          ],
+          "crop": "S20_J.jpg"
+        }
+      ]
+    }
+  },
+  "unplaced": [
+    {
+      "label": "U00743943c8",
+      "crop": "U00743943c8.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U0222de773d",
+      "crop": "U0222de773d.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U022595ecb9",
+      "crop": "U022595ecb9.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U0295bcf881",
+      "crop": "U0295bcf881.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U03cb27f976",
+      "crop": "U03cb27f976.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U03ddd5b894",
+      "crop": "U03ddd5b894.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U04a896139c",
+      "crop": "U04a896139c.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U05deea2e8f",
+      "crop": "U05deea2e8f.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U0c2b0ea652",
+      "crop": "U0c2b0ea652.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U0ddf87f8f3",
+      "crop": "U0ddf87f8f3.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U1009fbf90c",
+      "crop": "U1009fbf90c.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U10166bf7bf",
+      "crop": "U10166bf7bf.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U136bf43a43",
+      "crop": "U136bf43a43.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U1b6c7eebac",
+      "crop": "U1b6c7eebac.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U2386b5477f",
+      "crop": "U2386b5477f.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U275a8344d3",
+      "crop": "U275a8344d3.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U28b933da7c",
+      "crop": "U28b933da7c.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U353efa2967",
+      "crop": "U353efa2967.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U3a87495b61",
+      "crop": "U3a87495b61.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U3e3ee48977",
+      "crop": "U3e3ee48977.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U3f02f93f7b",
+      "crop": "U3f02f93f7b.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U427fb6efd6",
+      "crop": "U427fb6efd6.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U42da1f0c36",
+      "crop": "U42da1f0c36.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U439b48ba73",
+      "crop": "U439b48ba73.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U4662431e2b",
+      "crop": "U4662431e2b.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U47ab20399e",
+      "crop": "U47ab20399e.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U4a072b09d0",
+      "crop": "U4a072b09d0.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U571dfa5d76",
+      "crop": "U571dfa5d76.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U58244ad090",
+      "crop": "U58244ad090.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U5b018576c6",
+      "crop": "U5b018576c6.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U686a708973",
+      "crop": "U686a708973.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U69659d050e",
+      "crop": "U69659d050e.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U6ad11f70a8",
+      "crop": "U6ad11f70a8.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U6fe37dc57b",
+      "crop": "U6fe37dc57b.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U713b5b1020",
+      "crop": "U713b5b1020.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U73efd57353",
+      "crop": "U73efd57353.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U7593f3b820",
+      "crop": "U7593f3b820.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U7cd6f9f648",
+      "crop": "U7cd6f9f648.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U7e408d36ad",
+      "crop": "U7e408d36ad.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U8cfe593842",
+      "crop": "U8cfe593842.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U8d4cec9649",
+      "crop": "U8d4cec9649.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U8fddd92df6",
+      "crop": "U8fddd92df6.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U91ef83a611",
+      "crop": "U91ef83a611.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U92f21bc2a0",
+      "crop": "U92f21bc2a0.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U9739f52e08",
+      "crop": "U9739f52e08.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "U9d80b46a33",
+      "crop": "U9d80b46a33.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ua9417d031c",
+      "crop": "Ua9417d031c.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uaa4e7ee096",
+      "crop": "Uaa4e7ee096.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uaec7bb590f",
+      "crop": "Uaec7bb590f.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ub2330e7424",
+      "crop": "Ub2330e7424.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ub71df58a3c",
+      "crop": "Ub71df58a3c.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ub746a6bbce",
+      "crop": "Ub746a6bbce.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ub914b8ed5b",
+      "crop": "Ub914b8ed5b.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ubf4cbc443a",
+      "crop": "Ubf4cbc443a.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uc05d1137a8",
+      "crop": "Uc05d1137a8.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uc348d7560f",
+      "crop": "Uc348d7560f.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uc6634d6172",
+      "crop": "Uc6634d6172.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uc75165edf3",
+      "crop": "Uc75165edf3.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uc8d520837d",
+      "crop": "Uc8d520837d.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uc93c037e39",
+      "crop": "Uc93c037e39.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ucbc5e39416",
+      "crop": "Ucbc5e39416.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uce4be4579e",
+      "crop": "Uce4be4579e.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ud51ea50502",
+      "crop": "Ud51ea50502.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ud5636aa624",
+      "crop": "Ud5636aa624.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ud95e9eab58",
+      "crop": "Ud95e9eab58.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Udb4fb48b92",
+      "crop": "Udb4fb48b92.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Udcb31ab861",
+      "crop": "Udcb31ab861.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Udfa8b6393f",
+      "crop": "Udfa8b6393f.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ue53c8bcdcb",
+      "crop": "Ue53c8bcdcb.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ue985c20778",
+      "crop": "Ue985c20778.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ueaf89ea4c8",
+      "crop": "Ueaf89ea4c8.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ued97e71371",
+      "crop": "Ued97e71371.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uef43ff0bee",
+      "crop": "Uef43ff0bee.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Uf1fd7f5814",
+      "crop": "Uf1fd7f5814.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ufa44bfbc85",
+      "crop": "Ufa44bfbc85.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ufa7bd05e04",
+      "crop": "Ufa7bd05e04.jpg",
+      "location_xy": null
+    },
+    {
+      "label": "Ufad90b7337",
+      "crop": "Ufad90b7337.jpg",
+      "location_xy": null
+    }
+  ]
+}
