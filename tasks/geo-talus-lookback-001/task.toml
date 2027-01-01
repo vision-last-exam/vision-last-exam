@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-talus-lookback-001"
+version = "0.1.0"
+description = "Locate eight surface points in four rock piles photographed from opposite directions."
+keywords = ["vle", "superhuman-vision", "talus", "rockfall", "wide-baseline-matching", "opposite-view", "re-identification", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "GrandTour dataset, ETH Zurich (Hugging Face)"
+source_id = "leggedrobotics/grand_tour_dataset, mission 2024-11-11-12-42-47, frames listed in authoring/cameras.json, laser points in authoring/laser.csv"
+source_license = "CC-BY-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 8
+image_resolution = "1200x800"
+reward_rule = "1 if all 8 points are within 5 cm of the marked surface points at their depth (about 18-47 px). Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
