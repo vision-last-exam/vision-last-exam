@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-rhythm-judge-av-001"
+version = "0.1.0"
+description = "Judge 10 arcade Taiko no Tatsujin 2.00 s handcam clips (all_good vs has_ok) from drum-and-sticks-only video and 48 kHz audio with the arcade screen completely cropped out."
+keywords = ["vle", "superhuman-vision", "game", "rhythm-game", "taiko", "audio-visual", "micro-perception", "timing"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "I. Micro-Perception"
+modality = "audio_visual"
+source_platform = "bilibili"
+source_id = "BV16X4BeKEji"
+source_license = "Bilibili-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "504x424"
+video_fps = 30
+video_duration_sec = 20.0
+reward_rule = "1 if all 10/10 arcade Taiko clips are correctly classified as all_good or has_ok, otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

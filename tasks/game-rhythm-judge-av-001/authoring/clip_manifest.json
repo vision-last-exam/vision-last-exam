@@ -1,0 +1,92 @@
+[
+  {
+    "clip": "clip_01",
+    "label": "all_good",
+    "t_start": 157.0,
+    "t_end": 159.0,
+    "proof_t": 158.0,
+    "note": "0 OK across all 60 frames",
+    "bytes": 210368
+  },
+  {
+    "clip": "clip_02",
+    "label": "all_good",
+    "t_start": 37.0,
+    "t_end": 39.0,
+    "proof_t": 38.0,
+    "note": "0 OK across all 60 frames",
+    "bytes": 209734
+  },
+  {
+    "clip": "clip_03",
+    "label": "all_good",
+    "t_start": 110.0,
+    "t_end": 112.0,
+    "proof_t": 111.0,
+    "note": "0 OK across all 60 frames",
+    "bytes": 214933
+  },
+  {
+    "clip": "clip_04",
+    "label": "has_ok",
+    "t_start": 63.8,
+    "t_end": 65.8,
+    "proof_t": 65.2,
+    "note": "OK at +1.40s (65.20s)",
+    "bytes": 219218
+  },
+  {
+    "clip": "clip_05",
+    "label": "has_ok",
+    "t_start": 87.1,
+    "t_end": 89.1,
+    "proof_t": 87.83,
+    "note": "OK at +0.73s (87.83s)",
+    "bytes": 211811
+  },
+  {
+    "clip": "clip_06",
+    "label": "all_good",
+    "t_start": 46.0,
+    "t_end": 48.0,
+    "proof_t": 47.0,
+    "note": "0 OK across all 60 frames",
+    "bytes": 209085
+  },
+  {
+    "clip": "clip_07",
+    "label": "has_ok",
+    "t_start": 59.8,
+    "t_end": 61.8,
+    "proof_t": 60.37,
+    "note": "OK at +0.57s (60.37s)",
+    "bytes": 200677
+  },
+  {
+    "clip": "clip_08",
+    "label": "has_ok",
+    "t_start": 140.2,
+    "t_end": 142.2,
+    "proof_t": 141.17,
+    "note": "OK at +0.97s (141.17s)",
+    "bytes": 217651
+  },
+  {
+    "clip": "clip_09",
+    "label": "has_ok",
+    "t_start": 97.6,
+    "t_end": 99.6,
+    "proof_t": 99.03,
+    "note": "OK at +1.43s (99.03s)",
+    "bytes": 204803
+  },
+  {
+    "clip": "clip_10",
+    "label": "all_good",
+    "t_start": 121.0,
+    "t_end": 123.0,
+    "proof_t": 122.0,
+    "note": "0 OK across all 60 frames",
+    "bytes": 201734
+  }
+]
