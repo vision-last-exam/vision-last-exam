@@ -1,0 +1,16 @@
+geo-old-shoreline-001: third-party material
+
+Aerial photographs (environment/assets/A.jpg to D.jpg, authoring/evidence/): National Agriculture
+Imagery Program (NAIP), 2021 to 2024. Credit: U.S. Department of Agriculture, Farm Production and
+Conservation Business Center. Public domain; terms at
+https://www.fpacbc.usda.gov/geospatial-services/customer-services
+Changes: joined, cut out and turned by quarter turns, saved without metadata under neutral names.
+The tiles are listed in authoring/areas.csv.
+
+Reference shorelines (tests/gt.json, solution/solve.sh): computed from 1 m elevation data of the 3D
+Elevation Program (3DEP). Data available from U.S. Geological Survey, National Geospatial Program.
+Public domain; terms at
+https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+The shorelines and shaded surfaces in authoring/evidence/ come from the same elevation data.
+
+Neither agency endorses this task.
