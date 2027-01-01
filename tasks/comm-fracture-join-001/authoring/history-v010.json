@@ -1,0 +1,176 @@
+[
+  {
+    "version": "submitted prompt",
+    "attempt": 1,
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started": "2026-12-27T18:47:37.799150Z",
+    "finished": "2026-12-27T18:55:32.025554Z",
+    "web_search": false,
+    "docker_networks": [],
+    "tool_count": 68,
+    "result": {
+      "mate": "F",
+      "turn": 270,
+      "third": "R"
+    },
+    "verdict": {
+      "reward": 0,
+      "exact_keys": true,
+      "matches": {
+        "mate": true,
+        "turn": true,
+        "third": false
+      },
+      "fraction": 0.6666666666666666
+    },
+    "digest": "sha256:2b7e5e6b658a5045b190bc12033c9e5f1cf76969d13486a8b88ba3ec8d7fd908",
+    "prompt_sha256": "c30d543a61087881b5a3d60774bbe0ce79c16d466400da0a91f5aa36f4358670",
+    "answer_sha256": "877d78f580297ce43a5ee10f4cfd88028d28eab6d4d57dc51d4bbcb3ac04352c"
+  },
+  {
+    "version": "submitted prompt",
+    "attempt": 2,
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started": "2026-12-27T18:47:37.800481Z",
+    "finished": "2026-12-27T18:52:39.605803Z",
+    "web_search": false,
+    "docker_networks": [],
+    "tool_count": 53,
+    "result": {
+      "mate": "F",
+      "turn": 270,
+      "third": "L"
+    },
+    "verdict": {
+      "reward": 1,
+      "exact_keys": true,
+      "matches": {
+        "mate": true,
+        "turn": true,
+        "third": true
+      },
+      "fraction": 1.0
+    },
+    "digest": "sha256:2b7e5e6b658a5045b190bc12033c9e5f1cf76969d13486a8b88ba3ec8d7fd908",
+    "prompt_sha256": "c30d543a61087881b5a3d60774bbe0ce79c16d466400da0a91f5aa36f4358670",
+    "answer_sha256": "f5f4abb9f6dea7c19c13e531b9aa9d6dccee28553ca99d8fa2a7eec8e8a29298"
+  },
+  {
+    "version": "submitted prompt",
+    "attempt": 3,
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started": "2026-12-27T18:47:37.798924Z",
+    "finished": "2026-12-27T18:51:04.961545Z",
+    "web_search": false,
+    "docker_networks": [],
+    "tool_count": 39,
+    "result": {
+      "mate": "F",
+      "turn": 270,
+      "third": "R"
+    },
+    "verdict": {
+      "reward": 0,
+      "exact_keys": true,
+      "matches": {
+        "mate": true,
+        "turn": true,
+        "third": false
+      },
+      "fraction": 0.6666666666666666
+    },
+    "digest": "sha256:2b7e5e6b658a5045b190bc12033c9e5f1cf76969d13486a8b88ba3ec8d7fd908",
+    "prompt_sha256": "c30d543a61087881b5a3d60774bbe0ce79c16d466400da0a91f5aa36f4358670",
+    "answer_sha256": "877d78f580297ce43a5ee10f4cfd88028d28eab6d4d57dc51d4bbcb3ac04352c"
+  },
+  {
+    "version": "additional measurement control",
+    "attempt": 1,
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started": "2026-12-27T18:54:40.078304Z",
+    "finished": "2026-12-27T18:56:16.877430Z",
+    "web_search": false,
+    "docker_networks": [],
+    "tool_count": 6,
+    "result": {
+      "mate": "F",
+      "turn": 270,
+      "third": "L"
+    },
+    "verdict": {
+      "reward": 1,
+      "exact_keys": true,
+      "matches": {
+        "mate": true,
+        "turn": true,
+        "third": true
+      },
+      "fraction": 1.0
+    },
+    "digest": "sha256:d30d6ae96c24c8d0769f944b96c6ce156cb1fb10ddff2620cbdd7712ce1ce5c4",
+    "prompt_sha256": "f639d71599f43a2cf50a9335e869784074811146b0f44f0d7a37f70766e9706f",
+    "answer_sha256": "ae658cf4df4c61efe211c0ae4c3ca6232f8dc2d9088266dd6a9fb42fbdc00481"
+  },
+  {
+    "version": "additional measurement control",
+    "attempt": 2,
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started": "2026-12-27T18:54:40.074134Z",
+    "finished": "2026-12-27T18:56:08.081582Z",
+    "web_search": false,
+    "docker_networks": [],
+    "tool_count": 5,
+    "result": {
+      "mate": "F",
+      "turn": 270,
+      "third": "L"
+    },
+    "verdict": {
+      "reward": 1,
+      "exact_keys": true,
+      "matches": {
+        "mate": true,
+        "turn": true,
+        "third": true
+      },
+      "fraction": 1.0
+    },
+    "digest": "sha256:d30d6ae96c24c8d0769f944b96c6ce156cb1fb10ddff2620cbdd7712ce1ce5c4",
+    "prompt_sha256": "f639d71599f43a2cf50a9335e869784074811146b0f44f0d7a37f70766e9706f",
+    "answer_sha256": "f5f4abb9f6dea7c19c13e531b9aa9d6dccee28553ca99d8fa2a7eec8e8a29298"
+  },
+  {
+    "version": "additional measurement control",
+    "attempt": 3,
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "started": "2026-12-27T18:54:40.082231Z",
+    "finished": "2026-12-27T18:56:04.343296Z",
+    "web_search": false,
+    "docker_networks": [],
+    "tool_count": 5,
+    "result": {
+      "mate": "F",
+      "turn": 270,
+      "third": "L"
+    },
+    "verdict": {
+      "reward": 1,
+      "exact_keys": true,
+      "matches": {
+        "mate": true,
+        "turn": true,
+        "third": true
+      },
+      "fraction": 1.0
+    },
+    "digest": "sha256:d30d6ae96c24c8d0769f944b96c6ce156cb1fb10ddff2620cbdd7712ce1ce5c4",
+    "prompt_sha256": "f639d71599f43a2cf50a9335e869784074811146b0f44f0d7a37f70766e9706f",
+    "answer_sha256": "f5f4abb9f6dea7c19c13e531b9aa9d6dccee28553ca99d8fa2a7eec8e8a29298"
+  }
+]

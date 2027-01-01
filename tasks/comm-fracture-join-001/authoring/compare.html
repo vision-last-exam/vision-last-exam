@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which column continues across the break?</title>
+<style>
+body{font:17px/1.55 system-ui,sans-serif;color:#192f34;background:#f6f5ef;max-width:1150px;margin:auto;padding:3vw}h1{line-height:1.1;letter-spacing:-.03em}
+main{display:flex;flex-wrap:wrap;gap:15px}figure{margin:0;background:white;border:1px solid #ddd9cb;padding:12px;flex:1;min-width:min(285px,90%)}svg{width:100%;display:block}figcaption{font-weight:600}
+g{fill:none;stroke:#007a70;stroke-width:3}g.alt{stroke:#bd421c}image{mix-blend-mode:multiply}input:not(:checked)~main g{display:none}p{max-width:85ch}
+</style>
+<h1>方案 B · 哪一列接在上片下面？</h1>
+<p>仅供复核，作答时看不到此图。圆圈标出待比较的字列。左拼与右拼使用同一块下片、同一旋转角度，只改变上片横向位置。这是字列关系示意，纵向留白与图像重叠不代表实际接触。</p>
+<input id="marks" type="checkbox" checked> <label for="marks">显示对照位置</label>
+<main>
+<figure><figcaption>左拼 · 文献记载的拼法</figcaption>
+<svg viewBox="0 0 406 425">
+<image href="../environment/assets/F.png" transform="translate(0 422) rotate(-90)" width="253" height="406"/>
+<image href="../environment/assets/X.png" x="2" width="221" height="249"/>
+<g><circle cx="102" cy="143" r="29"/><circle cx="100" cy="266" r="28"/><circle cx="106" cy="337" r="34"/></g>
+</svg>贞 → 王 → 旬</figure>
+<figure><figcaption>右拼 · 备选</figcaption>
+<svg viewBox="0 0 406 425">
+<image href="../environment/assets/F.png" transform="translate(0 422) rotate(-90)" width="253" height="406"/>
+<image href="../environment/assets/X.png" x="183" width="221" height="249"/>
+<g class="alt"><circle cx="283" cy="143" r="29"/><circle cx="282" cy="270" r="28"/><circle cx="284" cy="343" r="29"/></g>
+</svg>贞 → 贞 → 王</figure>
+</main>
+<p>模型只需回答左、中、右。圈注为参考释读，X 的示意位置不是模型输出的精确平移量。</p>
+</html>

@@ -1,0 +1,29 @@
+{
+  "harbor": "0.31.0",
+  "digest": "sha256:17db5856aa2854af72eb0690031d67baf6aedb1b1d6d20b16dfe2ddcbbceddaf",
+  "oracle": 1,
+  "nop": 0,
+  "tested_files": {
+    "NOTICE": "429949a2d3a8738b30ff2cfb2972e917d348c9a8fc57907238d94d01f157a88f",
+    "authoring/README.md": "790c1b47e0f28d9ecea78848c6385fb3b60abcd72185cccd936f3451d468cf0f",
+    "authoring/compare.html": "c2041e7f74a51ebbd88a0fa57d84b719c65fc1dedc3b4b1ef8d1f314cd3b5648",
+    "authoring/plates.json": "6cd9751aba33c168713934e9a1135b7193958781630fcd796a355c10db1c9824",
+    "environment/Dockerfile": "11e9127dba6e5cfba8f823f636b4252f5f12d28d3153f14bae3af67c4313e513",
+    "environment/assets/A.png": "01179d83aa8d5bb3a661b3aeda069a47eeaf6aa5638d1cefec8eac63178fb8b7",
+    "environment/assets/B.png": "8e09c0ccfec06940330e3fc41407329d10cd3b02653df304c3cd306cedf6d4f2",
+    "environment/assets/C.png": "6e95014dca0c7df4b3c7cba871e1f95ad15ba679987e3aa4a5b055ceb2165b3a",
+    "environment/assets/D.png": "c5a1e0de9c492c88db1d9bf1999c098309c08ad974c92b1c133bbf3268aa9023",
+    "environment/assets/E.png": "1ede9b2a0797c86750e12d9a2b713ca6aff54b115903553f2ad3b9126ce3983c",
+    "environment/assets/F.png": "1f0421443e049ddd3a5b90a57785fafe18bc02f3a93ca69e4f30307c27142e9e",
+    "environment/assets/G.png": "5fbe08f2c976137396355b0f042936829d4c894eb8dc6cd9fb6c37a6255ea07e",
+    "environment/assets/H.png": "34b4b954908af8cdd34ff20d46add371c5d2b0343b55bc47e836b865d78afe7f",
+    "environment/assets/X.png": "6b5922462286f7389a706885225704992aab3655ec18f020be5ccb3961cd1fe2",
+    "instruction.md": "df589a5860815fc690ca545aea2e932254dac874063139fa23b63957f86a814a",
+    "solution/solve.sh": "aa0d1a83c31ed38b6bd14463ea5da892a6e93353a4be6b0b881ba209d6a10c8f",
+    "task.toml": "d25908842415ad2bd8a439d92e72ed563a24bac18e64cafab7dc2b23e3edd91b",
+    "tests/evaluate.py": "ed6c9a0439f72def5c05f21dac3c918d8c989e04de03bea7412f843336bc4e57",
+    "tests/gt.json": "b91b2bd7d7e81358b956b91e214b6ca5144dfe31064af032a816652736d0157e",
+    "tests/test.sh": "642c15c55f5ba76daa6f2f9f4d44f3828193972331e3bca66f30b33af4b7e253"
+  },
+  "note": "The tested snapshot predates review-only notes, scripts, corrected comparison HTML, and trial artifacts. Non-authoring files are identical. No authoring files are exposed during inference."
+}

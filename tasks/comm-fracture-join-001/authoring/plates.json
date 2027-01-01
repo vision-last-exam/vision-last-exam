@@ -1,0 +1,274 @@
+{
+  "X.png": {
+    "book": "SSID-12923467_殷虛書契續編_卷3.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf",
+    "ref": "续 3.32.5",
+    "page": 65,
+    "pos": "左上",
+    "render": [
+      2012,
+      3925
+    ],
+    "box": [
+      344,
+      1568,
+      565,
+      1817
+    ],
+    "pdf": "774f6293c4a760b066873bfe73e9b8c3ca06c43f922dafd5c08a71936d873e00",
+    "proof": "48ed3cd3b2d1727acd1ee998ecfd20f23322172d9fe17f903c441905d49dd67d",
+    "native": [
+      221,
+      249
+    ],
+    "mask": [],
+    "maskScale": [
+      1.2980645161290323,
+      1.2979497354497354
+    ],
+    "pix": [
+      221,
+      249
+    ],
+    "inputSHA256": "6b5922462286f7389a706885225704992aab3655ec18f020be5ccb3961cd1fe2",
+    "clockwise": 0,
+    "size": [
+      221,
+      249
+    ]
+  },
+  "A.png": {
+    "render": [
+      2012,
+      3925
+    ],
+    "book": "SSID-12923470_殷虛書契續編_卷6.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923470_殷虛書契續編_卷6.pdf",
+    "page": 9,
+    "box": [
+      840,
+      2619,
+      1247,
+      2909
+    ],
+    "ref": "q6 p.9",
+    "pdf": "4963309b0a33f5ada63c4da9ec940cea75ca2ef8b806674f5bb34dc12633f461",
+    "proof": "036a3c335749e4c42f11a029d4e751f2fcd32b18fc108cbf72f2e7f3daea42d8",
+    "inputSHA256": "01179d83aa8d5bb3a661b3aeda069a47eeaf6aa5638d1cefec8eac63178fb8b7",
+    "clockwise": 180,
+    "size": [
+      407,
+      290
+    ]
+  },
+  "B.png": {
+    "render": [
+      2012,
+      3925
+    ],
+    "book": "SSID-12923467_殷虛書契續編_卷3.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf",
+    "page": 65,
+    "box": [
+      693,
+      1551,
+      972,
+      1926
+    ],
+    "ref": "q3 p.65",
+    "pdf": "774f6293c4a760b066873bfe73e9b8c3ca06c43f922dafd5c08a71936d873e00",
+    "proof": "c9bb3d03349db778cd10786e16e5089df733fe31ccd794a83f38892dece114b3",
+    "inputSHA256": "8e09c0ccfec06940330e3fc41407329d10cd3b02653df304c3cd306cedf6d4f2",
+    "clockwise": 90,
+    "size": [
+      375,
+      279
+    ]
+  },
+  "C.png": {
+    "book": "SSID-12923470_殷虛書契續編_卷6.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923470_殷虛書契續編_卷6.pdf",
+    "ref": "续 6.4.1",
+    "page": 9,
+    "pos": "右上",
+    "render": [
+      2012,
+      3925
+    ],
+    "box": [
+      826,
+      1541,
+      1286,
+      2117
+    ],
+    "pdf": "4963309b0a33f5ada63c4da9ec940cea75ca2ef8b806674f5bb34dc12633f461",
+    "proof": "05cfb776179f92523ca7e19641f3de6a0236c0d7bff3e34bcbb8246b9b63ce49",
+    "native": [
+      460,
+      576
+    ],
+    "mask": [],
+    "maskScale": [
+      1.2980645161290323,
+      1.2979497354497354
+    ],
+    "pix": [
+      460,
+      576
+    ],
+    "inputSHA256": "6e95014dca0c7df4b3c7cba871e1f95ad15ba679987e3aa4a5b055ceb2165b3a",
+    "clockwise": 0,
+    "size": [
+      460,
+      576
+    ]
+  },
+  "D.png": {
+    "render": [
+      2012,
+      3925
+    ],
+    "book": "SSID-12923467_殷虛書契續編_卷3.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf",
+    "page": 43,
+    "box": [
+      360,
+      1611,
+      641,
+      2036
+    ],
+    "ref": "q3 p.43",
+    "pdf": "774f6293c4a760b066873bfe73e9b8c3ca06c43f922dafd5c08a71936d873e00",
+    "proof": "3cbaf9edeb0565a830fa763c27ed5b1070f4bb8e13ce030d5f7ec0715b513602",
+    "inputSHA256": "c5a1e0de9c492c88db1d9bf1999c098309c08ad974c92b1c133bbf3268aa9023",
+    "clockwise": 270,
+    "size": [
+      425,
+      281
+    ]
+  },
+  "E.png": {
+    "book": "SSID-12923467_殷虛書契續編_卷3.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf",
+    "ref": "续 3.21.1",
+    "page": 43,
+    "pos": "右上",
+    "render": [
+      2012,
+      3925
+    ],
+    "box": [
+      841,
+      1609,
+      1443,
+      1986
+    ],
+    "pdf": "774f6293c4a760b066873bfe73e9b8c3ca06c43f922dafd5c08a71936d873e00",
+    "proof": "dde8c84a5d258106baa5ed9438f6cd9ed2979cd5530d90ccec23a025985268f9",
+    "native": [
+      602,
+      377
+    ],
+    "mask": [],
+    "maskScale": [
+      1.2980645161290323,
+      1.2979497354497354
+    ],
+    "pix": [
+      602,
+      377
+    ],
+    "inputSHA256": "1ede9b2a0797c86750e12d9a2b713ca6aff54b115903553f2ad3b9126ce3983c",
+    "clockwise": 270,
+    "size": [
+      377,
+      602
+    ]
+  },
+  "F.png": {
+    "book": "SSID-12923470_殷虛書契續編_卷6.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923470_殷虛書契續編_卷6.pdf",
+    "ref": "续 6.4.2",
+    "page": 9,
+    "pos": "右列中部",
+    "render": [
+      2012,
+      3925
+    ],
+    "box": [
+      852,
+      2225,
+      1258,
+      2478
+    ],
+    "pdf": "4963309b0a33f5ada63c4da9ec940cea75ca2ef8b806674f5bb34dc12633f461",
+    "proof": "7a3417cf9477cab6828431ad4b72c90bc12bdc1c1696a623863b6f1d76a900c0",
+    "native": [
+      406,
+      253
+    ],
+    "mask": [],
+    "maskScale": [
+      1.2980645161290323,
+      1.2979497354497354
+    ],
+    "pix": [
+      406,
+      253
+    ],
+    "inputSHA256": "1f0421443e049ddd3a5b90a57785fafe18bc02f3a93ca69e4f30307c27142e9e",
+    "clockwise": 90,
+    "size": [
+      253,
+      406
+    ]
+  },
+  "G.png": {
+    "render": [
+      2012,
+      3925
+    ],
+    "book": "SSID-12923467_殷虛書契續編_卷3.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf",
+    "page": 43,
+    "box": [
+      967,
+      2330,
+      1401,
+      2849
+    ],
+    "ref": "q3 p.43",
+    "pdf": "774f6293c4a760b066873bfe73e9b8c3ca06c43f922dafd5c08a71936d873e00",
+    "proof": "0c0f77ecdc5159d2b911cd596eb410bcee8c7f7ef7631985da1b1ffed561938f",
+    "inputSHA256": "5fbe08f2c976137396355b0f042936829d4c894eb8dc6cd9fb6c37a6255ea07e",
+    "clockwise": 270,
+    "size": [
+      519,
+      434
+    ]
+  },
+  "H.png": {
+    "render": [
+      2012,
+      3925
+    ],
+    "book": "SSID-12923467_殷虛書契續編_卷3.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf",
+    "page": 65,
+    "box": [
+      1115,
+      1600,
+      1356,
+      1894
+    ],
+    "ref": "q3 p.65",
+    "pdf": "774f6293c4a760b066873bfe73e9b8c3ca06c43f922dafd5c08a71936d873e00",
+    "proof": "0340fc5739b8304430f070aef92ccd3de1682303e1212a00645d6e76c36a358e",
+    "inputSHA256": "34b4b954908af8cdd34ff20d46add371c5d2b0343b55bc47e836b865d78afe7f",
+    "clockwise": 180,
+    "size": [
+      241,
+      294
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/comm-fracture-join-001"
+version = "0.2.0"
+description = "Lower fracture and column continuation"
+keywords = ["oracle-bone", "epigraphy", "collation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+audio_removed = true
+face_policy = "strict_zero_face"
+image_count = 9
+image_resolution = "221x249, 407x290, 375x279, 460x576, 425x281, 377x602, 253x406, 519x434, 241x294"
+source_platform = "Wikimedia Commons"
+source_id = "Xu 3.32, 3.21, 6.4 / Heji 36930 / HeBu 12656"
+source_license = "Public Domain Mark 1.0 (Commons PD-scan and PD-old; see NOTICE)"
+reward_rule = "Binary full exact match of all typed fields and exact key set. No duplicate keys."
+
+[agent]
+timeout_sec = 2400
+[environment]
+build_timeout_sec = 900
+cpus = 3
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"

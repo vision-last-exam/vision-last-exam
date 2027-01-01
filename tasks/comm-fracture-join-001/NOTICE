@@ -1,0 +1,26 @@
+Historical oracle-bone impressions from Luo Zhenyu (ed.), 殷虛書契續編
+(Yin Xu Shu Qi Xu Bian), 1933, vols. 3 and 6. Digitized facsimiles
+hosted by Wikimedia Commons, PD-scan / PD-old, Public Domain Mark 1.0.
+https://creativecommons.org/publicdomain/mark/1.0/
+
+The mark describes a status assessment and grants no license. We rely on
+the antiquity of the inscriptions and the faithful documentary character
+of these individual ink impressions and their mechanical reproduction.
+This assessment is limited to the isolated rubbings. No modern artifact
+photograph, reconstruction plate, editorial commentary or page layout
+is included. For the published reconstruction see authoring/README.md.
+
+All nine assets are grayscale crops of individual impressions, stored as
+PNG after a JPEG intermediate. Numbers below are one-based PDF pages.
+Rotations are the clockwise transformations applied to the source crops.
+See authoring/plates.json for the exact crop rectangles, sizes and hashes.
+
+X.png | 续 3.32.5 | https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf#page=65 | clockwise 0
+A.png | q6 p.9 | https://commons.wikimedia.org/wiki/File:SSID-12923470_殷虛書契續編_卷6.pdf#page=9 | clockwise 180
+B.png | q3 p.65 | https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf#page=65 | clockwise 90
+C.png | 续 6.4.1 | https://commons.wikimedia.org/wiki/File:SSID-12923470_殷虛書契續編_卷6.pdf#page=9 | clockwise 0
+D.png | q3 p.43 | https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf#page=43 | clockwise 270
+E.png | 续 3.21.1 | https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf#page=43 | clockwise 270
+F.png | 续 6.4.2 | https://commons.wikimedia.org/wiki/File:SSID-12923470_殷虛書契續編_卷6.pdf#page=9 | clockwise 90
+G.png | q3 p.43 | https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf#page=43 | clockwise 270
+H.png | q3 p.65 | https://commons.wikimedia.org/wiki/File:SSID-12923467_殷虛書契續編_卷3.pdf#page=65 | clockwise 180
