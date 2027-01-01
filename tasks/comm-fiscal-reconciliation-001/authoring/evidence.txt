@@ -1,0 +1,9 @@
+Independent readings {'income': [37814052, -21088, 160], 'debt': [-96, -51000, 0], 'conversion': -4100102, 'closing': -96}
+first Hungarian thousands omitted income[1] would be -20088
+second Hungarian group 39 read as 29 income[1] would be -11088
+combined Hungarian 19 read as 39 income[1] would be -41088
+Substitute full intermediate balance, debt[0] and closing would each be zero.
+Treat the detached 2 in the gold balance as 2,000, conversion would be -4509692
+Use reconstructed Hungarian remnant instead of stated, conversion would be -14555102
+Suppress Rhenish gold in the opening of the verso, debt[2] would be -164
+Read an unnumbered penny sign at the second rate as a further penny, conversion would be -4100188
