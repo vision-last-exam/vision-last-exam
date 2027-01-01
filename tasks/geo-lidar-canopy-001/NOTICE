@@ -1,0 +1,40 @@
+Dataset Attribution and License Notice for `geo-lidar-canopy-001`
+
+Source Datasets:
+  1. USGS 3D Elevation Program (3DEP) Airborne LiDAR Bare-Earth Digital Terrain Model (2 m)
+     Collection: `3dep-lidar-dtm` (PA_Northcentral_B3_2019 / PA_Northcentral_B2_2019)
+     Provider: U.S. Geological Survey (USGS) via Microsoft Planetary Computer STAC
+     URL: https://planetarycomputer.microsoft.com/dataset/3dep-lidar-dtm
+     License: Public Domain (US Federal Government Work, 17 U.S.C. § 105).
+
+  2. USDA National Agriculture Imagery Program (NAIP) 4-Band Aerial Orthophotography (0.6 m)
+     Collection: `naip` (Pennsylvania 2022 peak-summer acquisition, 2022-06-25 / 2022-07-03)
+     Provider: U.S. Department of Agriculture, Farm Production and Conservation (FPAC-BC)
+     via Microsoft Planetary Computer STAC
+     URL: https://planetarycomputer.microsoft.com/dataset/naip
+     License: Public Domain (US Federal Government Work, 17 U.S.C. § 105).
+
+Privacy & Face Policy:
+  Uninhabited state forest terrain imagery (Appalachian Plateau deep valleys, Northcentral
+  Pennsylvania, >= 95% peak-summer forest canopy cover, zero buildings or human subjects).
+  Contains zero human faces, personally identifiable information, or audio
+  (`strict_zero_face`, `audio_removed = true`).
+
+Derivative Processing:
+  From 20 strictly non-overlapping forested valley sites (minimum pairwise center-to-center
+  distance >= 1.59 km, yielding >= 700 m empty buffer between adjacent 866 m discs; zero
+  DTM nodata, zero residential structures or open agricultural grids) extracted in UTM
+  Zone 17N (EPSG:32617) from co-registered 2 m USGS 3DEP bare-earth LiDAR DTMs and
+  peak-summer USDA NAIP aerial orthophotos, this task selects 16 same-day sites
+  (all NAIP tiles acquired 2022-06-25) and generates:
+  (1) 16 shuffled circular `240 x 240` RGB NAIP canopy discs (~3.80 m/px nominal with
+      independent +/-8% scale jitter, uniform random continuous azimuth rotation eliminating
+      any fixed sun-direction prior, isotropic anti-aliasing and subtle additive noise from
+      a separate unseeded OS-entropy dither RNG to eliminate resampling spectral signatures),
+  (2) 16 independently shuffled circular `132 x 132` RGB bare-earth LiDAR isotropic
+      Chiba-style Red Relief Image Map (RRIM) sub-ROIs (combining rotation- and
+      reflection-invariant multi-scale Topographic Position Index and unsigned slope
+      magnitude, with zero directional hillshade, random interior off-center placement,
+      balanced 8/8 chirality flips, uniform continuous rotation, independent +/-8% relative
+      scale jitter, and separate unseeded OS-entropy dither),
+  all stored as metadata-stripped PNG files.
