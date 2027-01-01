@@ -1,0 +1,68 @@
+audit fifo 172 106.01819 129.45843 273.037 145
+audit perfect_endpoints 172 104.62542 127.99279 262.724 143
+audit top_rims 172 201.86928 270.98774 772.008 152
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1408.02960451098 shared 7.0
+audit nominal 172 3.54072 8.86999 44.901 9
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 76 cost 1245.0177362367695 shared 6.111111111111111
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1245.269328034693 shared 7.0
+audit low_curve 172 3.54072 8.86999 44.901 9
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 195 cost 1610.8819952372157 shared 7.5
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1611.16200356241 shared 6.0
+audit high_curve 172 3.62211 8.9175 44.901 9
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1404.4800471217893 shared 8.0
+audit low_share 172 3.54072 8.86999 44.901 9
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 12 cost 1412.6991237460404 shared 3.0
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1413.0857604680602 shared 4.0
+audit high_share 172 3.62211 8.9175 44.901 9
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 547.6190988487298 shared 4.0
+audit no_curve 172 13.15457 24.92203 110.846 39
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 175 cost 901.836920615738 shared 3.2857142857142856
+program (66794, 97634) (22225, 119859)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 904.0281535289125 shared 6.0
+audit no_rim_score 172 4.23863 9.71253 69.001 10
+program (93888, 171414) (27772, 199186)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 76 cost 1378.3284424651577 shared 5.111111111111111
+program (93888, 171414) (27772, 199186)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1379.4721761794272 shared 7.0
+audit loose 172 9.59214 19.90405 93.202 29
+program (45895, 55465) (16929, 72394)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 76 cost 1436.5676416213246 shared 9.11111111111111
+program (45895, 55465) (16929, 72394)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1437.7113753355957 shared 10.99999999999999
+audit tight 172 9.21835 18.8016 93.202 31
+program (71090, 109662) (22982, 132644)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1261.119453294161 shared 7.0
+audit r9.75 172 5.2896 11.81136 69.001 12
+program (62610, 86854) (21443, 108297)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 144 cost 1590.1793023303835 shared 4.166666666666666
+program (62610, 86854) (21443, 108297)
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+fractional 0 cost 1591.1760486001674 shared 7.0
+audit r10.25 172 11.07335 19.88132 93.202 36
