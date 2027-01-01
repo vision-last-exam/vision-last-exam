@@ -1,0 +1,109 @@
+sort bytes 1 HGID 0
+sort bytes -1 FBEA 2
+sort outline 1 EDAI 0
+sort outline -1 FBHG 4
+sort mean 1 FBHG 4
+sort mean -1 IDEC 0
+sort total 1 FHBG 2
+sort total -1 ICDA 0
+sort top 1 FGBH 1
+sort top -1 ICDA 0
+sort topmax 1 FBHG 4
+sort topmax -1 DCIA 0
+sort median 1 FBHG 4
+sort median -1 DEIC 0
+sort sd 1 IHDC 0
+sort sd -1 GFBE 0
+sort rough 1 HGID 0
+sort rough -1 FBEA 2
+sort rms 1 BGIC 0
+sort rms -1 EDAH 0
+sort tip 1 BFHG 2
+sort tip -1 EADI 0
+sort scatter 1 FBHG 4
+sort scatter -1 EIAC 0
+sort step 1 BCDI 0
+sort step -1 FGAH 1
+source order without registration, L1 1866.23
+A height -6.245 fit error 0.0032 remaining [113.074  96.852]
+B height -3.52 fit error 0.0035 remaining [377.232 347.591]
+C height -6.309 fit error 0.0032 remaining [111.251  95.366]
+D height -6.34 fit error 0.0036 remaining [109.125  93.137]
+E height -6.24 fit error 0.0037 remaining [111.881  95.807]
+F height -0.797 fit error 0.0038 remaining [733.116 627.528]
+G height -4.015 fit error 0.0038 remaining [291.738 278.436]
+H height -3.62 fit error 0.0036 remaining [357.949 342.58 ]
+I height -6.259 fit error 0.0032 remaining [114.951  98.641]
+start height 0.0 fit error 0.0 remaining [832.605 649.477]
+test 0 0.2 FBHG 74.325 spall 26.097 reverse 0.0
+test 0 0.35 FBHG 74.325 spall 16.562 reverse 0.0
+test 0 0.5 FBHG 74.325 spall 12.528 reverse 0.0
+first six of 3024 [(0, 'FBHG'), (2385, 'FHBG'), (25468, 'FBHA'), (25468, 'FBHC'), (25468, 'FBHI'), (25471, 'FBHE')]
+A height -6.238 fit error 0.0033 remaining [113.627  97.284]
+B height -3.521 fit error 0.0033 remaining [377.    347.327]
+C height -6.302 fit error 0.0033 remaining [111.689  95.8  ]
+D height -6.339 fit error 0.0038 remaining [109.15   93.137]
+E height -6.234 fit error 0.0038 remaining [112.16   96.155]
+F height -0.799 fit error 0.0038 remaining [732.618 627.193]
+G height -4.005 fit error 0.0038 remaining [292.646 279.359]
+H height -3.629 fit error 0.0035 remaining [356.664 341.525]
+I height -6.249 fit error 0.0032 remaining [115.642  99.32 ]
+start height 0.0 fit error 0.0 remaining [832.839 649.604]
+test 1 0.2 FBHG 80.665 spall 26.94 reverse 0.0
+test 1 0.35 FBHG 80.665 spall 16.94 reverse 0.0
+test 1 0.5 FBHG 80.665 spall 12.9 reverse 0.0
+A height -6.248 fit error 0.0031 remaining [112.964  96.622]
+B height -3.516 fit error 0.0035 remaining [377.826 347.888]
+C height -6.309 fit error 0.0033 remaining [111.251  95.391]
+D height -6.334 fit error 0.0038 remaining [109.553  93.483]
+E height -6.239 fit error 0.0038 remaining [111.838  95.852]
+F height -0.797 fit error 0.0037 remaining [733.077 627.597]
+G height -4.011 fit error 0.0039 remaining [292.015 278.629]
+H height -3.61 fit error 0.004 remaining [359.404 343.78 ]
+I height -6.263 fit error 0.0032 remaining [114.714  98.405]
+start height 0.0 fit error 0.0 remaining [832.839 649.604]
+test 2 0.2 FBHG 71.101 spall 25.08 reverse 0.0
+test 2 0.35 FBHG 71.101 spall 16.33 reverse 0.0
+test 2 0.5 FBHG 71.101 spall 12.34 reverse 0.0
+A height -6.241 fit error 0.0032 remaining [113.411  97.151]
+B height -3.523 fit error 0.0033 remaining [376.867 347.303]
+C height -6.306 fit error 0.0033 remaining [111.434  95.542]
+D height -6.34 fit error 0.0037 remaining [109.08   93.111]
+E height -6.235 fit error 0.0038 remaining [112.211  96.127]
+F height -0.798 fit error 0.0037 remaining [732.837 627.285]
+G height -4.009 fit error 0.0038 remaining [292.44  279.067]
+H height -3.627 fit error 0.0035 remaining [356.883 341.788]
+I height -6.252 fit error 0.0031 remaining [115.425  99.098]
+start height 0.0 fit error 0.0 remaining [832.605 649.477]
+test 3 0.2 FBHG 78.427 spall 26.75 reverse 0.0
+test 3 0.35 FBHG 78.427 spall 16.799 reverse 0.0
+test 3 0.5 FBHG 78.427 spall 12.611 reverse 0.0
+A height -6.246 fit error 0.0032 remaining [113.038  96.746]
+B height -3.519 fit error 0.0034 remaining [377.371 347.613]
+C height -6.31 fit error 0.0031 remaining [111.199  95.333]
+D height -6.337 fit error 0.0037 remaining [109.22   93.285]
+E height -6.24 fit error 0.0037 remaining [111.776  95.783]
+F height -0.797 fit error 0.0038 remaining [733.039 627.53 ]
+G height -4.013 fit error 0.0038 remaining [291.827 278.56 ]
+H height -3.617 fit error 0.0036 remaining [358.434 342.954]
+I height -6.261 fit error 0.0032 remaining [114.809  98.488]
+start height 0.0 fit error 0.0 remaining [832.839 649.604]
+test 4 0.2 FBHG 73.306 spall 25.49 reverse 0.0
+test 4 0.35 FBHG 73.306 spall 16.58 reverse 0.0
+test 4 0.5 FBHG 73.306 spall 12.49 reverse 0.0
+A height -6.235 fit error 0.0033 remaining [113.885  97.491]
+B height -3.522 fit error 0.0035 remaining [376.917 347.227]
+C height -6.297 fit error 0.0035 remaining [112.033  96.119]
+D height -6.338 fit error 0.004 remaining [109.237  93.191]
+E height -6.231 fit error 0.0039 remaining [112.384  96.371]
+F height -0.804 fit error 0.0037 remaining [731.691 626.673]
+G height -3.999 fit error 0.0038 remaining [293.465 280.065]
+H height -3.632 fit error 0.0034 remaining [356.375 341.26 ]
+I height -6.244 fit error 0.0032 remaining [115.954  99.686]
+start height 0.0 fit error 0.0 remaining [832.839 649.604]
+test 5 0.2 FBHG 84.742 spall 27.15 reverse 0.0
+test 5 0.35 FBHG 84.742 spall 17.05 reverse 0.0
+test 5 0.5 FBHG 84.742 spall 12.97 reverse 0.0
+shift test [  0.272  35.632  76.735  83.029 108.944]
+max difference per stage from shifts [ 0.    16.316 12.806 12.842 11.164  6.862  6.912  6.987  6.734  6.881]
+calibration [[0.015, 0.011], [-0.014, 0.047], [-0.007, -0.016], [0.022, -0.002], [-0.018, 0.004], [-0.011, -0.026], [-0.001, -0.018], [-0.005, -0.008], [0.015, -0.007], [-0.006, -0.008]]
