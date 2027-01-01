@@ -73,5 +73,9 @@ All **1,401** reproducible attacks in `authoring/classical_cv_results.json` use 
 - `authoring/test_verifier.py`: `83/83` PASSED (includes `mid_21`/`ihc_21` OOB checks).
 - `ty check --python /Volumes/SSD/tmp/vle_task5/venv/bin/python tasks/med-histology-stack-001/`: `All checks passed!` (`0` diagnostics).
 - PNG chunks: `45/45` strictly `{IHDR, IDAT, IEND}`; `exiftool`: `0` non-filesystem metadata tags.
-- **Harbor Docker (`oracle` / `nop`):** Queued behind `mac-compute-budget` (`task-1272`).
-- **Frontier VLM evaluation (`GPT-6.3 Astra (xhigh)`):** Queued for Phase 2 immediately after Harbor `oracle=1.0 / nop=0.0` and Round-4 Pre-Astra blind review sign-off; not yet run.
+- **Harbor Docker (`oracle` / `nop`):** PASSED — `ORACLE=1` (15s), `NOP=0` (12s), `0` exceptions.
+- **Frontier VLM evaluation (`GPT-6.3 Astra`, `xhigh`, airgapped Harbor `codex` harness, `web_search = 0`, `authoring/` excluded, 1-run stop-loss):**
+  - **Outcome:** `reward = 0` (`valid = true`, verifier `error = null`; agent hit `AgentTimeoutError` at the `5400s` wall-clock cap while still refining a valid `/workspace/answer.json` it wrote at line `1318` and updated at line `1589` of `1606` `codex.txt` events).
+  - **Per-item breakdown:** `mid_pair = 3/5 (60.0%)`, `mid_joint = 3/5 (60.0%)` (correct chirality and `0.4–2.7 deg` angular error on 3 of 5 intermediate regions; missed 2 of 5), `ihc_pair = 0/5 (0.0%)`, `ihc_joint = 0/5 (0.0%)`, `full_stack = 0/5 (0.0%)`.
+  - **Compute & strategy:** `122` shell/Python commands, `83` rendered visual overlay images, `36,908,853` input tokens (`36,660,731` cached), `90,776` output tokens, `$20.28` USD. Zero harness, permission, network, or schema errors; genuine cross-stain visual/correspondence failure on the tightened `260 um` 20-tile pools.
+- **Round-4 Pre-Astra Blind Review:** `PRE_ASTRA_VERDICT: [READY_FOR_ASTRA]` (`0 / 7,241` combined classical-CV, `MS5`, ensemble, reverse `ref->ihc->mid` [max `3/5`, `0` near-misses], `20x20`, and prefilter solves; independent 36-setting mirror audit `MAX_ABS_DIFF = 0.000000`).
