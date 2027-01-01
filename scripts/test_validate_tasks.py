@@ -100,6 +100,31 @@ timeout_sec = 120
 
 
 class ValidateTasksTests(unittest.TestCase):
+    def test_invalid_section_shapes_report_errors(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            task = populate_valid_task(Path(td))
+            config = task / "task.toml"
+            original = config.read_text(encoding="utf-8")
+            for section in ("task", "metadata", "agent", "environment", "verifier"):
+                with self.subTest(section=section):
+                    config.write_text(original.replace(f"[{section}]", f"[[{section}]]"), encoding="utf-8")
+                    errors, _ = vt.validate_task(task, {}, {}, {}, check_media=False)
+                    self.assertIn(f"[{section}] must be a TOML table", errors)
+
+    def test_container_values_in_enum_fields_report_errors(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            task = populate_valid_task(Path(td))
+            config = task / "task.toml"
+            original = config.read_text(encoding="utf-8")
+            for key in ("capability", "modality", "face_policy", "environment_mode"):
+                with self.subTest(key=key):
+                    lines = [line for line in original.splitlines() if not line.startswith(key + " =")]
+                    section = "[verifier]" if key == "environment_mode" else "[metadata]"
+                    lines.insert(lines.index(section) + 1, f"{key} = []")
+                    config.write_text("\n".join(lines), encoding="utf-8")
+                    errors, _ = vt.validate_task(task, {}, {}, {}, check_media=False)
+                    self.assertTrue(any(f"{section}.{key}" in e for e in errors), errors)
+
     def test_valid_harbor_task_with_authoring_passes(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             t = populate_valid_task(Path(td))
