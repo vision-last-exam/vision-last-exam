@@ -1,0 +1,713 @@
+{
+  "task_id": "geo-seismic-fence-001",
+  "source_dataset": "Parihaka-3D (Taranaki Basin, New Zealand)",
+  "raw_authority": "New Zealand Petroleum & Minerals (NZP&M), Crown Copyright open reproduction with attribution (https://www.nzpam.govt.nz/copyright/)",
+  "processed_redistribution": "HuggingFace Surojit-Utah/adasemseg-seismic-facies-datasets (CC-BY-4.0, unlabeled amplitude array parihaka_facies_train_images.npy only; no facies labels used), Saha & Whitaker IEEE TGRS 2025 (arXiv:2501.16760)",
+  "raw_npy_sha256": "7c21227761bbcd95183eb6dac01b46e65f3d508f4f7a5fc7b249f78239f99929",
+  "volume_shape": [
+    590,
+    782,
+    1006
+  ],
+  "parameters": {
+    "t0": 100,
+    "coarse_grid_stride_xy": 128,
+    "block_size_xy": 96,
+    "cell_center_offset_xy": 16,
+    "block_size_t": 128,
+    "target_depth_local_tm": 64,
+    "target_depth_global": 164,
+    "blind_margin_G": 20,
+    "interior_slice_size": 56,
+    "decoy_depth_shift_dt": 28,
+    "checkerboard_parity": 0,
+    "max_clip_frac": 0.25,
+    "min_std": 10.0,
+    "shuffle_seed": 20261231
+  },
+  "panel_boxes_xy": {
+    "N": [
+      24,
+      52,
+      96,
+      128
+    ],
+    "S": [
+      168,
+      52,
+      96,
+      128
+    ],
+    "W": [
+      24,
+      248,
+      96,
+      128
+    ],
+    "E": [
+      168,
+      248,
+      96,
+      128
+    ]
+  },
+  "canvas_wh": [
+    288,
+    400
+  ],
+  "dropped_blocks": [],
+  "fences": [
+    {
+      "fence_id": "fence_01",
+      "block": {
+        "grid": [
+          0,
+          2
+        ],
+        "cell_origin_xy": [
+          0,
+          256
+        ],
+        "origin_xy": [
+          16,
+          272
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1473,
+        "std": 75.64
+      },
+      "wall_mean": 128.182,
+      "wall_std": 74.171,
+      "decoy_shift": 28,
+      "png_sha256": "d6fc1df5a8f5292a30ee9d3dc6dce3c3a303a249ade4afdee29f1454d4a7b666"
+    },
+    {
+      "fence_id": "fence_02",
+      "block": {
+        "grid": [
+          2,
+          4
+        ],
+        "cell_origin_xy": [
+          256,
+          512
+        ],
+        "origin_xy": [
+          272,
+          528
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.0883,
+        "std": 65.34
+      },
+      "wall_mean": 126.657,
+      "wall_std": 66.207,
+      "decoy_shift": -28,
+      "png_sha256": "dab0ccc101ed0ebfc99def68bbcc8f980f8d56da086c4569a33336692859807c"
+    },
+    {
+      "fence_id": "fence_03",
+      "block": {
+        "grid": [
+          0,
+          4
+        ],
+        "cell_origin_xy": [
+          0,
+          512
+        ],
+        "origin_xy": [
+          16,
+          528
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1135,
+        "std": 72.05
+      },
+      "wall_mean": 128.171,
+      "wall_std": 71.925,
+      "decoy_shift": 28,
+      "png_sha256": "d72b9c9bd9a0bb0b5a51c876ead1e927ba6b16d5a0ad8f3fd8dc0f1df08ab11b"
+    },
+    {
+      "fence_id": "fence_04",
+      "block": {
+        "grid": [
+          2,
+          0
+        ],
+        "cell_origin_xy": [
+          256,
+          0
+        ],
+        "origin_xy": [
+          272,
+          16
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1301,
+        "std": 73.64
+      },
+      "wall_mean": 127.051,
+      "wall_std": 75.365,
+      "decoy_shift": 28,
+      "png_sha256": "8f0e9a98f86b27ca50e0c6cce017cfdf1fe59e6c7565fd5e0d3437c9eb9d830b"
+    },
+    {
+      "fence_id": "fence_05",
+      "block": {
+        "grid": [
+          2,
+          2
+        ],
+        "cell_origin_xy": [
+          256,
+          256
+        ],
+        "origin_xy": [
+          272,
+          272
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1082,
+        "std": 69.68
+      },
+      "wall_mean": 127.628,
+      "wall_std": 68.823,
+      "decoy_shift": -28,
+      "png_sha256": "c02039ce4e08e629f0ca2df43cccc159a91eb9bc01553263388a4415f585c9a0"
+    },
+    {
+      "fence_id": "fence_06",
+      "block": {
+        "grid": [
+          1,
+          5
+        ],
+        "cell_origin_xy": [
+          128,
+          640
+        ],
+        "origin_xy": [
+          144,
+          656
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1224,
+        "std": 72.9
+      },
+      "wall_mean": 127.398,
+      "wall_std": 73.302,
+      "decoy_shift": -28,
+      "png_sha256": "5c4f5940016ca4cc903e10f27560c6fe94ccabbbbb3c266f9849170a0afcd4dc"
+    },
+    {
+      "fence_id": "fence_07",
+      "block": {
+        "grid": [
+          1,
+          3
+        ],
+        "cell_origin_xy": [
+          128,
+          384
+        ],
+        "origin_xy": [
+          144,
+          400
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1211,
+        "std": 71.6
+      },
+      "wall_mean": 127.167,
+      "wall_std": 74.827,
+      "decoy_shift": -28,
+      "png_sha256": "342af6a41f8bda7f4241ebc3fc87555b8df62237252a8fa735f6fb97409dcc24"
+    },
+    {
+      "fence_id": "fence_08",
+      "block": {
+        "grid": [
+          3,
+          1
+        ],
+        "cell_origin_xy": [
+          384,
+          128
+        ],
+        "origin_xy": [
+          400,
+          144
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1374,
+        "std": 71.72
+      },
+      "wall_mean": 126.63,
+      "wall_std": 68.988,
+      "decoy_shift": -28,
+      "png_sha256": "f0fddb1573f4caadfb720ab2e7ef1142d3c7cb2fac1f9372fa9535739d517af7"
+    },
+    {
+      "fence_id": "fence_09",
+      "block": {
+        "grid": [
+          0,
+          0
+        ],
+        "cell_origin_xy": [
+          0,
+          0
+        ],
+        "origin_xy": [
+          16,
+          16
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.183,
+        "std": 80.0
+      },
+      "wall_mean": 128.592,
+      "wall_std": 79.376,
+      "decoy_shift": -28,
+      "png_sha256": "acc3bfcd2331e2cf415096cdad6fd85a0b0eb8c7277c8c3fa46ed8e7b4eed292"
+    },
+    {
+      "fence_id": "fence_10",
+      "block": {
+        "grid": [
+          3,
+          5
+        ],
+        "cell_origin_xy": [
+          384,
+          640
+        ],
+        "origin_xy": [
+          400,
+          656
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.1362,
+        "std": 73.84
+      },
+      "wall_mean": 127.002,
+      "wall_std": 74.655,
+      "decoy_shift": 28,
+      "png_sha256": "9609ebd5e98ad170677f31aa81f84d0772695180998e9e49566c1e4d6246e066"
+    },
+    {
+      "fence_id": "fence_11",
+      "block": {
+        "grid": [
+          1,
+          1
+        ],
+        "cell_origin_xy": [
+          128,
+          128
+        ],
+        "origin_xy": [
+          144,
+          144
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.2006,
+        "std": 82.86
+      },
+      "wall_mean": 127.38,
+      "wall_std": 81.246,
+      "decoy_shift": 28,
+      "png_sha256": "951f5c817c7f2164670cfdb4c5ad1bd0a2daf238c35ccbb4f2f9dcd1f279816c"
+    },
+    {
+      "fence_id": "fence_12",
+      "block": {
+        "grid": [
+          3,
+          3
+        ],
+        "cell_origin_xy": [
+          384,
+          384
+        ],
+        "origin_xy": [
+          400,
+          400
+        ],
+        "t_range": [
+          100,
+          228
+        ],
+        "clip_frac": 0.0348,
+        "std": 57.33
+      },
+      "wall_mean": 126.938,
+      "wall_std": 59.03,
+      "decoy_shift": -28,
+      "png_sha256": "5d6caed5c6b671bb469abe57e8bea1d3be60a5173f7281048015dfc5cefb7ebc"
+    }
+  ],
+  "candidates": [
+    {
+      "slice_id": "slice_A",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_11",
+      "depth_local": 92,
+      "depth_global": 192,
+      "raw_clip_frac": 0.067,
+      "origin_xy": [
+        144,
+        144
+      ],
+      "png_sha256": "1d1e6c8375acd48d34c3dba585d6d5fc1c303b580c01f00f2331a190c1bc4351"
+    },
+    {
+      "slice_id": "slice_B",
+      "kind": "true",
+      "owner_fence": "fence_08",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.3485,
+      "origin_xy": [
+        400,
+        144
+      ],
+      "png_sha256": "4495f6584c3f24b3fd6ee3f414e3cde68eaf39c9d70e2ca5745b78c9c86a9e2f"
+    },
+    {
+      "slice_id": "slice_C",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_08",
+      "depth_local": 36,
+      "depth_global": 136,
+      "raw_clip_frac": 0.1154,
+      "origin_xy": [
+        400,
+        144
+      ],
+      "png_sha256": "98d0a756a6db0d0bf0d08251430ed99fc684fe1eb006377d7c7cbf1e1af337fe"
+    },
+    {
+      "slice_id": "slice_D",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_01",
+      "depth_local": 92,
+      "depth_global": 192,
+      "raw_clip_frac": 0.1958,
+      "origin_xy": [
+        16,
+        272
+      ],
+      "png_sha256": "8414661522108d2e10f267479fb352512d17119db1855942d25b33a3ec142433"
+    },
+    {
+      "slice_id": "slice_E",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_10",
+      "depth_local": 92,
+      "depth_global": 192,
+      "raw_clip_frac": 0.5717,
+      "origin_xy": [
+        400,
+        656
+      ],
+      "png_sha256": "f41035e0d0eda537090c5f458542c6c3164097b87aef012a10d50efda87aefa8"
+    },
+    {
+      "slice_id": "slice_F",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_02",
+      "depth_local": 36,
+      "depth_global": 136,
+      "raw_clip_frac": 0.0533,
+      "origin_xy": [
+        272,
+        528
+      ],
+      "png_sha256": "d16e1f85ef51ecac6ae5d91860793d84a3205c356dec953d62b9291b51dd27be"
+    },
+    {
+      "slice_id": "slice_G",
+      "kind": "true",
+      "owner_fence": "fence_07",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.2691,
+      "origin_xy": [
+        144,
+        400
+      ],
+      "png_sha256": "b44be845a71f5401c4eadf5caaa6a4f1ea2cc5e33dd1b6dec678279c0189c67f"
+    },
+    {
+      "slice_id": "slice_H",
+      "kind": "true",
+      "owner_fence": "fence_12",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.0,
+      "origin_xy": [
+        400,
+        400
+      ],
+      "png_sha256": "a0ea8c81dabc9e9695bf033f3ec21f16e31acbf7c5e47eaeb4f4b871b84b12db"
+    },
+    {
+      "slice_id": "slice_I",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_07",
+      "depth_local": 36,
+      "depth_global": 136,
+      "raw_clip_frac": 0.0,
+      "origin_xy": [
+        144,
+        400
+      ],
+      "png_sha256": "4e6493e5b88352e1b60e9d72d7b6444b3bec1fe016021bf5a59c03682326293d"
+    },
+    {
+      "slice_id": "slice_J",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_03",
+      "depth_local": 92,
+      "depth_global": 192,
+      "raw_clip_frac": 0.0657,
+      "origin_xy": [
+        16,
+        528
+      ],
+      "png_sha256": "26f856fda99ab5f2a0847fc6a0a6549e13fd352edc7d621538d8d755f7db7dc2"
+    },
+    {
+      "slice_id": "slice_K",
+      "kind": "true",
+      "owner_fence": "fence_06",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.1757,
+      "origin_xy": [
+        144,
+        656
+      ],
+      "png_sha256": "cf8a48d7eed733e058bc80021a63ac882e3fe788515d51d74d35002577282828"
+    },
+    {
+      "slice_id": "slice_L",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_05",
+      "depth_local": 36,
+      "depth_global": 136,
+      "raw_clip_frac": 0.0,
+      "origin_xy": [
+        272,
+        272
+      ],
+      "png_sha256": "4fbe187b39377a9b2ab3a984f3686c5efbf3a685a993e870ddfb2dbe2a70cf46"
+    },
+    {
+      "slice_id": "slice_M",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_06",
+      "depth_local": 36,
+      "depth_global": 136,
+      "raw_clip_frac": 0.0201,
+      "origin_xy": [
+        144,
+        656
+      ],
+      "png_sha256": "114b5a3177df4b45e7ee83e37830b176fd0b426207caaf39cbb0706ed275ba4d"
+    },
+    {
+      "slice_id": "slice_N",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_12",
+      "depth_local": 36,
+      "depth_global": 136,
+      "raw_clip_frac": 0.0029,
+      "origin_xy": [
+        400,
+        400
+      ],
+      "png_sha256": "d152ca1d2e6a635f549827456cfad8e82ef1c106eaf29e2a68cbd2c1e781a42d"
+    },
+    {
+      "slice_id": "slice_O",
+      "kind": "true",
+      "owner_fence": "fence_11",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.3084,
+      "origin_xy": [
+        144,
+        144
+      ],
+      "png_sha256": "8945fb567adf8364058f1c5cb04cced85bb03bd01aa866ff9858b6fe120879ad"
+    },
+    {
+      "slice_id": "slice_P",
+      "kind": "true",
+      "owner_fence": "fence_04",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.037,
+      "origin_xy": [
+        272,
+        16
+      ],
+      "png_sha256": "ddc39a326c3730ecd91f0d81e494e43ded4c82b18326dfa9dd9c0b6b102c21d3"
+    },
+    {
+      "slice_id": "slice_Q",
+      "kind": "true",
+      "owner_fence": "fence_02",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.0,
+      "origin_xy": [
+        272,
+        528
+      ],
+      "png_sha256": "69eef05661ffde586d0f55bddb2d7ffa68dda772b76f85e85f34e66fe1b57a09"
+    },
+    {
+      "slice_id": "slice_R",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_09",
+      "depth_local": 36,
+      "depth_global": 136,
+      "raw_clip_frac": 0.22,
+      "origin_xy": [
+        16,
+        16
+      ],
+      "png_sha256": "a3eb8c82e184b859616b109bad80c61a22ce8a3becc39d53193cfac5e9442feb"
+    },
+    {
+      "slice_id": "slice_S",
+      "kind": "true",
+      "owner_fence": "fence_05",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.0198,
+      "origin_xy": [
+        272,
+        272
+      ],
+      "png_sha256": "248e593bd8a8b123a2385dff79be6a27a6ab732a3b3d77a8c2b4634dbd6671cc"
+    },
+    {
+      "slice_id": "slice_T",
+      "kind": "true",
+      "owner_fence": "fence_03",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.2717,
+      "origin_xy": [
+        16,
+        528
+      ],
+      "png_sha256": "3d6821dabacb3f197204b644f1224561a0f7d6a930b81f594d49a62ce2d8cc33"
+    },
+    {
+      "slice_id": "slice_U",
+      "kind": "true",
+      "owner_fence": "fence_10",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.0,
+      "origin_xy": [
+        400,
+        656
+      ],
+      "png_sha256": "edc9009e3dfdae85b08149e5b5f263042bd1e4e1a458ceb96f39c9242037f60b"
+    },
+    {
+      "slice_id": "slice_V",
+      "kind": "true",
+      "owner_fence": "fence_09",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.082,
+      "origin_xy": [
+        16,
+        16
+      ],
+      "png_sha256": "0253796523193c6c2ec429b25028eb06fa78a7ec2234da4a45849856e857ebdc"
+    },
+    {
+      "slice_id": "slice_W",
+      "kind": "true",
+      "owner_fence": "fence_01",
+      "depth_local": 64,
+      "depth_global": 164,
+      "raw_clip_frac": 0.1008,
+      "origin_xy": [
+        16,
+        272
+      ],
+      "png_sha256": "ed7acacc7e1732602b1d3045caccadbbd7e631212f14f12e8beb2a3a81fb35c4"
+    },
+    {
+      "slice_id": "slice_X",
+      "kind": "off_depth_decoy",
+      "owner_fence": "fence_04",
+      "depth_local": 92,
+      "depth_global": 192,
+      "raw_clip_frac": 0.2554,
+      "origin_xy": [
+        272,
+        16
+      ],
+      "png_sha256": "11b8bdd9e6bcf995dc14ee303345fbb7a18454eeca66b0caba45e11cbca37075"
+    }
+  ],
+  "gt_mapping": {
+    "fence_01": "slice_W",
+    "fence_02": "slice_Q",
+    "fence_03": "slice_T",
+    "fence_04": "slice_P",
+    "fence_05": "slice_S",
+    "fence_06": "slice_K",
+    "fence_07": "slice_G",
+    "fence_08": "slice_B",
+    "fence_09": "slice_V",
+    "fence_10": "slice_U",
+    "fence_11": "slice_O",
+    "fence_12": "slice_H"
+  }
+}

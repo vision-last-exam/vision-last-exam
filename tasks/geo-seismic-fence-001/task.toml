@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/geo-seismic-fence-001"
+version = "1.0.0"
+description = "Injectively match 12 enclosing 4-wall 3D reflection seismic fence diagrams (Parihaka-3D, Taranaki Basin) to their true interior horizontal time-slices at depth t*=64 across a 20-voxel blind margin amid 12 same-block off-depth decoys."
+keywords = ["geophysics", "seismic", "3d-interpolation", "stratigraphy", "horizon-dip", "super-decoding", "multi-image"]
+
+[metadata]
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 36
+image_resolution = "288x400 (12 fence diagrams) and 56x56 (24 interior slices)"
+source_platform = "New Zealand Petroleum & Minerals (NZP&M) / HuggingFace Surojit-Utah/adasemseg-seismic-facies-datasets"
+source_id = "Parihaka-3D"
+source_license = "Crown Copyright Open Reproduction (NZP&M) / CC-BY-4.0 (AdaSemSeg processed volume)"
+reward_rule = "binary exact match across all 12 fence-to-slice mappings (1 iff all 12 match ground truth, 0 otherwise)"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 4096
+network_mode = "public"
+workdir = "/workspace"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
