@@ -1,0 +1,191 @@
+{
+  "doi": "10.5281/zenodo.17415840",
+  "archive": "Adhesively bonded composites joints data.zip",
+  "force_log": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/DCB_DC_300_1.txt",
+  "log_sha256": "2df5b0e431afedf54f5bb5c6aaf2b24a0cbd30e6eb1751e570ef374fe0787ac6",
+  "row_keys": {
+    "closed.png": {
+      "row": 22,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0022_0.tif",
+      "sha256": "2153497d37d4bc78e914da397f66082812c13d7f2e05d2487701c8dc6d8b148a"
+    },
+    "cal.png": {
+      "row": 118,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0118_0.tif",
+      "sha256": "a5ad2f904c3f6904e22ddddeb17db108bc3a049b359f778e8a4f86837bdc0b85"
+    },
+    "view01.png": {
+      "row": 166,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0166_0.tif",
+      "sha256": "45bb8a0425f8191ec4f07b54d3b5b3b8836b06bff9cef6cb06b48d16a3ebd0c0"
+    },
+    "view02.png": {
+      "row": 178,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0178_0.tif",
+      "sha256": "3fac2604bb57f95339cc124fa3e4e45db1d1f3be8a23bf4a1702ccc2ca979c08"
+    },
+    "view03.png": {
+      "row": 190,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0190_0.tif",
+      "sha256": "fd9002d993107f49e305daaae9a131acdc96ec56cdbe22a6be84401a3f132782"
+    },
+    "view04.png": {
+      "row": 202,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0202_0.tif",
+      "sha256": "e1e696d4d5bd82cc6e35a697abedbdd6eca57d0bda438b2636ac80f4892b09a4"
+    },
+    "view05.png": {
+      "row": 214,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0214_0.tif",
+      "sha256": "3c7b324fc4c2df07d6716a7d57067b0685adddce1f08c4ca9abbd91bea261749"
+    },
+    "view06.png": {
+      "row": 226,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0226_0.tif",
+      "sha256": "219c9e73161a13ebb04ea7d55e3ecf36ce08df3e07d053d3adb4ee4c0e51a760"
+    },
+    "view07.png": {
+      "row": 238,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0238_0.tif",
+      "sha256": "8e3e83c95a4f01ee19d58e09f0883f186e58d37e3455d71b080409db86096fec"
+    },
+    "view08.png": {
+      "row": 250,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0250_0.tif",
+      "sha256": "efbdc08c35443d73a75d34f7fd4f405897da1b1821b0f967aeb8ee7e61bed1e9"
+    },
+    "view09.png": {
+      "row": 262,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0262_0.tif",
+      "sha256": "9690d425a35c1de76d7c9e7855993e130b7c6894cc06a4568e9a20ecf29c5925"
+    },
+    "view10.png": {
+      "row": 274,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0274_0.tif",
+      "sha256": "c26a79b5fe67f5a0c64dd57cab42784e8b1b31ef630a5fb91bff666ce8e6ae71"
+    },
+    "view11.png": {
+      "row": 286,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0286_0.tif",
+      "sha256": "6c7007f760da494a75b7c8f7cb03fbf3fc20aa80012b6f826977b9ed4e6aff7c"
+    },
+    "view12.png": {
+      "row": 298,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0298_0.tif",
+      "sha256": "94c4029dbcad702ffc2a427ce672caf8557892207bbf7129152434856839ebe5"
+    },
+    "view13.png": {
+      "row": 310,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0310_0.tif",
+      "sha256": "1b0971fef5c4763e2d9da0920c56e818ffc39d540b296bdab82457f4001fe189"
+    },
+    "view14.png": {
+      "row": 322,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0322_0.tif",
+      "sha256": "a6e679ad2363913d46f06ec7876cadf73745d00d99f73e6a1b8881090041aaac"
+    },
+    "view15.png": {
+      "row": 334,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0334_0.tif",
+      "sha256": "3c4e97f0db82f3f688f47eb77e631151223b16e31e7d073d801569a2a183169a"
+    },
+    "view16.png": {
+      "row": 346,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0346_0.tif",
+      "sha256": "46b9dad1af26ac61c15921902266ceff463175eb461ecce33b105ebc823932bd"
+    },
+    "view17.png": {
+      "row": 358,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0358_0.tif",
+      "sha256": "bd23132ffb4767f16d17e95d06c234f793783a3025939875daf4a0f1bb6e2d66"
+    },
+    "view18.png": {
+      "row": 370,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0370_0.tif",
+      "sha256": "72d69e380ef6a59b75ab10701bdccd3176af0962fc909add8f3a766f7f6a77f1"
+    },
+    "view19.png": {
+      "row": 382,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0382_0.tif",
+      "sha256": "787de18120005bd1e451a530b10ebc47174f8238be4dfbeed454825e84fb5987"
+    },
+    "view20.png": {
+      "row": 394,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0394_0.tif",
+      "sha256": "750e05a09d9da691a572083d12a0fe01e42c10a4419e1a79044fc79e9bedc104"
+    },
+    "view21.png": {
+      "row": 406,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0406_0.tif",
+      "sha256": "e61987a961a31c90741baf1df5ad1df39ac05ffc71baded227a2996131aaf5fc"
+    },
+    "view22.png": {
+      "row": 418,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0418_0.tif",
+      "sha256": "871a1161a8947ef22e84ff3854554d4ccf4b34d891bdd5cf92709b5b841ff3c5"
+    },
+    "view23.png": {
+      "row": 430,
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0430_0.tif",
+      "sha256": "eed0517b02af808f2bc20de68cd385ee118f626c08e14b2b54da51caccd9550d"
+    }
+  },
+  "holdout": [
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0034_0.tif",
+      "row": 34,
+      "sha256": "2e8c3e8d7df6444e67d4dde48f08f1a749b4e60a29bd121d1fe16d481bb3d548"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0046_0.tif",
+      "row": 46,
+      "sha256": "118aacbe33b3b13e6191078b68007b837886d8c2fcf8f3bd16a68bd195536075"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0058_0.tif",
+      "row": 58,
+      "sha256": "c2de1fa1057eb3fd2549228262cb1b5e77ca0193982d5f61c78e7df72cf6c0c9"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0070_0.tif",
+      "row": 70,
+      "sha256": "8b3376f77e38e0a53f64df2891ce7db184518a87e240253fb71cc88e003cb92b"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0082_0.tif",
+      "row": 82,
+      "sha256": "29f50761bebc21b52a0a150c6932962e9f110fc3ad2ff431966e43597cb19eda"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0094_0.tif",
+      "row": 94,
+      "sha256": "065cd15be99756578410faeecaa88a2c205b539d3253171d9017c1398ddf70cc"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0106_0.tif",
+      "row": 106,
+      "sha256": "efeadb7062efd072ee763cfb92800c632d8d7168feea746589347cf9b739fc82"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0130_0.tif",
+      "row": 130,
+      "sha256": "db44e0c832048c4e9bd9963fe9433f3c59eb78ba6abe554fe90c1803a0fabce9"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0142_0.tif",
+      "row": 142,
+      "sha256": "9b356a2e7a57f0b047b9991ec129af47213b4cde2c097fd1a37edf7ef9bc6d69"
+    },
+    {
+      "member": "Adhesively bonded composites joints data/Film adhesive joints/Quasi-static/DCB_DC_300_1/Images DCB_DC_300_1/MANTA_1_5_2_0154_0.tif",
+      "row": 154,
+      "sha256": "7d8ee36f63df5635ffa19acd035b9a47a72f078c71358b12c53dab34478572f1"
+    }
+  ],
+  "crop_xywh": [
+    1700,
+    860,
+    384,
+    400
+  ]
+}

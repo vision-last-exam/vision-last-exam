@@ -1,0 +1,9 @@
+Automated crack propagation detection in adhesively bonded composite joints with Digital Image Correlation techniques
+Anastasios Vassilopoulos and Joseph Bernaert, EPFL
+https://doi.org/10.5281/zenodo.17415840
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The paper and archive README credit Joseph V. A. Bernaert, Angelo S. Calabrese, John Botsis and Anastasios P. Vassilopoulos.
+
+The retained pictures are fixed 384 by 400 pixel crops from camera 0, stored as grayscale PNGs with the original pixel values. The answers and diagnostic plot use the matching load-cell and opening records. The source files and crop are identified in authoring/source.json.

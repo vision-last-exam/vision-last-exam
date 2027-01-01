@@ -1,0 +1,59 @@
+{
+  "visual": {
+    "model": "GPT-6.3 Astra",
+    "reasoning_effort": "high",
+    "harness": "Codex agent with local Python",
+    "code_execution": true,
+    "network": "Offline by instruction. No network access reported. Network isolation was not independently enforced.",
+    "web_search": 0,
+    "context": "Fresh, one attempt, instruction and released images only",
+    "trial_created_utc": "2026-12-30T05:56:17.985348+00:00",
+    "instruction_sha256": "344cb17de35636001bcfb94e481f9063e31388c5f3fd0c901e5d2449670e01fd",
+    "asset_digests": "input_hashes.json",
+    "method": "The trial combined speckle tracking with a bending fit. The work passed, but the terminal force estimate was too low.",
+    "reward": 0,
+    "relative_errors": {
+      "work_mJ": 0.05887061953010761,
+      "end_N": 0.20477349387301993
+    },
+    "answer_sha256_lf": "089f62ea866feff46257339716b6727fd3fd071cbd7bd01b4b304dc88f5ca0ab"
+  },
+  "prompt": {
+    "model": "GPT-6.3 Astra",
+    "reasoning_effort": "high",
+    "harness": "Codex agent with local Python",
+    "code_execution": true,
+    "network": "Offline by instruction. No network access reported. Network isolation was not independently enforced.",
+    "web_search": 0,
+    "context": "Fresh prompt-only trial. Five separate prompts in one context, no images or file lists.",
+    "instruction_sha256": "344cb17de35636001bcfb94e481f9063e31388c5f3fd0c901e5d2449670e01fd",
+    "reward": 0,
+    "relative_errors": {
+      "work_mJ": 0.489410430929107,
+      "end_N": 0.11011485419068358
+    },
+    "answer_sha256_lf": "3588cbd2e5a0146fd668ad7e4242bdf5002bda8ad23b4ea3b262d699e47bc7d2"
+  },
+  "metadata": {
+    "method": "Use the known calibration force as the terminal force and the triangular calibration work as the stroke work.",
+    "reward": 0,
+    "relative_errors": {
+      "work_mJ": 0.7551879883717194,
+      "end_N": 0.43516502284274794
+    },
+    "answer_sha256_lf": "5d6d4d61b24e14df52b3dbe64526ce49b7b0926c3e58a786d2a42c4fb9f2e4d6"
+  },
+  "oracle": {
+    "method": "solution/solve.sh, only workspace inputs",
+    "reward": 1,
+    "relative_errors": {
+      "work_mJ": 0.009474412430179508,
+      "end_N": 0.06393093492943203
+    },
+    "answer_sha256_lf": "005228e804abe453fa3779b69c722f0aa3af38d3aceffa1e1492e2c3da52b4b8"
+  },
+  "empty_answer": 0,
+  "revision_notes": {
+    "work_mJ": "The source log gives 1684.327397375 exactly in decimal arithmetic. The pretrial binary floating-point integral was 1684.3273973749997. Both grade identically."
+  }
+}
