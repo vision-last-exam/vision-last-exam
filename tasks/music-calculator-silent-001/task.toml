@@ -1,0 +1,43 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/music-calculator-silent-001"
+version = "0.1.0"
+description = "Identify a song from a silent cropped overhead performance on a setup of five musical desktop calculators"
+keywords = ["vle", "superhuman-vision", "silent-instrument", "musical-calculator", "song-identification", "music"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "bilibili"
+source_id = "BV17p4y1V7V3"
+source_license = "Bilibili-Academic-Research"
+# Media provenance category; see authoring/PROVENANCE.md.
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1440x496"
+video_fps = 30
+video_duration_sec = 54.5
+reward_rule = "binary pass/fail {0, 1}: 1 for a single normalized song title matching the reference or an accepted equivalent title; 0 otherwise"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

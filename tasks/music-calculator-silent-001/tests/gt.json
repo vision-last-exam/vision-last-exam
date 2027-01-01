@@ -1,0 +1,20 @@
+{
+  "task": "vle/music-calculator-silent-001",
+  "reference": "起风了",
+  "aliases": [
+    "起風了",
+    "Qi Feng Le",
+    "The Wind Rises",
+    "ヤキモチ",
+    "やきもち",
+    "Yakimochi",
+    "起风了 (ヤキモチ)",
+    "起風了 (ヤキモチ)",
+    "ヤキモチ (起风了)",
+    "起风了 (The Wind Rises)",
+    "The Wind Rises (起风了)"
+  ],
+  "ignored_punctuation": ".\"':!?()[]{}“”‘’《》〈〉「」『』【】。·•‐‑–—-_~～/\\",
+  "source_title": "用5台计算器演奏 ~起风了",
+  "source_id": "BV17p4y1V7V3"
+}
