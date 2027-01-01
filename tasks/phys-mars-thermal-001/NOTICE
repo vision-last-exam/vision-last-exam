@@ -1,0 +1,48 @@
+Dataset Attribution and License Notice for `phys-mars-thermal-001`
+
+Source Datasets (Two Independent NASA Mars Orbital Missions, Co-Registered in Equirectangular Mars):
+
+1. Mars Reconnaissance Orbiter (MRO) Context Camera (CTX) Controlled Equatorial Mosaics (6 m/px)
+   Citation: Robbins, S. J., Kirchoff, M. R., & Hoover, R. H. (2023).
+             "Fully Controlled 6 Meters per Pixel Equatorial Mosaic of Mars From
+             Mars Reconnaissance Orbiter Context Camera Images."
+             Earth and Space Science, 10, e2022EA002443.
+   Instrument / Mission: NASA / JPL / Malin Space Science Systems (MSSS) MRO CTX
+   Publisher: USGS Astrogeology Science Center (PDS Imaging Annex)
+   Public Bucket: s3://asc-pds-services/mosaic/Mars/Mars_MRO_CTX_Equi_Mosaics_Robbins/6mpp/
+   License: U.S. Public Domain (NASA / USGS Federal Scientific Data Product)
+
+2. Mars Odyssey Thermal Emission Imaging System (THEMIS) Controlled Nighttime Thermal IR Mosaics (100 m/px)
+   Instrument / Mission: NASA / JPL / Arizona State University (ASU) Mars Odyssey THEMIS
+                         Band 9 (12.57 um thermal infrared, pre-dawn ~4 AM local solar time)
+   Publisher: USGS Astrogeology Science Center (PDS Imaging Annex)
+   Public Bucket: s3://asc-pds-services/mosaic/Mars/THEMIS_controlled_mosaics/
+   Quadrangles Used: MC16 Memnonia, MC18 Coprates (Valles Marineris),
+                     MC22 Mare Tyrrhenum, MC23 Aeolis
+   License: U.S. Public Domain (NASA / USGS Federal Scientific Data Product)
+
+Privacy & Face Policy:
+  Unmanned orbital planetary remote-sensing imagery of the Martian surface
+  (~10 km fields of view). Contains zero humans, faces, personally identifiable
+  information, or audio (`strict_zero_face`, `audio_removed = true`).
+
+Derivative Processing:
+  From 16 widely separated, 100% gap-free, seam-free Martian terrain fields (10 km x 10 km
+  native footprint; minimum pairwise center separation >= 485.5 km -> >= 475.5 km empty
+  planetary buffer between sites across four equatorial quadrangles) sharing the exact USGS
+  Equirectangular Mars projection (R = 3,396,190 m, central meridian = 180 deg E), this
+  task generates:
+  (1) 16 shuffled circular `240 x 240` grayscale MRO CTX afternoon daylight optical discs
+      (~42 m/px nominal resampled via cubic interpolation from 6 m/px controlled mosaics
+      with independent +/-8% scale jitter, uniform random continuous rotation that
+      randomizes apparent solar azimuth, matched robust percentile & luminance
+      normalization across discs, isotropic post-warp PSF, and subtle additive dither
+      from a strictly separate unseeded OS-entropy RNG),
+  (2) 16 independently shuffled circular `104 x 104` THEMIS Band-9 (~12.57 um, ~4 AM
+      pre-dawn) nighttime thermal-infrared sub-ROIs (resampled via cubic interpolation
+      with isotropic anti-aliasing pre-filter from 100 m/px native mosaics and rendered
+      in the perceptually uniform `inferno` colormap) with off-center placement strictly
+      inside each paired CTX disc, balanced 8/8 chirality flips, uniform continuous
+      rotation, independent +/-10% relative scale jitter, matched luminance normalization,
+      isotropic post-warp PSF, and separate unseeded OS-entropy dither,
+  all stored as metadata-stripped PNG files.
