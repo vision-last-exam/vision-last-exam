@@ -24,7 +24,7 @@ Derivative Processing:
   fluorescence (`lm/mito_palm`, `lm/er_palm`), this task selects 16 high-detail sites and
   generates:
   (1) 16 shuffled circular `224 x 224` grayscale FIB-SEM discs (4.10 um nominal diameter,
-      isotropic PSF-equalized with measured Z/X MTF compensation and subtle additive dither
+      isotropic PSF-equalized with measured Z/X MTF compensation and subtle additive unseeded dither
       to eliminate rotation/milling spectral fingerprints, independent +/-8% scale jitter),
   (2) 16 independently shuffled circular `124 x 124` RGB dual-color Cryo-PALM sub-ROIs
       (2.30 um nominal diameter, magenta mitochondria + green ER, sqrt-gamma display scaling,

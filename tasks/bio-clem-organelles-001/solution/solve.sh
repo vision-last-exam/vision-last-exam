@@ -5,148 +5,148 @@ cat <<'JSON' > "$workspace/answer.json"
 {
   "alignments": {
     "palm_01": {
-      "em_id": "em_15",
-      "center": [
-        153.1,
-        114.99
-      ],
-      "flip": true,
-      "angle_deg": 293.45
-    },
-    "palm_02": {
       "em_id": "em_04",
       "center": [
-        123.54,
-        145.39
+        74.57,
+        96.15
       ],
       "flip": false,
-      "angle_deg": 226.89
+      "angle_deg": 258.81
+    },
+    "palm_02": {
+      "em_id": "em_12",
+      "center": [
+        85.57,
+        138.93
+      ],
+      "flip": false,
+      "angle_deg": 300.91
     },
     "palm_03": {
-      "em_id": "em_13",
+      "em_id": "em_08",
       "center": [
-        149.79,
-        119.07
+        87.1,
+        88.84
       ],
       "flip": false,
-      "angle_deg": 341.83
+      "angle_deg": 336.18
     },
     "palm_04": {
-      "em_id": "em_02",
+      "em_id": "em_09",
       "center": [
-        69.71,
-        106.81
+        125.86,
+        127.05
       ],
       "flip": false,
-      "angle_deg": 343.82
+      "angle_deg": 174.7
     },
     "palm_05": {
-      "em_id": "em_07",
+      "em_id": "em_02",
       "center": [
-        126.38,
-        84.45
+        102.66,
+        76.28
       ],
       "flip": false,
-      "angle_deg": 98.98
+      "angle_deg": 103.5
     },
     "palm_06": {
       "em_id": "em_16",
       "center": [
-        86.63,
-        99.06
-      ],
-      "flip": true,
-      "angle_deg": 294.29
-    },
-    "palm_07": {
-      "em_id": "em_05",
-      "center": [
-        78.52,
-        91.8
+        125.74,
+        121.67
       ],
       "flip": false,
-      "angle_deg": 126.96
+      "angle_deg": 15.88
     },
-    "palm_08": {
-      "em_id": "em_01",
+    "palm_07": {
+      "em_id": "em_03",
       "center": [
-        110.96,
-        85.1
+        70.35,
+        108.59
       ],
       "flip": true,
-      "angle_deg": 252.97
+      "angle_deg": 184.94
+    },
+    "palm_08": {
+      "em_id": "em_13",
+      "center": [
+        130.69,
+        84.13
+      ],
+      "flip": true,
+      "angle_deg": 147.75
     },
     "palm_09": {
       "em_id": "em_14",
       "center": [
-        134.81,
-        79.33
+        96.73,
+        145.16
       ],
-      "flip": false,
-      "angle_deg": 105.5
+      "flip": true,
+      "angle_deg": 161.27
     },
     "palm_10": {
-      "em_id": "em_03",
+      "em_id": "em_05",
       "center": [
-        93.75,
-        84.79
+        76.75,
+        91.1
       ],
-      "flip": false,
-      "angle_deg": 296.11
+      "flip": true,
+      "angle_deg": 354.99
     },
     "palm_11": {
-      "em_id": "em_10",
-      "center": [
-        74.28,
-        105.16
-      ],
-      "flip": false,
-      "angle_deg": 276.89
-    },
-    "palm_12": {
-      "em_id": "em_06",
-      "center": [
-        139.55,
-        129.55
-      ],
-      "flip": true,
-      "angle_deg": 12.34
-    },
-    "palm_13": {
-      "em_id": "em_09",
-      "center": [
-        95.0,
-        96.54
-      ],
-      "flip": true,
-      "angle_deg": 140.8
-    },
-    "palm_14": {
       "em_id": "em_11",
       "center": [
-        76.81,
-        108.71
+        133.18,
+        100.67
+      ],
+      "flip": false,
+      "angle_deg": 324.57
+    },
+    "palm_12": {
+      "em_id": "em_15",
+      "center": [
+        113.92,
+        145.23
       ],
       "flip": true,
-      "angle_deg": 73.33
+      "angle_deg": 329.02
+    },
+    "palm_13": {
+      "em_id": "em_07",
+      "center": [
+        95.88,
+        84.57
+      ],
+      "flip": true,
+      "angle_deg": 137.19
+    },
+    "palm_14": {
+      "em_id": "em_10",
+      "center": [
+        112.62,
+        77.89
+      ],
+      "flip": true,
+      "angle_deg": 227.19
     },
     "palm_15": {
-      "em_id": "em_08",
+      "em_id": "em_01",
       "center": [
-        142.99,
-        115.06
+        110.41,
+        77.41
       ],
-      "flip": true,
-      "angle_deg": 312.64
+      "flip": false,
+      "angle_deg": 52.68
     },
     "palm_16": {
-      "em_id": "em_12",
+      "em_id": "em_06",
       "center": [
-        75.07,
-        102.85
+        131.37,
+        150.43
       ],
       "flip": true,
-      "angle_deg": 197.29
+      "angle_deg": 196.67
     }
   }
 }

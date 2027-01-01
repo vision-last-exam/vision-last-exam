@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Deterministic asset, ground-truth, oracle, and provenance builder for `bio-clem-organelles-001`.
+Asset, ground-truth, oracle, and provenance builder for `bio-clem-organelles-001`.
 
 Source: HHMI Janelia OpenOrganelle `jrc_cos7-11` (CC-BY-4.0, DOI: 10.25378/janelia.13123385)
   - 16 nm FIB-SEM (`recon-1/em/fibsem-uint8/s1`)
@@ -41,7 +41,6 @@ DITH_EM = 4.5
 DITH_PALM = 4.5
 POS_TOL_PX = 18.0          # <= 0.36 um
 ANG_TOL_DEG = 15.0
-BUILD_SEED = 20261231
 
 
 def sha256_file(path: pathlib.Path) -> str:
@@ -50,7 +49,12 @@ def sha256_file(path: pathlib.Path) -> str:
     return h.hexdigest()
 
 
-def build_task(pool_dir: pathlib.Path, num_samples: int = 16, save_overlay_dir: pathlib.Path | None = None) -> None:
+def build_task(
+    pool_dir: pathlib.Path,
+    num_samples: int = 16,
+    save_overlay_dir: pathlib.Path | None = None,
+    seed: int | None = None,
+) -> None:
     npz = np.load(pool_dir / "cos7_clean20.npz")
     pool_meta: List[Dict[str, Any]] = json.loads((pool_dir / "cos7_clean20.json").read_text(encoding="utf-8"))
     em0, mi_p0, er_p0 = npz["em"], npz["mi_palm"], npz["er_palm"]
@@ -104,7 +108,10 @@ def build_task(pool_dir: pathlib.Path, num_samples: int = 16, save_overlay_dir: 
         encoding="utf-8",
     )
 
-    rng = np.random.default_rng(BUILD_SEED)
+    rng = np.random.default_rng(seed)
+    # Draw pixel dither noise from a strictly separate, unseeded OS-entropy generator so
+    # PNG residuals share zero PRNG state with pair shuffling, flips, or alignment angles.
+    dither_rng = np.random.default_rng()
     N = len(selected_indices)
     src_sz = int(em0.shape[1])  # 300 px = 4800 nm @ 16 nm/px
     sc_c = (src_sz - 1) / 2.0
@@ -210,18 +217,32 @@ def build_task(pool_dir: pathlib.Path, num_samples: int = 16, save_overlay_dir: 
         scale_px = (R_ROI_NM / R_EM_NM) * (sc_e / sc_r) * (Re_out / Rr_out)
 
         lo, hi = np.percentile(em_r[mask_e], [1.0, 99.0])
-        em_n = np.clip((em_r - lo) / max(1e-5, hi - lo) * 236.0 + 10.0 + rng.normal(0.0, DITH_EM, em_r.shape), 0, 255)
+        em_n = np.clip(
+            (em_r - lo) / max(1e-5, hi - lo) * 236.0 + 10.0 + dither_rng.normal(0.0, DITH_EM, em_r.shape),
+            0,
+            255,
+        )
         em_u8 = np.clip(em_n * alpha_e, 0, 255).astype(np.uint8)
 
         em_sub_n = np.clip(
-            (em_sub - lo) / max(1e-5, hi - lo) * 236.0 + 10.0 + rng.normal(0.0, DITH_EM, em_sub.shape), 0, 255
+            (em_sub - lo) / max(1e-5, hi - lo) * 236.0 + 10.0 + dither_rng.normal(0.0, DITH_EM, em_sub.shape),
+            0,
+            255,
         )
         em_sub_u8 = np.clip(em_sub_n * alpha_r, 0, 255).astype(np.uint8)
 
         elo, ehi = np.percentile(er_r[mask_r], [52.0, 99.7])
         mlo, mhi = np.percentile(mi_r[mask_r], [52.0, 99.7])
-        er_n = np.clip((er_r - elo) / max(1e-5, ehi - elo) * 252.0 + rng.normal(0.0, DITH_PALM, er_r.shape), 0, 255)
-        mi_n = np.clip((mi_r - mlo) / max(1e-5, mhi - mlo) * 252.0 + rng.normal(0.0, DITH_PALM, mi_r.shape), 0, 255)
+        er_n = np.clip(
+            (er_r - elo) / max(1e-5, ehi - elo) * 252.0 + dither_rng.normal(0.0, DITH_PALM, er_r.shape),
+            0,
+            255,
+        )
+        mi_n = np.clip(
+            (mi_r - mlo) / max(1e-5, mhi - mlo) * 252.0 + dither_rng.normal(0.0, DITH_PALM, mi_r.shape),
+            0,
+            255,
+        )
         bgr = np.zeros((ROI_SZ, ROI_SZ, 3), dtype=np.float32)
         bgr[..., 1] = er_n
         bgr[..., 0] = mi_n
@@ -373,7 +394,8 @@ def build_task(pool_dir: pathlib.Path, num_samples: int = 16, save_overlay_dir: 
         },
         "build_params": {
             "num_samples": N,
-            "seed": BUILD_SEED,
+            "geometry_rng": "unseeded_os_entropy" if seed is None else f"seeded({seed})",
+            "dither_rng": "separate_unseeded_os_entropy",
             "em_sz": EM_SZ,
             "roi_sz": ROI_SZ,
             "r_em_nm": R_EM_NM,
@@ -466,5 +488,11 @@ if __name__ == "__main__":
     ap.add_argument("--pool-dir", type=pathlib.Path, default=DEFAULT_POOL_DIR)
     ap.add_argument("--num-samples", type=int, default=16, choices=[16, 20])
     ap.add_argument("--save-overlay-dir", type=pathlib.Path, default=None)
+    ap.add_argument(
+        "--seed",
+        type=int,
+        default=None,
+        help="Optional seed for geometry/shuffling only (default: unseeded OS entropy); dither always uses a separate unseeded generator.",
+    )
     args = ap.parse_args()
-    build_task(args.pool_dir, num_samples=args.num_samples, save_overlay_dir=args.save_overlay_dir)
+    build_task(args.pool_dir, num_samples=args.num_samples, save_overlay_dir=args.save_overlay_dir, seed=args.seed)
