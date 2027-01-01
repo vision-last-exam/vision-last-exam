@@ -1,0 +1,11 @@
+Two pieces from the same blow on a stone core can preserve complementary parts of a fracture and different evidence of where the blow landed. A laboratory recorded all the detached objects in a knapping experiment. Recover the **two physical joins and the direction of percussion of each removal**.
+
+There are 131 objects. Two removals, a blade and a smaller bladelet, each broke across their length and are represented by two pieces each. The remaining objects, including other broken pieces, have no partner in this set. Find the two pairs. In each pair put the proximal piece (the one towards the striking platform) first, then the distal piece (towards the termination). The pieces fit by rigid motion. Allow for small edge losses and measurement noise.
+
+The survey is a controlled relighting of measured surfaces. The six files per object are parallel projections along its principal axes. X runs approximately lengthwise, Z through the thickness. Each object has a separate right-handed frame. Signs of the axes carry no technological information.
+
+* A view is taken from the positive side (hi) or negative side (lo) of its named axis. On either side, columns and rows increase along Y and Z for an X view, Z and X for a Y view, X and Y for a Z view. Use the physical scale in `pitch.csv`. There is no reflection between sides.
+* Each grayscale PNG has two 172 × 172 panels side by side, with the same grid. In coordinates (column, row, towards viewer), the two directions from surface to lamp are respectively (1,0,1)/√2 and (0,1,1)/√2. Intensity is 255 times the positive part of the dot product of the outward unit normal and light direction, rounded to the nearest integer. The ideal matte coating has no texture. There are no cast shadows.
+* The surface normal at a pixel is computed on the triangle formed by the nearest intersections of the rays there, one column to its right and one row below. Both panels read zero if any of those rays missed.
+
+Write `/workspace/answer.json` with just the field `pairs`, a list of two two-integer lists [proximal, distal]. Use four distinct object numbers from 1 to 131. The two joins can be in either order. Both joins and both directions must be correct.
