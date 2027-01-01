@@ -1,0 +1,31 @@
+{
+ "version": "0.7.0",
+ "verifier_cases": {
+  "reference": 1,
+  "missing": 0,
+  "empty": 0,
+  "truncated": 0,
+  "bad_encoding": 0,
+  "null": 0,
+  "nan": 0,
+  "infinite": 0,
+  "wrong_type": 0,
+  "empty_list": 0,
+  "duplicate": 0,
+  "extra": 0,
+  "missing_row": 0,
+  "at radius": 1,
+  "over radius": 0,
+  "at angle": 1,
+  "over angle": 0,
+  "boolean": 0,
+  "flag float": 0,
+  "wrong photo": 0,
+  "outside": 0,
+  "angle upper": 0,
+  "exact decimal radius": 1,
+  "wrapped angle": 1
+ },
+ "mutations_rejected": 90,
+ "mutations_checked": 90
+}

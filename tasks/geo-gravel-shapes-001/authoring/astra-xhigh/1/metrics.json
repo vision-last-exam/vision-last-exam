@@ -1,0 +1,132 @@
+{
+ "summary": "12/18 locations, 12/18 complete",
+ "example": "02 photo B → D, 13 photo D → B, 17 center (417, 48) → (199, 149)",
+ "mismatches": [
+  {
+   "item": "02",
+   "expected": [
+    "D",
+    177,
+    63,
+    1,
+    177
+   ],
+   "submitted": [
+    "B",
+    432,
+    436,
+    1,
+    290
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": true,
+   "circular_difference_deg": 113
+  },
+  {
+   "item": "05",
+   "expected": [
+    "E",
+    324,
+    51,
+    0,
+    67
+   ],
+   "submitted": [
+    "D",
+    265,
+    184,
+    0,
+    300
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": true,
+   "circular_difference_deg": 127
+  },
+  {
+   "item": "06",
+   "expected": [
+    "A",
+    444,
+    353,
+    0,
+    122
+   ],
+   "submitted": [
+    "C",
+    460,
+    88,
+    0,
+    170
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": true,
+   "circular_difference_deg": 48
+  },
+  {
+   "item": "07",
+   "expected": [
+    "E",
+    219,
+    449,
+    0,
+    264
+   ],
+   "submitted": [
+    "B",
+    81,
+    442,
+    1,
+    310
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": false,
+   "circular_difference_deg": 46
+  },
+  {
+   "item": "13",
+   "expected": [
+    "B",
+    130,
+    105,
+    0,
+    155
+   ],
+   "submitted": [
+    "D",
+    44,
+    493,
+    1,
+    350
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": false,
+   "circular_difference_deg": 165
+  },
+  {
+   "item": "17",
+   "expected": [
+    "D",
+    199,
+    149,
+    0,
+    316
+   ],
+   "submitted": [
+    "D",
+    417,
+    48,
+    0,
+    160
+   ],
+   "photo_correct": true,
+   "center_error_pixels": 240.26,
+   "mirror_correct": true,
+   "circular_difference_deg": 156
+  }
+ ]
+}

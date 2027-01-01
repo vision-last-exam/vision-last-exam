@@ -1,0 +1,23 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": false,
+  "docker_networks": [],
+  "instruction_sha256": "4c1348bb8a20e0d50feac7f0ae9fbcf5d2921d2e49094cbba2d0b07ccf029048",
+  "task": "geo-gravel-shapes-001",
+  "trial": 3,
+  "commit_tested": "593135c6b081a68bd683b94b2dae36f6c58f338c",
+  "harbor_version": "0.31.0",
+  "environment": "docker",
+  "harbor_task_checksum": "73df5624b12ad6354a1715c23e8c4f33fbea48dc9e1a2d632e7087072869d68b",
+  "harbor_lock_digest": "sha256:a61258179e5f486190b29aac165a8273670d857c77007fe0eb0545ced8dfd938",
+  "max_retries": 0,
+  "started_at": "2026-12-27T13:59:01.405092Z",
+  "finished_at": "2026-12-27T14:34:43.143382Z",
+  "agent_exit_code": 0,
+  "agent_tool_calls_completed": 242,
+  "exception_info": null,
+  "reward": 0,
+  "answer_sha256": "290a28e9dafa80eaca7f71ccab410a6bd6f8330c6566194a6bc37f067d420a23",
+  "report_sha256": "c7a3b4f1abf488f77b2a40c058617838fb082869f62806e712cad7a0d9719528"
+}

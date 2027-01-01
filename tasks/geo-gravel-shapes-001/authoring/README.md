@@ -1,0 +1,11 @@
+D. Mair et al., [ImageGrains 2.0 dataset](https://zenodo.org/records/17866827), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See Mair et al. (2026), [ImageGrains 2.0, Earth Surface Dynamics 14, 527–551](https://doi.org/10.5194/esurf-14-527-2026). Adapted by selecting particle masks, centering, rescaling, smoothing, optionally reflecting and rotating them, and losslessly encoding the decoded photographs.
+
+Extract APF_2 from IG2_data.zip under SOURCE/field/pebble/. Use Python 3.11, NumPy, OpenCV and Pillow. Run python generate.py EMPTY_DIRECTORY SOURCE. We used range reads with verification against ZIP member sizes and CRCs.
+
+## Reproduction and selection
+
+From the task root run `python3 -B authoring/generate.py EMPTY_DIRECTORY SOURCE`, then `python3 -B authoring/audit_source.py SOURCE`. Use NumPy, OpenCV and Pillow. The rank file contains all eligible candidates. The 67 candidates have single external contours, meet the common area, frame and support criteria and are ranked by their worst-case separation from other contours or reflected variants. No individual instance IDs are skipped. We keep the top 18 and shuffle and transform them with a fixed seed. The former exclusions B/9 and D/645 now rank 5 and 28. B/9 is cast 13.
+
+The independent check searches a wider pool of 71 candidates and compares every rendered pixel. All selected instances have disjoint admissible centers in a given photo. Their minimum center separation is 22.6715 pixels. Eleven pixels is the largest integer tolerance below half this separation. The angle is circular. The 22 degree tolerance was retained from the original design. It is a measurement allowance, not a claim of a physical constant.
+
+Run `python3 -B authoring/perturb.py SOURCE` to test sensitivity to boundary placement at the original 512 pixel scale. With the correct instance and mirror fixed, estimate angle by fitting the altered boundary to the cast. One- and two-pixel dilation and erosion on the whole boundary, plus dilation on one side and erosion on the other by two pixels in eight directions, give 216 tests. The maximum displacements were 7.291 pixels and 11.958 degrees (rounded up). These perturbations quantify robustness to local annotation uncertainty only. Larger real occlusion and human perception errors may differ.

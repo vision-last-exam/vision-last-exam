@@ -1,0 +1,111 @@
+{
+ "summary": "14/18 locations, 13/18 complete",
+ "example": "01 on A off by 248.2 px, 13 mirror 1 → 0 and 267° → 155°",
+ "mismatches": [
+  {
+   "item": "01",
+   "expected": [
+    "A",
+    133,
+    280,
+    0,
+    100
+   ],
+   "submitted": [
+    "A",
+    142,
+    32,
+    0,
+    108
+   ],
+   "photo_correct": true,
+   "center_error_pixels": 248.163,
+   "mirror_correct": true,
+   "circular_difference_deg": 8
+  },
+  {
+   "item": "02",
+   "expected": [
+    "D",
+    177,
+    63,
+    1,
+    177
+   ],
+   "submitted": [
+    "B",
+    431,
+    436,
+    1,
+    290
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": true,
+   "circular_difference_deg": 113
+  },
+  {
+   "item": "06",
+   "expected": [
+    "A",
+    444,
+    353,
+    0,
+    122
+   ],
+   "submitted": [
+    "C",
+    461,
+    87,
+    0,
+    172
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": true,
+   "circular_difference_deg": 50
+  },
+  {
+   "item": "13",
+   "expected": [
+    "B",
+    130,
+    105,
+    0,
+    155
+   ],
+   "submitted": [
+    "B",
+    128,
+    114,
+    1,
+    267
+   ],
+   "photo_correct": true,
+   "center_error_pixels": 9.22,
+   "mirror_correct": false,
+   "circular_difference_deg": 112
+  },
+  {
+   "item": "14",
+   "expected": [
+    "E",
+    266,
+    134,
+    0,
+    249
+   ],
+   "submitted": [
+    "E",
+    360,
+    300,
+    1,
+    350
+   ],
+   "photo_correct": true,
+   "center_error_pixels": 190.767,
+   "mirror_correct": false,
+   "circular_difference_deg": 101
+  }
+ ]
+}

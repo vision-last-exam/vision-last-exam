@@ -1,0 +1,18 @@
+Third-party material in geo-gravel-shapes-001
+
+ImageGrains 2.0 dataset, version v2, 15 December 2025
+David Mair, Ariel do Prado, Philippos Garefalakis, Amanda Lily Wild,
+Fanny Ville, Bennet Schuster, Jürgen Österle, Stefano Claudio Fabbri,
+Camille Litty, Stefan Achleitner, Sebastian Leistner, Clemens Hiller
+and Fritz Schlunegger.
+https://doi.org/10.5281/zenodo.17866827
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Five photographs from field/pebble/APF_2 were decoded to RGB, re-encoded
+as PNG without ancillary metadata and renamed A through E. The visible
+areas of 18 annotated grains were used to calculate centroids and to
+make new, smoothed, scale-normalized silhouettes with independent rotations
+and optional reflections. Source filenames, hashes, instance IDs and
+transformations are recorded in solution/derivation.md. The original
+instance masks are not distributed with this task.

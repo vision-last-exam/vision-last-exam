@@ -1,0 +1,48 @@
+{
+ "summary": "16/18 locations, 16/18 complete",
+ "example": "13 photo E → B, 14 on E off by 192.1 px with the wrong mirror",
+ "mismatches": [
+  {
+   "item": "13",
+   "expected": [
+    "B",
+    130,
+    105,
+    0,
+    155
+   ],
+   "submitted": [
+    "E",
+    112,
+    125,
+    0,
+    14
+   ],
+   "photo_correct": false,
+   "center_error_pixels": null,
+   "mirror_correct": true,
+   "circular_difference_deg": 141
+  },
+  {
+   "item": "14",
+   "expected": [
+    "E",
+    266,
+    134,
+    0,
+    249
+   ],
+   "submitted": [
+    "E",
+    361,
+    301,
+    1,
+    350
+   ],
+   "photo_correct": true,
+   "center_error_pixels": 192.13,
+   "mirror_correct": false,
+   "circular_difference_deg": 101
+  }
+ ]
+}
