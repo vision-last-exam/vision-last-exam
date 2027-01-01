@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-cup-shuffle-001"
+version = "0.1.0"
+description = "Track the cup revealed above the gold ball through two occluded shuffles."
+keywords = ["vle", "vision", "game", "shell-game", "identity-tracking"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "Original simulation"
+source_id = "vision-hard-bench-v4/greyscale_noplaque_video_v4"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "768x576"
+video_fps = 24
+video_duration_sec = 36
+reward_rule = "Both final slots must be correct, each an integer from 1 through 10."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"
