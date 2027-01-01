@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-spin-arc-001"
+version = "0.1.0"
+description = "Infer a rapidly spinning ball’s 3D angular velocity from the disappearing arc in a real event recording."
+keywords = ["vle", "vision", "event-camera", "trajectory", "rotation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.14711527"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "124x90"
+video_fps = 20.0
+video_duration_sec = 7.500000
+reward_rule = "Euclidean error in 3D angular velocity at most 2.5 rad/s inclusive."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

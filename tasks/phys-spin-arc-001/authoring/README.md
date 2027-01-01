@@ -1,0 +1,42 @@
+# Read the spin of a ball leaving an event camera’s field of view
+
+[PR #515](https://github.com/vision-last-exam/vision-last-exam/pull/515) concerns a spinning globe. This recording gives no ordinary frames or colour texture. A ball grows, crosses a sensor edge and loses most of its silhouette while it spins. The sign and magnitude of the centre motion can conceal the spin of an individual spot.
+
+[Bonazzi, ABCD](https://doi.org/10.5281/zenodo.14711527), recording 12. The recording selection and the final angular velocity use optical motion capture. The event imager supplies only the problem input. No measured image track is used for scoring.
+
+Accumulate short windows of changes of both signs. Separate repeating hot pixels from moving evidence. Fit an evolving projected limb to partial arcs, then inspect the bright spots relative to that limb. Lift several candidate tracks onto one rotating sphere. The spots near its edge can each suggest the wrong spin. Require a common angular velocity while estimating a separate starting position for each track and allowing the view to change. The failed blind estimate fits the short observations better than the worked solution but predicts both observed continuations less accurately. See authoring/check_extensions.py. The approximate room axes also introduce a systematic uncertainty.
+
+## Input and reference
+
+Two earlier tasks used a slower flight (recording 242). For the new observation the aim was rapid rotation with continuous motion capture. Before decoding the new event stream we ranked the first 26 records in the same test list by the norm of componentwise median rotation rate in each uninterrupted run of at least 45 valid motion-capture rows. Require X between −500 and 1600 mm, central-difference X increment greater than 8 mm per row and quaternion norm within 0.01 of one. Recording 12 had the highest such rate at 15.11 rad/s. See selection.json. There was no screening by success of the image solution. The event interval follows the visible approach, including the disappearing arc. It does not coincide exactly with the longer motion-capture selection interval.
+
+Run `python3 authoring/recompute.py DVS12.RAW VICON_IMU12.csv` from the task directory with NumPy, SciPy and OpenCV. Read [EVT 2.1](https://docs.prophesee.ai/stable/data/encoding_formats/evt21.html) after removing FPGA packet headers. Skip the initial events before the first high time. Decode the next 1,980,000 to 2,280,000 microseconds relative to that high time, excluding the end. The same crop and the same scaling apply throughout. The script checks every pixel in all three channels, corresponding to 22,286 events including noise.
+
+Use the first packet header clock as the approximate origin of the motion-capture interval. Take all valid x,y,z,w quaternion pairs with baselines 50 to 150 ms. This keeps the roughly 15 rad/s rotation under half a turn per pair. Divide the principal rotation vector of the later orientation times the inverse of the earlier one by elapsed time. The tracker has a near half-turn discontinuity between rows 202 and 203. Reject rates differing by 30 percent or more in magnitude from the median speed and use componentwise medians of the retained rates. The reference uses the room axes Y, negative Z and negative X of the tracking system. In 165 of the 220 original pairs the estimate is within 2.5 rad/s of the final vector. Shifting the motion-capture window by −80 to +100 ms in 20 ms steps moves the estimate by up to 1.03 rad/s. This is a representative spin for a short interval rather than a claim that all instantaneous rates are identical.
+
+A spot measured to about one pixel on a projected radius of ten pixels has roughly 0.10 rad of error near the centre, worse near the rim. Over 80 ms, two such endpoint errors can contribute roughly 2 rad/s, in addition to uncertain camera alignment and timing. We allow 2.5 rad/s on the vector as a whole. Even a uniform direction guess with the speed known succeeds with probability (2.5 / (2 × 15.2))², about 0.68 percent. A nonuniform prior is a separate issue.
+
+## Alternate explanations and controls
+
+The developer knew the measured spin and had studied the camera in an earlier recording. The solution uses seven rough outline readings and five tentative sequences of surface spots read from short accumulations of this same recording. It refits the changing ellipse, recentres the spots and uses a common rotation with approximate local perspective. These are hand readings for a worked solution. No image spot identity is ground truth. The result is 1.94 rad/s from the measured vector.
+
+Run `python3 authoring/controls.py`. Alone the five tracks miss by 4.21, 29.31, 5.22, 2.90 and 22.53 rad/s respectively. Removing either of the last two tracks breaks this fit. Of 25 combinations of marker height and focal length, 24 pass. For 60 independent perturbations of the read positions at each of 0.25, 0.50 and 1.00 pixel standard deviation the pass counts are 60, 54 and 36. This tests the local sensitivity of the chosen correspondences. The weaker control grants the same fitted contour, then uses generic corners with pyramidal or dense optical flow and lifts each motion onto the sphere. Across three mask sizes, three accumulation windows, two time steps and four neighbourhoods, both methods fail in all 72 settings each. These results are specific to this throw.
+## Extending the tracks
+
+Run `python3 authoring/check_extensions.py`. The two CSVs contain image measurements from separate trials, with local track number, frame, column and row. Trial C used five tracks and reported 0.18 pixel RMS. Fit the same 250 observations to each proposed spin, estimating the quadratic translation of a sphere centre and a starting unit radius for each track. The common perspective model gives a per-coordinate RMS of 0.155 pixel for C and 0.165 for the worked estimate. Neither comparison by itself favours the accepted spin.
+
+Hold those nuisance parameters fixed. Use trial A's independent readings of two continuing spots, associating C1 with A6 from frame 88 and C2 with A1 from frame 43. The 48 and 51 extra points yield RMS errors of 2.536 and 1.027 pixels for C, 0.953 and 0.431 for the worked estimate. When refitting all 349 points these become overall errors of 0.342 and 0.222. This retrospective test uses the same movie. The extra readings were not hidden from the solvers, and the developer had seen all the footage. They are not reference data.
+
+## Calibration risk
+
+Run `python3 authoring/check_axes.py DVS12.RAW VICON_IMU12.csv`. The submission errors for A through D are 2.153, 2.201, 3.195 and 1.995 rad/s. All four grades stay unchanged at each of the ten time offsets. At fixed speed, C would need at least 4.23 degrees of rotation towards the reference to pass. A, B and D can fail if rotated away by more than 1.44, 1.13 and 2.02 degrees respectively. All underestimate the magnitude of the negative second component or give it the opposite sign. There is no independent precision calibration of the camera axes here. The track extension distinguishes the proposed spins under the common projection model, but the score also depends on that alignment.
+
+
+## Frontier model self-evaluation
+
+Separate Codex sessions received only the task instructions and assets. Each had a network-denied shell with Python, OpenCV, NumPy, SciPy and FFmpeg. Web search was disabled by instruction (web_search = 0). All attempts were graded after submission. Both models belong to the same family.
+
+- GPT-6 Astra, run 1, reward 1. Used 390 observations across seven surface tracks in a perspective sphere model with constant rotation. Reported RMS reprojection error of 0.21 pixel and sensitivity of approximately 1 rad/s to calibration and track selection.
+- GPT-6.2 Astra, run 1, reward 1. Fit a common rotation with eight surface spots and time-varying projection. Reported per-coordinate reprojection RMS of 0.14 pixels. Noted uncertainty in the absolute camera calibration.
+- GPT-6 Astra, run 2, reward 0. Fit five surface-mark trajectories using perspective and constant spin. The reported 0.18 pixel reprojection RMS left an estimated 1 to 2 rad/s uncertainty under geometry changes.
+- GPT-6.2 Astra, run 2, reward 1. Fit a moving sphere and common rotation using eight surface tracks and two cross-gap links. Reported 0.15 pixel per-coordinate reprojection RMS and residual uncertainty in the estimated camera calibration.
