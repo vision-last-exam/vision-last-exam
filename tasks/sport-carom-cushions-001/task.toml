@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-carom-cushions-001"
+version = "0.1.0"
+description = "Jointly predict the exact ordered first three cushions (T/B/L/R) and normalized 3rd-cushion impact position (within +/-0.05) of the white cue ball in 10 silent dead-vertical overhead professional three-cushion carom billiards shots, truncated ~130-140 ms strictly before first rail impact."
+keywords = ["vle", "superhuman-vision", "sports", "billiards", "carom", "three-cushion", "spin-physics", "silent-video"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "bilibili"
+source_id = "BV1iq4y1D7Rg;BV1NL4y1q7po"
+source_license = "Bilibili-Academic-Research"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "592x322"
+video_fps = 30
+video_duration_sec = 21.75
+reward_rule = "1 if all 10/10 clips match BOTH exact ordered 3-cushion sequence over {T, B, L, R} AND normalized 3rd-cushion impact position c3_pos within +/-0.05, otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
