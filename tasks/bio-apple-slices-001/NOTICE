@@ -1,0 +1,11 @@
+Source photographs
+Dirk Elias Schut, Anna Katharina Trull and Michiel Couvée.
+Dataset of CT scans, slice photographs, and visual browning scores of
+120 'Kanzi' apples. Zenodo. https://doi.org/10.5281/zenodo.8167285
+Archive slice_photos_crop.zip, CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+The photographs were centrally cropped, area-resampled and masked to a
+circular aperture. Loose faces were renamed, shuffled and rotated in quarter
+turns. The photographs and their reproductions in the comparison sheet
+retain CC BY 4.0 attribution. See authoring/capture.json for the mapping.

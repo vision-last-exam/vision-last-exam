@@ -1,0 +1,158 @@
+{
+  "methods": {
+    "full": {
+      "photos": 36,
+      "exact": 36,
+      "wrong": []
+    },
+    "size_only": {
+      "photos": 4,
+      "exact": 2,
+      "wrong": [
+        "A02",
+        "A03",
+        "A05",
+        "A06",
+        "A08",
+        "A09",
+        "B02",
+        "B03",
+        "B05",
+        "B06",
+        "B08",
+        "B09",
+        "C02",
+        "C03",
+        "C05",
+        "C06",
+        "C08",
+        "C09",
+        "D02",
+        "D03",
+        "D06",
+        "D08",
+        "D09",
+        "E02",
+        "E03",
+        "E05",
+        "E06",
+        "E08",
+        "E09",
+        "F02",
+        "F05",
+        "F06",
+        "F08",
+        "F09"
+      ]
+    },
+    "adjacent_anchor": {
+      "photos": 13,
+      "exact": 13,
+      "wrong": [
+        "A02",
+        "A05",
+        "B03",
+        "B05",
+        "B06",
+        "B09",
+        "C03",
+        "C05",
+        "C06",
+        "C08",
+        "C09",
+        "D03",
+        "D05",
+        "D08",
+        "D09",
+        "E06",
+        "E08",
+        "E09",
+        "F03",
+        "F05",
+        "F06",
+        "F08",
+        "F09"
+      ]
+    },
+    "weighted_anchors": {
+      "photos": 30,
+      "exact": 30,
+      "wrong": [
+        "B03",
+        "B05",
+        "B06",
+        "B09",
+        "C03",
+        "C05"
+      ]
+    },
+    "gray_joint": {
+      "photos": 32,
+      "exact": 32,
+      "wrong": [
+        "C03",
+        "C05",
+        "F08",
+        "F09"
+      ]
+    },
+    "rgb_joint": {
+      "photos": 32,
+      "exact": 32,
+      "wrong": [
+        "C03",
+        "C05",
+        "F08",
+        "F09"
+      ]
+    },
+    "colour_joint": {
+      "photos": 34,
+      "exact": 34,
+      "wrong": [
+        "A08",
+        "A09"
+      ]
+    },
+    "structure_joint": {
+      "photos": 22,
+      "exact": 22,
+      "wrong": [
+        "A05",
+        "A06",
+        "B02",
+        "C03",
+        "C05",
+        "D05",
+        "D06",
+        "D08",
+        "D09",
+        "E02",
+        "F02",
+        "F03",
+        "F08",
+        "F09"
+      ]
+    },
+    "joint_80": {
+      "photos": 36,
+      "exact": 36,
+      "wrong": []
+    },
+    "joint_140": {
+      "photos": 36,
+      "exact": 36,
+      "wrong": []
+    }
+  },
+  "alternatives": {
+    "cost": 25.455330721372082,
+    "next_assignment": 25.466815439203206,
+    "assignment_gap": 0.011484717831123703,
+    "changed_gaps": [
+      "F07"
+    ],
+    "orientation_gap": 0.11208459178648145,
+    "closest_orientation": "A07"
+  }
+}

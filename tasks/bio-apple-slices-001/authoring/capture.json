@@ -1,0 +1,373 @@
+{
+  "record": 8167285,
+  "ids": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "files": {
+    "A01": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_3.png",
+      "sha256": "07dbd1e194a96ebaf05dc18dd31094ed357360c439a9eee0e4f1e269c061bfd8",
+      "position": "A01",
+      "ccw": 0
+    },
+    "Q33": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_4.png",
+      "sha256": "44ecb0fcdad60f1016932241a3a3bc182b92d9a3b33264779d52e7182df551f5",
+      "position": "A02",
+      "ccw": 2
+    },
+    "Q36": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_5.png",
+      "sha256": "b355d587acd308f324de6fdd05b8b2113af3ea0fa49bdfb74235a649d5622ad8",
+      "position": "A03",
+      "ccw": 2
+    },
+    "A04": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_6.png",
+      "sha256": "226e11a9c21037223c588ba8fe7b1400d5e5d6ce4eefcf31ae94a951f013c6e6",
+      "position": "A04",
+      "ccw": 0
+    },
+    "Q07": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_7.png",
+      "sha256": "3626c141b199df0de39073ab703ae86c7e9a4ca051c68661eeed4c91f64a9761",
+      "position": "A05",
+      "ccw": 2
+    },
+    "Q01": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_8.png",
+      "sha256": "a335691df933079c23e12a69c09f354e195f71af7888ac8304823e10c18b5e87",
+      "position": "A06",
+      "ccw": 3
+    },
+    "A07": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_9.png",
+      "sha256": "93c33e6dec519305abe5da9967d9f4d9bb2b2e4976e9002a76f3b74c489e37d9",
+      "position": "A07",
+      "ccw": 0
+    },
+    "Q27": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_10.png",
+      "sha256": "52f6420c0b9c7b3574887f6d9bcc1b4dfb3d75fcd0577bab0bb12899b283d46e",
+      "position": "A08",
+      "ccw": 2
+    },
+    "Q23": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_11.png",
+      "sha256": "68bd7d085d52b330f34503f1add9813da1624144eba3688e24e7937d76757c26",
+      "position": "A09",
+      "ccw": 3
+    },
+    "A10": {
+      "path": "slice_photos_crop/1/Kanzi1_slice_12.png",
+      "sha256": "ff63008fa0a5e38f62404e432f40130ee78e9e6d418e97fa4662caf0ba99f8bc",
+      "position": "A10",
+      "ccw": 0
+    },
+    "B01": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_3.png",
+      "sha256": "b46e3323a460ec38e9ebbcbdf6f128f42ab8bfbc412fd1445b3a0e217fca8870",
+      "position": "B01",
+      "ccw": 0
+    },
+    "Q32": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_4.png",
+      "sha256": "f54b7bd943d25d9e90272ccd2e810ed214297564b4241184087d2facb412184f",
+      "position": "B02",
+      "ccw": 0
+    },
+    "Q17": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_5.png",
+      "sha256": "9c0079f6da61f119951a36657987c3c12f719e4a60cd1e1b4e93918c2e93d929",
+      "position": "B03",
+      "ccw": 0
+    },
+    "B04": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_6.png",
+      "sha256": "6b881a0b5ef276ab907082d98a6083a2808f28a6aae33143d2232aea726e9115",
+      "position": "B04",
+      "ccw": 0
+    },
+    "Q09": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_7.png",
+      "sha256": "08d2447bcc68fb1cf70c8ac345c38700ef84e877004354c54618b16798d25362",
+      "position": "B05",
+      "ccw": 1
+    },
+    "Q03": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_8.png",
+      "sha256": "cabe5cac0c636813b03bd3c6339dd1211e9463357fd1e309aa1a786b0fd64fbc",
+      "position": "B06",
+      "ccw": 2
+    },
+    "B07": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_9.png",
+      "sha256": "6a80db57d94347d52ae82151e30e9c1a5925f67ce7f6f4368b68a2663d073862",
+      "position": "B07",
+      "ccw": 0
+    },
+    "Q20": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_10.png",
+      "sha256": "444492e5116414d86a1361d6caa17e680b01c02e9fca5a4c452c9ad08b7c6971",
+      "position": "B08",
+      "ccw": 3
+    },
+    "Q29": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_11.png",
+      "sha256": "87e9598b3a005cb9e53fb06fc83e97074b770766879fca4108301df0931afb07",
+      "position": "B09",
+      "ccw": 1
+    },
+    "B10": {
+      "path": "slice_photos_crop/2/Kanzi2_slice_12.png",
+      "sha256": "715e83ba6ee435b314ce58cb6acf148c8c3cd0c28fc67bc88bcabc1428d923dc",
+      "position": "B10",
+      "ccw": 0
+    },
+    "C01": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_2.png",
+      "sha256": "8f344e2d629f5833daa988e9c96e33cc14f76fc4220d2cae7a26ec6768da3b7f",
+      "position": "C01",
+      "ccw": 0
+    },
+    "Q08": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_3.png",
+      "sha256": "53ab193b158b8e5577be9c80e173cb34464f81d0f8490ac5a01f62014860a003",
+      "position": "C02",
+      "ccw": 0
+    },
+    "Q06": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_4.png",
+      "sha256": "bb3165e6c4bf553cafe93e92e745a4fa0f6cd95cc8950c345214423b596a1f8b",
+      "position": "C03",
+      "ccw": 3
+    },
+    "C04": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_5.png",
+      "sha256": "5268f3b50642d0ddbf0386fa793126181ffc105e0d086bf30eb35d2d15f5c58c",
+      "position": "C04",
+      "ccw": 0
+    },
+    "Q13": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_6.png",
+      "sha256": "436a30a2e7f5b63df5eb23b3cce627ba0e02957dbc89f0f2df1cfd7a580bdf04",
+      "position": "C05",
+      "ccw": 2
+    },
+    "Q14": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_7.png",
+      "sha256": "e3a486c255d037b331d3d54df6b21876da185a05557a697a00c804d87a438f3b",
+      "position": "C06",
+      "ccw": 3
+    },
+    "C07": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_8.png",
+      "sha256": "d332d99f2cbc873e217f4f6c3ef163101ea8df2d1e9c851648b69f18d5d9f1fd",
+      "position": "C07",
+      "ccw": 0
+    },
+    "Q30": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_9.png",
+      "sha256": "a4693eabaa7173ef2410e252ac595bc6c6ed6ddbbc26b797014faf856f2d8dc8",
+      "position": "C08",
+      "ccw": 3
+    },
+    "Q18": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_10.png",
+      "sha256": "659d18d676bb4745eb37d54ad26853dcd85c4f6af40f9b8d99cdb879b251941d",
+      "position": "C09",
+      "ccw": 3
+    },
+    "C10": {
+      "path": "slice_photos_crop/4/Kanzi4_slice_11.png",
+      "sha256": "bd39160d0c62fe2b74373b00aefc458ad213ebdc579e90a5eacdadedbb6098f3",
+      "position": "C10",
+      "ccw": 0
+    },
+    "D01": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_2.png",
+      "sha256": "0d55140c5c7b7484ecc3f9c71abe0afec9ea560e7c24e14e7e340eea00ce12db",
+      "position": "D01",
+      "ccw": 0
+    },
+    "Q11": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_3.png",
+      "sha256": "01558932f6933dbeba8cc7022cd4d7e0f673196df0fd3c3536265ff33f9c2da2",
+      "position": "D02",
+      "ccw": 0
+    },
+    "Q10": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_4.png",
+      "sha256": "23b19092b6cd02d4eb250525d8a9959b2f4bdf9003a5cd6423d325975c6a00e5",
+      "position": "D03",
+      "ccw": 3
+    },
+    "D04": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_5.png",
+      "sha256": "babf40e7cb6ade241ab19fed6ed36679af7305e345650d8092cf9cd736e130b3",
+      "position": "D04",
+      "ccw": 0
+    },
+    "Q24": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_6.png",
+      "sha256": "fd0ad1940b0f904069c66b51ce2c71daccbc2bedef009f6816a30a3cdb29296e",
+      "position": "D05",
+      "ccw": 0
+    },
+    "Q05": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_7.png",
+      "sha256": "a438939f6e707da3387e1c6d76fb9574c89be4c51697a8ee69830a4693cdb80a",
+      "position": "D06",
+      "ccw": 1
+    },
+    "D07": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_8.png",
+      "sha256": "cf4ad116976fac04807f10b2d0603be44e4894781ce2bd64090ec67d5f8dd58d",
+      "position": "D07",
+      "ccw": 0
+    },
+    "Q21": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_9.png",
+      "sha256": "4e891418a693e03ae3209a7fb7712ab92b1452a9c28059b44eef68a4ff4280ec",
+      "position": "D08",
+      "ccw": 3
+    },
+    "Q28": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_10.png",
+      "sha256": "920c6fdb70a7db71ae290abce88f166ace7f1deea0c7152507b3b9006da875bf",
+      "position": "D09",
+      "ccw": 0
+    },
+    "D10": {
+      "path": "slice_photos_crop/5/Kanzi5_slice_11.png",
+      "sha256": "04b6c109e9aef69f441615da007680fca54c88f02ba78af1ff30b38820c1b9f0",
+      "position": "D10",
+      "ccw": 0
+    },
+    "E01": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_2.png",
+      "sha256": "cbe0cb7ebba25fe72118c8ff22b34dce88aaa51c4b13b1fe93a0b5a12b623068",
+      "position": "E01",
+      "ccw": 0
+    },
+    "Q35": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_3.png",
+      "sha256": "454bc70578bf66cff0f01a3c700b124f04a57a1c94525442e823ce012235cf79",
+      "position": "E02",
+      "ccw": 2
+    },
+    "Q04": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_4.png",
+      "sha256": "bd46f3308e93da1cb40ffa0eae5e3de6ad1948c3827df30577493a2b93629350",
+      "position": "E03",
+      "ccw": 2
+    },
+    "E04": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_5.png",
+      "sha256": "d9569ff916314b6389cf955f4040edf0e1f35263296597e78aac487fc839f0e7",
+      "position": "E04",
+      "ccw": 0
+    },
+    "Q12": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_6.png",
+      "sha256": "454ade111ca5f98c9c9a42dd0bac4ecbcf0d76fd4534be8f5ed91fd89e470d65",
+      "position": "E05",
+      "ccw": 3
+    },
+    "Q19": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_7.png",
+      "sha256": "6e9d7f5e68cee9e9f11961003226bfa2bf5c3c3172fecdabf59077a147f930b5",
+      "position": "E06",
+      "ccw": 0
+    },
+    "E07": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_8.png",
+      "sha256": "ebe866e8299f2ef4685af5b8b4c47b081f0941c7fc64ba6116598e506bec65c6",
+      "position": "E07",
+      "ccw": 0
+    },
+    "Q16": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_9.png",
+      "sha256": "052acc264278662c2f65695c1c22acbbe44e9f285ca808a2ca946cc673618d36",
+      "position": "E08",
+      "ccw": 0
+    },
+    "Q34": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_10.png",
+      "sha256": "eeb08769c015e17bcddc74887b69b46b8ac55ef33143e03b166fa94864f1b7da",
+      "position": "E09",
+      "ccw": 2
+    },
+    "E10": {
+      "path": "slice_photos_crop/6/Kanzi6_slice_11.png",
+      "sha256": "d4aeb5d01549852423396e5a6089f0fc900c3e8a62604fce4609712db18ea1db",
+      "position": "E10",
+      "ccw": 0
+    },
+    "F01": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_3.png",
+      "sha256": "e56224d1bd4ef2471cafcf065a9a9d1f8eff264821b2a34c2aa4d0389c3dbbe1",
+      "position": "F01",
+      "ccw": 0
+    },
+    "Q25": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_4.png",
+      "sha256": "617dc797d9b103bb812052f2df74ebec86613cec5ae8c54684e1944c919d1f71",
+      "position": "F02",
+      "ccw": 1
+    },
+    "Q26": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_5.png",
+      "sha256": "99514a0741ae48ea28723c2c709fc99d495e63dcf59df34e16d25303bdc33b7a",
+      "position": "F03",
+      "ccw": 0
+    },
+    "F04": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_6.png",
+      "sha256": "00091798ba596a80624da4566391d5623f9338673cd985b6e151d404e397e3c6",
+      "position": "F04",
+      "ccw": 0
+    },
+    "Q31": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_7.png",
+      "sha256": "e30a5d7780dfba5a496fd12dc202a94502753cac8285da616b8a8e1bf9a5ff6a",
+      "position": "F05",
+      "ccw": 0
+    },
+    "Q02": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_8.png",
+      "sha256": "b3e8325ac14fddcb671d72c83a29fc69e899c236cad04202d751c17699635784",
+      "position": "F06",
+      "ccw": 3
+    },
+    "F07": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_9.png",
+      "sha256": "fe6b7076e7645e4f05d6ce6cc1a246ddeca7c5f751368bac8df0e7e31421e33c",
+      "position": "F07",
+      "ccw": 0
+    },
+    "Q22": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_10.png",
+      "sha256": "c40f2c8a4a5c7f521c3d819dd987e6c9bb5dcb32202b4f1551eb2d5806999a32",
+      "position": "F08",
+      "ccw": 1
+    },
+    "Q15": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_11.png",
+      "sha256": "9a38f27d18eb057b06ab3544c3469abdd52113a46d4a968b80c407aba074f402",
+      "position": "F09",
+      "ccw": 2
+    },
+    "F10": {
+      "path": "slice_photos_crop/7/Kanzi7_slice_12.png",
+      "sha256": "b24e7c63d0373cf5c6d00e04c176019dad5080518f99a8ba1bf00dea57934866",
+      "position": "F10",
+      "ccw": 0
+    }
+  }
+}
