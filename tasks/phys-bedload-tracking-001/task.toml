@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-bedload-tracking-001"
+version = "0.1.0"
+description = "Persistent multi-particle identity tracking across 20 trajectories of visually identical transparent glass spheres undergoing dense saltation, bed burial, and 29 pairwise overtakings in real laboratory bedload transport videos"
+keywords = ["vle", "superhuman-vision", "fluid-mechanics", "bedload-transport", "particle-tracking", "granular-flow", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "14624102"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_duration_sec = 4.84
+video_fps = 25
+video_resolution = "1020x100"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 20 tracked spheres across clip_a (10) and clip_b (10) match exact ground-truth end-frame IDs (continuous matched/20 logged in report.json)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

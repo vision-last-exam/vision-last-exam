@@ -1,0 +1,40 @@
+{
+  "clip_a": {
+    "source_frames": [
+      80,
+      200
+    ],
+    "track_ids_S01_to_S10": [
+      37,
+      22,
+      24,
+      26,
+      31,
+      33,
+      34,
+      35,
+      39,
+      38
+    ],
+    "pairwise_x_inversions": 13
+  },
+  "clip_b": {
+    "source_frames": [
+      220,
+      340
+    ],
+    "track_ids_S01_to_S10": [
+      34,
+      59,
+      60,
+      49,
+      50,
+      51,
+      52,
+      61,
+      62,
+      63
+    ],
+    "pairwise_x_inversions": 16
+  }
+}

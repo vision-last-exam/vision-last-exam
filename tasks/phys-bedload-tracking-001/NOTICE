@@ -1,0 +1,29 @@
+Attribution & License Notice
+============================
+
+Task: vle/phys-bedload-tracking-001
+Dataset: Experimental Ground Truths for Particle Tracking with Continuous Energy Minimization
+         for the Study of Segregation in Bedload Transport (LFR bimodal 5 mm / 1.5 mm sequence)
+Source Platform: Zenodo
+Record ID: 14624102
+Source URL: https://zenodo.org/records/14624102
+DOI: https://doi.org/10.5281/zenodo.14624102
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+License URL: https://creativecommons.org/licenses/by/4.0/
+
+Original Scientific Citations:
+- Frey, P., & Ducottet, C. Particle Tracking with Continuous Energy Minimization for the
+  Study of Segregation in Bedload Transport. Experiments in Fluids.
+- Lafaye de Micheaux, H., Ducottet, C., & Frey, P. (2018). Multi-model particle filter-based
+  tracking with switching dynamical state to study bedload transport. Machine Vision and
+  Applications, 29(5), 735-747. https://doi.org/10.1007/s00138-018-0925-z
+- Dudill, A., Frey, P., & Church, M. (2018). Experimental bimodal bedload segregation sequences.
+
+Modifications for Benchmark Packaging:
+- Extracted two strictly disjoint 121-frame contiguous sub-sequences (original LFR frames
+  80-200 -> clip_a.mp4; original LFR frames 220-340 -> clip_b.mp4), right-padded by 1 px
+  from 1019x100 to 1020x100 for standard H.264 YUV420P encoding (CRF 12, 25 fps, silent,
+  metadata stripped) without altering any particle coordinates.
+- Provided exact expert-validated start-frame (frame 0) and randomly shuffled end-frame
+  (frame 120) pixel centers in beads.json for the 10 continuously tracked 5 mm spheres in
+  each clip. Zero human faces appear anywhere in the laboratory flume recordings.
