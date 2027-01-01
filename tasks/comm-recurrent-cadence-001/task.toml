@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-recurrent-cadence-001"
+version = "1.0.0"
+description = "Collate recurrent rhyme formulas in a Middle Dutch bestiary"
+keywords = ["vle", "comm", "D11", "Middle Dutch verse collation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.13757440"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+reward_rule = "Exact unordered set of opposite-order links within rhyme families represented at least three times."
+image_count = 3
+image_resolution = "2350x3103"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
+

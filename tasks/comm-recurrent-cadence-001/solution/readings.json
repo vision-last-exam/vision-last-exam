@@ -1,0 +1,482 @@
+{
+ "AL01": [
+  "leuen",
+  "uheuen"
+ ],
+ "AL02": [
+  "ulieghen",
+  "bedrieghen"
+ ],
+ "AL03": [
+  "goet",
+  "uloet"
+ ],
+ "AL04": [
+  "cleene",
+  "ghemeene"
+ ],
+ "AL05": [
+  "al",
+  "ual"
+ ],
+ "AL06": [
+  "soliin",
+  "siin"
+ ],
+ "AL07": [
+  "lichte",
+  "richte"
+ ],
+ "AL08": [
+  "uiere",
+  "maniere"
+ ],
+ "AL09": [
+  "pinen",
+  "woestinen"
+ ],
+ "AL10": [
+  "draghen",
+  "ueriaghen"
+ ],
+ "AL11": [
+  "fine",
+  "woestine"
+ ],
+ "AL12": [
+  "heet",
+  "ghereet"
+ ],
+ "AL13": [
+  "verstaen",
+  "melaen"
+ ],
+ "AL14": [
+  "broedt",
+  "hoedt"
+ ],
+ "AL15": [
+  null,
+  "nature"
+ ],
+ "AL16": [
+  "sprake",
+  "sake"
+ ],
+ "AL17": [
+  "sanghe",
+  "ontfangen"
+ ],
+ "AL18": [
+  "seere",
+  "meere"
+ ],
+ "AL19": [
+  "augustiin",
+  null
+ ],
+ "AL20": [
+  "lyoen",
+  "doen"
+ ],
+ "AR01": [
+  "ay",
+  "ghewes"
+ ],
+ "AR02": [
+  "sien",
+  "plien"
+ ],
+ "AR03": [
+  "beghinnen",
+  "bringhen"
+ ],
+ "AR04": [
+  "in",
+  "min"
+ ],
+ "AR05": [
+  "groet",
+  "doet"
+ ],
+ "AR06": [
+  "best",
+  "nest"
+ ],
+ "AR07": [
+  "gheneert",
+  "verteert"
+ ],
+ "AR08": [
+  "lucht",
+  "urucht"
+ ],
+ "AR09": [
+  "uanghe",
+  "langhe"
+ ],
+ "AR10": [
+  "driuen",
+  "scriuen"
+ ],
+ "AR11": [
+  "openbare",
+  "ware"
+ ],
+ "AR12": [
+  "dlatiin",
+  "siin"
+ ],
+ "AR13": [
+  "staen",
+  "ghedaen"
+ ],
+ "AR14": [
+  "sekerlike",
+  "waerlike"
+ ],
+ "AR15": [
+  "holen",
+  "uerstolen"
+ ],
+ "AR16": [
+  "alleene",
+  "ghemeene"
+ ],
+ "AR17": [
+  "aren",
+  "tewaren"
+ ],
+ "AR18": [
+  "mede",
+  "wonderliichede"
+ ],
+ "AR19": [
+  "brant",
+  "uiant"
+ ],
+ "AR20": [
+  "plien",
+  "sien"
+ ],
+ "BL01": [
+  "l",
+  "ruel"
+ ],
+ "BL02": [
+  "wale",
+  "tale"
+ ],
+ "BL03": [
+  "uoeten",
+  "ghemoeten"
+ ],
+ "BL04": [
+  "uoghelkine",
+  "pine"
+ ],
+ "BL05": [
+  "baten",
+  "straten"
+ ],
+ "BL06": [
+  "spise",
+  "wise"
+ ],
+ "BL07": [
+  "medicine",
+  "tesine"
+ ],
+ "BL08": [
+  "cleene",
+  "ghemeene"
+ ],
+ "BL09": [
+  "spareware",
+  "hare"
+ ],
+ "BL10": [
+  "seghet",
+  "pleghet"
+ ],
+ "BL11": [
+  "ioeien",
+  "proeien"
+ ],
+ "BL12": [
+  "ulieghen",
+  "heghen"
+ ],
+ "BL13": [
+  "an",
+  "can"
+ ],
+ "BL14": [
+  "ay",
+  "es"
+ ],
+ "BL15": [
+  "aren",
+  "tewaren"
+ ],
+ "BL16": [
+  "riuieren",
+  "manieren"
+ ],
+ "BL17": [
+  "merken",
+  "betken"
+ ],
+ "BL18": [
+  "seghet",
+  "leghet"
+ ],
+ "BL19": [
+  "groet",
+  "ghenoet"
+ ],
+ "BL20": [
+  "al",
+  "ghetal"
+ ],
+ "BR01": [
+  "uoghelkiin",
+  "siin"
+ ],
+ "BR02": [
+  "sien",
+  "plien"
+ ],
+ "BR03": [
+  "nesten",
+  "besten"
+ ],
+ "BR04": [
+  "wise",
+  "spise"
+ ],
+ "BR05": [
+  "scare",
+  "ware"
+ ],
+ "BR06": [
+  "ghegheuen",
+  "leuen"
+ ],
+ "BR07": [
+  "uoghel",
+  "vloghel"
+ ],
+ "BR08": [
+  "becke",
+  "mecke"
+ ],
+ "BR09": [
+  "riuieren",
+  "manieren"
+ ],
+ "BR10": [
+  "best",
+  "nest"
+ ],
+ "BR11": [
+  "ionghe",
+  "spronghe"
+ ],
+ "BR12": [
+  "verladen",
+  "scaden"
+ ],
+ "BR13": [
+  "spise",
+  "wise"
+ ],
+ "BR14": [
+  "suaer",
+  "aldaer"
+ ],
+ "BR15": [
+  "weet",
+  "heet"
+ ],
+ "BR16": [
+  "tiit",
+  "wiit"
+ ],
+ "BR17": [
+  "wint",
+  "uint"
+ ],
+ "BR18": [
+  "verdroeghen",
+  "toeghen"
+ ],
+ "BR19": [
+  "beuant",
+  "lant"
+ ],
+ "BR20": [
+  "verstaen",
+  "ontfaen"
+ ],
+ "CL01": [
+  "goet",
+  "broet"
+ ],
+ "CL02": [
+  "mede",
+  "sede"
+ ],
+ "CL03": [
+  "spreect",
+  "steect"
+ ],
+ "CL04": [
+  "uoedene",
+  "broedene"
+ ],
+ "CL05": [
+  "cranc",
+  "danc"
+ ],
+ "CL06": [
+  "heeren",
+  "leeren"
+ ],
+ "CL07": [
+  "mede",
+  "lede"
+ ],
+ "CL08": [
+  "proeie",
+  "joeie"
+ ],
+ "CL09": [
+  "cranc",
+  "ghemanc"
+ ],
+ "CL10": [
+  "spreken",
+  "steken"
+ ],
+ "CL11": [
+  "sede",
+  "mede"
+ ],
+ "CL12": [
+  "edelinghe",
+  "bringhe"
+ ],
+ "CL13": [
+  "teualle",
+  "alle"
+ ],
+ "CL14": [
+  "emmermeere",
+  "eere"
+ ],
+ "CL15": [
+  "bekent",
+  "orient"
+ ],
+ "CL16": [
+  "seghet",
+  "pleghet"
+ ],
+ "CL17": [
+  "niet",
+  "ghebietd"
+ ],
+ "CL18": [
+  "stont",
+  "cont"
+ ],
+ "CL19": [
+  "beuest",
+  "nest"
+ ],
+ "CL20": [
+  "daer",
+  "haer"
+ ],
+ "CR01": [
+  "ay",
+  "es"
+ ],
+ "CR02": [
+  "winnet",
+  "kinnet"
+ ],
+ "CR03": [
+  "iaer",
+  "waer"
+ ],
+ "CR04": [
+  "el",
+  "wel"
+ ],
+ "CR05": [
+  "winnet",
+  "kinnet"
+ ],
+ "CR06": [
+  "macht",
+  "dracht"
+ ],
+ "CR07": [
+  "risen",
+  "wisen"
+ ],
+ "CR08": [
+  "ay",
+  "es"
+ ],
+ "CR09": [
+  "uut",
+  "luit"
+ ],
+ "CR10": [
+  "nest",
+  "gheuest"
+ ],
+ "CR11": [
+  "broet",
+  "goet"
+ ],
+ "CR12": [
+  "gnoech",
+  "gheuoech"
+ ],
+ "CR13": [
+  "comen",
+  "teuromen"
+ ],
+ "CR14": [
+  "uoeden",
+  "broeder"
+ ],
+ "CR15": [
+  "ouden",
+  "ghehousden"
+ ],
+ "CR16": [
+  "wel",
+  "l"
+ ],
+ "CR17": [
+  "seghet",
+  "leghet"
+ ],
+ "CR18": [
+  "wet",
+  "gheset"
+ ],
+ "CR19": [
+  "ulucht",
+  "lucht"
+ ],
+ "CR20": [
+  "wel",
+  "fel"
+ ]
+}
