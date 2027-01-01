@@ -1,0 +1,10 @@
+Data Provenance, Processing, License Grant, and Attribution Notice
+
+The quantitative phase microscopy time-lapse sequences and fluorescence-calibrated cell-death ground truth in this task originate from Vicar et al. (Zenodo record 2601562, mirrored via `Emulated-Inc/sci-cell-death-qpi-new-line`):
+- Primary Zenodo record: https://doi.org/10.5281/zenodo.2601562
+- Publication: Vicar, T., Raudenska, M., Gumulec, J., Masarik, M., & Balvan, J. (2020). Quantitative phase microscopy timelapse dataset of PNT1A, DU-145 and LNCaP cells with annotated caspase 3,7-dependent and independent cell death. Scientific Reports, 10, 1566. https://doi.org/10.1038/s41598-020-58474-w
+- Mirror repository: https://huggingface.co/datasets/Emulated-Inc/sci-cell-death-qpi-new-line
+- License grant (`CC-BY-4.0`): Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+- Modifications applied for this benchmark task (original dataset authors do not endorse benchmark modifications):
+  1. Deterministically stratified 24 live-cell QPI sequences (`200` frames at `6.0 min/frame` = `20.0 h`, `1.258 um` native pixel pitch) uniformly across all 6 `(DU145, PNT1A) x (staurosporine, doxorubicin, black_phosphorus)` cytotoxic regimes (`9 apoptosis`, `9 necrosis`, `6 survival`), retaining natural peripheral neighbor-cell migration/division interference around the `t = 0`-centered target cell.
+  2. Center-cropped strictly unpadded `56x56` native sensor fields, mapped dry-mass surface density `[0.0, 2.50] pg/um^2` linearly to `[0, 255]`, upscaled `3x` nearest-neighbor to `168x168`, and encoded metadata-stripped silent H.264 `.mp4` videos at `16 fps` (`12.5 s`, `-an`).

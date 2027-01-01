@@ -1,0 +1,36 @@
+{
+  "total_cells": 24,
+  "min_matched_required": 19,
+  "death_frame_tol": 6,
+  "class_balance": {
+    "apoptosis": 9,
+    "necrosis": 9,
+    "survival": 6
+  },
+  "baselines": {
+    "0_image_majority_prior": {
+      "fate_correct": 9,
+      "full_correct": 0,
+      "total": 24,
+      "reward": 0
+    },
+    "whole_fov_drymass_changepoint": {
+      "fate_correct": 11,
+      "full_correct": 2,
+      "total": 24,
+      "reward": 0
+    },
+    "central_cc_tracker_kinematics": {
+      "fate_correct": 12,
+      "full_correct": 3,
+      "total": 24,
+      "reward": 0
+    },
+    "loo_1nn_8feature_kinematics": {
+      "fate_correct": 10,
+      "full_correct": 4,
+      "total": 24,
+      "reward": 0
+    }
+  }
+}

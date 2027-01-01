@@ -1,0 +1,22 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (strictly airgapped Docker with network_mode=no-network + egress firewall, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "high",
+  "web_search": "disabled",
+  "airgapped": true,
+  "valid_format": true,
+  "fate_correct_count": 15,
+  "full_item_correct_count": 9,
+  "min_matched_required": 19,
+  "total": 24,
+  "continuous_score": 0.375,
+  "binary_reward": 0,
+  "usage": {
+    "agent_steps": 199,
+    "runtime_sec": 3564,
+    "input_tokens": 18573747,
+    "cached_input_tokens": 15327885,
+    "output_tokens": 37876
+  },
+  "attribution": "Across 199 steps (59.4 min, 18.57M input tokens), airgapped gpt-6.3-astra built template-aligned difference-image trackers and multi-frame visual grids, emitted a schema-valid 24-cell answer.json, and scored 9/24 full items (37.50% < 19/24 -> reward = 0; fate accuracy 15/24 = 62.5%), losing target lock during peripheral neighbor-cell collisions and misjudging doxorubicin/staurosporine onset frames by 36-125 frames."
+}

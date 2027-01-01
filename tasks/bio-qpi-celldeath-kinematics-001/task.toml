@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-qpi-celldeath-kinematics-001"
+version = "0.1.0"
+description = "Target-cell tracking and joint cell-death fate (apoptosis, necrosis, survival) + exact death-onset frame inversion across 24 crowded multi-drug quantitative phase imaging (QPI) live-cell time-lapses"
+keywords = ["vle", "superhuman-vision", "biology", "qpi", "holotomography", "apoptosis", "necrosis", "time-lapse", "D03", "bio"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.2601562"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "168x168"
+video_fps = 16
+video_duration_sec = 12.5
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 24 cell records are schema-valid and at least 19 of 24 crowded QPI live-cell videos simultaneously match exact fluorescence-calibrated fate ('apoptosis', 'necrosis', 'survival') and death_frame within +/-6 frames (null for survival)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
