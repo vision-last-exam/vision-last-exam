@@ -1,0 +1,57 @@
+{
+  "task": "vle/geo-terrain-multisensor-001",
+  "audit_seed": 202741,
+  "shipped_build_drop_audit": {
+    "totals": {
+      "views": 20,
+      "total_draws": 1467,
+      "geom_visibility_valid": 718,
+      "dropped_r2_lt_0_50": 373,
+      "kept_fallback_r2_0_50_to_0_66": 318,
+      "early_accepted_r2_ge_0_66": 18,
+      "exhausted_500_draws_views": 2
+    },
+    "per_view": [
+      {"terrain": "D01", "site": "Bighorn_Canyon", "sensor": "TIR",  "draws": 2,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.683},
+      {"terrain": "D01", "site": "Bighorn_Canyon", "sensor": "SWIR", "draws": 500, "geom_ok": 272, "drop_lt_50": 118, "in_50_66": 151, "early_ge_66": 0, "final_r2": 0.642},
+      {"terrain": "D02", "site": "Canyonlands",    "sensor": "TIR",  "draws": 2,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.785},
+      {"terrain": "D02", "site": "Canyonlands",    "sensor": "SWIR", "draws": 124, "geom_ok": 48,  "drop_lt_50": 21,  "in_50_66": 26,  "early_ge_66": 1, "final_r2": 0.667},
+      {"terrain": "D03", "site": "Bryce_Canyon",   "sensor": "TIR",  "draws": 2,   "geom_ok": 2,   "drop_lt_50": 0,   "in_50_66": 1,   "early_ge_66": 1, "final_r2": 0.693},
+      {"terrain": "D03", "site": "Bryce_Canyon",   "sensor": "SWIR", "draws": 122, "geom_ok": 73,  "drop_lt_50": 55,  "in_50_66": 17,  "early_ge_66": 1, "final_r2": 0.666},
+      {"terrain": "D04", "site": "Grand_Canyon",   "sensor": "TIR",  "draws": 1,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.771},
+      {"terrain": "D04", "site": "Grand_Canyon",   "sensor": "SWIR", "draws": 30,  "geom_ok": 14,  "drop_lt_50": 1,   "in_50_66": 12,  "early_ge_66": 1, "final_r2": 0.702},
+      {"terrain": "D05", "site": "Desolation_UT",  "sensor": "TIR",  "draws": 2,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.863},
+      {"terrain": "D05", "site": "Desolation_UT",  "sensor": "SWIR", "draws": 3,   "geom_ok": 3,   "drop_lt_50": 0,   "in_50_66": 2,   "early_ge_66": 1, "final_r2": 0.698},
+      {"terrain": "D06", "site": "Marble_Canyon",  "sensor": "TIR",  "draws": 98,  "geom_ok": 80,  "drop_lt_50": 55,  "in_50_66": 23,  "early_ge_66": 1, "final_r2": 0.664},
+      {"terrain": "D06", "site": "Marble_Canyon",  "sensor": "SWIR", "draws": 59,  "geom_ok": 35,  "drop_lt_50": 17,  "in_50_66": 17,  "early_ge_66": 1, "final_r2": 0.671},
+      {"terrain": "D07", "site": "Gila_Canyon",    "sensor": "TIR",  "draws": 1,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.798},
+      {"terrain": "D07", "site": "Gila_Canyon",    "sensor": "SWIR", "draws": 2,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.675},
+      {"terrain": "D08", "site": "Hells_Canyon",   "sensor": "TIR",  "draws": 1,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.818},
+      {"terrain": "D08", "site": "Hells_Canyon",   "sensor": "SWIR", "draws": 1,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.672},
+      {"terrain": "D09", "site": "Guadalupe_Mts",  "sensor": "TIR",  "draws": 4,   "geom_ok": 3,   "drop_lt_50": 0,   "in_50_66": 2,   "early_ge_66": 1, "final_r2": 0.702},
+      {"terrain": "D09", "site": "Guadalupe_Mts",  "sensor": "SWIR", "draws": 500, "geom_ok": 174, "drop_lt_50": 106, "in_50_66": 63,  "early_ge_66": 0, "final_r2": 0.639},
+      {"terrain": "D10", "site": "Salmon_River",   "sensor": "TIR",  "draws": 1,   "geom_ok": 1,   "drop_lt_50": 0,   "in_50_66": 0,   "early_ge_66": 1, "final_r2": 0.813},
+      {"terrain": "D10", "site": "Salmon_River",   "sensor": "SWIR", "draws": 12,  "geom_ok": 5,   "drop_lt_50": 0,   "in_50_66": 4,   "early_ge_66": 1, "final_r2": 0.821}
+    ]
+  },
+  "geometry_and_visibility_only_ablation": {
+    "description": "Same RNG seed (202741), selecting the first pose per view satisfying only geometry and visibility constraints (in-bounds, unoccluded center <=0.75 px, TIR/SWIR center separation >=100 px) with zero shading R2 filtering, then evaluated with the unmodified blind 3D solver (authoring/verify_solvability.py).",
+    "r2_distribution": {
+      "min": 0.220,
+      "median": 0.632,
+      "max": 0.838,
+      "views_below_0_50": 4
+    },
+    "unmodified_blind_solver_result": {
+      "matched_terrains_full": 4,
+      "total_terrains": 10,
+      "matched_views_full": 13,
+      "total_views": 20,
+      "tir_id_matched": 10,
+      "tir_full_6dof_matched": 8,
+      "swir_id_matched": 7,
+      "swir_full_6dof_matched": 5,
+      "reward": 0
+    }
+  }
+}

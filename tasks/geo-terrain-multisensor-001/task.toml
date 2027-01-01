@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-terrain-multisensor-001"
+version = "0.1.0"
+description = "Three-sensor 6-DOF 3D oblique perspective Terrain-Relative Navigation: recovering full 6-DOF pinhole camera poses (target ground point, azimuth, off-nadir tilt, roll, and slant range) for 20 shuffled oblique Landsat-8/9 Thermal IR and SWIR2 views draped on 10 real 3D Copernicus GLO-30 DEM canyon heightfields"
+keywords = ["vle", "superhuman-vision", "super-decoding", "earth-sciences", "geophysics", "dem", "thermal-infrared", "swir", "cross-modal", "landsat", "3d-pose", "terrain-relative-navigation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Microsoft Planetary Computer (Copernicus GLO-30 DEM / USGS Landsat C2L2)"
+source_id = "cop-dem-glo-30_x_landsat-c2-l2_10_dendritic_canyons_3d_oblique"
+source_license = "CC0-1.0 / Public-Domain-US-Government / Copernicus-Open"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "512x512 (DEM) / 192x192 (oblique TIR, oblique SWIR2)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 10 terrains (D01..D10) match exact TIR and SWIR2 bijections, <= 6.0 px target center error, <= 4.0 deg azimuth error, <= 3.5 deg off-nadir tilt error, <= 3.5 deg roll error, and <= 250.0 m slant-range error"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

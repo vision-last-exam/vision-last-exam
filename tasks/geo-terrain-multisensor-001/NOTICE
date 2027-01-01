@@ -1,0 +1,30 @@
+Data Attribution and Licenses for geo-terrain-multisensor-001
+=============================================================
+
+1. Bare-Earth Topographic Elevation (dem/D01.png .. D10.png):
+   - Source: Copernicus Global Digital Elevation Model (GLO-30 DEM, 30 m posting), European Space
+     Agency (ESA) / Airbus, accessed via Microsoft Planetary Computer STAC (`cop-dem-glo-30`).
+   - License: Copernicus Open Access / ESA WorldDEM public open license (free, full, and open
+     access for research, commercial, and redistribution use with attribution to ESA/Copernicus).
+
+2. Thermal Infrared Surface Temperature (tir/T01.png .. T10.png) & Shortwave-Infrared Mineralogy
+   (swir/S01.png .. S10.png):
+   - Source: USGS / NASA Landsat-8 and Landsat-9 Collection 2 Level-2 Science Products
+     (`lwir11` Band 10: 10.6-11.2 um thermal surface temperature; `swir22` Band 7: 2.11-2.29 um
+     shortwave-infrared reflectance), accessed via Microsoft Planetary Computer STAC (`landsat-c2-l2`).
+   - License: Public-Domain-US-Government (U.S. Geological Survey / NASA Earth-observation archives
+     are free of copyright restrictions and freely redistributable).
+
+Modifications:
+- Ten high-relief dendritic mountain and canyon landscapes (15.36 km x 15.36 km at 30.0 m/px,
+  co-registered in native UTM projection, 800-1923 m vertical relief) are stored as 512x512 8-bit
+  bare-earth DEMs (`D01..D10.png`) at a uniform vertical elevation scale of 8.0 meters per gray
+  level above each tile floor (`Z_up = 8.0 * g`, zero clipping).
+- Co-registered real USGS Landsat-8/9 Thermal IR (`lwir11`) and Shortwave-Infrared (`swir22`)
+  radiance observations are geometrically reprojected over each 3D Copernicus DEM heightfield
+  via exact pinhole perspective first-hit intersection (zero synthetic textures, zero synthetic
+  illumination, zero generative processing) from independent, unoccluded, spatially offset 6-DOF
+  oblique camera poses (`192x192`, `fx = fy = 260 px`, off-nadir tilt 32-52 deg, roll in
+  [-45, +45] deg, azimuth in [0, 360) deg, slant range 3600-5400 m), independently shuffled
+  (`T01..T10.png`, `S01..S10.png`), and locally contrast-normalized with all geographic metadata
+  stripped.

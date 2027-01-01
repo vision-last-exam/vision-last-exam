@@ -1,0 +1,392 @@
+{
+  "task": "vle/geo-terrain-multisensor-001",
+  "pos_tol_px": 6.0,
+  "azimuth_tol_deg": 4.0,
+  "off_nadir_tol_deg": 3.5,
+  "roll_tol_deg": 3.5,
+  "slant_range_tol_m": 250.0,
+  "camera": {
+    "img_size": 192,
+    "focal_px": 260.0,
+    "xy_scale_m": 30.0,
+    "z_scale_m": 8.0
+  },
+  "terrains": {
+    "D01": {
+      "tir_id": "T05",
+      "tir_cx": 225.09,
+      "tir_cy": 348.74,
+      "tir_azimuth_deg": 326.3,
+      "tir_off_nadir_deg": 42.8,
+      "tir_roll_deg": 5.3,
+      "tir_slant_range_m": 4774.7,
+      "swir_id": "S05",
+      "swir_cx": 330.22,
+      "swir_cy": 181.61,
+      "swir_azimuth_deg": 37.5,
+      "swir_off_nadir_deg": 46.5,
+      "swir_roll_deg": 44.3,
+      "swir_slant_range_m": 3917.8
+    },
+    "D02": {
+      "tir_id": "T09",
+      "tir_cx": 246.39,
+      "tir_cy": 200.61,
+      "tir_azimuth_deg": 328.7,
+      "tir_off_nadir_deg": 49.3,
+      "tir_roll_deg": -0.7,
+      "tir_slant_range_m": 4167.0,
+      "swir_id": "S01",
+      "swir_cx": 344.1,
+      "swir_cy": 344.87,
+      "swir_azimuth_deg": 100.1,
+      "swir_off_nadir_deg": 33.9,
+      "swir_roll_deg": -14.4,
+      "swir_slant_range_m": 5284.5
+    },
+    "D03": {
+      "tir_id": "T04",
+      "tir_cx": 149.84,
+      "tir_cy": 240.09,
+      "tir_azimuth_deg": 68.6,
+      "tir_off_nadir_deg": 50.9,
+      "tir_roll_deg": 9.5,
+      "tir_slant_range_m": 4363.1,
+      "swir_id": "S07",
+      "swir_cx": 264.19,
+      "swir_cy": 326.03,
+      "swir_azimuth_deg": 257.0,
+      "swir_off_nadir_deg": 36.8,
+      "swir_roll_deg": 15.4,
+      "swir_slant_range_m": 3618.7
+    },
+    "D04": {
+      "tir_id": "T03",
+      "tir_cx": 337.8,
+      "tir_cy": 221.65,
+      "tir_azimuth_deg": 312.0,
+      "tir_off_nadir_deg": 43.5,
+      "tir_roll_deg": 3.7,
+      "tir_slant_range_m": 3671.6,
+      "swir_id": "S06",
+      "swir_cx": 191.38,
+      "swir_cy": 226.17,
+      "swir_azimuth_deg": 343.7,
+      "swir_off_nadir_deg": 32.3,
+      "swir_roll_deg": 7.9,
+      "swir_slant_range_m": 5380.7
+    },
+    "D05": {
+      "tir_id": "T06",
+      "tir_cx": 245.42,
+      "tir_cy": 307.84,
+      "tir_azimuth_deg": 354.6,
+      "tir_off_nadir_deg": 38.2,
+      "tir_roll_deg": 3.1,
+      "tir_slant_range_m": 3694.6,
+      "swir_id": "S03",
+      "swir_cx": 231.71,
+      "swir_cy": 201.56,
+      "swir_azimuth_deg": 344.9,
+      "swir_off_nadir_deg": 39.7,
+      "swir_roll_deg": 21.0,
+      "swir_slant_range_m": 4440.5
+    },
+    "D06": {
+      "tir_id": "T07",
+      "tir_cx": 334.72,
+      "tir_cy": 155.96,
+      "tir_azimuth_deg": 358.3,
+      "tir_off_nadir_deg": 47.5,
+      "tir_roll_deg": 16.9,
+      "tir_slant_range_m": 3675.2,
+      "swir_id": "S10",
+      "swir_cx": 156.96,
+      "swir_cy": 277.16,
+      "swir_azimuth_deg": 51.2,
+      "swir_off_nadir_deg": 37.8,
+      "swir_roll_deg": 43.9,
+      "swir_slant_range_m": 4170.4
+    },
+    "D07": {
+      "tir_id": "T10",
+      "tir_cx": 358.19,
+      "tir_cy": 310.15,
+      "tir_azimuth_deg": 308.0,
+      "tir_off_nadir_deg": 36.0,
+      "tir_roll_deg": -5.0,
+      "tir_slant_range_m": 5246.9,
+      "swir_id": "S02",
+      "swir_cx": 228.43,
+      "swir_cy": 219.93,
+      "swir_azimuth_deg": 265.4,
+      "swir_off_nadir_deg": 40.9,
+      "swir_roll_deg": 36.1,
+      "swir_slant_range_m": 4589.5
+    },
+    "D08": {
+      "tir_id": "T08",
+      "tir_cx": 234.76,
+      "tir_cy": 287.47,
+      "tir_azimuth_deg": 280.5,
+      "tir_off_nadir_deg": 33.4,
+      "tir_roll_deg": -4.5,
+      "tir_slant_range_m": 5111.2,
+      "swir_id": "S04",
+      "swir_cx": 298.22,
+      "swir_cy": 159.56,
+      "swir_azimuth_deg": 307.0,
+      "swir_off_nadir_deg": 36.6,
+      "swir_roll_deg": 38.2,
+      "swir_slant_range_m": 4725.1
+    },
+    "D09": {
+      "tir_id": "T01",
+      "tir_cx": 202.85,
+      "tir_cy": 290.74,
+      "tir_azimuth_deg": 61.4,
+      "tir_off_nadir_deg": 34.2,
+      "tir_roll_deg": 6.2,
+      "tir_slant_range_m": 5015.1,
+      "swir_id": "S09",
+      "swir_cx": 286.67,
+      "swir_cy": 235.69,
+      "swir_azimuth_deg": 94.3,
+      "swir_off_nadir_deg": 45.0,
+      "swir_roll_deg": 6.6,
+      "swir_slant_range_m": 3985.5
+    },
+    "D10": {
+      "tir_id": "T02",
+      "tir_cx": 318.68,
+      "tir_cy": 242.57,
+      "tir_azimuth_deg": 218.0,
+      "tir_off_nadir_deg": 42.7,
+      "tir_roll_deg": -20.1,
+      "tir_slant_range_m": 4655.2,
+      "swir_id": "S08",
+      "swir_cx": 177.93,
+      "swir_cy": 302.87,
+      "swir_azimuth_deg": 10.9,
+      "swir_off_nadir_deg": 33.4,
+      "swir_roll_deg": 26.8,
+      "swir_slant_range_m": 5237.4
+    }
+  },
+  "provenance": {
+    "D01": {
+      "site_name": "Bighorn_Canyon",
+      "z_min_m": 1102.4,
+      "z_span_m": 1107.9,
+      "tir_3d_r2": 0.683,
+      "swir_3d_r2": 0.642,
+      "tir_swir_sep_px": 197.4,
+      "lat": 45.1,
+      "lon": -108.15,
+      "crs": "EPSG:32612",
+      "landsat_id": "LC09_L2SP_037029_20261004_02_T1",
+      "landsat_datetime": "2026-10-04T18:00:56.526467Z",
+      "sun_azimuth_deg": 159.45701497,
+      "sun_elevation_deg": 38.79957991,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N45_00_W109_00_DEM"
+      ],
+      "dem_range_m": [
+        1102.3707275390625,
+        2210.301025390625
+      ]
+    },
+    "D02": {
+      "site_name": "Canyonlands",
+      "z_min_m": 1162.9,
+      "z_span_m": 795.7,
+      "tir_3d_r2": 0.785,
+      "swir_3d_r2": 0.667,
+      "tir_swir_sep_px": 174.2,
+      "lat": 38.22,
+      "lon": -109.9,
+      "crs": "EPSG:32612",
+      "landsat_id": "LC08_L2SP_036034_20261005_02_T1",
+      "landsat_datetime": "2026-10-05T17:56:40.306420Z",
+      "sun_azimuth_deg": 154.91188417,
+      "sun_elevation_deg": 44.50115694,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N38_00_W111_00_DEM",
+        "Copernicus_DSM_COG_10_N38_00_W110_00_DEM"
+      ],
+      "dem_range_m": [
+        1162.8623046875,
+        1958.5870361328125
+      ]
+    },
+    "D03": {
+      "site_name": "Bryce_Canyon",
+      "z_min_m": 1850.6,
+      "z_span_m": 858.8,
+      "tir_3d_r2": 0.693,
+      "swir_3d_r2": 0.666,
+      "tir_swir_sep_px": 143.0,
+      "lat": 37.6,
+      "lon": -112.18,
+      "crs": "EPSG:32612",
+      "landsat_id": "LC09_L2SP_037034_20261004_02_T1",
+      "landsat_datetime": "2026-10-04T18:02:55.956130Z",
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N37_00_W113_00_DEM"
+      ],
+      "dem_range_m": [
+        1850.568115234375,
+        2709.397216796875
+      ]
+    },
+    "D04": {
+      "site_name": "Grand_Canyon",
+      "z_min_m": 713.0,
+      "z_span_m": 1763.2,
+      "tir_3d_r2": 0.771,
+      "swir_3d_r2": 0.702,
+      "tir_swir_sep_px": 146.5,
+      "lat": 36.12,
+      "lon": -112.14,
+      "crs": "EPSG:32612",
+      "landsat_id": "LC09_L2SP_037035_20261004_02_T1",
+      "landsat_datetime": "2026-10-04T18:03:19.847145Z",
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N36_00_W113_00_DEM"
+      ],
+      "dem_range_m": [
+        713.0,
+        2476.154296875
+      ]
+    },
+    "D05": {
+      "site_name": "Desolation_UT",
+      "z_min_m": 1304.7,
+      "z_span_m": 1532.9,
+      "tir_3d_r2": 0.863,
+      "swir_3d_r2": 0.698,
+      "tir_swir_sep_px": 107.2,
+      "lat": 39.45,
+      "lon": -110.05,
+      "crs": "EPSG:32612",
+      "landsat_id": "LC08_L2SP_037032_20260910_02_T1",
+      "landsat_datetime": "2026-09-10T18:01:50.712069Z",
+      "sun_azimuth_deg": 149.10646096,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N39_00_W111_00_DEM",
+        "Copernicus_DSM_COG_10_N39_00_W110_00_DEM"
+      ],
+      "dem_range_m": [
+        1304.68505859375,
+        2837.603759765625
+      ]
+    },
+    "D06": {
+      "site_name": "Marble_Canyon",
+      "z_min_m": 881.8,
+      "z_span_m": 1108.6,
+      "tir_3d_r2": 0.664,
+      "swir_3d_r2": 0.671,
+      "tir_swir_sep_px": 215.1,
+      "lat": 36.5,
+      "lon": -111.75,
+      "crs": "EPSG:32612",
+      "landsat_id": "LC09_L2SP_037035_20261004_02_T1",
+      "landsat_datetime": "2026-10-04T18:03:19.847145Z",
+      "sun_azimuth_deg": 153.56927794,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N36_00_W112_00_DEM"
+      ],
+      "dem_range_m": [
+        881.80126953125,
+        1990.39697265625
+      ]
+    },
+    "D07": {
+      "site_name": "Gila_Canyon",
+      "z_min_m": 1736.9,
+      "z_span_m": 948.1,
+      "tir_3d_r2": 0.798,
+      "swir_3d_r2": 0.675,
+      "tir_swir_sep_px": 158.0,
+      "lat": 33.25,
+      "lon": -108.35,
+      "crs": "EPSG:32613",
+      "landsat_id": "LC09_L2SP_034037_20261015_02_T1",
+      "landsat_datetime": "2026-10-15T17:45:36.312637Z",
+      "sun_azimuth_deg": 154.60323111,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N33_00_W109_00_DEM"
+      ],
+      "dem_range_m": [
+        1736.906982421875,
+        2684.96142578125
+      ]
+    },
+    "D08": {
+      "site_name": "Hells_Canyon",
+      "z_min_m": 345.5,
+      "z_span_m": 1760.4,
+      "tir_3d_r2": 0.818,
+      "swir_3d_r2": 0.672,
+      "tir_swir_sep_px": 142.8,
+      "lat": 45.55,
+      "lon": -116.55,
+      "crs": "EPSG:32611",
+      "landsat_id": "LC09_L2SP_042028_20261007_02_T1",
+      "landsat_datetime": "2026-10-07T18:31:27.480449Z",
+      "sun_azimuth_deg": 160.96419326,
+      "sun_elevation_deg": 36.48917948,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N45_00_W117_00_DEM"
+      ],
+      "dem_range_m": [
+        345.5,
+        2105.852294921875
+      ]
+    },
+    "D09": {
+      "site_name": "Guadalupe_Mts",
+      "z_min_m": 1196.5,
+      "z_span_m": 1446.4,
+      "tir_3d_r2": 0.702,
+      "swir_3d_r2": 0.639,
+      "tir_swir_sep_px": 100.3,
+      "lat": 31.9,
+      "lon": -104.85,
+      "crs": "EPSG:32613",
+      "landsat_id": "LC09_L2SP_032038_20260729_02_T1",
+      "landsat_datetime": "2026-07-29T17:33:16.846892Z",
+      "sun_azimuth_deg": 116.14640395,
+      "sun_elevation_deg": 65.0818675,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N31_00_W105_00_DEM"
+      ],
+      "dem_range_m": [
+        1196.462646484375,
+        2642.828369140625
+      ]
+    },
+    "D10": {
+      "site_name": "Salmon_River",
+      "z_min_m": 657.5,
+      "z_span_m": 1923.3,
+      "tir_3d_r2": 0.813,
+      "swir_3d_r2": 0.821,
+      "tir_swir_sep_px": 153.1,
+      "lat": 45.45,
+      "lon": -115.4,
+      "crs": "EPSG:32611",
+      "landsat_id": "LC09_L2SP_042028_20261007_02_T1",
+      "landsat_datetime": "2026-10-07T18:31:27.480449Z",
+      "sun_azimuth_deg": 160.96419326,
+      "dem_ids": [
+        "Copernicus_DSM_COG_10_N45_00_W116_00_DEM"
+      ],
+      "dem_range_m": [
+        657.5,
+        2580.83642578125
+      ]
+    }
+  }
+}
