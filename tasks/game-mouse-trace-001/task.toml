@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-mouse-trace-001"
+version = "0.1.0"
+description = "Recover two-dimensional mouse trajectories through occlusion, parallax and abrupt turns using separate player-specific demonstrations."
+keywords = ["vle", "superhuman-vision", "game", "D08", "egomotion", "parallax", "mouse", "calibration"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Hugging Face Datasets"
+source_id = "wangyz1999/X-EGO-CS"
+source_license = "MIT for annotations and manifests. Game footage is subject to the Valve Video Policy and separate FACEIT terms. See NOTICE."
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "860x430"
+video_fps = 30
+video_duration_sec = 40.0
+reward_rule = "Binary. Mean 2D position agreement >= 0.80, mean 2D difference agreement >= 0.65, positive 2D position agreement per clip and both vertical mean agreements > 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
