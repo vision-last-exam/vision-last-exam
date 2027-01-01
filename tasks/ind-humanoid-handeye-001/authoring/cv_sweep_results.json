@@ -1,0 +1,224 @@
+{
+  "total_configs": 36,
+  "configs_passing": 0,
+  "best_hits": 6,
+  "best_config": "optical_flow:full_flow_p90_mag_cos",
+  "results": [
+    {
+      "family": "optical_flow",
+      "config": "full_flow_mean_mag_pearson",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "full_flow_mean_mag_l2_zscore",
+      "hits": 2,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "full_flow_mean_mag_cos",
+      "hits": 3,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "full_flow_p90_mag_pearson",
+      "hits": 4,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "full_flow_p90_mag_l2_zscore",
+      "hits": 5,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "full_flow_p90_mag_cos",
+      "hits": 6,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "center_flow_mean_mag_pearson",
+      "hits": 2,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "center_flow_mean_mag_l2_zscore",
+      "hits": 2,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "center_flow_mean_mag_cos",
+      "hits": 2,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "center_flow_p90_mag_pearson",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "center_flow_p90_mag_l2_zscore",
+      "hits": 3,
+      "reward": 0
+    },
+    {
+      "family": "optical_flow",
+      "config": "center_flow_p90_mag_cos",
+      "hits": 3,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr5_pearson",
+      "hits": 2,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr5_l1",
+      "hits": 5,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr5_l2",
+      "hits": 4,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr15_pearson",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr15_l1",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr15_l2",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr30_pearson",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr30_l1",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "frame_diff",
+      "config": "thr30_l2",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin40_pearson",
+      "hits": 0,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin40_dtw_like_l2",
+      "hits": 0,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin40_deriv_corr",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin70_pearson",
+      "hits": 2,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin70_dtw_like_l2",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin70_deriv_corr",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin100_pearson",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin100_dtw_like_l2",
+      "hits": 0,
+      "reward": 0
+    },
+    {
+      "family": "pink_mask",
+      "config": "smin100_deriv_corr",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "ratio0.7",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "ratio0.78",
+      "hits": 0,
+      "reward": 0
+    },
+    {
+      "family": "SIFT",
+      "config": "ratio0.85",
+      "hits": 2,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "ratio0.7",
+      "hits": 0,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "ratio0.78",
+      "hits": 1,
+      "reward": 0
+    },
+    {
+      "family": "ORB",
+      "config": "ratio0.85",
+      "hits": 1,
+      "reward": 0
+    }
+  ]
+}

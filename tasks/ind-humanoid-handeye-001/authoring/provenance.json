@@ -1,0 +1,153 @@
+{
+  "dataset_repo": "unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0",
+  "dataset_revision": "8d9600ffcecdb5216ecaec00569f9c42646d581b",
+  "license": "Apache-2.0",
+  "selection_rule": "16 single-lift episodes ([36, 37, 38, 41, 42, 43, 47, 48, 49, 50, 51, 62, 65, 69, 70, 71]) with identical wrist-camera mount, grasp-aligned [t_grasp - 0.5s, t_grasp + 3.5s] (4.0s) transfer window, and strict dual-camera full-clip zero-face visual audit.",
+  "shuffle_seed": 2026122902,
+  "episodes": [
+    {
+      "episode_index": 36,
+      "head_id": "head_10",
+      "wrist_id": "wrist_14",
+      "episode_duration_sec": 39.267,
+      "t_grasp_sec": 33.233,
+      "window_rel_start_sec": 32.733,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 37,
+      "head_id": "head_05",
+      "wrist_id": "wrist_03",
+      "episode_duration_sec": 41.3,
+      "t_grasp_sec": 33.5,
+      "window_rel_start_sec": 33.0,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 38,
+      "head_id": "head_11",
+      "wrist_id": "wrist_12",
+      "episode_duration_sec": 44.267,
+      "t_grasp_sec": 35.333,
+      "window_rel_start_sec": 34.833,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 41,
+      "head_id": "head_02",
+      "wrist_id": "wrist_07",
+      "episode_duration_sec": 41.767,
+      "t_grasp_sec": 34.5,
+      "window_rel_start_sec": 34.0,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 42,
+      "head_id": "head_13",
+      "wrist_id": "wrist_04",
+      "episode_duration_sec": 45.267,
+      "t_grasp_sec": 37.433,
+      "window_rel_start_sec": 36.933,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 43,
+      "head_id": "head_01",
+      "wrist_id": "wrist_10",
+      "episode_duration_sec": 38.567,
+      "t_grasp_sec": 31.633,
+      "window_rel_start_sec": 31.133,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 47,
+      "head_id": "head_12",
+      "wrist_id": "wrist_11",
+      "episode_duration_sec": 52.267,
+      "t_grasp_sec": 43.933,
+      "window_rel_start_sec": 43.433,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 48,
+      "head_id": "head_08",
+      "wrist_id": "wrist_02",
+      "episode_duration_sec": 37.667,
+      "t_grasp_sec": 30.733,
+      "window_rel_start_sec": 30.233,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 49,
+      "head_id": "head_03",
+      "wrist_id": "wrist_15",
+      "episode_duration_sec": 43.167,
+      "t_grasp_sec": 33.933,
+      "window_rel_start_sec": 33.433,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 50,
+      "head_id": "head_15",
+      "wrist_id": "wrist_01",
+      "episode_duration_sec": 41.3,
+      "t_grasp_sec": 33.133,
+      "window_rel_start_sec": 32.633,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 51,
+      "head_id": "head_04",
+      "wrist_id": "wrist_05",
+      "episode_duration_sec": 41.167,
+      "t_grasp_sec": 33.367,
+      "window_rel_start_sec": 32.867,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 62,
+      "head_id": "head_14",
+      "wrist_id": "wrist_13",
+      "episode_duration_sec": 44.067,
+      "t_grasp_sec": 36.1,
+      "window_rel_start_sec": 35.6,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 71,
+      "head_id": "head_09",
+      "wrist_id": "wrist_16",
+      "episode_duration_sec": 45.2,
+      "t_grasp_sec": 37.6,
+      "window_rel_start_sec": 37.1,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 65,
+      "head_id": "head_16",
+      "wrist_id": "wrist_06",
+      "episode_duration_sec": 46.333,
+      "t_grasp_sec": 35.467,
+      "window_rel_start_sec": 34.967,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 69,
+      "head_id": "head_06",
+      "wrist_id": "wrist_09",
+      "episode_duration_sec": 65.2,
+      "t_grasp_sec": 57.2,
+      "window_rel_start_sec": 56.7,
+      "window_duration_sec": 4.0
+    },
+    {
+      "episode_index": 70,
+      "head_id": "head_07",
+      "wrist_id": "wrist_08",
+      "episode_duration_sec": 53.667,
+      "t_grasp_sec": 46.233,
+      "window_rel_start_sec": 45.733,
+      "window_duration_sec": 4.0
+    }
+  ]
+}

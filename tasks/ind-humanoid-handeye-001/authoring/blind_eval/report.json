@@ -1,0 +1,10 @@
+{
+  "task": "vle/ind-humanoid-handeye-001",
+  "passed": false,
+  "reward": 0,
+  "valid_format": true,
+  "error": null,
+  "matched": 7,
+  "total": 16,
+  "continuous_score": 0.4375
+}

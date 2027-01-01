@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-humanoid-handeye-001"
+version = "0.1.0"
+description = "Grasp-aligned cross-view head-to-wrist camera bijection across 16 identical-scene humanoid plate-transfer episodes"
+keywords = ["vle", "superhuman-vision", "robotics", "humanoid", "hand-eye", "cross-view", "bijection", "ind"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0"
+source_license = "Apache-2.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "480x360"
+video_fps = 10
+video_duration_sec = 4
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 16 head-to-wrist pairings exactly match ground truth (continuous matched/16 logged in report.json)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
