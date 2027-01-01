@@ -1,0 +1,88 @@
+{
+  "task": "game-paper-ball-tracking-001",
+  "version": "0.5.0",
+  "frozen_utc": "2026-12-31T19:16:49.309840+00:00",
+  "sha256": {
+    "instruction.md": "82cb892ff97037d8d94704007d70cb9a8e769665c2e67bb4ba5d0980e1b5a34f",
+    "environment/assets/input.mp4": "3cf09dd0583999ddbab2f9ab734d4792a506cabd4decf13e74d0b906f4b237b1",
+    "task.toml": "3f2382490dba8c55630df1f17d0b2ec8b4482319246b2a2de10bf76fdae7ad83",
+    "tests/test.sh": "cadc29d54e0e070c38fb7462ccdeb13d249032883e44c35e966c425cba15fab6",
+    "tests/evaluate.py": "ff48686433e1d38df273aaa904a75b854c13e967097842202212ab8a016bdd89",
+    "tests/gt.json": "6f3b96c59da3c9cece6d3fe7caadcf2a22686a47aebd452931461b4fe490b7ed",
+    "environment/Dockerfile": "3d1990a19e0f5fae89a2c75e469a7feed11c6ea55d3188b346d3cc70414bd34c"
+  },
+  "conditions": {
+    "video": [
+      "instruction.md",
+      "input.mp4"
+    ],
+    "text_only": [
+      "instruction.md"
+    ]
+  },
+  "agent": "OpenAI Codex",
+  "attempts_per_condition": 1,
+  "timeout_sec": 7200,
+  "procedure": "Two fresh Codex sessions without inherited conversation, in sequence. No web search, external memory or feedback. Run the video first. Record each answer once and grade with the frozen verifier.",
+  "video": {
+    "model": "gpt-6.3-astra",
+    "provider": "openai",
+    "reasoning_effort": "xhigh",
+    "codex_version": "0.180.0",
+    "parent_conversation_inherited": false,
+    "web_search": 0,
+    "host_network_access": true,
+    "shell_network": "Bubblewrap --unshare-net, loopback only",
+    "audited_tool_calls": 122,
+    "started_utc": "2026-12-31T19:17:06.312Z",
+    "submitted_utc": "2026-12-31T19:43:15.101136+00:00",
+    "completed_utc": "2026-12-31T19:43:19.858Z",
+    "elapsed_sec": 1573.546,
+    "recorded_initial_positions": ["center", "left", "right", "right", "center"],
+    "answer_sha256": "ee3583a0428d32c12a85191eb50414f9147939b2aa955d1d62f4b8cfef33c513",
+    "answer_utf8": "{\"rounds\":[\"left\",\"center\",\"right\",\"left\",\"center\"]}",
+    "verifier_exit": 0,
+    "report": {
+      "total_rounds": 5,
+      "valid_format": true,
+      "reward": 0,
+      "exact_round_matches": 4
+    },
+    "missed": [
+      "round2"
+    ]
+  },
+  "text_only": {
+    "model": "gpt-6.3-astra",
+    "provider": "openai",
+    "reasoning_effort": "xhigh",
+    "codex_version": "0.180.0",
+    "parent_conversation_inherited": false,
+    "web_search": 0,
+    "host_network_access": true,
+    "shell_network": "Bubblewrap --unshare-net, loopback only",
+    "audited_tool_calls": 2,
+    "started_utc": "2026-12-31T19:43:29.272Z",
+    "submitted_utc": "2026-12-31T19:43:40.649182+00:00",
+    "completed_utc": "2026-12-31T19:43:43.905Z",
+    "elapsed_sec": 14.633,
+    "answer_sha256": "ed90b3462bcd8ca4aed9f4ad7130b738f7f9ed6e1a6ed9c6e4423e20f1d46d9a",
+    "answer_utf8": "{\"rounds\": [\"right\", \"left\", \"center\", \"center\", \"left\"]}",
+    "verifier_exit": 0,
+    "report": {
+      "total_rounds": 5,
+      "valid_format": true,
+      "reward": 0,
+      "exact_round_matches": 0
+    },
+    "missed": [
+      "round1",
+      "round2",
+      "round3",
+      "round4",
+      "round5"
+    ]
+  },
+  "grader": "tests/test.sh",
+  "solver_environment": "Local Bubblewrap workspaces with Python 3.11.18, NumPy 2.4.6, SciPy 1.17.1, Pillow 13.0.0, OpenCV 5.1.0 and FFmpeg. The host had network access. Solver shells had only the loopback interface."
+}
