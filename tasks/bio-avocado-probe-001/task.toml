@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-avocado-probe-001"
+version = "0.2.0"
+description = "Fit a straight 2 mm diameter probe in the CT-labelled air pocket of an intact avocado."
+keywords = ["vle", "food inspection", "cone-beam X-ray", "internal air", "clearance"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.6901633"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 24
+image_resolution = "478x380"
+reward_rule = "Both endpoints are integer voxel indices. Length within 6 grid steps of the nominal 1 mm radius optimum and labelled clearance at least 0.40 mm at all 513 samples, both inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"

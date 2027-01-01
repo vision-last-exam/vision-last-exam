@@ -1,0 +1,33 @@
+{
+  "training": [
+    {
+      "scan": "s02_d09",
+      "centres": 28760,
+      "signed_median_steps": 1.0818383080131362,
+      "abs_p50_steps": 1.1833104695324836,
+      "abs_p90_steps": 2.624038404635961,
+      "abs_p95_steps": 3.3317608663278477
+    },
+    {
+      "scan": "s04_d09",
+      "centres": 196237,
+      "signed_median_steps": 1.1584590387356446,
+      "abs_p50_steps": 1.430988282433269,
+      "abs_p90_steps": 3.773618495495704,
+      "abs_p95_steps": 4.746950765959598
+    },
+    {
+      "scan": "s08_d06",
+      "centres": 1405,
+      "signed_median_steps": 0.04841022383139659,
+      "abs_p50_steps": 0.7654345174026203,
+      "abs_p90_steps": 1.6256282375435296,
+      "abs_p95_steps": 1.8573621268188432
+    }
+  ],
+  "pitch_mm": 0.228093852,
+  "median_abs_p90_mm": 0.598527027509351,
+  "allowance_mm": 0.6,
+  "length_steps": 6,
+  "length_allowance_mm": 1.3685631120000001
+}

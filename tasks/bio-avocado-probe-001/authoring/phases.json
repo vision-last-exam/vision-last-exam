@@ -1,0 +1,782 @@
+{
+  "phase_order": [
+    "z_up",
+    "y",
+    "x"
+  ],
+  "native": {
+    "phase": null,
+    "probe": [
+      [
+        235,
+        292,
+        313
+      ],
+      [
+        272,
+        237,
+        359
+      ]
+    ],
+    "original_reward": 1,
+    "near_longest": 155,
+    "longest_mm": 18.982561830471955,
+    "mean_depth_mm": 1.9781109408210777,
+    "reward": 1,
+    "length_mm": 18.403654599956184,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.7565017240708556,
+    "below_allowance": 0,
+    "length_ok": true
+  },
+  "original_stride_two": {
+    "summary": {
+      "n": 8,
+      "original": 3,
+      "revised": 4,
+      "length_range_mm": [
+        18.275997651446296,
+        19.621375063166816
+      ],
+      "spread_mm": 1.34537741172052,
+      "min_clearance_range_mm": [
+        0.0,
+        0.8723039267721661
+      ]
+    },
+    "trials": [
+      {
+        "phase": [
+          0,
+          0,
+          0
+        ],
+        "probe": [
+          [
+            266,
+            228,
+            361
+          ],
+          [
+            218,
+            298,
+            347
+          ]
+        ],
+        "original_reward": 0,
+        "reward": 0,
+        "length_mm": 19.621375063166816,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.4571278196684421,
+        "below_allowance": 0,
+        "length_ok": false
+      },
+      {
+        "phase": [
+          0,
+          0,
+          1
+        ],
+        "probe": [
+          [
+            215,
+            298,
+            349
+          ],
+          [
+            273,
+            242,
+            339
+          ]
+        ],
+        "original_reward": 0,
+        "reward": 0,
+        "length_mm": 18.53043213509351,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.0,
+        "below_allowance": 13,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          1,
+          0
+        ],
+        "probe": [
+          [
+            218,
+            297,
+            349
+          ],
+          [
+            274,
+            239,
+            345
+          ]
+        ],
+        "original_reward": 0,
+        "reward": 0,
+        "length_mm": 18.41213359354123,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.0,
+        "below_allowance": 33,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          1,
+          1
+        ],
+        "probe": [
+          [
+            271,
+            235,
+            359
+          ],
+          [
+            239,
+            291,
+            311
+          ]
+        ],
+        "original_reward": 1,
+        "reward": 1,
+        "length_mm": 18.338518740338852,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.8723039267721661,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          0,
+          0
+        ],
+        "probe": [
+          [
+            264,
+            232,
+            358
+          ],
+          [
+            218,
+            298,
+            348
+          ]
+        ],
+        "original_reward": 0,
+        "reward": 1,
+        "length_mm": 18.491083379952098,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.525181420759253,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          0,
+          1
+        ],
+        "probe": [
+          [
+            251,
+            238,
+            370
+          ],
+          [
+            239,
+            290,
+            310
+          ]
+        ],
+        "original_reward": 0,
+        "reward": 0,
+        "length_mm": 18.315808491700174,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.3344253197195984,
+        "below_allowance": 19,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          1,
+          0
+        ],
+        "probe": [
+          [
+            272,
+            237,
+            358
+          ],
+          [
+            234,
+            293,
+            314
+          ]
+        ],
+        "original_reward": 1,
+        "reward": 1,
+        "length_mm": 18.41213359354123,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.6451468379846431,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          1,
+          1
+        ],
+        "probe": [
+          [
+            269,
+            235,
+            360
+          ],
+          [
+            241,
+            291,
+            310
+          ]
+        ],
+        "original_reward": 1,
+        "reward": 1,
+        "length_mm": 18.275997651446296,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.7711894830236357,
+        "below_allowance": 0,
+        "length_ok": true
+      }
+    ]
+  },
+  "interpolated_stride_two": {
+    "summary": {
+      "n": 8,
+      "original": 0,
+      "revised": 6,
+      "length_range_mm": [
+        19.42015220759391,
+        19.49635452256052
+      ],
+      "spread_mm": 0.07620231496660779,
+      "min_clearance_range_mm": [
+        0.0,
+        0.6181291589778735
+      ]
+    },
+    "trials": [
+      {
+        "phase": [
+          0,
+          0,
+          0
+        ],
+        "probe": [
+          [
+            267,
+            229,
+            359
+          ],
+          [
+            218,
+            298,
+            348
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 54,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.4254490604644066,
+        "reward": 1,
+        "length_mm": 19.465642120079195,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.577399293773777,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          0,
+          1
+        ],
+        "probe": [
+          [
+            267,
+            229,
+            359
+          ],
+          [
+            218,
+            298,
+            348
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 61,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.424919363169302,
+        "reward": 1,
+        "length_mm": 19.465642120079195,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.577399293773777,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          1,
+          0
+        ],
+        "probe": [
+          [
+            267,
+            229,
+            359
+          ],
+          [
+            218,
+            298,
+            348
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 61,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.427513963947506,
+        "reward": 1,
+        "length_mm": 19.465642120079195,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.577399293773777,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          1,
+          1
+        ],
+        "probe": [
+          [
+            267,
+            229,
+            359
+          ],
+          [
+            218,
+            298,
+            348
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 61,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.427517662758788,
+        "reward": 1,
+        "length_mm": 19.465642120079195,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.577399293773777,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          0,
+          0
+        ],
+        "probe": [
+          [
+            267,
+            229,
+            359
+          ],
+          [
+            218,
+            298,
+            347
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 48,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.4370493925768868,
+        "reward": 1,
+        "length_mm": 19.49635452256052,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.6181291589778735,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          0,
+          1
+        ],
+        "probe": [
+          [
+            215,
+            299,
+            349
+          ],
+          [
+            275,
+            239,
+            342
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 51,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.5018524224906016,
+        "reward": 0,
+        "length_mm": 19.42015220759391,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.0,
+        "below_allowance": 27,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          1,
+          0
+        ],
+        "probe": [
+          [
+            215,
+            299,
+            349
+          ],
+          [
+            275,
+            239,
+            342
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 49,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.5044883313964525,
+        "reward": 0,
+        "length_mm": 19.42015220759391,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.0,
+        "below_allowance": 27,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          1,
+          1
+        ],
+        "probe": [
+          [
+            267,
+            229,
+            359
+          ],
+          [
+            218,
+            298,
+            347
+          ]
+        ],
+        "original_reward": 0,
+        "near_longest": 48,
+        "longest_mm": 19.91352078740845,
+        "mean_depth_mm": 1.435774274136711,
+        "reward": 1,
+        "length_mm": 19.49635452256052,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.6181291589778735,
+        "below_allowance": 0,
+        "length_ok": true
+      }
+    ]
+  },
+  "native_restricted_endpoints": {
+    "summary": {
+      "n": 8,
+      "original": 8,
+      "revised": 8,
+      "length_range_mm": [
+        17.88465261358399,
+        18.258909290859304
+      ],
+      "spread_mm": 0.3742566772753122,
+      "min_clearance_range_mm": [
+        0.7565017240708556,
+        0.9404550443500022
+      ]
+    },
+    "trials": [
+      {
+        "phase": [
+          0,
+          0,
+          0
+        ],
+        "probe": [
+          [
+            236,
+            292,
+            313
+          ],
+          [
+            270,
+            238,
+            359
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 29,
+        "longest_mm": 18.53043213509351,
+        "mean_depth_mm": 1.9946606856810765,
+        "reward": 1,
+        "length_mm": 17.942738679515585,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.8534490462135221,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          0,
+          1
+        ],
+        "probe": [
+          [
+            235,
+            292,
+            313
+          ],
+          [
+            271,
+            238,
+            359
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 49,
+        "longest_mm": 18.53043213509351,
+        "mean_depth_mm": 1.9872012370392442,
+        "reward": 1,
+        "length_mm": 18.14457560997811,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.7565017240708556,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          1,
+          0
+        ],
+        "probe": [
+          [
+            272,
+            237,
+            359
+          ],
+          [
+            236,
+            291,
+            313
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 31,
+        "longest_mm": 18.592097637098266,
+        "mean_depth_mm": 1.989321547426297,
+        "reward": 1,
+        "length_mm": 18.14457560997811,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.7565017240708556,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          0,
+          1,
+          1
+        ],
+        "probe": [
+          [
+            237,
+            291,
+            313
+          ],
+          [
+            271,
+            237,
+            359
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 35,
+        "longest_mm": 18.48545529174383,
+        "mean_depth_mm": 1.9946064700886326,
+        "reward": 1,
+        "length_mm": 17.942738679515585,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.8534490462135221,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          0,
+          0
+        ],
+        "probe": [
+          [
+            272,
+            236,
+            358
+          ],
+          [
+            238,
+            292,
+            312
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 10,
+        "longest_mm": 18.847785724755873,
+        "mean_depth_mm": 1.9260658774525399,
+        "reward": 1,
+        "length_mm": 18.258909290859304,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.912375408,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          0,
+          1
+        ],
+        "probe": [
+          [
+            271,
+            236,
+            358
+          ],
+          [
+            237,
+            292,
+            314
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 20,
+        "longest_mm": 18.592097637098266,
+        "mean_depth_mm": 1.970916957260009,
+        "reward": 1,
+        "length_mm": 18.000637309111937,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.9053176731930658,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          1,
+          0
+        ],
+        "probe": [
+          [
+            272,
+            237,
+            358
+          ],
+          [
+            236,
+            291,
+            314
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 40,
+        "longest_mm": 18.41213359354123,
+        "mean_depth_mm": 2.0027879563323796,
+        "reward": 1,
+        "length_mm": 17.88465261358399,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.9404550443500022,
+        "below_allowance": 0,
+        "length_ok": true
+      },
+      {
+        "phase": [
+          1,
+          1,
+          1
+        ],
+        "probe": [
+          [
+            237,
+            291,
+            312
+          ],
+          [
+            271,
+            237,
+            358
+          ]
+        ],
+        "original_reward": 1,
+        "near_longest": 36,
+        "longest_mm": 18.479825489483908,
+        "mean_depth_mm": 1.9837836327295428,
+        "reward": 1,
+        "length_mm": 17.942738679515585,
+        "optimal_mm": 18.180382124675415,
+        "min_clearance_mm": 0.924340924882069,
+        "below_allowance": 0,
+        "length_ok": true
+      }
+    ]
+  },
+  "native_length_only": [
+    {
+      "phase": null,
+      "probe": [
+        [
+          216,
+          299,
+          349
+        ],
+        [
+          274,
+          240,
+          340
+        ]
+      ],
+      "original_reward": 0,
+      "reward": 0,
+      "length_mm": 18.982561830471955,
+      "optimal_mm": 18.180382124675415,
+      "min_clearance_mm": 0.0,
+      "below_allowance": 25,
+      "length_ok": true
+    }
+  ]
+}

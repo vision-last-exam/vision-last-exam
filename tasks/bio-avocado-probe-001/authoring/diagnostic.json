@@ -1,0 +1,462 @@
+[
+  {
+    "cone": false,
+    "level": 0.0028,
+    "method": "major_axis",
+    "line": [
+      [
+        269,
+        251,
+        325
+      ],
+      [
+        225,
+        289,
+        351
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 14.526552322513513,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.2493214796864485,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": false,
+    "level": 0.0028,
+    "method": "pair_search",
+    "line": [
+      [
+        227,
+        287,
+        353
+      ],
+      [
+        269,
+        251,
+        325
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 14.141818824000001,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.3102994221041735,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": false,
+    "level": 0.00336,
+    "method": "major_axis",
+    "line": [
+      [
+        269,
+        251,
+        323
+      ],
+      [
+        223,
+        291,
+        349
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 15.116273646845285,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.1404692600000002,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": false,
+    "level": 0.00336,
+    "method": "pair_search",
+    "line": [
+      [
+        225,
+        289,
+        353
+      ],
+      [
+        271,
+        249,
+        329
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 14.943194050613457,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.2686063329235655,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": false,
+    "level": 0.00392,
+    "method": "major_axis",
+    "line": [
+      [
+        221,
+        293,
+        347
+      ],
+      [
+        265,
+        221,
+        345
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 19.251985900189357,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.0,
+    "below_allowance": 223,
+    "length_ok": true
+  },
+  {
+    "cone": false,
+    "level": 0.00392,
+    "method": "pair_search",
+    "line": [
+      [
+        223,
+        291,
+        351
+      ],
+      [
+        271,
+        249,
+        327
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 15.54388895698239,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.1404692600000002,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": false,
+    "level": 0.00476,
+    "method": "major_axis",
+    "line": [
+      [
+        239,
+        291,
+        311
+      ],
+      [
+        267,
+        219,
+        347
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 19.44023440820397,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.0,
+    "below_allowance": 140,
+    "length_ok": true
+  },
+  {
+    "cone": false,
+    "level": 0.00476,
+    "method": "pair_search",
+    "line": [
+      [
+        271,
+        235,
+        359
+      ],
+      [
+        241,
+        291,
+        313
+      ]
+    ],
+    "reward": 1,
+    "length_mm": 17.89046970679802,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.9404550443500022,
+    "below_allowance": 0,
+    "length_ok": true
+  },
+  {
+    "cone": false,
+    "level": 0.005,
+    "method": "major_axis",
+    "line": [
+      [
+        233,
+        293,
+        315
+      ],
+      [
+        263,
+        219,
+        351
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 19.978729950038325,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.0,
+    "below_allowance": 208,
+    "length_ok": false
+  },
+  {
+    "cone": false,
+    "level": 0.005,
+    "method": "pair_search",
+    "line": [
+      [
+        271,
+        235,
+        359
+      ],
+      [
+        237,
+        291,
+        311
+      ]
+    ],
+    "reward": 1,
+    "length_mm": 18.52481600157004,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.7530952364844945,
+    "below_allowance": 0,
+    "length_ok": true
+  },
+  {
+    "cone": true,
+    "level": 0.0028,
+    "method": "major_axis",
+    "line": [
+      [
+        269,
+        251,
+        325
+      ],
+      [
+        225,
+        289,
+        351
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 14.526552322513513,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.2493214796864485,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": true,
+    "level": 0.0028,
+    "method": "pair_search",
+    "line": [
+      [
+        227,
+        287,
+        353
+      ],
+      [
+        269,
+        251,
+        325
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 14.141818824000001,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.3102994221041735,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": true,
+    "level": 0.00336,
+    "method": "major_axis",
+    "line": [
+      [
+        269,
+        251,
+        323
+      ],
+      [
+        225,
+        291,
+        351
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 14.991857756237382,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.3102994221041735,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": true,
+    "level": 0.00336,
+    "method": "pair_search",
+    "line": [
+      [
+        225,
+        291,
+        351
+      ],
+      [
+        271,
+        249,
+        329
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 15.06801176059216,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.3102994221041735,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": true,
+    "level": 0.00392,
+    "method": "major_axis",
+    "line": [
+      [
+        219,
+        295,
+        349
+      ],
+      [
+        265,
+        221,
+        345
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 19.895223921234603,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.0,
+    "below_allowance": 215,
+    "length_ok": false
+  },
+  {
+    "cone": true,
+    "level": 0.00392,
+    "method": "pair_search",
+    "line": [
+      [
+        223,
+        291,
+        351
+      ],
+      [
+        271,
+        249,
+        327
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 15.54388895698239,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 1.1404692600000002,
+    "below_allowance": 0,
+    "length_ok": false
+  },
+  {
+    "cone": true,
+    "level": 0.00476,
+    "method": "major_axis",
+    "line": [
+      [
+        239,
+        291,
+        311
+      ],
+      [
+        267,
+        229,
+        361
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 19.257389966513394,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.03828479571533203,
+    "below_allowance": 88,
+    "length_ok": true
+  },
+  {
+    "cone": true,
+    "level": 0.00476,
+    "method": "pair_search",
+    "line": [
+      [
+        271,
+        235,
+        359
+      ],
+      [
+        241,
+        291,
+        313
+      ]
+    ],
+    "reward": 1,
+    "length_mm": 17.89046970679802,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.9404550443500022,
+    "below_allowance": 0,
+    "length_ok": true
+  },
+  {
+    "cone": true,
+    "level": 0.005,
+    "method": "major_axis",
+    "line": [
+      [
+        239,
+        291,
+        311
+      ],
+      [
+        265,
+        219,
+        349
+      ]
+    ],
+    "reward": 0,
+    "length_mm": 19.493685799733345,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.0,
+    "below_allowance": 160,
+    "length_ok": true
+  },
+  {
+    "cone": true,
+    "level": 0.005,
+    "method": "pair_search",
+    "line": [
+      [
+        271,
+        235,
+        359
+      ],
+      [
+        239,
+        291,
+        311
+      ]
+    ],
+    "reward": 1,
+    "length_mm": 18.338518740338852,
+    "optimal_mm": 18.180382124675415,
+    "min_clearance_mm": 0.8723039267721661,
+    "below_allowance": 0,
+    "length_ok": true
+  }
+]
