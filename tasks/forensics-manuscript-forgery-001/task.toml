@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/forensics-manuscript-forgery-001"
+version = "0.1.0"
+description = "Blind forensic paleographic authentication distinguishing genuine Torquato Tasso autographs from skilled historical imitations and non-autograph forgeries across 16 standardized grayscale text-block manuscript plates."
+keywords = ["forensics", "paleography", "handwriting", "forgery-detection", "micro-perception", "document-authentication"]
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+
+[metadata]
+domain = "D12 Forensics & Authentication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+image_count = 24
+image_resolution = "640x640"
+source_platform = "zenodo_icdar2026_falsid"
+source_id = "zenodo-20697768-tasso-manuscript-forgery"
+source_license = "CC-BY-4.0"
+reward_rule = "exact_match_16_of_16_attributions"
+face_policy = "strict_zero_face"
