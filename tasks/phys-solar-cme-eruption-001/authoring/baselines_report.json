@@ -1,0 +1,27 @@
+{
+  "task_id": "phys-solar-cme-eruption-001",
+  "n_cases": 15,
+  "n_classes": 5,
+  "random_chance": 0.2,
+  "all_baselines_below_30pct": true,
+  "max_baseline_accuracy": 0.2667,
+  "baselines": {
+    "B0_majority_prior": {"acc": 0.2667, "bacc": 0.2, "er_quad_acc": 0.0, "exact": 0},
+    "B1_dim_centroid_vec": {"acc": 0.2, "bacc": 0.2333, "er_quad_acc": 0.2727, "exact": 0},
+    "B2_dim_centroid_gated": {"acc": 0.2, "bacc": 0.2333, "er_quad_acc": 0.2727, "exact": 0},
+    "B3_bright_wave_vec": {"acc": 0.0, "bacc": 0.0, "er_quad_acc": 0.0, "exact": 0},
+    "B4_bright_wave_gated": {"acc": 0.0, "bacc": 0.0, "er_quad_acc": 0.0, "exact": 0},
+    "B5_optflow_mean_vec": {"acc": 0.2, "bacc": 0.2, "er_quad_acc": 0.2727, "exact": 0},
+    "B6_optflow_gated": {"acc": 0.2, "bacc": 0.1833, "er_quad_acc": 0.1818, "exact": 0},
+    "B7_sector_dim_argmax": {"acc": 0.2, "bacc": 0.2333, "er_quad_acc": 0.2727, "exact": 0},
+    "B7b_sector_dim_thr05": {"acc": 0.2667, "bacc": 0.2833, "er_quad_acc": 0.2727, "exact": 0},
+    "B8_sector_bright_argmax": {"acc": 0.2, "bacc": 0.2333, "er_quad_acc": 0.2727, "exact": 0},
+    "B9_sector_outflow_argmax": {"acc": 0.1333, "bacc": 0.1167, "er_quad_acc": 0.0909, "exact": 0},
+    "B10_absdiff_centroid_vec": {"acc": 0.1333, "bacc": 0.1333, "er_quad_acc": 0.1818, "exact": 0},
+    "ML1_LOO_LogReg25": {"acc": 0.2, "bacc": 0.1667, "er_quad_acc": 0.0909, "exact": 0},
+    "ML2_LOO_RF25": {"acc": 0.1333, "bacc": 0.1167, "er_quad_acc": 0.0909, "exact": 0},
+    "ML3_LOO_SVC_RBF25": {"acc": 0.0, "bacc": 0.0, "er_quad_acc": 0.0, "exact": 0},
+    "ML4_LOO_KNN3_25": {"acc": 0.2, "bacc": 0.15, "er_quad_acc": 0.0, "exact": 0},
+    "ML5_LOO_GBDT25": {"acc": 0.0667, "bacc": 0.0667, "er_quad_acc": 0.0909, "exact": 0}
+  }
+}

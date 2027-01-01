@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-solar-cme-eruption-001"
+version = "0.1.0"
+description = "Cross-spacecraft 5-class physical inversion of solar flare coronal eruption state (confined vs. eruptive) and outer-corona CME launch quadrant (NE/NW/SE/SW) from 15 independent SDO/AIA 193 A early-evolution EUV sequences against independent SOHO/LASCO CDAW coronagraph ground truth"
+keywords = ["vle", "superhuman-vision", "solar-physics", "astrophysics", "magnetohydrodynamics", "cme", "solar-flare", "sdo-aia", "soho-lasco", "coronagraph", "D01", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "nasa_sdo_soho"
+source_id = "SDO_AIA_193A_x_SOHO_LASCO_CDAW_15AR_2011_2024"
+source_license = "Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 90
+image_resolution = "512x512"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 15/15 solar flare sequences in /workspace/answer.json match their exact 5-class SOHO/LASCO CDAW outer-corona CME outcome (confined, eruptive_NE, eruptive_NW, eruptive_SE, or eruptive_SW)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

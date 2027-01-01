@@ -1,0 +1,43 @@
+PUBLIC-DOMAIN SCIENTIFIC DATA ATTRIBUTION NOTICE (phys-solar-cme-eruption-001)
+
+All 90 solar coronal extreme-ultraviolet (EUV, 193 A) images in this task are
+real scientific observations from the NASA Solar Dynamics Observatory (SDO)
+Atmospheric Imaging Assembly (AIA), retrieved via the NASA/ESA Helioviewer API
+(https://api.helioviewer.org/v2/), cropped to native 512x512 8-bit grayscale
+lossless PNGs with all metadata stripped (1.2 arcsec/pixel, 3.0-minute fixed
+cadence spanning 15.0 minutes around the AIA 193 A lightcurve peak).
+
+All ground-truth labels originate independently from the SOHO/LASCO Coronal
+Mass Ejection (CME) Catalog maintained at NASA Goddard Space Flight Center /
+Catholic University of America (CDAW Data Center,
+https://cdaw.gsfc.nasa.gov/CME_list/UNIVERSAL_ver2/text_ver/univ_all.txt) and
+cross-referenced with the Heliophysics Events Knowledgebase (NASA/LMSAL HEK,
+https://www.lmsal.com/hek/her).
+
+Task-level distribution license: Public-Domain-US-Government (NASA SDO/AIA
+public science data and NASA GSFC CDAW SOHO/LASCO public catalog; no NC/ND/SA
+restrictions).
+
+Case Provenance Table (15 Distinct NOAA Active Regions, 2011-2024):
+- case_01 | eruptive_NE | M9.6 | AR 12993 | AIA peak 2022-04-21T02:02Z | r=555.9" | CDAW CME PA=49 deg, width=90 deg, speed=357 km/s
+- case_02 | eruptive_NE | X1.6 | AR 12205 | AIA peak 2014-11-07T17:25Z | r=583.9" | CDAW CME PA=79 deg, width=87 deg, speed=469 km/s
+- case_03 | eruptive_NW | M6.5 | AR 13296 | AIA peak 2023-05-09T03:54Z | r=513.4" | CDAW CME PA=300 deg, width=76 deg, speed=416 km/s
+- case_04 | eruptive_SW | M3.4 | AR 13636 | AIA peak 2024-04-21T21:55Z | r=611.4" | CDAW CME PA=207 deg, width=156 deg, speed=708 km/s
+- case_05 | eruptive_NW | M2.6 | AR 12017 | AIA peak 2014-03-28T23:51Z | r=496.9" | CDAW CME PA=325 deg, width=138 deg, speed=514 km/s
+- case_06 | confined    | M6.9 | AR 12241 | AIA peak 2014-12-18T21:57Z | r=256.0" | CDAW CME: NONE (failed eruption dome arrested beneath closed strapping arcade)
+- case_07 | eruptive_SE | X1.1 | AR 11890 | AIA peak 2013-11-08T04:29Z | r=385.0" | CDAW CME PA=141 deg, width=105 deg, speed=409 km/s
+- case_08 | confined    | M7.2 | AR 13664 | AIA peak 2024-05-08T06:53Z | r=434.8" | CDAW CME: NONE (zero CME in hemisphere within [-30m, +180m])
+- case_09 | eruptive_SE | M2.5 | AR 13336 | AIA peak 2023-06-18T14:08Z | r=538.7" | CDAW CME PA=147 deg, width=84 deg, speed=832 km/s
+- case_10 | eruptive_SW | M4.0 | AR 13842 | AIA peak 2024-10-04T04:49Z | r=461.3" | CDAW CME PA=227 deg, width=144 deg, speed=497 km/s
+- case_11 | confined    | M8.7 | AR 12192 | AIA peak 2014-10-22T02:08Z | r=502.9" | CDAW CME: NONE (zero CME; overlying giant closed coronal arcade)
+- case_12 | confined    | M5.2 | AR 11967 | AIA peak 2014-02-04T04:00Z | r=208.0" | CDAW CME: NONE (zero CME in hemisphere within [-30m, +180m])
+- case_13 | eruptive_SW | X1.8 | AR 12242 | AIA peak 2014-12-20T00:30Z | r=555.9" | CDAW CME PA=216 deg, width=257 deg, speed=830 km/s
+- case_14 | eruptive_NW | X1.8 | AR 11283 | AIA peak 2011-09-07T22:41Z | r=547.3" | CDAW CME PA=290 deg, width=167 deg, speed=792 km/s
+- case_15 | eruptive_SE | M7.2 | AR 11944 | AIA peak 2014-01-07T10:19Z | r=238.2" | CDAW CME PA=147 deg, width=71 deg, speed=451 km/s
+
+Authoring documentation and audit script in authoring/:
+- authoring/PROVENANCE_AND_BUILD.md
+- authoring/frontier_eval_report.md
+- authoring/baselines_report.json
+- authoring/solvability_notes.md
+- authoring/build_and_audit.py
