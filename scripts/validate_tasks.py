@@ -777,6 +777,14 @@ def validate_task(
     if not isinstance(artifacts, list) or not artifacts:
         errors.append("top-level 'artifacts' list must declare at least one output artifact (e.g. /workspace/answer.json)")
 
+    invalid_sections = [
+        name for name in ("task", "metadata", "agent", "environment", "verifier")
+        if name in cfg and not isinstance(cfg[name], dict)
+    ]
+    if invalid_sections:
+        errors.extend(f"[{name}] must be a TOML table" for name in invalid_sections)
+        return errors, warnings
+
     task_sec = cfg.get("task", {})
     if task_sec.get("name") != f"vle/{task_id}":
         errors.append(f"[task].name must be 'vle/{task_id}' (got {task_sec.get('name')!r})")
@@ -794,18 +802,18 @@ def validate_task(
             f"[metadata].domain must be '{expected_domain}' for prefix '{prefix}-' (got {meta.get('domain')!r})"
         )
 
-    if meta.get("capability") not in VALID_CAPABILITIES:
+    if not isinstance(meta.get("capability"), str) or meta.get("capability") not in VALID_CAPABILITIES:
         errors.append(
             f"[metadata].capability invalid: {meta.get('capability')!r} (expected one of {sorted(VALID_CAPABILITIES)})"
         )
 
     modality = meta.get("modality")
-    if modality not in VALID_MODALITIES:
+    if not isinstance(modality, str) or modality not in VALID_MODALITIES:
         errors.append(
             f"[metadata].modality invalid: {modality!r} (expected one of {sorted(VALID_MODALITIES)})"
         )
 
-    if meta.get("face_policy") not in VALID_FACE_POLICIES:
+    if not isinstance(meta.get("face_policy"), str) or meta.get("face_policy") not in VALID_FACE_POLICIES:
         errors.append(f"[metadata].face_policy invalid: {meta.get('face_policy')!r}")
 
     audio_removed = meta.get("audio_removed")
@@ -834,7 +842,7 @@ def validate_task(
             f"[metadata].source_license {meta.get('source_license')!r} is not an approved redistributable license"
         )
 
-    if modality in {"silent_video", "audio_visual"}:
+    if modality in ("silent_video", "audio_visual"):
         for k in ("video_resolution", "video_fps", "video_duration_sec"):
             if k not in meta:
                 errors.append(f"[metadata].{k} is required for video modality '{modality}'")
@@ -858,7 +866,7 @@ def validate_task(
     check_range(ver_sec, "verifier", "timeout_sec", 10, 600, errors)
 
     env_mode = ver_sec.get("environment_mode")
-    if env_mode is not None and env_mode not in {"shared", "separate"}:
+    if env_mode is not None and env_mode not in ("shared", "separate"):
         errors.append(
             f"[verifier].environment_mode must be 'shared' or 'separate' (got {env_mode!r})"
         )
