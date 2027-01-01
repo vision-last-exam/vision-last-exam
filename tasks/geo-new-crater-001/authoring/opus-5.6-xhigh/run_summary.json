@@ -1,0 +1,1050 @@
+{
+ "model": "claude-opus-5-6",
+ "effort": "xhigh",
+ "harness": "Claude Code CLI (claude -p), web tools disabled, macOS sandbox denying everything outside the workspace that holds task data",
+ "duration_ms": 3363273,
+ "num_turns": 266,
+ "total_cost_usd": 26.13,
+ "subtype": "success",
+ "is_error": false,
+ "web_tool_calls": 0,
+ "tools_used": {
+  "Bash": 59,
+  "Read": 199
+ },
+ "final_message": "I found a new crater for all 10 pairs and wrote the positions to `answer.json`. I'm confident in nine of them; pair 1 is less certain. There's no reference here to check against, so none of the positions are confirmed.\n\n| pair | x | y | what changed |\n|---|---|---|---|\n| 01 | 452.5 | 1454.0 | black, crater-sized shadow where \"before\" shows flat ground |\n| 02 | 899.5 | 1017.5 | small sharp pit with a dark halo, beside an older crater |\n| 03 | 660.0 | 277.0 | clear crater with one bright and one shadowed wall |\n| 04 | 1103.0 | 566.0 | bright splash around a dark pit |\n| 05 | 1227.5 | 898.5 | large shadowed crater with a bright wall |\n| 06 | 834.0 | 725.5 | pit with bright ejecta |\n| 07 | 270.0 | 157.0 | crater with bright ejecta to the north-east |\n| 08 | 1066.5 | 594.0 | bright splash around a dark pit |\n| 09 | 859.5 | 884.5 | small sharp pit with a bright west wall |\n| 10 | 1100.5 | 945.0 | small sharp pit below an older crater |\n\n**Method:** I aligned each \"before\" image to its \"after\" image, including small local shifts. I then looked for craters in \"after\" with no counterpart in \"before\", allowing for the change in Sun direction, and checked each pick by eye at high zoom.\n\n**Pair 1:**\n- **Why it's uncertain:** the crater sits on a dim slope where the shadow is clipped to pure black. It is also right next to a bright spot that was already there in \"before\", so its lit wall is hard to make out.\n- **Why I chose it:** old relief that is dark in \"after\" should be bright in \"before\", because the Sun is on the opposite side. Of 1,193 shadow patches tested, this one broke that rule most strongly, and it was the only crater-sized one near the top of the list.\n\n**Centre accuracy:** I estimated the centres by eye from the rims and shadows. They should be good to a few pixels, within the 8-pixel limit; pair 1's is the roughest.\n\nThe folder also contained `run.jsonl` and `run.err`, which looked like logs from a run, so I left them unopened.",
+ "tool_calls": [
+  {
+   "tool": "Bash",
+   "input": "Show the task instructions and list files"
+  },
+  {
+   "tool": "Bash",
+   "input": "Register image pairs using shading-derived relief maps"
+  },
+  {
+   "tool": "Bash",
+   "input": "Detect new crater candidates and make comparison sheets"
+  },
+  {
+   "tool": "Bash",
+   "input": "Rerun the detector after fixing the NaN"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sheet1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sheet2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sheet3.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Refine registration with a dense local displacement field"
+  },
+  {
+   "tool": "Bash",
+   "input": "Run improved candidate scoring using refined registration"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b3.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b4.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b5.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b6.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b7.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b8.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b9.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/b10.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Create zoomed comparisons of likely candidates"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Run alternative amplitude-based candidate ranking"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c2_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c6_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c8_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c9_0.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Predict after image from before and detect crater-shaped residuals"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/d1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/d2_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/d8_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/d9_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/d6_0.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "List available Python packages and hardware"
+  },
+  {
+   "tool": "Bash",
+   "input": "Train a small network to predict after patches and rank unexplained craters"
+  },
+  {
+   "tool": "Bash",
+   "input": "Adjust ranking formula and rerun the network ranking"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n2_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n8_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n9_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n6_0.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Create zoomed comparisons for further candidates"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z2.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Create high zoom comparisons for pairs 8 and 6"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z3.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n6_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n8_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n2_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n1_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/n9_1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Create zoomed comparisons for three new suspects"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z4.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Run improved network-based ranking with scale-specific candidates"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m2_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m8_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m9_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m6_0.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Create zoomed comparisons for the next batch of suspects"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z5.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z6.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z7.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Check ranks of known new craters and zoom pair 9 suspects"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z8.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom the pair 9 candidate and list remaining sheets"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z9.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m1_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m2_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m8_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/m6_1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom pair 6 suspects with shadow brightening"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z10.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z11.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c6_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c1_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c2_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/c8_1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Build dense prediction and residual maps for every pair"
+  },
+  {
+   "tool": "Bash",
+   "input": "Score residual metrics by how well they rank known new craters"
+  },
+  {
+   "tool": "Bash",
+   "input": "Create sheets of top residual candidates with prediction shown"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/s1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/s2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/s6.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/s8.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/s9.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Rank bright ring and splash residuals"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/r1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/r2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/r6.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/r8.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom on bright splash candidates"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z12.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Render normalised residual maps"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res8.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res6.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom on dark residual anomalies"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z13.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "High zoom on candidates for pairs 6, 2 and 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z14.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res1_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res1_2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/res1_3.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom on further pair 1 residual anomalies"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z15.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Render wider view of pair 1 disturbed area"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/w1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "One-to-one crater matching between before and after detections"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/u1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/u1_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/u1_2.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom on unmatched pair 1 craters"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z16.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Validate splash metric on known craters and apply to pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/t1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom on pair 1 bright streak area and two others"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z17.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Create full side by side tiles for pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z18.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_00.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_01.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_02.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_03.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_04.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_10.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_11.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_12.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_13.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_14.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_20.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_21.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_22.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_23.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_24.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom on pair 1 differences seen in tiles"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z19.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_30.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_31.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_32.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_33.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_34.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_40.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_41.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_42.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_43.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/tile1_44.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "High zoom comparisons of altered spots in pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z20.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z21.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Render raw crops and brightness profiles of both candidates"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z22.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z23.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Compare inverted before image with after for pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/invr0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/invr1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom raw suspects and compute contrast ratios for pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z24.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom low ratio craters and rank by missing reversed counterpart"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z25.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z26.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/q0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/q1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/q2.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom raw crops of dark zone pit and edge crater, plus wide context"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z27.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/z28.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom remaining pair 1 mismatches with separate stretches"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y3.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Rank dark pits in after by missing shadow in before"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/pit1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/pit1_1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom pit candidates and wider context"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y4.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y5.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Compare brightness profiles and zoom all ten final craters"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y6.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Validate reversed-shading correlation test and apply to pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/rev1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/rev1_1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Quantify how well before explains each chosen crater"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y7.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y8.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Dense unexplained-change map validated on known pairs then pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/ex0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/ex1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/ex2.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Close-up of remaining pair 1 anomalies"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y9.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y10.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Slope-corrected contrast test validated on solved pairs then pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sl1_0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sl1_1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sl1_2.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Ring-averaged halo change test validated on solved pairs, then pair 1"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y11.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/y12.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/halo0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/halo1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/halo2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i00.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i01.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i02.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i03.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i04.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i05.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i10.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i11.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i12.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i13.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i14.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i15.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i20.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i21.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i22.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i23.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i24.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i25.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i30.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i31.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i32.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i33.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i34.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i35.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Large zoom of the pair 1 wall anomaly and its lookalike"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/g1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i40.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i41.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i42.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i43.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i44.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i45.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom both suspects and check how saturated bright walls appear in after"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/g2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i50.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i51.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i52.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i53.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i54.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/i55.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Zoom the pair 1 dark disc and print raw brightness"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/g3.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/g4.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "High zoom of all ten final picks for centre refinement"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/h1.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/h2.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/h3.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/h4.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/h5.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Compare the two leading pair 1 suspects quantitatively"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/k1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Test every shadow blob in pair 1 after for a bright counterpart in before"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sh0.png"
+  },
+  {
+   "tool": "Read",
+   "input": "$TMP/sh1.png"
+  },
+  {
+   "tool": "Bash",
+   "input": "Write and validate answer.json"
+  }
+ ]
+}

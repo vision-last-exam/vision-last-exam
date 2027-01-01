@@ -1,0 +1,12 @@
+Images: Lunar Reconnaissance Orbiter Camera (LROC) Narrow Angle Camera, calibrated data records (CDR).
+Credit: NASA/GSFC/Intuitive Machines
+Source: LROC Data Node of the NASA Planetary Data System, https://pds.lroc.im-ldi.com/data/
+Terms: "Data products available through the LROC Data Node of the PDS or through NASA PDS interfaces are in the
+public domain" (https://lroc.im-ldi.com/about/terms).
+Instrument: M. S. Robinson et al., "Lunar Reconnaissance Orbiter Camera (LROC) Instrument Overview",
+Space Science Reviews 150 (2010) 81-124.
+New-crater catalogue: LROC product GLOBAL_NEW_CRATERS, after E. J. Speyerer, R. Z. Povilaitis, M. S. Robinson,
+P. C. Thomas and R. V. Wagner, "Quantifying crater production and regolith overturn on the Moon with temporal
+imaging", Nature 538 (2016) 215-218.
+Changes: resampled to north-up at 1 m per pixel, cropped, contrast-stretched to 8 bits with 101 grey levels, PNG.
+The product names of all frames are listed in authoring/provenance.md.

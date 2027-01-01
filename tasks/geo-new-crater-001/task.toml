@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-new-crater-001"
+version = "0.1.0"
+description = "Find the one new 5-14 m impact crater in each of ten before/after orbital photographs of the Moon taken under opposite sunlight"
+keywords = ["vle", "superhuman-vision", "moon", "impact-crater", "change-detection", "orbital-imaging", "illumination-change"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "NASA Planetary Data System, LROC Data Node"
+source_id = "20 calibrated LROC NAC frames, listed in authoring/provenance.md"
+source_license = "Public domain (NASA PDS)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 20
+image_resolution = "1180x1180 to 1700x1700, 1 metre per pixel"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all ten positions lie within 8 pixels of the reference crater centres"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

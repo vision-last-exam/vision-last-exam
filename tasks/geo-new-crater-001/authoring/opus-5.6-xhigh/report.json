@@ -1,0 +1,48 @@
+{
+  "task": "vle/geo-new-crater-001",
+  "tolerance_px": 8.0,
+  "per_pair": {
+    "pair_01": {
+      "distance_px": 859.682,
+      "correct": false
+    },
+    "pair_02": {
+      "distance_px": 0.707,
+      "correct": true
+    },
+    "pair_03": {
+      "distance_px": 0.64,
+      "correct": true
+    },
+    "pair_04": {
+      "distance_px": 1.02,
+      "correct": true
+    },
+    "pair_05": {
+      "distance_px": 0.224,
+      "correct": true
+    },
+    "pair_06": {
+      "distance_px": 0.583,
+      "correct": true
+    },
+    "pair_07": {
+      "distance_px": 0.566,
+      "correct": true
+    },
+    "pair_08": {
+      "distance_px": 0.632,
+      "correct": true
+    },
+    "pair_09": {
+      "distance_px": 0.825,
+      "correct": true
+    },
+    "pair_10": {
+      "distance_px": 0.224,
+      "correct": true
+    }
+  },
+  "num_correct": 9,
+  "reward": 0
+}
