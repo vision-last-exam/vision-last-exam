@@ -1,0 +1,107 @@
+{
+  "is_synthetic": false,
+  "upstream_sources": {
+    "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f150w_v1_sci.fits.gz": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/clu/hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f150w_v1_sci.fits.gz",
+    "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f200w_v1_sci.fits.gz": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/clu/hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f200w_v1_sci.fits.gz",
+    "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f444w_v1_sci.fits.gz": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/clu/hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f444w_v1_sci.fits.gz",
+    "hlsp_canucs_jwst-hst_multi_macs0416-clu_multi_v1_photometry-cat.fits.gz": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/clu/hlsp_canucs_jwst-hst_multi_macs0416-clu_multi_v1_photometry-cat.fits.gz",
+    "hlsp_canucs_jwst-hst_multi_macs0416-allmultim-cat_multi_v1_model.txt": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/model/hlsp_canucs_jwst-hst_multi_macs0416-allmultim-cat_multi_v1_model.txt",
+    "hlsp_canucs_jwst-hst_multi_macs0416-dpl1-dlsds1-best-50mas_multi_v1_model.fits.gz": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/model/hlsp_canucs_jwst-hst_multi_macs0416-dpl1-dlsds1-best-50mas_multi_v1_model.fits.gz",
+    "hlsp_canucs_jwst-hst_multi_macs0416-dpl2-dlsds1-best-50mas_multi_v1_model.fits.gz": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/model/hlsp_canucs_jwst-hst_multi_macs0416-dpl2-dlsds1-best-50mas_multi_v1_model.fits.gz",
+    "hlsp_canucs_jwst-hst_multi_macs0416-lenstool-readme_multi_v1_model.txt": "https://archive.stsci.edu/hlsps/canucs/dr1/macs0416/model/hlsp_canucs_jwst-hst_multi_macs0416-lenstool-readme_multi_v1_model.txt",
+    "van.pdf": "https://sfera.unife.it/bitstream/11392/2470503/2/aa39466-20.pdf"
+  },
+  "raw_sha256": {
+    "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f150w_v1_sci.fits.gz": "846efddaa218216cd12f223f8e6f195cd1e56627d78576e5a30ab40a95676076",
+    "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f200w_v1_sci.fits.gz": "d74ae4c21416e770c3bbc6fc6e4f5877a8af4fcf520c6168da4b9f4c7c3866a2",
+    "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f444w_v1_sci.fits.gz": "a01a584cc72cb45aa7e811290579a8d58300a7cfd2441a71762aaefd20735a2c",
+    "hlsp_canucs_jwst-hst_multi_macs0416-clu_multi_v1_photometry-cat.fits.gz": "339107a5c5041621d7bed4ecc8b4a51b5148a6913d4e513c3a5e783363f11bff",
+    "hlsp_canucs_jwst-hst_multi_macs0416-allmultim-cat_multi_v1_model.txt": "c8978003d8dd617cb980ed7ba5acde1485cd742db43846c25ed251f110dc2417",
+    "hlsp_canucs_jwst-hst_multi_macs0416-dpl1-dlsds1-best-50mas_multi_v1_model.fits.gz": "e4bda4a3f50252bf07dc508d48df59a6e6f0ac95e73532dd8ad8c35f8fa28c9d",
+    "hlsp_canucs_jwst-hst_multi_macs0416-dpl2-dlsds1-best-50mas_multi_v1_model.fits.gz": "3c02a343b0d49b09385484a0de4c420fb8b801368ba7d10962b0362b557bb3a1",
+    "hlsp_canucs_jwst-hst_multi_macs0416-lenstool-readme_multi_v1_model.txt": "0d3f6796f79c9b9710223aa2ef5d3535c27e2da06c7cd89dc47f1ae3f0915cbf",
+    "van.pdf": "008b4dc50fe5d9d1f0a87d349912d186b021d981b5bad9c87475bfe909d43e12"
+  },
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ as specified by LICENSE and LICENURL in the three science FITS headers. Retain credit and transformation notice on redistribution. Only the rendered observations are distributed. Catalogs, paper and mass maps are referenced for verification.",
+  "attribution": "NASA/ESA/CSA James Webb Space Telescope, NIRCam program 1208 (PI Chris Willott), CANUCS DR1 team, G. Sarrouh et al., via MAST https://doi.org/10.17909/18nv-np70 . MACS J0416.1-2403 cluster observations, 2023-01-11/12 UTC. Cropped, resampled, rotated, intensity mapped and metadata stripped for this task.",
+  "bands": {
+    "01.png": "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f150w_v1_sci.fits.gz",
+    "02.png": "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f200w_v1_sci.fits.gz",
+    "03.png": "hlsp_canucs_jwst_nircam_macs0416-clu-40mas_f444w_v1_sci.fits.gz"
+  },
+  "asset_sha256": {
+    "01.png": "39905b7d7025794fcbd6a60585463de4b884e00bf9ae8ccb6854f15e6f77e3a5",
+    "02.png": "29c2ffb8ec1bb06c8c31d7e330d95756f3bda6f240693e381c00a95ade8de058",
+    "03.png": "577d1d6f7a07d5f2216a81640cdbe9144de9a8ff32cfe6828aefcbe98782612d",
+    "overview.png": "ea31333dffa08a68b78539541cfa1b8322af795a49f80e3965591962e9110d5f"
+  },
+  "ground_truth_citation": {
+    "catalog": "CANUCS DR1 allmultim-cat, observed ICRS, K41.2, K41.3, K41.1. All gold, musez(Di23) = 3.2922. Diego et al. https://doi.org/10.1051/0004-6361/202349119",
+    "spectroscopy": "Vanzella et al. 2021 A&A 646 A57, Table A.1 and Fig. A.1, MUSE IDs 11c, 11b, 11a (z = 3.2920). https://doi.org/10.1051/0004-6361/202039466 . Both releases give spectroscopic system redshifts.",
+    "model": "Rihtarsic et al. 2025 https://doi.org/10.1051/0004-6361/202451117 . CANUCS Lenstool dpl1 and dpl2 best-50mas, flat Omega_m=0.3, z_l=0.396. K41 is included in the model fit. Model used only for consistency checks.",
+    "imaging": "CANUCS DR1 https://archive.stsci.edu/hlsp/canucs and https://doi.org/10.3847/1538-4365/ae1611",
+    "foreground": "CANUCS photometry SOURCE 3101108, Z_SPEC 0.4067 (shipley18). SOURCE 3100884 is used only as a local light model center near C."
+  },
+  "transform": {
+    "geometry": "Zero-based science FITS x,y. Subtract [5670,6700], rotate by 201 deg CCW in Cartesian coordinates, flip y and add [1023.5,1023.5]. Bilinear sampling at native 40 mas/pixel. All output samples fully covered in all bands. No inserted signals, background editing, masks or inpainting.",
+    "mono": "Calibrated nJy per pixel, PHOTFNU = 1e-9 Jy, codes round(32768+2500*asinh(flux/0.08)). No clipping. 16-bit gray PNGs.",
+    "overview": "Same three rotated float planes, RGB = 03/02/01. Spatial Gaussian sigma 1.5 px per plane. Round and clamp 22+29*asinh(flux/0.105) to 8-bit. All PNGs contain only IHDR, IDAT and IEND.",
+    "implementation": "render.py, adapted from Track L v2. Public inputs contain no FITS or astrometric metadata."
+  },
+  "positions": [
+    {
+      "label": "A",
+      "catalog_id": "K41.2",
+      "muse_id": "11c",
+      "icrs_deg": [
+        64.035287,
+        -24.064749
+      ],
+      "z_spec": 3.2922,
+      "projected_xy": [
+        1092.4857436893371,
+        1710.8882306935752
+      ],
+      "xy": [
+        1092,
+        1711
+      ]
+    },
+    {
+      "label": "B",
+      "catalog_id": "K41.3",
+      "muse_id": "11b",
+      "icrs_deg": [
+        64.03858,
+        -24.06598
+      ],
+      "z_spec": 3.2922,
+      "projected_xy": [
+        1305.4463402727908,
+        1510.5088458257533
+      ],
+      "xy": [
+        1305,
+        1511
+      ]
+    },
+    {
+      "label": "C",
+      "catalog_id": "K41.1",
+      "muse_id": "11a",
+      "icrs_deg": [
+        64.0469,
+        -24.0754
+      ],
+      "z_spec": 3.2922,
+      "projected_xy": [
+        1640.0012166559775,
+        474.04101521510006
+      ],
+      "xy": [
+        1640,
+        474
+      ]
+    }
+  ]
+}
