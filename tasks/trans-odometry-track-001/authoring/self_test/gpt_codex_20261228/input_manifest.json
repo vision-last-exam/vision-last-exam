@@ -1,0 +1,15 @@
+{
+  "source_task": "trans-odometry-track-001",
+  "input_files": {
+    "instruction.md": "3161e75f9c7f4029c0be8566c890fb2bc6aab6c456c38f8b9edc8dd6b57ba3c4",
+    "workspace/input.mp4": "9245f622bcf49c626adeac3fe7eefe42b48d88fc2ed3c2384eff0bd2b4795c06",
+    "workspace/map_01.png": "d782813f3d2f0f2a205fffcbeab672fc82d9270c655e476631bd4b0103fce4c6",
+    "workspace/map_02.png": "cca52934ea665c64a4e66c0bb12127dbddb80aec8d0d9ac77046b2379833ede8",
+    "workspace/map_03.png": "00e213df50dbdd11a03c5b47768e390c881d221693741191211bc2ae5ff00936",
+    "workspace/map_04.png": "93bab8f1c51ad33d3a2fac4580718d36fc3d4df4d312d9bb2f77eb8acb99f421",
+    "workspace/map_05.png": "b10bb5ced28f566f71d8e6b6d894a426323cd2bbce8b04ce2c976366acb4733a",
+    "workspace/map_06.png": "a37df109cf12181e23c88bbe18410bb91ebf5ff5a9af49948d49073982ce0804",
+    "workspace/map_07.png": "c8b1b555c7214afe0bdd22836e50f586020788497f53ad435f0ca56111ee60d0",
+    "workspace/map_08.png": "5cc97aafe648c3f266e6980b2377e7c01a42e924257e3eb26d4e52fdbd98a4d2"
+  }
+}

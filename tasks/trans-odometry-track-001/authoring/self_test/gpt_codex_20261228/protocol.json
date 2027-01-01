@@ -1,0 +1,16 @@
+{
+  "run_date_local": "2026-12-28",
+  "model_label": "Independent GPT via Codex subagent; exact model identifier not exposed",
+  "fork_history": "none",
+  "context_isolation": "separate agents; parent has inspected GT, agents instructed to read only their task inputs",
+  "network": "No external requests permitted by prompt; not system-enforced network isolation",
+  "assets": "unchanged copies of each submitted task input",
+  "grading": "parent invokes submitted deterministic evaluator only after the prediction is frozen",
+  "attempts_per_task": 1,
+  "limitations": [
+    "Not a Harbor agent run",
+    "Not independent verification of unique solvability",
+    "No claim of human difficulty measurement",
+    "Task author must confirm provenance and contributor attribution"
+  ]
+}

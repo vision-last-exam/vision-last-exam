@@ -1,0 +1,38 @@
+{
+  "task_id": "trans-odometry-track-001",
+  "source_platform": "huggingface",
+  "source_id": "commaai/comma2k19",
+  "source_license": "MIT",
+  "video": "input.mp4",
+  "video_fps": 20,
+  "timeline": {
+    "drive_01": {
+      "start_frame": 20,
+      "end_frame": 1219
+    },
+    "drive_02": {
+      "start_frame": 1240,
+      "end_frame": 2439
+    },
+    "drive_03": {
+      "start_frame": 2460,
+      "end_frame": 3659
+    }
+  },
+  "segments": {
+    "drive_01": "Chunk_3/99c94dc769b5d96e|2018-06-02--21-21-45/14",
+    "drive_02": "Chunk_9/99c94dc769b5d96e|2018-10-25--20-02-58/35",
+    "drive_03": "Chunk_5/99c94dc769b5d96e|2018-07-05--16-30-16/13"
+  },
+  "matches": {
+    "drive_01": {
+      "map_id": "map_07"
+    },
+    "drive_02": {
+      "map_id": "map_08"
+    },
+    "drive_03": {
+      "map_id": "map_06"
+    }
+  }
+}

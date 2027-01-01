@@ -1,0 +1,21 @@
+{
+  "task_id": "trans-odometry-track-001",
+  "reward": 0,
+  "correct": 2,
+  "total": 3,
+  "per_drive": {
+    "drive_01": {
+      "predicted": "map_07",
+      "correct": true
+    },
+    "drive_02": {
+      "predicted": "map_05",
+      "correct": false
+    },
+    "drive_03": {
+      "predicted": "map_06",
+      "correct": true
+    }
+  },
+  "error": null
+}

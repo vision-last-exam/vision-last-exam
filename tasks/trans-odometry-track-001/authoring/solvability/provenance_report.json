@@ -1,0 +1,17 @@
+{
+  "checked_date": "2026-12-28",
+  "source_task_snapshot": "jimmybai666/VLE@0466f5baf282d7e79016681dceafd965f81c5fd8",
+  "task": "trans-odometry-track-001",
+  "findings": {
+    "official_license_url": "https://github.com/commaai/comma2k19/blob/master/LICENSE",
+    "notice_matches_official_license_text": true,
+    "official_license_sha256": "71381aa1c6d9e374bfa7f7797f745c0d09fdb52ce1ee9dcae6ca618217b248d4",
+    "dataset_segment_paths_recorded_in_task": true,
+    "source_video_and_pose_correspondence_independently_reproduced": false
+  },
+  "limits": [
+    "Repository metadata and original contributor declarations do not independently establish who designed the tasks.",
+    "No hidden labels were inferred from model outputs.",
+    "No original YouTube media was fetched during this audit."
+  ]
+}

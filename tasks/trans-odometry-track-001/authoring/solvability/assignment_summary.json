@@ -1,0 +1,50 @@
+[
+  {
+    "horizon_height": 0.4,
+    "assignment": [
+      3,
+      8,
+      5
+    ],
+    "assignment_cost": 0.4182681190314932,
+    "runner_up_assignment": [
+      3,
+      5,
+      8
+    ],
+    "assignment_margin": 0.0064641046556312975,
+    "ground_truth_assignment_cost_validation_only": 0.7400316462548278
+  },
+  {
+    "horizon_height": 0.44,
+    "assignment": [
+      3,
+      8,
+      5
+    ],
+    "assignment_cost": 0.3654545733787103,
+    "runner_up_assignment": [
+      3,
+      5,
+      8
+    ],
+    "assignment_margin": 0.0428294748552977,
+    "ground_truth_assignment_cost_validation_only": 0.712536522914313
+  },
+  {
+    "horizon_height": 0.48,
+    "assignment": [
+      3,
+      5,
+      8
+    ],
+    "assignment_cost": 0.42347769496113286,
+    "runner_up_assignment": [
+      3,
+      8,
+      5
+    ],
+    "assignment_margin": 0.0011885611614953495,
+    "ground_truth_assignment_cost_validation_only": 0.7653532053080648
+  }
+]

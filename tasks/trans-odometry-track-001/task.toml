@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-odometry-track-001"
+version = "0.1.0"
+description = "Long-horizon monocular visual odometry: match the 3 segments of one silent 20 fps front-facing driving video (comma2k19, separated by 'Drive k' title cards) to 8 randomly rotated unlabeled 2D trajectory maps (including mirrored and near-isomorphic proportion-warped distractors that keep the same turn sequence)"
+keywords = ["vle", "superhuman-vision", "visual-odometry", "slam", "trajectory-reconstruction", "3d-to-2d", "comma2k19", "D06", "trans"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "commaai/comma2k19"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "960x720"
+video_fps = 20
+video_duration_sec = 183
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 3/3 drive segments match their exact ground-truth map_id among 8 candidates (3 true + 3 proportion-warped + 2 mirrored)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
