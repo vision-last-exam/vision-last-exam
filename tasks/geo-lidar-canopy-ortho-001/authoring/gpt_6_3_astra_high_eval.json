@@ -1,0 +1,114 @@
+{
+  "task_id": "geo-lidar-canopy-ortho-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "airgapped": true,
+  "elapsed_sec": 1410.1,
+  "timed_out": false,
+  "codex_exit_code": 0,
+  "command_executions": 152,
+  "usage": {
+    "input_tokens": 12131773,
+    "cached_input_tokens": 11929084,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 37756,
+    "reasoning_output_tokens": 15836
+  },
+  "has_answer_json": true,
+  "reward": "0",
+  "report": {
+    "task": "geo-lidar-canopy-ortho-001",
+    "reward": 0,
+    "continuous_score": 0.7692,
+    "pass_count": 10,
+    "parent_hits": 13,
+    "total_count": 13,
+    "is_valid_bijection": true,
+    "mean_pos_err_px_on_matched": 10.63,
+    "mean_rot_err_deg_on_matched": 2.86,
+    "thresholds": {
+      "max_pos_err_px": 14.0,
+      "max_rot_err_deg": 12.0
+    },
+    "per_item": {
+      "lidar_01.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 1.65,
+        "rot_err_deg": 0.95
+      },
+      "lidar_02.png": {
+        "pass": false,
+        "parent_match": true,
+        "pos_err_px": 72.02,
+        "rot_err_deg": 1.67
+      },
+      "lidar_03.png": {
+        "pass": false,
+        "parent_match": true,
+        "pos_err_px": 3.46,
+        "rot_err_deg": 17.08
+      },
+      "lidar_04.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 1.18,
+        "rot_err_deg": 0.32
+      },
+      "lidar_05.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.03,
+        "rot_err_deg": 0.12
+      },
+      "lidar_06.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.74,
+        "rot_err_deg": 0.54
+      },
+      "lidar_07.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 0.45,
+        "rot_err_deg": 1.03
+      },
+      "lidar_08.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 1.37,
+        "rot_err_deg": 0.18
+      },
+      "lidar_09.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 3.98,
+        "rot_err_deg": 8.04
+      },
+      "lidar_10.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.98,
+        "rot_err_deg": 0.32
+      },
+      "lidar_11.png": {
+        "pass": false,
+        "parent_match": true,
+        "pos_err_px": 41.16,
+        "rot_err_deg": 6.31
+      },
+      "lidar_12.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.01,
+        "rot_err_deg": 0.31
+      },
+      "lidar_13.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 3.17,
+        "rot_err_deg": 0.37
+      }
+    }
+  }
+}

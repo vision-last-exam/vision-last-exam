@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-lidar-canopy-ortho-001"
+version = "0.1.0"
+description = "4-DoF circular sub-canopy registration of USGS 3DEP bare-earth LiDAR terrain hillshade sub-ROIs onto dense-forest USDA NAIP leaf-on aerial orthophotos"
+keywords = ["vle", "superhuman-vision", "geomorphology", "lidar", "bare-earth-dem", "aerial-orthophoto", "4dof-registration", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "usgs_national_map"
+source_id = "USGS-3DEP-Hillshade-Multidirectional-and-USDA-NAIP"
+source_license = "Public Domain (US Government Work)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "256x256 (parents), 128x128 (queries)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 13/13 blind circular bare-earth LiDAR sub-ROIs match their exact dense-forest NAIP aerial disc as a valid bijection with center error <= 14.0 px and circular rotation error <= 12.0 deg"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

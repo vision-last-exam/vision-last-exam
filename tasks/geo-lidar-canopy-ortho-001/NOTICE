@@ -1,0 +1,4 @@
+This task uses public-domain US Government geospatial data:
+- Bare-earth terrain hillshades: USGS 3D Elevation Program (3DEP) Elevation Hillshade Multidirectional ImageServer (https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer), Public Domain.
+- Leaf-on aerial orthophotos: USDA National Agriculture Imagery Program (NAIP) via USGS National Map NAIPPlus ImageServer (https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer), Public Domain.
+All imagery covers densely forested mountain terrain with zero human faces or personal information.

@@ -1,0 +1,223 @@
+{
+  "task_id": "geo-lidar-canopy-ortho-001",
+  "source_platform": "usgs_national_map",
+  "source_id": "USGS-3DEP-Hillshade-Multidirectional-and-USDA-NAIP",
+  "source_license": "Public Domain (US Government Work)",
+  "n_refs": 2,
+  "n_blind": 13,
+  "fft_resampling_angle_mean_err_mod90_deg": 21.11,
+  "fft_resampling_angle_expected_random_deg": 22.5,
+  "references": {
+    "ref_01_query.png": {
+      "parent": "ref_01_parent.png",
+      "center_x": 138.56,
+      "center_y": 181.39,
+      "rotation_deg": 88.85,
+      "scale": 1.0662
+    },
+    "ref_02_query.png": {
+      "parent": "ref_02_parent.png",
+      "center_x": 134.7,
+      "center_y": 159.44,
+      "rotation_deg": 338.88,
+      "scale": 1.0369
+    }
+  },
+  "items": [
+    {
+      "query": "lidar_11.png",
+      "parent": "ortho_01.png",
+      "meta": {
+        "id": "site_04",
+        "name": "monongahela_02",
+        "canopy": 0.864,
+        "center_x": 89.97,
+        "center_y": 113.14,
+        "rotation_deg": 81.69,
+        "scale": 1.007,
+        "diam_frac": 0.4965,
+        "fft_err90": 17.3
+      }
+    },
+    {
+      "query": "lidar_05.png",
+      "parent": "ortho_02.png",
+      "meta": {
+        "id": "site_06",
+        "name": "monongahela_01",
+        "canopy": 0.797,
+        "center_x": 136.09,
+        "center_y": 149.7,
+        "rotation_deg": 47.12,
+        "scale": 0.8954,
+        "diam_frac": 0.5584,
+        "fft_err90": 1.9
+      }
+    },
+    {
+      "query": "lidar_06.png",
+      "parent": "ortho_03.png",
+      "meta": {
+        "id": "site_07",
+        "name": "nantahala_02",
+        "canopy": 0.775,
+        "center_x": 91.95,
+        "center_y": 133.92,
+        "rotation_deg": 116.54,
+        "scale": 0.9243,
+        "diam_frac": 0.5409,
+        "fft_err90": 43.5
+      }
+    },
+    {
+      "query": "lidar_12.png",
+      "parent": "ortho_04.png",
+      "meta": {
+        "id": "site_11",
+        "name": "smoky_03",
+        "canopy": 0.73,
+        "center_x": 163.35,
+        "center_y": 117.98,
+        "rotation_deg": 29.31,
+        "scale": 0.9526,
+        "diam_frac": 0.5249,
+        "fft_err90": 44.7
+      }
+    },
+    {
+      "query": "lidar_09.png",
+      "parent": "ortho_05.png",
+      "meta": {
+        "id": "site_12",
+        "name": "willamette_01",
+        "canopy": 0.686,
+        "center_x": 163.47,
+        "center_y": 143.7,
+        "rotation_deg": 279.04,
+        "scale": 0.8813,
+        "diam_frac": 0.5673,
+        "fft_err90": 26.0
+      }
+    },
+    {
+      "query": "lidar_02.png",
+      "parent": "ortho_06.png",
+      "meta": {
+        "id": "site_05",
+        "name": "pisgah_02",
+        "canopy": 0.832,
+        "center_x": 131.67,
+        "center_y": 92.22,
+        "rotation_deg": 25.67,
+        "scale": 0.9821,
+        "diam_frac": 0.5091,
+        "fft_err90": 22.7
+      }
+    },
+    {
+      "query": "lidar_04.png",
+      "parent": "ortho_07.png",
+      "meta": {
+        "id": "site_01",
+        "name": "ozark_01",
+        "canopy": 0.96,
+        "center_x": 137.77,
+        "center_y": 113.89,
+        "rotation_deg": 85.68,
+        "scale": 0.8882,
+        "diam_frac": 0.563,
+        "fft_err90": 1.3
+      }
+    },
+    {
+      "query": "lidar_01.png",
+      "parent": "ortho_08.png",
+      "meta": {
+        "id": "site_14",
+        "name": "smoky_02",
+        "canopy": 0.586,
+        "center_x": 97.65,
+        "center_y": 140.52,
+        "rotation_deg": 143.95,
+        "scale": 0.8945,
+        "diam_frac": 0.5589,
+        "fft_err90": 12.0
+      }
+    },
+    {
+      "query": "lidar_13.png",
+      "parent": "ortho_09.png",
+      "meta": {
+        "id": "site_09",
+        "name": "daniel_boone_01",
+        "canopy": 0.751,
+        "center_x": 151.99,
+        "center_y": 148.06,
+        "rotation_deg": 38.37,
+        "scale": 0.9089,
+        "diam_frac": 0.5501,
+        "fft_err90": 8.6
+      }
+    },
+    {
+      "query": "lidar_08.png",
+      "parent": "ortho_10.png",
+      "meta": {
+        "id": "site_03",
+        "name": "pisgah_01",
+        "canopy": 0.889,
+        "center_x": 91.68,
+        "center_y": 126.33,
+        "rotation_deg": 226.18,
+        "scale": 0.9857,
+        "diam_frac": 0.5073,
+        "fft_err90": 20.2
+      }
+    },
+    {
+      "query": "lidar_03.png",
+      "parent": "ortho_11.png",
+      "meta": {
+        "id": "site_13",
+        "name": "smoky_01",
+        "canopy": 0.629,
+        "center_x": 148.57,
+        "center_y": 157.45,
+        "rotation_deg": 77.08,
+        "scale": 1.0847,
+        "diam_frac": 0.461,
+        "fft_err90": 14.9
+      }
+    },
+    {
+      "query": "lidar_10.png",
+      "parent": "ortho_12.png",
+      "meta": {
+        "id": "site_02",
+        "name": "ozark_02",
+        "canopy": 0.903,
+        "center_x": 127.99,
+        "center_y": 151.8,
+        "rotation_deg": 238.32,
+        "scale": 0.9361,
+        "diam_frac": 0.5341,
+        "fft_err90": 32.3
+      }
+    },
+    {
+      "query": "lidar_07.png",
+      "parent": "ortho_13.png",
+      "meta": {
+        "id": "site_10",
+        "name": "daniel_boone_02",
+        "canopy": 0.742,
+        "center_x": 104.55,
+        "center_y": 96.05,
+        "rotation_deg": 256.97,
+        "scale": 0.9322,
+        "diam_frac": 0.5364,
+        "fft_err90": 29.0
+      }
+    }
+  ]
+}

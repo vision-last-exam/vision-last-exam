@@ -1,0 +1,23 @@
+{
+  "task_id": "geo-lidar-canopy-ortho-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "elapsed_sec": 1500.0,
+  "timed_out": true,
+  "codex_exit_code": 124,
+  "command_executions": 95,
+  "usage": null,
+  "has_answer_json": false,
+  "reward": "0",
+  "report": {
+    "task": "geo-lidar-canopy-ortho-001",
+    "reward": 0,
+    "continuous_score": 0.0,
+    "pass_count": 0,
+    "parent_hits": 0,
+    "total_count": 0,
+    "is_valid_bijection": false,
+    "error": "Prediction file not found: /workspace_eval/geo-lidar-canopy-ortho-001/workspace/answer.json"
+  }
+}
