@@ -1,0 +1,18 @@
+Optical events and strain measurements
+Zhilu Lai, Ignacio Alzugaray, Margarita Chli and Eleni Chatzi.
+Data and code for "Full-field structural monitoring using event cameras
+and physics-informed sparse identification", Zenodo.
+https://doi.org/10.5281/zenodo.22723484
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+Source archive Experimental Test _event-cameras_Cantilever Beam.zip
+MD5 as listed by the publisher f0e7ec82a83c60e11e9b56a0c589c3ae
+File-level SHA-256 checks are in authoring/rebuild.py.
+
+Adaptations include a horizontal strip of Test 2b tiled in 0.5 ms bins,
+a static pixel-to-plane calibration and the harmonic coefficients of
+the contemporaneous electrical strain record.
+
+Related article
+Z. Lai, I. Alzugaray, M. Chli and E. Chatzi, Mechanical Systems and Signal
+Processing 145, 106905 (2020). https://doi.org/10.1016/j.ymssp.2020.106905

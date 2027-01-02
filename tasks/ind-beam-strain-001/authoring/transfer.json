@@ -1,0 +1,88 @@
+[
+  {
+    "source": "test2b",
+    "start_s": 16.5,
+    "offset_s": 9.155,
+    "rising_events": 25960,
+    "sha256": {
+      "event_data_25032019/test2b/events.txt": "eaad9f19f1bd4a8903e2756d53555755213cb813427e4c747cdb9247e3f2c4c3",
+      "event_data_25032019/test2b/events_worldPoints_test2b.mat": "db25f3a5450d2c1a1acf8b28ef33876d93bd69662a6314694c79809cf2d73366",
+      "sensor data/test2b.txt": "d6fcd45dfc2e605b6be85ce2c3bcce5d13cfb4026b5631d3aa15a57b1a98366f",
+      "main_run_test2b_new.m": "209cb22364823ffb8af372d343bb79622c76e8b6a1a2824cb1c982b79527d77f",
+      "strain_comp.m": "3f2042e08ec3bb291076a0433a0fd0af4fc8c574996a9337927635d0ce613fb5"
+    },
+    "SG1": {
+      "station_mm": 234.3,
+      "optical": [
+        18.586666824985087,
+        21.87217819080246,
+        -2.1100826658836347
+      ],
+      "gauge": [
+        21.699970634159527,
+        20.782405975249162,
+        -3.3180479276786414
+      ],
+      "relative_error": 0.11620388863905493,
+      "within_25_percent": true
+    },
+    "SG2": {
+      "station_mm": 44.2,
+      "optical": [
+        147.29649400938592,
+        -17.035397992290637,
+        1.6434621964207086
+      ],
+      "gauge": [
+        169.3789997602881,
+        -11.730012365523317,
+        -0.35170139516272103
+      ],
+      "relative_error": 0.13427773715298835,
+      "within_25_percent": true
+    }
+  },
+  {
+    "source": "test1b",
+    "start_s": 6.7,
+    "offset_s": 1.46,
+    "rising_events": 34210,
+    "sha256": {
+      "event_data_25032019/test1b/events.txt": "41f190f10e2e8367a75c84850f2b52c8eb21e49b35c6187c59e0d3b80962b8aa",
+      "event_data_25032019/test1b/events_worldPoints_test1b.mat": "74e79115745577999166094d52be1507eecc545f1be703d3307b594b5d381528",
+      "sensor data/test1b.txt": "5394e9dc1f1640aa1eaa6dafeaddf2fa0da3760dca8b5e919af509602982e102",
+      "main_run_test1b_new.m": "133d9cd8939347d3a34728b9b87d7c1aea129c1fbc741131f54d6dcfb1ee0e29",
+      "strain_comp.m": "3f2042e08ec3bb291076a0433a0fd0af4fc8c574996a9337927635d0ce613fb5"
+    },
+    "SG1": {
+      "station_mm": 234.3,
+      "optical": [
+        29.160006851916176,
+        -16.502938392847412,
+        23.991136723848445
+      ],
+      "gauge": [
+        32.06829870317011,
+        -13.186488099512411,
+        27.802286335748445
+      ],
+      "relative_error": 0.13116415616891,
+      "within_25_percent": true
+    },
+    "SG2": {
+      "station_mm": 44.2,
+      "optical": [
+        231.08859781158583,
+        12.853503711972749,
+        -18.685773260117323
+      ],
+      "gauge": [
+        257.25905734208186,
+        6.346764794483828,
+        -13.177707771241094
+      ],
+      "relative_error": 0.1068168436034165,
+      "within_25_percent": true
+    }
+  }
+]
