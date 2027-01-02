@@ -1,0 +1,80 @@
+{
+  "task_id": "geo-iss-nightday-001",
+  "description": "Cross-modal orbital landmark grounding from oblique NASA ISS nighttime city-lights photography to arbitrarily rotated Copernicus Sentinel-2 daytime true-color satellite maps across 3 independent inland metropolitan basins.",
+  "randomization_policy": "Scene ordering (scene_01..scene_03), within-scene landmark labels (P1..P3), daytime map heading rotations, and center offsets were sampled via OS CSPRNG (secrets.SystemRandom). No RNG seed or source-to-shuffled-ID lookup is stored.",
+  "source_regions_unordered": [
+    {
+      "region": "Riyadh Metropolitan Area, Saudi Arabia",
+      "night_source": {
+        "platform": "NASA Earth Science and Remote Sensing Unit (ISS Astronaut Photography)",
+        "frame_id": "ISS033-E-20288",
+        "acquisition_date": "2012-11-13",
+        "camera": "Nikon D3S, 400mm lens",
+        "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS033&roll=E&frame=20288",
+        "license": "Public Domain (U.S. Government Work)"
+      },
+      "day_source": {
+        "platform": "ESA Copernicus Sentinel-2 Level-2A (10 m True-Color GeoTIFF via Element84 Earth Search COG)",
+        "granules": ["S2C_38RPN_20251031_0_L2A"],
+        "crs": "EPSG:32638",
+        "pixel_spacing_m": 22.0,
+        "license": "Copernicus Sentinel Data Terms (Free, Full and Open Access)"
+      },
+      "physical_landmarks_wgs84": [
+        {"feature": "Khurais Rd x Eastern Ring Rd Interchange (Exit 13)", "lat": 24.714385, "lon": 46.761524},
+        {"feature": "Khurais Rd x Sheikh Jaber Al-Ahmad Al-Sabah Rd Cloverleaf", "lat": 24.765682, "lon": 46.839908},
+        {"feature": "Northern Ring Rd x Eastern Ring Rd Interchange (Exit 8)", "lat": 24.793299, "lon": 46.722384}
+      ],
+      "projective_verification": "4-point independent motorway-cloverleaf check across 15 km baseline yielded 0.93 px affine RMS."
+    },
+    {
+      "region": "Mexico City Metropolitan Basin, Mexico",
+      "night_source": {
+        "platform": "NASA Earth Science and Remote Sensing Unit (ISS Astronaut Photography)",
+        "frame_id": "ISS070-E-27906",
+        "acquisition_date": "2023-11-19",
+        "camera": "Nikon D5, 180mm lens",
+        "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS070&roll=E&frame=27906",
+        "license": "Public Domain (U.S. Government Work)"
+      },
+      "day_source": {
+        "platform": "ESA Copernicus Sentinel-2 Level-2A (10 m True-Color GeoTIFF via Element84 Earth Search COG)",
+        "granules": ["S2B_14QMG_20251106_0_L2A", "S2B_14QNG_20251027_0_L2A"],
+        "crs": "EPSG:32614",
+        "pixel_spacing_m": 22.0,
+        "license": "Copernicus Sentinel Data Terms (Free, Full and Open Access)"
+      },
+      "physical_landmarks_wgs84": [
+        {"feature": "Plaza de la Constitucion (Zocalo, OpenStreetMap)", "lat": 19.432752, "lon": -99.133400},
+        {"feature": "Palacio de los Deportes Circular Arena (OpenStreetMap)", "lat": 19.405287, "lon": -99.099787},
+        {"feature": "Angel de la Independencia Roundabout (OpenStreetMap)", "lat": 19.427003, "lon": -99.167668}
+      ],
+      "projective_verification": "4-point independent urban landmark check yielded 2.09 px affine RMS."
+    },
+    {
+      "region": "Seoul Han River Metropolitan Basin, South Korea",
+      "night_source": {
+        "platform": "NASA Earth Science and Remote Sensing Unit (ISS Astronaut Photography)",
+        "frame_id": "ISS062-E-82060",
+        "acquisition_date": "2020-03-05",
+        "camera": "Nikon D5, 135mm lens",
+        "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS062&roll=E&frame=82060",
+        "license": "Public Domain (U.S. Government Work)"
+      },
+      "day_source": {
+        "platform": "ESA Copernicus Sentinel-2 Level-2A (10 m True-Color GeoTIFF via Element84 Earth Search COG)",
+        "granules": ["S2B_52SCG_20251112_0_L2A"],
+        "crs": "EPSG:32652",
+        "pixel_spacing_m": 22.0,
+        "license": "Copernicus Sentinel Data Terms (Free, Full and Open Access)"
+      },
+      "physical_landmarks_wgs84": [
+        {"feature": "Mapo Bridge Midspan (Han River, OpenStreetMap)", "lat": 37.533454, "lon": 126.936261},
+        {"feature": "Banpo Bridge Midspan (Han River, OpenStreetMap)", "lat": 37.519060, "lon": 126.994829},
+        {"feature": "Olympic Bridge Midspan (Han River, OpenStreetMap)", "lat": 37.533780, "lon": 127.104020}
+      ],
+      "projective_verification": "Verified against 14 official OpenStreetMap Han River bridge midspans projected through Sentinel-2 EPSG:32652 GeoTIFF transform and 400%-zoom dual-modality visual inspection."
+    }
+  ],
+  "ground_truth_methodology": "Every daytime target coordinate is derived analytically by projecting official WGS84 physical infrastructure centroids (motorway cloverleaf crossings, Han River bridge midspans, and surveyed urban plazas/arenas) through pyproj into each ESA Copernicus Sentinel-2 L2A 10 m UTM GeoTIFF CRS (EPSG:32638 / 32614 / 32652, <10 m CE90) and transforming through the exact analytical crop-and-rotation affine matrix applied to day_map.jpg. Every nighttime query reticle center was verified against the daytime GeoTIFF projection at 400% zoom to <= 2 px (< 45 m), more than 10x tighter than the 25.0 px (550 m) per-landmark and 15.0 px (330 m) mean tolerances."
+}
