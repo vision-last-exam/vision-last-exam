@@ -1,0 +1,31 @@
+Optical atlas
+USGS Astrogeology, Bennu OSIRIS-REx OCAMS Global PAN Mosaic 5cm,
+FB34_FB56 ShapeV28. Credit NASA/Goddard/University of Arizona.
+Bennett, C. A., DellaGiustina, D. N., Becker, K. J., Becker, T. L., Edmundson, K. L.,
+Golish, D. R., et al. A high-resolution global basemap of (101955) Bennu.
+https://doi.org/10.1016/j.icarus.2020.113690
+The USGS catalog lists the mosaic as public domain and asks users to cite the authors.
+https://astrogeology.usgs.gov/search/map/bennu_osiris_rex_ocams_global_pan_mosaic_5cm
+https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Bennu/Bennu_global_FB34_FB56_ShapeV28_GndControl_MinnaertPhase30_PAN_8bit.tif
+
+Laser altimetry
+Daly, M., Barnouin, O., Espiritu, R., and Lauretta, D. (2026).
+OSIRIS-REx Altimetry Bundle, NASA Planetary Data System.
+OLA v21 5 cm lidar digital terrain model. Credit NASA/Canadian Space Agency/OSIRIS-REx OLA team.
+urn:nasa:pds:orex.altimetry:data_derived_altimetry_lidar_tileset_models:l_00050mm_alt_dtm_0007n28311_v021.fits::1.0
+https://sbnarchive.psi.edu/pds4/orex/orex.altimetry/data_derived_altimetry_lidar_tileset_models/global_tileset_models/OLAv21_05cm/Group_C/l_00050mm_alt_dtm_0007n28311_v021.fits
+https://sbnarchive.psi.edu/pds4/orex/orex.altimetry/data_derived_altimetry_lidar_tileset_models/global_tileset_models/OLAv21_05cm/Group_C/l_00050mm_alt_dtm_0007n28311_v021.fits.xml
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+The task redistributes a map crop and numerical samples derived from the
+archived surface radii for scientific evaluation. No endorsement is implied.
+The repository code license does not grant separate rights to source products.
+
+License verification added 2027-01-01 EST:
+The OSIRIS-REx Altimetry bundle urn:nasa:pds:orex.altimetry::1.0 has DOI
+10.26033/pzcf-qs69. Its authoritative DataCite rightsList identifies a U.S.
+Government work and CC0 1.0 Universal.
+https://api.datacite.org/dois/10.26033/pzcf-qs69
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+The derived numeric samples in this task come from this bundle. Original
+author attribution and processing provenance are retained.
