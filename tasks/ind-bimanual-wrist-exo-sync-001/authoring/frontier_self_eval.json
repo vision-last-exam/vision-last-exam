@@ -1,0 +1,228 @@
+{
+  "task_id": "ind-bimanual-wrist-exo-sync-001",
+  "evaluation_protocol": {
+    "model_name": "Gemini Neon (High)",
+    "model_id": "gemini-4-neon-high",
+    "harness": "Airgapped code-enabled multimodal agent loop (read_file + Python/OpenCV/SciPy inside --network=none vle-pinned-cv413:latest)",
+    "docker_image": "vle-pinned-cv413:latest",
+    "docker_packages": {
+      "python": "3.11-slim",
+      "numpy": "2.2.6",
+      "scipy": "1.15.2",
+      "pillow": "11.1.0",
+      "opencv-python-headless": "4.13.0.92"
+    },
+    "airgapped": true,
+    "network_mode": "none",
+    "web_search_calls": 0,
+    "code_execution_enabled": true,
+    "visual_inspection_enabled": true,
+    "zero_leakage_audit": {
+      "bundle_sha256_verified_against_assets": true,
+      "outside_workspace_reads": 0,
+      "solution_or_gt_exposure": false
+    }
+  },
+  "outcome": {
+    "completed_answer_json": true,
+    "schema_valid": true,
+    "reward": 0,
+    "total_items": 12,
+    "wrist_to_exo_hits": 3,
+    "wrist_to_exo_accuracy_pct": 25.0,
+    "exo_offset_hits": 4,
+    "exo_offset_accuracy_pct": 33.33,
+    "items_joint_passed": 3,
+    "items_joint_accuracy_pct": 25.0,
+    "items_failed": 9,
+    "offset_tolerance_sec": 0.28,
+    "true_distractors": [
+      "exo_H",
+      "exo_I",
+      "exo_J",
+      "exo_K"
+    ],
+    "false_distractor_assignments": [
+      "exo_H",
+      "exo_I"
+    ],
+    "missed_true_exo_episodes": [
+      "exo_G",
+      "exo_N"
+    ]
+  },
+  "observed_run_behavior": {
+    "start_utc": "2027-01-02T09:23:20Z",
+    "end_utc": "2027-01-02T10:05:39Z",
+    "wall_time_sec": 2539,
+    "model_turns": 72,
+    "total_tool_calls": 169,
+    "tool_call_breakdown": {
+      "read_file": 77,
+      "run_command": 46,
+      "write_file": 42,
+      "manage_task": 2,
+      "post_message": 1,
+      "swarm_wait": 1
+    },
+    "tokens": {
+      "input_tokens": 456983,
+      "cache_read_tokens": 14486197,
+      "output_tokens": 274650
+    },
+    "summary": "The airgapped Gemini Neon (High) agent executed 169 tool calls (77 visual/file reads, 46 container/shell runs, 42 analysis scripts) over 2539s (~42.3 min) with web_search=0. It decomposed wrist snippets into 3 action phases, compensated for native ~17 Hz->25 Hz duplicate frames, measured table guide-rail overhangs and battery cues, ran dense Farneback optical flow + gripper-centroid tracking, and visually inspected 7-frame side-by-side audit sheets before writing a schema-valid answer.json. Despite this extensive effort, it scored reward=0 with only 3/12 (25.0%) exact episode links, 4/12 (33.3%) offsets within +/-0.28s, and 3/12 (25.0%) joint passes (failing 9/12 clips, falsely assigning distractors exo_H and exo_I while omitting true episodes exo_G and exo_N)."
+  },
+  "hypothesized_visual_physical_bottleneck": "All 16 overhead and 12 wrist recordings come from the identical bimanual robotic workcell executing the same single AA-battery insertion task with identical white parallel jaws. Across the ~90-degree out-of-plane 6-DoF wrist-to-overhead viewpoint gap, macro kinematic S-curves (approach, insert, 90-degree lift, press-down) correlate at r=0.85-0.98 across different episodes, while 1.80s wrist FOV perspective foreshortening causes small 2D rail-overhang/parallax estimates to drift across episodes and mis-sync by 0.32-1.36s on 8 of 9 missed clips.",
+  "saved_prediction": {
+    "wrist_to_exo": {
+      "wrist_01": "exo_I",
+      "wrist_02": "exo_L",
+      "wrist_03": "exo_P",
+      "wrist_04": "exo_A",
+      "wrist_05": "exo_E",
+      "wrist_06": "exo_M",
+      "wrist_07": "exo_B",
+      "wrist_08": "exo_D",
+      "wrist_09": "exo_F",
+      "wrist_10": "exo_C",
+      "wrist_11": "exo_O",
+      "wrist_12": "exo_H"
+    },
+    "exo_offset_sec": {
+      "wrist_01": 3.28,
+      "wrist_02": 0.64,
+      "wrist_03": 1.4,
+      "wrist_04": 0.36,
+      "wrist_05": 3.72,
+      "wrist_06": 5.36,
+      "wrist_07": 5.28,
+      "wrist_08": 3.2,
+      "wrist_09": 3.32,
+      "wrist_10": 3.92,
+      "wrist_11": 6.0,
+      "wrist_12": 2.64
+    }
+  },
+  "per_item_comparison": {
+    "wrist_01": {
+      "pred_exo": "exo_I",
+      "gt_exo": "exo_G",
+      "link_ok": false,
+      "pred_offset_sec": 3.28,
+      "gt_offset_sec": 1.92,
+      "abs_offset_err_sec": 1.36,
+      "offset_ok": false,
+      "joint_ok": false
+    },
+    "wrist_02": {
+      "pred_exo": "exo_L",
+      "gt_exo": "exo_F",
+      "link_ok": false,
+      "pred_offset_sec": 0.64,
+      "gt_offset_sec": 0.84,
+      "abs_offset_err_sec": 0.2,
+      "offset_ok": true,
+      "joint_ok": false
+    },
+    "wrist_03": {
+      "pred_exo": "exo_P",
+      "gt_exo": "exo_E",
+      "link_ok": false,
+      "pred_offset_sec": 1.4,
+      "gt_offset_sec": 0.28,
+      "abs_offset_err_sec": 1.12,
+      "offset_ok": false,
+      "joint_ok": false
+    },
+    "wrist_04": {
+      "pred_exo": "exo_A",
+      "gt_exo": "exo_P",
+      "link_ok": false,
+      "pred_offset_sec": 0.36,
+      "gt_offset_sec": 1.36,
+      "abs_offset_err_sec": 1.0,
+      "offset_ok": false,
+      "joint_ok": false
+    },
+    "wrist_05": {
+      "pred_exo": "exo_E",
+      "gt_exo": "exo_N",
+      "link_ok": false,
+      "pred_offset_sec": 3.72,
+      "gt_offset_sec": 4.64,
+      "abs_offset_err_sec": 0.92,
+      "offset_ok": false,
+      "joint_ok": false
+    },
+    "wrist_06": {
+      "pred_exo": "exo_M",
+      "gt_exo": "exo_M",
+      "link_ok": true,
+      "pred_offset_sec": 5.36,
+      "gt_offset_sec": 5.2,
+      "abs_offset_err_sec": 0.16,
+      "offset_ok": true,
+      "joint_ok": true
+    },
+    "wrist_07": {
+      "pred_exo": "exo_B",
+      "gt_exo": "exo_A",
+      "link_ok": false,
+      "pred_offset_sec": 5.28,
+      "gt_offset_sec": 6.28,
+      "abs_offset_err_sec": 1.0,
+      "offset_ok": false,
+      "joint_ok": false
+    },
+    "wrist_08": {
+      "pred_exo": "exo_D",
+      "gt_exo": "exo_B",
+      "link_ok": false,
+      "pred_offset_sec": 3.2,
+      "gt_offset_sec": 2.48,
+      "abs_offset_err_sec": 0.72,
+      "offset_ok": false,
+      "joint_ok": false
+    },
+    "wrist_09": {
+      "pred_exo": "exo_F",
+      "gt_exo": "exo_L",
+      "link_ok": false,
+      "pred_offset_sec": 3.32,
+      "gt_offset_sec": 3.0,
+      "abs_offset_err_sec": 0.32,
+      "offset_ok": false,
+      "joint_ok": false
+    },
+    "wrist_10": {
+      "pred_exo": "exo_C",
+      "gt_exo": "exo_C",
+      "link_ok": true,
+      "pred_offset_sec": 3.92,
+      "gt_offset_sec": 4.12,
+      "abs_offset_err_sec": 0.2,
+      "offset_ok": true,
+      "joint_ok": true
+    },
+    "wrist_11": {
+      "pred_exo": "exo_O",
+      "gt_exo": "exo_O",
+      "link_ok": true,
+      "pred_offset_sec": 6.0,
+      "gt_offset_sec": 5.76,
+      "abs_offset_err_sec": 0.24,
+      "offset_ok": true,
+      "joint_ok": true
+    },
+    "wrist_12": {
+      "pred_exo": "exo_H",
+      "gt_exo": "exo_D",
+      "link_ok": false,
+      "pred_offset_sec": 2.64,
+      "gt_offset_sec": 3.56,
+      "abs_offset_err_sec": 0.92,
+      "offset_ok": false,
+      "joint_ok": false
+    }
+  }
+}

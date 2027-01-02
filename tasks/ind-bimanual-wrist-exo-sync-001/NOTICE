@@ -1,0 +1,11 @@
+Third-Party Dataset Notice — ind-bimanual-wrist-exo-sync-001
+
+Source dataset:
+  Name: lerobot/aloha_static_battery
+  Repository: https://huggingface.co/datasets/lerobot/aloha_static_battery
+  Authors / Maintainers: ALOHA / LeRobot Contributors (Tony Z. Zhao et al., Stanford IRIS Lab & Hugging Face LeRobot)
+  License: Apache License, Version 2.0 (Apache-2.0)
+
+Modifications for benchmark evaluation:
+  - Extracted 16 overhead cell-camera clips (cam_high, 8.40 s each at 25.0 fps, 480x360) and 12 moving wrist-camera clips (cam_left_wrist and cam_right_wrist, 1.80 s each at 25.0 fps, 480x360) from consecutive episodes 0..15.
+  - Stripped container metadata and encoded as silent H.264 MP4 files with randomized evaluation identifiers.

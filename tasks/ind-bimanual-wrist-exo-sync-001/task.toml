@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-bimanual-wrist-exo-sync-001"
+version = "0.1.0"
+description = "Relink 12 shuffled 6-DoF wrist-camera bimanual robotic battery-assembly snippets (left and right grippers undisclosed) to 16 single-cell overhead recordings and recover each exact synchronization offset."
+keywords = ["vle", "robotics", "bimanual-manipulation", "egocentric-exocentric", "cross-view-sync", "industrial-assembly", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "lerobot/aloha_static_battery"
+source_license = "Apache-2.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "480x360"
+video_fps = 25
+video_duration_sec = 156.0
+reward_rule = "Binary 1 iff all 12 wrist snippets map injectively onto 12 distinct overhead clips among exo_A..exo_P matching ground truth and every exo_offset_sec is within +/-0.28 s (+/-7 frames at 25 fps) inclusive; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
