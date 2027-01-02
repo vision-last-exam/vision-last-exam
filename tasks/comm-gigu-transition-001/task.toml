@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-gigu-transition-001"
+version = "1.0.0"
+description = "Locate a single change in a Tibetan manuscript's reversed gi gu usage"
+keywords = ["vle", "comm", "D11", "Tibetan palaeography"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "Namgyal Manuscript Collection Datasets, rNam-rgyal OCR, I2KG229031, 10.5281/zenodo.14247731"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 22
+image_resolution = "1635x816, 2599x1044, 2620x972, 2623x954, 2624x1017, 2624x999, 2625x954, 2629x963, 2631x972, 2635x927, 2638x981, 2640x1035, 2640x918, 2641x936, 2642x972, 2646x981, 2648x954, 2657x1098, 2659x981, 2665x990, 2667x999, 2669x972"
+reward_rule = "Use one JSON integer k between 1 and 196 inclusive. Only agreement with the maximizing boundary scores 1."
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
