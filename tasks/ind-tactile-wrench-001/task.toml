@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-tactile-wrench-001"
+version = "0.1.0"
+description = "Calibrated optical tactile elastography peak compressive normal-force ranking and Newton inversion across 5 unseen GelSight Mini contact maneuvers (ATI 6-axis industrial force/torque sensor ground truth)"
+keywords = ["vle", "superhuman-vision", "tactile-sensing", "gelsight", "force-estimation", "contact-mechanics", "robotics", "D04", "ind"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "jiamig/taf-dataset:gs_mini/gs_mini_obj1"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x520"
+video_fps = 30
+video_duration_sec = 15
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 5/5 test clips are ranked in exact ascending peak compressive normal force order AND MRE <= 10% AND all 5/5 clips satisfy (rel_err <= 20% OR abs_err <= 2.00 N)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

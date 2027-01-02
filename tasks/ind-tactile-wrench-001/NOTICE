@@ -1,0 +1,14 @@
+Dataset Attribution & License Notice
+====================================
+
+Task ID: ind-tactile-wrench-001
+Source Dataset: TaF-Dataset (TaF-VLA: Tactile-Force Alignment in Vision-Language-Action Models for Force-aware Manipulation)
+Source Sequence: taf_dataset/gs_mini/gs_mini_obj1 (GelSight Mini optical tactile sensor with 9x7 tracking marker array + synchronized ATI 6-axis Force/Torque transducer)
+Repository: https://huggingface.co/datasets/jiamig/taf-dataset (also indexed via https://huggingface.co/datasets/Voxel51/TaF-Tactile-Force)
+License: MIT License
+Ground Truth Channel: Synchronized 30 Hz calibrated ATI six-axis industrial Force/Torque load-cell sensor (compressive normal force F_n = -F_z in Newtons).
+
+Modifications for VLE:
+- Extracted 1 unloaded baseline clip (CAL_00, 1.0 s), 3 calibrated reference press clips (CAL_01..CAL_03, 2.0 s each), and 7 randomly permuted unseen contact press clips (CLIP_01..CLIP_07, 2.0 s each) from the same GelSight Mini sensor session (gs_mini_obj1).
+- Upscaled 320x240 native tactile frames 2x via Lanczos to 640x480 and appended a 40 px bottom clip/frame telemetry bar (640x520 total, 30 fps, 21.0 s, 0 audio streams).
+- Stripped all container metadata.

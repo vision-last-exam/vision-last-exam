@@ -1,0 +1,164 @@
+{
+  "source_dataset": "jiamig/taf-dataset (gs_mini/gs_mini_obj1, MIT License)",
+  "video_fps": 30,
+  "total_frames": 450,
+  "calibration_clips": [
+    {
+      "label": "CAL_00",
+      "global_frame_range": [
+        0,
+        29
+      ],
+      "time_range_sec": [
+        0.0,
+        1.0
+      ],
+      "source_frame_start": 5,
+      "source_peak_frame": 20,
+      "peak_local_frame": 15,
+      "peak_fn_n": -0.043,
+      "peak_fx_n": 0.027,
+      "peak_fy_n": -0.005
+    },
+    {
+      "label": "CAL_01",
+      "global_frame_range": [
+        30,
+        89
+      ],
+      "time_range_sec": [
+        1.0,
+        3.0
+      ],
+      "source_frame_start": 26069,
+      "source_peak_frame": 26114,
+      "peak_local_frame": 45,
+      "peak_fn_n": 5.121,
+      "peak_fx_n": -0.375,
+      "peak_fy_n": -0.709
+    },
+    {
+      "label": "CAL_02",
+      "global_frame_range": [
+        90,
+        149
+      ],
+      "time_range_sec": [
+        3.0,
+        5.0
+      ],
+      "source_frame_start": 24674,
+      "source_peak_frame": 24719,
+      "peak_local_frame": 45,
+      "peak_fn_n": 26.651,
+      "peak_fx_n": 0.956,
+      "peak_fy_n": -4.443
+    }
+  ],
+  "test_clips_meta": [
+    {
+      "label": "CLIP_01",
+      "global_frame_range": [
+        150,
+        209
+      ],
+      "time_range_sec": [
+        5.0,
+        7.0
+      ],
+      "source_frame_start": 14535,
+      "source_peak_frame": 14580,
+      "peak_local_frame": 45,
+      "peak_fn_n": 24.543,
+      "peak_fx_n": 1.213,
+      "peak_fy_n": -2.599
+    },
+    {
+      "label": "CLIP_02",
+      "global_frame_range": [
+        210,
+        269
+      ],
+      "time_range_sec": [
+        7.0,
+        9.0
+      ],
+      "source_frame_start": 3691,
+      "source_peak_frame": 3736,
+      "peak_local_frame": 45,
+      "peak_fn_n": 20.225,
+      "peak_fx_n": 0.545,
+      "peak_fy_n": -0.567
+    },
+    {
+      "label": "CLIP_03",
+      "global_frame_range": [
+        270,
+        329
+      ],
+      "time_range_sec": [
+        9.0,
+        11.0
+      ],
+      "source_frame_start": 6690,
+      "source_peak_frame": 6735,
+      "peak_local_frame": 45,
+      "peak_fn_n": 21.373,
+      "peak_fx_n": 0.329,
+      "peak_fy_n": -0.499
+    },
+    {
+      "label": "CLIP_04",
+      "global_frame_range": [
+        330,
+        389
+      ],
+      "time_range_sec": [
+        11.0,
+        13.0
+      ],
+      "source_frame_start": 13900,
+      "source_peak_frame": 13945,
+      "peak_local_frame": 45,
+      "peak_fn_n": 16.524,
+      "peak_fx_n": 0.641,
+      "peak_fy_n": -0.384
+    },
+    {
+      "label": "CLIP_05",
+      "global_frame_range": [
+        390,
+        449
+      ],
+      "time_range_sec": [
+        13.0,
+        15.0
+      ],
+      "source_frame_start": 19970,
+      "source_peak_frame": 20015,
+      "peak_local_frame": 45,
+      "peak_fn_n": 8.434,
+      "peak_fx_n": 0.055,
+      "peak_fy_n": -0.38
+    }
+  ],
+  "ascending_normal_force_order": [
+    "CLIP_05",
+    "CLIP_04",
+    "CLIP_02",
+    "CLIP_03",
+    "CLIP_01"
+  ],
+  "peak_normal_forces_n": {
+    "CLIP_01": 24.543,
+    "CLIP_02": 20.225,
+    "CLIP_03": 21.373,
+    "CLIP_04": 16.524,
+    "CLIP_05": 8.434
+  },
+  "tolerances": {
+    "mre_max": 0.1,
+    "per_clip_rel_max": 0.2,
+    "per_clip_abs_max_n": 2.0
+  }
+}
