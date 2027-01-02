@@ -1,0 +1,370 @@
+{
+  "star_folds": {
+    "A": [
+      [
+        0.3154763530344965,
+        0.9831333893015466
+      ],
+      [
+        0.2804841411736683,
+        1.037155998450383
+      ],
+      [
+        0.3358832688867635,
+        0.7885038269990691
+      ],
+      [
+        0.2701323839771701,
+        0.9722503299713965
+      ],
+      [
+        0.27119482432321157,
+        0.889336092888356
+      ]
+    ],
+    "B": [
+      [
+        0.39133514779485934,
+        0.9832414568229082
+      ],
+      [
+        0.3622241412234096,
+        0.9796447156836529
+      ],
+      [
+        0.3817522523255035,
+        1.3752828526687437
+      ],
+      [
+        0.3774472014189856,
+        1.186716359621213
+      ],
+      [
+        0.4312342512889511,
+        1.1047791321485845
+      ]
+    ],
+    "C": [
+      [
+        0.3272049347432744,
+        0.930215459438778
+      ],
+      [
+        0.2940569846601692,
+        0.9748908460251146
+      ],
+      [
+        0.28746284977988645,
+        0.778562000589471
+      ],
+      [
+        0.33859815582304026,
+        1.6335461015965045
+      ],
+      [
+        0.2877082455254767,
+        1.0121795236349802
+      ]
+    ]
+  },
+  "grades": {
+    "exact": 1,
+    "boundary": 1,
+    "limit": 1,
+    "wide": 0,
+    "extra": 0,
+    "bom": 0,
+    "boolean": 0,
+    "duplicate": 0
+  },
+  "bridge": [
+    {
+      "bright": 36,
+      "chord_tolerance": 0.0013,
+      "proposals": 2220,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 14,
+      "highest_star_error_deg": 78.95108258804517,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 36,
+      "chord_tolerance": 0.0018,
+      "proposals": 3112,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 14,
+      "highest_star_error_deg": 78.95108258804517,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 36,
+      "chord_tolerance": 0.0025,
+      "proposals": 4346,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 12,
+      "highest_star_error_deg": 84.78553890981746,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 42,
+      "chord_tolerance": 0.0013,
+      "proposals": 4062,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 12,
+      "highest_star_error_deg": 84.78553890981746,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 42,
+      "chord_tolerance": 0.0018,
+      "proposals": 5662,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 12,
+      "highest_star_error_deg": 84.78553890981746,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 42,
+      "chord_tolerance": 0.0025,
+      "proposals": 7852,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 11,
+      "highest_star_error_deg": 68.97456306992306,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 52,
+      "chord_tolerance": 0.0013,
+      "proposals": 9478,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 11,
+      "highest_star_error_deg": 86.17840994297264,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 52,
+      "chord_tolerance": 0.0018,
+      "proposals": 13300,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 11,
+      "highest_star_error_deg": 86.17840994297264,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 52,
+      "chord_tolerance": 0.0025,
+      "proposals": 18604,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 11,
+      "highest_star_error_deg": 68.97456306992306,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 62,
+      "chord_tolerance": 0.0013,
+      "proposals": 18852,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 11,
+      "highest_star_error_deg": 91.97241959285088,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 62,
+      "chord_tolerance": 0.0018,
+      "proposals": 26198,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 12,
+      "highest_star_error_deg": 87.77800733568024,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 62,
+      "chord_tolerance": 0.0025,
+      "proposals": 36542,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.01145478978613168,
+      "highest_star_count": 12,
+      "highest_star_error_deg": 87.77800733568024,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 74,
+      "chord_tolerance": 0.0013,
+      "proposals": 38398,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.010773900680165038,
+      "highest_star_count": 10,
+      "highest_star_error_deg": 79.0792058713204,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 74,
+      "chord_tolerance": 0.0018,
+      "proposals": 53200,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.010773900680165038,
+      "highest_star_count": 12,
+      "highest_star_error_deg": 87.77800733568024,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    },
+    {
+      "bright": 74,
+      "chord_tolerance": 0.0025,
+      "proposals": 74060,
+      "wide": 192,
+      "sliver": 6,
+      "initial_rotation_deg": 0.15481187540019029,
+      "epipolar_best": 0.003569867828056683,
+      "epipolar_runner": 0.010773900680165038,
+      "highest_star_count": 12,
+      "highest_star_error_deg": 87.77800733568024,
+      "support_best": 6,
+      "before_refit": 3.622719560052369,
+      "error_km": 3.63807728167577
+    }
+  ],
+  "recovered_rotation_deg": [
+    0.02200145084853976,
+    0.04641129170058531
+  ],
+  "levels": {
+    "140": [
+      6.184982421974264,
+      6.041967271070931,
+      6.234002975801598,
+      6.406982386295004,
+      6.495396682409136
+    ],
+    "160": [
+      6.581037905169547,
+      5.988381400953002,
+      5.189317018045852,
+      4.745657769545597,
+      5.2319752235897115
+    ],
+    "180": [
+      5.80797716189418,
+      5.732675404968013,
+      3.886973410696468,
+      3.879141786323578,
+      4.104589334408281
+    ],
+    "200": [
+      6.218215661772172,
+      6.214514169347335,
+      4.77790716335793,
+      3.2716187083877033,
+      3.795898514210027
+    ],
+    "220": [
+      7.22540431039344,
+      5.583581836266639,
+      5.015443092866383,
+      3.3831765835806196,
+      3.351977545375282
+    ],
+    "240": [
+      8.618933267584122,
+      5.956122200967564,
+      6.112078956106478,
+      4.642701034151445,
+      3.5720130738164593
+    ]
+  },
+  "offset_0.01": {
+    "passes": 100,
+    "median": 3.7622862241693356,
+    "p95": 4.238856516810024
+  },
+  "offset_0.04": {
+    "passes": 100,
+    "median": 3.9935862074267403,
+    "p95": 4.7670057326227075
+  },
+  "offset_0.08": {
+    "passes": 100,
+    "median": 4.017958303931348,
+    "p95": 5.227945688027588
+  }
+}
