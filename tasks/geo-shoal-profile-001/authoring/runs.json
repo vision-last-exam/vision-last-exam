@@ -1,0 +1,210 @@
+{
+  "model": "GPT-6.3 Astra High",
+  "harness": "Codex CLI, Windows MXC sandbox",
+  "trials": [
+    {
+      "start_utc": "2027-01-01T08:35:39+00:00",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "high",
+      "input_count": 5,
+      "codex": "codex-cli 0.180.0-alpha.5.1",
+      "flags": [
+        "--ignore-user-config",
+        "--no-read-memories",
+        "--no-subagents",
+        "--web-search",
+        "disabled",
+        "--sandbox",
+        "workspace-write",
+        "-c",
+        "windows.sandbox=\"mxc\"",
+        "-c",
+        "approval_policy=\"never\"",
+        "-c",
+        "sandbox_workspace_write.network_access=false",
+        "-c",
+        "features.apps=false",
+        "--ephemeral",
+        "--json",
+        "--skip-git-repo-check",
+        "--model",
+        "gpt-6.3-astra",
+        "--effort",
+        "high"
+      ],
+      "probe": "import os,socket; assert os.getenv('CODEX_SANDBOX_NETWORK_DISABLED')=='1'; s=socket.socket(); s.settimeout(3); e=s.connect_ex(('1.1.1.1',443)); s.close(); print('ISOLATION',os.getenv('CODEX_SANDBOX_NETWORK_DISABLED'),e); assert e==10013",
+      "mode": "visual",
+      "web_search": 0,
+      "code_execution": true,
+      "connect_ex_result": 10013,
+      "probe_stdout": "ISOLATION 1 10013",
+      "end_utc": "2027-01-01T08:42:07+00:00",
+      "exit": 0,
+      "isolated": true,
+      "tool_stats": {
+        "agent_message": 7,
+        "command_execution": 27,
+        "tool_call": 34
+      },
+      "usage": {
+        "input_tokens": 1530936,
+        "cached_input_tokens": 1468669,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11352,
+        "reasoning_output_tokens": 4155
+      },
+      "complete": true,
+      "events_sha256": "c3901e15cb8d659f12550f9a61dbd8fe8e6c74ba969536ea8f780c1329eee193",
+      "inputs_unchanged": true,
+      "revision_unchanged": true,
+      "answer_sha256": "4648ca75f153211eb27acc90be7422a7589aa91a97caef96e7b7d98871778966",
+      "files": {
+        "instruction.md": "53b62788b02360926d1a2fb3358b348437532121e4115872ffd80e9e61a08330",
+        "workspace/sea0.png": "d65b9b207c43764799619c898c5794c1001fd420178ef7c1bcc61c05292a5096",
+        "workspace/sea1.png": "1fccb94f7dd4aadde49b42353bb97757d247d0c13b7448a2f87d064148407983",
+        "workspace/sea2.png": "5ceee10f03dc10143e604d4aa1d5be964e4df275187ff6178c73636312e3045a",
+        "workspace/sea3.png": "eaf8e51128a2ceb3b4cbd33da91f12bc89514c65dcc2f95456664e0e9d746f9e"
+      },
+      "answer": "visual.json",
+      "reward": 0,
+      "metrics": {
+        "rms_m": 0.3880553600382013
+      }
+    },
+    {
+      "start_utc": "2027-01-01T17:56:44+00:00",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "high",
+      "input_count": 5,
+      "codex": "codex-cli 0.180.0-alpha.5.1",
+      "flags": [
+        "--ignore-user-config",
+        "--no-read-memories",
+        "--no-subagents",
+        "--web-search",
+        "disabled",
+        "--sandbox",
+        "workspace-write",
+        "-c",
+        "windows.sandbox=\"mxc\"",
+        "-c",
+        "approval_policy=\"never\"",
+        "-c",
+        "sandbox_workspace_write.network_access=false",
+        "-c",
+        "features.apps=false",
+        "--ephemeral",
+        "--json",
+        "--skip-git-repo-check",
+        "--model",
+        "gpt-6.3-astra",
+        "--effort",
+        "high"
+      ],
+      "probe": "import os,socket; assert os.getenv('CODEX_SANDBOX_NETWORK_DISABLED')=='1'; s=socket.socket(); s.settimeout(3); e=s.connect_ex(('1.1.1.1',443)); s.close(); print('ISOLATION',os.getenv('CODEX_SANDBOX_NETWORK_DISABLED'),e); assert e==10013",
+      "mode": "visual",
+      "trial_tag": "fixed-input replication",
+      "web_search": 0,
+      "code_execution": true,
+      "connect_ex_result": 10013,
+      "probe_stdout": "ISOLATION 1 10013",
+      "end_utc": "2027-01-01T18:05:21+00:00",
+      "exit": 0,
+      "isolated": true,
+      "tool_stats": {
+        "agent_message": 8,
+        "command_execution": 29,
+        "tool_call": 42
+      },
+      "usage": {
+        "input_tokens": 1851503,
+        "cached_input_tokens": 1771792,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14059,
+        "reasoning_output_tokens": 4277
+      },
+      "complete": true,
+      "events_sha256": "f66eb072cef98d2a30de3f7a074e69967aeda0dc299ec6c14b55753a48e7a620",
+      "inputs_unchanged": true,
+      "revision_unchanged": true,
+      "answer_sha256": "1ddef240ebb6f79717511def2c6c09673fd6fb5ab89f43e8017039ec22bd588e",
+      "files": {
+        "instruction.md": "53b62788b02360926d1a2fb3358b348437532121e4115872ffd80e9e61a08330",
+        "workspace/sea0.png": "d65b9b207c43764799619c898c5794c1001fd420178ef7c1bcc61c05292a5096",
+        "workspace/sea1.png": "1fccb94f7dd4aadde49b42353bb97757d247d0c13b7448a2f87d064148407983",
+        "workspace/sea2.png": "5ceee10f03dc10143e604d4aa1d5be964e4df275187ff6178c73636312e3045a",
+        "workspace/sea3.png": "eaf8e51128a2ceb3b4cbd33da91f12bc89514c65dcc2f95456664e0e9d746f9e"
+      },
+      "answer": "visual_repeat.json",
+      "reward": 0,
+      "metrics": {
+        "rms_m": 0.41000172034152305
+      }
+    },
+    {
+      "start_utc": "2027-01-01T08:43:48+00:00",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "high",
+      "input_count": 1,
+      "codex": "codex-cli 0.180.0-alpha.5.1",
+      "flags": [
+        "--ignore-user-config",
+        "--no-read-memories",
+        "--no-subagents",
+        "--web-search",
+        "disabled",
+        "--sandbox",
+        "workspace-write",
+        "-c",
+        "windows.sandbox=\"mxc\"",
+        "-c",
+        "approval_policy=\"never\"",
+        "-c",
+        "sandbox_workspace_write.network_access=false",
+        "-c",
+        "features.apps=false",
+        "--ephemeral",
+        "--json",
+        "--skip-git-repo-check",
+        "--model",
+        "gpt-6.3-astra",
+        "--effort",
+        "high"
+      ],
+      "probe": "import os,socket; assert os.getenv('CODEX_SANDBOX_NETWORK_DISABLED')=='1'; s=socket.socket(); s.settimeout(3); e=s.connect_ex(('1.1.1.1',443)); s.close(); print('ISOLATION',os.getenv('CODEX_SANDBOX_NETWORK_DISABLED'),e); assert e==10013",
+      "mode": "prompt",
+      "web_search": 0,
+      "code_execution": true,
+      "connect_ex_result": 10013,
+      "probe_stdout": "ISOLATION 1 10013",
+      "end_utc": "2027-01-01T08:44:55+00:00",
+      "exit": 0,
+      "isolated": true,
+      "tool_stats": {
+        "agent_message": 4,
+        "command_execution": 4,
+        "tool_call": 4
+      },
+      "usage": {
+        "input_tokens": 49320,
+        "cached_input_tokens": 44526,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2683,
+        "reasoning_output_tokens": 1904
+      },
+      "complete": true,
+      "events_sha256": "32c00510f3f5bef884190b1cb00a2a2affd1ce6cbadb9b80f115e2b396d7043d",
+      "inputs_unchanged": true,
+      "revision_unchanged": true,
+      "answer_sha256": "56a6915b53f010fe609dc452dea0de232d9476464c5a5010b61e85b017be3442",
+      "files": {
+        "instruction.md": "53b62788b02360926d1a2fb3358b348437532121e4115872ffd80e9e61a08330"
+      },
+      "answer": "prompt.json",
+      "reward": 0,
+      "metrics": {
+        "rms_m": 0.4734771724444815
+      }
+    }
+  ]
+}

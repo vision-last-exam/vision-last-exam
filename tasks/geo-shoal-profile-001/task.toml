@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-shoal-profile-001"
+version = "0.1.0"
+description = "Recover a shore-parallel seabed profile from the refraction and propagation of ocean waves."
+keywords = ["vle", "waves", "bathymetry", "ocean", "dispersion"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "4TU.ResearchData"
+source_id = "10.4121/17012204"
+source_license = "GPL-3.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 4
+image_resolution = "4 x 1360x3216"
+reward_rule = "1 if the 18 positive finite depth estimates have profile RMSE at most 0.30 m. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"

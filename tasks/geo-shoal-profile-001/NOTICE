@@ -1,0 +1,16 @@
+Images adapted from Matthijs Gawehn (2021), Video and ground truth bathymetry
+data from Duck, 4TU.ResearchData. https://doi.org/10.4121/17012204
+
+U.S. Army Engineer Research and Development Center, Field Research Facility.
+Coastal Imaging Lab, Oregon State University.
+
+Source files Video_Duck.mat and GroundTruth_Duck.mat, available from the
+deposit above. The deposit lists GPL-3.0. DataCite lists GPL 3.0+.
+The data and adapted sheets here are provided under GNU GPL version 3.
+See authoring/COPYING.txt for the full license.
+
+Changes on 2027-01-01. Extracted the first 1024 rectified frames, rounded
+grayscale levels to 8 bits and tiled four PNG sheets. Converted surveyed
+elevations to depth and formed a transect. The corresponding editable data
+are the lossless sheets and JSON key. authoring/rebuild.py reproduces both
+from the two deposited files. No endorsement is implied.

@@ -1,0 +1,462 @@
+{
+  "0:1024": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.278384,
+        "bias_m": 0.17856
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.295889,
+        "bias_m": 0.146984
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.409947,
+        "bias_m": 0.28053
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.300373,
+        "bias_m": 0.197531
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.301741,
+        "bias_m": 0.205361
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.32243,
+        "bias_m": 0.174361
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.536429,
+        "bias_m": 0.452865
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.339601,
+        "bias_m": 0.224577
+      }
+    }
+  },
+  "128:1152": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.292639,
+        "bias_m": 0.190503
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.3057,
+        "bias_m": 0.148301
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.416779,
+        "bias_m": 0.285751
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.281084,
+        "bias_m": 0.17923
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.302244,
+        "bias_m": 0.205465
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.331884,
+        "bias_m": 0.175179
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.532281,
+        "bias_m": 0.442665
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.330275,
+        "bias_m": 0.208466
+      }
+    }
+  },
+  "256:1280": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.271236,
+        "bias_m": 0.18498
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.292767,
+        "bias_m": 0.151501
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.407796,
+        "bias_m": 0.275298
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.273259,
+        "bias_m": 0.172712
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.288572,
+        "bias_m": 0.202193
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.317411,
+        "bias_m": 0.167968
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.512805,
+        "bias_m": 0.427919
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.314759,
+        "bias_m": 0.195728
+      }
+    }
+  },
+  "384:1408": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.262658,
+        "bias_m": 0.168664
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.275971,
+        "bias_m": 0.134662
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.385801,
+        "bias_m": 0.242433
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.275044,
+        "bias_m": 0.157698
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.276684,
+        "bias_m": 0.183185
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.308245,
+        "bias_m": 0.148999
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.479634,
+        "bias_m": 0.387325
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.305649,
+        "bias_m": 0.178666
+      }
+    }
+  },
+  "512:1536": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.292165,
+        "bias_m": 0.187144
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.309857,
+        "bias_m": 0.145014
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.385501,
+        "bias_m": 0.254972
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.273103,
+        "bias_m": 0.130761
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.299154,
+        "bias_m": 0.200385
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.332085,
+        "bias_m": 0.165073
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.478349,
+        "bias_m": 0.38739
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.302673,
+        "bias_m": 0.153089
+      }
+    }
+  },
+  "640:1664": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.280532,
+        "bias_m": 0.174638
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.31043,
+        "bias_m": 0.139591
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.410078,
+        "bias_m": 0.287861
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.270491,
+        "bias_m": 0.122648
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.298391,
+        "bias_m": 0.196229
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.329369,
+        "bias_m": 0.157149
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.486286,
+        "bias_m": 0.401262
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.306582,
+        "bias_m": 0.144687
+      }
+    }
+  },
+  "768:1792": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.277425,
+        "bias_m": 0.168971
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.312899,
+        "bias_m": 0.126606
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.425708,
+        "bias_m": 0.286142
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.262657,
+        "bias_m": 0.122355
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.292036,
+        "bias_m": 0.188456
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.327132,
+        "bias_m": 0.151119
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.498425,
+        "bias_m": 0.399536
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.296203,
+        "bias_m": 0.144773
+      }
+    }
+  },
+  "896:1920": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.275713,
+        "bias_m": 0.164017
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.32078,
+        "bias_m": 0.121238
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.451896,
+        "bias_m": 0.305716
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.24794,
+        "bias_m": 0.113426
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.299496,
+        "bias_m": 0.18796
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.340616,
+        "bias_m": 0.146069
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.52137,
+        "bias_m": 0.417444
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.289889,
+        "bias_m": 0.141162
+      }
+    }
+  },
+  "1024:2048": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.279549,
+        "bias_m": 0.161468
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.328874,
+        "bias_m": 0.114683
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.480805,
+        "bias_m": 0.334424
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.246415,
+        "bias_m": 0.112847
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.311494,
+        "bias_m": 0.192697
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.343821,
+        "bias_m": 0.153522
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.557566,
+        "bias_m": 0.447916
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.285926,
+        "bias_m": 0.135898
+      }
+    }
+  },
+  "0:2048": {
+    "weighted_median": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.288785,
+        "bias_m": 0.197026
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.313423,
+        "bias_m": 0.157338
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.450435,
+        "bias_m": 0.328531
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.264675,
+        "bias_m": 0.160194
+      }
+    },
+    "weighted_mean": {
+      "assessed": {
+        "n": 18,
+        "rms_m": 0.299343,
+        "bias_m": 0.20769
+      },
+      "between": {
+        "n": 20,
+        "rms_m": 0.330827,
+        "bias_m": 0.171841
+      },
+      "inshore": {
+        "n": 18,
+        "rms_m": 0.543686,
+        "bias_m": 0.458586
+      },
+      "offshore": {
+        "n": 18,
+        "rms_m": 0.307755,
+        "bias_m": 0.182671
+      }
+    }
+  }
+}
