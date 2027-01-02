@@ -1,0 +1,88 @@
+{
+  "revision": "ac27df23a946f26617d7ea5213a28f306454ed74",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "harness": "Codex CLI 0.166.0, fresh sessions, remote inference",
+  "network": "none (Docker execution workspace)",
+  "host_mounts": 0,
+  "hint": false,
+  "instruction_sha256": "c7a9e5118bb5e7ed9090da5b76ebdfe0e031d62de1c61ce5db4ad35e3fe421b7",
+  "png_sha256": {
+    "A.png": "bfe315acd3873339199d32b60a4a4d1a50d806a3d10ac6610ae7f8f35519b3c9",
+    "B.png": "79d541b1a5f14003c38893a3c4271e183dbed069e3d3b76de28de114f96d9ee4"
+  },
+  "trials": [
+    {
+      "trial": "joint",
+      "seconds": 67.8,
+      "tools": [
+        "run",
+        "show",
+        "show",
+        "run"
+      ],
+      "web_search": 0,
+      "answer": {
+        "A": "Long time no see",
+        "B": "Connect art to people"
+      },
+      "grade": {
+        "reward": 1,
+        "correct": {
+          "A": true,
+          "B": true
+        },
+        "hits": 2,
+        "total": 2
+      }
+    },
+    {
+      "trial": "joint2",
+      "seconds": 50.2,
+      "tools": [
+        "run",
+        "show",
+        "show",
+        "run"
+      ],
+      "web_search": 0,
+      "answer": {
+        "A": "Long time no see",
+        "B": "Connect art to people"
+      },
+      "grade": {
+        "reward": 1,
+        "correct": {
+          "A": true,
+          "B": true
+        },
+        "hits": 2,
+        "total": 2
+      }
+    },
+    {
+      "trial": "joint3",
+      "seconds": 51.7,
+      "tools": [
+        "run",
+        "show",
+        "show",
+        "run"
+      ],
+      "web_search": 0,
+      "answer": {
+        "A": "Long time no see",
+        "B": "Connect art to people"
+      },
+      "grade": {
+        "reward": 1,
+        "correct": {
+          "A": true,
+          "B": true
+        },
+        "hits": 2,
+        "total": 2
+      }
+    }
+  ]
+}

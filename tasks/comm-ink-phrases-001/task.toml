@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/comm-ink-phrases-001"
+version = "0.1.0"
+description = "Transcribe the phrase in each of two handwritten works."
+keywords = ["vle", "transcription", "handwriting"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+image_count = 2
+image_resolution = "1680x370, 1640x400"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "Hong Kong Museum of Art"
+source_id = "eying-east-wondering-west/2025, catalogue works 2 and 4"
+source_license = "HKMoA Copyright Notice, sections 10-11. No redistribution grant claimed. See NOTICE."
+reward_rule = "Both strings must match after case folding and removal of punctuation and whitespace. Otherwise 0."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 60
+environment_mode = "shared"
+user = "root"

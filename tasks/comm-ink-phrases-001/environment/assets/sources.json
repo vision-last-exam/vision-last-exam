@@ -1,0 +1,22 @@
+{
+  "A": {
+    "url": "https://hk.art.museum/image/Exhibitions/2025/eying-east-wondering-west/%E8%8B%B1%E6%96%87%E6%96%B9%E5%A1%8A%E5%AD%97%E6%9B%B8%E6%B3%95%EF%BC%9A%E5%BE%88%E4%B9%85%E4%B8%8D%E8%A6%8B.jpg",
+    "sha256": "322720d3f569279e19767264005a1b132cc6ace64ee5ee7273a7a0bdfd43a705",
+    "crop": [
+      586,
+      453,
+      2266,
+      823
+    ]
+  },
+  "B": {
+    "url": "https://hk.art.museum/image/Exhibitions/2025/eying-east-wondering-west/%E8%8B%B1%E6%96%87%E6%96%B9%E5%A1%8A%E5%AD%97%E6%9B%B8%E6%B3%95%EF%BC%9A%E8%AE%93%E8%97%9D%E8%A1%93%E9%80%A3%E7%B5%90%E7%94%9F%E6%B4%BB.jpg",
+    "sha256": "532fe142e8f306d011fef337a43c2bacf8d9b8d16b3c68307274287eeddfa0a4",
+    "crop": [
+      548,
+      398,
+      2188,
+      798
+    ]
+  }
+}
