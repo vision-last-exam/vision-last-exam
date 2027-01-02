@@ -1,0 +1,18 @@
+{
+  "task": "geo-hyperspectral-landcover-001",
+  "classes": ["C1", "C2", "C3", "C4", "C5", "C6"],
+  "units": {
+    "unit_01": "C4",
+    "unit_02": "C6",
+    "unit_03": "C5",
+    "unit_04": "C2",
+    "unit_05": "C3",
+    "unit_06": "C1",
+    "unit_07": "C4",
+    "unit_08": "C3",
+    "unit_09": "C2",
+    "unit_10": "C6",
+    "unit_11": "C5",
+    "unit_12": "C1"
+  }
+}

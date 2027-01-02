@@ -1,0 +1,20 @@
+{
+  "source_dataset": "Indian Pine Test Site 3 (AVIRIS, 1992-06-12), Purdue University Research Repository doi:10.4231/R7RX991C, CC0 1.0 Universal",
+  "source_gt": "indian_pines_gt.mat (classic 200-band UPV/EHU ground truth, 16 original classes, 10249 labeled pixels)",
+  "selection_criterion": "Exhaustive enumeration of 6-class subsets over the 12 original classes with >=80 pure 3x3 core pixels; maximize 5-fold spatial-block nearest-centroid CV on pure-core pixels (z-scored 200-band p98-normalized spectrum). Best subset (original ids 4,6,8,11,13,14) = 0.8787, random baseline 0.1667.",
+  "class_order": "ascending original Indian Pines class id (no ordering by separability or brightness)",
+  "classes": {
+    "C1": {"original_id": 4, "name": "Corn", "pure_3x3_pixels": 163},
+    "C2": {"original_id": 6, "name": "Grass-trees", "pure_3x3_pixels": 502},
+    "C3": {"original_id": 8, "name": "Hay-windrowed", "pure_3x3_pixels": 390},
+    "C4": {"original_id": 11, "name": "Soybean-min till", "pure_3x3_pixels": 1956},
+    "C5": {"original_id": 13, "name": "Wheat", "pure_3x3_pixels": 136},
+    "C6": {"original_id": 14, "name": "Woods", "pure_3x3_pixels": 1028}
+  },
+  "excluded_original_ids": {
+    "tiny_classes_lt_80_pure_3x3": [1, 7, 9, 16],
+    "remaining_spectrally_overlapping": [2, 3, 5, 10, 12, 15]
+  },
+  "pure_core_definition": "3x3 window whose 9 pixels all share the same ground-truth class id",
+  "exemplar_pool_definition": "up to 200 non-blind pure-core windows per class, sampled uniformly with a deterministic RNG from ALL 100%-label-pure 3x3 windows (Manhattan distance >= 5 px from every blind box; no typicality ranking, no classifier-error screening); features are 14-anchor piecewise-linear continuum-removed, z-scored 200-band mean spectra. Depends only on the public cube and ground truth, never on blind answers."
+}
