@@ -1,0 +1,18 @@
+VolliQ - Multiangle Volleyball Dataset
+N.H. Wanigasingha (nhwanigasingha), Kaggle, version 2
+https://www.kaggle.com/datasets/nhwanigasingha/volliq-multiangle-volleyball-dataset/versions/2
+Associated article https://doi.org/10.1016/j.dib.2026.113447
+
+The Kaggle distribution lists Creative Commons Attribution-NonCommercial-
+ShareAlike 4.0 International (CC BY-NC-SA 4.0). Its internal dataset_metadata.json
+instead lists CC BY-SA 4.0. This submission relies on the Kaggle distribution
+terms and retains the noncommercial restriction for the adapted materials.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+The task uses full-frame stills from three cameras at match M1, encoded
+as silent videos. AN01 has an omitted interval and AN03 stops early.
+Reference coordinates are
+derived from separate AN03 frames. The videos, derived locations and
+evidence images retain the source terms, separately from the original
+task code. No endorsement or warranty is implied.

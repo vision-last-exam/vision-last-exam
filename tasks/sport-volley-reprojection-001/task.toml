@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/sport-volley-reprojection-001"
+version = "0.1.0"
+description = "Restore a volleyball trajectory from unsynchronized cameras with overlapping recording gaps."
+keywords = ["vle", "vision", "volleyball", "view transfer", "synchronization"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Kaggle"
+source_id = "nhwanigasingha/volliq-multiangle-volleyball-dataset v2, M1 AN01 frames 284-403 and 464-495, AN02 frames 284-495, AN03 frames 284-375, targets from held-out AN03"
+source_license = "CC-BY-NC-SA-4.0"
+face_policy = "public_video_exception"
+audio_removed = true
+video_resolution = "1920x1080"
+video_fps = 30.0
+video_duration_sec = 7.066667
+reward_rule = "One root mean square Euclidean distance at most 18 pixels over 14 centres in the missing camera continuation, inclusive."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
