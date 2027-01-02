@@ -1,0 +1,21 @@
+{
+  "indices": [
+    15,
+    17,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    32,
+    33,
+    43,
+    45,
+    46
+  ],
+  "selected": 29,
+  "method": "Draw one reference direction uniformly from third-exposure calibrators detected within two pixels in both photographs, at least 70 pixels from each border and over 300 pixels from the Moon centre. No fit to the station in this step."
+}
