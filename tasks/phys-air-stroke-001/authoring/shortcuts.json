@@ -1,0 +1,512 @@
+{
+  "settings": 36,
+  "both_speeds": 0,
+  "direct": 0,
+  "halved": 0,
+  "rows": [
+    {
+      "quantity": "amplitude",
+      "sigma": 1,
+      "fraction": 0.25,
+      "low_hz": 12,
+      "speeds": [
+        -104.1837,
+        186.7657
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 1,
+      "fraction": 0.25,
+      "low_hz": 40,
+      "speeds": [
+        -104.1837,
+        186.7657
+      ],
+      "peak_hz": 41.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 1,
+      "fraction": 0.5,
+      "low_hz": 12,
+      "speeds": [
+        -23.9476,
+        10.677
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 1,
+      "fraction": 0.5,
+      "low_hz": 40,
+      "speeds": [
+        -23.9476,
+        10.677
+      ],
+      "peak_hz": 41.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 1,
+      "fraction": 1.0,
+      "low_hz": 12,
+      "speeds": [
+        11.6228,
+        3.7846
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 1,
+      "fraction": 1.0,
+      "low_hz": 40,
+      "speeds": [
+        11.6228,
+        3.7846
+      ],
+      "peak_hz": 41.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 5,
+      "fraction": 0.25,
+      "low_hz": 12,
+      "speeds": [
+        157.3734,
+        -77.6136
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 5,
+      "fraction": 0.25,
+      "low_hz": 40,
+      "speeds": [
+        157.3734,
+        -77.6136
+      ],
+      "peak_hz": 41.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 5,
+      "fraction": 0.5,
+      "low_hz": 12,
+      "speeds": [
+        -38.2411,
+        9.15
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 5,
+      "fraction": 0.5,
+      "low_hz": 40,
+      "speeds": [
+        -38.2411,
+        9.15
+      ],
+      "peak_hz": 41.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 5,
+      "fraction": 1.0,
+      "low_hz": 12,
+      "speeds": [
+        9.8536,
+        4.0063
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 5,
+      "fraction": 1.0,
+      "low_hz": 40,
+      "speeds": [
+        9.8536,
+        4.0063
+      ],
+      "peak_hz": 41.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 10,
+      "fraction": 0.25,
+      "low_hz": 12,
+      "speeds": [
+        60.9786,
+        -92.3844
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 10,
+      "fraction": 0.25,
+      "low_hz": 40,
+      "speeds": [
+        60.9786,
+        -92.3844
+      ],
+      "peak_hz": 40.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 10,
+      "fraction": 0.5,
+      "low_hz": 12,
+      "speeds": [
+        -76.4601,
+        12.7844
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 10,
+      "fraction": 0.5,
+      "low_hz": 40,
+      "speeds": [
+        -76.4601,
+        12.7844
+      ],
+      "peak_hz": 40.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 10,
+      "fraction": 1.0,
+      "low_hz": 12,
+      "speeds": [
+        9.8052,
+        4.3157
+      ],
+      "peak_hz": 16.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "amplitude",
+      "sigma": 10,
+      "fraction": 1.0,
+      "low_hz": 40,
+      "speeds": [
+        9.8052,
+        4.3157
+      ],
+      "peak_hz": 40.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 1,
+      "fraction": 0.25,
+      "low_hz": 12,
+      "speeds": [
+        -22.3855,
+        10.9923
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 1,
+      "fraction": 0.25,
+      "low_hz": 40,
+      "speeds": [
+        -22.3855,
+        10.9923
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 1,
+      "fraction": 0.5,
+      "low_hz": 12,
+      "speeds": [
+        38.2148,
+        5.8375
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 1,
+      "fraction": 0.5,
+      "low_hz": 40,
+      "speeds": [
+        38.2148,
+        5.8375
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 1,
+      "fraction": 1.0,
+      "low_hz": 12,
+      "speeds": [
+        13.0328,
+        3.7474
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 1,
+      "fraction": 1.0,
+      "low_hz": 40,
+      "speeds": [
+        13.0328,
+        3.7474
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 5,
+      "fraction": 0.25,
+      "low_hz": 12,
+      "speeds": [
+        -35.2368,
+        9.2503
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 5,
+      "fraction": 0.25,
+      "low_hz": 40,
+      "speeds": [
+        -35.2368,
+        9.2503
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 5,
+      "fraction": 0.5,
+      "low_hz": 12,
+      "speeds": [
+        18.824,
+        5.5986
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 5,
+      "fraction": 0.5,
+      "low_hz": 40,
+      "speeds": [
+        18.824,
+        5.5986
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 5,
+      "fraction": 1.0,
+      "low_hz": 12,
+      "speeds": [
+        11.2617,
+        3.8243
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 5,
+      "fraction": 1.0,
+      "low_hz": 40,
+      "speeds": [
+        11.2617,
+        3.8243
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 10,
+      "fraction": 0.25,
+      "low_hz": 12,
+      "speeds": [
+        -35.3914,
+        10.5822
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 10,
+      "fraction": 0.25,
+      "low_hz": 40,
+      "speeds": [
+        -35.3914,
+        10.5822
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 10,
+      "fraction": 0.5,
+      "low_hz": 12,
+      "speeds": [
+        21.6809,
+        5.9018
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 10,
+      "fraction": 0.5,
+      "low_hz": 40,
+      "speeds": [
+        21.6809,
+        5.9018
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 10,
+      "fraction": 1.0,
+      "low_hz": 12,
+      "speeds": [
+        10.3425,
+        4.2777
+      ],
+      "peak_hz": 17.0,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    },
+    {
+      "quantity": "power",
+      "sigma": 10,
+      "fraction": 1.0,
+      "low_hz": 40,
+      "speeds": [
+        10.3425,
+        4.2777
+      ],
+      "peak_hz": 78.5,
+      "speeds_correct": false,
+      "direct": 0,
+      "halved": 0
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "released_mean": {
+    "speeds": [
+      -4.3447,
+      2.1312
+    ],
+    "lateral_hz": 61.5,
+    "symmetric_hz": 63.0
+  },
+  "released_rep0": {
+    "speeds": [
+      -4.2918,
+      2.1343
+    ],
+    "lateral_hz": 60.5,
+    "symmetric_hz": 63.0
+  },
+  "released_rep1": {
+    "speeds": [
+      -4.4148,
+      2.1325
+    ],
+    "lateral_hz": 40.5,
+    "symmetric_hz": 62.5
+  },
+  "reverse_mean": {
+    "speeds": [
+      4.1562,
+      -2.1467
+    ],
+    "lateral_hz": 49.0,
+    "symmetric_hz": 68.5
+  },
+  "reverse_rep0": {
+    "speeds": [
+      4.1537,
+      -2.1712
+    ],
+    "lateral_hz": 50.0,
+    "symmetric_hz": 68.5
+  },
+  "reverse_rep1": {
+    "speeds": [
+      4.1593,
+      -2.1464
+    ],
+    "lateral_hz": 49.0,
+    "symmetric_hz": 62.5
+  },
+  "slow_mean": {
+    "speeds": [
+      1.04,
+      -1.0864
+    ],
+    "lateral_hz": 10.0,
+    "symmetric_hz": 66.0
+  },
+  "slow_rep0": {
+    "speeds": [
+      1.0391,
+      -1.086
+    ],
+    "lateral_hz": 10.0,
+    "symmetric_hz": 66.5
+  },
+  "slow_rep1": {
+    "speeds": [
+      1.0922,
+      -1.0896
+    ],
+    "lateral_hz": 10.5,
+    "symmetric_hz": 62.5
+  }
+}

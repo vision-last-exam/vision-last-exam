@@ -1,0 +1,39 @@
+{
+  "records": {
+    "released": {
+      "original": {
+        "A": -4.344729845786715,
+        "B": 2.1312160456287765,
+        "hz": 61.5
+      },
+      "symmetric_hz": 63.0
+    },
+    "reverse": {
+      "original": {
+        "A": 4.1562360671212755,
+        "B": -2.1467091020270455,
+        "hz": 49.0
+      },
+      "symmetric_hz": 68.5
+    },
+    "slow": {
+      "original": {
+        "A": 1.0399988828330449,
+        "B": -1.086368198040607,
+        "hz": 10.0
+      },
+      "symmetric_hz": 66.0
+    }
+  },
+  "missing_triggers": {
+    "reverseA": [],
+    "reverseB": [],
+    "slowA": [],
+    "slowB": [
+      [
+        0,
+        36
+      ]
+    ]
+  }
+}

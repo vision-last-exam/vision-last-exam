@@ -1,0 +1,12 @@
+Gregory Reardon, Bharat Dandu, Yitian Shao and Yon Visell.
+Shear Shock Waves Mediate Haptic Holography via Focused Ultrasound.
+Human Hand, Wave Patterns and Perception. Zenodo.
+https://doi.org/10.5281/zenodo.7686561
+https://creativecommons.org/licenses/by/4.0/
+
+Source files HumanHand_04_Proximal.mat and HumanHand_02_Distal.mat.
+Adaptations include trigger alignment, averaging, downsampling, projecting
+the laser sampling locations onto the hand plane and tiling as PNGs.
+
+Related article by Reardon et al., Science Advances 9, eadf2037 (2023).
+https://doi.org/10.1126/sciadv.adf2037
