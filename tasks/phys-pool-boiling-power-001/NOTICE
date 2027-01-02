@@ -1,0 +1,28 @@
+Third-Party Data Attribution and License Notice
+
+Task: vle/phys-pool-boiling-power-001
+
+Source Dataset:
+  Pool Boiling High-Speed Video Datasets and Analysis Toolkit
+  Hugging Face Mirror: https://huggingface.co/datasets/UARK-NED3/PoolBoiling-HighSpeedVideo
+  Dryad Digital Repository DOI: https://doi.org/10.5061/dryad.kh18932mw
+  Primary Peer-Reviewed Article:
+    Lige Zhang, et al., International Journal of Heat and Mass Transfer 255, 127894 (2025).
+    DOI: https://doi.org/10.1016/j.ijheatmasstransfer.2025.127894
+
+Upstream Experimental Provenance:
+  - SSi-HFE (Structured Silicon heater in HFE-7100): Cooling Technologies Research Center,
+    Purdue University (Prof. Justin A. Weibel).
+  - FCu-H2O (Copper Foam heater in Deionized Water): Nano Energy and Data-Driven Discovery
+    Laboratory, University of Arkansas (Prof. Han Hu).
+
+License:
+  CC0 1.0 Universal (Public Domain Dedication)
+  License URI: https://creativecommons.org/publicdomain/zero/1.0/
+
+Modifications Made for This Benchmark Task:
+  - Uniformly temporally strided steady-state 150-frame excerpts were extracted from
+    SSi-HFE (6W, 12W, 18W, 24W, 30W, 36W, 42W) and FCu-H2O (15W, 30W, 60W, 100W, 150W,
+    200W, 220W), concatenated into silent H.264 MP4 files (rig_a.mp4, rig_b.mp4) with a
+    32 px bottom clip-ID status bar, stripped of container metadata and audio streams.
+  - No human faces, personally identifiable information, or audio tracks are present.

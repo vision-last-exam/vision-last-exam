@@ -1,0 +1,112 @@
+{
+  "task_id": "vle/phys-pool-boiling-power-001",
+  "model": "Gemini Neon (High)",
+  "mode": "blind_airgapped_code_enabled",
+  "web_search_calls": 0,
+  "network_access": false,
+  "workspace_files_only": [
+    "instruction.md",
+    "clip_manifest.csv",
+    "rig_a.mp4",
+    "rig_b.mp4"
+  ],
+  "wall_clock_sec": 2835,
+  "wall_clock_human": "47m 15s",
+  "budget_sec": 7200,
+  "reward": 0,
+  "verdict": "FAIL (all rankings, film-boiling ID, and MRE=8.02% passed, but B_TEST_03 predicted 43.0 W vs 30.0 W true = +43.33% relative error > 20.0% per-clip cap)",
+  "prediction": {
+    "rig_a_ascending_order": [
+      "A_TEST_02",
+      "A_TEST_04",
+      "A_TEST_01",
+      "A_TEST_03"
+    ],
+    "rig_b_ascending_order": [
+      "B_TEST_03",
+      "B_TEST_04",
+      "B_TEST_01",
+      "B_TEST_02"
+    ],
+    "film_boiling_clip": "B_TEST_02",
+    "heater_power_w": {
+      "A_TEST_01": 28.8,
+      "A_TEST_02": 11.8,
+      "A_TEST_03": 34.0,
+      "A_TEST_04": 24.1,
+      "B_TEST_01": 149.5,
+      "B_TEST_03": 43.0,
+      "B_TEST_04": 60.5
+    }
+  },
+  "verifier_report": {
+    "pass": false,
+    "reward": 0,
+    "checks": {
+      "rig_a_order_ok": true,
+      "rig_b_order_ok": true,
+      "film_boiling_clip_ok": true,
+      "powers_schema_valid": true,
+      "mre_ok": true,
+      "all_clips_within_tol": false
+    },
+    "metrics": {
+      "mre_pct": 8.0198,
+      "max_clip_rel_err_pct": 43.3333,
+      "mre_tolerance_pct": 12.0,
+      "clip_tolerance_pct": 20.0
+    },
+    "per_clip": {
+      "A_TEST_01": {
+        "pred_w": 28.8,
+        "true_w": 30.0,
+        "abs_err_w": 1.2,
+        "rel_err_pct": 4.0,
+        "within_clip_tol": true
+      },
+      "A_TEST_02": {
+        "pred_w": 11.8,
+        "true_w": 12.0,
+        "abs_err_w": 0.2,
+        "rel_err_pct": 1.6667,
+        "within_clip_tol": true
+      },
+      "A_TEST_03": {
+        "pred_w": 34.0,
+        "true_w": 36.0,
+        "abs_err_w": 2.0,
+        "rel_err_pct": 5.5556,
+        "within_clip_tol": true
+      },
+      "A_TEST_04": {
+        "pred_w": 24.1,
+        "true_w": 24.0,
+        "abs_err_w": 0.1,
+        "rel_err_pct": 0.4167,
+        "within_clip_tol": true
+      },
+      "B_TEST_01": {
+        "pred_w": 149.5,
+        "true_w": 150.0,
+        "abs_err_w": 0.5,
+        "rel_err_pct": 0.3333,
+        "within_clip_tol": true
+      },
+      "B_TEST_03": {
+        "pred_w": 43.0,
+        "true_w": 30.0,
+        "abs_err_w": 13.0,
+        "rel_err_pct": 43.3333,
+        "within_clip_tol": false
+      },
+      "B_TEST_04": {
+        "pred_w": 60.5,
+        "true_w": 60.0,
+        "abs_err_w": 0.5,
+        "rel_err_pct": 0.8333,
+        "within_clip_tol": true
+      }
+    }
+  },
+  "failure_diagnosis": "The blind solver used custom axisymmetric 3D volume-of-revolution reconstruction plus y-t kymograph rise velocity on Rig B and sway-invariant refractive-cavity features on Rig A, accurately recovering both exact orderings, the post-CHF film-boiling clip (B_TEST_02), and 6 of 7 nucleate powers within 0.33%-5.56%. However, on B_TEST_03 (true 30.0 W, discrete-to-coalescing onset on copper foam), 2D-to-3D silhouette revolution over-counted overlapping small bubble projections, yielding 43.0 W (+43.33% error). By contrast, a principled scale-and-fluctuation descriptor (2D spatial PSD low/high ratio x 5-mode PCA fluctuation energy, phys_idx) anchored on the exact same 3 calibration clips recovers B_TEST_03 at 29.76 W (-0.80%) and all 7 nucleate clips at MRE = 5.08%, MaxRE = 9.81%."
+}

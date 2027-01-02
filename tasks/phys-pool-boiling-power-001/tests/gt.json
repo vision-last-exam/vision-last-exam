@@ -1,0 +1,37 @@
+{
+  "rig_a_ascending_order": [
+    "A_TEST_02",
+    "A_TEST_04",
+    "A_TEST_01",
+    "A_TEST_03"
+  ],
+  "rig_b_ascending_order": [
+    "B_TEST_03",
+    "B_TEST_04",
+    "B_TEST_01",
+    "B_TEST_02"
+  ],
+  "film_boiling_clip": "B_TEST_02",
+  "heater_power_w": {
+    "A_TEST_01": 30.0,
+    "A_TEST_02": 12.0,
+    "A_TEST_03": 36.0,
+    "A_TEST_04": 24.0,
+    "B_TEST_01": 150.0,
+    "B_TEST_03": 30.0,
+    "B_TEST_04": 60.0
+  },
+  "tolerances": {
+    "mre_max_pct": 12.0,
+    "max_clip_rel_err_pct": 20.0
+  },
+  "source_ground_truth": {
+    "dataset": "UARK-NED3/PoolBoiling-HighSpeedVideo",
+    "dryad_doi": "10.5061/dryad.kh18932mw",
+    "paper_doi": "10.1016/j.ijheatmasstransfer.2025.127894",
+    "license": "CC0-1.0",
+    "rig_a_regime": "SSi-HFE",
+    "rig_b_regime": "FCu-H2O",
+    "rig_b_film_boiling_power_w": 220.0
+  }
+}

@@ -1,0 +1,15 @@
+video_file,rig,clip_id,role,start_frame,end_frame,num_frames,playback_fps,native_frame_stride,known_power_w
+rig_a.mp4,RIG_A,A_CAL_1,calibration,0,149,150,30,20,6.0
+rig_a.mp4,RIG_A,A_CAL_2,calibration,150,299,150,30,20,18.0
+rig_a.mp4,RIG_A,A_CAL_3,calibration,300,449,150,30,20,42.0
+rig_a.mp4,RIG_A,A_TEST_01,test,450,599,150,30,20,
+rig_a.mp4,RIG_A,A_TEST_02,test,600,749,150,30,20,
+rig_a.mp4,RIG_A,A_TEST_03,test,750,899,150,30,20,
+rig_a.mp4,RIG_A,A_TEST_04,test,900,1049,150,30,20,
+rig_b.mp4,RIG_B,B_CAL_1,calibration,0,149,150,30,40,15.0
+rig_b.mp4,RIG_B,B_CAL_2,calibration,150,299,150,30,40,100.0
+rig_b.mp4,RIG_B,B_CAL_3,calibration,300,449,150,30,40,200.0
+rig_b.mp4,RIG_B,B_TEST_01,test,450,599,150,30,40,
+rig_b.mp4,RIG_B,B_TEST_02,test,600,749,150,30,40,
+rig_b.mp4,RIG_B,B_TEST_03,test,750,899,150,30,40,
+rig_b.mp4,RIG_B,B_TEST_04,test,900,1049,150,30,40,

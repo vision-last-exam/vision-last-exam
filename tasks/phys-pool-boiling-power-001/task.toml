@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-pool-boiling-power-001"
+version = "0.1.0"
+description = "Calibrated dual-facility high-speed pool-boiling electrical heater power inversion and post-CHF film-boiling regime identification across structured-silicon/HFE-7100 and copper-foam/water rigs (laboratory DC heater power ground truth)"
+keywords = ["vle", "superhuman-vision", "pool-boiling", "two-phase-flow", "heat-transfer", "critical-heat-flux", "high-speed-imaging", "D01", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "UARK-NED3/PoolBoiling-HighSpeedVideo:SSi-HFE+FCu-H2O (Dryad 10.5061/dryad.kh18932mw)"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "832x632"
+video_fps = 30
+video_duration_sec = 70
+reward_rule = "binary pass/fail {0, 1}: 1 iff exact ascending heater-power ranking on Rig A (4/4) and Rig B (4/4) AND exact post-CHF film-boiling clip ID AND all 7 unseen nucleate-boiling powers satisfy MRE <= 12.0% and per-clip relative error <= 20.0%"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
