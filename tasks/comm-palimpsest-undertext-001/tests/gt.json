@@ -1,0 +1,41 @@
+{
+  "task_id": "comm-palimpsest-undertext-001",
+  "lines": {
+    "L2": {
+      "normalized": "ψηφισασθαι",
+      "reading": "ψηφίσασθαι",
+      "tei_line": 8,
+      "tei_zone": [
+        1220,
+        2634,
+        6038,
+        2970
+      ]
+    },
+    "L3": {
+      "normalized": "τουτουσ",
+      "reading": "τούτους",
+      "tei_line": 9,
+      "tei_zone": [
+        1190,
+        2850,
+        6008,
+        3186
+      ]
+    }
+  },
+  "normalization": "NFD, drop Mn, whitespace and punctuation, lowercase, final sigma->sigma, exact match",
+  "source": {
+    "tei": "138r-135v_Hype05r_TEI_ZPE.xml",
+    "folio": "138r-135v (Hyperides leaf Hype05r)",
+    "crop_page_rows": [
+      2384,
+      3196
+    ],
+    "crop_page_cols": [
+      1160,
+      6040
+    ],
+    "scale": 1.0
+  }
+}

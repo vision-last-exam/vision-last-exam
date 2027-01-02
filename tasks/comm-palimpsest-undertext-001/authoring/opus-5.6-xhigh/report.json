@@ -1,0 +1,28 @@
+{
+  "task": "vle/comm-palimpsest-undertext-001",
+  "valid_format": true,
+  "per_line": {
+    "L2": {
+      "normalized_pred": "ουκεσταποψηφισασθαιτουσυνδικουδετοπραγμαεστι",
+      "correct": false,
+      "len_pred": 44,
+      "len_ref": 40,
+      "edit_distance": 26,
+      "max_edits": 4
+    },
+    "L3": {
+      "normalized_pred": "επειτουδεκεινοιελεγοντουτουσπεισομενουσκαιεγωμεν",
+      "correct": false,
+      "len_pred": 48,
+      "len_ref": 37,
+      "edit_distance": 25,
+      "max_edits": 4
+    }
+  },
+  "num_correct": 0,
+  "num_lines": 2,
+  "error": null,
+  "continuous_score": 0.0,
+  "passed": false,
+  "reward": 0
+}

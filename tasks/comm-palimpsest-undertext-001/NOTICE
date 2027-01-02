@@ -1,0 +1,10 @@
+Images and transcription: The Archimedes Palimpsest Project.
+Images (c) The Owner of the Archimedes Palimpsest. Released under the Creative Commons Attribution 3.0
+Unported license (https://creativecommons.org/licenses/by/3.0/), distributed by OPenn, University of
+Pennsylvania Libraries: https://openn.library.upenn.edu/Data/0014/ArchimedesPalimpsest/
+Leaf 138r-135v (Hyperides leaf Hype05r), Sinar multispectral captures (11 LED bands, tungsten, 4 raking).
+Reference readings: TEI transcription 138r-135v_Hype05r_TEI_ZPE.xml from the same data set, after
+N. Tchernetska, 'New fragments of Hyperides from the Archimedes Palimpsest', ZPE 154 (2005) 1-6, and
+N. Tchernetska, E. W. Handley, C. Austin, L. Horvath, 'New readings in the Fragment of Hyperides' Against
+Timandros from the Archimedes Palimpsest', ZPE 162 (2007) 1-4.
+Changes: rows/columns cropped, each capture converted from 8-bit RGB to 8-bit grayscale (channel mean), PNG.

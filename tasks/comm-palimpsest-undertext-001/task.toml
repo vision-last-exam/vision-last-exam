@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-palimpsest-undertext-001"
+version = "0.1.0"
+description = "Transcribe two spans of erased Greek undertext from 16 registered multispectral images of a palimpsest leaf"
+keywords = ["vle", "superhuman-vision", "palimpsest", "multispectral-imaging", "manuscript", "greek", "undertext"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "OPenn (University of Pennsylvania Libraries), Archimedes Palimpsest data set"
+source_id = "Data/0014/ArchimedesPalimpsest/Data/138r-135v (Hype05r)"
+source_license = "CC-BY-3.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 16
+image_resolution = "4880x812"
+reward_rule = "binary pass/fail {0, 1}: 1 iff each requested span after normalization exactly matches the published reading"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
