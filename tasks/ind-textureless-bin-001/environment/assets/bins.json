@@ -1,0 +1,116 @@
+{
+  "bins": {
+    "bin_01": {
+      "views": [
+        "bins/bin_01_v1.jpg",
+        "bins/bin_01_v2.jpg",
+        "bins/bin_01_v3.jpg"
+      ]
+    },
+    "bin_02": {
+      "views": [
+        "bins/bin_02_v1.jpg",
+        "bins/bin_02_v2.jpg",
+        "bins/bin_02_v3.jpg"
+      ]
+    },
+    "bin_03": {
+      "views": [
+        "bins/bin_03_v1.jpg",
+        "bins/bin_03_v2.jpg",
+        "bins/bin_03_v3.jpg"
+      ]
+    },
+    "bin_04": {
+      "views": [
+        "bins/bin_04_v1.jpg",
+        "bins/bin_04_v2.jpg",
+        "bins/bin_04_v3.jpg"
+      ]
+    },
+    "bin_05": {
+      "views": [
+        "bins/bin_05_v1.jpg",
+        "bins/bin_05_v2.jpg",
+        "bins/bin_05_v3.jpg"
+      ]
+    },
+    "bin_06": {
+      "views": [
+        "bins/bin_06_v1.jpg",
+        "bins/bin_06_v2.jpg",
+        "bins/bin_06_v3.jpg"
+      ]
+    },
+    "bin_07": {
+      "views": [
+        "bins/bin_07_v1.jpg",
+        "bins/bin_07_v2.jpg",
+        "bins/bin_07_v3.jpg"
+      ]
+    },
+    "bin_08": {
+      "views": [
+        "bins/bin_08_v1.jpg",
+        "bins/bin_08_v2.jpg",
+        "bins/bin_08_v3.jpg"
+      ]
+    },
+    "bin_09": {
+      "views": [
+        "bins/bin_09_v1.jpg",
+        "bins/bin_09_v2.jpg",
+        "bins/bin_09_v3.jpg"
+      ]
+    },
+    "bin_10": {
+      "views": [
+        "bins/bin_10_v1.jpg",
+        "bins/bin_10_v2.jpg",
+        "bins/bin_10_v3.jpg"
+      ]
+    },
+    "bin_11": {
+      "views": [
+        "bins/bin_11_v1.jpg",
+        "bins/bin_11_v2.jpg",
+        "bins/bin_11_v3.jpg"
+      ]
+    },
+    "bin_12": {
+      "views": [
+        "bins/bin_12_v1.jpg",
+        "bins/bin_12_v2.jpg",
+        "bins/bin_12_v3.jpg"
+      ]
+    },
+    "bin_13": {
+      "views": [
+        "bins/bin_13_v1.jpg",
+        "bins/bin_13_v2.jpg",
+        "bins/bin_13_v3.jpg"
+      ]
+    },
+    "bin_14": {
+      "views": [
+        "bins/bin_14_v1.jpg",
+        "bins/bin_14_v2.jpg",
+        "bins/bin_14_v3.jpg"
+      ]
+    },
+    "bin_15": {
+      "views": [
+        "bins/bin_15_v1.jpg",
+        "bins/bin_15_v2.jpg",
+        "bins/bin_15_v3.jpg"
+      ]
+    },
+    "bin_16": {
+      "views": [
+        "bins/bin_16_v1.jpg",
+        "bins/bin_16_v2.jpg",
+        "bins/bin_16_v3.jpg"
+      ]
+    }
+  }
+}

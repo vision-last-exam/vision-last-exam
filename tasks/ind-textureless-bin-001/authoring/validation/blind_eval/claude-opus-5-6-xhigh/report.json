@@ -1,0 +1,108 @@
+{
+  "reward": 0,
+  "error": null,
+  "summary": {
+    "exact_bins": 0,
+    "total_bins": 16,
+    "total_l1_count_error": 116,
+    "all_passed": false
+  },
+  "bins": {
+    "bin_01": {
+      "exact_match": false,
+      "l1_count_error": 5,
+      "pred_total": 9,
+      "gt_total": 8
+    },
+    "bin_02": {
+      "exact_match": false,
+      "l1_count_error": 9,
+      "pred_total": 5,
+      "gt_total": 6
+    },
+    "bin_03": {
+      "exact_match": false,
+      "l1_count_error": 7,
+      "pred_total": 0,
+      "gt_total": 7
+    },
+    "bin_04": {
+      "exact_match": false,
+      "l1_count_error": 12,
+      "pred_total": 0,
+      "gt_total": 12
+    },
+    "bin_05": {
+      "exact_match": false,
+      "l1_count_error": 6,
+      "pred_total": 0,
+      "gt_total": 6
+    },
+    "bin_06": {
+      "exact_match": false,
+      "l1_count_error": 9,
+      "pred_total": 0,
+      "gt_total": 9
+    },
+    "bin_07": {
+      "exact_match": false,
+      "l1_count_error": 5,
+      "pred_total": 0,
+      "gt_total": 5
+    },
+    "bin_08": {
+      "exact_match": false,
+      "l1_count_error": 5,
+      "pred_total": 0,
+      "gt_total": 5
+    },
+    "bin_09": {
+      "exact_match": false,
+      "l1_count_error": 18,
+      "pred_total": 0,
+      "gt_total": 18
+    },
+    "bin_10": {
+      "exact_match": false,
+      "l1_count_error": 7,
+      "pred_total": 0,
+      "gt_total": 7
+    },
+    "bin_11": {
+      "exact_match": false,
+      "l1_count_error": 6,
+      "pred_total": 0,
+      "gt_total": 6
+    },
+    "bin_12": {
+      "exact_match": false,
+      "l1_count_error": 8,
+      "pred_total": 0,
+      "gt_total": 8
+    },
+    "bin_13": {
+      "exact_match": false,
+      "l1_count_error": 5,
+      "pred_total": 0,
+      "gt_total": 5
+    },
+    "bin_14": {
+      "exact_match": false,
+      "l1_count_error": 4,
+      "pred_total": 0,
+      "gt_total": 4
+    },
+    "bin_15": {
+      "exact_match": false,
+      "l1_count_error": 6,
+      "pred_total": 0,
+      "gt_total": 6
+    },
+    "bin_16": {
+      "exact_match": false,
+      "l1_count_error": 4,
+      "pred_total": 0,
+      "gt_total": 4
+    }
+  }
+}

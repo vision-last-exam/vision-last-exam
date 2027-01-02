@@ -1,0 +1,11 @@
+Third-Party Data Attribution
+
+Source dataset: T-LESS: An RGB-D Dataset for 6D Pose Estimation of Texture-Less Objects (BOP Benchmark distribution).
+Authors: Tomáš Hodaň, Pavel Haluza, Štěpán Obdržálek, Jiří Matas, Manolis Lourakis, Xenophon Zabulis (WACV 2017).
+Source URL: https://huggingface.co/datasets/bop-benchmark/tless (https://cmp.felk.cvut.cz/t-less/)
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+
+Modifications made for Vision's Last Exam (VLE):
+- Selected 16 multi-part PrimeSense RGB test scenes (3 wide-spaced camera angles ~120 deg apart per scene, 48 real photographs total covering all 30 physical industrial electrical components and 116 physical instances).
+- Cropped each bin photograph tightly around the physical components to exclude outer calibration marker borders, shuffled bin and part IDs deterministically (`bin_01`..`bin_16`, `part_01`..`part_30`), and stripped all image metadata.
+- Rendered 30 four-view reference sheets (`Top +Z`, `Bottom -Z`, `Side +X`, `Isometric`) and 2 overview contact sheets directly from the official RGB-colored reconstructed 3D object meshes (`models_reconst/obj_000001.ply`..`obj_000030.ply`) with exact millimeter bounding dimensions from `models_cad/models_info.json`.
