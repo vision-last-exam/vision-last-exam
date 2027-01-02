@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-domino-race-001"
+version = "0.2.0"
+description = "Predict the complete 1st-to-5th finishing order of five color-coded tracks in a truncated multi-level domino race video."
+keywords = ["physical-kinematics", "domino-race", "multi-level-tracks", "early-truncation", "order-prediction"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+audio_removed = false
+face_policy = "strict_zero_face"
+source_platform = "youtube"
+source_id = "08c7g97Efr8"
+source_license = "YouTube-Standard-Academic-Research"
+video_resolution = "1920x1080"
+video_fps = 60
+video_duration_sec = 33.85
+reward_rule = "Binary {0, 1}. The ranking array must match the exact 1st-to-5th finishing order of all five tracks (pink, blue, yellow, orange, green). Missing, duplicate, extra, or malformed entries receive 0."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+workdir = "/workspace"
+network_mode = "public"
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+build_timeout_sec = 900
+
+[verifier]
+environment_mode = "shared"
+timeout_sec = 120
