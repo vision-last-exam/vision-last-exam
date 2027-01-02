@@ -1,0 +1,58 @@
+{
+ "refs": {
+  "ref_f1": "female",
+  "ref_f2": "female",
+  "ref_m1": "male",
+  "ref_m2": "male"
+ },
+ "queries": {
+  "q01": {
+   "egg": 141,
+   "sex": "male"
+  },
+  "q02": {
+   "egg": 144,
+   "sex": "female"
+  },
+  "q03": {
+   "egg": 90,
+   "sex": "female"
+  },
+  "q04": {
+   "egg": 101,
+   "sex": "female"
+  },
+  "q05": {
+   "egg": 185,
+   "sex": "male"
+  },
+  "q06": {
+   "egg": 10,
+   "sex": "male"
+  },
+  "q07": {
+   "egg": 118,
+   "sex": "male"
+  },
+  "q08": {
+   "egg": 32,
+   "sex": "female"
+  },
+  "q09": {
+   "egg": 68,
+   "sex": "female"
+  },
+  "q10": {
+   "egg": 137,
+   "sex": "male"
+  },
+  "q11": {
+   "egg": 71,
+   "sex": "male"
+  },
+  "q12": {
+   "egg": 60,
+   "sex": "female"
+  }
+ }
+}

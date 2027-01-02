@@ -1,0 +1,19 @@
+meta rows 2773 eggs 1251 F 1348 stages {'HH25': 1220, 'HH19': 1553}
+asset files 5547 jpeg 5546 other ['labels.csv'] bytes 20090054 MiB 19.159
+label rows 951 female 449
+expected codes 1251 lab 951 rhs 1251 exp-rhs 0 rhs-exp 0 []
+query cohorts: 10 cohorts x30 eggs; total query eggs 300 unique 300
+pair_1 A birthsexes {0} expected_female False OK True
+pair_1 B birthsexes {1} expected_female True OK True
+pair_2 A birthsexes {1} expected_female True OK True
+pair_2 B birthsexes {0} expected_female False OK True
+pair_3 A birthsexes {1} expected_female True OK True
+pair_3 B birthsexes {0} expected_female False OK True
+pair_4 A birthsexes {1} expected_female True OK True
+pair_4 B birthsexes {0} expected_female False OK True
+pair_5 A birthsexes {1} expected_female True OK True
+pair_5 B birthsexes {0} expected_female False OK True
+cohort homog/answer check True
+labels exactly reference eggs: OK
+expected jpgs 5546 actual 5546 match True
+DONE audit

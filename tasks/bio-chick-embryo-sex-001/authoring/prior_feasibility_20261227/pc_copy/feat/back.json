@@ -1,0 +1,117 @@
+{
+ "n_eggs": 64,
+ "n_samples": 2,
+ "apparent_age": {
+  "real_HH25": 93.42435306972928,
+  "real_HH19": 79.0223935312695,
+  "gain_real": 14.401959538459778,
+  "gain_real_sd": 8.698885221257939
+ },
+ "copy": {
+  "mae": 0.04784180596470833,
+  "hf_ratio_median": 0.493946436476317,
+  "hf_rho": 0.3248142582525334,
+  "level_rho": 0.4264652014652014
+ },
+ "popmean": {
+  "mae": 0.04060478135943413
+ },
+ "gen": {
+  "-6h": {
+   "apparent_age": 85.42768859863281,
+   "apparent_drop": 7.996660894817776,
+   "mae": 0.050362542271614075,
+   "mae_between_samples": 0.021984130144119263,
+   "hf_ratio_median": 1.1715483701896912,
+   "hf_rho": 0.27735103902796,
+   "level_rho": 0.3894230769230769,
+   "hf_ratio_vs_day4": 2.4365308995039996
+  },
+  "-12h": {
+   "apparent_age": 78.10322570800781,
+   "apparent_drop": 15.321124381489224,
+   "mae": 0.05625082552433014,
+   "mae_between_samples": 0.029034964740276337,
+   "hf_ratio_median": 2.288479620397096,
+   "hf_rho": 0.22958926714851433,
+   "level_rho": 0.3959249084249084,
+   "hf_ratio_vs_day4": 5.292617900084386
+  },
+  "-18h": {
+   "apparent_age": 71.6860580444336,
+   "apparent_drop": 21.73829240269131,
+   "mae": 0.061429984867572784,
+   "mae_between_samples": 0.03272125869989395,
+   "hf_ratio_median": 3.149097215286124,
+   "hf_rho": 0.2564677872554505,
+   "level_rho": 0.40860805860805854,
+   "hf_ratio_vs_day4": 7.1708848405985695
+  },
+  "-24h": {
+   "apparent_age": 65.88175964355469,
+   "apparent_drop": 27.542595154709282,
+   "mae": 0.0663994550704956,
+   "mae_between_samples": 0.03551638126373291,
+   "hf_ratio_median": 4.2944025978858065,
+   "hf_rho": 0.25797884545567007,
+   "level_rho": 0.41291208791208783,
+   "hf_ratio_vs_day4": 9.877592925659473
+  }
+ },
+ "real_HH19_hf_ratio_vs_day4": 1.996919865852052,
+ "latent": {
+  "copy_day4": {
+   "cos_same_egg": 0.12745727598667145,
+   "cos_other_eggs": -0.1230827271938324,
+   "top1": 0.203125,
+   "mean_rank": 15.203125,
+   "chance_mean_rank": 32.5
+  },
+  "pop_mean_day3": {
+   "cos_same_egg": 0.3283475637435913,
+   "cos_other_eggs": 0.3626425564289093,
+   "top1": 0.0,
+   "mean_rank": 34.59375,
+   "chance_mean_rank": 32.5
+  },
+  "gen": {
+   "-6h": {
+    "cos_same_egg": 0.06640087813138962,
+    "cos_other_eggs": 0.00011261008330620825,
+    "top1": 0.078125,
+    "mean_rank": 26.5625,
+    "chance_mean_rank": 32.5,
+    "move_along_dev": 0.344234436750412,
+    "cos_between_samples": 0.8181600570678711
+   },
+   "-12h": {
+    "cos_same_egg": 0.09807081520557404,
+    "cos_other_eggs": 0.059948764741420746,
+    "top1": 0.0625,
+    "mean_rank": 29.296875,
+    "chance_mean_rank": 32.5,
+    "move_along_dev": 0.5077614784240723,
+    "cos_between_samples": 0.8085668087005615
+   },
+   "-18h": {
+    "cos_same_egg": 0.12828251719474792,
+    "cos_other_eggs": 0.09117370843887329,
+    "top1": 0.03125,
+    "mean_rank": 28.640625,
+    "chance_mean_rank": 32.5,
+    "move_along_dev": 0.5963109135627747,
+    "cos_between_samples": 0.8150163888931274
+   },
+   "-24h": {
+    "cos_same_egg": 0.13578590750694275,
+    "cos_other_eggs": 0.1088724285364151,
+    "top1": 0.015625,
+    "mean_rank": 29.484375,
+    "chance_mean_rank": 32.5,
+    "move_along_dev": 0.6485199928283691,
+    "cos_between_samples": 0.8146296143531799
+   }
+  },
+  "real_day3_move_along_dev": 0.694007396697998
+ }
+}

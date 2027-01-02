@@ -1,0 +1,3 @@
+query_transductive_results.json configs=36 exact_pass=8 (22%) pair1={'B': 13, 'A': 23} per-pair-correct-counts=[13, 36, 30, 36, 31]
+query_transductive_raw.json configs=36 exact_pass=16 (44%) pair1={'B': 25, 'A': 11} per-pair-correct-counts=[25, 36, 30, 36, 27]
+query_transductive_shape.json configs=36 exact_pass=24 (67%) pair1={'B': 33, 'A': 3} per-pair-correct-counts=[33, 36, 24, 36, 36]

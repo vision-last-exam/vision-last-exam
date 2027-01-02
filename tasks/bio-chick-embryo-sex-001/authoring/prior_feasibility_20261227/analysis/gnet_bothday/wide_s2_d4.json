@@ -1,0 +1,15 @@
+{
+ "view": "wide",
+ "seed": 2,
+ "draw": 4,
+ "n_train": 1539,
+ "correct_hh19": 177,
+ "acc_hh19": 0.59,
+ "auc_hh19": 0.5836444444444443,
+ "pass_hh19": true,
+ "correct_bothdays": 180,
+ "acc_bothdays": 0.6,
+ "auc_bothdays": 0.6237333333333334,
+ "n_with_hh25": 221,
+ "secs": 38.8
+}

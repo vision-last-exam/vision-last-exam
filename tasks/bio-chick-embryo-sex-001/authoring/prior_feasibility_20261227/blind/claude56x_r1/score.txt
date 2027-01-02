@@ -1,0 +1,1 @@
+Q01-Q16 correct 6/16, binom two-sided p=0.4545, pred_female=8, reward_all_correct=0

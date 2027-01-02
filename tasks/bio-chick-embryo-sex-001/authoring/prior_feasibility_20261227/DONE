@@ -1,0 +1,8 @@
+DONE 2026-12-27 ~08:35 EST — sexing → VLE feasibility
+Achieved: licence/provenance/label verification (CC-BY-4.0, PCR GT, labels public); current VLE rules incl. open queue
+& TASK_DESIGN gates; PREREG (+2 amendments, hashed) ; blind probes on 4 solver configs incl. both flagship gates (all
+chance, reward 0); same-item trained-CNN comparison (10/16); in-sandbox V2/V3 information-existence check (FAIL 1/5 each,
+shortcuts fail); exploratory non-sexing matching baseline.
+Verdict: NO-GO sexing VLE item; no packet built (by evidence and lead instruction). Alternative proposed with next steps.
+CPU timing done (862 s/seed, 8 threads). Not achieved: GoogLeNet recipe not re-run in-sandbox;
+GPT-6.3 served model id not echoed by CLI. No PR/upload/contact; Henry's PC untouched.

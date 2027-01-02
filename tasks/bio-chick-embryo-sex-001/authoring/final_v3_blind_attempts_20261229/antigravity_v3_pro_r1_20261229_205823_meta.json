@@ -1,0 +1,10 @@
+﻿{
+    "timeout_sec":  1500,
+    "timestamp":  "20261229_205823",
+    "fresh":  true,
+    "cwd":  "<AUTHOR_LOCAL_PATH>\\default-workspace",
+    "prompt_path":  "artifacts\\vle_response_20261229\\sexing\\blind_attempt_antigravity_prompt.txt",
+    "kit":  "<AUTHOR_LOCAL_PATH>\\default-workspace\\artifacts\\vle_response_20261229\\sexing\\blind_kit_v3",
+    "prompt_sha256":  "94715b8d2c9e110d3e87a2a361fec99ea0c7e10990f448ce36f6ed5022c54626",
+    "model_flag":  "pro"
+}

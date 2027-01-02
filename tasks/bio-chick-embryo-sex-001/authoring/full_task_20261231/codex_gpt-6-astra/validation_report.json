@@ -1,0 +1,48 @@
+{
+  "families": {
+    "transductive_results.json": {
+      "heldout_pair_accuracy": 0.8666666666666667,
+      "heldout_all_five_accuracy": 0.6666666666666666,
+      "query_female": [
+        "B",
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    "transductive_raw.json": {
+      "heldout_pair_accuracy": 0.8666666666666667,
+      "heldout_all_five_accuracy": 0.5333333333333333,
+      "query_female": [
+        "B",
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    "transductive_shape.json": {
+      "heldout_pair_accuracy": 0.92,
+      "heldout_all_five_accuracy": 0.6,
+      "query_female": [
+        "B",
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    }
+  },
+  "ensemble_heldout_pair_accuracy": 0.88,
+  "ensemble_heldout_all_five_accuracy": 0.6,
+  "answer": {
+    "female_cohort": {
+      "pair_1": "B",
+      "pair_2": "A",
+      "pair_3": "A",
+      "pair_4": "A",
+      "pair_5": "A"
+    }
+  }
+}

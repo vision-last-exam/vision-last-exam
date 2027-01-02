@@ -1,0 +1,43 @@
+{
+ "probe": "parent independent blind probe, HH19 512px heart-crop, 4 refs (2F/2M) + 12 queries (6F/6M)",
+ "solver": "claude CLI on siai-0 account pc, default model, fresh session, tools=Read only",
+ "answer_path": "/home/hshen14/claude_outbox/dsh_20261227-072126_1060010/cc_run_output.txt",
+ "prereg_sha256": "23e5ffcacc67a4b781166219d0e095206b340e3ec74e5f4aa6896c43687dab46",
+ "correct": 6,
+ "n": 12,
+ "accuracy": 0.5,
+ "reward": 0,
+ "female_recall": 0.5,
+ "male_recall": 0.5,
+ "majority_class_baseline_accuracy": 0.5,
+ "binomial_two_sided_p_vs_0.5": 1.0,
+ "random_guess_all12_probability": 0.000244140625,
+ "predictions": {
+  "q01": "female",
+  "q02": "female",
+  "q03": "male",
+  "q04": "female",
+  "q05": "female",
+  "q06": "male",
+  "q07": "female",
+  "q08": "male",
+  "q09": "female",
+  "q10": "male",
+  "q11": "male",
+  "q12": "male"
+ },
+ "truth_male_female": {
+  "q01": "male",
+  "q02": "female",
+  "q03": "female",
+  "q04": "female",
+  "q05": "male",
+  "q06": "male",
+  "q07": "male",
+  "q08": "female",
+  "q09": "female",
+  "q10": "male",
+  "q11": "male",
+  "q12": "female"
+ }
+}

@@ -1,0 +1,23 @@
+I wrote `answer.json`, but this is a low-confidence answer. The 951 reference eggs show almost no learnable difference between the sexes, so passing all five pairs is unlikely.
+
+**What I found:**
+- **No shortcut in the metadata.** Egg ID, number of frames and whether an HH25 image exists are all unrelated to sex.
+- **A CNN trained from scratch** on the heart and wide views, scored per egg in 5-fold cross-validation, reached AUC 0.50 (chance).
+- **Handcrafted features** (intensity statistics, vessel density, branching, radial profiles, heart-blob size, texture, frequency content, and the HH19→HH25 change) peaked at AUC ≈ 0.54. That came from logistic regression on HH25 features, about 2 standard errors above chance. The strongest single feature, heart-blob size at HH25 (smaller in females), was no stronger than the best feature under shuffled labels.
+- **A shared sex axis across pairs** looked significant at first. Once I tested it by shuffling eggs between A and B within each pair, it was not; the apparent effect came from the query eggs being distributed differently from the reference eggs.
+
+**How I chose:** I scored each cohort with five variants of the HH25/all-feature model and compared A against B in each pair:
+
+| Pair | Model agreement | t-statistics | Answer |
+|---|---|---|---|
+| 1 | 5 of 5 favour A | 0.5 to 1.2 | A |
+| 2 | 5 of 5 favour A | 1.6 to 2.3 | A |
+| 3 | 5 of 5 favour B | 0.3 to 1.0 | B |
+| 4 | 5 of 5 favour A | 1.3 to 1.8 | A |
+| 5 | 3 of 5 favour A | −0.5 to +1.05 | A (close to a coin flip) |
+
+All five models share the same weak features, so their agreement is not independent evidence.
+
+```json
+{"female_cohort": {"pair_1": "A", "pair_2": "A", "pair_3": "B", "pair_4": "A", "pair_5": "A"}}
+```

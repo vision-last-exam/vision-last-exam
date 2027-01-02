@@ -1,0 +1,22 @@
+Source data: "Dataset for Detection of non-invasive sexing of early chick embryos in intact eggs using laser
+speckle contrast imaging and deep neural networks" (Mahler et al., 2026), Zenodo record 20316359,
+DOI 10.5281/zenodo.20316359, version v1, licence CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/).
+Dataset credited to Simon Mahler, the authors listed in the Zenodo record, and the Caltech BioPhotonics Lab.
+
+Task authorship (submission order): 1. Henry H. Shen, Stevens Institute of Technology; 2. Simon Mahler,
+Stevens Institute of Technology (dataset creator/data provider; smahler@stevens.edu). See
+authoring/AUTHORSHIP.md for verification and the full source citation. Cite the PLOS One article and
+Zenodo record above whenever the images, labels, or derived task assets are used.
+
+Published article: Mahler S, Arora A, Readhead C, Yin S, Hari SN, Wang E, et al. Detection of non-invasive
+sexing of early chick embryos in intact eggs using laser speckle contrast imaging and deep neural networks.
+PLoS One 21(6): e0323847 (2026), DOI 10.1371/journal.pone.0323847, CC-BY-4.0. Ground-truth sex was obtained
+by day-11 gonad inspection and confirmed by PCR.
+
+Changes made for this task: selected the released images (including the released Lower_quality images),
+reconstructed two 256x256 grayscale views per image from the released 16-bit PNGs (a heart-centred crop and
+a wider heart-centred view), converted to 8-bit JPEG, shuffled and anonymized egg identifiers, assigned 300
+query eggs to five random 30-female / 30-male cohort pairs, and exposed sex labels only for the disjoint
+labelled reference eggs. No images or labels from outside the released dataset were used. No endorsement by
+the original authors or Caltech is implied. Sex labels are used only in tests/gt.json (query cohorts) and in
+the labelled reference set (environment/assets/reference/labels.csv).

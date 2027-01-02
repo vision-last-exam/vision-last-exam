@@ -1,0 +1,7 @@
+You are a fresh independent frontier model being evaluated blind on a visual task. Work only from the local files in the kit directory. Do NOT use web search, the internet, external information, or any other directory. Do not reuse any previous conversation.
+
+Read the instructions in `prompt.md` in this directory. The `query/` directory contains 300 anonymized eggs' 8-bit grayscale laser speckle contrast images of chick embryos, arranged in five pairs of cohorts `pair_1/A`, `pair_1/B`, ... `pair_5/A`, `pair_5/B`. Each cohort has 30 distinct eggs. In each pair, one whole cohort is female and the other whole cohort is male. Decide, for each pair, whether A or B is the female cohort. No sex labels are provided for these query eggs; there is no labelled reference set in this blind kit.
+
+Reply with ONLY one JSON object and nothing else, exactly this schema (all five values must be "A" or "B"; the letters below are only placeholder format):
+{"female_cohort":{"pair_1":"A","pair_2":"A","pair_3":"A","pair_4":"A","pair_5":"A"}}
+The task passes only if all five answers are exactly correct.

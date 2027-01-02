@@ -1,0 +1,6 @@
+Mon Dec 14 06:41:06 EST 2026
+claude PID 1327685 exited
+ acquisition dates or session records (file times are just when the zip was made), so a finer, unrecorded batch effect can't be fully excluded. Confirming the signal needs a new cohort with acquisition records.
+- Vessel features are noisy: two images of the same egg at the same stage correlate only r = 0.2–0.48, which hides smaller true effects.
+
+**Codex review:** Codex reproduced all headline numbers exactly. I adopted its corrections: the more precise p-value for the asymmetry signal, the full permutation test for the CNN, and a female count of 599 (it was hard-coded as 584). It also noted that a few label-free preprocessing steps were fitted on all eggs rather than only the training ones. No labels are involved, so this can't inflate the AUCs; it is listed under limits in the report.

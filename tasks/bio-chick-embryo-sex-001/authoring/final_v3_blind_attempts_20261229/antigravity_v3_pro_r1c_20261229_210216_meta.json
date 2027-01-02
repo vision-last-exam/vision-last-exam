@@ -1,0 +1,10 @@
+﻿{
+    "timeout_sec":  1200,
+    "timestamp":  "20261229_210216",
+    "prompt_path":  "artifacts\\vle_response_20261229\\sexing\\antigravity_v3_pro_continue_prompt.txt",
+    "kit":  "<AUTHOR_LOCAL_PATH>\\default-workspace\\artifacts\\vle_response_20261229\\sexing\\blind_kit_v3",
+    "followup_same_conversation":  true,
+    "conversation":  "c1efa604-70fa-4920-990c-4ed23916f986",
+    "prompt_sha256":  "d07e1fee05088e6705aa22bda13eaaeba1f07b2c0ffc63521d99ce839e3949a7",
+    "model_flag":  "pro"
+}
