@@ -1,0 +1,18 @@
+{
+  "frozen_public_revision": "6a5faa8b7c59c9a5de96f46ea08f2c11095c1043",
+  "solver_sha256_lf": "0f25e1c9442c207f9a6f53e6760ece3d38bbddf96de1839526730ef3a52420ed",
+  "doi": "10.5281/zenodo.5105861",
+  "archive": "OGW_CFRP_Stringer_Wavefield_SecondImpact.zip",
+  "file": "OGW_CFRP_Stringer_Wavefield_SecondImpact/BURST_100kHz_5HC_9Vpp_x10/data_z.h5",
+  "first448_with_header": "3f3d2b0a0b606d0a8e6543522862c69c4b098f5fa04542d7058f502d55f48620",
+  "xyz": "61e83e486a1f20071ff06d0ea273b3c746c2a2c90b18cd9bb90e45d8a4aae2f7",
+  "time": "c189ffc9aec88ef125511d12818ade2ae4ac807ba288fb973fa780821e63ee3d",
+  "first_mm": [
+    380,
+    330
+  ],
+  "next_mm": [
+    380,
+    340
+  ]
+}

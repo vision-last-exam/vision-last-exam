@@ -1,0 +1,25 @@
+{
+  "doi": "10.5281/zenodo.5105861",
+  "sources": [
+    {
+      "archive": "OGW_CFRP_Stringer_Wavefield_Intact.zip",
+      "file": "OGW_CFRP_Stringer_Wavefield_Intact/BURST_100kHz_5HC_9Vpp_x10/data_z.h5",
+      "first448_with_header": "b248f61dcbe039ebe8ba0932517c4f7a5945ea75b759aaf59bfce35f50949fc7",
+      "xyz": "c73dea47e77b4a023b26d48f12e710d20a039b4d61284071fd8353797bd433e1",
+      "time": "8e739d61fb4cd95a1beaec12cbebd910ce5f2b7cce209a464c9c6794e1a75108"
+    },
+    {
+      "archive": "OGW_CFRP_Stringer_Wavefield_FirstImpact.zip",
+      "file": "OGW_CFRP_Stringer_Wavefield_FirstImpact/BURST_100kHz_5HC_9Vpp_x10/data_z.h5",
+      "first448_with_header": "72eb286c1af97edcdd70d938462e5a04673e7d3c8723056123d5805ff87a3d57",
+      "xyz": "906c1d4a767b638bccd9b33af55b1368049267ed2a36e3da4449f26eb761ff91",
+      "time": "43e6768ea193d721799e628409ce7093a608d9ff521b76fffd9d97e02a60c3fe"
+    }
+  ],
+  "first_time": 0,
+  "last_time": 447,
+  "grid_crop": [
+    179,
+    304
+  ]
+}

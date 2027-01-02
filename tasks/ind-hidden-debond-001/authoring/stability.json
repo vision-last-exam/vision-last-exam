@@ -1,0 +1,114 @@
+{
+  "wave_number_rad_per_mm": 0.5752471089363098,
+  "wavelength_mm": 10.922584763264316,
+  "variants": [
+    {
+      "width_wavelengths": 0.75,
+      "fraction": 0.4,
+      "centre_mm": [
+        398.25479143179257,
+        343.14261555806087
+      ],
+      "islands": 1,
+      "outside_component_max": 0.3996959924697876,
+      "error_mm": 22.493682533663335,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 0.75,
+      "fraction": 0.5,
+      "centre_mm": [
+        401.29020332717187,
+        339.7902033271719
+      ],
+      "islands": 1,
+      "outside_component_max": 0.4996348023414612,
+      "error_mm": 23.433327525123023,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 0.75,
+      "fraction": 0.6,
+      "centre_mm": [
+        402.411051212938,
+        339.2843665768194
+      ],
+      "islands": 1,
+      "outside_component_max": 0.5993286967277527,
+      "error_mm": 24.258084821388742,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 1.0,
+      "fraction": 0.4,
+      "centre_mm": [
+        396.39835809225957,
+        345.0484753713839
+      ],
+      "islands": 1,
+      "outside_component_max": 0.3999110758304596,
+      "error_mm": 22.256746373293723,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 1.0,
+      "fraction": 0.5,
+      "centre_mm": [
+        398.8322269161134,
+        341.9360289680145
+      ],
+      "islands": 1,
+      "outside_component_max": 0.4999730885028839,
+      "error_mm": 22.296222956933057,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 1.0,
+      "fraction": 0.6,
+      "centre_mm": [
+        400.4908759124088,
+        340.36131386861314
+      ],
+      "islands": 1,
+      "outside_component_max": 0.5996052026748657,
+      "error_mm": 22.96155092195756,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 1.25,
+      "fraction": 0.4,
+      "centre_mm": [
+        395.54347185381664,
+        345.8703212496316
+      ],
+      "islands": 1,
+      "outside_component_max": 0.3999032974243164,
+      "error_mm": 22.214108441188877,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 1.25,
+      "fraction": 0.5,
+      "centre_mm": [
+        397.1357601713062,
+        343.6629550321199
+      ],
+      "islands": 1,
+      "outside_component_max": 0.4996899366378784,
+      "error_mm": 21.915989981250068,
+      "reward": 1
+    },
+    {
+      "width_wavelengths": 1.25,
+      "fraction": 0.6,
+      "centre_mm": [
+        398.60291323622545,
+        341.90690310322987
+      ],
+      "islands": 1,
+      "outside_component_max": 0.5999866724014282,
+      "error_mm": 22.087161935935477,
+      "reward": 1
+    }
+  ]
+}

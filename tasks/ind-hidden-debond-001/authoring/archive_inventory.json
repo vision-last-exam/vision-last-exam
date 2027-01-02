@@ -1,0 +1,45 @@
+{
+  "source": "https://zenodo.org/records/5105861",
+  "files": [
+    {
+      "file": "OGW_CFRP_Stringer_Wavefield_Intact.zip",
+      "zenodo_md5": "md5:cb65a52c699e9eadb5a1e61f1488c330",
+      "field_count": 6,
+      "velocity_records": [
+        "OGW_CFRP_Stringer_Wavefield_Intact/BURST_100kHz_5HC_9Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_Intact/BURST_16_5kHz_5HC_10Vpp_x3/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_Intact/BURST_200kHz_5HC_4_5Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_Intact/BURST_300kHz_5HC_3Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_Intact/BURST_50kHz_5HC_10Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_Intact/CHIRP_20-500kHz_125us_6Vpp_x3/data_z.h5"
+      ]
+    },
+    {
+      "file": "OGW_CFRP_Stringer_Wavefield_FirstImpact.zip",
+      "zenodo_md5": "md5:6d0c6d0cb2dfc9ac4daa7b1a3057ea61",
+      "field_count": 6,
+      "velocity_records": [
+        "OGW_CFRP_Stringer_Wavefield_FirstImpact/BURST_100kHz_5HC_9Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_FirstImpact/BURST_16_5kHz_5HC_10Vpp_x3/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_FirstImpact/BURST_200kHz_5HC_4Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_FirstImpact/BURST_300kHz_5HC_3Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_FirstImpact/BURST_50kHz_5HC_11Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_FirstImpact/CHIRP_20-500kHz_125us_6Vpp_x6/data_z.h5"
+      ]
+    },
+    {
+      "file": "OGW_CFRP_Stringer_Wavefield_SecondImpact.zip",
+      "zenodo_md5": "md5:a30b5088ba4f6689595f4c7cc4698a91",
+      "field_count": 6,
+      "velocity_records": [
+        "OGW_CFRP_Stringer_Wavefield_SecondImpact/BURST_100kHz_5HC_9Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_SecondImpact/BURST_16_5kHz_5HC_10Vpp_x3/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_SecondImpact/BURST_200kHz_5HC_4Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_SecondImpact/BURST_300kHz_5HC_3Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_SecondImpact/BURST_50kHz_5HC_11Vpp_x10/data_z.h5",
+        "OGW_CFRP_Stringer_Wavefield_SecondImpact/CHIRP_20-500kHz_125us_6Vpp_x6/data_z.h5"
+      ]
+    }
+  ],
+  "grouping": "Three states of a single specimen. Five carrier frequencies and one chirp per state."
+}

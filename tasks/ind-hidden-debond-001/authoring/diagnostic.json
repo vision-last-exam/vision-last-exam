@@ -1,0 +1,210 @@
+{
+  "offset_rc": [
+    -1,
+    -3
+  ],
+  "controls": [
+    {
+      "method": "envelope",
+      "speed_km_s": 1.3,
+      "first": 128,
+      "centre_mm": [
+        266,
+        314
+      ],
+      "error_mm": 115.11733144926528,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.3,
+      "first": 192,
+      "centre_mm": [
+        398,
+        274
+      ],
+      "error_mm": 58.82176467941097,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.45,
+      "first": 128,
+      "centre_mm": [
+        258,
+        322
+      ],
+      "error_mm": 122.2620137246234,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.45,
+      "first": 192,
+      "centre_mm": [
+        414,
+        282
+      ],
+      "error_mm": 58.82176467941097,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.55,
+      "first": 128,
+      "centre_mm": [
+        258,
+        326
+      ],
+      "error_mm": 122.06555615733703,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.55,
+      "first": 192,
+      "centre_mm": [
+        422,
+        294
+      ],
+      "error_mm": 55.31726674375732,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.65,
+      "first": 128,
+      "centre_mm": [
+        254,
+        330
+      ],
+      "error_mm": 126.0,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.65,
+      "first": 192,
+      "centre_mm": [
+        434,
+        294
+      ],
+      "error_mm": 64.89992295835181,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.8,
+      "first": 128,
+      "centre_mm": [
+        254,
+        338
+      ],
+      "error_mm": 126.25371281669304,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 1.8,
+      "first": 192,
+      "centre_mm": [
+        450,
+        298
+      ],
+      "error_mm": 76.96752561957543,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 2.0,
+      "first": 128,
+      "centre_mm": [
+        258,
+        346
+      ],
+      "error_mm": 123.0447073221762,
+      "reward": 0
+    },
+    {
+      "method": "envelope",
+      "speed_km_s": 2.0,
+      "first": 192,
+      "centre_mm": [
+        466,
+        322
+      ],
+      "error_mm": 86.37129152675674,
+      "reward": 0
+    },
+    {
+      "method": "post only",
+      "first": 192,
+      "centre_mm": [
+        254.1458173445894,
+        437.792018419033
+      ],
+      "error_mm": 165.70574681256716,
+      "reward": 0
+    },
+    {
+      "method": "raw difference",
+      "first": 192,
+      "centre_mm": [
+        399.9785271652976,
+        294.0972762645914
+      ],
+      "error_mm": 41.08706754339624,
+      "reward": 0
+    },
+    {
+      "method": "dispersive, isotropic, all times",
+      "first": 0,
+      "centre_mm": [
+        37.79332822085888,
+        456.71203987730064
+      ],
+      "error_mm": 364.9127940481444,
+      "reward": 0
+    },
+    {
+      "method": "dispersive, isotropic",
+      "first": 192,
+      "centre_mm": [
+        401.6338688085676,
+        319.8400267737617
+      ],
+      "error_mm": 23.900822906004613,
+      "reward": 1
+    },
+    {
+      "method": "dispersive, directional",
+      "first": 160,
+      "centre_mm": [
+        398.82399035563594,
+        341.96684749849305
+      ],
+      "error_mm": 22.305785168006626,
+      "reward": 1
+    },
+    {
+      "method": "dispersive, directional",
+      "first": 192,
+      "centre_mm": [
+        398.8401688781664,
+        341.94571773220747
+      ],
+      "error_mm": 22.308118152264807,
+      "reward": 1
+    },
+    {
+      "method": "dispersive, directional",
+      "first": 224,
+      "centre_mm": [
+        399.01701093560143,
+        342.05528554070474
+      ],
+      "error_mm": 22.516141196766142,
+      "reward": 1
+    }
+  ]
+}

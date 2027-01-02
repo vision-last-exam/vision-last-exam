@@ -1,0 +1,10 @@
+Open Guided Waves
+Dataset on full ultrasonic guided wavefield measurements of a CFRP plate with fully bonded and partially debonded omega stringer
+Pawel Kudela, Maciej Radzienski, Maria Moix-Bonet, Christian Willberg, Yevgeniya Lugovtsova, Jannis Bulling, Kilian Tschoke and Jochen Moll
+https://doi.org/10.5281/zenodo.5105861
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Adaptation for this task
+The central 125 by 125 samples of the first 448 time steps from the intact and first-impact out-of-plane vibrometry recordings at 100 kHz were cropped, quantized at a shared scale and tiled as PNG files. The diagnostic image includes display-scaled velocities and a computed reconstruction. The impact label is taken from the authors' description of the first impact.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8987639/
