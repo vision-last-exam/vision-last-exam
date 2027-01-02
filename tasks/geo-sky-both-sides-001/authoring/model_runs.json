@@ -1,0 +1,70 @@
+[
+ {
+  "run": "sky_opus_1",
+  "model": "Claude Opus 5.6, high",
+  "files": "same photographs and key, satellite pictures 30 km wide, some with a black swath edge",
+  "correct": 28,
+  "of": 28,
+  "minutes": 4.1,
+  "wrong": {},
+  "reward": 1
+ },
+ {
+  "run": "sky_opus_2",
+  "model": "Claude Opus 5.6, high",
+  "files": "submitted files",
+  "correct": 26,
+  "of": 28,
+  "minutes": 18.1,
+  "wrong": {
+   "sky_12": {
+    "answer": "sat_24",
+    "truth": "sat_05"
+   },
+   "sky_18": {
+    "answer": "sat_05",
+    "truth": "sat_24"
+   }
+  },
+  "reward": 0
+ },
+ {
+  "run": "sky_son55_1",
+  "model": "Claude Sonnet 5.5, high",
+  "files": "submitted files",
+  "correct": 21,
+  "of": 28,
+  "minutes": 9.4,
+  "wrong": {
+   "sky_01": {
+    "answer": "sat_24",
+    "truth": "sat_03"
+   },
+   "sky_02": {
+    "answer": "sat_10",
+    "truth": "sat_20"
+   },
+   "sky_07": {
+    "answer": "sat_13",
+    "truth": "sat_16"
+   },
+   "sky_15": {
+    "answer": "sat_20",
+    "truth": "sat_10"
+   },
+   "sky_18": {
+    "answer": "sat_03",
+    "truth": "sat_24"
+   },
+   "sky_19": {
+    "answer": "sat_11",
+    "truth": "sat_13"
+   },
+   "sky_22": {
+    "answer": "sat_16",
+    "truth": "sat_11"
+   }
+  },
+  "reward": 0
+ }
+]
