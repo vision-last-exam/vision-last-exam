@@ -1,0 +1,54 @@
+{
+  "protocol": "Strictly isolated airgapped blind trials (copy of environment/assets/ + instruction.md only; zero web, zero tests/solution access; container-matched stdlib+numpy+scipy+cv2+PIL).",
+  "trials": [
+    {
+      "run": "run_1",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "completed",
+      "reward": 1,
+      "metrics": {
+        "reward": 1,
+        "checks_passed": 49,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 0.07832,
+          "mean_centroid_or_tip_error_mm": 0.01196,
+          "max_angle_error_deg": 0.17852,
+          "max_tolerance_utilization_ratio": 0.066
+        }
+      }
+    },
+    {
+      "run": "run_2",
+      "model": "Gemini-4-Neon (XHigh)",
+      "status": "completed",
+      "reward": 1,
+      "metrics": {
+        "reward": 1,
+        "checks_passed": 49,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 0.07302,
+          "mean_centroid_or_tip_error_mm": 0.01689,
+          "max_angle_error_deg": 0.21686,
+          "max_tolerance_utilization_ratio": 0.0948
+        }
+      }
+    },
+    {
+      "run": "run_flash",
+      "model": "Gemini Flash",
+      "status": "timeout_14min",
+      "reward": 0
+    }
+  ],
+  "pass_rate_primary": "2/2 (100.0%) on Gemini-4-Neon (XHigh); 0/1 (0.0%) on Gemini Flash within 14-min cap",
+  "notes": "Confirms zero ambiguity in fan-beam CT coordinate/attenuation specifications (49/49 checks passed with 0.012-0.017 mm mean error on XHigh) while separating model tiers.",
+  "task_id": "ind-xray-tomography-001",
+  "frozen_hashes": {
+    "instruction.md": "26015ebc3ba0c276bdd04c0d1117a3263c86e156731aa61c9e2dd6be21a497c9",
+    "tests/evaluate.py": "572739a2fbec4a0646f2b07386a4cd04dc8aebc70fa3eb2999920402abf1f60a",
+    "tests/gt.json": "24948fcd474e050a0dc4f36b7da6eb855951c768196f31865e5cae4d8fd3545f",
+    "task.toml": "a4eafb704ababb09534a7829ab9f50bfb6e3af52099b3968a0121a27c44b82c6"
+  }
+}

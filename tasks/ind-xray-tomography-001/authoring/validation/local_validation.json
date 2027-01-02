@@ -1,0 +1,419 @@
+{
+  "task_id": "ind-xray-tomography-001",
+  "validated_at_utc": "2026-12-25T15:47:58Z",
+  "source_provenance": {
+    "datasets": [
+      {
+        "specimen_id": "specimen_01",
+        "fips_dataset": "Tomographic X-ray data of a lotus root filled with attenuating objects",
+        "doi": "10.5281/zenodo.1254204",
+        "license": "CC-BY-4.0",
+        "arxiv": "1609.07299",
+        "cor_crop_rows": [
+          0,
+          2221
+        ],
+        "angular_roll_cols": 137,
+        "angular_shift_deg": 137.0,
+        "asset_png_meta": {
+          "attenuation_offset": 0.0,
+          "attenuation_scale": 4.290623666110699e-05,
+          "max_quantization_error": 2.1449683768159922e-05,
+          "size_bytes": 1258619,
+          "sha256": "4ca69c826a8f6848615e08f791e1b55b01d8ddfe8e36d6bca677c7915c3077d7"
+        }
+      },
+      {
+        "specimen_id": "specimen_02",
+        "fips_dataset": "Tomographic X-ray data of a walnut",
+        "doi": "10.5281/zenodo.1254206",
+        "license": "CC-BY-4.0",
+        "arxiv": "1502.04064",
+        "cor_crop_rows": [
+          0,
+          2282
+        ],
+        "asset_projection_stride": 3,
+        "gt_projections_used": 1200,
+        "angular_roll_cols_400": 244,
+        "angular_shift_deg": 219.6,
+        "official_fbp1200_pearson_corr": 0.97661,
+        "asset_png_meta": {
+          "attenuation_offset": -0.019418085857101516,
+          "attenuation_scale": 1.4688769780742239e-05,
+          "max_quantization_error": 7.3443641716020025e-06,
+          "size_bytes": 1435022,
+          "sha256": "8383844105aca6873112e00c2813b29c0245705396ac9b38bc46020d4ca75e0b"
+        }
+      },
+      {
+        "specimen_id": "specimen_03",
+        "fips_dataset": "Tomographic X-ray data of carved cheese",
+        "doi": "10.5281/zenodo.1254210",
+        "license": "CC-BY-4.0",
+        "arxiv": "1705.05732",
+        "cor_crop_rows": [
+          0,
+          2238
+        ],
+        "angular_roll_cols": 64,
+        "angular_shift_deg": 64.0,
+        "official_fbp360_smoothed_pearson_corr": 0.99358,
+        "asset_png_meta": {
+          "attenuation_offset": 0.0,
+          "attenuation_scale": 3.750208857886305e-05,
+          "max_quantization_error": 1.8731655914233647e-05,
+          "size_bytes": 1266705,
+          "sha256": "9c146fbd8bf77f90e4c771d6ae33a5a957306a4ed160d114af80446aa2f33c6c"
+        }
+      }
+    ],
+    "source_file_hashes": {
+      "lotus/sinogram.mat": {
+        "md5": "18f419e8f4e5c0a59a6256fa3444eeb6",
+        "sha256": "5981ef6c822456b5f2e54a04c1fb54a57283e0adb840af034e0f5d6b71e2aa7c",
+        "size_bytes": 3283480,
+        "md5_verified": true
+      },
+      "lotus/Lotus_FBP.m": {
+        "md5": "e5022971b516a15c306dc8f854888332",
+        "sha256": "7c4061e66636dfa638ad597cda28801f6958f2696ee033b01f0730969f319e3d",
+        "size_bytes": 1035,
+        "md5_verified": true
+      },
+      "walnut/FullSizeSinograms.mat": {
+        "md5": "b1743cd69d3027c50ad5501373ead2b0",
+        "sha256": "0c7737f75203eec5aff257b312560abbdde7bd09ceda5aef9241e75262dc36ac",
+        "size_bytes": 3930465,
+        "md5_verified": true
+      },
+      "walnut/GroundTruthReconstruction.mat": {
+        "md5": "4730bc6421133b71b755fbd892a8e515",
+        "sha256": "88cc17c0b9706a9cf88f615e490d0254e59e89ee88740d293d06c16a1d6005bd",
+        "size_bytes": 9671701,
+        "md5_verified": true
+      },
+      "cheese/FullSizeSinograms.mat": {
+        "md5": "1d06fb77054bc721572f4563cea02423",
+        "sha256": "f24b5d0fa08b641ebf91bbda1515cbd07afff4889fac195bcd9e99f9798ef7d5",
+        "size_bytes": 6482969,
+        "md5_verified": true
+      },
+      "cheese/GroundTruthReconstruction.mat": {
+        "md5": "3cf954d0f519ce34778a07147e6d32ba",
+        "sha256": "19992fcdc74c2c84e513911db58f4a77adf089f41775df0b2ff5bceb2b820c03",
+        "size_bytes": 30647479,
+        "md5_verified": true
+      }
+    },
+    "all_official_md5sums_verified": true,
+    "license": "CC-BY-4.0"
+  },
+  "task_toml_validation": {
+    "valid": true,
+    "schema_version": "1.4",
+    "name": "vle/ind-xray-tomography-001"
+  },
+  "assets_summary": {
+    "file_count": 4,
+    "total_bytes": 3979597,
+    "total_mb": 3.7952,
+    "under_15mb_limit": true,
+    "files": {
+      "geometry.json": {
+        "size_bytes": 19251,
+        "sha256": "343165e13dbd9e6742325e93f29289702a9d6e17461bf023e02c2f154807babf"
+      },
+      "specimen_01_sinogram.png": {
+        "size_bytes": 1258619,
+        "sha256": "4ca69c826a8f6848615e08f791e1b55b01d8ddfe8e36d6bca677c7915c3077d7",
+        "resolution_hxw": "2221x360",
+        "mode": "I"
+      },
+      "specimen_02_sinogram.png": {
+        "size_bytes": 1435022,
+        "sha256": "8383844105aca6873112e00c2813b29c0245705396ac9b38bc46020d4ca75e0b",
+        "resolution_hxw": "2282x400",
+        "mode": "I"
+      },
+      "specimen_03_sinogram.png": {
+        "size_bytes": 1266705,
+        "sha256": "9c146fbd8bf77f90e4c771d6ae33a5a957306a4ed160d114af80446aa2f33c6c",
+        "resolution_hxw": "2238x360",
+        "mode": "I"
+      }
+    }
+  },
+  "reference_solver": {
+    "expected": 1,
+    "reward": 1,
+    "control_passed": true,
+    "checks_passed": 49,
+    "checks_total": 49,
+    "summary_metrics": {
+      "max_centroid_or_tip_error_mm": 0.10589,
+      "mean_centroid_or_tip_error_mm": 0.02798,
+      "max_angle_error_deg": 0.3657,
+      "max_tolerance_utilization_ratio": 0.1478
+    },
+    "failures": [],
+    "runtime_sec": 13.964
+  },
+  "alternative_valid_solvers": {
+    "hann_384x384": {
+      "expected": 1,
+      "reward": 1,
+      "control_passed": true,
+      "checks_passed": 49,
+      "checks_total": 49,
+      "summary_metrics": {
+        "max_centroid_or_tip_error_mm": 0.18058,
+        "mean_centroid_or_tip_error_mm": 0.02911,
+        "max_angle_error_deg": 0.305,
+        "max_tolerance_utilization_ratio": 0.1505
+      },
+      "failures": [],
+      "runtime_sec": 7.825
+    },
+    "ramlak_512x512": {
+      "expected": 1,
+      "reward": 1,
+      "control_passed": true,
+      "checks_passed": 49,
+      "checks_total": 49,
+      "summary_metrics": {
+        "max_centroid_or_tip_error_mm": 0.10589,
+        "mean_centroid_or_tip_error_mm": 0.03167,
+        "max_angle_error_deg": 0.4063,
+        "max_tolerance_utilization_ratio": 0.195
+      },
+      "failures": [],
+      "runtime_sec": 14.683
+    }
+  },
+  "control_tests_summary": {
+    "total_tests": 15,
+    "all_passed": true,
+    "positive_controls_passed": 4,
+    "negative_controls_passed": 11,
+    "details": {
+      "pos_exact_gt": {
+        "expected": 1,
+        "reward": 1,
+        "control_passed": true,
+        "checks_passed": 49,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 0.0,
+          "mean_centroid_or_tip_error_mm": 0.0,
+          "max_angle_error_deg": 0.0,
+          "max_tolerance_utilization_ratio": 0.0
+        },
+        "failures": []
+      },
+      "pos_reference_solver": {
+        "expected": 1,
+        "reward": 1,
+        "control_passed": true,
+        "checks_passed": 49,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 0.10589,
+          "mean_centroid_or_tip_error_mm": 0.02798,
+          "max_angle_error_deg": 0.3657,
+          "max_tolerance_utilization_ratio": 0.1478
+        },
+        "failures": [],
+        "runtime_sec": 13.964
+      },
+      "pos_alt_hann_384": {
+        "expected": 1,
+        "reward": 1,
+        "control_passed": true,
+        "checks_passed": 49,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 0.18058,
+          "mean_centroid_or_tip_error_mm": 0.02911,
+          "max_angle_error_deg": 0.305,
+          "max_tolerance_utilization_ratio": 0.1505
+        },
+        "failures": [],
+        "runtime_sec": 7.825
+      },
+      "pos_alt_ramlak_512": {
+        "expected": 1,
+        "reward": 1,
+        "control_passed": true,
+        "checks_passed": 49,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 0.10589,
+          "mean_centroid_or_tip_error_mm": 0.03167,
+          "max_angle_error_deg": 0.4063,
+          "max_tolerance_utilization_ratio": 0.195
+        },
+        "failures": [],
+        "runtime_sec": 14.683
+      },
+      "neg_raw_sinogram_baseline": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 10,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 23.74602,
+          "mean_centroid_or_tip_error_mm": 10.1202,
+          "max_angle_error_deg": 43.7374,
+          "max_tolerance_utilization_ratio": 19.7883
+        },
+        "failures": [
+          "s1.outer_body_area_mm2: error 1473.22 mm^2 > tolerance 120 mm^2 (got 2000, exp 3473.22)",
+          "s1.outer_body_centroid_mm: Euclidean error 3.8481 mm > tolerance 1.0000 mm (got [0.040, 0.000], exp [3.211, -2.181])",
+          "s1.matrix_median_attenuation_per_mm: error 0.00947658 mm^-1 > tolerance 0.004 mm^-1 (got 0.0423586, exp 0.032882)",
+          "s1.cluster_1.area_mm2: error 31.2337 mm^2 > tolerance 14.6221 mm^2 (got 50, exp 81.2337)",
+          "s1.cluster_1.centroid_mm: Euclidean error 14.9922 mm > tolerance 1.2000 mm (got [0.000, 0.000], exp [-9.133, -11.889])"
+        ]
+      },
+      "neg_wrong_rotation": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 42,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 10.72464,
+          "mean_centroid_or_tip_error_mm": 3.00311,
+          "max_angle_error_deg": 30.0,
+          "max_tolerance_utilization_ratio": 10.0
+        },
+        "failures": [
+          "s1.outer_body_centroid_mm: Euclidean error 2.0092 mm > tolerance 1.0000 mm (got [3.871, -0.284], exp [3.211, -2.181])",
+          "s1.cluster_1.centroid_mm: Euclidean error 7.7606 mm > tolerance 1.2000 mm (got [-1.964, -14.863], exp [-9.133, -11.889])",
+          "s1.cluster_2.centroid_mm: Euclidean error 10.7246 mm > tolerance 1.2000 mm (got [16.208, -12.906], exp [7.583, -19.281])",
+          "s1.cluster_3.centroid_mm: Euclidean error 8.0530 mm > tolerance 1.2000 mm (got [-7.933, 13.383], exp [-0.179, 15.556])",
+          "s1.cluster_4.centroid_mm: Euclidean error 10.4930 mm > tolerance 1.2000 mm (got [20.013, -3.221], exp [15.722, -12.796])"
+        ]
+      },
+      "neg_wrong_sign_mirror": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 39,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 38.5612,
+          "mean_centroid_or_tip_error_mm": 14.68038,
+          "max_angle_error_deg": 74.44,
+          "max_tolerance_utilization_ratio": 32.1343
+        },
+        "failures": [
+          "s1.cluster_1.centroid_mm: Euclidean error 23.7790 mm > tolerance 1.2000 mm (got [-9.133, 11.889], exp [-9.133, -11.889])",
+          "s1.cluster_2.centroid_mm: Euclidean error 38.5612 mm > tolerance 1.2000 mm (got [7.583, 19.281], exp [7.583, -19.281])",
+          "s1.cluster_3.centroid_mm: Euclidean error 31.1122 mm > tolerance 1.2000 mm (got [-0.179, -15.556], exp [-0.179, 15.556])",
+          "s1.cluster_4.centroid_mm: Euclidean error 25.5924 mm > tolerance 1.2000 mm (got [15.722, 12.796], exp [15.722, -12.796])",
+          "s2.protrusion_tip_1_mm: Euclidean error 27.0118 mm > tolerance 1.2000 mm (got [-8.200, 13.506], exp [-8.200, -13.506])"
+        ]
+      },
+      "neg_oot_centroid": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 48,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 1.5,
+          "mean_centroid_or_tip_error_mm": 0.11538,
+          "max_angle_error_deg": 0.0,
+          "max_tolerance_utilization_ratio": 1.25
+        },
+        "failures": [
+          "s1.cluster_1.centroid_mm: Euclidean error 1.5000 mm > tolerance 1.2000 mm (got [-7.633, -11.889], exp [-9.133, -11.889])"
+        ]
+      },
+      "neg_oot_angle": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 48,
+        "checks_total": 49,
+        "summary_metrics": {
+          "max_centroid_or_tip_error_mm": 0.0,
+          "mean_centroid_or_tip_error_mm": 0.0,
+          "max_angle_error_deg": 5.0,
+          "max_tolerance_utilization_ratio": 1.6667
+        },
+        "failures": [
+          "s3.cavity_vector_angle_deg: error 5 deg > tolerance 3 deg (got 26.063, exp 21.063)"
+        ]
+      },
+      "neg_permuted_specimens": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 0,
+        "checks_total": 0,
+        "summary_metrics": {},
+        "failures": [
+          "Validation error: specimens.specimen_01 missing required keys: ['highest_attenuation_cluster_rank', 'inclusion_cluster_count', 'inclusion_clusters', 'largest_to_second_centroid_distance_mm', 'lowest_attenuation_cluster_rank']"
+        ]
+      },
+      "neg_duplicate_keys": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 0,
+        "checks_total": 0,
+        "summary_metrics": {},
+        "failures": [
+          "Validation error: Duplicate JSON key detected: 'major_cavity_count'"
+        ]
+      },
+      "neg_nan_value": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 0,
+        "checks_total": 0,
+        "summary_metrics": {},
+        "failures": [
+          "Validation error: Non-standard JSON constant not allowed: 'NaN'"
+        ]
+      },
+      "neg_symlink_attack": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 0,
+        "checks_total": 0,
+        "summary_metrics": {},
+        "failures": [
+          "Validation error: Symlink prediction file rejected: /tmp/oacp-501/d35a704f/run-cyBdaP/vle_xray_ctrl_2m4nihh2/neg_symlink_attack/answer.json"
+        ]
+      },
+      "neg_missing_file": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 0,
+        "checks_total": 0,
+        "summary_metrics": {},
+        "failures": [
+          "Validation error: Missing prediction file: /tmp/oacp-501/d35a704f/run-cyBdaP/vle_xray_ctrl_2m4nihh2/neg_missing_file/answer.json"
+        ]
+      },
+      "neg_extra_key": {
+        "expected": 0,
+        "reward": 0,
+        "control_passed": true,
+        "checks_passed": 0,
+        "checks_total": 0,
+        "summary_metrics": {},
+        "failures": [
+          "Validation error: top-level contains unexpected extra keys: ['debug_leak']"
+        ]
+      }
+    }
+  }
+}

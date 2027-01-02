@@ -1,0 +1,268 @@
+{
+  "task_id": "ind-xray-tomography-001",
+  "schema_version": "1.0",
+  "specimens": {
+    "specimen_01": {
+      "outer_body_area_mm2": 3473.223,
+      "outer_body_centroid_mm": [
+        3.2106,
+        -2.1813
+      ],
+      "matrix_median_attenuation_per_mm": 0.032882,
+      "inclusion_cluster_count": 4,
+      "inclusion_clusters": [
+        {
+          "area_mm2": 81.2337,
+          "centroid_mm": [
+            -9.1327,
+            -11.8895
+          ],
+          "median_attenuation_per_mm": 0.093869
+        },
+        {
+          "area_mm2": 26.7111,
+          "centroid_mm": [
+            7.5835,
+            -19.2806
+          ],
+          "median_attenuation_per_mm": 0.075404
+        },
+        {
+          "area_mm2": 15.2423,
+          "centroid_mm": [
+            -0.1788,
+            15.5561
+          ],
+          "median_attenuation_per_mm": 0.07355
+        },
+        {
+          "area_mm2": 3.3715,
+          "centroid_mm": [
+            15.7216,
+            -12.7962
+          ],
+          "median_attenuation_per_mm": 0.064041
+        }
+      ],
+      "highest_attenuation_cluster_rank": 1,
+      "lowest_attenuation_cluster_rank": 4,
+      "largest_to_second_centroid_distance_mm": 18.2773
+    },
+    "specimen_02": {
+      "outer_body_area_mm2": 729.87,
+      "outer_body_centroid_mm": [
+        0.2746,
+        1.1797
+      ],
+      "protrusion_tips_mm": [
+        [
+          -8.2002,
+          -13.5059
+        ],
+        [
+          11.9529,
+          13.0256
+        ]
+      ],
+      "protrusion_span_mm": 33.3177,
+      "protrusion_axis_angle_deg": 52.78,
+      "shell_median_attenuation_per_mm": 0.042834,
+      "interior_lobe_count": 2,
+      "interior_lobes": [
+        {
+          "area_mm2": 95.885,
+          "centroid_mm": [
+            -2.2869,
+            -2.1683
+          ],
+          "median_attenuation_per_mm": 0.030489
+        },
+        {
+          "area_mm2": 109.1784,
+          "centroid_mm": [
+            4.1325,
+            4.7652
+          ],
+          "median_attenuation_per_mm": 0.030572
+        }
+      ],
+      "shell_to_lobe_attenuation_ratio": 1.4029,
+      "lobe_centroid_distance_mm": 9.4489
+    },
+    "specimen_03": {
+      "outer_body_area_mm2": 2765.548,
+      "outer_body_centroid_mm": [
+        -3.833,
+        0.5587
+      ],
+      "equivalent_diameter_mm": 59.3397,
+      "matrix_median_attenuation_per_mm": 0.042097,
+      "major_cavity_count": 2,
+      "major_cavities": [
+        {
+          "area_mm2": 237.694,
+          "centroid_mm": [
+            -15.8227,
+            -5.4438
+          ],
+          "principal_axis_angle_deg": 90.2626
+        },
+        {
+          "area_mm2": 207.4197,
+          "centroid_mm": [
+            8.5033,
+            3.9248
+          ],
+          "principal_axis_angle_deg": 112.1428
+        }
+      ],
+      "cavity_centroid_distance_mm": 26.0677,
+      "cavity_vector_angle_deg": 21.063,
+      "cavity_area_fraction": 0.16095
+    }
+  },
+  "tolerances": {
+    "specimen_01": {
+      "outer_body_area_mm2": 120.0,
+      "outer_body_centroid_mm": 1.0,
+      "matrix_median_attenuation_per_mm": 0.004,
+      "cluster_centroid_mm": 1.2,
+      "cluster_area_rel": 0.18,
+      "cluster_area_min_abs_mm2": 1.5,
+      "cluster_median_attenuation_per_mm": 0.009,
+      "largest_to_second_centroid_distance_mm": 1.0
+    },
+    "specimen_02": {
+      "outer_body_area_mm2": 35.0,
+      "outer_body_centroid_mm": 0.8,
+      "protrusion_tip_mm": 1.2,
+      "protrusion_span_mm": 1.2,
+      "protrusion_axis_angle_deg": 3.5,
+      "shell_median_attenuation_per_mm": 0.005,
+      "lobe_centroid_mm": 1.2,
+      "lobe_area_mm2": 20.0,
+      "lobe_median_attenuation_per_mm": 0.004,
+      "shell_to_lobe_attenuation_ratio": 0.12,
+      "lobe_centroid_distance_mm": 1.0
+    },
+    "specimen_03": {
+      "outer_body_area_mm2": 100.0,
+      "outer_body_centroid_mm": 1.0,
+      "equivalent_diameter_mm": 1.2,
+      "matrix_median_attenuation_per_mm": 0.0045,
+      "cavity_area_mm2": 20.0,
+      "cavity_centroid_mm": 1.0,
+      "cavity_principal_axis_angle_deg": 4.0,
+      "cavity_centroid_distance_mm": 1.0,
+      "cavity_vector_angle_deg": 3.0,
+      "cavity_area_fraction": 0.015
+    }
+  },
+  "provenance": {
+    "source_datasets": [
+      {
+        "specimen_id": "specimen_01",
+        "fips_dataset": "Tomographic X-ray data of a lotus root filled with attenuating objects",
+        "doi": "10.5281/zenodo.1254204",
+        "license": "CC-BY-4.0",
+        "arxiv": "1609.07299",
+        "cor_crop_rows": [
+          0,
+          2221
+        ],
+        "angular_roll_cols": 137,
+        "angular_shift_deg": 137.0,
+        "asset_png_meta": {
+          "attenuation_offset": 0.0,
+          "attenuation_scale": 4.290623666110699e-05,
+          "max_quantization_error": 2.1449683768159922e-05,
+          "size_bytes": 1258619,
+          "sha256": "4ca69c826a8f6848615e08f791e1b55b01d8ddfe8e36d6bca677c7915c3077d7"
+        }
+      },
+      {
+        "specimen_id": "specimen_02",
+        "fips_dataset": "Tomographic X-ray data of a walnut",
+        "doi": "10.5281/zenodo.1254206",
+        "license": "CC-BY-4.0",
+        "arxiv": "1502.04064",
+        "cor_crop_rows": [
+          0,
+          2282
+        ],
+        "asset_projection_stride": 3,
+        "gt_projections_used": 1200,
+        "angular_roll_cols_400": 244,
+        "angular_shift_deg": 219.6,
+        "official_fbp1200_pearson_corr": 0.97661,
+        "asset_png_meta": {
+          "attenuation_offset": -0.019418085857101516,
+          "attenuation_scale": 1.4688769780742239e-05,
+          "max_quantization_error": 7.3443641716020025e-06,
+          "size_bytes": 1435022,
+          "sha256": "8383844105aca6873112e00c2813b29c0245705396ac9b38bc46020d4ca75e0b"
+        }
+      },
+      {
+        "specimen_id": "specimen_03",
+        "fips_dataset": "Tomographic X-ray data of carved cheese",
+        "doi": "10.5281/zenodo.1254210",
+        "license": "CC-BY-4.0",
+        "arxiv": "1705.05732",
+        "cor_crop_rows": [
+          0,
+          2238
+        ],
+        "angular_roll_cols": 64,
+        "angular_shift_deg": 64.0,
+        "official_fbp360_smoothed_pearson_corr": 0.99358,
+        "asset_png_meta": {
+          "attenuation_offset": 0.0,
+          "attenuation_scale": 3.750208857886305e-05,
+          "max_quantization_error": 1.8731655914233647e-05,
+          "size_bytes": 1266705,
+          "sha256": "9c146fbd8bf77f90e4c771d6ae33a5a957306a4ed160d114af80446aa2f33c6c"
+        }
+      }
+    ],
+    "source_file_hashes": {
+      "lotus/sinogram.mat": {
+        "md5": "18f419e8f4e5c0a59a6256fa3444eeb6",
+        "sha256": "5981ef6c822456b5f2e54a04c1fb54a57283e0adb840af034e0f5d6b71e2aa7c",
+        "size_bytes": 3283480,
+        "md5_verified": true
+      },
+      "lotus/Lotus_FBP.m": {
+        "md5": "e5022971b516a15c306dc8f854888332",
+        "sha256": "7c4061e66636dfa638ad597cda28801f6958f2696ee033b01f0730969f319e3d",
+        "size_bytes": 1035,
+        "md5_verified": true
+      },
+      "walnut/FullSizeSinograms.mat": {
+        "md5": "b1743cd69d3027c50ad5501373ead2b0",
+        "sha256": "0c7737f75203eec5aff257b312560abbdde7bd09ceda5aef9241e75262dc36ac",
+        "size_bytes": 3930465,
+        "md5_verified": true
+      },
+      "walnut/GroundTruthReconstruction.mat": {
+        "md5": "4730bc6421133b71b755fbd892a8e515",
+        "sha256": "88cc17c0b9706a9cf88f615e490d0254e59e89ee88740d293d06c16a1d6005bd",
+        "size_bytes": 9671701,
+        "md5_verified": true
+      },
+      "cheese/FullSizeSinograms.mat": {
+        "md5": "1d06fb77054bc721572f4563cea02423",
+        "sha256": "f24b5d0fa08b641ebf91bbda1515cbd07afff4889fac195bcd9e99f9798ef7d5",
+        "size_bytes": 6482969,
+        "md5_verified": true
+      },
+      "cheese/GroundTruthReconstruction.mat": {
+        "md5": "3cf954d0f519ce34778a07147e6d32ba",
+        "sha256": "19992fcdc74c2c84e513911db58f4a77adf089f41775df0b2ff5bceb2b820c03",
+        "size_bytes": 30647479,
+        "md5_verified": true
+      }
+    },
+    "gt_reconstruction_method": "1024x1024 flat-detector fan-beam FBP (Shepp-Logan windowed Ram-Lak) directly from unquantized full-projection MATLAB .mat sinograms"
+  }
+}
