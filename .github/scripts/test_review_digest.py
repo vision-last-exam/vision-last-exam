@@ -43,6 +43,13 @@ class DigestTests(unittest.TestCase):
             self.assertEqual(output.getvalue().strip(), summary.read_text().strip())
             return summary.read_text()
 
+    def test_arbitration_alone_requires_maintainer_action(self):
+        text = self.render(pr(7, "needs-arbitration", "v0.2-borderline"))
+        self.assertIn("#### Maintainer arbitration", text)
+        self.assertEqual(text.count("[#7]"), 1)
+        self.assertIn("**Waiting on Author**: `0`", text)
+        self.assertNotIn("#### Held", text)
+
     def test_design_hold_separate_from_initial_ci_even_with_stale_labels(self):
         text = self.render(pr(1, "design-todo"), pr(2, "new-task"),
                            pr(3, "design-todo", "waiting-on-reviewer"), pr(4, "design-todo", "ready-to-merge"))

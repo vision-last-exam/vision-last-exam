@@ -282,10 +282,87 @@ class AiPrescreenTests(unittest.TestCase):
         calls = []
         def fake_api(endpoint, env, paginate=False, method="GET", payload=None):
             calls.append((method, endpoint, payload))
-            return {}
+            if method == "GET" and endpoint.endswith("/pulls/" + str(bundle["number"])):
+                return {"state": "open", "head": {"sha": bundle["head_sha"]}}
+            return [] if method == "GET" else {}
         with patch.object(ap, "gh_api_json", side_effect=fake_api):
             ap.apply_prescreen_result("o/r", bundle, verdict, {}, dry_run=False)
         self.assertTrue(any(m == "PATCH" and ep.endswith("/pulls/77") and p == {"state": "closed"} for m, ep, p in calls))
+
+    def test_skip_stale_prescreen_before_any_write(self):
+        bundle = {"number": 42, "head_sha": "a" * 40, "title": "Title", "source_body": "Full body"}
+        current = {"state": "open", "head": {"sha": bundle["head_sha"]}, "title": "Title", "body": "Full body"}
+        for change in (
+            {"head": {"sha": "b" * 40}}, {"head": {}}, {"draft": True}, {"state": "closed"},
+            {"title": "Revised"}, {"body": "Updated evidence"}, {"labels": [{"name": "design-todo"}]},
+            {"labels": [{"name": ap.SKIP_LABEL}]}, {"requested_reviewers": [{"login": "reviewer"}]},
+        ):
+            for apply in (ap.apply_prescreen_result, ap.apply_fix_prescreen_result):
+                with self.subTest(change=change, path=apply.__name__):
+                    with patch.object(ap, "gh_api_json", return_value={**current, **change}) as api:
+                        self.assertFalse(apply("o/r", bundle, {}, {}))
+                    self.assertFalse(any(c.kwargs.get("method", "GET") != "GET" for c in api.call_args_list))
+
+    def test_review_or_ci_change_during_inference_stops_writeback(self):
+        bundle = {"number": 42, "head_sha": "a" * 40}
+        current = {"state": "open", "head": {"sha": bundle["head_sha"]}}
+        reviews = [{"user": {"login": "reviewer"}, "state": "APPROVED"}]
+        for apply in (ap.apply_prescreen_result, ap.apply_fix_prescreen_result):
+            with patch.object(ap, "gh_api_json", side_effect=[current, reviews]) as api:
+                self.assertFalse(apply("o/r", bundle, {}, {}))
+                self.assertTrue(all(c.kwargs.get("method", "GET") == "GET" for c in api.call_args_list))
+            with patch.object(ap, "gh_api_json", return_value=current) as api, \
+                    patch.object(ap, "_has_green_pr_ci", return_value=False):
+                self.assertFalse(apply("o/r", bundle, {}, {}, require_green_ci=True))
+                self.assertTrue(all(c.kwargs.get("method", "GET") == "GET" for c in api.call_args_list))
+
+    def test_delayed_ci_event_requires_success_on_current_head(self):
+        argv = ["ai_prescreen_pr.py", "--prs", "42", "--check-eligible"]
+        with patch.object(sys, "argv", argv), patch.dict(ap.os.environ, {"GITHUB_EVENT_NAME": "workflow_run"}), \
+                patch.object(ap, "check_apply_eligibility", return_value=(False, "not green")) as check:
+            self.assertEqual(ap.main(), 2)
+            self.assertTrue(check.call_args.kwargs["require_green_ci"])
+
+    def test_recheck_before_closing_new_task_and_fix(self):
+        bundle = {"number": 42, "head_sha": "a" * 40}
+        reject = {
+            "recommendation": "BOUNCE_FOR_FIX", "provisional_tier": "Reject", "confidence": "high",
+            "actionable_fixes": [{"code": "weak_solvability_reason", "location": "PR", "issue": "Missing evidence"}],
+        }
+        close_fix = {"fix_decision": "CLOSE_LOW_VALUE", "confidence": "high",
+                     "close_codes": ["fix_authoring_only_no_defect"]}
+        for apply, verdict in ((ap.apply_prescreen_result, reject), (ap.apply_fix_prescreen_result, close_fix)):
+            with self.subTest(path=apply.__name__):
+                writes = []
+
+                def api(endpoint, env, method="GET", **kwargs):
+                    if method != "GET":
+                        writes.append((method, endpoint))
+                        return {}
+                    if endpoint == "repos/o/r/pulls/42":
+                        sha = ("b" if writes else "a") * 40
+                        return {"state": "open", "head": {"sha": sha}}
+                    return []
+
+                with patch.object(ap, "gh_api_json", side_effect=api):
+                    apply("o/r", bundle, verdict, {})
+                self.assertEqual(writes, [("POST", "repos/o/r/issues/42/comments")])
+
+    def test_force_does_not_override_head_mismatch_and_dry_run_never_writes(self):
+        bundle = {"number": 42, "head_sha": "a" * 40}
+        for apply in (ap.apply_prescreen_result, ap.apply_fix_prescreen_result):
+            with patch.object(ap, "gh_api_json", return_value={"state": "open", "head": {"sha": "b" * 40}}) as api:
+                apply("o/r", bundle, {}, {}, dry_run=True)
+                api.assert_not_called()
+                self.assertFalse(apply("o/r", bundle, {}, {}, force=True))
+                api.assert_called_once_with("repos/o/r/pulls/42", {})
+
+    def test_close_is_not_retried_without_rechecking_head(self):
+        error = ap.subprocess.CalledProcessError(1, ["gh"])
+        with patch.object(ap.subprocess, "check_output", side_effect=error) as send, patch.object(ap.time, "sleep"):
+            with self.assertRaises(ap.subprocess.CalledProcessError):
+                ap.gh_api_json("repos/o/r/pulls/42", {}, method="PATCH", payload={"state": "closed"})
+            self.assertEqual(send.call_count, 1)
 
     def test_truncate_text_never_splits_statement_mid_line(self):
         # Reproduce the live PR #301 failure mode where max_chars fell between
@@ -777,7 +854,9 @@ class AiPrescreenTests(unittest.TestCase):
 
         def fake_api(endpoint, env, paginate=False, method="GET", payload=None):
             calls.append((method, endpoint, payload))
-            return {}
+            if method == "GET" and endpoint.endswith("/pulls/" + str(bundle["number"])):
+                return {"state": "open", "head": {"sha": bundle["head_sha"]}}
+            return [] if method == "GET" else {}
 
         with patch.object(ap, "gh_api_json", side_effect=fake_api):
             is_bounce = ap.apply_prescreen_result("o/r", bundle, verdict, {}, dry_run=False)
@@ -860,6 +939,56 @@ class AiPrescreenTests(unittest.TestCase):
         _, should_close_med = ap.render_fix_prescreen_comment(bundle, verdict)
         self.assertFalse(should_close_med)
 
+    def test_files_cap_requires_a_complete_new_task_tree(self):
+        prefix = "tasks/bio-example-001/"
+        rows = [{"filename": prefix + f"environment/{i}", "status": "added"} for i in range(3000)]
+        pr = {"state": "open", "base": {"sha": "base"}, "head": {"sha": "head"}, "changed_files": 3001}
+        tree = [{"type": "blob", "path": f"environment/{i}"} for i in range(3000)]
+        tree.append({"type": "blob", "path": "task.toml"})
+        dirs = {
+            "ancestor": [{"path": "tasks", "type": "tree", "sha": "before"}],
+            "head": [{"path": "tasks", "type": "tree", "sha": "after"}],
+            "before": [], "after": [{"path": "bio-example-001", "type": "tree", "sha": "new"}],
+            "new?recursive=1": tree,
+        }
+
+        def api(url, env, **kwargs):
+            if url.endswith("/pulls/42"):
+                return pr
+            if "/files?" in url:
+                return rows
+            if url.endswith("/compare/base...head?per_page=1"):
+                return {"merge_base_commit": {"sha": "ancestor"}}
+            key = url.split("/git/trees/")[1]
+            return {"tree": dirs[key], "truncated": truncated}
+
+        truncated = False
+        with patch.object(ap, "gh_api_json", side_effect=api):
+            resolved = ap._pr_files("o/r", 42, pr, {})
+            self.assertEqual(len(resolved), 3001)
+            self.assertEqual(ap.classify_pr_mode(resolved, set()), "new-task")
+            import sync_pr_queue as queue
+            self.assertEqual(queue.new_task_ids(resolved, set()), {"bio-example-001"})
+            for n in (2999, 3000):
+                self.assertEqual(queue.complete_pr_files("o/r", {"changed_files": n}, rows[:n], None), rows[:n])
+
+            def blocked():
+                ok, reason = ap.check_apply_eligibility("o/r", 42, {}, include_fixes=True, force=True)
+                self.assertFalse(ok)
+                self.assertIn("Incomplete PR diff", reason)
+
+            truncated = True
+            blocked()
+            truncated = False
+            pr["changed_files"] = 3002  # Another changed path is hidden.
+            blocked()
+            pr["changed_files"] = 3001
+            dirs["before"] = dirs["after"]
+            blocked()
+            dirs["before"] = []
+            rows[0]["filename"] = "docs/outside.md"
+            blocked()
+
     def test_fix_prescreen_eligibility_and_apply_actions(self):
         pr_obj = {
             "number": 361,
@@ -911,7 +1040,9 @@ class AiPrescreenTests(unittest.TestCase):
         calls = []
         def rec_api(endpoint, env, paginate=False, method="GET", payload=None):
             calls.append((method, endpoint, payload))
-            return {}
+            if method == "GET" and endpoint.endswith("/pulls/" + str(bundle["number"])):
+                return {"state": "open", "head": {"sha": bundle["head_sha"]}}
+            return [] if method == "GET" else {}
         with patch.object(ap, "gh_api_json", side_effect=rec_api):
             closed = ap.apply_fix_prescreen_result("o/r", bundle, close_verdict, {}, dry_run=False)
         self.assertTrue(closed)
