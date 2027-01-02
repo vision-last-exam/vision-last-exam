@@ -1,0 +1,72 @@
+{
+  "source": "Indian Pine Test Site 3, AVIRIS 200-band corrected cube, Purdue PURR doi:10.4231/R7RX991C (CC0 1.0)",
+  "seed": 20261231,
+  "fps": 10.0,
+  "plot_height": 128,
+  "total_frames": 176,
+  "num_classes": 5,
+  "frame_resolution": "200x128",
+  "duration_sec": 17.6,
+  "curve_selection": "uniform deterministic sampling over ALL 100%-label-pure 3x3 core pixels (no typicality ranking, no classifier-error screening)",
+  "detector": "piecewise-linear continuum removal at 14 fixed anchor wavelengths, public unsupervised CR z-scoring, nearest neighbor to non-selected CR pure-core exemplars (<=200/class)",
+  "max_codec_pixel_diff": 0,
+  "predicted_counts": {
+    "C6": 40,
+    "C2": 36,
+    "C4": 48,
+    "C3": 28,
+    "C1": 24
+  },
+  "reference_counts": {
+    "C1": 24,
+    "C2": 36,
+    "C3": 28,
+    "C4": 48,
+    "C6": 40
+  },
+  "oracle_all_pass": true,
+  "anti_template_audit": {
+    "raw_z_kmeans5": {
+      "cluster_sizes": [
+        54,
+        38,
+        37,
+        29,
+        18
+      ],
+      "matches_gt_multiset": false
+    },
+    "raw_z_kmeans6": {
+      "cluster_sizes": [
+        43,
+        37,
+        37,
+        28,
+        17,
+        14
+      ],
+      "matches_gt_multiset": false
+    },
+    "cr_z_kmeans5": {
+      "cluster_sizes": [
+        57,
+        40,
+        35,
+        28,
+        16
+      ],
+      "matches_gt_multiset": false
+    },
+    "cr_z_kmeans6": {
+      "cluster_sizes": [
+        55,
+        40,
+        35,
+        28,
+        17,
+        1
+      ],
+      "matches_gt_multiset": false
+    }
+  }
+}

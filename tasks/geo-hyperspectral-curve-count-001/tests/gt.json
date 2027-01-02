@@ -1,0 +1,20 @@
+{
+  "task": "geo-hyperspectral-curve-count-001",
+  "candidate_classes": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+  ],
+  "num_classes": 5,
+  "counts": {
+    "C1": 24,
+    "C2": 36,
+    "C3": 28,
+    "C4": 48,
+    "C6": 40
+  },
+  "total_frames": 176
+}
