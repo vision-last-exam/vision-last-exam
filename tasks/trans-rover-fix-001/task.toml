@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-rover-fix-001"
+version = "0.1.0"
+description = "Find twelve stops of a Mars rover on an orbital image from the panoramas it took on the ground"
+keywords = ["vle", "rover", "mars", "localization", "cross-view", "navigation", "D06", "trans"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "NASA Mars 2020 raw images and waypoints; USGS Astrogeology HiRISE orthomosaic"
+source_id = "Navcam frames and waypoints in authoring/sources.json; JEZ_hirise_soc_006_orthoMosaic_25cm"
+source_license = "Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 13
+image_resolution = "3600x620"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all twelve stops are within 40 map pixels (10 m, inclusive) of the surveyed positions"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
