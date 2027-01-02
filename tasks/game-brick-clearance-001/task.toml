@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/game-brick-clearance-001"
+version = "0.1.0"
+description = "Recover the additional bricks that obstruct a repair in a spoken collaborative building game."
+keywords = ["construction game", "spoken instructions", "occlusion", "brick removal"]
+
+[metadata]
+domain = "D08 Games & Magic"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+audio_removed = false
+video_resolution = "232x210"
+video_duration_sec = 124.0
+video_fps = 30
+face_policy = "strict_zero_face"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.18626419 Group 03 first puzzle"
+source_license = "CC-BY-4.0"
+reward_rule = "1 for the exact set of unmarked cells that must be lifted, otherwise 0"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
