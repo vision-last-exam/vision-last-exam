@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/sport-footstep-reconstruction-001"
+version = "0.1.0"
+description = "Recover a heel trajectory around obstacles from two shank cameras and unordered local motion capture records"
+keywords = ["vle", "vision", "sport", "gait", "egocentric", "kinematics"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D07 Competitive Sports"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "figshare"
+source_id = "10.25452/figshare.plus.29328746.v2 / Participant 01 / Overground / obstacles"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1024x288"
+video_fps = 30
+video_duration_sec = 40.833333
+reward_rule = "For all 48 ordered ground positions, RMS Euclidean error <= 135 mm and maximum Euclidean error <= 270 mm."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
