@@ -1,0 +1,67 @@
+{
+  "task_id": "trans-rover-orbital-001",
+  "source_mission": "NASA Mars 2020 Perseverance Rover & Mars Reconnaissance Orbiter (MRO) HiRISE",
+  "source_urls": {
+    "navcam_raw_api": "https://mars.nasa.gov/rss/api/?feed=raw_images&category=mars2020",
+    "waypoints_geojson": "https://mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_waypoints.json",
+    "hirise_orthomosaic": "https://mars.nasa.gov/mmgis-maps/M20/Layers/M20_HiRISE_RGB_CTX_mosaic_25cm_v7_Merge_LERC_clip"
+  },
+  "license": "Public Domain (U.S. Government Work / NASA JPL-Caltech / University of Arizona)",
+  "stop_count": 12,
+  "min_pairwise_separation_m": 485.3,
+  "source_sols_sorted": [
+    248,
+    405,
+    460,
+    609,
+    719,
+    753,
+    909,
+    994,
+    1005,
+    1055,
+    1174,
+    1339
+  ],
+  "solar_time_balance_lmst_hours": [
+    9,
+    10,
+    10,
+    11,
+    11,
+    12,
+    13,
+    13,
+    14,
+    14,
+    15,
+    15
+  ],
+  "panorama_spec": {
+    "width_px": 1800,
+    "height_px": 160,
+    "angular_scale_deg_per_px": 0.2,
+    "elevation_range_deg": [
+      -24.0,
+      8.0
+    ],
+    "projection": "Gravity-leveled True-Geographic-North cylindrical projection from JPL CAHVORE camera models rotated by hardware rover-to-site attitude quaternions"
+  },
+  "orbital_spec": {
+    "size_px": [
+      704,
+      704
+    ],
+    "ground_sampling_distance_m_per_px": 0.5,
+    "footprint_m": [
+      352.0,
+      352.0
+    ],
+    "orientation": "North-up Web Mercator zoom 17 pre-landing HiRISE orthomosaic centered on rover stop coordinates"
+  },
+  "azimuth_tolerance_deg": 15.0,
+  "shuffling": "Independent OS CSPRNG (secrets.SystemRandom) permutations for pano_01..pano_12 and sat_01..sat_12 plus CSPRNG cyclic horizontal azimuth rolls; no seed or stop-to-ID lookup stored.",
+  "ground_truth_provenance": "100% hardware-derived from NASA JPL CAHVORE camera calibration vectors, rover IMU/sun-sensor site-frame attitude quaternions (verified to <= 0.1 deg against M20_waypoints.json yaw), and MRO HiRISE orthomosaic georeferencing (zero manual annotations).",
+  "face_policy_screening": "Unmanned Martian surface rover imagery and orbital terrain; strictly zero faces.",
+  "non_overlap_note": "Distinct from Mars Hazcam opposed-view ground-to-ground matching (#588) and nadir orbital CTX-to-THEMIS thermal registration (#859): requires cross-viewpoint 3D geomorphic inversion between grazing 1.9 m mast-height 360-deg panoramas and 250 km nadir orbital imagery with 0-overlap 2D geometry."
+}
