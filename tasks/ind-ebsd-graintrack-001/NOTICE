@@ -1,0 +1,50 @@
+Dataset Attribution and License Notice for `ind-ebsd-graintrack-001`
+
+Source Dataset:
+  NIST Data Publication: AM Bench 2022 IN625 3D Microstructure Reconstructions (Version 1.0.1)
+  DOI: https://doi.org/10.18434/mds2-2765
+  Persistent URL: https://data.nist.gov/od/id/mds2-2765
+  Authors: Schwalbach, Edwin J.; Chapman, Michael G.; Shah, Megna N.; Uchic, Michael D.
+           (Air Force Research Laboratory / UES Inc.);
+           Levine, Lyle E.; Hrabe, Nik; Kafka, Orion L.; Moser, Newell H.
+           (National Institute of Standards and Technology);
+           Carson, Robert; Belak, James
+           (Lawrence Livermore National Laboratory) (2023).
+  Data subsets used:
+    - `Serial Sectioning/Section Data - Warped and Registered/BSE_2_Warped_and_Registered/`
+      (16-bit registered SEM Backscattered Electron micrographs, 0.683 um/px)
+    - `Serial Sectioning/Section Data - Warped and Registered/EBSD_Warped_and_Registered/`
+      (Channel 5 Text File `.ctf` EBSD Euler orientation grids, 1.0 um/px)
+    Average physical serial-section polishing thickness: 1.80 um per section.
+
+License:
+  Public Domain (US Government Work / NIST Open Data).
+  See https://www.nist.gov/open/license for NIST statements of copyright, fair use,
+  and unrestricted scientific and educational redistribution.
+
+Privacy & Face Policy:
+  Scanning electron microscopy (SEM-BSE) and electron backscatter diffraction (EBSD)
+  metallographic measurements of an additively manufactured Inconel 625 nickel superalloy
+  specimen. Contains zero human subjects, faces, personally identifiable information, or
+  audio (`strict_zero_face`, `audio_removed = true`).
+
+Derivative Processing:
+  From 4 widely separated pure-equiaxed build heights in the annealed IN625 zone of the NIST
+  AM Bench 2022 3D stack (SEM-BSE sections z = 101, 130, 159, 188, spaced 29 slices = 52.2 um
+  apart along Z with empirically zero cross-Z grain correlation), partitioned into 4 strictly
+  non-overlapping 360 x 360 um XY quadrants (4 x 4 = 16 completely disjoint 3D subvolumes),
+  each specimen pairs:
+  (1) a reference `512 x 512` (0.703 um/px, 360 x 360 um FOV) cubic m-3m Inverse Pole
+      Figure Z (`IPF-Z`) crystallographic orientation map rendered from registered EBSD Bunge
+      Euler angles at section `z - 5` (9.0 um polishing offset) alongside a labeled overlay
+      marking 24 well-spaced strictly interior crystal grains (`G01`..`G24`, randomly permuted
+      and selected exclusively from `z - 5`), and
+  (2) an independently shuffled `224 x 224` circular SEM-BSE electron-channeling micrograph
+      (200 px crystal disc, nominal 140 um physical diameter, ~0.70 um/px nominal spacing
+      sampled directly from native 0.683 um/px float32 TIFFs with independent +/-10%
+      magnification jitter, random chirality flip, uniform continuous rotation in [0, 360)
+      deg, isotropic pre-filter and subtle additive dither) acquired at section `z` and
+      centered strictly inside one 3D crystal grain whose identity across `z - 5` and `z` is
+      verified directly from raw EBSD Bunge Euler angles (< 3.5 deg cubic disorientation,
+      >= 5.0 um interior radius in both sections).
+  All images are stored as metadata-stripped lossless PNG files.

@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-ebsd-graintrack-001"
+version = "0.1.0"
+description = "Cross-modally match and track 16 shuffled high-resolution SEM Backscattered Electron (BSE) micrographs of laser-powder-bed-fusion Inconel 625 superalloy taken 9.0 um (5 physical serial-polishing slices) deeper in 3D against 16 shuffled reference Electron Backscatter Diffraction (EBSD IPF-Z) crystallographic orientation maps, identifying the exact 3D crystal grain (ebsd_id and labeled grain ID G01..G24) centered in each SEM-BSE field of view."
+keywords = ["vle", "materials-science", "metallurgy", "additive-manufacturing", "nist-ambench", "sem-bse", "ebsd", "serial-sectioning", "grain-tracking", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "nist-pdr"
+source_id = "doi:10.18434/mds2-2765 (AM Bench 2022 IN625 3D Microstructure Reconstructions, 16 disjoint 3D subvolumes across z=96..188)"
+source_license = "Public Domain (US Government Work / NIST Open Data)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 48
+image_resolution = "512x512"
+reward_rule = "Binary 1 iff all 16 SEM-BSE micrographs (bse_01..bse_16) form an exact 1-to-1 bijection onto ebsd_01..ebsd_16 AND every predicted 3D crystal grain label (G01..G24) matches the exact crystallographic ground truth verified across both serial sections (< 3.5 deg cubic disorientation); otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
