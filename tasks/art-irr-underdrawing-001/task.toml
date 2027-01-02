@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-irr-underdrawing-001"
+version = "0.2.0"
+description = "Register 20 anonymized circular near-infrared reflectography (IRR, 900-1700 nm) underdrawing detail captures to their source visible-light RGB painting panels under unknown panel identity, translation, magnification, in-plane rotation, and lateral mirroring."
+keywords = ["vle", "superhuman-vision", "art-conservation", "multispectral", "infrared-reflectography", "underdrawing", "cross-modal-registration", "D10", "art"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "wikimedia"
+source_id = "Metropolitan Museum of Art Open Access CC0 RGB/IRR conservation pairs (DP224123/KochIRRnocap, DP348637/02_Barye_TR_90_2015_Tiger_IRR_FINAL, DP235224/metdeBles_1976_1001_1_IRR, DP375107/LC-2015_146_IRR_FINAL)"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 26
+image_resolution = "1024x246-725 panels; 192x192 circular IRR queries"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 20 of 20 IRR queries match exact panel, exact mirrored boolean, center Euclidean error <= 10.0 px, circular rotation error <= 4.0 deg, and scale error <= 0.08"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

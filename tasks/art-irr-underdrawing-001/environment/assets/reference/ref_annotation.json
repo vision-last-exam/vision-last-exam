@@ -1,0 +1,18 @@
+{
+  "ref_01.png": {
+    "panel": "panel_01.png",
+    "center_x": 640.0,
+    "center_y": 325.0,
+    "rotation_deg": 35.0,
+    "scale": 1.35,
+    "mirrored": false
+  },
+  "ref_02.png": {
+    "panel": "panel_02.png",
+    "center_x": 665.0,
+    "center_y": 500.0,
+    "rotation_deg": 142.0,
+    "scale": 1.5,
+    "mirrored": true
+  }
+}
