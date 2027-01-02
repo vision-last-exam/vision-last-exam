@@ -1,0 +1,14 @@
+Third-Party Media Attribution and License Notice
+
+Source Dataset: PigBench / PigTrack (jonaden/pig-detection-and-tracking on Hugging Face)
+URL: https://huggingface.co/datasets/jonaden/pig-detection-and-tracking
+Reference: Computers and Electronics in Agriculture (2025), DOI: 10.1016/j.compag.2025.111264
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Modifications for VLE task bio-swine-pen-track-001:
+- Selected two disjoint rail-free, unmarked overhead barn sequences (pigtrack0070 daytime RGB and
+  pigtrack0017 nighttime monochrome infrared) with zero severe pile-up occlusions.
+- Cropped the 28 px top timestamp strip on pigtrack0017, trimmed 5 initial frames on pigtrack0070 for
+  clean frame-0 torso separation, resized to 800 px width, re-encoded as silent H.264 MP4 with all
+  metadata removed, and randomly shuffled start/end marker IDs.

@@ -1,0 +1,103 @@
+{
+  "provider": "codex",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "elapsed_sec": 877.38,
+  "turns": 45,
+  "usage_totals": {
+    "input_tokens": 1597380,
+    "output_tokens": 10931,
+    "reasoning_tokens": 2303
+  },
+  "airgapped": true,
+  "network_mode": "none",
+  "web_search": 0,
+  "has_answer_json": true,
+  "evaluation": {
+    "task": "vle/bio-swine-pen-track-001",
+    "valid_format": true,
+    "is_bijection": true,
+    "reward": 0,
+    "passed": false,
+    "correct": 15,
+    "total": 30,
+    "continuous_score": 0.5,
+    "clips": {
+      "clip_a": {
+        "bijection": true,
+        "correct": 9,
+        "total": 17,
+        "wrong": {
+          "S04": {
+            "pred": "E05",
+            "gt": "E07"
+          },
+          "S05": {
+            "pred": "E16",
+            "gt": "E13"
+          },
+          "S07": {
+            "pred": "E08",
+            "gt": "E15"
+          },
+          "S08": {
+            "pred": "E13",
+            "gt": "E03"
+          },
+          "S09": {
+            "pred": "E15",
+            "gt": "E06"
+          },
+          "S11": {
+            "pred": "E06",
+            "gt": "E05"
+          },
+          "S12": {
+            "pred": "E03",
+            "gt": "E16"
+          },
+          "S13": {
+            "pred": "E07",
+            "gt": "E08"
+          }
+        }
+      },
+      "clip_b": {
+        "bijection": true,
+        "correct": 6,
+        "total": 13,
+        "wrong": {
+          "S02": {
+            "pred": "E04",
+            "gt": "E09"
+          },
+          "S03": {
+            "pred": "E09",
+            "gt": "E06"
+          },
+          "S07": {
+            "pred": "E08",
+            "gt": "E05"
+          },
+          "S09": {
+            "pred": "E05",
+            "gt": "E03"
+          },
+          "S10": {
+            "pred": "E06",
+            "gt": "E02"
+          },
+          "S11": {
+            "pred": "E02",
+            "gt": "E08"
+          },
+          "S12": {
+            "pred": "E03",
+            "gt": "E04"
+          }
+        }
+      }
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-swine-pen-track-001"
+version = "0.1.0"
+description = "Track persistent start-to-end identities of 30 visually unmarked pigs across active pen crossings in daytime RGB and nighttime monochrome infrared overhead barn videos"
+keywords = ["vle", "vision", "multi-object-tracking", "identity-persistence", "livestock", "swine", "agriculture"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "jonaden/pig-detection-and-tracking"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "800x500"
+video_fps = 10
+video_duration_sec = 91
+reward_rule = "All 30 start-to-end swine identities across clip_a (17 pigs) and clip_b (13 pigs) must form complete 1-to-1 bijections matching ground truth exactly."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
