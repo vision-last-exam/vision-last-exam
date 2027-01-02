@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/art-ceramic-rollout-001"
+version = "0.1.0"
+description = "Cross-modally match 12 shuffled 3D oblique museum studio photographs of same-family Pre-Columbian Paracas incised globular bridge-spout and double-spout ceramic bottles to their 12 shuffled albedo-free, silhouette-free 360-degree cylindrical geometric surface-relief rollouts, and recover each camera's exact central viewing meridian azimuth on the unwrapped rollout within +/-15.0 degrees."
+keywords = ["vle", "archaeology", "ceramics", "pre-columbian", "rollout", "surface-relief", "3d-to-2d", "cross-modal", "heritage", "photogrammetry", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D10 Arts & Media"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "The Precolumbian Museum Open-Access Pre-Columbian Art Collection (DOI 10.5281/zenodo.25389432, https://precolumbian.com/open-access.html)"
+source_license = "CC0 1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 24
+image_resolution = "960x320"
+reward_rule = "Binary 1 iff all 12 oblique museum Paracas ceramic vessel views (vessel_01..vessel_12) form an exact 1-to-1 bijection onto the 12 albedo-free 360-degree geometric surface-relief rollouts (rollout_01..rollout_12) and every predicted camera central meridian azimuth_deg in [0, 360) is within <= 15.0 deg circular error (inclusive) of ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
