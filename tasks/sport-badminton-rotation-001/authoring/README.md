@@ -1,0 +1,1 @@
+This package is a controlled, deterministic render for review. The generator and ground-truth derivation are stored outside environment/assets during authoring. No faces, audio or external data are present. This Draft was prepared with OpenAI Codex and requires human review of the physical protocol and tolerances before promotion.

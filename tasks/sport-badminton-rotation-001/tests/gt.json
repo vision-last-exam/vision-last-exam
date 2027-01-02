@@ -1,0 +1,76 @@
+{
+  "passes": {
+    "01": {
+      "direction": "down",
+      "frame": 21,
+      "spin_rps": 2.94,
+      "speed_px_s": 96.0
+    },
+    "02": {
+      "direction": "up",
+      "frame": 12,
+      "spin_rps": 3.41,
+      "speed_px_s": 90.0
+    },
+    "03": {
+      "direction": "down",
+      "frame": 15,
+      "spin_rps": 3.92,
+      "speed_px_s": 96.0
+    },
+    "04": {
+      "direction": "down",
+      "frame": 12,
+      "spin_rps": 3.67,
+      "speed_px_s": 90.0
+    },
+    "05": {
+      "direction": "up",
+      "frame": 8,
+      "spin_rps": 4.2,
+      "speed_px_s": 96.0
+    },
+    "06": {
+      "direction": "down",
+      "frame": 18,
+      "spin_rps": 3.36,
+      "speed_px_s": 90.0
+    },
+    "07": {
+      "direction": "down",
+      "frame": 15,
+      "spin_rps": 3.19,
+      "speed_px_s": 96.0
+    },
+    "08": {
+      "direction": "up",
+      "frame": 18,
+      "spin_rps": 3.67,
+      "speed_px_s": 90.0
+    },
+    "09": {
+      "direction": "down",
+      "frame": 21,
+      "spin_rps": 4.2,
+      "speed_px_s": 96.0
+    },
+    "10": {
+      "direction": "down",
+      "frame": 18,
+      "spin_rps": 3.92,
+      "speed_px_s": 90.0
+    },
+    "11": {
+      "direction": "up",
+      "frame": 15,
+      "spin_rps": 3.15,
+      "speed_px_s": 96.0
+    },
+    "12": {
+      "direction": "down",
+      "frame": 12,
+      "spin_rps": 3.64,
+      "speed_px_s": 90.0
+    }
+  }
+}
