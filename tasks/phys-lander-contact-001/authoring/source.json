@@ -1,0 +1,91 @@
+{
+  "base_url": "https://data.darts.isas.jaxa.jp/pub/pds4/data/hyb2/hyb2_onc/data_calibrated/proximity/20181003/",
+  "bundle": "10.17597/isas.darts/hyb2-00200",
+  "frames": [
+    {
+      "product": "hyb2_onc_20181003_015940_w1f_l2c",
+      "fit_sha256": "8d5de4a2920e2ed98ffe317c2da1c6721fa5e922b96c039b74311cc342ee0be1",
+      "xml_sha256": "126fcf58c24dcfdd98d16a20ad92471e94fdccf03db60fa37c6cead782c77d01"
+    },
+    {
+      "product": "hyb2_onc_20181003_020012_w1f_l2c",
+      "fit_sha256": "81086837f96563af53cba9e98769ef638561ffa1ddb243453447c56a0c8df0d0",
+      "xml_sha256": "4e52205f6208f8a0b997aa2db27cb26b938965a37f908967286eb11c83a64850"
+    },
+    {
+      "product": "hyb2_onc_20181003_020044_w1f_l2c",
+      "fit_sha256": "0304cc3dc1b064543120a40be5ed3c5280746cd1cead59cf0481a2a58e6c9e2a",
+      "xml_sha256": "c1fb3792bce16afc83af90ef5c5cdf76a07de544a328dc04689335a5131906bf"
+    },
+    {
+      "product": "hyb2_onc_20181003_020116_w1f_l2c",
+      "fit_sha256": "57ac26a79509f9b4124adfa38f565c82df3374b3a36b726a5f30ace8200e8782",
+      "xml_sha256": "860659c052207f75ac834c6ca3d19cd79ff024c5a372eea88c8162e5ad10d6bd"
+    },
+    {
+      "product": "hyb2_onc_20181003_020148_w1f_l2c",
+      "fit_sha256": "edb4a93243f5076b9e6329486f1b6492f785ba0bd0b2b9abdbdcd3c0433ae3fd",
+      "xml_sha256": "53b2421a4de6c49d6af1d90237de8e69fa37b0b58f93cc6abd52ccbccbc34a36"
+    },
+    {
+      "product": "hyb2_onc_20181003_020220_w1f_l2c",
+      "fit_sha256": "20a1582982f43112d336302b62d5640638e9e90806e0e096341b426eb78715b5",
+      "xml_sha256": "10ee2c21e0803e45a582c54234d91ef3a89f81e492397bbb151c425eb4ae96a6"
+    },
+    {
+      "product": "hyb2_onc_20181003_020252_w1f_l2c",
+      "fit_sha256": "111ac49e46c8d08416badf5ac70ef22f90fa920e90ca3ca303d0e3dcab8bf37c",
+      "xml_sha256": "f1d925aeea03a1cb6f97e242e5cbb294b9fc760a9cf9ae237df5f7bea5ca65fa"
+    },
+    {
+      "product": "hyb2_onc_20181003_020324_w1f_l2c",
+      "fit_sha256": "e71febd81a8c12b484e643f301621a5aff224ac21e395a1dc0b84971718ac477",
+      "xml_sha256": "7fc4782a08da1fd3199617d409713510cebef7d621e3780ff3be161fdaa3ef72"
+    },
+    {
+      "product": "hyb2_onc_20181003_020356_w1f_l2c",
+      "fit_sha256": "2f8219989616e619e2eb183f680265d51e780956ddbe22fe01e6832fa52c911e",
+      "xml_sha256": "8985bdc317ead3f0db6f8347005674910b95f222d3265e56c9c6ddaeadb29210"
+    },
+    {
+      "product": "hyb2_onc_20181003_020428_w1f_l2c",
+      "fit_sha256": "1ada4b3c7a1469b6f28e2c9391f81fa4077558a383a8762f58d47019d69cb38b",
+      "xml_sha256": "909e8bca5c26dab9f518e838da9efdad84a53ca471a47b35da18398ce3b1b7b4"
+    },
+    {
+      "product": "hyb2_onc_20181003_020500_w1f_l2c",
+      "fit_sha256": "dcaa8fb001d9dc6fef6839d9013a523332410a52c90bb4b61db06e19dbd8279e",
+      "xml_sha256": "beb3d9ccd3d15ed44da8ea095b008baa7c6a9b965d9ab589727c9d78dd6e9e6c"
+    },
+    {
+      "product": "hyb2_onc_20181003_020532_w1f_l2c",
+      "fit_sha256": "fee684c3690354481b34ebc3bacfb74cb6c3cad63dbf3bafecf18206d3c4a99a",
+      "xml_sha256": "4aeccf5ab1025b8a16410baee99835fae1123c37066505b88b8d87788801f109"
+    },
+    {
+      "product": "hyb2_onc_20181003_020604_w1f_l2c",
+      "fit_sha256": "04574da24ca564ade5487ee57e95cdfafbf60d790570bc95f8a419f12a4afaae",
+      "xml_sha256": "8216968144da156229e74c3537c3e2de373c7d43a848abe504bb7d6742d4191a"
+    },
+    {
+      "product": "hyb2_onc_20181003_020636_w1f_l2c",
+      "fit_sha256": "ba8804c1acb4ab8a4f156b5ba671f26850f66c555f2280286c757c2b7fb10d49",
+      "xml_sha256": "081d7c268f172b2feb6f79fbc07e9dd5af33767eb237efa91502aa4ba843c6d8"
+    },
+    {
+      "product": "hyb2_onc_20181003_020708_w1f_l2c",
+      "fit_sha256": "2d32e9b2165d4a7d453a7d960c55fc6ab818f1a3d3382408c93ecd3370e770b3",
+      "xml_sha256": "d7edf875e8a3c73ec1a31bdd7cd58157f8a2b33f322731e2cc2d9a6086e554fb"
+    },
+    {
+      "product": "hyb2_onc_20181003_020740_w1f_l2c",
+      "fit_sha256": "187dc4dd8eb15103dabe5d98198f6cc3b78ebe0614a66e30736aab08626ef56c",
+      "xml_sha256": "d96d9e69dc9a83e6fb2f6beacccd147896edb4a0d006591b434410ef294f6499"
+    },
+    {
+      "product": "hyb2_onc_20181003_020812_w1f_l2c",
+      "fit_sha256": "12495e893b967423fdf37e9c585d1c32543dfe4c39db2dfc72bb84b04c57e967",
+      "xml_sha256": "60832cbbdc34c3e76e553564187d4a607a2925a4dd167ff9bbe9488c200f4f74"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Images
+Seiji Sugita et al. (2022), Hayabusa2 Optical Navigation Camera (ONC) Bundle.
+Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency.
+https://doi.org/10.17597/isas.darts/hyb2-00200
+Credit to JAXA, ISAS and the Hayabusa2 ONC team.
+Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+The bundle lists CC BY 4.0 in the rights list at
+https://api.datacite.org/dois/10.17597/isas.darts/hyb2-00200
+
+The 17 W1 full-frame L2C observations were rotated, cropped with one sensor
+window and converted to grayscale PNG with a shared stretch. No composite
+frames or additional motion. Product names, hashes and direct archive path
+are in authoring/source.json.
+
+Timing data
+F. Scholten et al. (2019), The descent and bouncing path of the Hayabusa2
+lander MASCOT at asteroid (162173) Ryugu. Astronomy & Astrophysics 632, L3.
+https://doi.org/10.1051/0004-6361/201936757
+The key uses reported event times and durations. No figures are reproduced.
