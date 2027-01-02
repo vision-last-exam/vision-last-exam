@@ -1,0 +1,69 @@
+{
+  "bundles": [
+    {
+      "slices": [
+        "slice_01.png",
+        "slice_02.png",
+        "slice_06.png",
+        "slice_13.png"
+      ],
+      "dihedral_deg": {
+        "slice_01.png__slice_02.png": 34.3102,
+        "slice_01.png__slice_06.png": 59.8755,
+        "slice_01.png__slice_13.png": 77.7346,
+        "slice_02.png__slice_06.png": 57.9735,
+        "slice_02.png__slice_13.png": 97.8519,
+        "slice_06.png__slice_13.png": 133.1258
+      }
+    },
+    {
+      "slices": [
+        "slice_03.png",
+        "slice_04.png",
+        "slice_08.png",
+        "slice_16.png"
+      ],
+      "dihedral_deg": {
+        "slice_03.png__slice_04.png": 88.4538,
+        "slice_03.png__slice_08.png": 103.9672,
+        "slice_03.png__slice_16.png": 54.4992,
+        "slice_04.png__slice_08.png": 98.2494,
+        "slice_04.png__slice_16.png": 77.9946,
+        "slice_08.png__slice_16.png": 53.5986
+      }
+    },
+    {
+      "slices": [
+        "slice_05.png",
+        "slice_07.png",
+        "slice_09.png",
+        "slice_12.png"
+      ],
+      "dihedral_deg": {
+        "slice_05.png__slice_07.png": 102.5816,
+        "slice_05.png__slice_09.png": 60.5755,
+        "slice_05.png__slice_12.png": 86.7135,
+        "slice_07.png__slice_09.png": 86.4153,
+        "slice_07.png__slice_12.png": 62.0551,
+        "slice_09.png__slice_12.png": 128.8433
+      }
+    },
+    {
+      "slices": [
+        "slice_10.png",
+        "slice_11.png",
+        "slice_14.png",
+        "slice_15.png"
+      ],
+      "dihedral_deg": {
+        "slice_10.png__slice_11.png": 110.2868,
+        "slice_10.png__slice_14.png": 87.537,
+        "slice_10.png__slice_15.png": 118.9103,
+        "slice_11.png__slice_14.png": 33.1931,
+        "slice_11.png__slice_15.png": 85.8804,
+        "slice_14.png__slice_15.png": 75.5981
+      }
+    }
+  ],
+  "tolerance_deg": 5.0
+}

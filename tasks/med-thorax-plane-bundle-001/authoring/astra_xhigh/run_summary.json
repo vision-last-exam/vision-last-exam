@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.3-astra",
+  "agent_harness": "codex",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "disable_web_search": true,
+  "authoring_excluded": true,
+  "web_search_calls": 0,
+  "started_at": "2026-12-31T00:14:43.526891+08:00",
+  "finished_at": "2026-12-31T01:44:58.068760+08:00",
+  "duration_sec": 5414,
+  "exception_info": "AgentTimeoutError",
+  "valid_submission": false,
+  "submission_error": "missing file: /workspace/answer.json",
+  "command_executions": 69,
+  "saved_agent_images": 28,
+  "usage": {
+    "input_tokens": 35123833,
+    "cached_input_tokens": 34679478,
+    "output_tokens": 171832,
+    "cost_usd": 24.2999
+  },
+  "reward": 0,
+  "bundles_exact": "0/4",
+  "co_bundle_pairs_correct": "0/24",
+  "pairs_within_tol": "0/24",
+  "intermediate_hypotheses_note": "Inspected 74 distinct 4-slice hypotheses including 2/4 true bundles ([1,2,6,13] and [5,7,9,12]), never discovered [3,4,8,16] or [10,11,14,15], repeatedly locked onto decoy [1,2,11,13], and collapsed during direct SO(3) differential_evolution optimization without emitting answer.json before timeout."
+}

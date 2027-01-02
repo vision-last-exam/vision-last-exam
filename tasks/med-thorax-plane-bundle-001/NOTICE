@@ -1,0 +1,34 @@
+Third-Party Dataset Attribution
+===============================
+
+Task: med-thorax-plane-bundle-001 (Vision's Last Exam)
+
+Source dataset:
+  TotalSegmentator CT Dataset (Version 2.0.1)
+  Authors: Jakob Wasserthal, Hanns-Christian Breit, Manfred T. Meyer, Maurice Pradella,
+           Daniel Hinck, Alexander W. Sauter, Tobias Heye, Daniel T. Boll, Joshy Cyriac,
+           Shan Yang, Michael Bach, Martin Segeroth
+  Paper:   Wasserthal et al. (2023), "TotalSegmentator: Robust Segmentation of 104 Anatomic
+           Structures in CT Images", Radiology: Artificial Intelligence, 5(5), e230024.
+  DOI:     https://doi.org/10.5281/zenodo.10047292
+  License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+           https://creativecommons.org/licenses/by/4.0/
+
+Mirror used for individual-file download:
+  Hugging Face: MedOtter/totalsegmentator-vertebrae (CC-BY-4.0, unaltered NIfTI volumes)
+  Cohort metadata: YongchengYAO/TotalSegmentator-CT-Lite (meta.csv, CC-BY-4.0)
+
+Selected volumes (strictly pre-registered: first 4 ascending split=="test" cases with
+study_type=="ct thorax-abdomen-pelvis" present in the mirror):
+  s0029, s0040, s0440, s0543
+
+Modifications made for this task:
+  - Detached CT scanner tables outside the largest 3D body connected component (> -380 HU)
+    were replaced with air (-1000 HU).
+  - Four double-oblique 2D cross-sectional slices (224x224, isotropic 1.5 mm/px, circular
+    reconstructed FOV radius 108 px, trilinearly sampled from the native CT volume without
+    mirroring) were generated per patient near the objective lung-maximum thorax centroid.
+  - Each patient's 4 slices were linearly mapped and clipped to 8-bit grayscale using four
+    clinical Hounsfield windows ([-160, 240], [-400, 600], [-300, 1100], [-1000, 400] HU),
+    one window per slice, with slices shuffled into slice_01.png .. slice_16.png.
+  - All PNG metadata chunks were stripped.
