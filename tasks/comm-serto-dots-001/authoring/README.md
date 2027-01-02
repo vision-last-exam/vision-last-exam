@@ -1,0 +1,3 @@
+Set SERTO to a folder containing page.zip and the two specified original JPEGs from images.zip. This is the first full verso-to-recto transition following the opening genealogy page. Read the main text through the catchword transition, omitting the repeated cue and all marginal text. On a.png the main body ends near row 1835, and on b.png it begins near row 360. Compare homologous letter groups and the grammatical context of their points. The archive convention retains syame and functional combining dots above and below, not qushshaya or rukkakha. The published transcriptions were corrected by humans after automatic recognition. None of the included lines bears an unclear tag. The oracle replays the normalized archival stream.
+
+https://zenodo.org/records/14714089

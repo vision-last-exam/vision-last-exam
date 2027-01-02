@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-serto-dots-001"
+version = "1.0.0"
+description = "Recover grammatical pointing across a catchword in a Syriac gospel codex"
+keywords = ["vle", "comm", "D11", "Syriac manuscript pointing"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "ÖNB Cod. Syr. 1, scans 0003 and 0004, DOI 10.5281/zenodo.14714089"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 2
+image_resolution = "1969x2365, 1998x2385"
+reward_rule = "Return one uppercase string containing only S, U and D, without separators. Only exact agreement with the diplomatic mark sequence scores 1."
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
