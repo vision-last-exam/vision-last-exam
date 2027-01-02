@@ -1,0 +1,13 @@
+stop_01 local peak 2.1 m from survey, best on map 203 m away, share of map scoring above local peak 0.031%
+stop_02 local peak 7.4 m from survey, best on map 205 m away, share of map scoring above local peak 0.678%
+stop_03 local peak 1.0 m from survey, best on map 159 m away, share of map scoring above local peak 0.047%
+stop_04 local peak 1.0 m from survey, best on map 246 m away, share of map scoring above local peak 0.361%
+stop_05 local peak 0.7 m from survey, best on map 177 m away, share of map scoring above local peak 0.004%
+stop_06 local peak 1.1 m from survey, best on map 205 m away, share of map scoring above local peak 0.007%
+stop_07 local peak 4.1 m from survey, best on map 112 m away, share of map scoring above local peak 0.600%
+stop_08 local peak 1.8 m from survey, best on map 2 m away, share of map scoring above local peak 0.000%
+stop_09 local peak 2.5 m from survey, best on map 299 m away, share of map scoring above local peak 0.149%
+stop_10 local peak 0.7 m from survey, best on map 321 m away, share of map scoring above local peak 0.131%
+stop_11 local peak 1.0 m from survey, best on map 191 m away, share of map scoring above local peak 0.028%
+stop_12 local peak 1.1 m from survey, best on map 227 m away, share of map scoring above local peak 0.087%
+plain correlation places 1 of 12
