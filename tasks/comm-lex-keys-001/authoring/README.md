@@ -1,0 +1,3 @@
+Set LEXZIP to Wien_ONB_Cod_2160_version2.zip. The scans are 0323 through 0326 inclusive, from the first numbered heading to the end of the table. Isolate the red numerals in the column gutters and use the adjacent dark captions to separate entries from continuations. Read the short vertical strokes, including raised strokes. The first isolated unit is encoded as lower-case l. An isolated initial unit is a single I, not the tall letter L used for fifty. No sequence corrections are applied. The reference is the exception set of nonunique literal labels and the solution replays that lookup.
+
+https://zenodo.org/records/7537204

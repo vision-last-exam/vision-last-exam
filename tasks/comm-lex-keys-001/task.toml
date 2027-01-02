@@ -1,0 +1,33 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace/answer.json", destination="answer.json"}]
+[task]
+name = "vle/comm-lex-keys-001"
+version = "1.0.0"
+description = "Identify the nonunique rubric keys in the Lex Dei manuscript table of contents"
+keywords = ["vle", "comm", "D11", "legal palaeography"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "Vienna Cod. 2160, HTR Winter School version 2, DOI 10.5281/zenodo.7537204"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 4
+image_resolution = "5166x6574, 5166x6604, 5166x6695"
+reward_rule = "Use a list of distinct uppercase Roman numeral strings built from I, V, X, L and C. Include exactly the labels used by more than one entry in the archival reading. Order does not matter."
+[agent]
+timeout_sec = 7200
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
