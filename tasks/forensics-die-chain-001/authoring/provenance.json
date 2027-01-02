@@ -1,0 +1,2094 @@
+{
+  "is_synthetic": false,
+  "accessed": "2027-01-01 Asia/Shanghai",
+  "issue": "RRC 361/1c, P. Crepusius, Rome, silver denarius, 82 BCE. Laureate head, possibly Apollo. Horseman with spear, P·CREPVSI. Field control symbols and numerals vary within the issue.",
+  "ground_truth_citation": {
+    "project": "https://numismatics.org/rrdp/",
+    "study": "Richard Schaefer, Roman Republican Die Project, American Numismatic Society. Published scholarly die attributions. Individual external peer review is unverified.",
+    "type": "https://numismatics.org/crro/id/rrc-361.1c",
+    "publication": "https://github.com/AmericanNumismaticSociety/migration_scripts/blob/master/rrdp/publication-workflow/generate-annotations.php",
+    "table": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR7jfpBFfSzCLTTXLNCjU0p49GLFUMxbgrb1I5daS0uUjSFrBeM3SjHLUOTYE3NGd7ugMpi29qzu8cn/pub?gid=1931963948&single=true&output=csv",
+    "table_sha256": "95727950682b12ee56fbb521e5d61e50909c386b5ac5e815bc50451c803d6020",
+    "die_prefix": "https://numismatics.org/rrdp/id/",
+    "editor": "http://nomisma.org/editor/rschaefer",
+    "verification": "All 104 assignments from the frozen publication CSV, checked by record ID and URI."
+  },
+  "license": {
+    "ANS": "Public Domain Mark 1.0 for images, record-specific XML. Catalog metadata ODbL.",
+    "NNC": "DNB freely permits the photographs of these ancient public domain coins. No CC0 designation claimed. Database terms separately address database reuse.",
+    "NNC_policy": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+    "NNC_policy_sha256": "7a0311dde378dc3a45c575c0ece2573758415247dfc45aa2b184047e4eb3e14a"
+  },
+  "processing": "OpenCV 4.10.0 grayscale. Center of minimum enclosing circle of largest external contour below 229. Square width floor(0.5 * diameter), no offset, bicubic CCW rotation then area resize to 464. Inside radius 230 about 231.5 map percentiles 0.2 and 99.8 linearly to 1 and 254, round and clip. Zero elsewhere. PNG compression 0.",
+  "upstream_sources": {
+    "q": {
+      "collection": "NNC",
+      "accession": "RO-00801",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00801",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "0271dc7e",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.205",
+      "reverse_die": "rrc-361.1.r.218",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00801a.jpg",
+          "center_xy": [
+            1491.1326904296875,
+            1438.4222412109375
+          ],
+          "width": 1479,
+          "ccw_degrees": 215.7714254754573,
+          "low": 34.0,
+          "high": 241.60999999998603,
+          "output_sha256": "d364e8c19217f549832755f6c77e0259638f2404924a38d40b8a414bcbda7e90"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00801b.jpg",
+          "center_xy": [
+            1423.0,
+            1457.5
+          ],
+          "width": 1476,
+          "ccw_degrees": 76.8325026421815,
+          "low": 28.0,
+          "high": 254.0,
+          "output_sha256": "32512c3b66cc899c5807ce2dcbb6707bddfa9eebc306f69a4b8d5093f6e2213b"
+        }
+      }
+    },
+    "c01": {
+      "collection": "ANS",
+      "accession": "1941.131.164",
+      "uri": "http://numismatics.org/collection/1941.131.164",
+      "rights_record": "https://numismatics.org/collection/1941.131.164.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "3c81aec6",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.10",
+      "reverse_die": "rrc-361.1.r.36",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1941/1941.131.164.obv.noscale.jpg",
+          "center_xy": [
+            868.5590209960938,
+            885.561279296875
+          ],
+          "width": 818,
+          "ccw_degrees": 115.81549561455473,
+          "low": 12.0,
+          "high": 197.0,
+          "output_sha256": "8749bbb94b84ee1da4f6e4aea9cb3d7646fabfc17d5edbacd64a4e3823e2a2db"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1941/1941.131.164.rev.noscale.jpg",
+          "center_xy": [
+            880.5965576171875,
+            870.602783203125
+          ],
+          "width": 815,
+          "ccw_degrees": 54.354831177285966,
+          "low": 12.0,
+          "high": 206.0,
+          "output_sha256": "096a158c7938c96efe4b07c78b1b97df040067b6ff793e745d9e4bc92f9342f1"
+        }
+      },
+      "rights_record_sha256": "3c88d4d83d8d29c16e8fda929825b55ec646f15833a537fb115fc29b9e51f243"
+    },
+    "c02": {
+      "collection": "ANS",
+      "accession": "1981.165.25",
+      "uri": "http://numismatics.org/collection/1981.165.25",
+      "rights_record": "https://numismatics.org/collection/1981.165.25.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "80f6af65",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.161",
+      "reverse_die": "rrc-361.1.r.163",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.25.obv.noscale.jpg",
+          "center_xy": [
+            967.032958984375,
+            939.9993286132812
+          ],
+          "width": 798,
+          "ccw_degrees": 43.76002969948582,
+          "low": 39.0,
+          "high": 223.0,
+          "output_sha256": "90242901f7a6b4a42b4fc42abb58e2d4b3d731a5ce932db567a34a11f4a76c5c"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.25.rev.noscale.jpg",
+          "center_xy": [
+            938.70166015625,
+            936.9354248046875
+          ],
+          "width": 799,
+          "ccw_degrees": 21.114862470535464,
+          "low": 54.0,
+          "high": 227.0,
+          "output_sha256": "38f9bc7275486ac23726aeddb01493ae51cfadde1b8c44e644f90057ecd2eadf"
+        }
+      },
+      "rights_record_sha256": "f328f15d0c996951ac0ed27e793b2fde5883af665aeb9c3d2636f14593845237"
+    },
+    "c03": {
+      "collection": "ANS",
+      "accession": "1981.165.10",
+      "uri": "http://numismatics.org/collection/1981.165.10",
+      "rights_record": "https://numismatics.org/collection/1981.165.10.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "36fd126d",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.361",
+      "reverse_die": "rrc-361.1.r.365",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.10.obv.noscale.jpg",
+          "center_xy": [
+            978.1426391601562,
+            973.9708251953125
+          ],
+          "width": 787,
+          "ccw_degrees": 103.45850630529002,
+          "low": 37.0,
+          "high": 233.0,
+          "output_sha256": "fb2f5933eb304aeee365f41af71dc00bfdca619aee69c03cc78608e866640b26"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.10.rev.noscale.jpg",
+          "center_xy": [
+            969.4627685546875,
+            1007.0205688476562
+          ],
+          "width": 786,
+          "ccw_degrees": 249.9166676460205,
+          "low": 40.0,
+          "high": 230.0,
+          "output_sha256": "f33b98916f885e3892f93f77a58a3909b38e5abce168c41d68547a0ab1a8da8e"
+        }
+      },
+      "rights_record_sha256": "b46423c22e8e85fdf952ba49395fcd9fdbdc25b0dcb8df03d6bdbe8713298e71"
+    },
+    "c04": {
+      "collection": "ANS",
+      "accession": "1981.165.2",
+      "uri": "http://numismatics.org/collection/1981.165.2",
+      "rights_record": "https://numismatics.org/collection/1981.165.2.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "5962ad59",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.202",
+      "reverse_die": "rrc-361.1.r.218",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.2.obv.noscale.jpg",
+          "center_xy": [
+            978.7631225585938,
+            954.0308837890625
+          ],
+          "width": 845,
+          "ccw_degrees": 94.92638663162421,
+          "low": 32.0,
+          "high": 227.0,
+          "output_sha256": "05c923e2e1c15373bdd5c4764eec54611bc88bd60e1fa304c69535f41052af60"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.2.rev.noscale.jpg",
+          "center_xy": [
+            986.0870971679688,
+            968.73193359375
+          ],
+          "width": 847,
+          "ccw_degrees": 333.0845232704633,
+          "low": 33.0,
+          "high": 240.0,
+          "output_sha256": "cd06f39b2cff97aa834237b40ef824f165b43e6ddf7535a0d072fb834a534d1d"
+        }
+      },
+      "rights_record_sha256": "ca032c637605d9b0fe01887adfa2bdc613320bb1590a9c82265683921dc4c2b4"
+    },
+    "c05": {
+      "collection": "ANS",
+      "accession": "1944.100.1014",
+      "uri": "http://numismatics.org/collection/1944.100.1014",
+      "rights_record": "https://numismatics.org/collection/1944.100.1014.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "64dd46ca",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.260",
+      "reverse_die": "rrc-361.1.r.301",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1014.obv.noscale.jpg",
+          "center_xy": [
+            970.4796142578125,
+            963.802734375
+          ],
+          "width": 782,
+          "ccw_degrees": 167.345058453301,
+          "low": 22.0,
+          "high": 226.0,
+          "output_sha256": "b64c4cefd35a4e86500dc870f9567bdde836c902cc9a41cf5835a045f1e73f40"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1014.rev.noscale.jpg",
+          "center_xy": [
+            990.3653564453125,
+            992.4921264648438
+          ],
+          "width": 780,
+          "ccw_degrees": 56.3294665784119,
+          "low": 21.0,
+          "high": 213.60999999998603,
+          "output_sha256": "60ed7c44fbfca333b2393743db11a0046de8f24b324d21109fcc8f9225060386"
+        }
+      },
+      "rights_record_sha256": "fb6205b58ffd276b22407b5532f68e5f77635517d527f4975b9ae323e80c5674"
+    },
+    "c06": {
+      "collection": "ANS",
+      "accession": "1986.161.66",
+      "uri": "http://numismatics.org/collection/1986.161.66",
+      "rights_record": "https://numismatics.org/collection/1986.161.66.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "95ef92bd",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.98",
+      "reverse_die": "rrc-361.1.r.122",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1986/1986.161.66.obv.noscale.jpg",
+          "center_xy": [
+            889.9518432617188,
+            869.1697387695312
+          ],
+          "width": 795,
+          "ccw_degrees": 135.59599569838676,
+          "low": 15.0,
+          "high": 215.0,
+          "output_sha256": "0a5df77460ebe7ee85a17da8fd62c9f19d107b54edb0bccfc576f38cff387740"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1986/1986.161.66.rev.noscale.jpg",
+          "center_xy": [
+            913.1683349609375,
+            898.4193115234375
+          ],
+          "width": 795,
+          "ccw_degrees": 28.76771912087498,
+          "low": 51.0,
+          "high": 217.0,
+          "output_sha256": "c4f8b81f93445782710f677ccb44238919d5507f19f9dc39c62fe23178879287"
+        }
+      },
+      "rights_record_sha256": "67605070080c01a4cf96d0962d7cd33a742c55e4c32a936596fb320b67a4da76"
+    },
+    "c07": {
+      "collection": "ANS",
+      "accession": "1995.11.6",
+      "uri": "http://numismatics.org/collection/1995.11.6",
+      "rights_record": "https://numismatics.org/collection/1995.11.6.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "0ab98bf3",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.246",
+      "reverse_die": "rrc-361.1.r.249",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1995/1995.11.6.obv.noscale.jpg",
+          "center_xy": [
+            239.0,
+            222.5
+          ],
+          "width": 217,
+          "ccw_degrees": 279.4829575790277,
+          "low": 48.0,
+          "high": 255.0,
+          "output_sha256": "ad59b0c5b6d02402c339ce72ad34a72dca186c709c6e7e75dc5b0dcfed28a9ac"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1995/1995.11.6.rev.noscale.jpg",
+          "center_xy": [
+            242.5,
+            240.5
+          ],
+          "width": 216,
+          "ccw_degrees": 55.35823018945225,
+          "low": 66.0,
+          "high": 255.0,
+          "output_sha256": "f1b3a0be49f977a29b5ec76833a284ea22789ef0dd41b0fa8627152f22515208"
+        }
+      },
+      "rights_record_sha256": "d15a7a0f3d4bc7285485f6b3d7f250c3baa12af0a619ae147d18139ef6bb80ad"
+    },
+    "c08": {
+      "collection": "NNC",
+      "accession": "RO-00806",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00806",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "6491a0c6",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.189",
+      "reverse_die": "rrc-361.1.r.224",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00806a.jpg",
+          "center_xy": [
+            1492.3681640625,
+            1519.415283203125
+          ],
+          "width": 1522,
+          "ccw_degrees": 12.818824178577906,
+          "low": 34.0,
+          "high": 254.0,
+          "output_sha256": "7626a78160ece085837c68efa3b44878343a758518ac2804be1c67685a986f7a"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00806b.jpg",
+          "center_xy": [
+            1524.6031494140625,
+            1524.5433349609375
+          ],
+          "width": 1520,
+          "ccw_degrees": 269.5601725686625,
+          "low": 31.0,
+          "high": 252.0,
+          "output_sha256": "fa115c1dc9dbe9014f86bd322e0bc726d973d3b203eed3ea1446e4b7f990d4c9"
+        }
+      }
+    },
+    "c09": {
+      "collection": "NNC",
+      "accession": "AP-05023",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/AP-05023",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "7d4e15a5",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.236",
+      "reverse_die": "rrc-361.1.r.278",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/AP-05023a.jpg",
+          "center_xy": [
+            1333.9779052734375,
+            1360.7847900390625
+          ],
+          "width": 1358,
+          "ccw_degrees": 286.9744710847935,
+          "low": 21.0,
+          "high": 250.0,
+          "output_sha256": "c1fe4deab2d969c5d2dafeac3bd9ea7fc71b62ed83091c1299d71a1bf619055a"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/AP-05023b.jpg",
+          "center_xy": [
+            1328.50146484375,
+            1369.56982421875
+          ],
+          "width": 1359,
+          "ccw_degrees": 178.74872401646422,
+          "low": 28.0,
+          "high": 253.0,
+          "output_sha256": "54c7e89f958e3582d1d248b99d248ab385551a3a1f19ce1743841ffd90934d13"
+        }
+      }
+    },
+    "c10": {
+      "collection": "ANS",
+      "accession": "1981.165.15",
+      "uri": "http://numismatics.org/collection/1981.165.15",
+      "rights_record": "https://numismatics.org/collection/1981.165.15.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "61d8b529",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.160",
+      "reverse_die": "rrc-361.1.r.147",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.15.obv.noscale.jpg",
+          "center_xy": [
+            956.9898071289062,
+            950.757568359375
+          ],
+          "width": 831,
+          "ccw_degrees": 77.65500802045808,
+          "low": 36.0,
+          "high": 211.0,
+          "output_sha256": "b996ba553e941a95c1a832ff64554db00cf18feb29f747f613ab2be490f859d5"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.15.rev.noscale.jpg",
+          "center_xy": [
+            965.255859375,
+            989.6070556640625
+          ],
+          "width": 831,
+          "ccw_degrees": 53.22645735699569,
+          "low": 42.389999999999986,
+          "high": 204.0,
+          "output_sha256": "7cc2b97663483376077d0308fcc06d106c9cea2b469ed93ddc270920e8f67a07"
+        }
+      },
+      "rights_record_sha256": "e39f818aceddf45fcaeaac3f7239cf1c9b687e2177061781b6ebd6ace27897b2"
+    },
+    "c11": {
+      "collection": "NNC",
+      "accession": "RO-00803",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00803",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "d61c8056",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.251",
+      "reverse_die": "rrc-361.1.r.288",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00803a.jpg",
+          "center_xy": [
+            1431.868408203125,
+            1472.7344970703125
+          ],
+          "width": 1477,
+          "ccw_degrees": 21.35137708808958,
+          "low": 25.0,
+          "high": 244.0,
+          "output_sha256": "5f2e6182cb0329e372fcf2455fc885399a3ebfc896b138c5c11d9cc1acd01b24"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00803b.jpg",
+          "center_xy": [
+            1461.9735107421875,
+            1451.063232421875
+          ],
+          "width": 1476,
+          "ccw_degrees": 85.95826608990217,
+          "low": 32.0,
+          "high": 254.0,
+          "output_sha256": "37fa1c5a12d289cd91ace3e356d20cc6a41d77d130e205c1dad9f8f2b91ab7f2"
+        }
+      }
+    },
+    "c12": {
+      "collection": "ANS",
+      "accession": "1944.100.1015",
+      "uri": "http://numismatics.org/collection/1944.100.1015",
+      "rights_record": "https://numismatics.org/collection/1944.100.1015.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "ee7a4b05",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.271",
+      "reverse_die": "rrc-361.1.r.317",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1015.obv.noscale.jpg",
+          "center_xy": [
+            972.656005859375,
+            969.396484375
+          ],
+          "width": 821,
+          "ccw_degrees": 172.7687890857567,
+          "low": 44.0,
+          "high": 228.0,
+          "output_sha256": "a3d12c64747f37328ed19b584108aef4ee026f466ff3fd5d98c2c415ecc5fdac"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1015.rev.noscale.jpg",
+          "center_xy": [
+            971.83740234375,
+            987.682373046875
+          ],
+          "width": 822,
+          "ccw_degrees": 145.78738977679396,
+          "low": 47.0,
+          "high": 222.0,
+          "output_sha256": "c30e9b4407d895334bed28445b0fca62d048147105ae05810f0a9290c2809938"
+        }
+      },
+      "rights_record_sha256": "3aba178abcf034ff4b9c7ec71aa41fcfcbf2c56e467ab4fb2cc55b3813201fed"
+    },
+    "c13": {
+      "collection": "NNC",
+      "accession": "RE-05328",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RE-05328",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "461d7c01",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.278",
+      "reverse_die": "rrc-361.1.r.326",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RE-05328a.jpg",
+          "center_xy": [
+            1493.955078125,
+            1469.2269287109375
+          ],
+          "width": 1478,
+          "ccw_degrees": 140.02503665928523,
+          "low": 24.0,
+          "high": 253.0,
+          "output_sha256": "2a1689809a555271c4b7cfb7754ce8751e4f3c3d18cfbbba010c076cbdaec936"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RE-05328b.jpg",
+          "center_xy": [
+            1487.3372802734375,
+            1477.910888671875
+          ],
+          "width": 1477,
+          "ccw_degrees": 197.5474694521768,
+          "low": 23.0,
+          "high": 253.0,
+          "output_sha256": "d0ff52f1a9bca213d3c5c7472be9eb19f6ed965d4755e7a433311ee7b7154386"
+        }
+      }
+    },
+    "c14": {
+      "collection": "NNC",
+      "accession": "RO-00811",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00811",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "6cb1c84b",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.266",
+      "reverse_die": "rrc-361.1.r.309",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00811a.jpg",
+          "center_xy": [
+            1405.8416748046875,
+            1445.4803466796875
+          ],
+          "width": 1457,
+          "ccw_degrees": 151.81223929650528,
+          "low": 35.0,
+          "high": 251.0,
+          "output_sha256": "c798914a28017f3c4e4c7ec901d78a6c35195de1e8012ea1f84df0c9ead86508"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00811b.jpg",
+          "center_xy": [
+            1414.2667236328125,
+            1339.703857421875
+          ],
+          "width": 1460,
+          "ccw_degrees": 22.273200142539054,
+          "low": 23.0,
+          "high": 254.0,
+          "output_sha256": "8abd06b79f01b8dede94227c83a39564323ddad028e7c2447e371b6a36fc01ee"
+        }
+      }
+    },
+    "c15": {
+      "collection": "ANS",
+      "accession": "1981.165.24",
+      "uri": "http://numismatics.org/collection/1981.165.24",
+      "rights_record": "https://numismatics.org/collection/1981.165.24.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "8cc3ccbc",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.80",
+      "reverse_die": "rrc-361.1.r.103",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.24.obv.noscale.jpg",
+          "center_xy": [
+            889.0355224609375,
+            877.2031860351562
+          ],
+          "width": 796,
+          "ccw_degrees": 271.29876659996444,
+          "low": 38.0,
+          "high": 207.0,
+          "output_sha256": "9c191726a8efdc331f576d76a9dfc4af07bb82d7d4dbd7cfae81069a9640f924"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.24.rev.noscale.jpg",
+          "center_xy": [
+            895.1527099609375,
+            881.5475463867188
+          ],
+          "width": 796,
+          "ccw_degrees": 228.17732309739546,
+          "low": 37.0,
+          "high": 234.0,
+          "output_sha256": "7e751359ae549800157db9bb2935e9516ebbe81f6316f13214b38d778aadbd9e"
+        }
+      },
+      "rights_record_sha256": "696bc415f743b09bd7a974d651798b0da8b2ed9686cbf848aefbcda282dac770"
+    },
+    "c16": {
+      "collection": "ANS",
+      "accession": "1944.100.554",
+      "uri": "http://numismatics.org/collection/1944.100.554",
+      "rights_record": "https://numismatics.org/collection/1944.100.554.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "3c5cfa8d",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.124",
+      "reverse_die": "rrc-361.1.r.148",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.554.obv.noscale.jpg",
+          "center_xy": [
+            874.9580688476562,
+            882.9680786132812
+          ],
+          "width": 806,
+          "ccw_degrees": 26.949756736879408,
+          "low": 19.0,
+          "high": 219.0,
+          "output_sha256": "be14ef54b4eea8aeb8763f523b05a9f2f4143e8a3650a767a0f876253a89a405"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.554.rev.noscale.jpg",
+          "center_xy": [
+            875.6513671875,
+            883.1746215820312
+          ],
+          "width": 803,
+          "ccw_degrees": 163.23367944327032,
+          "low": 31.0,
+          "high": 221.0,
+          "output_sha256": "c9e3400e8e50eff1e1e76790dc68a165558dc3a88317ccffed2e2b9f61514ef2"
+        }
+      },
+      "rights_record_sha256": "66296b637105f9fa3e488ec5c36eecc76d1f6806a5d703758a6d77b4fb709378"
+    },
+    "c17": {
+      "collection": "ANS",
+      "accession": "1981.165.14",
+      "uri": "http://numismatics.org/collection/1981.165.14",
+      "rights_record": "https://numismatics.org/collection/1981.165.14.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "92742852",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.21",
+      "reverse_die": "rrc-361.1.r.16",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.14.obv.noscale.jpg",
+          "center_xy": [
+            875.2186279296875,
+            897.457763671875
+          ],
+          "width": 827,
+          "ccw_degrees": 89.65406735464687,
+          "low": 24.0,
+          "high": 197.0,
+          "output_sha256": "bc0cb56de06f429e7b13e8aa81eef72532dd66b4e9101b5e66c0ba5fef966334"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.14.rev.noscale.jpg",
+          "center_xy": [
+            883.655517578125,
+            908.7965698242188
+          ],
+          "width": 827,
+          "ccw_degrees": 350.87725507124964,
+          "low": 37.0,
+          "high": 223.0,
+          "output_sha256": "888e09b79b5da66e4ddb5b62fa25e539faffc8fa6ee560064b64c75a34a58cee"
+        }
+      },
+      "rights_record_sha256": "30e743d50f892c4fc3f1612570e136cc4e96a5fcb5bd1c73b5f7810e420144bd"
+    },
+    "c18": {
+      "collection": "ANS",
+      "accession": "1981.165.9",
+      "uri": "http://numismatics.org/collection/1981.165.9",
+      "rights_record": "https://numismatics.org/collection/1981.165.9.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "77c8a09e",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.330",
+      "reverse_die": "rrc-361.1.r.383",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.9.obv.noscale.jpg",
+          "center_xy": [
+            969.0338134765625,
+            967.9134521484375
+          ],
+          "width": 793,
+          "ccw_degrees": 204.7932669320228,
+          "low": 37.0,
+          "high": 212.60999999998603,
+          "output_sha256": "e0fd966df806f948d1598e7a024f965ea4ea913e75e9c643297574c740c12a7c"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.9.rev.noscale.jpg",
+          "center_xy": [
+            965.0454711914062,
+            976.171875
+          ],
+          "width": 792,
+          "ccw_degrees": 300.61778094623946,
+          "low": 34.0,
+          "high": 236.0,
+          "output_sha256": "e511d2b17d0bd2eff242dbfef97e15ab2b6fddd601c977cfb8c1432034731385"
+        }
+      },
+      "rights_record_sha256": "09545abe2213071ea8a009b90e07916b9cb4c41c3526df7c86ff170aa0e21e66"
+    },
+    "c19": {
+      "collection": "ANS",
+      "accession": "1981.165.12",
+      "uri": "http://numismatics.org/collection/1981.165.12",
+      "rights_record": "https://numismatics.org/collection/1981.165.12.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "5bcb3803",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.55",
+      "reverse_die": "rrc-361.1.r.85",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.12.obv.noscale.jpg",
+          "center_xy": [
+            880.375,
+            908.0172729492188
+          ],
+          "width": 803,
+          "ccw_degrees": 253.04257956100028,
+          "low": 34.0,
+          "high": 217.0,
+          "output_sha256": "188aac3b2be1ad6e48c906ae0c8bec0a9c33beb691a18628b7228160f2209f97"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.12.rev.noscale.jpg",
+          "center_xy": [
+            888.2232666015625,
+            871.5469970703125
+          ],
+          "width": 804,
+          "ccw_degrees": 293.3187100487644,
+          "low": 49.0,
+          "high": 244.0,
+          "output_sha256": "16608a60505f8d6cb93bf6e9cf62e3df2092027b3f9715e7204ff600da85c1d8"
+        }
+      },
+      "rights_record_sha256": "e5ad54b89f341d4e2357242c6c20810dcf490879609fbc15a2cd0482151cdcd3"
+    },
+    "c20": {
+      "collection": "ANS",
+      "accession": "1944.100.557",
+      "uri": "http://numismatics.org/collection/1944.100.557",
+      "rights_record": "https://numismatics.org/collection/1944.100.557.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "477748b3",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.336",
+      "reverse_die": "rrc-361.1.r.387",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.557.obv.noscale.jpg",
+          "center_xy": [
+            1034.332763671875,
+            963.1629638671875
+          ],
+          "width": 1009,
+          "ccw_degrees": 8.548718350975308,
+          "low": 35.0,
+          "high": 245.0,
+          "output_sha256": "71555b8d38664c9e3bcf55348d768cafdc394089585a3c87c852a6b0afdc0226"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.557.rev.noscale.jpg",
+          "center_xy": [
+            993.305419921875,
+            997.005615234375
+          ],
+          "width": 1012,
+          "ccw_degrees": 275.1864803020506,
+          "low": 37.0,
+          "high": 240.0,
+          "output_sha256": "d3fe63496b959a686414dc5a9ebd3d196b0720ac4d0e164006de635a81f24be9"
+        }
+      },
+      "rights_record_sha256": "681f8d116124de88cc95fa841c0b74f201101c4017c3b1f638f479e67b67a102"
+    },
+    "c21": {
+      "collection": "ANS",
+      "accession": "2002.46.269",
+      "uri": "http://numismatics.org/collection/2002.46.269",
+      "rights_record": "https://numismatics.org/collection/2002.46.269.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "ba9a0409",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.62",
+      "reverse_die": "rrc-361.1.r.68",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.269.obv.noscale.jpg",
+          "center_xy": [
+            974.2029418945312,
+            966.5302124023438
+          ],
+          "width": 813,
+          "ccw_degrees": 37.602881761547714,
+          "low": 30.0,
+          "high": 219.0,
+          "output_sha256": "32c5b69757aa2686cb809b0ca3bfc203471b200983afb18b4b1cfab59eedaee5"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.269.rev.noscale.jpg",
+          "center_xy": [
+            973.8035888671875,
+            948.4531860351562
+          ],
+          "width": 813,
+          "ccw_degrees": 299.4060606482362,
+          "low": 29.0,
+          "high": 242.0,
+          "output_sha256": "13d17c51e18f4d66df0b0f1734524cc75cc7f3592a532862148c53f2af6ce940"
+        }
+      },
+      "rights_record_sha256": "9987fb9f39e2a59ffde3d38d6026ca3b3dd588f1476f023fae2ac3d18c90bf33"
+    },
+    "c22": {
+      "collection": "ANS",
+      "accession": "1944.100.555",
+      "uri": "http://numismatics.org/collection/1944.100.555",
+      "rights_record": "https://numismatics.org/collection/1944.100.555.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "c7e247d9",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.249",
+      "reverse_die": "rrc-361.1.r.289",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.555.obv.noscale.jpg",
+          "center_xy": [
+            971.2340698242188,
+            973.785400390625
+          ],
+          "width": 790,
+          "ccw_degrees": 134.11312695574742,
+          "low": 17.0,
+          "high": 205.0,
+          "output_sha256": "1f3c166764220ceafd742318d7c1250571c83305991b228724f2de6fced19e0b"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.555.rev.noscale.jpg",
+          "center_xy": [
+            982.828369140625,
+            960.6528930664062
+          ],
+          "width": 791,
+          "ccw_degrees": 348.24365884864517,
+          "low": 35.0,
+          "high": 203.0,
+          "output_sha256": "73a55a0a5a64f2accbaaad097c163f6bfe274b6878ef1a996744f183f23fcfec"
+        }
+      },
+      "rights_record_sha256": "b1ed15dd76df9472c891fbb7b8a853ed26a4f569fef9d8c8bb27859fc36ebff5"
+    },
+    "c23": {
+      "collection": "NNC",
+      "accession": "RO-00799",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00799",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "0e8c7c27",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.330",
+      "reverse_die": "rrc-361.1.r.297",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00799a.jpg",
+          "center_xy": [
+            1427.5096435546875,
+            1391.914306640625
+          ],
+          "width": 1415,
+          "ccw_degrees": 98.49988875228321,
+          "low": 39.0,
+          "high": 234.0,
+          "output_sha256": "b67b27c7b2a2da996eda6447f47c9cdde02621a37c34b4192da04c01aa99fedd"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00799b.jpg",
+          "center_xy": [
+            1414.8994140625,
+            1401.838623046875
+          ],
+          "width": 1417,
+          "ccw_degrees": 124.78363475660426,
+          "low": 31.0,
+          "high": 255.0,
+          "output_sha256": "9b43f4d9f951523c3a35cdd546a8a1556e8173a60b1c6d7498f5b3dde783be02"
+        }
+      }
+    },
+    "c24": {
+      "collection": "ANS",
+      "accession": "1985.22.1",
+      "uri": "http://numismatics.org/collection/1985.22.1",
+      "rights_record": "https://numismatics.org/collection/1985.22.1.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "03f9d1f5",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.109",
+      "reverse_die": "rrc-361.1.r.131",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1985/1985.22.1.obv.noscale.jpg",
+          "center_xy": [
+            897.29150390625,
+            883.025146484375
+          ],
+          "width": 872,
+          "ccw_degrees": 278.094442656987,
+          "low": 24.0,
+          "high": 207.0,
+          "output_sha256": "ae56bbffeadba50a5d12149307380697de8280b60301e22d199c67a8e93a8488"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1985/1985.22.1.rev.noscale.jpg",
+          "center_xy": [
+            913.7274780273438,
+            886.4786376953125
+          ],
+          "width": 872,
+          "ccw_degrees": 293.312095187751,
+          "low": 27.0,
+          "high": 196.0,
+          "output_sha256": "e1b047107e1ba48b3c148fbff8a9cbbb03694ce6987293bd316db9eae2dc93d9"
+        }
+      },
+      "rights_record_sha256": "e0b1d6c9bdd6ab24d71e8226fa058f43ac65c9086c5fc586786e583d42153f78"
+    },
+    "c25": {
+      "collection": "ANS",
+      "accession": "1944.100.1020",
+      "uri": "http://numismatics.org/collection/1944.100.1020",
+      "rights_record": "https://numismatics.org/collection/1944.100.1020.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "fb033f28",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.57",
+      "reverse_die": "rrc-361.1.r.83",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1020.obv.noscale.jpg",
+          "center_xy": [
+            887.4500732421875,
+            916.2922973632812
+          ],
+          "width": 831,
+          "ccw_degrees": 197.16171766086194,
+          "low": 29.0,
+          "high": 233.0,
+          "output_sha256": "a4d05711d38169f15f68845647996e7de49f7854f48643aa66aecd28eb8dc792"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1020.rev.noscale.jpg",
+          "center_xy": [
+            889.6179809570312,
+            875.4872436523438
+          ],
+          "width": 830,
+          "ccw_degrees": 21.553785183418796,
+          "low": 45.0,
+          "high": 221.0,
+          "output_sha256": "17567d5384118b733ceb800d06202cc31b951ea9c3f5119ee02f6c93914c7695"
+        }
+      },
+      "rights_record_sha256": "3e9ec008b39f5fc276cd9db5dfbf63016d056e1bd0d12251a2cf5315777d1092"
+    },
+    "c26": {
+      "collection": "NNC",
+      "accession": "RE-05327",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RE-05327",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "ef01bc2b",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.278",
+      "reverse_die": "rrc-361.1.r.325",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RE-05327a.jpg",
+          "center_xy": [
+            1420.2926025390625,
+            1456.453369140625
+          ],
+          "width": 1442,
+          "ccw_degrees": 305.5513672548683,
+          "low": 28.0,
+          "high": 255.0,
+          "output_sha256": "0ddc96d467d753a32034e56709a0729824473b729f508bad63d256e3103c7866"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RE-05327b.jpg",
+          "center_xy": [
+            1346.38427734375,
+            1453.28076171875
+          ],
+          "width": 1439,
+          "ccw_degrees": 176.779333167232,
+          "low": 36.0,
+          "high": 255.0,
+          "output_sha256": "2571f4de3c8f22cd336af66957c72b5361c795dab0ba1cd0950e74004f8748cb"
+        }
+      }
+    },
+    "c27": {
+      "collection": "ANS",
+      "accession": "2002.46.262",
+      "uri": "http://numismatics.org/collection/2002.46.262",
+      "rights_record": "https://numismatics.org/collection/2002.46.262.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "06b680a3",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.205",
+      "reverse_die": "rrc-361.1.r.236",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.262.obv.noscale.jpg",
+          "center_xy": [
+            980.5,
+            985.0
+          ],
+          "width": 855,
+          "ccw_degrees": 269.87035655697196,
+          "low": 31.0,
+          "high": 225.0,
+          "output_sha256": "1fcf7070d0ec9d9781a027ea64ecb241d4f4c2a0000b7af557fe699d9fb8d0ce"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.262.rev.noscale.jpg",
+          "center_xy": [
+            973.5556030273438,
+            987.265625
+          ],
+          "width": 854,
+          "ccw_degrees": 207.939028792891,
+          "low": 29.0,
+          "high": 234.0,
+          "output_sha256": "eabc1f77cd09a9b644155153cf076df0ba08c829f04ba9b879f1769244b8c0ea"
+        }
+      },
+      "rights_record_sha256": "23994d792a5a6096a0d24bf5aa80eed98f0068052c185bedb7b460d33657b47c"
+    },
+    "c28": {
+      "collection": "ANS",
+      "accession": "1986.161.64",
+      "uri": "http://numismatics.org/collection/1986.161.64",
+      "rights_record": "https://numismatics.org/collection/1986.161.64.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "f5b17533",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.235",
+      "reverse_die": "rrc-361.1.r.276",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1986/1986.161.64.obv.noscale.jpg",
+          "center_xy": [
+            971.8424682617188,
+            966.4832153320312
+          ],
+          "width": 793,
+          "ccw_degrees": 18.56434899980577,
+          "low": 49.0,
+          "high": 232.0,
+          "output_sha256": "ef2ec94a51cbc8b1e6d774747363f613feec34d64bea48252f4626cf65a8009e"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1986/1986.161.64.rev.noscale.jpg",
+          "center_xy": [
+            978.8475952148438,
+            972.0767211914062
+          ],
+          "width": 796,
+          "ccw_degrees": 7.688043041648331,
+          "low": 50.389999999999986,
+          "high": 227.0,
+          "output_sha256": "73b7a19f24900d120f5241f564ffccab0f1f5ead982225935fff7c2826114e99"
+        }
+      },
+      "rights_record_sha256": "228b14deae57cc9df71f1f6e3f34563764083fce431f9749abf3cd772cc77524"
+    },
+    "c29": {
+      "collection": "ANS",
+      "accession": "1981.165.11",
+      "uri": "http://numismatics.org/collection/1981.165.11",
+      "rights_record": "https://numismatics.org/collection/1981.165.11.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "ecd19fcf",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.80",
+      "reverse_die": "rrc-361.1.r.102",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.11.obv.noscale.jpg",
+          "center_xy": [
+            876.3868408203125,
+            886.5695190429688
+          ],
+          "width": 853,
+          "ccw_degrees": 195.08862426009395,
+          "low": 33.0,
+          "high": 219.0,
+          "output_sha256": "0d3f1c04e8ed5961a128cd0bebe8e52610813cb6ed50b482d65fcba272157b68"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.11.rev.noscale.jpg",
+          "center_xy": [
+            879.1286010742188,
+            881.2655639648438
+          ],
+          "width": 849,
+          "ccw_degrees": 61.28335953101184,
+          "low": 43.0,
+          "high": 234.0,
+          "output_sha256": "49301bb8cc2a18535b8a025b372f274f22af07ea6895d4f751826b51dfd74e9b"
+        }
+      },
+      "rights_record_sha256": "5c11a65679d9f9f3762cb30ad2909e9b1d4b0702b57a34d14d833db7f3a50281"
+    },
+    "c30": {
+      "collection": "NNC",
+      "accession": "RO-00798",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00798",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "1058fc72",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.248",
+      "reverse_die": "rrc-361.1.r.286",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00798a.jpg",
+          "center_xy": [
+            1543.505126953125,
+            1346.311767578125
+          ],
+          "width": 1534,
+          "ccw_degrees": 18.058184438940557,
+          "low": 36.389999999999986,
+          "high": 231.0,
+          "output_sha256": "203bc987c24dc76471a4386a43cfb5a57bde3b483d248f0dfb91d8ec61ccaa3f"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00798b.jpg",
+          "center_xy": [
+            1493.71337890625,
+            1449.84619140625
+          ],
+          "width": 1538,
+          "ccw_degrees": 86.21380443844734,
+          "low": 31.0,
+          "high": 252.0,
+          "output_sha256": "699973e3d39fc39c2fe9c1a503d693c8092369256d42e18c4a56e85f819538e5"
+        }
+      }
+    },
+    "c31": {
+      "collection": "ANS",
+      "accession": "1944.100.1017",
+      "uri": "http://numismatics.org/collection/1944.100.1017",
+      "rights_record": "https://numismatics.org/collection/1944.100.1017.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "699ad4c1",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.33",
+      "reverse_die": "rrc-361.1.r.41",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1017.obv.noscale.jpg",
+          "center_xy": [
+            899.8402099609375,
+            895.7592163085938
+          ],
+          "width": 820,
+          "ccw_degrees": 230.0449872210659,
+          "low": 32.0,
+          "high": 187.0,
+          "output_sha256": "af4851dce7a9e18b47ae6fdb2d39387be77e0a3cdd08d058e76043a7aa8ebb4d"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1017.rev.noscale.jpg",
+          "center_xy": [
+            907.5,
+            885.0
+          ],
+          "width": 820,
+          "ccw_degrees": 76.00243181995233,
+          "low": 41.0,
+          "high": 204.0,
+          "output_sha256": "f810a8d3b289fb9a78f870dec1bff070200a1054e5755e40146925df3014a69c"
+        }
+      },
+      "rights_record_sha256": "4eb40e330fcc7717b953732ea864b519913968e2dadfce726043de1ef07ddf16"
+    },
+    "c32": {
+      "collection": "ANS",
+      "accession": "2002.46.265",
+      "uri": "http://numismatics.org/collection/2002.46.265",
+      "rights_record": "https://numismatics.org/collection/2002.46.265.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "971fc634",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.233",
+      "reverse_die": "rrc-361.1.r.271",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.265.obv.noscale.jpg",
+          "center_xy": [
+            982.3919067382812,
+            1006.2440795898438
+          ],
+          "width": 835,
+          "ccw_degrees": 122.02492793856035,
+          "low": 43.0,
+          "high": 227.0,
+          "output_sha256": "0df4ad89cba74cb3ef167d058a9d2420173edef08ced3b27c72b4fa8ae6583b2"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.265.rev.noscale.jpg",
+          "center_xy": [
+            976.1815795898438,
+            946.29541015625
+          ],
+          "width": 836,
+          "ccw_degrees": 100.64105928665403,
+          "low": 38.0,
+          "high": 232.0,
+          "output_sha256": "9da7bd5130b1ed18becb6f27d84f6c46f892b1df7f32e2b5c3b978b7af7ae702"
+        }
+      },
+      "rights_record_sha256": "f8eb43df09158b7108ad56ab78d4246a6392b2ab47b96820f6c12a40e7f858a4"
+    },
+    "c33": {
+      "collection": "ANS",
+      "accession": "2002.46.270",
+      "uri": "http://numismatics.org/collection/2002.46.270",
+      "rights_record": "https://numismatics.org/collection/2002.46.270.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "d6d17655",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.241",
+      "reverse_die": "rrc-361.1.r.270",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.270.obv.noscale.jpg",
+          "center_xy": [
+            961.0808715820312,
+            956.2286987304688
+          ],
+          "width": 834,
+          "ccw_degrees": 90.45986502436935,
+          "low": 46.0,
+          "high": 235.0,
+          "output_sha256": "ae767629534f8491243b94ba7a22487382fabb2e1398c51aa5d7e0f9f32c7442"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.270.rev.noscale.jpg",
+          "center_xy": [
+            984.0427856445312,
+            996.5460205078125
+          ],
+          "width": 835,
+          "ccw_degrees": 305.037772494694,
+          "low": 29.0,
+          "high": 236.0,
+          "output_sha256": "528365278ad59601ca13866f2506659a7988869bea5a2a5560d12f2f04a721ec"
+        }
+      },
+      "rights_record_sha256": "c6784e3bcfd8ddd73284d98105951502acd442297db1e49599b1e1b790f44bac"
+    },
+    "c34": {
+      "collection": "ANS",
+      "accession": "1947.2.96",
+      "uri": "http://numismatics.org/collection/1947.2.96",
+      "rights_record": "https://numismatics.org/collection/1947.2.96.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "341d0bd1",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.349",
+      "reverse_die": "rrc-361.1.r.336",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1947/1947.2.96.obv.noscale.jpg",
+          "center_xy": [
+            953.6549682617188,
+            969.0271606445312
+          ],
+          "width": 783,
+          "ccw_degrees": 112.07673504039485,
+          "low": 19.0,
+          "high": 200.0,
+          "output_sha256": "e5b2ab6c28ec67f2b2866bec1cd81525ff58b2e274cf5400bd4d9b3a858ff6ef"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1947/1947.2.96.rev.noscale.jpg",
+          "center_xy": [
+            968.7879028320312,
+            972.2879028320312
+          ],
+          "width": 784,
+          "ccw_degrees": 61.389056260012744,
+          "low": 28.0,
+          "high": 195.60999999998603,
+          "output_sha256": "e7332fa61967f281f017afaddb453f234720acf1eabba8dfc7975e221f637245"
+        }
+      },
+      "rights_record_sha256": "8b155bf1605a01d9d36a03477beb8df6a14b56e40a9f488d609982ed7ccc42b0"
+    },
+    "c35": {
+      "collection": "ANS",
+      "accession": "1978.64.356",
+      "uri": "http://numismatics.org/collection/1978.64.356",
+      "rights_record": "https://numismatics.org/collection/1978.64.356.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "7e6cbe79",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.95",
+      "reverse_die": "rrc-361.1.r.118",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1978/1978.64.356.obv.noscale.jpg",
+          "center_xy": [
+            888.113525390625,
+            869.7464599609375
+          ],
+          "width": 856,
+          "ccw_degrees": 331.7008056697784,
+          "low": 34.0,
+          "high": 244.0,
+          "output_sha256": "34dfdddf98690b4ea65e915c66174553071d1b561a1730ae51f4cd66e907cc1c"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1978/1978.64.356.rev.noscale.jpg",
+          "center_xy": [
+            891.2646484375,
+            872.1131591796875
+          ],
+          "width": 856,
+          "ccw_degrees": 179.59445786702932,
+          "low": 50.0,
+          "high": 247.0,
+          "output_sha256": "fa5a806d47bb7494a5495978a68e4283b11144012866033b145af3af018ced64"
+        }
+      },
+      "rights_record_sha256": "2bfec90d76d9804d8d2aa6f629442a838366b764da73b07a23e9793209967551"
+    },
+    "c36": {
+      "collection": "NNC",
+      "accession": "KAW-00128",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/KAW-00128",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "4a657dab",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.347",
+      "reverse_die": "rrc-361.1.r.396",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/KAW-00128a.jpg",
+          "center_xy": [
+            1840.232177734375,
+            1881.240234375
+          ],
+          "width": 1864,
+          "ccw_degrees": 354.00512378893643,
+          "low": 18.0,
+          "high": 231.0,
+          "output_sha256": "6afcd3a84444420bacfa021f5535f5982a08cf573d2cd8f17a73413df5fe5944"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/KAW-00128b.jpg",
+          "center_xy": [
+            1839.887939453125,
+            1668.113525390625
+          ],
+          "width": 1862,
+          "ccw_degrees": 133.13099494546844,
+          "low": 16.0,
+          "high": 255.0,
+          "output_sha256": "41d1daac6565ecab415de30d66e9fc5410e002d723bcf164620cce7056180580"
+        }
+      }
+    },
+    "c37": {
+      "collection": "NNC",
+      "accession": "RO-00804",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00804",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "1e6729a7",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.79",
+      "reverse_die": "rrc-361.1.r.76",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00804a.jpg",
+          "center_xy": [
+            1481.3487548828125,
+            1469.70556640625
+          ],
+          "width": 1482,
+          "ccw_degrees": 310.44339472971444,
+          "low": 38.0,
+          "high": 254.0,
+          "output_sha256": "102665a2b28e1830e3809267b16758045c23eacb8deadc1f42452a9080ca7069"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00804b.jpg",
+          "center_xy": [
+            1487.1990966796875,
+            1495.8988037109375
+          ],
+          "width": 1483,
+          "ccw_degrees": 193.8427448736913,
+          "low": 32.0,
+          "high": 253.0,
+          "output_sha256": "344edba9a3047b2a21cc55c19b93848abb68391fea12ebf8fd50971598a1baa0"
+        }
+      }
+    },
+    "c38": {
+      "collection": "NNC",
+      "accession": "RO-00802",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00802",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "9e1f43bc",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.120",
+      "reverse_die": "rrc-361.1.r.139",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00802a.jpg",
+          "center_xy": [
+            1472.9329833984375,
+            1479.0126953125
+          ],
+          "width": 1508,
+          "ccw_degrees": 333.24749594554135,
+          "low": 29.0,
+          "high": 254.0,
+          "output_sha256": "661fa216179daaab987e4143edaf2b9b831c1c4e7dcf17f8c4319afaf5884fd8"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00802b.jpg",
+          "center_xy": [
+            1522.9017333984375,
+            1475.1318359375
+          ],
+          "width": 1508,
+          "ccw_degrees": 282.6203790971453,
+          "low": 28.0,
+          "high": 255.0,
+          "output_sha256": "1e363d8d3d38a3f9bb5e71355e3de9c28d39022aa0cef547cb4e4f3823c02894"
+        }
+      }
+    },
+    "c39": {
+      "collection": "ANS",
+      "accession": "1944.100.1024",
+      "uri": "http://numismatics.org/collection/1944.100.1024",
+      "rights_record": "https://numismatics.org/collection/1944.100.1024.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "f52aa7dc",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.196",
+      "reverse_die": "rrc-361.1.r.215",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1024.obv.noscale.jpg",
+          "center_xy": [
+            972.394287109375,
+            955.2391967773438
+          ],
+          "width": 799,
+          "ccw_degrees": 1.8751189234740417,
+          "low": 41.0,
+          "high": 222.0,
+          "output_sha256": "b3ebfb0ca0d080417971a4cd13688fd5e89c4a3586caff7d9a3eee5000186d1d"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1944/1944.100.1024.rev.noscale.jpg",
+          "center_xy": [
+            974.6071166992188,
+            967.5237426757812
+          ],
+          "width": 798,
+          "ccw_degrees": 205.22528684549405,
+          "low": 52.0,
+          "high": 217.0,
+          "output_sha256": "954db5e312d9dd61c92bd6196f6a23ba1db0b36b7a6e0e3b0efccd98bfdfcb21"
+        }
+      },
+      "rights_record_sha256": "dce30d8e6adaf4dfc23c4d1f9624145492dd178145305419f57bb58293a62321"
+    },
+    "c40": {
+      "collection": "ANS",
+      "accession": "1981.165.23",
+      "uri": "http://numismatics.org/collection/1981.165.23",
+      "rights_record": "https://numismatics.org/collection/1981.165.23.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "3e6ad5cc",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.234",
+      "reverse_die": "rrc-361.1.r.273",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.23.obv.noscale.jpg",
+          "center_xy": [
+            974.811767578125,
+            956.9390869140625
+          ],
+          "width": 797,
+          "ccw_degrees": 189.90390433229558,
+          "low": 43.0,
+          "high": 216.0,
+          "output_sha256": "cb1c42ba2d09d6f90436235c8dbb07e731c49c2f6da665a5109cae66ecce3b35"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.23.rev.noscale.jpg",
+          "center_xy": [
+            976.1074829101562,
+            956.8084106445312
+          ],
+          "width": 798,
+          "ccw_degrees": 25.073959696143543,
+          "low": 47.0,
+          "high": 241.0,
+          "output_sha256": "bf065f3b05b6dca10341b9b25b8cecc0f6f5bba3baf35c780905b456d6de3404"
+        }
+      },
+      "rights_record_sha256": "e3d48a3dd5c35e92b772eae8dabeead6c99ae1f5b1841a29c39668a472e5e2ce"
+    },
+    "c41": {
+      "collection": "ANS",
+      "accession": "1978.64.357",
+      "uri": "http://numismatics.org/collection/1978.64.357",
+      "rights_record": "https://numismatics.org/collection/1978.64.357.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "9a8fccb7",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.91",
+      "reverse_die": "rrc-361.1.r.89",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1978/1978.64.357.obv.noscale.jpg",
+          "center_xy": [
+            891.3870239257812,
+            858.0452880859375
+          ],
+          "width": 817,
+          "ccw_degrees": 275.0155114387007,
+          "low": 15.0,
+          "high": 222.0,
+          "output_sha256": "1886c88663f073224a574608f943aa05d426e0f89e433a84dfc7ff1df0ac753b"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1978/1978.64.357.rev.noscale.jpg",
+          "center_xy": [
+            919.309814453125,
+            879.9718627929688
+          ],
+          "width": 817,
+          "ccw_degrees": 358.6191537688275,
+          "low": 47.0,
+          "high": 232.0,
+          "output_sha256": "af2e4912db5ce406ea32caaee8e386a354dec4d2bf85bc2b679be18335c7af3d"
+        }
+      },
+      "rights_record_sha256": "6c6c4511571b55e75a5f80bb795b4b495bdc7761c35cc30e723139c46411a905"
+    },
+    "c42": {
+      "collection": "NNC",
+      "accession": "RO-00808",
+      "uri": "https://nnc.dnb.nl/dnb-nnc-ontsluiting-frontend/#/collectie/object/RO-00808",
+      "rights_record": "https://www.denieuweschatkamer.nl/en/money-collection/exhibition-and-online-collection/copyright-notice-using-the-nnc-database-or-database-images",
+      "rights": "Free use under DNB notice for public domain coins",
+      "rrdp_row_id": "84f48d7d",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.175",
+      "reverse_die": "rrc-361.1.r.177",
+      "photos": {
+        "obv": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00808a.jpg",
+          "center_xy": [
+            1441.1241455078125,
+            1416.9195556640625
+          ],
+          "width": 1451,
+          "ccw_degrees": 45.373522085176376,
+          "low": 26.0,
+          "high": 240.0,
+          "output_sha256": "6060c4943aa2ed5baacb0e263baa6147ec3ea4730f82563edd5b9cd1b2b21174"
+        },
+        "rev": {
+          "url": "https://nnc.dnb.nl/api/images/collectie/RO-00808b.jpg",
+          "center_xy": [
+            1440.827880859375,
+            1420.880615234375
+          ],
+          "width": 1453,
+          "ccw_degrees": 36.842309644570655,
+          "low": 27.0,
+          "high": 254.0,
+          "output_sha256": "c6c54405901d41e9744453ca24a58ca64920da6723156478065c14567d6f808b"
+        }
+      }
+    },
+    "c43": {
+      "collection": "ANS",
+      "accession": "1981.165.8",
+      "uri": "http://numismatics.org/collection/1981.165.8",
+      "rights_record": "https://numismatics.org/collection/1981.165.8.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "b453091b",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.357",
+      "reverse_die": "rrc-361.1.r.351",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.8.obv.noscale.jpg",
+          "center_xy": [
+            953.2940673828125,
+            951.8084106445312
+          ],
+          "width": 819,
+          "ccw_degrees": 74.7826402131175,
+          "low": 39.0,
+          "high": 232.0,
+          "output_sha256": "b7f7f4d0f42aa3e7033731493691055b185842066d9e6a6264e2eddb38d60e06"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.8.rev.noscale.jpg",
+          "center_xy": [
+            976.2401123046875,
+            970.6605834960938
+          ],
+          "width": 819,
+          "ccw_degrees": 116.11680183050002,
+          "low": 49.0,
+          "high": 230.0,
+          "output_sha256": "bc14071ba77f5ffe2415e084e079f1794bfbd7592c8981bd3ae5a5ff9a66d1a2"
+        }
+      },
+      "rights_record_sha256": "d6fa31cc2545e57cf183b29f032fc7fe56ae5e3f92a490365ec88d932ae05ef4"
+    },
+    "c44": {
+      "collection": "ANS",
+      "accession": "1981.165.5",
+      "uri": "http://numismatics.org/collection/1981.165.5",
+      "rights_record": "https://numismatics.org/collection/1981.165.5.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "58d759a0",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.286",
+      "reverse_die": "rrc-361.1.r.332",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.5.obv.noscale.jpg",
+          "center_xy": [
+            972.9078979492188,
+            944.8132934570312
+          ],
+          "width": 795,
+          "ccw_degrees": 224.0184425922611,
+          "low": 39.0,
+          "high": 216.0,
+          "output_sha256": "716837974b6c429c41e6969d28955106481613c99e5a007ced61c42108d47019"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.5.rev.noscale.jpg",
+          "center_xy": [
+            971.0897216796875,
+            975.5628051757812
+          ],
+          "width": 795,
+          "ccw_degrees": 75.15795265357687,
+          "low": 48.0,
+          "high": 230.0,
+          "output_sha256": "63c3e5501a0130851bc55f81fc6dbe13183cd4d28e35741579c9bff22d2412ec"
+        }
+      },
+      "rights_record_sha256": "ac619075d236510497945d2dcb376a65101783d76a87bda44fe36568d9ce0220"
+    },
+    "c45": {
+      "collection": "ANS",
+      "accession": "1981.165.22",
+      "uri": "http://numismatics.org/collection/1981.165.22",
+      "rights_record": "https://numismatics.org/collection/1981.165.22.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "d581bd17",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.307",
+      "reverse_die": "rrc-361.1.r.358",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.22.obv.noscale.jpg",
+          "center_xy": [
+            962.4762573242188,
+            980.0166015625
+          ],
+          "width": 810,
+          "ccw_degrees": 240.7694811600922,
+          "low": 29.0,
+          "high": 222.0,
+          "output_sha256": "c6cf18bea8147605c582b1b3abbc0f6be77a2112c4da498734708956d89a66fd"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.22.rev.noscale.jpg",
+          "center_xy": [
+            986.9033203125,
+            961.5982055664062
+          ],
+          "width": 807,
+          "ccw_degrees": 4.513330603816632,
+          "low": 47.0,
+          "high": 223.0,
+          "output_sha256": "9e73219d29990bf66f2acebf4cc8d1a3319571e920d5993ebb6335551bb7223d"
+        }
+      },
+      "rights_record_sha256": "a780ed6c06758811aed71db15498074bd59a2a1143437c4ab77fdeb58226a08a"
+    },
+    "c46": {
+      "collection": "ANS",
+      "accession": "1978.64.355",
+      "uri": "http://numismatics.org/collection/1978.64.355",
+      "rights_record": "https://numismatics.org/collection/1978.64.355.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "40539382",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.361",
+      "reverse_die": "rrc-361.1.r.365",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1978/1978.64.355.obv.noscale.jpg",
+          "center_xy": [
+            980.0879516601562,
+            949.5200805664062
+          ],
+          "width": 774,
+          "ccw_degrees": 96.3496945825073,
+          "low": 38.0,
+          "high": 233.0,
+          "output_sha256": "c2cbb83a21d5ff666c113e00f650735e3f4aab318c8125021f4e7dfa0f95652c"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1978/1978.64.355.rev.noscale.jpg",
+          "center_xy": [
+            966.7631225585938,
+            989.6022338867188
+          ],
+          "width": 775,
+          "ccw_degrees": 227.3892120905182,
+          "low": 41.0,
+          "high": 228.0,
+          "output_sha256": "f46b4d8d7420b5e3620a7cdfa3308a8651ba2f260ffb41b3dc4997a1508be658"
+        }
+      },
+      "rights_record_sha256": "1f0d7eb7718fb281146c003cb7f81aaf75e527e3ca9efa84ca6344524e8521f2"
+    },
+    "c47": {
+      "collection": "ANS",
+      "accession": "2002.46.268",
+      "uri": "http://numismatics.org/collection/2002.46.268",
+      "rights_record": "https://numismatics.org/collection/2002.46.268.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "4582ee75",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.271",
+      "reverse_die": "rrc-361.1.r.318",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.268.obv.noscale.jpg",
+          "center_xy": [
+            987.21044921875,
+            988.4398803710938
+          ],
+          "width": 830,
+          "ccw_degrees": 39.17548132812608,
+          "low": 46.0,
+          "high": 213.0,
+          "output_sha256": "6b1d845d1833891ba74ce89de506bb7efedd419755e46a2c847e733ee491782c"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/20002049/2002/2002.46.268.rev.noscale.jpg",
+          "center_xy": [
+            967.9228515625,
+            966.0550537109375
+          ],
+          "width": 830,
+          "ccw_degrees": 250.45899378876075,
+          "low": 36.0,
+          "high": 221.0,
+          "output_sha256": "5723d16f5e81252512c8da5e8739cf425bc74bc87d6e623f2d4c34086ebfaaee"
+        }
+      },
+      "rights_record_sha256": "b7b3f1e3c46b2ac5514bd339f915eb1aad8c08253d0cdc5d2a2a9186e25121b1"
+    },
+    "c48": {
+      "collection": "ANS",
+      "accession": "1948.19.18",
+      "uri": "http://numismatics.org/collection/1948.19.18",
+      "rights_record": "https://numismatics.org/collection/1948.19.18.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "a02e4813",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.141",
+      "reverse_die": "rrc-361.1.r.135",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19001949/1948/1948.19.18.obv.noscale.jpg",
+          "center_xy": [
+            969.2557373046875,
+            1015.8457641601562
+          ],
+          "width": 849,
+          "ccw_degrees": 356.30516143781017,
+          "low": 31.0,
+          "high": 199.0,
+          "output_sha256": "cf6db3efe1a4b0c23246e60f75ea546ad4eac10801b70bfafa0ecb6007cb7a7f"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19001949/1948/1948.19.18.rev.noscale.jpg",
+          "center_xy": [
+            960.98876953125,
+            935.0057983398438
+          ],
+          "width": 846,
+          "ccw_degrees": 219.6162986173816,
+          "low": 42.0,
+          "high": 214.0,
+          "output_sha256": "a4b2054ddda305b6024d166a03f82ba403a99f628279cb5985e8a19c2284268f"
+        }
+      },
+      "rights_record_sha256": "295a61a46bb7f642a6757f9d9568e8db1d15f1350b967a9ba7e0ac25209407fc"
+    },
+    "c49": {
+      "collection": "ANS",
+      "accession": "1950.103.33",
+      "uri": "http://numismatics.org/collection/1950.103.33",
+      "rights_record": "https://numismatics.org/collection/1950.103.33.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "c875c630",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.356",
+      "reverse_die": "rrc-361.1.r.354",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1950/1950.103.33.obv.noscale.jpg",
+          "center_xy": [
+            964.5888671875,
+            948.3316650390625
+          ],
+          "width": 839,
+          "ccw_degrees": 356.26522960110907,
+          "low": 32.0,
+          "high": 229.0,
+          "output_sha256": "2081d1436ab715a5b60e47a2f7082eb0f31150f3d177afc48e95ddb3d8eb110d"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1950/1950.103.33.rev.noscale.jpg",
+          "center_xy": [
+            978.35693359375,
+            1023.0133056640625
+          ],
+          "width": 840,
+          "ccw_degrees": 214.753471939085,
+          "low": 49.0,
+          "high": 217.0,
+          "output_sha256": "192450ec6e61bb22ac87800dfa706b3b3059ca4f2373759c7678dfaa05c72374"
+        }
+      },
+      "rights_record_sha256": "9a0743669ae67169ab191414905a150e6f0194f8a129c8749c2773546ec37d4c"
+    },
+    "c50": {
+      "collection": "ANS",
+      "accession": "1981.165.7",
+      "uri": "http://numismatics.org/collection/1981.165.7",
+      "rights_record": "https://numismatics.org/collection/1981.165.7.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "8234e092",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.298",
+      "reverse_die": "rrc-361.1.r.350",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.7.obv.noscale.jpg",
+          "center_xy": [
+            953.5,
+            922.5
+          ],
+          "width": 815,
+          "ccw_degrees": 255.3584906458923,
+          "low": 49.0,
+          "high": 237.0,
+          "output_sha256": "4f4978d78e95e14b5f578a95099bb917cac6ad4a92def17b71c6e291fdd78a26"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1981/1981.165.7.rev.noscale.jpg",
+          "center_xy": [
+            989.4528198242188,
+            971.2953491210938
+          ],
+          "width": 815,
+          "ccw_degrees": 58.25992375094807,
+          "low": 45.0,
+          "high": 225.0,
+          "output_sha256": "5a0e6822dce42460816fd8cc615ba87753d4ed01e3abf514d8b2631252d1f950"
+        }
+      },
+      "rights_record_sha256": "73b7f84f78ffed6a2029aed99a40623eb5065b76bb87fea51d2a4c925f6ee1e4"
+    },
+    "c51": {
+      "collection": "ANS",
+      "accession": "1987.26.65",
+      "uri": "http://numismatics.org/collection/1987.26.65",
+      "rights_record": "https://numismatics.org/collection/1987.26.65.xml",
+      "rights": "Public Domain Mark",
+      "rrdp_row_id": "2b9f2b63",
+      "attribution": "rschaefer",
+      "obverse_die": "rrc-361.1c.o.184",
+      "reverse_die": "rrc-361.1.r.217",
+      "photos": {
+        "obv": {
+          "url": "https://numismatics.org/collectionimages/19501999/1987/1987.26.65.obv.noscale.jpg",
+          "center_xy": [
+            964.5,
+            979.5
+          ],
+          "width": 812,
+          "ccw_degrees": 68.35560839645618,
+          "low": 33.0,
+          "high": 221.0,
+          "output_sha256": "43a9ded15a3dfaa533a5109d1853744b3d25e5c1aa03d2af61457e138506976c"
+        },
+        "rev": {
+          "url": "https://numismatics.org/collectionimages/19501999/1987/1987.26.65.rev.noscale.jpg",
+          "center_xy": [
+            987.0125732421875,
+            966.1697387695312
+          ],
+          "width": 810,
+          "ccw_degrees": 69.84438453144217,
+          "low": 48.0,
+          "high": 225.0,
+          "output_sha256": "c38939a6941e2460601edd6bcf863637f9d3f48ef62499ae0706b7dacfb8da4b"
+        }
+      },
+      "rights_record_sha256": "e8042a0266f66c75856b277e3858a7ef09e33633fe3f3cebf07db82a676d87be"
+    }
+  },
+  "raw_sha256": {
+    "RO-00801a.jpg": "f65945608e6df593f7b8d625c4f2449a366c71e51a99f235b5245ca6962f3a38",
+    "RO-00801b.jpg": "96bf56dc58efcfd34d341dd8a7ec9c13d3507ebf6dc773713287672122d5db16",
+    "1941.131.164.obv.noscale.jpg": "6ee5a0ab712ea51717593665ca8f2a4f0f4dfe278d71256fb3a51466a30a0fd3",
+    "1941.131.164.rev.noscale.jpg": "eecdd3c64a2d63af7afbe38a77b3c60dfae8e10442ec54a40a06edbeec9761ba",
+    "1981.165.25.obv.noscale.jpg": "3900f64ec78d25c2053ba98602f616480ab75c931324f0b66ac2c3532d3b67d1",
+    "1981.165.25.rev.noscale.jpg": "092e03eb4bf173f0b725f3d518e52bf7d2e75b7af1e846237f951d5532c5f0cb",
+    "1981.165.10.obv.noscale.jpg": "8ab6ba99624064439a1e3c5444704576f407dad519907cf845823c98ee59e56b",
+    "1981.165.10.rev.noscale.jpg": "13a0ff7f92f2d961bc594eeaa01bc3c99570fc17fff9a74a4ad54d152201ad38",
+    "1981.165.2.obv.noscale.jpg": "ab22ab42334ff122b27c2eee8ab74d8e781f6ea154f4fc7249752c443b22e8c5",
+    "1981.165.2.rev.noscale.jpg": "da2e3a60f9a6b528360209600d4ae5d51bcf25a0aff8735d2d678a574ff1dfcf",
+    "1944.100.1014.obv.noscale.jpg": "bb001b16a3f55d930ca47756d5bef705358311e085ba6027dc7d970425897a64",
+    "1944.100.1014.rev.noscale.jpg": "d40d10f53313e15794578aa623856891ba241f30ddde9389e9a96b73c2356ee8",
+    "1986.161.66.obv.noscale.jpg": "41738fd0be842cb129bc10be5d2e76fad2d1090b4e45b2f22572947e6ef0e0e2",
+    "1986.161.66.rev.noscale.jpg": "530b5b93e581af54368f96191c6215db0087705b909507da321ab96cc6f5654d",
+    "1995.11.6.obv.noscale.jpg": "1618bb96e583b5b42d4ec71b4e29d40810f9344990a73783e822b5a290cfec61",
+    "1995.11.6.rev.noscale.jpg": "39049339164e2d2fdcf03922d463b0ed0f507df9d326592fc5ab24b7cd693a30",
+    "RO-00806a.jpg": "cba80fdeee36627a40aff0b1a00800477aadbdf02e299e6fdca005d475ce3c34",
+    "RO-00806b.jpg": "c872527babe75401081c58e747f955de91264c9bf4ce8107ab0a54f584dddeb9",
+    "AP-05023a.jpg": "906e145415676267c53cb56097559c55623f43422dbefadfcbd1157f9482ee11",
+    "AP-05023b.jpg": "d17301a37fbf569a095e049d89d2c3ee40df44800aefbdf0d183f72160435f3e",
+    "1981.165.15.obv.noscale.jpg": "b702cb80981695ff4292c2a0747f78f8f568f69e1e696d7523d119929babdcd4",
+    "1981.165.15.rev.noscale.jpg": "4b7dba3e03d01fcd4f7982c15c5954ab7c7fb4036e704429b5f519507dd16b84",
+    "RO-00803a.jpg": "f7e082f75c6ae475bca0c9ade519c3d06d282bf664e249c2c2f826bd71e6f275",
+    "RO-00803b.jpg": "848d837732d6b446de2cd8116dba8fa040f3d5d8ddb00acd3ad7baf85375e996",
+    "1944.100.1015.obv.noscale.jpg": "a1d7ff1ef6d0beef63e996085005deb6ad585c1fa42f86262730b424d1bbf715",
+    "1944.100.1015.rev.noscale.jpg": "afe2d4a349c2790fec8ce500854149a71bf5ebff7879fc0d4444a501cd70a839",
+    "RE-05328a.jpg": "1e9cfd40ffeaf9401b34cc6aaa6c52d584b1f2da0cd76cc901433a10e729d44c",
+    "RE-05328b.jpg": "c2d876b544b2271132b17f4de01e005bb0f08d20e3ebca0e5d991ab51dfba57b",
+    "RO-00811a.jpg": "6c719a39bf522e33cab3b0d790c1463f9995baf8624defe927197c2443a3da21",
+    "RO-00811b.jpg": "d199ea65616e9aeebcd9012a5d3d603c36330f26743029ad39c1cbcd1dd221ea",
+    "1981.165.24.obv.noscale.jpg": "9654d9ca22b6edd45e73150c2966ebd29e9e7b9bb8ec50c1ae06482147d7f3d0",
+    "1981.165.24.rev.noscale.jpg": "c73486904e6c9839d328240f302f39f97031d4ffb1a1654a86589dc9566f86cc",
+    "1944.100.554.obv.noscale.jpg": "8b5a537a1974ce2ac294909b98fc50d1687496f1c3835e6cdb95bdb06218d676",
+    "1944.100.554.rev.noscale.jpg": "d604977a82ec695c7286a9fd04fc4d293b1356328915a941c81a9edff4da71c5",
+    "1981.165.14.obv.noscale.jpg": "293db4565aa0bbe378890838c8c0c5740b52de87b181a283d2f9c79e7d238547",
+    "1981.165.14.rev.noscale.jpg": "da045dacdc35f862dc45873784625a3be8396707bfe36a0c698d38892fd6b13d",
+    "1981.165.9.obv.noscale.jpg": "2e8befa96c5080660b18d722efaa4b17c94a4c22f88ae591dd51666cfac81044",
+    "1981.165.9.rev.noscale.jpg": "273a6f2357b6c9081178f4f6cbd3745503d7184b426727d890b2e872b5371399",
+    "1981.165.12.obv.noscale.jpg": "4f37ab7fe356339e60609a2caad26399f8f7b2d732cb019c33baeb4e0503de95",
+    "1981.165.12.rev.noscale.jpg": "cce7c5498b6ae53afd068691d2d3eb49a39617c8dd3c8a800a6a3ff2f1645ca8",
+    "1944.100.557.obv.noscale.jpg": "35fdd8abd42ae20fc0498d5d788746a4a5fe1df45e8dce0ff31348af50dafd58",
+    "1944.100.557.rev.noscale.jpg": "06822e9d85b98091070870feed3782d9e7e78c78aed27cbfeca50708c8cf67ac",
+    "2002.46.269.obv.noscale.jpg": "952b257a55f06d5aaaba7c6cafeba394242977f9aa3452f3ffdf66829f3c40f4",
+    "2002.46.269.rev.noscale.jpg": "5426fac63474d479a75c3b245e4ab701964289ed8d28a325a1ce640c9f9e9cf8",
+    "1944.100.555.obv.noscale.jpg": "acd6b9d5944b1ebdfaf2ac3bda63e02958fe6c38b6daffe8d51b6a0f732c0c42",
+    "1944.100.555.rev.noscale.jpg": "05bd823812d11b4f1267989d40abf0251438d04b7b85d0fe011eab8d8b25856c",
+    "RO-00799a.jpg": "97e1a655e81a4c81fb088d85a26bda9258842bc54a7b97e3d02e07c583680410",
+    "RO-00799b.jpg": "ccb92f0aced0df8977767426a7ae4a8baa1aaec2ffd74fa225939dd102b5b574",
+    "1985.22.1.obv.noscale.jpg": "7089cd69e5bf151e1d45bb5be194bc3d32d5cdd57ac4f53252f8180446f99adb",
+    "1985.22.1.rev.noscale.jpg": "27d3253d743c39db98f741250f4012893f494d3936f7bb0cdfa812c63ed42faf",
+    "1944.100.1020.obv.noscale.jpg": "1149b1cf54f27538ca41add54f2e73f48fe4cb38fe13817ea94674e030d809e7",
+    "1944.100.1020.rev.noscale.jpg": "85ab7e9fbf7132a573e0556bd0258756d50d4e8d07d6666cd608f8e0e0fcc100",
+    "RE-05327a.jpg": "8e1a86ef353ba8ecac2e8dbedf0beb5b0135c03bf33a7b8b3221486f1f465c75",
+    "RE-05327b.jpg": "3c382fe3d0512723e9ac80fba9b72e3558f1ddf2aaf30e46d8a3b7214bbd28ca",
+    "2002.46.262.obv.noscale.jpg": "96c5c8faf5a5e0279f4212334de2b4176b933d4834411f757b98e7efd5fb91c6",
+    "2002.46.262.rev.noscale.jpg": "366a708aae4e3f2fb383d8c535662f6976d8852cfdfec23fa9daf3cd7f54b3a9",
+    "1986.161.64.obv.noscale.jpg": "796e8d4c964f9ada9803b7abeedf499eba669520af12f48a5bc57acf0ced7046",
+    "1986.161.64.rev.noscale.jpg": "1906ea12c953bf63f50b5f1a9a597061acde1498add4bc5bbe5327db4d1085f6",
+    "1981.165.11.obv.noscale.jpg": "dec276ab5b4011abc986643685e5e3a6419ed20eca157c8cb5cb9afcb1169b52",
+    "1981.165.11.rev.noscale.jpg": "373842d1d93a690954a0a1903ba9fb36738f20b9afd30c9e2abc41ce9d1748fa",
+    "RO-00798a.jpg": "ddec669c0f4a71d12c3102d1b24d34fdea7718e91b993d133dfccef6d10a1ddc",
+    "RO-00798b.jpg": "0cd658e47e4a9db8c0d9acb981a9dbb101bb8e815caf350d3962bf4082051692",
+    "1944.100.1017.obv.noscale.jpg": "4976e2f8a3d38f12d69b1de54c37211f3d4dc9de96e182b2c71db997fe9aa27b",
+    "1944.100.1017.rev.noscale.jpg": "ff196cd1b2c123b646eb7c46892411a9fc6950e43a5e98cd26a758fe0be188b9",
+    "2002.46.265.obv.noscale.jpg": "c1da3e98b2c14cd0a465813f443f7dcfaafd84f412697f16514d8480eceb5887",
+    "2002.46.265.rev.noscale.jpg": "ac058028bf01c4575364e6d8c280d089587ebb8ed1a5be75610c4fc2b32338d4",
+    "2002.46.270.obv.noscale.jpg": "f5fdb367abe2ef4a80118d37f64631cc7f9cc582c0a8240f012d721d4d7ae4dd",
+    "2002.46.270.rev.noscale.jpg": "35e29eb0cf9f119aa9b4a09b5c341ba5c59026d46c41c7ac0028fd942ca13deb",
+    "1947.2.96.obv.noscale.jpg": "70ce26dfb5c1c4a670e7d04d4fa1850256a6801908b126542c3c894811de2ce7",
+    "1947.2.96.rev.noscale.jpg": "f2e5f1741051181b7cdfa204543b2d89d6f3ccfc85da78f18bd43a866adb6f94",
+    "1978.64.356.obv.noscale.jpg": "3336fb5dfb3c3cfb105733bb6cb320747f047d9e45b0a304594d6ae45a31dfc3",
+    "1978.64.356.rev.noscale.jpg": "dd49fbc98adcaf30e6a2158eb6a2e82ac610f1cb02c4b2ddffaad74db74c0eee",
+    "KAW-00128a.jpg": "48888e9cacf7797677805ebe5416f0a595a560d7a801741250fea61173c7f830",
+    "KAW-00128b.jpg": "ac6894202114d7f9088fa196a8442e3fe80afda900428cecb43d4156438faadb",
+    "RO-00804a.jpg": "faed9c826fc29345fe6fdb42dd41b5b544506cddbf67b9df4d08c92161fb27e3",
+    "RO-00804b.jpg": "89ec2785d1982db9477291d67e76fd7490dd79485144f0c550831fef741a4516",
+    "RO-00802a.jpg": "522b6c93b32778ad3677c84e65b8a4a6b19bf1dfe734abe9ff1fbdf6c110dae5",
+    "RO-00802b.jpg": "ef537847bb49c179c4a2088044602ba5b4c90e05d882d01f4c6fa6103777bca5",
+    "1944.100.1024.obv.noscale.jpg": "3f404e780ecfadc8f3518ace8c6e952829b02515b9a0db562cdae385b31fceba",
+    "1944.100.1024.rev.noscale.jpg": "cccd7df2b4ac9951c77eea08c6d687978c18bab3acbc28ff0662d791c13be7ab",
+    "1981.165.23.obv.noscale.jpg": "ca52cce35f8b775e1bac43b91c47c2f0e4c79889855cb9f22e92c3ffd2c27901",
+    "1981.165.23.rev.noscale.jpg": "1b78b4585a38f7d7a5555b164edac64b85e19216422deb9f026e75b4418353c4",
+    "1978.64.357.obv.noscale.jpg": "01d29f7322a875df6cccd71cfe51ff679dd8d2ba8a01d0b39971b3e85d90ff88",
+    "1978.64.357.rev.noscale.jpg": "42eb14ea71dc5660572849193a917d5375667ad24d561d650f50a784bae44366",
+    "RO-00808a.jpg": "5e4736cbe7fee0817b8dba03f94778269ad1beaa322496169d273cf822e870b3",
+    "RO-00808b.jpg": "bacd09525c13b9fc30a5cabd9063782de872ce4c7e99780d5a1dce568f89a6df",
+    "1981.165.8.obv.noscale.jpg": "15b6e0a00e7d1f20daf5e4a4ce2222d1bf61327b20fc4a7bf26237c5bb0dc7cd",
+    "1981.165.8.rev.noscale.jpg": "97dac701981d2b25c03ca58c8827aeaa28f60c9b324ccd7bb6f9a2c6fdcafdf0",
+    "1981.165.5.obv.noscale.jpg": "22114251599d8c984a4d1ddd1ef7408f046c49d85136afdeba2a284630b9675e",
+    "1981.165.5.rev.noscale.jpg": "61d9283006b47506442d7c5a7aba39c4c9ca758b0bf198badc81f84f0b92edaa",
+    "1981.165.22.obv.noscale.jpg": "8692743da47fe024891b5ef0412e3296122eadc0aebd1ba19d0b9161d3405a54",
+    "1981.165.22.rev.noscale.jpg": "a3a38712e5ef3852e6a75caedfd82d8eda471b005dbb9a99b78f9546cbd23ce5",
+    "1978.64.355.obv.noscale.jpg": "abfd66e15255d532c922cfd1d12cccc3cf87313f7b3414335c4ee453f43ca5ea",
+    "1978.64.355.rev.noscale.jpg": "fab4f8576315f2bf5892b215ee97540c2c8f314618646c7765f19ec0b504b259",
+    "2002.46.268.obv.noscale.jpg": "fcbdd26cc445b00abc02f313a4c557830750e7efae3724d458dce205df924a04",
+    "2002.46.268.rev.noscale.jpg": "dca1333c602c5bec76fabf4979cc5ab28964cfef4f321bbd179cad0a4a056893",
+    "1948.19.18.obv.noscale.jpg": "0dc07f7fc668bf8c5292a15e76e58c14fe196b75f80fbd15316b2a6e931514f5",
+    "1948.19.18.rev.noscale.jpg": "b2637c0f020bfced9e20d7cc9c0d7c918c440334f758d53469aa8099ec690e53",
+    "1950.103.33.obv.noscale.jpg": "5d69e9a2c522390d99aa1c6e176ef7e55f5415c52de57a4e1f89523fcef9f2f5",
+    "1950.103.33.rev.noscale.jpg": "f1044b37320f90648af83afda5c86eca7458ad7f4664dda9ed5b28aba10d2cfe",
+    "1981.165.7.obv.noscale.jpg": "ec7b1aa9935be2d0ee78c7faf50a7121203e69dcc725210a04be3734b1fdebb7",
+    "1981.165.7.rev.noscale.jpg": "8a7e377a687c438e31a2a38bb8583aca3850598dac7cefe6197d79e91e1d64e0",
+    "1987.26.65.obv.noscale.jpg": "5583b85528fc33a0ff3663b9e91d5a3ed3e0162835fc5a079b28aeab6ba394ca",
+    "1987.26.65.rev.noscale.jpg": "a2b1170b149eef0b1b9991ad2bfdf193b24a1f4e97c4ada59cc731c774758c3d"
+  }
+}
