@@ -1,0 +1,25 @@
+{
+  "task_id": "med-mri-t1-t2-oblique-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "web_search": "disabled",
+  "code_execution": true,
+  "elapsed_sec": 1200.0,
+  "timed_out": true,
+  "codex_exit_code": 124,
+  "command_executions": 43,
+  "usage": null,
+  "has_answer_json": false,
+  "reward": 0,
+  "report": {
+    "task": "med-mri-t1-t2-oblique-001",
+    "reward": 0,
+    "continuous_score": 0.0,
+    "pass_count": 0,
+    "parent_hits": 0,
+    "total_count": 0,
+    "is_valid_bijection": false,
+    "error": "Prediction file not found: /tmp/vle_build/astra_eval_v3/med-mri-t1-t2-oblique-001_v3_xhigh/workspace/answer.json"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "task": "med-mri-t1-t2-oblique-001",
+  "thresholds": {
+    "max_pos_err_px": 18.0,
+    "max_rot_err_deg": 12.0
+  },
+  "matches": {
+    "t2w_01.png": {
+      "parent": "t1w_03.png",
+      "center_x": 149.94,
+      "center_y": 251.6,
+      "rotation_deg": 252.76,
+      "scale": 1.19346,
+      "subject": "sub-05",
+      "z_slice": 198,
+      "oblique_tilt_deg": 26.04,
+      "oblique_tilt_azimuth_deg": 311.07
+    },
+    "t2w_02.png": {
+      "parent": "t1w_02.png",
+      "center_x": 319.01,
+      "center_y": 188.03,
+      "rotation_deg": 204.73,
+      "scale": 1.2161,
+      "subject": "sub-10",
+      "z_slice": 190,
+      "oblique_tilt_deg": 23.42,
+      "oblique_tilt_azimuth_deg": 318.76
+    },
+    "t2w_03.png": {
+      "parent": "t1w_12.png",
+      "center_x": 81.04,
+      "center_y": 137.92,
+      "rotation_deg": 165.74,
+      "scale": 1.12575,
+      "subject": "sub-07",
+      "z_slice": 200,
+      "oblique_tilt_deg": 22.11,
+      "oblique_tilt_azimuth_deg": 17.29
+    },
+    "t2w_04.png": {
+      "parent": "t1w_11.png",
+      "center_x": 199.53,
+      "center_y": 76.96,
+      "rotation_deg": 327.82,
+      "scale": 1.01812,
+      "subject": "sub-08",
+      "z_slice": 200,
+      "oblique_tilt_deg": 23.09,
+      "oblique_tilt_azimuth_deg": 339.51
+    },
+    "t2w_05.png": {
+      "parent": "t1w_10.png",
+      "center_x": 179.51,
+      "center_y": 98.98,
+      "rotation_deg": 115.92,
+      "scale": 1.0791,
+      "subject": "sub-13",
+      "z_slice": 196,
+      "oblique_tilt_deg": 25.16,
+      "oblique_tilt_azimuth_deg": 281.76
+    },
+    "t2w_06.png": {
+      "parent": "t1w_07.png",
+      "center_x": 183.89,
+      "center_y": 270.37,
+      "rotation_deg": 60.97,
+      "scale": 1.14982,
+      "subject": "sub-16",
+      "z_slice": 194,
+      "oblique_tilt_deg": 25.17,
+      "oblique_tilt_azimuth_deg": 262.9
+    },
+    "t2w_07.png": {
+      "parent": "t1w_09.png",
+      "center_x": 145.36,
+      "center_y": 217.31,
+      "rotation_deg": 315.78,
+      "scale": 1.12651,
+      "subject": "sub-06",
+      "z_slice": 188,
+      "oblique_tilt_deg": 27.22,
+      "oblique_tilt_azimuth_deg": 270.54
+    },
+    "t2w_08.png": {
+      "parent": "t1w_01.png",
+      "center_x": 207.66,
+      "center_y": 93.13,
+      "rotation_deg": 69.43,
+      "scale": 1.01626,
+      "subject": "sub-09",
+      "z_slice": 200,
+      "oblique_tilt_deg": 22.72,
+      "oblique_tilt_azimuth_deg": 5.59
+    },
+    "t2w_09.png": {
+      "parent": "t1w_08.png",
+      "center_x": 115.18,
+      "center_y": 278.39,
+      "rotation_deg": 203.24,
+      "scale": 1.1999,
+      "subject": "sub-12",
+      "z_slice": 194,
+      "oblique_tilt_deg": 25.29,
+      "oblique_tilt_azimuth_deg": 239.16
+    },
+    "t2w_10.png": {
+      "parent": "t1w_05.png",
+      "center_x": 207.79,
+      "center_y": 236.87,
+      "rotation_deg": 118.74,
+      "scale": 1.01999,
+      "subject": "sub-11",
+      "z_slice": 200,
+      "oblique_tilt_deg": 22.48,
+      "oblique_tilt_azimuth_deg": 308.6
+    },
+    "t2w_11.png": {
+      "parent": "t1w_06.png",
+      "center_x": 182.21,
+      "center_y": 244.91,
+      "rotation_deg": 152.08,
+      "scale": 1.19133,
+      "subject": "sub-04",
+      "z_slice": 198,
+      "oblique_tilt_deg": 27.64,
+      "oblique_tilt_azimuth_deg": 134.31
+    },
+    "t2w_12.png": {
+      "parent": "t1w_13.png",
+      "center_x": 230.79,
+      "center_y": 214.01,
+      "rotation_deg": 150.82,
+      "scale": 1.10302,
+      "subject": "sub-03",
+      "z_slice": 202,
+      "oblique_tilt_deg": 25.63,
+      "oblique_tilt_azimuth_deg": 205.42
+    },
+    "t2w_13.png": {
+      "parent": "t1w_04.png",
+      "center_x": 235.63,
+      "center_y": 98.33,
+      "rotation_deg": 34.95,
+      "scale": 1.08436,
+      "subject": "sub-15",
+      "z_slice": 200,
+      "oblique_tilt_deg": 27.35,
+      "oblique_tilt_azimuth_deg": 329.04
+    }
+  }
+}

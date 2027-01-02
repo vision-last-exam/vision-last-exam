@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-mri-t1-t2-oblique-001"
+version = "0.1.0"
+description = "4-DoF cross-contrast 3D oblique registration of tilted 0.7 mm isotropic T2-weighted human brain MRI sub-ROIs onto 384x384 interior axial T1-weighted MRI discs across 15 independent subjects"
+keywords = ["vle", "superhuman-vision", "medical-imaging", "brain-mri", "t1w-t2w", "3d-oblique-reslicing", "cross-modal-registration", "D02", "med"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "openneuro"
+source_id = "OpenNeuro-ds002330-0.7mm-Isotropic-T1w-T2w-MRI"
+source_license = "CC0 1.0 Universal (Public Domain)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "384x384 (parents), 128x128 (queries)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 13/13 blind circular 3D oblique T2-weighted MRI sub-ROIs match their exact T1-weighted axial parent disc as a valid bijection with center error <= 18.0 px and circular rotation error <= 12.0 deg"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"

@@ -1,0 +1,200 @@
+{
+  "task_id": "med-mri-t1-t2-oblique-001",
+  "source": "OpenNeuro ds002330 (CC0 1.0 Public Domain) 0.7 mm isotropic 3D T1w + T2w structural human brain MRI",
+  "spatial_spread": {
+    "cx_mean": 181.2,
+    "cx_std": 45.5,
+    "cy_mean": 186.1,
+    "cy_std": 71.3
+  },
+  "fft_lattice_audit": {
+    "leaked_angles": 0,
+    "total": 13,
+    "max_snr": 6.62,
+    "mean_err90_deg": 23.3
+  },
+  "classical_baselines": {
+    "raw_NCC": {
+      "pass": 0,
+      "parent_hits": 0,
+      "total": 13
+    },
+    "inverted_NCC": {
+      "pass": 0,
+      "parent_hits": 1,
+      "total": 13
+    },
+    "grad_NCC": {
+      "pass": 2,
+      "parent_hits": 4,
+      "total": 13
+    }
+  },
+  "subjects": [
+    {
+      "role": "ref_01",
+      "subject": "sub-01",
+      "z_slice": 200,
+      "cy_v": 172,
+      "cx_v": 128,
+      "r_vox": 84,
+      "tilt_deg": 22.06,
+      "tilt_phi": 323.94,
+      "diam_frac": 0.2783
+    },
+    {
+      "role": "ref_02",
+      "subject": "sub-02",
+      "z_slice": 192,
+      "cy_v": 171,
+      "cx_v": 124,
+      "r_vox": 84,
+      "tilt_deg": 22.41,
+      "tilt_phi": 235.65,
+      "diam_frac": 0.3106
+    },
+    {
+      "role": "t2w_01.png -> t1w_03.png",
+      "subject": "sub-05",
+      "z_slice": 198,
+      "cy_v": 176,
+      "cx_v": 126,
+      "r_vox": 78,
+      "tilt_deg": 26.04,
+      "tilt_phi": 311.07,
+      "diam_frac": 0.2793
+    },
+    {
+      "role": "t2w_02.png -> t1w_02.png",
+      "subject": "sub-10",
+      "z_slice": 190,
+      "cy_v": 184,
+      "cx_v": 126,
+      "r_vox": 84,
+      "tilt_deg": 23.42,
+      "tilt_phi": 318.76,
+      "diam_frac": 0.2741
+    },
+    {
+      "role": "t2w_03.png -> t1w_12.png",
+      "subject": "sub-07",
+      "z_slice": 200,
+      "cy_v": 186,
+      "cx_v": 127,
+      "r_vox": 80,
+      "tilt_deg": 22.11,
+      "tilt_phi": 17.29,
+      "diam_frac": 0.2961
+    },
+    {
+      "role": "t2w_04.png -> t1w_11.png",
+      "subject": "sub-08",
+      "z_slice": 200,
+      "cy_v": 182,
+      "cx_v": 127,
+      "r_vox": 84,
+      "tilt_deg": 23.09,
+      "tilt_phi": 339.51,
+      "diam_frac": 0.3274
+    },
+    {
+      "role": "t2w_05.png -> t1w_10.png",
+      "subject": "sub-13",
+      "z_slice": 196,
+      "cy_v": 175,
+      "cx_v": 125,
+      "r_vox": 81,
+      "tilt_deg": 25.16,
+      "tilt_phi": 281.76,
+      "diam_frac": 0.3089
+    },
+    {
+      "role": "t2w_06.png -> t1w_07.png",
+      "subject": "sub-16",
+      "z_slice": 194,
+      "cy_v": 170,
+      "cx_v": 130,
+      "r_vox": 80,
+      "tilt_deg": 25.17,
+      "tilt_phi": 262.9,
+      "diam_frac": 0.2899
+    },
+    {
+      "role": "t2w_07.png -> t1w_09.png",
+      "subject": "sub-06",
+      "z_slice": 188,
+      "cy_v": 175,
+      "cx_v": 126,
+      "r_vox": 84,
+      "tilt_deg": 27.22,
+      "tilt_phi": 270.54,
+      "diam_frac": 0.2959
+    },
+    {
+      "role": "t2w_08.png -> t1w_01.png",
+      "subject": "sub-09",
+      "z_slice": 200,
+      "cy_v": 186,
+      "cx_v": 124,
+      "r_vox": 84,
+      "tilt_deg": 22.72,
+      "tilt_phi": 5.59,
+      "diam_frac": 0.328
+    },
+    {
+      "role": "t2w_09.png -> t1w_08.png",
+      "subject": "sub-12",
+      "z_slice": 194,
+      "cy_v": 184,
+      "cx_v": 126,
+      "r_vox": 84,
+      "tilt_deg": 25.29,
+      "tilt_phi": 239.16,
+      "diam_frac": 0.2778
+    },
+    {
+      "role": "t2w_10.png -> t1w_05.png",
+      "subject": "sub-11",
+      "z_slice": 200,
+      "cy_v": 186,
+      "cx_v": 126,
+      "r_vox": 84,
+      "tilt_deg": 22.48,
+      "tilt_phi": 308.6,
+      "diam_frac": 0.3268
+    },
+    {
+      "role": "t2w_11.png -> t1w_06.png",
+      "subject": "sub-04",
+      "z_slice": 198,
+      "cy_v": 182,
+      "cx_v": 128,
+      "r_vox": 84,
+      "tilt_deg": 27.64,
+      "tilt_phi": 134.31,
+      "diam_frac": 0.2798
+    },
+    {
+      "role": "t2w_12.png -> t1w_13.png",
+      "subject": "sub-03",
+      "z_slice": 202,
+      "cy_v": 188,
+      "cx_v": 127,
+      "r_vox": 84,
+      "tilt_deg": 25.63,
+      "tilt_phi": 205.42,
+      "diam_frac": 0.3022
+    },
+    {
+      "role": "t2w_13.png -> t1w_04.png",
+      "subject": "sub-15",
+      "z_slice": 200,
+      "cy_v": 183,
+      "cx_v": 128,
+      "r_vox": 78,
+      "tilt_deg": 27.35,
+      "tilt_phi": 329.04,
+      "diam_frac": 0.3074
+    }
+  ]
+}

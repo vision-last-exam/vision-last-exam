@@ -1,0 +1,116 @@
+{
+  "task_id": "med-mri-t1-t2-oblique-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "airgapped": true,
+  "web_search": "disabled",
+  "code_execution": true,
+  "elapsed_sec": 1023.6,
+  "timed_out": false,
+  "codex_exit_code": 0,
+  "command_executions": 62,
+  "usage": {
+    "input_tokens": 5435807,
+    "cached_input_tokens": 5336703,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 25684,
+    "reasoning_output_tokens": 8624
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "report": {
+    "task": "med-mri-t1-t2-oblique-001",
+    "reward": 0,
+    "continuous_score": 0.3077,
+    "pass_count": 4,
+    "parent_hits": 5,
+    "total_count": 13,
+    "is_valid_bijection": true,
+    "mean_pos_err_px_on_matched": 19.7,
+    "mean_rot_err_deg_on_matched": 37.84,
+    "thresholds": {
+      "max_pos_err_px": 18.0,
+      "max_rot_err_deg": 12.0
+    },
+    "per_item": {
+      "t2w_01.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_02.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_03.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_04.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 4.0,
+        "rot_err_deg": 2.18
+      },
+      "t2w_05.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_06.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_07.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_08.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_09.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 3.61,
+        "rot_err_deg": 3.24
+      },
+      "t2w_10.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 14.52,
+        "rot_err_deg": 7.74
+      },
+      "t2w_11.png": {
+        "pass": false,
+        "parent_match": true,
+        "pos_err_px": 71.01,
+        "rot_err_deg": 172.08
+      },
+      "t2w_12.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "t2w_13.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 5.34,
+        "rot_err_deg": 3.95
+      }
+    }
+  }
+}

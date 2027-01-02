@@ -1,0 +1,7 @@
+Third-Party Data Attribution
+
+This task uses defaced, open-access structural 3D human brain MRI volumes from OpenNeuro dataset ds002330 ("Neuroimaging predictors of creativity in healthy adults"):
+  Source: https://openneuro.org/datasets/ds002330 (S3: s3://openneuro.org/ds002330/)
+  License: CC0 1.0 Universal (Public Domain Dedication)
+
+All images are strictly interior axial and 3D oblique cerebral parenchymal apertures well above the orbits and well inside the inner cranial vault, with zero facial features, zero outer skull contour, and zero personally identifiable information.

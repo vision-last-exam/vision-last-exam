@@ -1,0 +1,18 @@
+{
+  "references": {
+    "ref_01_query.png": {
+      "parent": "ref_01_parent.png",
+      "center_x": 210.01,
+      "center_y": 240.66,
+      "rotation_deg": 200.19,
+      "scale": 1.19775
+    },
+    "ref_02_query.png": {
+      "parent": "ref_02_parent.png",
+      "center_x": 167.08,
+      "center_y": 124.37,
+      "rotation_deg": 311.8,
+      "scale": 1.07319
+    }
+  }
+}
