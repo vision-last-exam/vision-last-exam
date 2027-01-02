@@ -1,0 +1,647 @@
+{
+  "chirp": {
+    "windows": [
+      {
+        "radius": 3,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "CBDA",
+        "ratio_A_to_D": [
+          1.95623,
+          1.579761,
+          1.482634,
+          1.615597
+        ]
+      },
+      {
+        "radius": 3,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "CBDA",
+        "ratio_A_to_D": [
+          1.928759,
+          1.530602,
+          1.458578,
+          1.611016
+        ]
+      },
+      {
+        "radius": 3,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "CBDA",
+        "ratio_A_to_D": [
+          1.868559,
+          1.447592,
+          1.411283,
+          1.581165
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "CBDA",
+        "ratio_A_to_D": [
+          1.735349,
+          1.527552,
+          1.4843,
+          1.563113
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "CBDA",
+        "ratio_A_to_D": [
+          1.71098,
+          1.480018,
+          1.460217,
+          1.55868
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.657577,
+          1.399751,
+          1.412869,
+          1.529799
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "CBDA",
+        "ratio_A_to_D": [
+          1.648618,
+          1.470307,
+          1.431388,
+          1.473864
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "CBDA",
+        "ratio_A_to_D": [
+          1.625467,
+          1.424554,
+          1.408164,
+          1.469684
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.574733,
+          1.347296,
+          1.362503,
+          1.442452
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.51849,
+          1.386708,
+          1.388391,
+          1.409577
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.497166,
+          1.343557,
+          1.365864,
+          1.40558
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.450437,
+          1.270691,
+          1.321575,
+          1.379535
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.394346,
+          1.290127,
+          1.310406,
+          1.340675
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.374765,
+          1.249981,
+          1.289144,
+          1.336873
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "BCDA",
+        "ratio_A_to_D": [
+          1.331857,
+          1.18219,
+          1.247343,
+          1.312101
+        ]
+      }
+    ],
+    "fixed_band_descending": "CBDA"
+  },
+  "50kHz": {
+    "windows": [
+      {
+        "radius": 3,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.337256,
+          1.803474,
+          2.238121,
+          1.904748
+        ]
+      },
+      {
+        "radius": 3,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.318905,
+          1.792774,
+          2.223687,
+          1.884273
+        ]
+      },
+      {
+        "radius": 3,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.301148,
+          1.756408,
+          2.21046,
+          1.878988
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.34534,
+          1.694463,
+          2.187759,
+          1.904119
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.326878,
+          1.68441,
+          2.173649,
+          1.88365
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.309014,
+          1.650242,
+          2.16072,
+          1.878368
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.316545,
+          1.625779,
+          2.098726,
+          1.811049
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.298479,
+          1.616133,
+          2.085191,
+          1.791581
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.280997,
+          1.583351,
+          2.072788,
+          1.786557
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.268938,
+          1.546911,
+          1.92733,
+          1.695261
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.251524,
+          1.537733,
+          1.9149,
+          1.677037
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.234675,
+          1.506541,
+          1.90351,
+          1.672334
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.196222,
+          1.451937,
+          1.703101,
+          1.530769
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.179807,
+          1.443322,
+          1.692117,
+          1.514314
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.163923,
+          1.414045,
+          1.682052,
+          1.510067
+        ]
+      }
+    ],
+    "fixed_band_descending": "CDBA"
+  },
+  "100kHz": {
+    "windows": [
+      {
+        "radius": 3,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.344665,
+          1.733759,
+          1.954181,
+          1.734972
+        ]
+      },
+      {
+        "radius": 3,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.330456,
+          1.729662,
+          1.956324,
+          1.741353
+        ]
+      },
+      {
+        "radius": 3,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.320544,
+          1.701335,
+          1.933549,
+          1.744937
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.362851,
+          1.72311,
+          1.888255,
+          1.687091
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.34845,
+          1.719038,
+          1.890325,
+          1.693295
+        ]
+      },
+      {
+        "radius": 4,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.338403,
+          1.690885,
+          1.868319,
+          1.696781
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.350817,
+          1.662708,
+          1.80793,
+          1.607353
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.336543,
+          1.658778,
+          1.809913,
+          1.613264
+        ]
+      },
+      {
+        "radius": 5,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.326585,
+          1.631612,
+          1.788843,
+          1.616585
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.274566,
+          1.567575,
+          1.693976,
+          1.52372
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.261098,
+          1.563871,
+          1.695834,
+          1.529324
+        ]
+      },
+      {
+        "radius": 6,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ADBC",
+        "ratio_A_to_D": [
+          1.251702,
+          1.538259,
+          1.676092,
+          1.532472
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          7,
+          12
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.191074,
+          1.429235,
+          1.548561,
+          1.438434
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          9,
+          14
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.178488,
+          1.425858,
+          1.55026,
+          1.443725
+        ]
+      },
+      {
+        "radius": 7,
+        "annulus": [
+          12,
+          17
+        ],
+        "normalized_curvature_ascending": "ABDC",
+        "ratio_A_to_D": [
+          1.169708,
+          1.402506,
+          1.532212,
+          1.446696
+        ]
+      }
+    ],
+    "fixed_band_descending": "CBDA"
+  }
+}

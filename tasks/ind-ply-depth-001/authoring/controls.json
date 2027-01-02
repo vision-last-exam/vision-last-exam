@@ -1,0 +1,790 @@
+{
+  "primary": {
+    "A_to_D": [
+      1.1639820337295532,
+      1.3085390329360962,
+      1.3558130264282227,
+      1.2782180309295654
+    ],
+    "order": "CBDA"
+  },
+  "simple_ordering": [
+    {
+      "signal": "velocity",
+      "r_pixels": 3,
+      "summary": "peak",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 3,
+      "summary": "median",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 3,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 3,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 3,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 5,
+      "summary": "peak",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 5,
+      "summary": "median",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 5,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 5,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 5,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 10,
+      "summary": "peak",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 10,
+      "summary": "median",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 10,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 10,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 10,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 50,
+      "summary": "peak",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 50,
+      "summary": "median",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 50,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 50,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "velocity",
+      "r_pixels": 50,
+      "summary": "p95",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 3,
+      "summary": "peak",
+      "order_descending": "ADCB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 3,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 3,
+      "summary": "mean",
+      "order_descending": "DACB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 3,
+      "summary": "rms",
+      "order_descending": "ADCB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 3,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 5,
+      "summary": "peak",
+      "order_descending": "ADCB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 5,
+      "summary": "median",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 5,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 5,
+      "summary": "rms",
+      "order_descending": "DACB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 5,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 10,
+      "summary": "peak",
+      "order_descending": "ADCB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 10,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 10,
+      "summary": "mean",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 10,
+      "summary": "rms",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 10,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 50,
+      "summary": "peak",
+      "order_descending": "CBAD"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 50,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 50,
+      "summary": "mean",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 50,
+      "summary": "rms",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "temporal_diff",
+      "r_pixels": 50,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 3,
+      "summary": "peak",
+      "order_descending": "ADBC"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 3,
+      "summary": "median",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 3,
+      "summary": "mean",
+      "order_descending": "ADCB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 3,
+      "summary": "rms",
+      "order_descending": "ADBC"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 3,
+      "summary": "p95",
+      "order_descending": "ADCB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 5,
+      "summary": "peak",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 5,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 5,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 5,
+      "summary": "rms",
+      "order_descending": "ACDB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 5,
+      "summary": "p95",
+      "order_descending": "ACDB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 10,
+      "summary": "peak",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 10,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 10,
+      "summary": "mean",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 10,
+      "summary": "rms",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 10,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 50,
+      "summary": "peak",
+      "order_descending": "DACB"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 50,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 50,
+      "summary": "mean",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 50,
+      "summary": "rms",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "vertical_gradient",
+      "r_pixels": 50,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 3,
+      "summary": "peak",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 3,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 3,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 3,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 3,
+      "summary": "p95",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 5,
+      "summary": "peak",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 5,
+      "summary": "median",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 5,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 5,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 5,
+      "summary": "p95",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 10,
+      "summary": "peak",
+      "order_descending": "CDBA"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 10,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 10,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 10,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 10,
+      "summary": "p95",
+      "order_descending": "CDAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 50,
+      "summary": "peak",
+      "order_descending": "DACB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 50,
+      "summary": "median",
+      "order_descending": "DCBA"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 50,
+      "summary": "mean",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 50,
+      "summary": "rms",
+      "order_descending": "DCAB"
+    },
+    {
+      "signal": "horizontal_gradient",
+      "r_pixels": 50,
+      "summary": "p95",
+      "order_descending": "DCAB"
+    }
+  ],
+  "file_size_ascending": "ABCD",
+  "khz": {
+    "10-20": {
+      "A_to_D": [
+        1.1009219884872437,
+        1.2270710468292236,
+        1.2839529514312744,
+        1.200245976448059
+      ],
+      "order": "CBDA"
+    },
+    "20-30": {
+      "A_to_D": [
+        1.1215150356292725,
+        1.27811598777771,
+        1.339704990386963,
+        1.254140019416809
+      ],
+      "order": "CBDA"
+    },
+    "30-40": {
+      "A_to_D": [
+        1.1415669918060303,
+        1.3143010139465332,
+        1.3865139484405518,
+        1.2843329906463623
+      ],
+      "order": "CBDA"
+    },
+    "40-50": {
+      "A_to_D": [
+        1.154911994934082,
+        1.3260639905929565,
+        1.3945729732513428,
+        1.293015956878662
+      ],
+      "order": "CBDA"
+    },
+    "50-60": {
+      "A_to_D": [
+        1.161160945892334,
+        1.330899953842163,
+        1.400344967842102,
+        1.2963709831237793
+      ],
+      "order": "CBDA"
+    },
+    "60-70": {
+      "A_to_D": [
+        1.168192982673645,
+        1.3324140310287476,
+        1.3982219696044922,
+        1.2998980283737183
+      ],
+      "order": "CBDA"
+    },
+    "70-80": {
+      "A_to_D": [
+        1.1600489616394043,
+        1.3229540586471558,
+        1.3696229457855225,
+        1.2774569988250732
+      ],
+      "order": "CBDA"
+    },
+    "80-90": {
+      "A_to_D": [
+        1.1611950397491455,
+        1.309061050415039,
+        1.3730289936065674,
+        1.2807350158691406
+      ],
+      "order": "CBDA"
+    },
+    "90-100": {
+      "A_to_D": [
+        1.1596239805221558,
+        1.3047230243682861,
+        1.3278919458389282,
+        1.2590680122375488
+      ],
+      "order": "CBDA"
+    },
+    "100-110": {
+      "A_to_D": [
+        1.1285539865493774,
+        1.2668410539627075,
+        1.3304630517959595,
+        1.2446420192718506
+      ],
+      "order": "CBDA"
+    },
+    "110-120": {
+      "A_to_D": [
+        1.0944939851760864,
+        1.2644439935684204,
+        1.2589060068130493,
+        1.2107690572738647
+      ],
+      "order": "BCDA"
+    },
+    "120-130": {
+      "A_to_D": [
+        1.062222957611084,
+        1.2015719413757324,
+        1.2646490335464478,
+        1.2065119743347168
+      ],
+      "order": "CDBA"
+    },
+    "130-140": {
+      "A_to_D": [
+        1.0625979900360107,
+        1.1535199880599976,
+        1.1847440004348755,
+        1.1316150426864624
+      ],
+      "order": "CBDA"
+    }
+  },
+  "full_drive_band": {
+    "A_to_D": [
+      1.176435947418213,
+      1.2156989574432373,
+      1.2285879850387573,
+      1.2189680337905884
+    ],
+    "order": "CDBA"
+  },
+  "early_late": [
+    {
+      "A_to_D": [
+        1.168897,
+        1.313208,
+        1.36166,
+        1.284401
+      ],
+      "order": "CBDA"
+    },
+    {
+      "A_to_D": [
+        1.21521,
+        1.392288,
+        1.408457,
+        1.342563
+      ],
+      "order": "CBDA"
+    }
+  ],
+  "geometry": [
+    {
+      "radius_px": 4,
+      "annulus": [
+        8,
+        13
+      ],
+      "A_to_D": [
+        1.1719859838485718,
+        1.343737006187439,
+        1.405493974685669,
+        1.3299659490585327
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 4,
+      "annulus": [
+        9,
+        14
+      ],
+      "A_to_D": [
+        1.1695359945297241,
+        1.3380550146102905,
+        1.403975009918213,
+        1.3300520181655884
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 4,
+      "annulus": [
+        10,
+        15
+      ],
+      "A_to_D": [
+        1.1672639846801758,
+        1.338987946510315,
+        1.3995790481567383,
+        1.3299360275268555
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 5,
+      "annulus": [
+        8,
+        13
+      ],
+      "A_to_D": [
+        1.1664199829101562,
+        1.3140950202941895,
+        1.3572800159454346,
+        1.2781360149383545
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 5,
+      "annulus": [
+        9,
+        14
+      ],
+      "A_to_D": [
+        1.1639820337295532,
+        1.3085390329360962,
+        1.3558130264282227,
+        1.2782180309295654
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 5,
+      "annulus": [
+        10,
+        15
+      ],
+      "A_to_D": [
+        1.1617200374603271,
+        1.3094520568847656,
+        1.351567029953003,
+        1.27810800075531
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 6,
+      "annulus": [
+        8,
+        13
+      ],
+      "A_to_D": [
+        1.1288349628448486,
+        1.2635079622268677,
+        1.3166710138320923,
+        1.2466269731521606
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 6,
+      "annulus": [
+        9,
+        14
+      ],
+      "A_to_D": [
+        1.1264749765396118,
+        1.2581650018692017,
+        1.3152480125427246,
+        1.2467080354690552
+      ],
+      "order": "CBDA"
+    },
+    {
+      "radius_px": 6,
+      "annulus": [
+        10,
+        15
+      ],
+      "A_to_D": [
+        1.1242860555648804,
+        1.2590429782867432,
+        1.3111289739608765,
+        1.2466000318527222
+      ],
+      "order": "CBDA"
+    }
+  ],
+  "other_acquisitions": {
+    "50kHz": {
+      "A_to_D": [
+        1.1423029899597168,
+        1.2708619832992554,
+        1.4515310525894165,
+        1.3427499532699585
+      ],
+      "order": "CDBA"
+    },
+    "100kHz": {
+      "A_to_D": [
+        1.1502790451049805,
+        1.2886580228805542,
+        1.3408550024032593,
+        1.2619320154190063
+      ],
+      "order": "CBDA"
+    }
+  }
+}

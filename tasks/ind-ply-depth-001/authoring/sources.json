@@ -1,0 +1,26 @@
+{
+  "Specimen2_251x251.png": {
+    "bytes": 21993,
+    "sha256": "42c6b6da3da7da71ae00836b24f2c89ba2799635b058c8830b36d1790d6d51c6"
+  },
+  "Specimen1_497x497.png": {
+    "bytes": 27222,
+    "sha256": "9a0ffa6fc72d331ba0b4f893ebb777f9ac2c09fb28f8641fbf38a122575dde3b"
+  },
+  "497x497p_5HC_200kHz_Specimen1.mat": {
+    "bytes": 571415501,
+    "sha256": "82d4e0bc48f6d07da917f28059608297178b7ea0ac1a5f8f9685174d2029e940"
+  },
+  "251x251p_chirp160_Specimen2.mat": {
+    "bytes": 289166835,
+    "sha256": "156e064d7465bce88f96f08192ff4cacb120b0eb328ab62125630e219ddff8e2"
+  },
+  "251x251p_50kHz_Specimen2.mat": {
+    "bytes": 144530114,
+    "sha256": "c49b01b5c18aeb4cd21f2607d4dc20633be6f300ff5fdecea679b26ef35c330b"
+  },
+  "251x251p_100kHz_Specimen2.mat": {
+    "bytes": 290846841,
+    "sha256": "61a500cd7bd1d057f951aac90cf9fbc3fd5a5329f1fc2e9eaf57a65a6782cf15"
+  }
+}

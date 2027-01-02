@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-ply-depth-001"
+version = "0.1.0"
+description = "Rank four hidden delaminations in a real laminate by their distance below the laser-facing surface."
+keywords = ["vle", "ultrasound", "composites", "vibrometry", "guided-waves"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.15640329"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 4
+image_resolution = "4 x 1504x1504"
+reward_rule = "1 for the exact shallowest-to-deepest permutation of A, B, C, D. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"

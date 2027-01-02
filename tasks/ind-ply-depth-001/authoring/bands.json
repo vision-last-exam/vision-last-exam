@@ -1,0 +1,457 @@
+{
+  "geometry": [
+    [
+      3,
+      7,
+      12
+    ],
+    [
+      3,
+      9,
+      14
+    ],
+    [
+      3,
+      12,
+      17
+    ],
+    [
+      4,
+      7,
+      12
+    ],
+    [
+      4,
+      9,
+      14
+    ],
+    [
+      4,
+      12,
+      17
+    ],
+    [
+      5,
+      7,
+      12
+    ],
+    [
+      5,
+      9,
+      14
+    ],
+    [
+      5,
+      12,
+      17
+    ],
+    [
+      6,
+      7,
+      12
+    ],
+    [
+      6,
+      9,
+      14
+    ],
+    [
+      6,
+      12,
+      17
+    ],
+    [
+      7,
+      7,
+      12
+    ],
+    [
+      7,
+      9,
+      14
+    ],
+    [
+      7,
+      12,
+      17
+    ]
+  ],
+  "results": {
+    "full": {
+      "all": {
+        "signed_desc": [
+          "ADBC",
+          "DABC",
+          "DACB",
+          "CBDA",
+          "DCBA",
+          "DCBA",
+          "BCAD",
+          "BCDA",
+          "DCBA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "DCBA"
+        ],
+        "energy_desc": [
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADCB",
+          "ADBC",
+          "ADBC",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 2,
+            "asc": 1
+          },
+          "energy_desc": {
+            "desc": 0,
+            "asc": 7
+          }
+        }
+      },
+      "band": {
+        "signed_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA"
+        ],
+        "energy_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 9,
+            "asc": 0
+          },
+          "energy_desc": {
+            "desc": 8,
+            "asc": 0
+          }
+        }
+      }
+    },
+    "direct_200us": {
+      "all": {
+        "signed_desc": [
+          "BADC",
+          "DBAC",
+          "DACB",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "BCDA",
+          "BCDA",
+          "CDBA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CDBA"
+        ],
+        "energy_desc": [
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADCB",
+          "ABDC",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 2,
+            "asc": 0
+          },
+          "energy_desc": {
+            "desc": 0,
+            "asc": 5
+          }
+        }
+      },
+      "band": {
+        "signed_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA"
+        ],
+        "energy_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 9,
+            "asc": 0
+          },
+          "energy_desc": {
+            "desc": 9,
+            "asc": 0
+          }
+        }
+      }
+    },
+    "half_0": {
+      "all": {
+        "signed_desc": [
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ABDC",
+          "DACB",
+          "DACB",
+          "ABCD",
+          "ADBC",
+          "ADCB",
+          "CBAD",
+          "DCBA",
+          "DCAB",
+          "CDAB",
+          "DCAB",
+          "DCAB"
+        ],
+        "energy_desc": [
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADBC",
+          "ADCB",
+          "ADBC",
+          "ADBC",
+          "ADCB",
+          "ADBC",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB",
+          "ADCB"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 0,
+            "asc": 4
+          },
+          "energy_desc": {
+            "desc": 0,
+            "asc": 8
+          }
+        }
+      },
+      "band": {
+        "signed_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA"
+        ],
+        "energy_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CDBA"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 9,
+            "asc": 0
+          },
+          "energy_desc": {
+            "desc": 8,
+            "asc": 0
+          }
+        }
+      }
+    },
+    "half_1": {
+      "all": {
+        "signed_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "BCDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA"
+        ],
+        "energy_desc": [
+          "CDBA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CDBA"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 10,
+            "asc": 0
+          },
+          "energy_desc": {
+            "desc": 8,
+            "asc": 0
+          }
+        }
+      },
+      "band": {
+        "signed_desc": [
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "BCDA",
+          "CDBA",
+          "CBDA",
+          "CDBA",
+          "CDBA",
+          "CBDA",
+          "CDBA"
+        ],
+        "energy_desc": [
+          "CDBA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CBDA",
+          "CDBA",
+          "CBDA",
+          "CBDA",
+          "CDBA"
+        ],
+        "hits": {
+          "signed_desc": {
+            "desc": 9,
+            "asc": 0
+          },
+          "energy_desc": {
+            "desc": 11,
+            "asc": 0
+          }
+        }
+      }
+    }
+  }
+}

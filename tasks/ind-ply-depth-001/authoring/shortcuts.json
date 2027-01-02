@@ -1,0 +1,162 @@
+{
+  "contrast": {
+    "descending": [
+      "DCAB",
+      "DCAB",
+      "DCAB",
+      "DCAB",
+      "DCAB"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "contrast_ratio": {
+    "descending": [
+      "ADCB",
+      "DACB",
+      "DACB",
+      "ACDB",
+      "ADCB",
+      "ADCB",
+      "ACDB",
+      "ADCB",
+      "ADCB",
+      "ACDB",
+      "DACB",
+      "DACB",
+      "DACB",
+      "DCAB",
+      "DCAB"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "gradient": {
+    "descending": [
+      "DCAB",
+      "DCAB",
+      "DCAB",
+      "DCAB",
+      "DCAB"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "gradient_ratio": {
+    "descending": [
+      "DACB",
+      "DCAB",
+      "DCAB",
+      "DACB",
+      "DCAB",
+      "DCAB",
+      "CDAB",
+      "DCAB",
+      "DCAB",
+      "CDAB",
+      "DCAB",
+      "DCAB",
+      "DCAB",
+      "DCAB",
+      "DCAB"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "gradient_normalized": {
+    "descending": [
+      "DBCA",
+      "DBCA",
+      "DCBA",
+      "DCBA",
+      "DCBA"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "gradient_normalized_ratio": {
+    "descending": [
+      "BDCA",
+      "BDCA",
+      "BDCA",
+      "BDCA",
+      "BDCA",
+      "BDCA",
+      "BCDA",
+      "BCDA",
+      "BCDA",
+      "BCDA",
+      "BCDA",
+      "BCDA",
+      "BCDA",
+      "BCDA",
+      "BDCA"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "curvature": {
+    "descending": [
+      "ADCB",
+      "ACDB",
+      "ACDB",
+      "ACDB",
+      "CDAB"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "curvature_ratio": {
+    "descending": [
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "DACB",
+      "DACB"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "curvature_normalized": {
+    "descending": [
+      "ACDB",
+      "ACDB",
+      "ACDB",
+      "ACDB",
+      "ACDB"
+    ],
+    "exact": 0,
+    "reverse": 0
+  },
+  "curvature_normalized_ratio": {
+    "descending": [
+      "ADBC",
+      "ADBC",
+      "ADBC",
+      "ADBC",
+      "ADBC",
+      "ADCB",
+      "ADBC",
+      "ADBC",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB",
+      "ADCB"
+    ],
+    "exact": 0,
+    "reverse": 7
+  }
+}

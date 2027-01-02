@@ -1,0 +1,18 @@
+Maciej Radzieński and Kai Zhu (2025)
+Dataset on comprehensive ultrasonic guided wavefield measurements of
+two GFRP plates with four round delaminations at various depths and in four
+distinct shapes, captured in both narrowband and broadband frequencies. Zenodo.
+https://doi.org/10.5281/zenodo.15640329
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The four measurement sheets are adapted from 251x251p_chirp160_Specimen2.mat.
+The changes are square crops, quarter turns, a shared linear quantization
+and tiling. Specimen2_251x251.png is the original fabrication drawing.
+The comparison measurements come from the same deposit.
+
+Related publication
+K. Zhu, M. Cao, W. Ostachowicz and M. Radzienski (2025).
+K-means aided broadband ultrasonic guided wavefield processing for
+damage detection in composite panels. Mechanical Systems and Signal
+Processing 231, 112696. https://doi.org/10.1016/j.ymssp.2025.112696
