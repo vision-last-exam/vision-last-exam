@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/forensics-fracture-span-001"
+version = "0.1.0"
+description = "Find a support vector through an assembly with missing direction records at two fragments."
+keywords = ["vle", "vision", "fracture", "assembly", "depth"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.1297382"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 90
+image_resolution = "480x480"
+reward_rule = "3D Euclidean span error at most 5 scan units inclusive."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
