@@ -1,0 +1,3 @@
+Wrote and verified [answer.json](./answer.json).
+
+Canceling pulses **67 and 88** uniquely maximizes the loss, with **9 missing cache–record pairs**. Both cancellations are individually harmless, and all 44 links remain present.

@@ -1,0 +1,27 @@
+shell_call,outcome,duration
+1,succeeded,0ms
+2,exited 1,126ms
+3,succeeded,1183ms
+4,succeeded,157ms
+5,succeeded,0ms
+6,succeeded,0ms
+7,succeeded,0ms
+8,succeeded,13593ms
+9,succeeded,0ms
+10,succeeded,0ms
+11,exited 1,939ms
+12,succeeded,1538ms
+13,succeeded,0ms
+14,succeeded,8556ms
+15,succeeded,0ms
+16,succeeded,1178ms
+17,succeeded,0ms
+18,succeeded,2173ms
+19,succeeded,0ms
+20,succeeded,456ms
+21,succeeded,389ms
+22,succeeded,0ms
+23,succeeded,8789ms
+24,succeeded,0ms
+25,succeeded,466ms
+26,succeeded,0ms

@@ -1,0 +1,35 @@
+{
+  "start": "2027-01-02T12:54:53.715775+00:00",
+  "wall_sec": 524.81,
+  "returncode": 0,
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "web_search": "disabled",
+  "inputs_intact": true,
+  "subagents": false,
+  "timeout": 7200,
+  "preflight": "preflight ok 2.4.6 1.17.1",
+  "network": "Solving tools offline; hosted inference",
+  "prompt": "instruction.md verbatim",
+  "reconnections": 8,
+  "files": {
+    "instruction.md": "ddeeab75f093411e526382fb9f84d38cd8a174d7989a41ce0d88c8f71bbde702",
+    "environment/assets/log.json": "8ac1f7073f95ddf6410492df6fb5725a70a492993e9cac93843cc94462b6d8db",
+    "environment/assets/scan.avi": "22633bd1e068e2e34631d14c351e8e24c6253a8a3aa3cbb2905adcae2e12b4df",
+    "tests/gt.json": "42f37d0d6327a5ce6ac2fe5880716421852804fa8d38855d3c143cb7e997f5aa",
+    "tests/evaluate.py": "cbdcd8a5d80acfbd67dec7ae3209997f730e1d3074c655d5435373e9ec053ea7",
+    "authoring/trial/answer.json": "fe989b01c509a01351d04e535505812cf1382fe4f438c423ce13251672821596",
+    "authoring/trial/final.txt": "147eada4bd48888bb716323f4837258a475ae824379745d6849033bada0184b9",
+    "authoring/trial/operations.csv": "d062b2854b7ee3824314eb4cd2712fb098ff52fd45cab2b919b75ed50200f414"
+  },
+  "report": {
+    "valid_format": true,
+    "reward": 1,
+    "correct_counts": 44,
+    "pair_correct": true,
+    "missing_correct": true
+  },
+  "incorrect_count_ids": [],
+  "omitted_losses": [],
+  "extra_losses": []
+}

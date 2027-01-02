@@ -1,0 +1,42 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/game-temporal-relay-001"
+version = "0.2.0"
+description = "Reconstruct a moving relay’s orientation from RGB and position telemetry and identify two individually harmless outages whose joint effect is maximal."
+keywords = ["vle", "game", "temporal networks", "counterfactual", "monocular reconstruction", "camera motion"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D08 Games & Magic"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "TUM RGB-D SLAM Dataset"
+source_id = "freiburg1_desk2"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x480"
+video_fps = 30
+video_duration_sec = 21.333333
+video_count = 1
+reward_rule = "Exact intact counts, ordered pulse IDs and unordered set of lost receiver-record pairs."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
