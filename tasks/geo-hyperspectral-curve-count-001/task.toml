@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = [
+  { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-hyperspectral-curve-count-001"
+version = "1.0.0"
+description = "Count how many of six candidate land-cover classes appear and the exact per-class pixel count by watching a fast silent lossless video of 2D spectral curves sweeping across homogeneous pixels of the CC0 Indian Pines AVIRIS cube, with no axis labels, calibration samples, or reference spectra"
+keywords = ["vle", "superhuman-vision", "hyperspectral", "spectral-curve", "counting", "AVIRIS", "Indian-Pines", "silent-video", "D05", "geo", "II. Hyper-Capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+face_policy = "strict_zero_face"
+audio_removed = true
+source_platform = "NASA/JPL AVIRIS (1992-06-12), Indian Pine Test Site 3"
+source_id = "Purdue University Research Repository doi:10.4231/R7RX991C; classic 200-band corrected cube and Indian_pines_gt.mat"
+source_license = "CC0 1.0 Universal"
+video_resolution = "200x128"
+video_fps = 10.0
+video_duration_sec = 17.6
+reward_rule = "binary pass/fail {0, 1}: 1 iff num_classes and every per-class count match the reference exactly"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

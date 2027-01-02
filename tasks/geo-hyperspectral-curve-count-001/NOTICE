@@ -1,0 +1,27 @@
+Data attribution and license text
+
+Indian Pine Test Site 3 hyperspectral cube and ground reference:
+  Providers: Marion F. Baumgardner, Larry L. Biehl, David A. Landgrebe (Purdue University)
+  Sensor: Airborne Visible/Infrared Imaging Spectrometer (AVIRIS), NASA/JPL, flown by NASA/Ames, 1992-06-12
+  Publisher: Purdue University Research Repository (PURR), Version 1.0, published 30 Sep 2015
+  DOI: 10.4231/R7RX991C
+  URL: https://purr.purdue.edu/publications/1947
+  License: CC0 1.0 Universal (Public Domain Dedication)
+  Citation:
+    Baumgardner, M. F.; Biehl, L. L.; Landgrebe, D. A. (2015). 220 Band AVIRIS
+    Hyperspectral Image Data Set: June 12, 1992 Indian Pine Test Site 3.
+    Purdue University Research Repository. doi:10.4231/R7RX991C
+
+Wavelength calibration:
+  Source: Calibration_Information_for_220_Channel_Data_Band_Set.txt, distributed with the
+  PURR publication above (same CC0 1.0 Universal license). The classic 200-band corrected
+  cube removes water-absorption channels 104-108, 150-163 and 220 (1-indexed channel number).
+
+Class-label conventions:
+  Ground-truth class names follow the standard UPV/EHU Indian Pines 16-class convention:
+    Corn (4), Grass-trees (6), Hay-windrowed (8), Soybean-min till (11), Wheat (13), Woods (14).
+  See authoring/curve_mapping.json for the candidate-class selection criterion.
+
+Note: The released scan.mkv is a lossless FFV1 grayscale re-encoding of 2D spectral curves
+derived from the 200-band per-band normalized cube, with all container and stream metadata
+stripped. No third-party copyrighted publication is redistributed with this task.

@@ -1,0 +1,15 @@
+{
+  "source_dataset": "Indian Pine Test Site 3 (AVIRIS, 1992-06-12), Purdue University Research Repository doi:10.4231/R7RX991C, CC0 1.0 Universal",
+  "candidate_classes": {
+    "C1": {"original_id": 4, "name": "Corn"},
+    "C2": {"original_id": 6, "name": "Grass-trees"},
+    "C3": {"original_id": 8, "name": "Hay-windrowed"},
+    "C4": {"original_id": 11, "name": "Soybean-min till"},
+    "C5": {"original_id": 13, "name": "Wheat"},
+    "C6": {"original_id": 14, "name": "Woods"}
+  },
+  "selection_criterion": "Same 6-class subset as geo-hyperspectral-landcover-001: exhaustive 6-class enumeration over 12 original classes with >=80 pure 3x3 core pixels, maximizing 5-fold spatial-block nearest-centroid CV (0.8787 vs random 0.1667).",
+  "present_classes": "5 of the 6 candidate classes are selected deterministically by the --counts argument; the omitted class is part of the ground truth (num_classes = 5).",
+  "pure_core_definition": "3x3 pixel window whose 9 pixels all share the same ground-truth class id",
+  "exemplar_pool_definition": "up to 200 non-selected pure-core pixels per class, sampled uniformly with a deterministic RNG from ALL 100%-label-pure 3x3 core pixels (no typicality ranking, no classifier-error screening); features are 14-anchor piecewise-linear continuum-removed, unsupervised z-scored 200-band spectra. Depends only on the public cube and ground truth, never on the blind answers."
+}
