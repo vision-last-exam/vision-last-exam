@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/answer.json", destination = "answer.json"}]
+
+[task]
+name = "vle/med-disc-asymmetry-001"
+version = "0.1.0"
+description = "Recover paired vertical cup and disc limits and signed inter-eye asymmetry."
+keywords = ["vle", "D02", "optic-disc"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Figshare"
+source_id = "10.6084/m9.figshare.14798004.v2"
+source_license = "GPL-3.0-or-later"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 12
+image_resolution = "1344x1344"
+reward_rule = "Exact larger side, endpoint tolerances 32/46/32/40 px, ratio error <= 0.10 and signed asymmetry error <= 0.10."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
