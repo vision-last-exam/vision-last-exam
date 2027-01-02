@@ -80,6 +80,7 @@ def main() -> int:
     prs = gh_api(f"repos/{args.repo}/pulls?state=open&per_page=100", paginate=True) or []
     now = dt.datetime.now(dt.timezone.utc)
 
+    arbitration: list[dict] = []
     ready: list[dict] = []
     waiting_reviewer: list[dict] = []
     waiting_author: list[dict] = []
@@ -104,6 +105,8 @@ def main() -> int:
         # Design holds suspend routing. A borderline or v0.2-candidate PR is held in the pool once review completes.
         if "design-todo" in labels:
             held.append(("design-todo", entry))
+        elif "needs-arbitration" in labels:
+            arbitration.append(entry)
         elif "v0.2-candidate" in labels and labels.isdisjoint({"waiting-on-reviewer", "waiting-on-author"}):
             pool_tag = "v0.2-candidate (v0.2-borderline)" if "v0.2-borderline" in labels else "v0.2-candidate"
             held.append((pool_tag, entry))
@@ -118,7 +121,7 @@ def main() -> int:
         else:
             untriaged.append(entry)
 
-    actionable_count = len(ready) + len(waiting_reviewer) + len(untriaged) + len(held)
+    actionable_count = len(arbitration) + len(ready) + len(waiting_reviewer) + len(untriaged) + len(held)
     if actionable_count == 0:
         print("No PRs currently awaiting maintainer or reviewer action; skipping digest.")
         return 0
@@ -132,6 +135,12 @@ def main() -> int:
         f"**Untriaged**: `{len(untriaged)}` | **Waiting on Author**: `{len(waiting_author)}`{held_count}",
         "",
     ]
+
+    if arbitration:
+        lines.extend(["#### Maintainer arbitration", "| PR | Author | Idle |", "| :--- | :--- | ---: |"])
+        for e in sorted(arbitration, key=lambda x: -x["age"]):
+            lines.append(f"| [#{e['number']}]({e['url']}) {escape_md_cell(e['title'])} | @{e['author']} | {e['age']:.1f}d |")
+        lines.append("")
 
     if waiting_reviewer:
         by_reviewer: dict[str, list[dict]] = {}
