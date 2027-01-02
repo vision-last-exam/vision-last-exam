@@ -1,0 +1,222 @@
+{
+  "task_id": "geo-sar-cloud-optic-001",
+  "fft_lattice_audit": {
+    "leaked_angles": 2,
+    "total": 13,
+    "mean_err90_deg": 19.45
+  },
+  "classical_baselines": {
+    "raw_NCC": {
+      "pass": 0,
+      "parent_hits": 2,
+      "total": 13
+    },
+    "grad_NCC": {
+      "pass": 0,
+      "parent_hits": 0,
+      "total": 13
+    },
+    "SIFT": {
+      "pass": 0,
+      "parent_hits": 1,
+      "total": 13
+    }
+  },
+  "sites": [
+    {
+      "role": "ref_01",
+      "site": "MountStHelens_Crater",
+      "lon": -122.19,
+      "lat": 46.2,
+      "s2_id": "S2A_MSIL2A_20240903T185921_R013_T10TES_20240904T021221",
+      "s2_dt": "2024-09-03",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241127T020213_20241127T020238_056734_06F66E_rtc",
+      "s1_dt": "2024-11-27",
+      "scene_cloud_frac": 0.182,
+      "local_cloud_frac": 0.342,
+      "diam_frac": 0.3695
+    },
+    {
+      "role": "ref_02",
+      "site": "GrandCanyon_Shinumo",
+      "lon": -112.35,
+      "lat": 36.22,
+      "s2_id": "S2A_MSIL2A_20240501T180921_R084_T12SUF_20240502T014709",
+      "s2_dt": "2024-05-01",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241124T133531_20241124T133556_056697_06F4FE_rtc",
+      "s1_dt": "2024-11-24",
+      "scene_cloud_frac": 0.264,
+      "local_cloud_frac": 0.24,
+      "diam_frac": 0.3254
+    },
+    {
+      "role": "sar_01.png -> optical_09.png",
+      "site": "SanRafael_Swell",
+      "lon": -110.72,
+      "lat": 38.75,
+      "s2_id": "S2A_MSIL2A_20240511T180921_R084_T12SWH_20240512T011035",
+      "s2_dt": "2024-05-11",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241119T132657_20241119T132722_056624_06F219_rtc",
+      "s1_dt": "2024-11-19",
+      "scene_cloud_frac": 0.236,
+      "local_cloud_frac": 0.238,
+      "diam_frac": 0.3798
+    },
+    {
+      "role": "sar_02.png -> optical_13.png",
+      "site": "Peru_ColcaCanyon",
+      "lon": -71.92,
+      "lat": -15.62,
+      "s2_id": "S2B_MSIL2A_20241129T145729_R039_T18LZH_20241129T182310",
+      "s2_dt": "2024-11-29",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241120T231700_20241120T231725_056644_06F2E3_rtc",
+      "s1_dt": "2024-11-20",
+      "scene_cloud_frac": 0.413,
+      "local_cloud_frac": 0.332,
+      "diam_frac": 0.3712
+    },
+    {
+      "role": "sar_03.png -> optical_02.png",
+      "site": "Andes_QuebradaHumahuaca",
+      "lon": -65.45,
+      "lat": -23.45,
+      "s2_id": "S2A_MSIL2A_20241125T142711_R053_T20KKV_20241125T195259",
+      "s2_dt": "2024-11-25",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241122T225811_20241122T225840_056673_06F412_rtc",
+      "s1_dt": "2024-11-22",
+      "scene_cloud_frac": 0.345,
+      "local_cloud_frac": 0.166,
+      "diam_frac": 0.347
+    },
+    {
+      "role": "sar_04.png -> optical_10.png",
+      "site": "Corsica_RestonicaRidges",
+      "lon": 9.05,
+      "lat": 42.22,
+      "s2_id": "S2A_MSIL2A_20241126T102351_R065_T32TMM_20241126T144153",
+      "s2_dt": "2024-11-26",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241123T172233_20241123T172258_056685_06F478_rtc",
+      "s1_dt": "2024-11-23",
+      "scene_cloud_frac": 0.213,
+      "local_cloud_frac": 0.338,
+      "diam_frac": 0.374
+    },
+    {
+      "role": "sar_05.png -> optical_07.png",
+      "site": "Ecuador_CotopaxiFlanks",
+      "lon": -78.44,
+      "lat": -0.68,
+      "s2_id": "S2B_MSIL2A_20241022T153629_R068_T17MQV_20241022T210630",
+      "s2_dt": "2024-10-22",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241125T232919_20241125T232944_056717_06F5CE_rtc",
+      "s1_dt": "2024-11-25",
+      "scene_cloud_frac": 0.202,
+      "local_cloud_frac": 0.235,
+      "diam_frac": 0.3392
+    },
+    {
+      "role": "sar_06.png -> optical_12.png",
+      "site": "Alps_AletschValley",
+      "lon": 8.05,
+      "lat": 46.42,
+      "s2_id": "S2A_MSIL2A_20241109T103241_R108_T32TMS_20241109T144448",
+      "s2_dt": "2024-11-09",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241123T172348_20241123T172413_056685_06F478_rtc",
+      "s1_dt": "2024-11-23",
+      "scene_cloud_frac": 0.396,
+      "local_cloud_frac": 0.368,
+      "diam_frac": 0.3132
+    },
+    {
+      "role": "sar_07.png -> optical_11.png",
+      "site": "NewZealand_MtCookValley",
+      "lon": 170.18,
+      "lat": -43.62,
+      "s2_id": "S2B_MSIL2A_20241121T223709_R072_T59GMM_20241121T234752",
+      "s2_dt": "2024-11-21",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241127T173956_20241127T174021_056743_06F6C9_rtc",
+      "s1_dt": "2024-11-27",
+      "scene_cloud_frac": 0.45,
+      "local_cloud_frac": 0.378,
+      "diam_frac": 0.3347
+    },
+    {
+      "role": "sar_08.png -> optical_01.png",
+      "site": "CapitolReef_Waterpocket",
+      "lon": -111.12,
+      "lat": 38.05,
+      "s2_id": "S2B_MSIL2A_20240903T180919_R084_T12SVH_20240903T222423",
+      "s2_dt": "2024-09-03",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241119T132657_20241119T132722_056624_06F219_rtc",
+      "s1_dt": "2024-11-19",
+      "scene_cloud_frac": 0.411,
+      "local_cloud_frac": 0.28,
+      "diam_frac": 0.3609
+    },
+    {
+      "role": "sar_09.png -> optical_08.png",
+      "site": "Idaho_HellsCanyon",
+      "lon": -116.62,
+      "lat": 45.45,
+      "s2_id": "S2A_MSIL2A_20241116T184641_R070_T11TNL_20241116T222659",
+      "s2_dt": "2024-11-16",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241127T135753_20241127T135818_056741_06F6B3_rtc",
+      "s1_dt": "2024-11-27",
+      "scene_cloud_frac": 0.251,
+      "local_cloud_frac": 0.275,
+      "diam_frac": 0.3525
+    },
+    {
+      "role": "sar_10.png -> optical_06.png",
+      "site": "Patagonia_TorresRidges",
+      "lon": -73.05,
+      "lat": -50.95,
+      "s2_id": "S2B_MSIL2A_20241127T141709_R010_T18FXJ_20241127T180610",
+      "s2_dt": "2024-11-27",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241114T235626_20241114T235651_056557_06EF5F_rtc",
+      "s1_dt": "2024-11-14",
+      "scene_cloud_frac": 0.425,
+      "local_cloud_frac": 0.373,
+      "diam_frac": 0.3544
+    },
+    {
+      "role": "sar_11.png -> optical_05.png",
+      "site": "Etna_VolcanicFlanks",
+      "lon": 15.02,
+      "lat": 37.76,
+      "s2_id": "S2B_MSIL2A_20241122T095229_R079_T33SVB_20241122T112120",
+      "s2_dt": "2024-11-22",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241126T050508_20241126T050533_056721_06F5EE_rtc",
+      "s1_dt": "2024-11-26",
+      "scene_cloud_frac": 0.322,
+      "local_cloud_frac": 0.234,
+      "diam_frac": 0.3227
+    },
+    {
+      "role": "sar_12.png -> optical_03.png",
+      "site": "Colorado_BlackCanyon",
+      "lon": -107.72,
+      "lat": 38.57,
+      "s2_id": "S2B_MSIL2A_20241116T175529_R141_T13SBC_20241116T212950",
+      "s2_dt": "2024-11-16",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241126T131830_20241126T131855_056726_06F62A_rtc",
+      "s1_dt": "2024-11-26",
+      "scene_cloud_frac": 0.272,
+      "local_cloud_frac": 0.16,
+      "diam_frac": 0.3581
+    },
+    {
+      "role": "sar_13.png -> optical_04.png",
+      "site": "Hawaii_HaleakalaCrater",
+      "lon": -156.22,
+      "lat": 20.72,
+      "s2_id": "S2A_MSIL2A_20241105T210921_R057_T04QGH_20241105T231051",
+      "s2_dt": "2024-11-05",
+      "s1_id": "S1A_IW_GRDH_1SDV_20241126T043125_20241126T043150_056721_06F5EB_rtc",
+      "s1_dt": "2024-11-26",
+      "scene_cloud_frac": 0.415,
+      "local_cloud_frac": 0.251,
+      "diam_frac": 0.347
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Third-Party Data Attribution
+
+This task uses open-access satellite imagery obtained via the Microsoft Planetary Computer STAC API:
+
+1. Copernicus Sentinel-2 L2A Optical Imagery
+   Source: European Union / ESA Copernicus Programme (sentinel-2-l2a collection)
+   License: Copernicus Free and Open Data Policy (Legal Notice on the use of Copernicus Sentinel Data and Service Information)
+
+2. Copernicus Sentinel-1 RTC C-Band Synthetic Aperture Radar Imagery
+   Source: European Union / ESA Copernicus Programme, Radiometrically Terrain Corrected by Microsoft Planetary Computer (sentinel-1-rtc collection)
+   License: Copernicus Free and Open Data Policy for underlying ESA Sentinel-1 data; Microsoft Planetary Computer RTC processing metadata under CC-BY-4.0
+
+All imagery consists solely of uninhabited or broad-scale natural mountain, canyon, glacier, and volcanic terrains with zero human faces or personally identifiable information.

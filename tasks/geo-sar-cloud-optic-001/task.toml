@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-sar-cloud-optic-001"
+version = "0.1.0"
+description = "4-DoF cross-modal circular registration of cloud-penetrating Sentinel-1 C-band SAR backscatter sub-ROIs onto 384x384 partially cloud-obscured Sentinel-2 optical discs across alpine, canyon, and volcanic terrains"
+keywords = ["vle", "superhuman-vision", "synthetic-aperture-radar", "cloud-occlusion", "sentinel-1", "sentinel-2", "remote-sensing", "4dof-registration", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "planetary_computer_copernicus"
+source_id = "Copernicus-Sentinel-1-RTC-VV-and-Sentinel-2-L2A-Cloudy"
+source_license = "Copernicus Free and Open Data"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "384x384 (parents), 128x128 (queries)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 13/13 blind circular Sentinel-1 C-band SAR sub-ROIs match their exact cloud-obscured Sentinel-2 optical disc as a valid bijection with center error <= 18.0 px and circular rotation error <= 12.0 deg"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
