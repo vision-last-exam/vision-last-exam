@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-iss-nightday-001"
+version = "0.1.0"
+description = "Cross-modal orbital night-to-day landmark grounding: given 3 shuffled independent metropolitan scenes, localize 9 marked illuminated urban infrastructure junctions (3 per scene, P1..P3) from oblique NASA ISS nighttime astronaut photographs onto wide arbitrarily rotated Copernicus Sentinel-2 daytime nadir true-color satellite maps (1400x1400 px, 22.0 m/px)."
+keywords = ["vle", "iss-nighttime", "sentinel-2", "cross-modal", "remote-sensing", "landmark-grounding", "oblique-to-nadir", "earth-observation", "georeferencing", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "nasa-eol-esa-copernicus"
+source_id = "NASA ISS Astronaut Photography of Earth (ISS033-E-20288, ISS062-E-82060, ISS070-E-27906, eol.jsc.nasa.gov / images.nasa.gov) paired with ESA Copernicus Sentinel-2 Level-2A 10 m True-Color GeoTIFF Granules (S2C_38RPN_20251031_0_L2A, S2B_52SCG_20251112_0_L2A, S2B_14QMG_20251106_0_L2A, S2B_14QNG_20251027_0_L2A) across 3 independent inland metropolitan basins"
+source_license = "Public Domain (U.S. Government / NASA Earth Science and Remote Sensing Unit) and Copernicus Sentinel Data Terms (Free, Full and Open Access)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 6
+image_resolution = "960x768;1400x1400"
+reward_rule = "Binary 1 iff all 9 marked physical junctions across scene_01..scene_03 (P1..P3 each) are localized within <= 25.0 px Euclidean error (inclusive) of their Sentinel-2 georeferenced daytime coordinates AND the 9-landmark mean Euclidean error is <= 15.0 px (inclusive); otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,17 @@
+Third-Party Data Attribution and License Notice
+===============================================
+
+This task contains derivative imagery built from two open, free-access orbital Earth observation archives:
+
+1. NASA International Space Station (ISS) Astronaut Photography of Earth
+   - Frames: ISS033-E-20288 (2012-11-13), ISS062-E-82060 (2020-03-05), ISS070-E-27906 (2023-11-19)
+   - Credit: Image Science and Analysis Laboratory, NASA-Johnson Space Center ("The Gateway to Astronaut Photography of Earth", https://eol.jsc.nasa.gov)
+   - License: Public Domain (U.S. Government Work)
+
+2. ESA Copernicus Sentinel-2 Level-2A Optical Satellite Imagery
+   - Granules: S2C_38RPN_20251031_0_L2A, S2B_52SCG_20251112_0_L2A, S2B_14QMG_20251106_0_L2A, S2B_14QNG_20251027_0_L2A
+   - Credit: Contains modified Copernicus Sentinel data (2025), processed via Element84 Earth Search Open COG Archive
+   - License: Copernicus Sentinel Data Terms (Free, Full and Open Access; Legal Notice on the use of Copernicus Sentinel Data and Service Information)
+
+3. Reference Landmark Coordinates
+   - Derived from OpenStreetMap (ODbL) physical infrastructure coordinates solely during offline authoring to analytically project daytime target centers onto Sentinel-2 UTM GeoTIFF grids; no map tiles or third-party vector data are redistributed in this task.
