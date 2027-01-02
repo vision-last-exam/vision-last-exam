@@ -1,0 +1,4 @@
+correlation: 16/28
+correlation, normalised per picture: 19/28
+cloud amount rank: 2/28
+file size rank: 1/28

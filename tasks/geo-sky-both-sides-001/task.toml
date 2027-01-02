@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-sky-both-sides-001"
+version = "0.1.0"
+description = "Pair 28 all-sky photographs with satellite pictures of the same clouds from above"
+keywords = ["vle", "clouds", "all-sky camera", "satellite", "cross-view", "fisheye", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "NREL/NLR Solar Radiation Research Laboratory all-sky imager (MIDC); USGS Landsat 8/9 Collection 2"
+source_id = "MIDC SRRLASI 10:40 MST frames, doi:10.5439/1052221; Landsat scene ids in authoring/sources.json"
+source_license = "US-DOE-NREL-Data-Terms (free use and copying with notice); Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 56
+image_resolution = "1200x1200"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 28 pairs are correct"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
