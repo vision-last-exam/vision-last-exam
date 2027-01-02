@@ -1,0 +1,40 @@
+Third-Party Data Notice — art-irr-underdrawing-001
+===================================================
+
+All visible-light RGB conservation photographs and near-infrared reflectography
+(IRR, 900–1700 nm) scans in this task are real museum conservation images from
+The Metropolitan Museum of Art Open Access collection, dedicated to the public
+domain under Creative Commons Zero (CC0 1.0 Universal), accessed via Wikimedia
+Commons:
+
+1. panel_01.png — Joseph Anton Koch, "Heroic Landscape with Rainbow" (1824)
+   - RGB: https://commons.wikimedia.org/wiki/File:Heroic_Landscape_with_Rainbow_MET_DP224123.jpg
+   - IRR: https://commons.wikimedia.org/wiki/File:Heroic_Landscape_with_Rainbow_MET_KochIRRnocap.jpg
+   - License: CC0 1.0 Universal (The Metropolitan Museum of Art Open Access)
+
+2. panel_02.png — Antoine-Louis Barye, "Tiger in Repose" (ca. 1850s–60s)
+   - RGB: https://commons.wikimedia.org/wiki/File:Tiger_in_Repose_MET_DP348637.jpg
+   - IRR: https://commons.wikimedia.org/wiki/File:Tiger_in_Repose_MET_02_Barye_TR_90_2015_Tiger_IRR_FINAL.jpg
+   - License: CC0 1.0 Universal (The Metropolitan Museum of Art Open Access)
+
+3. panel_03.png — Workshop of Herri met de Bles, "The Temptation of Saint Anthony" (ca. 1550–75)
+   - RGB: https://commons.wikimedia.org/wiki/File:The_Temptation_of_Saint_Anthony_MET_DP235224.jpg
+   - IRR: https://commons.wikimedia.org/wiki/File:The_Temptation_of_Saint_Anthony_MET_metdeBles_1976_1001_1_IRR.jpg
+   - License: CC0 1.0 Universal (The Metropolitan Museum of Art Open Access)
+
+4. panel_04.png — Joachim Beuckelaer, "Fish Market" (1568)
+   - RGB: https://commons.wikimedia.org/wiki/File:Fish_Market_MET_DP375107.jpg
+   - IRR: https://commons.wikimedia.org/wiki/File:Fish_Market_MET_LC-2015_146_IRR_FINAL.jpg
+   - License: CC0 1.0 Universal (The Metropolitan Museum of Art Open Access)
+
+Modifications:
+- Each painting was first aligned at full canvas between its visible RGB and
+  native IRR scan (SIFT+RANSAC affine initialization followed by multi-scale
+  gradient ECC) to establish an independent full-painting geometric mapping.
+- Face-free, signature-free rectangular sub-regions were cropped and resized
+  to 1024 px width as panel_01.png through panel_04.png.
+- Circular 192x192 (radius 90 px) IRR queries and two labeled reference patches
+  were area-integrated (3x3 subpixel supersampling) directly from the native
+  high-resolution (3496–6917 px) IRR scans under deterministic stratified
+  sampling, random rotation/scale/mirroring, and per-aperture percentile
+  normalization, with all EXIF/PNG metadata stripped.
