@@ -1,0 +1,22 @@
+{
+  "other_grips": 128,
+  "other_tips_below_1mm": 15,
+  "other_grips_below_1mm_rms": 0,
+  "min_other_grip_rms_mm": 2.013030847768584,
+  "tip_pairs": 1320,
+  "max_pair_storage_error_mm": 0.001147696686455646,
+  "reference_group": {
+    "tips": 640,
+    "median_mm": 5.27905263574916,
+    "rms_mm": 5.8507589425657995,
+    "p95_mm": 9.051520037884005,
+    "max_mm": 14.369001239212963
+  },
+  "test_case": {
+    "tips": 20,
+    "median_mm": 5.273570618207996,
+    "rms_mm": 5.2960072335253905,
+    "p95_mm": 6.48088826791186,
+    "max_mm": 6.532705077047562
+  }
+}

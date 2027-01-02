@@ -1,0 +1,104 @@
+{
+  "isolated": {
+    "centers": {
+      "old_reward": 1,
+      "reward": 1,
+      "max_mm": 8.408626,
+      "rms_mm": 4.491604,
+      "pair_max_mm": 0.001349,
+      "min_grip_surface_rms_mm": 7.255685
+    },
+    "rounded_centers": {
+      "old_reward": 1,
+      "reward": 1,
+      "max_mm": 8.435878,
+      "rms_mm": 4.537727,
+      "pair_max_mm": 0.932717,
+      "min_grip_surface_rms_mm": 7.292034
+    },
+    "surface": {
+      "old_reward": 1,
+      "reward": 0,
+      "max_mm": 16.995499,
+      "rms_mm": 8.428071,
+      "pair_max_mm": 20.03267,
+      "min_grip_surface_rms_mm": 0.0
+    },
+    "rounded_surface": {
+      "old_reward": 1,
+      "reward": 0,
+      "max_mm": 16.635685,
+      "rms_mm": 8.3867,
+      "pair_max_mm": 19.353409,
+      "min_grip_surface_rms_mm": 0.727338
+    }
+  },
+  "visual": {
+    "centers": {
+      "old_reward": 1,
+      "reward": 1,
+      "max_mm": 8.825663,
+      "rms_mm": 5.394098,
+      "pair_max_mm": 0.001485,
+      "min_grip_surface_rms_mm": 7.005144
+    },
+    "rounded_centers": {
+      "old_reward": 1,
+      "reward": 1,
+      "max_mm": 9.066625,
+      "rms_mm": 5.432324,
+      "pair_max_mm": 1.037549,
+      "min_grip_surface_rms_mm": 6.821016
+    },
+    "surface": {
+      "old_reward": 1,
+      "reward": 0,
+      "max_mm": 16.995499,
+      "rms_mm": 8.983147,
+      "pair_max_mm": 20.072208,
+      "min_grip_surface_rms_mm": 0.0
+    },
+    "rounded_surface": {
+      "old_reward": 1,
+      "reward": 0,
+      "max_mm": 16.635685,
+      "rms_mm": 8.968329,
+      "pair_max_mm": 19.200712,
+      "min_grip_surface_rms_mm": 0.722523
+    }
+  },
+  "recorded": {
+    "centers": {
+      "old_reward": 1,
+      "reward": 1,
+      "max_mm": 0.0,
+      "rms_mm": 0.0,
+      "pair_max_mm": 0.0,
+      "min_grip_surface_rms_mm": 6.760593
+    },
+    "rounded_centers": {
+      "old_reward": 1,
+      "reward": 1,
+      "max_mm": 0.654994,
+      "rms_mm": 0.459746,
+      "pair_max_mm": 0.778038,
+      "min_grip_surface_rms_mm": 6.810117
+    },
+    "surface": {
+      "old_reward": 1,
+      "reward": 0,
+      "max_mm": 16.341184,
+      "rms_mm": 7.863835,
+      "pair_max_mm": 20.662431,
+      "min_grip_surface_rms_mm": 0.0
+    },
+    "rounded_surface": {
+      "old_reward": 1,
+      "reward": 0,
+      "max_mm": 16.202871,
+      "rms_mm": 7.77167,
+      "pair_max_mm": 19.68076,
+      "min_grip_surface_rms_mm": 0.721582
+    }
+  }
+}

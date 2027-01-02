@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-grip-heat-001"
+version = "0.1.0"
+description = "Find a set of matching hand shapes and recover all 20 terminal joint centers for four objects using thermal contact maps."
+keywords = ["vle", "thermal-contact", "inverse-kinematics", "registration"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "ContactPose"
+source_id = "facebookresearch/ContactPose full28_use"
+source_license = "MIT, CC-BY-3.0, CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 48
+image_resolution = "256x256"
+reward_rule = "Correct set, maximum tip error <= 20 mm, RMS <= 12 mm, every tip-pair distance error <= 1.75 mm and each grip RMS distance to the sampled surface >= 1 mm."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"

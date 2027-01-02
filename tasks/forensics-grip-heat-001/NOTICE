@@ -1,0 +1,24 @@
+Samarth Brahmbhatt, Chengcheng Tang, Christopher D. Twigg, Charles C. Kemp and James Hays. ContactPose, ECCV 2020.
+https://github.com/facebookresearch/ContactPose
+
+Projected measured contact maps and surfaces into six axis views. Re-expressed measured hand joints in local coordinates and shuffled the sets. ContactPose data carry the MIT license. Model credits and licenses follow.
+
+MIT, CC-BY-3.0, CC-BY-4.0
+cup model by Ablapo. https://www.thingiverse.com/thing:87437  https://creativecommons.org/licenses/by/3.0/ CC BY 3.0. Modified model, reprojected for this task.
+wine_glass model by Michael Spivey. http://www.3dprintmakers.com/collection/3d-print/item/miniature-wine-glass  https://creativecommons.org/licenses/by/3.0 CC BY 3.0. Modified model, reprojected for this task.
+cell_phone model by Microsoft. https://sketchfab.com/models/56abf3a79ad848a5a23a23919538667b  https://creativecommons.org/licenses/by/4.0/ CC BY 4.0. Modified model, reprojected for this task.
+hammer model by Microsoft. https://sketchfab.com/models/480dee0b497a47768bce4b828f700bae  https://creativecommons.org/licenses/by/4.0/ CC BY 4.0. Modified model, reprojected for this task.
+
+MIT License
+Copyright (c) 2020 Facebook, Inc. and its affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.

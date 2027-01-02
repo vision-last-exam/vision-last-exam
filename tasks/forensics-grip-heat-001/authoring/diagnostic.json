@@ -1,0 +1,142 @@
+{
+  "reference": {
+    "objects": {
+      "object_cell_phone": {
+        "first": "S03",
+        "runner_up": "S02",
+        "true_rank": 3,
+        "top_gap": 0.013038035734442177
+      },
+      "object_cup": {
+        "first": "S23",
+        "runner_up": "S31",
+        "true_rank": 1,
+        "top_gap": 0.11017133760312614
+      },
+      "object_hammer": {
+        "first": "S03",
+        "runner_up": "S20",
+        "true_rank": 14,
+        "top_gap": 0.033164760835261875
+      },
+      "object_wine_glass": {
+        "first": "S23",
+        "runner_up": "S19",
+        "true_rank": 1,
+        "top_gap": 0.024243811196964282
+      }
+    },
+    "all": {
+      "first": "S23",
+      "runner_up": "S03",
+      "true_rank": 1,
+      "top_gap": 0.12853149996896374
+    },
+    "drop_one": {
+      "object_cell_phone": {
+        "first": "S23",
+        "runner_up": "S31",
+        "true_rank": 1,
+        "top_gap": 0.11685955532803338
+      },
+      "object_cup": {
+        "first": "S03",
+        "runner_up": "S23",
+        "true_rank": 2,
+        "top_gap": 0.020437728304801173
+      },
+      "object_hammer": {
+        "first": "S23",
+        "runner_up": "S03",
+        "true_rank": 1,
+        "top_gap": 0.19567619792317936
+      },
+      "object_wine_glass": {
+        "first": "S23",
+        "runner_up": "S03",
+        "true_rank": 1,
+        "top_gap": 0.06576351419575488
+      }
+    },
+    "heat_only_sum": {
+      "first": "S23",
+      "runner_up": "S02",
+      "true_rank": 1,
+      "top_gap": 0.07375667191933521
+    },
+    "coarse_locations_given_set": {
+      "max": 78.78228374981651,
+      "rms": 40.047276245210895
+    }
+  },
+  "alternate": {
+    "objects": {
+      "object_cell_phone": {
+        "first": "S03",
+        "runner_up": "S02",
+        "true_rank": 3,
+        "top_gap": 0.013929110024193392
+      },
+      "object_cup": {
+        "first": "S23",
+        "runner_up": "S05",
+        "true_rank": 1,
+        "top_gap": 0.0719938857248017
+      },
+      "object_hammer": {
+        "first": "S03",
+        "runner_up": "S31",
+        "true_rank": 4,
+        "top_gap": 0.02302682460711125
+      },
+      "object_wine_glass": {
+        "first": "S23",
+        "runner_up": "S31",
+        "true_rank": 1,
+        "top_gap": 0.05780901006620287
+      }
+    },
+    "all": {
+      "first": "S23",
+      "runner_up": "S03",
+      "true_rank": 1,
+      "top_gap": 0.1460626591625518
+    },
+    "drop_one": {
+      "object_cell_phone": {
+        "first": "S23",
+        "runner_up": "S03",
+        "true_rank": 1,
+        "top_gap": 0.16614121675270033
+      },
+      "object_cup": {
+        "first": "S23",
+        "runner_up": "S03",
+        "true_rank": 1,
+        "top_gap": 0.030876452605576254
+      },
+      "object_hammer": {
+        "first": "S23",
+        "runner_up": "S03",
+        "true_rank": 1,
+        "top_gap": 0.19285685744898662
+      },
+      "object_wine_glass": {
+        "first": "S23",
+        "runner_up": "S03",
+        "true_rank": 1,
+        "top_gap": 0.048313450680391945
+      }
+    },
+    "heat_only_sum": {
+      "first": "S23",
+      "runner_up": "S12",
+      "true_rank": 1,
+      "top_gap": 0.056972395975918744
+    },
+    "coarse_locations_given_set": {
+      "max": 21.841010841360063,
+      "rms": 13.687627915470271
+    }
+  }
+}

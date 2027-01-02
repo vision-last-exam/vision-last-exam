@@ -1,0 +1,73 @@
+[
+  {
+    "time": "2026-12-28T09:04:56.210874+00:00",
+    "manifest": "e1662964a9e46cacb4c4dc1c41f454ca27350836a30f551f76a6e77931846137",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "correct": 5,
+      "total": 5
+    },
+    "version": 1,
+    "submitted_inputs": false
+  },
+  {
+    "time": "2026-12-28T09:24:03.873440+00:00",
+    "manifest": "4431f4a4523939f727c2711e6b2762e91785994405f456caaa136dc63a81dd59",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "correct": 3,
+      "total": 3
+    },
+    "version": 2,
+    "submitted_inputs": false
+  },
+  {
+    "time": "2026-12-28T09:42:33.766365+00:00",
+    "manifest": "9775808557516c58ae64b4086dd46a38b4cc2b53f38a0557da928823dd73c2bc",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "correct": 3,
+      "total": 3
+    },
+    "version": 3,
+    "submitted_inputs": false
+  },
+  {
+    "time": "2026-12-28T10:00:21.579324+00:00",
+    "manifest": "a401c0b118a3453e97ecf2d2f2e99a20e06f5b67f232bbf686858c8db0ed69bd",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "correct": 3,
+      "total": 3
+    },
+    "version": 4,
+    "submitted_inputs": false
+  },
+  {
+    "time": "2026-12-28T10:47:48.328072+00:00",
+    "manifest": "7ded17320b2f44a2041176b9ead3989ac4db4941427b9cb6f1a5a23445d8b00e",
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "reward": 1,
+    "detail": {
+      "correct_set": true,
+      "max": 8.825662736352777,
+      "rms": 5.394098100435392
+    },
+    "version": 5,
+    "submitted_inputs": true
+  }
+]

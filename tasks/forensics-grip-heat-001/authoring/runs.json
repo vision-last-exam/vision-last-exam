@@ -1,0 +1,102 @@
+{
+  "visual": {
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "time": "2026-12-28T10:47:48.328072+00:00",
+    "web_search": 0,
+    "mode": "Fresh context with the task prompt and assets only. The shell restricted networking during analysis. Only the command that saved the completed JSON ran outside the sandbox.",
+    "method": "Reconstructed the thermal surfaces and aligned 33 anatomical pose sets, then refined rotations and translations with estimates of finger radii, thermal contact centroids and penetration costs.",
+    "reward": 1,
+    "detail": {
+      "correct_set": true,
+      "max": 8.825662736352777,
+      "rms": 5.394098100435392
+    },
+    "manifest": "7ded17320b2f44a2041176b9ead3989ac4db4941427b9cb6f1a5a23445d8b00e",
+    "input_files_checked": true
+  },
+  "isolated": {
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "harness": "codex-cli 0.180.0-alpha.5.1 on Windows",
+    "code_execution": true,
+    "start_utc": "2026-12-30T14:19:42+00:00",
+    "end_utc": "2026-12-30T14:27:28+00:00",
+    "input_revision": "1887d5b29672a1aea5e3545897d5d4ad9725598f",
+    "manifest_sha256": "7ded17320b2f44a2041176b9ead3989ac4db4941427b9cb6f1a5a23445d8b00e",
+    "input_files_checked": 53,
+    "inputs_unchanged": true,
+    "context": "Fresh session with instruction.md and the released assets in workspace/. The file count includes instruction.md. The verifier ran after the session ended.",
+    "web_search": 0,
+    "cli_args": [
+      "--ignore-user-config",
+      "--no-read-memories",
+      "--no-subagents",
+      "--web-search",
+      "disabled",
+      "--sandbox",
+      "workspace-write",
+      "-c",
+      "windows.sandbox=\"mxc\"",
+      "-c",
+      "approval_policy=\"never\"",
+      "-c",
+      "sandbox_workspace_write.network_access=false",
+      "-c",
+      "features.apps=false",
+      "--ephemeral",
+      "--json",
+      "--skip-git-repo-check",
+      "--model",
+      "gpt-6.3-astra",
+      "--effort",
+      "xhigh"
+    ],
+    "probe_before_reading_inputs": {
+      "python": "import os,socket; s=socket.socket(); s.settimeout(3); e=s.connect_ex(('1.1.1.1',443)); s.close(); print('ISOLATION',os.getenv('CODEX_SANDBOX_NETWORK_DISABLED'),e); assert os.getenv('CODEX_SANDBOX_NETWORK_DISABLED')=='1' and e==10013",
+      "stdout": "ISOLATION 1 10013",
+      "exit_code": 0,
+      "result": "WSAEACCES (10013), outbound TCP connection denied."
+    },
+    "answer_sha256": "93ae9f34495898247c26daaf91c91070f05f8038a713856fac0a952a01374b6c",
+    "predicted_set": "S23",
+    "correct_set": true,
+    "within_20mm": 20,
+    "total": 20,
+    "max_error_mm": 8.408625867145833,
+    "rms_error_mm": 4.491603524402025,
+    "reward": 1,
+    "method": "Reconstructed the thermal surfaces from the depth and heat maps, fitted all 33 pose sets with rigid transforms and refined the four grips against the contact patches.",
+    "answer": "isolated.json",
+    "network": "Windows MXC denied outbound network access for sandboxed commands. The host CLI handled model inference."
+  },
+  "text": {
+    "model": "gpt-6.3-astra",
+    "effort": "xhigh",
+    "web_search": 0,
+    "mode": "An independent run saw the ten frozen instructions only. It inferred IDs, used motion and geometry priors and generated full answers. No input files, keys or feedback were supplied.",
+    "instruction_sha256": "72cb16e3b6909e35d91d02ef881f1df7572de371a5d8d95c557ab859729308f3",
+    "raw_reward": 0,
+    "raw_detail": {
+      "status": "schema"
+    },
+    "normalization": "Object directory names restored, retaining all guessed coordinates and the guessed set.",
+    "normalized_detail": {
+      "status": "wrong set"
+    },
+    "normalized_reward": 0
+  },
+  "scoring_replay": {
+    "prior_revision": "6ec20d49d4d53a3672feae73c18979d9141fcf6c",
+    "prior_instruction_sha256": "72cb16e3b6909e35d91d02ef881f1df7572de371a5d8d95c557ab859729308f3",
+    "prior_manifest_sha256": "7ded17320b2f44a2041176b9ead3989ac4db4941427b9cb6f1a5a23445d8b00e",
+    "current_manifest_sha256": "4ed8f74704e7518aa84728febd4157ae6c0d319e1bc45b9002ec9efcd2fee73f",
+    "media_files_unchanged": 52,
+    "current_grader_sha256": "37ff8068c43817263f7e6bbd55650b853296236d702520e72468190fe3ad1124",
+    "method": "Regraded both saved predictions with the shape and surface checks. The revised instructions retain the same 52 assets and response format.",
+    "evidence": "projection.json",
+    "visual_reward": 1,
+    "isolated_reward": 1,
+    "prompt_only_reward": 0
+  }
+}
