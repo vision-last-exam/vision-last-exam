@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-tidal-gap-001"
+version = "0.1.0"
+description = "Recover the metric offset between separated patches of moving water from one aerial recording."
+keywords = ["vle", "vision", "hydrometry", "dispersion", "advection"]
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.21309008"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "448x224"
+video_fps = 30.0
+video_duration_sec = 32.0
+reward_rule = "One centre displacement within 0.45 m Euclidean error inclusive."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

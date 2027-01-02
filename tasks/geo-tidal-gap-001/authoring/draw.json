@@ -1,0 +1,13 @@
+{
+  "protocol": "B2 wind-exposed recording, first 960 frames. Centre about x 600 (cross-section), y 579 (mid height). Uniform integer edge gap 64 to 144 and signed row offset -96 to 96. Before testing recovery. No redraw.",
+  "left": [
+    306,
+    480
+  ],
+  "right": [
+    671,
+    455
+  ],
+  "side": 224,
+  "frames": 960
+}
