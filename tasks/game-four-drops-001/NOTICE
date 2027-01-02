@@ -1,0 +1,13 @@
+Multimodal Dataset for Connect Four, 2025
+Pankaj Kumar G, Arun Kumar M N and Anitha M L
+https://doi.org/10.5281/zenodo.17578932
+https://zenodo.org/records/17578932/files/Connect4_Videos.zip
+Member Connect4_Videos/12.mp4
+
+The source recording and the derived rail.mp4 are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Changes include a fixed crop to hands and entry rail, conversion to H.264
+at nominal 30 fps preserving frame order and count, removal of metadata,
+and renaming. The recording had no audio stream. No endorsement is implied.
