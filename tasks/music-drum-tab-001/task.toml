@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/music-drum-tab-001"
+version = "0.2.0"
+description = "Transcribe a silent three-view drum kit performance in compound 12/8 meter into exact bar-by-bar 16th-note drum tablature across all four limbs."
+keywords = ["silent-video", "drum-tablature", "four-limb-coordination", "compound-meter", "music-transcription"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "youtube"
+source_id = "ytKTf--YVYg"
+source_license = "YouTube-Standard-Academic-Research"
+video_resolution = "1920x768"
+video_fps = 60
+video_duration_sec = 21.22
+reward_rule = "Binary {0, 1}. All 8 bar objects, all 7 drum kit voices (C, HH, T1, T2, S, FT, BD), and all 24 sixteenth-note grid slots per bar must match ground truth exactly. Missing, extra, wrong-length, invalid-symbol, or malformed entries receive 0."
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+workdir = "/workspace"
+network_mode = "public"
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+build_timeout_sec = 900
+
+[verifier]
+environment_mode = "shared"
+timeout_sec = 120
