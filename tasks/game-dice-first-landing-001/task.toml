@@ -1,0 +1,37 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/game-dice-first-landing-001"
+version = "1.0.0"
+description = "Link the first landings in one dice throw to the clacks on the recording and the final upward faces."
+keywords = ["dice", "multiple impacts", "occlusion", "audio-visual reasoning"]
+
+[metadata]
+domain = "D08 Games & Magic"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+audio_removed = false
+video_resolution = "1030x720"
+video_fps = 30
+video_duration_sec = 9.6
+source_platform = "Wikimedia Commons"
+source_id = "Dice-rolling-slowmotion-2018-9.webm"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+reward_rule = "Exact sequence of six integer labels in audio order."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 30
+environment_mode = "shared"
