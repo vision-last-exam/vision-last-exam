@@ -1,0 +1,17 @@
+The retinal image files retain their own licence, CC BY-NC 4.0.
+https://creativecommons.org/licenses/by-nc/4.0/
+Use and redistribution of these images are limited to noncommercial purposes under that licence.
+
+José Joaquim de Moura Ramos, Jorge Novo Buján, Enrique J. Carmona Suárez and Marcos Ortega Hortas.
+FOCTAIR: Fluorescein angiography and OCT angiography dataset for retinal image registration.
+Zenodo, https://doi.org/10.5281/zenodo.24341396
+Dataset_FA_OCTA.zip, MD5 1232bd4abc6d70b371a13068b797b347.
+Original study: Martínez-Río et al., Computers in Biology and Medicine 134 (2021), 104529.
+https://doi.org/10.1016/j.compbiomed.2021.104529
+
+Changes for this research evaluation: selected one angiogram from a single visit of one
+study eye and all 55 available study-eye 3 × 3 mm superficial fields. Shuffled and
+renamed the scans, removed source metadata, covered the scale legend outside
+the circular retinal field and stored identical RGB channels once as grayscale.
+No retinal pixels were cropped or geometrically transformed. No endorsement is
+implied. This research task is not a clinical decision aid or a diagnostic test.
