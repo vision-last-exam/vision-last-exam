@@ -1,0 +1,142 @@
+{
+  "utterances": [
+    {
+      "utterance_id": "U01",
+      "text": "WHY DON'T YOU MOVE THE PONY",
+      "duration_slices": 4,
+      "slice_energy": [
+        0.332759,
+        0.223608,
+        0.308462,
+        0.175964
+      ]
+    },
+    {
+      "utterance_id": "U02",
+      "text": "ONLY NAME IT WHATEVER I HAVE I OFFER THEE",
+      "duration_slices": 6,
+      "slice_energy": [
+        0.29402,
+        0.441591,
+        0.369621,
+        0.402157,
+        0.325887,
+        0.178041
+      ]
+    },
+    {
+      "utterance_id": "U03",
+      "text": "WHERE IS THAT",
+      "duration_slices": 3,
+      "slice_energy": [
+        0.531167,
+        0.448872,
+        0.436229
+      ]
+    },
+    {
+      "utterance_id": "U04",
+      "text": "THIS WAS CARRIED OUT TO THE LETTER",
+      "duration_slices": 4,
+      "slice_energy": [
+        0.304572,
+        0.579867,
+        0.341429,
+        0.367973
+      ]
+    },
+    {
+      "utterance_id": "U05",
+      "text": "HOW WOULD THE PAPERS TALK ABOUT IT",
+      "duration_slices": 4,
+      "slice_energy": [
+        0.419915,
+        0.239364,
+        0.212642,
+        0.234428
+      ]
+    },
+    {
+      "utterance_id": "U06",
+      "text": "HE ENTREATED ME TO TELL HIM THE TRUTH",
+      "duration_slices": 6,
+      "slice_energy": [
+        0.241736,
+        0.333111,
+        0.2055,
+        0.30838,
+        0.182468,
+        0.088761
+      ]
+    },
+    {
+      "utterance_id": "U07",
+      "text": "IT'S JUST LIKE HIM HE MURMURED",
+      "duration_slices": 5,
+      "slice_energy": [
+        0.368859,
+        0.27938,
+        0.143387,
+        0.153954,
+        0.229984
+      ]
+    },
+    {
+      "utterance_id": "U08",
+      "text": "TO PICKLE EGGS",
+      "duration_slices": 3,
+      "slice_energy": [
+        0.120897,
+        0.414556,
+        0.277511
+      ]
+    },
+    {
+      "utterance_id": "U09",
+      "text": "OTTO WINKED AT ME",
+      "duration_slices": 3,
+      "slice_energy": [
+        0.106276,
+        0.40407,
+        0.141115
+      ]
+    },
+    {
+      "utterance_id": "U10",
+      "text": "HOW WE MUST SIMPLIFY",
+      "duration_slices": 5,
+      "slice_energy": [
+        0.406527,
+        0.454354,
+        0.305508,
+        0.236998,
+        0.192473
+      ]
+    },
+    {
+      "utterance_id": "U11",
+      "text": "THE POOR FELLOW STAYED IN THAT WELL ALL NIGHT",
+      "duration_slices": 6,
+      "slice_energy": [
+        0.334941,
+        0.340608,
+        0.34536,
+        0.345348,
+        0.476767,
+        0.247936
+      ]
+    },
+    {
+      "utterance_id": "U12",
+      "text": "FOR AMBROSCH MY MAMA COME HERE",
+      "duration_slices": 5,
+      "slice_energy": [
+        0.42683,
+        0.405788,
+        0.376807,
+        0.208696,
+        0.096494
+      ]
+    }
+  ]
+}

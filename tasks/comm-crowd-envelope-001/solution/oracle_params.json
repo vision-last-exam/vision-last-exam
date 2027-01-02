@@ -1,0 +1,12 @@
+{
+  "width": 192,
+  "height": 96,
+  "frame_rate_fps": 24,
+  "slice_frames": 12,
+  "slice_seconds": 0.5,
+  "total_slices": 32,
+  "base_luminance": 60.0,
+  "luminance_scale": 100.0,
+  "carrier_amplitude": 50.0,
+  "tolerance": 0.0009
+}

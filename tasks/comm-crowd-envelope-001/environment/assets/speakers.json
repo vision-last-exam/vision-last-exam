@@ -1,0 +1,36 @@
+{
+  "speakers": [
+    {
+      "speaker_id": "S1",
+      "gain": 0.57
+    },
+    {
+      "speaker_id": "S2",
+      "gain": 1.12
+    },
+    {
+      "speaker_id": "S3",
+      "gain": 0.69
+    },
+    {
+      "speaker_id": "S4",
+      "gain": 1.24
+    },
+    {
+      "speaker_id": "S5",
+      "gain": 0.83
+    },
+    {
+      "speaker_id": "S6",
+      "gain": 0.61
+    },
+    {
+      "speaker_id": "S7",
+      "gain": 1.18
+    },
+    {
+      "speaker_id": "S8",
+      "gain": 0.95
+    }
+  ]
+}

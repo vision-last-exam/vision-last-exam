@@ -1,0 +1,139 @@
+{
+  "task": "comm-crowd-envelope-001",
+  "actual_instance": {
+    "tolerance": 0.0009,
+    "solution_count": 1,
+    "unique": true,
+    "matches_gt": true,
+    "nodes": 70,
+    "max_slice_extraction_error": 0.00022065444444446802
+  },
+  "local_ambiguity_counterexample": {
+    "matches_per_slice_min": 1,
+    "matches_per_slice_mean": 2.906,
+    "matches_per_slice_max": 8,
+    "slices_with_multiple_local_matches": 25,
+    "greedy_nearest_cells_correct": 246,
+    "greedy_nearest_cells_total": 256,
+    "greedy_reward": 0,
+    "note": "per-slice nearest product ignores chronological order and injective assignment; it fails despite zero extraction noise"
+  },
+  "relaxed_tolerance_counterexample": {
+    "first_non_unique_tolerance": 0.0022,
+    "alternate_plan": {
+      "active_sequence": [
+        "S5",
+        "S8",
+        "S3",
+        "S5",
+        "S3",
+        "S3",
+        "S6",
+        "S5",
+        "S2",
+        "S5",
+        "S7",
+        "S8",
+        "S7",
+        "S8",
+        "S2",
+        "S1",
+        "S7",
+        "S2",
+        "S2",
+        "S1",
+        "S6",
+        "S6",
+        "S4",
+        "S3",
+        "S6",
+        "S5",
+        "S2",
+        "S7",
+        "S1",
+        "S4",
+        "S2",
+        "S4"
+      ],
+      "utterance_assignment": {
+        "S1": "U08",
+        "S2": "U11",
+        "S3": "U04",
+        "S4": "U09",
+        "S5": "U07",
+        "S6": "U05",
+        "S7": "U01",
+        "S8": "U03"
+      },
+      "nodes": 136,
+      "differs_from_gt": true
+    },
+    "note": "beyond this tolerance a second global plan fits the decoded slice means; the shipped oracle tolerance 0.0009 is safely below it"
+  },
+  "synthetic_counterexamples": {
+    "colliding_fingerprints_equal_gains": {
+      "num_solutions": 4,
+      "solutions": [
+        {
+          "active_sequence": [
+            0,
+            1
+          ],
+          "assignment": [
+            0,
+            1
+          ]
+        },
+        {
+          "active_sequence": [
+            0,
+            1
+          ],
+          "assignment": [
+            1,
+            0
+          ]
+        },
+        {
+          "active_sequence": [
+            1,
+            0
+          ],
+          "assignment": [
+            1,
+            0
+          ]
+        },
+        {
+          "active_sequence": [
+            1,
+            0
+          ],
+          "assignment": [
+            0,
+            1
+          ]
+        }
+      ],
+      "nodes": 9,
+      "conclusion": "without distinct products, constraints still allow assignment swaps; this is why fingerprints/gains must be non-colliding"
+    },
+    "distinct_fingerprints_positive_control": {
+      "num_solutions": 1,
+      "solutions": [
+        {
+          "active_sequence": [
+            0,
+            1
+          ],
+          "assignment": [
+            0,
+            1
+          ]
+        }
+      ],
+      "nodes": 3,
+      "conclusion": "distinct products yield exactly one global plan"
+    }
+  }
+}

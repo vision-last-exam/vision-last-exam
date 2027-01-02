@@ -1,0 +1,187 @@
+{
+  "task": "comm-crowd-envelope-001",
+  "source": {
+    "corpus": "LibriSpeech dev-clean (OpenSLR resource 12), CC BY 4.0",
+    "utterances": 12,
+    "distinct_source_speakers": 12,
+    "official_transcripts": true
+  },
+  "video": {
+    "resolution": "192x96",
+    "fps": 24,
+    "frames": 384,
+    "duration_sec": 16.0,
+    "total_slices": 32,
+    "slice_frames": 12,
+    "slice_seconds": 0.5,
+    "codec": "FFV1 lossless grayscale MKV, 0 audio streams, metadata stripped",
+    "max_codec_pixel_diff": 0,
+    "assets_mib": 1.834
+  },
+  "envelope_band": {
+    "lowpass_cutoff_hz": 8.0,
+    "fps": 24,
+    "nyquist_hz": 12.0,
+    "speech_intelligible_band_preserved": false
+  },
+  "plan": {
+    "speaker_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "gains": {
+      "S1": 0.57,
+      "S2": 1.12,
+      "S3": 0.69,
+      "S4": 1.24,
+      "S5": 0.83,
+      "S6": 0.61,
+      "S7": 1.18,
+      "S8": 0.95
+    },
+    "candidate_durations": {
+      "U01": 4,
+      "U02": 6,
+      "U03": 3,
+      "U04": 4,
+      "U05": 4,
+      "U06": 6,
+      "U07": 5,
+      "U08": 3,
+      "U09": 3,
+      "U10": 5,
+      "U11": 6,
+      "U12": 5
+    },
+    "assigned_durations": {
+      "S1": 3,
+      "S2": 6,
+      "S3": 4,
+      "S4": 3,
+      "S5": 5,
+      "S6": 4,
+      "S7": 4,
+      "S8": 3
+    },
+    "interleaving_attempt": 0,
+    "active_sequence": [
+      "S5",
+      "S8",
+      "S3",
+      "S5",
+      "S3",
+      "S3",
+      "S6",
+      "S5",
+      "S2",
+      "S5",
+      "S7",
+      "S8",
+      "S7",
+      "S8",
+      "S2",
+      "S1",
+      "S7",
+      "S2",
+      "S2",
+      "S1",
+      "S6",
+      "S4",
+      "S6",
+      "S3",
+      "S6",
+      "S5",
+      "S2",
+      "S7",
+      "S1",
+      "S4",
+      "S2",
+      "S4"
+    ],
+    "utterance_assignment": {
+      "S1": "U08",
+      "S2": "U11",
+      "S3": "U04",
+      "S4": "U09",
+      "S5": "U07",
+      "S6": "U05",
+      "S7": "U01",
+      "S8": "U03"
+    },
+    "assignment_seed": 20270102
+  },
+  "oracle": {
+    "algorithm": "decode ripple video -> per-frame mean luminance -> slice-mean envelope -> exhaustive DFS matching gain*slice_energy in candidate order with injective speaker-candidate assignment",
+    "reward": 1,
+    "cells_correct": 256,
+    "cells_total": 256,
+    "assignments_correct": 8,
+    "assignments_total": 8,
+    "nodes_on_decoded_video": 70,
+    "max_slice_extraction_error": 0.00022065444444446802,
+    "mean_slice_extraction_error": 8.549312499999675e-05,
+    "tolerance": 0.0009
+  },
+  "uniqueness_audit": {
+    "tol_0.0003": {
+      "solution_count_capped_at_5": 1,
+      "unique": true,
+      "nodes": 39
+    },
+    "tol_0.0006": {
+      "solution_count_capped_at_5": 1,
+      "unique": true,
+      "nodes": 50
+    },
+    "tol_0.0009": {
+      "solution_count_capped_at_5": 1,
+      "unique": true,
+      "nodes": 70
+    },
+    "tol_0.0012": {
+      "solution_count_capped_at_5": 1,
+      "unique": true,
+      "nodes": 73
+    },
+    "tol_0.0015": {
+      "solution_count_capped_at_5": 1,
+      "unique": true,
+      "nodes": 73
+    },
+    "tol_0.002": {
+      "solution_count_capped_at_5": 1,
+      "unique": true,
+      "nodes": 75
+    },
+    "tol_0.003": {
+      "solution_count_capped_at_5": 2,
+      "unique": false,
+      "nodes": 162
+    }
+  },
+  "local_ambiguity": {
+    "local_matches_per_slice_min": 1,
+    "local_matches_per_slice_mean": 2.906,
+    "local_matches_per_slice_max": 8,
+    "note": "compact per-slice fingerprints match several (speaker,candidate,segment) products locally; only global order/injection constraints resolve them"
+  },
+  "anti_template_audit": {
+    "greedy_per_slice_nearest": {
+      "cells_correct": 246,
+      "cells_total": 256,
+      "assignments_correct": 8,
+      "assignments_total": 8,
+      "reward_if_submitted": 0,
+      "max_nearest_distance": 0.00022065444444446802
+    },
+    "duration_only_subset_count_sum_32": 12,
+    "zero_media_baseline_reward": 0,
+    "random_guess_log10_probability_bound": -31.31
+  }
+}

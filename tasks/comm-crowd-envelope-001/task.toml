@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-crowd-envelope-001"
+version = "1.0.0"
+description = "Recover an 8-speaker x 32-slice sparse active matrix and each speaker's assigned utterance from a silent lossless video of a low-frequency ripple field whose spatial mean luminance encodes a time-multiplexed scalar crowd envelope, with compact energy-duration fingerprints for 12 candidate utterances"
+keywords = ["vle", "superhuman-vision", "communication", "crowd-envelope", "sparse-activation", "utterance-assignment", "silent-video", "D11", "comm", "II. Hyper-Capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+face_policy = "strict_zero_face"
+audio_removed = true
+source_platform = "LibriSpeech dev-clean (OpenSLR resource 12)"
+source_id = "LibriSpeech dev-clean speaker-disjoint utterances and official normalized transcripts; controlled synthetic ripple visualization"
+source_license = "CC-BY-4.0"
+video_resolution = "192x96"
+video_fps = 24.0
+video_duration_sec = 16.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 256 active-matrix cells and all 8 speaker-to-utterance assignments match the reference exactly"
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
