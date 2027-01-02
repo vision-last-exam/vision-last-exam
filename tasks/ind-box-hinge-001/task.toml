@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-box-hinge-001"
+version = "0.2.0"
+description = "Identify independently sanded parts on a dismantled box frame and locate the first hinge on that map."
+keywords = ["vle", "vision", "assembly", "object-permanence", "spatial-tracking"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.4047982, 03_noglove_cam1_720 and cam2"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "800x492"
+video_fps = 30.0
+video_duration_sec = 184.033333
+reward_rule = "Exact clockwise wall identities from the top in the last square standing pose and ordered pair marking the first hinge."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
