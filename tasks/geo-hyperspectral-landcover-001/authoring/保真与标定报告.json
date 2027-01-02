@@ -1,0 +1,122 @@
+{
+  "source": "Indian Pine Test Site 3, AVIRIS 200-band corrected cube, Purdue PURR doi:10.4231/R7RX991C (CC0 1.0)",
+  "seed": 20261231,
+  "crop": [
+    0,
+    0,
+    145,
+    145
+  ],
+  "band_count": 200,
+  "wavelength_range_nm": [
+    400.02,
+    2489.11
+  ],
+  "resolution": "145x145",
+  "fps": 9.0,
+  "duration_sec": 22.222,
+  "box": 3,
+  "box_selection": "uniform deterministic sampling from ALL 100%-label-pure 3x3 core windows (no typicality ranking, no classifier-error screening), Manhattan separation >= 10 px",
+  "detector": "piecewise-linear continuum removal at 14 fixed anchor wavelengths, public unsupervised CR z-scoring, nearest neighbor to non-blind CR pure-core exemplars (<=200/class)",
+  "max_codec_pixel_diff": 0,
+  "min_margin": 19.1822,
+  "oracle_self_check": {
+    "unit_01": {
+      "prediction": "C4",
+      "reference": "C4",
+      "pass": true,
+      "margin": 19.1822,
+      "runner_up": "C1"
+    },
+    "unit_02": {
+      "prediction": "C6",
+      "reference": "C6",
+      "pass": true,
+      "margin": 101.2813,
+      "runner_up": "C2"
+    },
+    "unit_03": {
+      "prediction": "C5",
+      "reference": "C5",
+      "pass": true,
+      "margin": 68.6701,
+      "runner_up": "C6"
+    },
+    "unit_04": {
+      "prediction": "C2",
+      "reference": "C2",
+      "pass": true,
+      "margin": 39.702,
+      "runner_up": "C5"
+    },
+    "unit_05": {
+      "prediction": "C3",
+      "reference": "C3",
+      "pass": true,
+      "margin": 103.0556,
+      "runner_up": "C1"
+    },
+    "unit_06": {
+      "prediction": "C1",
+      "reference": "C1",
+      "pass": true,
+      "margin": 26.2575,
+      "runner_up": "C4"
+    },
+    "unit_07": {
+      "prediction": "C4",
+      "reference": "C4",
+      "pass": true,
+      "margin": 45.4909,
+      "runner_up": "C1"
+    },
+    "unit_08": {
+      "prediction": "C3",
+      "reference": "C3",
+      "pass": true,
+      "margin": 127.0744,
+      "runner_up": "C4"
+    },
+    "unit_09": {
+      "prediction": "C2",
+      "reference": "C2",
+      "pass": true,
+      "margin": 56.2974,
+      "runner_up": "C6"
+    },
+    "unit_10": {
+      "prediction": "C6",
+      "reference": "C6",
+      "pass": true,
+      "margin": 113.9336,
+      "runner_up": "C2"
+    },
+    "unit_11": {
+      "prediction": "C5",
+      "reference": "C5",
+      "pass": true,
+      "margin": 78.1224,
+      "runner_up": "C2"
+    },
+    "unit_12": {
+      "prediction": "C1",
+      "reference": "C1",
+      "pass": true,
+      "margin": 47.3751,
+      "runner_up": "C4"
+    }
+  },
+  "oracle_all_pass": true,
+  "anti_template_audit": {
+    "raw_z": {
+      "kmeans_best_permutation": 9,
+      "unit_count": 12,
+      "full_score_blocked": true
+    },
+    "cr_z": {
+      "kmeans_best_permutation": 11,
+      "unit_count": 12,
+      "full_score_blocked": true
+    }
+  }
+}

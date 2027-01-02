@@ -1,0 +1,134 @@
+{
+  "classes": [
+    {
+      "class_id": "C1",
+      "name": "Corn",
+      "spectral_basis": "Moderate red chlorophyll absorption near 660-680 nm, a moderate near-infrared plateau around 720-760 nm, and elevated shortwave-infrared reflectance around 2000-2200 nm with a shallow 970 nm water depression.",
+      "diagnostic_absorption_nm": [
+        [
+          660,
+          680
+        ],
+        [
+          970,
+          1000
+        ],
+        [
+          2000,
+          2200
+        ]
+      ]
+    },
+    {
+      "class_id": "C2",
+      "name": "Grass-trees",
+      "spectral_basis": "Strong red chlorophyll absorption near 660-680 nm followed by a steep red-edge rise to a pronounced near-infrared plateau; moderate 970 nm water absorption and declining shortwave-infrared reflectance.",
+      "diagnostic_absorption_nm": [
+        [
+          660,
+          680
+        ],
+        [
+          970,
+          1000
+        ],
+        [
+          2000,
+          2200
+        ]
+      ]
+    },
+    {
+      "class_id": "C3",
+      "name": "Hay-windrowed",
+      "spectral_basis": "Moderate red absorption with a weak red-edge step, a local reflectance maximum near 970 nm, and a broadly flat shortwave-infrared continuum; dry cut vegetation with little green chlorophyll.",
+      "diagnostic_absorption_nm": [
+        [
+          660,
+          680
+        ],
+        [
+          970,
+          1000
+        ],
+        [
+          2000,
+          2200
+        ]
+      ]
+    },
+    {
+      "class_id": "C4",
+      "name": "Soybean-min till",
+      "spectral_basis": "Shallow red chlorophyll absorption near 660-680 nm, a low-contrast red edge, and a high nearly flat shortwave-infrared continuum with a noticeable 970 nm depression; broadleaf canopy over tilled soil.",
+      "diagnostic_absorption_nm": [
+        [
+          660,
+          680
+        ],
+        [
+          970,
+          1000
+        ],
+        [
+          2000,
+          2200
+        ]
+      ]
+    },
+    {
+      "class_id": "C5",
+      "name": "Wheat",
+      "spectral_basis": "Strong red absorption, a gentle red-edge transition to a modest near-infrared plateau, and a steadily decreasing shortwave-infrared continuum; dense small-grain canopy.",
+      "diagnostic_absorption_nm": [
+        [
+          660,
+          680
+        ],
+        [
+          970,
+          1000
+        ],
+        [
+          2000,
+          2200
+        ]
+      ]
+    },
+    {
+      "class_id": "C6",
+      "name": "Woods",
+      "spectral_basis": "Very strong red absorption with a steep red edge to a bright near-infrared plateau, followed by a marked decline into the shortwave infrared with a pronounced 970 nm water band; forest canopy with structural shadowing.",
+      "diagnostic_absorption_nm": [
+        [
+          660,
+          680
+        ],
+        [
+          970,
+          1000
+        ],
+        [
+          2000,
+          2200
+        ]
+      ]
+    }
+  ],
+  "continuum_anchors_nm": [
+    400,
+    500,
+    560,
+    680,
+    760,
+    860,
+    1070,
+    1300,
+    1600,
+    1850,
+    2050,
+    2100,
+    2300,
+    2489
+  ]
+}
