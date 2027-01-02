@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/answer.json", destination = "answer.json"}]
+
+[task]
+name = "vle/med-acral-ridges-001"
+version = "0.1.0"
+description = "Recover interrupted plantar dermatoglyphics and distinguish reader-consensus parallel ridge patterns."
+keywords = ["vle", "D02", "dermoscopy"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "ISIC Archive"
+source_id = "10.34970/669187"
+source_license = "CC-BY-NC"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 20
+image_resolution = "448x448"
+reward_rule = "Exact bijection, clockwise quarter-turns and ridge consensus per field."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
