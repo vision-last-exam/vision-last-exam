@@ -1,0 +1,55 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "xhigh",
+      "date": "2027-01-03",
+      "invocation": [
+        "codex",
+        "exec",
+        "-m",
+        "gpt-6.3-astra",
+        "-c",
+        "model_reasoning_effort=\"xhigh\"",
+        "-c",
+        "web_search=\"disabled\"",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "--skip-git-repo-check",
+        "--ephemeral",
+        "--ignore-user-config",
+        "--disable",
+        "apps",
+        "--disable",
+        "multi_agent",
+        "--disable",
+        "memories",
+        "-C",
+        "<isolated workspace>",
+        "--json",
+        "-"
+      ],
+      "prompt": "Solve the task described in instruction.md using only the images in this directory. Do not search the web and do not access any files outside this directory. Work strictly within this directory on E:, use local Python only, keep OPENBLAS_NUM_THREADS=1 and OpenCV threads=1, and never use Docker or G:. Write your final answer to answer.json.",
+      "initial_files": [
+        "instruction.md",
+        "assets/ (104 PNGs)"
+      ],
+      "instruction_sha256": "9d765d8aa38be3064efdb05efbf93a55a7d05250e437fe45df532e6c7eed1407",
+      "all_hashes_unchanged": true,
+      "tool_network": "Web search disabled via CLI flag and network access prohibited by prompt; OS-level network airgap was not enabled due to Windows UAC restrictions.",
+      "commands": 93,
+      "exit_status": 0,
+      "elapsed_seconds": 977.69,
+      "events_sha256": "f4725dfa847eb6f2d9c726fb682f2565d6f0774e95f2ab739766bfa7727fd879",
+      "answer": {
+        "obverse_match": "c27",
+        "reverse_match": "c38"
+      },
+      "reward": 0,
+      "correct_fields": 1,
+      "fields": 2,
+      "grading": "External tests/evaluate.py on the submitted file after normal exit.",
+      "analysis": "The agent correctly matched obverse c27 by aligning the temple curls and lower curl fork. On the worn reverse, it narrowed to c08 and c38 and selected c38 based on the saddle point, lower tunic edge, and horse neck cuts rather than the true catalogue reverse mate c04 (ANS 1981.165.2)."
+    }
+  ]
+}
