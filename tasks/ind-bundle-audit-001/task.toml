@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/ind-bundle-audit-001"
+version = "1.0.0"
+description = "Reconcile a spoken stock check with placements by two receivers."
+keywords = ["logistics", "inventory", "occlusion", "egocentric", "audio-visual"]
+
+[metadata]
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "audio_visual"
+audio_removed = false
+face_policy = "strict_zero_face"
+video_resolution = "336x160"
+video_fps = 10
+video_duration_sec = 90.0
+source_platform = "Hugging Face"
+source_id = "FraunhoferIPK/IndEgo 3_Logistics_Organization 475_0801_1, User 1 and User 16"
+source_license = "CC-BY-4.0"
+reward_rule = "Exact undercounted length and placement set, no duplicates."
+
+[agent]
+timeout_sec = 7200
+
+[verifier]
+timeout_sec = 45
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 3072
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
