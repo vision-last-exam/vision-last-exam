@@ -1,0 +1,30 @@
+{
+  "all_empty_prior": {
+    "reward": 0,
+    "nets_passed": 2,
+    "total_tp": 0,
+    "total_fp": 0,
+    "total_fn": 18
+  },
+  "m1_floodfill_slot_t95": {
+    "reward": 0,
+    "nets_passed": 0,
+    "total_tp": 0,
+    "total_fp": 14,
+    "total_fn": 18
+  },
+  "m1_floodfill_slot_t110": {
+    "reward": 0,
+    "nets_passed": 0,
+    "total_tp": 0,
+    "total_fp": 12,
+    "total_fn": 18
+  },
+  "m1_floodfill_slot_t125": {
+    "reward": 0,
+    "nets_passed": 0,
+    "total_tp": 0,
+    "total_fp": 39,
+    "total_fn": 18
+  }
+}

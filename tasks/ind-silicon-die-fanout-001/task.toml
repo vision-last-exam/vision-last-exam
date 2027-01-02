@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-silicon-die-fanout-001"
+version = "0.1.0"
+description = "Exhaustively trace eight multi-layer NMOS silicon die nets across pixel-registered top-metal and delayered substrate optical micrographs and localize all driven enhancement-mode transistor gates with unknown fan-out counts (0-6, including negative controls)"
+keywords = ["vle", "real", "D04", "industrial", "hyper-capacity", "semiconductor", "microscopy", "reverse-engineering", "netlist"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Visual6502"
+source_id = "Visual6502 Rev D optical die micrographs and hardware-verified netlist (6502_top.png, 6502_sub.png, segdefs.js, transdefs.js)"
+source_license = "CC-BY-NC-SA-3.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 4
+image_resolution = "1550x1550"
+reward_rule = "All 8/8 multi-layer silicon nets pass simultaneously: exact per-net driven enhancement-mode transistor gate count match (0 FP, 0 FN; including 0 on negative-control nets) and 1-to-1 localization within <= 18.0 px of ground-truth gate centers."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

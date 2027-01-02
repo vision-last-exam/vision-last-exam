@@ -1,0 +1,92 @@
+{
+  "reward": 0,
+  "schema_valid": true,
+  "errors": [],
+  "tolerance_px": 18.0,
+  "nets_passed": 0,
+  "nets_total": 8,
+  "total_tp": 4,
+  "total_fp": 13,
+  "total_fn": 14,
+  "total_gt": 18,
+  "nets": {
+    "N01": {
+      "passed": false,
+      "pred_count": 0,
+      "gt_count": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "matched_dists_px": []
+    },
+    "N02": {
+      "passed": false,
+      "pred_count": 1,
+      "gt_count": 0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "matched_dists_px": []
+    },
+    "N03": {
+      "passed": false,
+      "pred_count": 2,
+      "gt_count": 5,
+      "tp": 0,
+      "fp": 2,
+      "fn": 5,
+      "matched_dists_px": []
+    },
+    "N04": {
+      "passed": false,
+      "pred_count": 3,
+      "gt_count": 3,
+      "tp": 0,
+      "fp": 3,
+      "fn": 3,
+      "matched_dists_px": []
+    },
+    "N05": {
+      "passed": false,
+      "pred_count": 5,
+      "gt_count": 1,
+      "tp": 0,
+      "fp": 5,
+      "fn": 1,
+      "matched_dists_px": []
+    },
+    "N06": {
+      "passed": false,
+      "pred_count": 2,
+      "gt_count": 3,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "matched_dists_px": [
+        0.82,
+        1.94
+      ]
+    },
+    "N07": {
+      "passed": false,
+      "pred_count": 2,
+      "gt_count": 0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "matched_dists_px": []
+    },
+    "N08": {
+      "passed": false,
+      "pred_count": 2,
+      "gt_count": 3,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "matched_dists_px": [
+        9.87,
+        1.26
+      ]
+    }
+  }
+}

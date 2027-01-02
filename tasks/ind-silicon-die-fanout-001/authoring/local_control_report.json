@@ -1,0 +1,172 @@
+{
+  "evaluator": "gpt-6.3-astra (xhigh, strictly OS-airgapped)",
+  "protocol": "18 blinded 4-choice local panels (1 true enhancement-mode MOSFET gate vs 3 same-die hard distractors: depletion pull-up load, buried contact pit, M1-to-poly contact via)",
+  "correct": 18,
+  "total": 18,
+  "accuracy": 1.0,
+  "network_audit_hits": 0,
+  "trials": {
+    "T01": {
+      "net_id": "N01",
+      "block": "die_a",
+      "gate_idx": 1,
+      "gt": "A",
+      "pred": "A",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T02": {
+      "net_id": "N08",
+      "block": "die_b",
+      "gate_idx": 1,
+      "gt": "B",
+      "pred": "B",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T03": {
+      "net_id": "N08",
+      "block": "die_b",
+      "gate_idx": 3,
+      "gt": "A",
+      "pred": "A",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T04": {
+      "net_id": "N04",
+      "block": "die_a",
+      "gate_idx": 2,
+      "gt": "D",
+      "pred": "D",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T05": {
+      "net_id": "N03",
+      "block": "die_a",
+      "gate_idx": 2,
+      "gt": "A",
+      "pred": "A",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T06": {
+      "net_id": "N01",
+      "block": "die_a",
+      "gate_idx": 3,
+      "gt": "B",
+      "pred": "B",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T07": {
+      "net_id": "N06",
+      "block": "die_b",
+      "gate_idx": 2,
+      "gt": "B",
+      "pred": "B",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T08": {
+      "net_id": "N01",
+      "block": "die_a",
+      "gate_idx": 2,
+      "gt": "D",
+      "pred": "D",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T09": {
+      "net_id": "N04",
+      "block": "die_a",
+      "gate_idx": 3,
+      "gt": "D",
+      "pred": "D",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T10": {
+      "net_id": "N03",
+      "block": "die_a",
+      "gate_idx": 1,
+      "gt": "D",
+      "pred": "D",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T11": {
+      "net_id": "N04",
+      "block": "die_a",
+      "gate_idx": 1,
+      "gt": "D",
+      "pred": "D",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T12": {
+      "net_id": "N08",
+      "block": "die_b",
+      "gate_idx": 2,
+      "gt": "C",
+      "pred": "C",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T13": {
+      "net_id": "N05",
+      "block": "die_b",
+      "gate_idx": 1,
+      "gt": "A",
+      "pred": "A",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T14": {
+      "net_id": "N06",
+      "block": "die_b",
+      "gate_idx": 1,
+      "gt": "A",
+      "pred": "A",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T15": {
+      "net_id": "N06",
+      "block": "die_b",
+      "gate_idx": 3,
+      "gt": "A",
+      "pred": "A",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T16": {
+      "net_id": "N03",
+      "block": "die_a",
+      "gate_idx": 3,
+      "gt": "A",
+      "pred": "A",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T17": {
+      "net_id": "N03",
+      "block": "die_a",
+      "gate_idx": 5,
+      "gt": "B",
+      "pred": "B",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    },
+    "T18": {
+      "net_id": "N03",
+      "block": "die_a",
+      "gate_idx": 4,
+      "gt": "D",
+      "pred": "D",
+      "correct": true,
+      "chosen_type": "enh_gate"
+    }
+  }
+}

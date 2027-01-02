@@ -1,0 +1,17 @@
+Visual6502 Rev D Silicon Die Micrographs and Hardware-Verified Netlist
+Copyright (c) 2010 Greg James, Brian Silverman, Barry Silverman
+Original source URL: http://www.visual6502.org/
+
+The optical die photographs (6502_top.png, 6502_sub.png) and polygon/transistor
+netlist definitions (segdefs.js, transdefs.js) used to derive the rotated interior
+crops and ground-truth transistor-gate coordinates in this task are licensed under
+the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License
+(CC-BY-NC-SA-3.0):
+  http://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Modifications: Two disjoint 1550 x 1550 interior logic crops were extracted from
+the pixel-registered top-metal and HF-delayered substrate micrographs, rotated
+(90 deg CW for die_a; 180 deg for die_b), and encoded as Q=95 4:4:4 JPEGs. Ground-
+truth enhancement-mode transistor gate centers were derived directly from the
+hardware-simulated Visual6502 netlist via verified sub-pixel coordinate alignment.
+Derivative task assets are distributed under the same CC-BY-NC-SA-3.0 terms.
