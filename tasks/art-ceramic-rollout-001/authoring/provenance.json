@@ -1,0 +1,160 @@
+{
+  "task_id": "art-ceramic-rollout-001",
+  "collection": "The Precolumbian Museum Open-Access Pre-Columbian Art Collection (901 CC0 Works, 94+ 3D Models)",
+  "collection_doi": "10.5281/zenodo.25389432",
+  "collection_url": "https://precolumbian.com/open-access.html",
+  "license": "CC0 1.0 Universal",
+  "num_vessels": 12,
+  "rollout_resolution": "960x320",
+  "view_resolution": "640x640",
+  "vessels": [
+    {
+      "slug": "incised-burnished-darkware-spouted-bottle-figural-panels",
+      "accession": "PC 2026.751",
+      "title": "Double-spout bottle with incised feline faces",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/incised-burnished-darkware-spouted-bottle-figural-panels.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-bird-head-bottle-with-incised-panels",
+      "accession": "PC 2024.1011",
+      "title": "Spout-and-bridge bottle with a bird\u2019s head",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-bird-head-bottle-with-incised-panels.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-bird-head-bridge-bottle-incised-wings",
+      "accession": "PC 2024.1063",
+      "title": "Bridge-spout bottle with a bird\u2019s head and incised wings",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-bird-head-bridge-bottle-incised-wings.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-bird-headed-bottle-incised-diamonds",
+      "accession": "PC 2024.1052",
+      "title": "Bird-headed bridge-spout bottle with incised diamonds",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-bird-headed-bottle-incised-diamonds.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-double-spout-bottle-bird-head-interlaced-band",
+      "accession": "PC 2025.1015",
+      "title": "Double-spout bottle with a bird\u2019s head and interlaced band",
+      "culture": "Paracas, Calango",
+      "canonical_url": "https://precolumbian.com/collection/paracas-double-spout-bottle-bird-head-interlaced-band.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-double-spout-bottle-fanged-face-scrolls",
+      "accession": "PC 2024.1065",
+      "title": "Double-spout bottle with a fanged face framed by scrolls",
+      "culture": "Paracas (Ocucaje Phase 8)",
+      "canonical_url": "https://precolumbian.com/collection/paracas-double-spout-bottle-fanged-face-scrolls.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-double-spout-bottle-ring-eyed-felines",
+      "accession": "PC 2024.1296",
+      "title": "Double-spout bottle with ring-eyed felines",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-double-spout-bottle-ring-eyed-felines.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-double-spout-bottle-with-paired-faces-and-interlace",
+      "accession": "PC 2026.1029",
+      "title": "Paracas double-spout bottle with paired faces and interlaced bands",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-double-spout-bottle-with-paired-faces-and-interlace.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-double-spout-bottle-with-two-spotted-felines",
+      "accession": "PC 2025.1016",
+      "title": "Double-spout bottle with two spotted felines",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-double-spout-bottle-with-two-spotted-felines.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-incised-polychrome-bridge-spout-vessel",
+      "accession": "PC 2026.224",
+      "title": "Paracas incised polychrome bridge-spout vessel with long-snouted animals",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-incised-polychrome-bridge-spout-vessel.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-polychrome-incised-bird-head-bridge-spout-vessel",
+      "accession": "PC 2026.893",
+      "title": "Polychrome incised bird-head spout-and-bridge vessel",
+      "culture": "Paracas",
+      "canonical_url": "https://precolumbian.com/collection/paracas-polychrome-incised-bird-head-bridge-spout-vessel.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    },
+    {
+      "slug": "paracas-red-bird-head-dotted-wings",
+      "accession": "PC 2026.1051",
+      "title": "Bridge-spout bottle with a red bird head and dotted wings",
+      "culture": "Paracas (Callango)",
+      "canonical_url": "https://precolumbian.com/collection/paracas-red-bird-head-dotted-wings.html",
+      "object_doi": "",
+      "license": "CC0 1.0 Universal",
+      "coverage": 1.0
+    }
+  ],
+  "rollout_sha256": {
+    "rollout_01.png": "9a5ff18601192eed4e0b1e6a7e75949801dc5623c5e8e71587a4a305e08ce1be",
+    "rollout_02.png": "0e018716c7c441b95ca0fd73c69ecc474e8cbf266083bb928572690a9e537e7f",
+    "rollout_03.png": "1724ecf8c5947aba51b5fa47901a95bad225114c9dad5e238326d5cc3abee264",
+    "rollout_04.png": "f6596e28e278d631a140ebf2b306f89e0deb70ddaa1cbe5b71df29d55becad7e",
+    "rollout_05.png": "82bfecb560dd89a05722e7bad29b4e44deb0bbabfa3750f4c6091548005a3998",
+    "rollout_06.png": "f141a2044d1dae192d6b1d3e6c38facfb9c5e594d61a7d2a718c2bf946deb34f",
+    "rollout_07.png": "c3c3953ba888099d067b44c844f49f0563478c2c32ed64298c61677890d539e3",
+    "rollout_08.png": "5cb9cf491d84b3c120dccff5154567d49999a5537ae0c65fdb67c2c9d01a7fe8",
+    "rollout_09.png": "b5777832f8746e58e8123d012a839b158b0e682aa4c3e95c2d61ce39eea0ec00",
+    "rollout_10.png": "f0848f3a9d07d5011b940ae2cbf90c2cb38b7105d45de9e9f7449757a23d4e7e",
+    "rollout_11.png": "574e23faf4b272c0e17bd788e13eb09a02012cc89cc6fe4349108a18c1d64c42",
+    "rollout_12.png": "0b0c78e6fd9bfa59fed6676aa7f2d9baf132508df6bb0d548cdaa78c63e7abbd"
+  },
+  "view_sha256": {
+    "vessel_01.png": "2c904db894b2d6be8af0e01c6b657e9393a8a1625c6e0fe959cef5b48a8de590",
+    "vessel_02.png": "af61c81f33fd697302ac8d65990920460f0ecd4169416d3ef403471f4ccac6f6",
+    "vessel_03.png": "bb35a3f25a9dddf21b13f1c33a329b4df3acedca2d6b50437c526963c78d2f34",
+    "vessel_04.png": "7da85d1ed500ca50ed7202d16e628906e0cf420b1740c1434a3f7291684cc608",
+    "vessel_05.png": "038ce51518c23409ef50ef4ba990f70be66ea39ede73cd9f0a0238c945a3abca",
+    "vessel_06.png": "2d1c66a99666b64bc1cd682eac79bfd644459fbb597df2ce8678acb32ff91258",
+    "vessel_07.png": "8aca219cb96e63d65c3ab5c83ab5998478e2e42e087eea4e7b06e22a9faf30d0",
+    "vessel_08.png": "7c34eb2483218e103d7af7cc90a63b0748a58ad4585997e7c8df2f98c4180986",
+    "vessel_09.png": "3647c115320bd23206dbf8728332ab7525cdebb59e3dc6dcdaa3fc3dc37e5eb1",
+    "vessel_10.png": "003f168fec3d48512c2ea0563a7eeadffacf3a5ad8ef411f4420fa46b7a36622",
+    "vessel_11.png": "5b8ed96e6e990a4a7ef7af866fb1dee90abfda3ee8ca4cfde50d51726c3c3975",
+    "vessel_12.png": "36f5114db83ecbce8d1c98443bf25d71d03feb752aea33302ed5a0f3d3e62d51"
+  }
+}
