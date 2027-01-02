@@ -1,0 +1,182 @@
+{
+  "sources": {
+    "E3": [
+      "4TPD6_OD",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K5": [
+      "4TPD6_OD",
+      [
+        "Axial"
+      ]
+    ],
+    "P7": [
+      "4TPD6_OD",
+      [
+        "Pachymetry"
+      ]
+    ],
+    "E1": [
+      "4TPD6_OS",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K8": [
+      "4TPD6_OS",
+      [
+        "Axial"
+      ]
+    ],
+    "P8": [
+      "4TPD6_OS",
+      [
+        "Pachymetry"
+      ]
+    ],
+    "E5": [
+      "BWFQ8_OD",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K1": [
+      "BWFQ8_OD",
+      [
+        "Axial"
+      ]
+    ],
+    "P4": [
+      "BWFQ8_OD",
+      [
+        "Pachymetry"
+      ]
+    ],
+    "E2": [
+      "BWFQ8_OS",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K3": [
+      "BWFQ8_OS",
+      [
+        "Axial"
+      ]
+    ],
+    "P2": [
+      "BWFQ8_OS",
+      [
+        "Pachymetry"
+      ]
+    ],
+    "E7": [
+      "HTDCA_OD",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K7": [
+      "HTDCA_OD",
+      [
+        "Axial"
+      ]
+    ],
+    "P5": [
+      "HTDCA_OD",
+      [
+        "Pachymetry"
+      ]
+    ],
+    "E4": [
+      "HTDCA_OS",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K2": [
+      "HTDCA_OS",
+      [
+        "Axial"
+      ]
+    ],
+    "P6": [
+      "HTDCA_OS",
+      [
+        "Pachymetry"
+      ]
+    ],
+    "E6": [
+      "KGRRT_OD",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K4": [
+      "KGRRT_OD",
+      [
+        "Axial"
+      ]
+    ],
+    "P1": [
+      "KGRRT_OD",
+      [
+        "Pachymetry"
+      ]
+    ],
+    "E8": [
+      "KGRRT_OS",
+      [
+        "Anterior",
+        "Posterior"
+      ]
+    ],
+    "K6": [
+      "KGRRT_OS",
+      [
+        "Axial"
+      ]
+    ],
+    "P3": [
+      "KGRRT_OS",
+      [
+        "Pachymetry"
+      ]
+    ]
+  },
+  "assets": {
+    "E1.png": "e9ad89f6f01854b48f6bb3fd6da7f31409470aa75fdc2f9b8d0be4911b3c0a52",
+    "E2.png": "4c6780949cff8399c516ec6abf6caa3a822d219e833d491ecf4f10d4eaf3dd06",
+    "E3.png": "f8c8817698b1fc41b973c9b5aed42bf9ba67dae0a594589cf88a16b06a6a02a2",
+    "E4.png": "0fd44d321833520624a5a1287d36e078031f2f3e15f6c3531051dacc14c06231",
+    "E5.png": "1352e349955bf51d9cdea91868de80291952a583e48223eb2645ab9add979e97",
+    "E6.png": "1d7a4853772f51683d74dfed9709fd34f54bef3f5042d08ea1f3fc8dc35fcf39",
+    "E7.png": "8b7fc4c0ab50bde044a00ecb037cca53908c7580ddc5250d62464c58db22bceb",
+    "E8.png": "b3e6468bb43b0eacd179687680bb53824249192e87b006fa6c3be0152ab25205",
+    "K1.png": "1aeddbb92659d6fdaa62360a37b8e25aa6c3feae035c75ac44c9d964297afd10",
+    "K2.png": "c0b70551cd293a6d20f5514a698641a681bd08f3fb3b7e79a5e0e39cdd4adb02",
+    "K3.png": "b7b490d34852cfc6b6bfb0025010c01a3e9180816449da9ef50c0be36e4d081b",
+    "K4.png": "d4c57e8c5ab84e4e0bba4a525d9e582ab19fc684ab0873eda3e7f06d5b30edc8",
+    "K5.png": "fca862816ea657aa75524042619c9c6df90cac82988800b4b1658b63399e9ac9",
+    "K6.png": "27090d028588edf5cd7f9a35cc562a6c6cde279bee4199caf01cf9cd94dae01e",
+    "K7.png": "756dfd11079ba946296f71dbba14761b5d583c71d3dcb7ec809d7c0bfb9e2fde",
+    "K8.png": "c07fa924baf43fa428c2c56d789c2806c779bc03e5d33da03a7fce8926733a77",
+    "P1.png": "7d5b3cab5c7a891e1546732e455a4b9e1792de6a7b711739d964d7f1ec01e58b",
+    "P2.png": "9a1798daef52154c5a9df099d6b75f8bbb7d7fc5c0bddb05981704a2af716447",
+    "P3.png": "dd0dc033a3a133d03e0ba465e0c7f781ba738e99922b973d3be944969ce87be6",
+    "P4.png": "9f1588a07e0937134d7cb2742b981724d44baab07da11d29158c5160de003c00",
+    "P5.png": "749f159cff6c6cc013eb2192b7930ce6ab072f70eb33aa24ae71a89bb6c34434",
+    "P6.png": "0d207797c376ada0fb4d4086aa0a6a8d2982ff17c4d9b621eba3b95595152d5c",
+    "P7.png": "74efb42c08415eac0697ab3ba0e49cedd981fabf8e7baa30d5b2e4ec3fc38a8b",
+    "P8.png": "3209ed5eb822c286568f803e32efdd5f1faf7ce355caf9443fedb1dc9d127940"
+  }
+}
