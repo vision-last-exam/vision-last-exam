@@ -1,0 +1,52 @@
+{
+  "trials": {
+    "01": {
+      "hole": 1,
+      "hand": "cw",
+      "contact_frame": 18,
+      "depth_mm": 12
+    },
+    "02": {
+      "hole": 2,
+      "hand": "ccw",
+      "contact_frame": 19,
+      "depth_mm": 15
+    },
+    "03": {
+      "hole": 3,
+      "hand": "cw",
+      "contact_frame": 20,
+      "depth_mm": 18
+    },
+    "04": {
+      "hole": 1,
+      "hand": "ccw",
+      "contact_frame": 18,
+      "depth_mm": 21
+    },
+    "05": {
+      "hole": 2,
+      "hand": "cw",
+      "contact_frame": 19,
+      "depth_mm": 12
+    },
+    "06": {
+      "hole": 3,
+      "hand": "ccw",
+      "contact_frame": 20,
+      "depth_mm": 15
+    },
+    "07": {
+      "hole": 1,
+      "hand": "cw",
+      "contact_frame": 18,
+      "depth_mm": 18
+    },
+    "08": {
+      "hole": 2,
+      "hand": "ccw",
+      "contact_frame": 19,
+      "depth_mm": 21
+    }
+  }
+}
