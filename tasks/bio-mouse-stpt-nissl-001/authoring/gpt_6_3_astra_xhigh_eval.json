@@ -1,0 +1,116 @@
+{
+  "task_id": "bio-mouse-stpt-nissl-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "web_search": "disabled",
+  "code_execution": true,
+  "elapsed_sec": 824.2,
+  "timed_out": false,
+  "codex_exit_code": 0,
+  "command_executions": 53,
+  "usage": {
+    "input_tokens": 4935684,
+    "cached_input_tokens": 4792462,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 20160,
+    "reasoning_output_tokens": 7844
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "report": {
+    "task": "bio-mouse-stpt-nissl-001",
+    "reward": 0,
+    "continuous_score": 0.8462,
+    "pass_count": 11,
+    "parent_hits": 13,
+    "total_count": 13,
+    "is_valid_bijection": true,
+    "mean_pos_err_px_on_matched": 9.81,
+    "mean_rot_err_deg_on_matched": 2.8,
+    "thresholds": {
+      "max_pos_err_px": 18.0,
+      "max_rot_err_deg": 12.0
+    },
+    "per_item": {
+      "nissl_01.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 5.57,
+        "rot_err_deg": 0.51
+      },
+      "nissl_02.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.89,
+        "rot_err_deg": 1.33
+      },
+      "nissl_03.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 16.56,
+        "rot_err_deg": 0.04
+      },
+      "nissl_04.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 8.57,
+        "rot_err_deg": 2.44
+      },
+      "nissl_05.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.54,
+        "rot_err_deg": 0.72
+      },
+      "nissl_06.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 3.33,
+        "rot_err_deg": 4.54
+      },
+      "nissl_07.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 3.76,
+        "rot_err_deg": 0.92
+      },
+      "nissl_08.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.12,
+        "rot_err_deg": 0.32
+      },
+      "nissl_09.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 8.77,
+        "rot_err_deg": 0.82
+      },
+      "nissl_10.png": {
+        "pass": false,
+        "parent_match": true,
+        "pos_err_px": 49.62,
+        "rot_err_deg": 4.39
+      },
+      "nissl_11.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 3.37,
+        "rot_err_deg": 1.54
+      },
+      "nissl_12.png": {
+        "pass": false,
+        "parent_match": true,
+        "pos_err_px": 15.82,
+        "rot_err_deg": 13.56
+      },
+      "nissl_13.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 4.56,
+        "rot_err_deg": 5.33
+      }
+    }
+  }
+}

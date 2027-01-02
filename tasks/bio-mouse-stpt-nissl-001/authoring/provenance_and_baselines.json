@@ -1,0 +1,104 @@
+{
+  "source": "Allen Mouse Brain CCFv3 25 um isotropic STPT (average_template_25.nrrd) and 3D oblique cryostat-tilted (11-16 deg) Thionin Nissl (ara_nissl_25.nrrd)",
+  "baselines": {
+    "raw_ncc_36rot_parent_hits": 1,
+    "raw_ncc_36rot_pass": 0,
+    "grad_ncc_36rot_parent_hits": 2,
+    "grad_ncc_36rot_pass": 0,
+    "sift_bf_parent_hits": 2,
+    "fft_laplacian_mean_err90_deg": 22.64,
+    "lattice_leak_angles": 0
+  },
+  "sites": [
+    {
+      "ap": 118,
+      "hemi": "L",
+      "tilt_deg": 14.45,
+      "tilt_phi": 359.91
+    },
+    {
+      "ap": 158,
+      "hemi": "L",
+      "tilt_deg": 14.43,
+      "tilt_phi": 10.5
+    },
+    {
+      "ap": 178,
+      "hemi": "R",
+      "tilt_deg": 15.02,
+      "tilt_phi": 223.64
+    },
+    {
+      "ap": 196,
+      "hemi": "L",
+      "tilt_deg": 14.61,
+      "tilt_phi": 190.45
+    },
+    {
+      "ap": 252,
+      "hemi": "R",
+      "tilt_deg": 13.93,
+      "tilt_phi": 36.26
+    },
+    {
+      "ap": 268,
+      "hemi": "L",
+      "tilt_deg": 12.1,
+      "tilt_phi": 119.63
+    },
+    {
+      "ap": 286,
+      "hemi": "R",
+      "tilt_deg": 14.37,
+      "tilt_phi": 347.62
+    },
+    {
+      "ap": 304,
+      "hemi": "L",
+      "tilt_deg": 13.88,
+      "tilt_phi": 169.54
+    },
+    {
+      "ap": 322,
+      "hemi": "R",
+      "tilt_deg": 11.2,
+      "tilt_phi": 23.87
+    },
+    {
+      "ap": 340,
+      "hemi": "L",
+      "tilt_deg": 11.46,
+      "tilt_phi": 182.74
+    },
+    {
+      "ap": 358,
+      "hemi": "R",
+      "tilt_deg": 14.25,
+      "tilt_phi": 86.88
+    },
+    {
+      "ap": 376,
+      "hemi": "L",
+      "tilt_deg": 13.24,
+      "tilt_phi": 149.65
+    },
+    {
+      "ap": 424,
+      "hemi": "R",
+      "tilt_deg": 14.03,
+      "tilt_phi": 26.71
+    },
+    {
+      "ap": 444,
+      "hemi": "L",
+      "tilt_deg": 13.09,
+      "tilt_phi": 328.77
+    },
+    {
+      "ap": 462,
+      "hemi": "R",
+      "tilt_deg": 14.82,
+      "tilt_phi": 21.74
+    }
+  ]
+}

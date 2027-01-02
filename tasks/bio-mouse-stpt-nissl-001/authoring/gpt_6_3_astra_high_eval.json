@@ -1,0 +1,116 @@
+{
+  "task_id": "bio-mouse-stpt-nissl-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "airgapped": true,
+  "web_search": "disabled",
+  "code_execution": true,
+  "elapsed_sec": 1030.6,
+  "timed_out": false,
+  "codex_exit_code": 0,
+  "command_executions": 63,
+  "usage": {
+    "input_tokens": 5702162,
+    "cached_input_tokens": 5577014,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22864,
+    "reasoning_output_tokens": 8492
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "report": {
+    "task": "bio-mouse-stpt-nissl-001",
+    "reward": 0,
+    "continuous_score": 0.7692,
+    "pass_count": 10,
+    "parent_hits": 11,
+    "total_count": 13,
+    "is_valid_bijection": true,
+    "mean_pos_err_px_on_matched": 10.44,
+    "mean_rot_err_deg_on_matched": 2.79,
+    "thresholds": {
+      "max_pos_err_px": 18.0,
+      "max_rot_err_deg": 12.0
+    },
+    "per_item": {
+      "nissl_01.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 3.26,
+        "rot_err_deg": 4.01
+      },
+      "nissl_02.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 6.22,
+        "rot_err_deg": 3.83
+      },
+      "nissl_03.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 12.8,
+        "rot_err_deg": 0.36
+      },
+      "nissl_04.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "nissl_05.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 4.23,
+        "rot_err_deg": 0.42
+      },
+      "nissl_06.png": {
+        "pass": false,
+        "parent_match": false,
+        "pos_err_px": null,
+        "rot_err_deg": null
+      },
+      "nissl_07.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.8,
+        "rot_err_deg": 1.22
+      },
+      "nissl_08.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 2.34,
+        "rot_err_deg": 1.88
+      },
+      "nissl_09.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 5.5,
+        "rot_err_deg": 1.38
+      },
+      "nissl_10.png": {
+        "pass": false,
+        "parent_match": true,
+        "pos_err_px": 49.43,
+        "rot_err_deg": 7.89
+      },
+      "nissl_11.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 9.12,
+        "rot_err_deg": 3.96
+      },
+      "nissl_12.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 14.32,
+        "rot_err_deg": 4.86
+      },
+      "nissl_13.png": {
+        "pass": true,
+        "parent_match": true,
+        "pos_err_px": 4.83,
+        "rot_err_deg": 0.83
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+This task uses open scientific reference atlas data from the Allen Institute for Brain Science:
+- Serial two-photon tomography autofluorescence template: Allen Mouse Brain Common Coordinate Framework v3 average_template_25.nrrd (http://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/average_template/average_template_25.nrrd).
+- Co-registered Nissl cytoarchitecture volume: Allen Mouse Brain Common Coordinate Framework v3 ara_nissl_25.nrrd (http://download.alleninstitute.org/informatics-archive/current-release/mouse_ccf/ara_nissl/ara_nissl_25.nrrd).
+Reference citation: Wang et al., Cell 181, 936-953 (2020), Allen Institute for Brain Science. All imagery depicts adult mouse brain tissue with zero human faces or personal information.

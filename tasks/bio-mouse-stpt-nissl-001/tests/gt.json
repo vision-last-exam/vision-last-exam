@@ -1,0 +1,139 @@
+{
+  "task": "bio-mouse-stpt-nissl-001",
+  "thresholds": {
+    "max_pos_err_px": 18.0,
+    "max_rot_err_deg": 12.0
+  },
+  "matches": {
+    "nissl_01.png": {
+      "parent": "stpt_11.png",
+      "center_x": 154.46,
+      "center_y": 101.6,
+      "rotation_deg": 205.51,
+      "scale": 0.78728,
+      "ap_slice_25um": 304,
+      "oblique_tilt_deg": 13.88,
+      "oblique_tilt_azimuth_deg": 169.54
+    },
+    "nissl_02.png": {
+      "parent": "stpt_04.png",
+      "center_x": 149.13,
+      "center_y": 135.32,
+      "rotation_deg": 252.67,
+      "scale": 0.87169,
+      "ap_slice_25um": 252,
+      "oblique_tilt_deg": 13.93,
+      "oblique_tilt_azimuth_deg": 36.26
+    },
+    "nissl_03.png": {
+      "parent": "stpt_10.png",
+      "center_x": 254.96,
+      "center_y": 137.51,
+      "rotation_deg": 215.96,
+      "scale": 0.8071,
+      "ap_slice_25um": 158,
+      "oblique_tilt_deg": 14.43,
+      "oblique_tilt_azimuth_deg": 10.5
+    },
+    "nissl_04.png": {
+      "parent": "stpt_02.png",
+      "center_x": 158.62,
+      "center_y": 105.78,
+      "rotation_deg": 341.56,
+      "scale": 0.78009,
+      "ap_slice_25um": 358,
+      "oblique_tilt_deg": 14.25,
+      "oblique_tilt_azimuth_deg": 86.88
+    },
+    "nissl_05.png": {
+      "parent": "stpt_13.png",
+      "center_x": 197.98,
+      "center_y": 111.54,
+      "rotation_deg": 49.28,
+      "scale": 0.76823,
+      "ap_slice_25um": 322,
+      "oblique_tilt_deg": 11.2,
+      "oblique_tilt_azimuth_deg": 23.87
+    },
+    "nissl_06.png": {
+      "parent": "stpt_12.png",
+      "center_x": 230.45,
+      "center_y": 244.72,
+      "rotation_deg": 308.54,
+      "scale": 0.85866,
+      "ap_slice_25um": 118,
+      "oblique_tilt_deg": 14.45,
+      "oblique_tilt_azimuth_deg": 359.91
+    },
+    "nissl_07.png": {
+      "parent": "stpt_05.png",
+      "center_x": 268.42,
+      "center_y": 187.59,
+      "rotation_deg": 240.92,
+      "scale": 0.90066,
+      "ap_slice_25um": 268,
+      "oblique_tilt_deg": 12.1,
+      "oblique_tilt_azimuth_deg": 119.63
+    },
+    "nissl_08.png": {
+      "parent": "stpt_06.png",
+      "center_x": 281.13,
+      "center_y": 167.93,
+      "rotation_deg": 62.68,
+      "scale": 0.78784,
+      "ap_slice_25um": 196,
+      "oblique_tilt_deg": 14.61,
+      "oblique_tilt_azimuth_deg": 190.45
+    },
+    "nissl_09.png": {
+      "parent": "stpt_07.png",
+      "center_x": 119.61,
+      "center_y": 228.08,
+      "rotation_deg": 16.82,
+      "scale": 0.76243,
+      "ap_slice_25um": 178,
+      "oblique_tilt_deg": 15.02,
+      "oblique_tilt_azimuth_deg": 223.64
+    },
+    "nissl_10.png": {
+      "parent": "stpt_03.png",
+      "center_x": 142.36,
+      "center_y": 255.38,
+      "rotation_deg": 43.61,
+      "scale": 0.82284,
+      "ap_slice_25um": 376,
+      "oblique_tilt_deg": 13.24,
+      "oblique_tilt_azimuth_deg": 149.65
+    },
+    "nissl_11.png": {
+      "parent": "stpt_09.png",
+      "center_x": 127.68,
+      "center_y": 173.56,
+      "rotation_deg": 104.54,
+      "scale": 0.90359,
+      "ap_slice_25um": 340,
+      "oblique_tilt_deg": 11.46,
+      "oblique_tilt_azimuth_deg": 182.74
+    },
+    "nissl_12.png": {
+      "parent": "stpt_01.png",
+      "center_x": 252.72,
+      "center_y": 150.23,
+      "rotation_deg": 314.56,
+      "scale": 0.93423,
+      "ap_slice_25um": 424,
+      "oblique_tilt_deg": 14.03,
+      "oblique_tilt_azimuth_deg": 26.71
+    },
+    "nissl_13.png": {
+      "parent": "stpt_08.png",
+      "center_x": 242.45,
+      "center_y": 130.64,
+      "rotation_deg": 250.33,
+      "scale": 0.86625,
+      "ap_slice_25um": 462,
+      "oblique_tilt_deg": 14.82,
+      "oblique_tilt_azimuth_deg": 21.74
+    }
+  }
+}

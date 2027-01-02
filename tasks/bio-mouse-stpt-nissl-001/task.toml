@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-mouse-stpt-nissl-001"
+version = "0.1.0"
+description = "4-DoF cross-modal registration of 3D oblique cryostat-tilted thionin-stained Nissl histology sub-ROIs onto 384x384 coronal STPT autofluorescence discs in the Allen Mouse Brain CCFv3"
+keywords = ["vle", "superhuman-vision", "neuroanatomy", "allen-brain-atlas", "stpt", "nissl-histology", "oblique-section", "4dof-registration", "D03", "bio"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "allen_brain_atlas"
+source_id = "Allen-Mouse-Brain-CCFv3-25um-STPT-and-ARA-Nissl"
+source_license = "Allen Institute Terms of Use (Open Scientific Reference Atlas, Non-Commercial Research)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "384x384 (parents), 128x128 (queries)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 13/13 blind circular oblique Nissl cytoarchitecture sub-ROIs match their exact coronal STPT autofluorescence disc as a valid bijection with center error <= 18.0 px and circular rotation error <= 12.0 deg"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
