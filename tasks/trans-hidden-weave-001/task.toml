@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-hidden-weave-001"
+version = "0.1.0"
+description = "Find every vehicle that changed lane on a stretch of freeway hidden between two cameras"
+keywords = ["vle", "traffic", "freeway", "lane change", "multi-camera", "tracking", "D06", "trans"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "US DOT FHWA Next Generation Simulation (NGSIM) program, data.transportation.gov"
+source_id = "NGSIM US-101 Videos (4qzi-thur), cameras 7 and 2, 08:20-08:35, 15 June 2005; NGSIM Vehicle Trajectories (8ect-6jqj)"
+source_license = "CC-BY-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x256"
+video_fps = 10
+video_duration_sec = 350.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff the listed vehicles match the surveyed lane changers one to one, with both lanes equal and both line times within 0.5 s (inclusive)"
+
+[agent]
+timeout_sec = 10800
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
