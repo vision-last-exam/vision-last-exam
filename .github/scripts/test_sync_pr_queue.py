@@ -21,7 +21,7 @@ OLD_HEAD = "b" * 40
 REPO = "example/vle"
 TASK = "bio-fixture-001"
 LABELS = [
-    "new-task", "task-fix", "infra", "waiting-on-author", "waiting-on-reviewer", "ready-to-merge", "v0.2-candidate"
+    "new-task", "task-fix", "infra", "needs-arbitration", "waiting-on-author", "waiting-on-reviewer", "ready-to-merge", "v0.2-candidate"
 ]
 FAKE_GH = r'''#!/usr/bin/env python3
 import json, os, sys
@@ -124,6 +124,75 @@ DEFAULT_NEW_TASK_BODY = (
 )
 
 
+def routing_script(workflow: str) -> str:
+    """Read the literal run block of the named step, failing if its shape changes."""
+    name = "- name: Route PR queue state & reviewer"
+    lines = iter(workflow.splitlines(keepends=True))
+    step = next((line for line in lines if line.strip() == name), None)
+    if step is None:
+        raise ValueError("Missing queue routing step")
+
+    key_indent = " " * (step.index("-") + 2)
+    for line in lines:
+        if line.strip() and not line.startswith(key_indent):
+            break
+        if line.rstrip() == key_indent + "run: |":
+            body = []
+            for command in lines:
+                if command.strip() and not command.startswith(key_indent + " "):
+                    break
+                body.append(command)
+            script = textwrap.dedent("".join(body))
+            if script.strip():
+                return script
+            break
+    raise ValueError("Expected a nonempty literal run block in the queue routing step")
+
+
+class RoutingScriptTests(unittest.TestCase):
+    STEP = "  - name: Route PR queue state & reviewer\n"
+    NEXT = "  - name: Notify (unrelated)\n    run: |\n      echo notify\n"
+
+    def test_all_screening_triggers_share_one_pr_queue(self):
+        import resolve_queue_pr
+        from unittest.mock import patch
+
+        workflow = (ROOT / ".github/workflows/pr-queue.yml").read_text()
+        self.assertIn("group: pr-queue-number-${{ needs.identify.outputs.number }}", workflow)
+        self.assertIn("queue: max", workflow)
+        self.assertIn('--prs "$QUEUE_PR" --require-green-ci', workflow)
+        with tempfile.TemporaryDirectory() as d:
+            context = Path(d) / "context.json"
+            context.write_text('{"pr_number": 42}')
+            bridge = dict(name="PR Event Bridge", event="pull_request", conclusion="success",
+                          path=".github/workflows/pr-sync-trigger.yml")
+            check = dict(ci(associated=42), name="ci")
+            def key(run):
+                return resolve_queue_pr.resolve("workflow_run", {"workflow_run": run}, context, REPO)
+
+            self.assertEqual(key(bridge), 42)
+            self.assertEqual(key(check), 42)
+            self.assertEqual(resolve_queue_pr.resolve("workflow_dispatch", {"inputs": {"pr_number": "042"}}, context, REPO), 42)
+            self.assertEqual(key(dict(ci(associated=43), name="ci")), 43)
+            with patch.object(resolve_queue_pr, "unique_open_pr", return_value=42):
+                self.assertEqual(key(dict(check, pull_requests=[])), 42)
+            self.assertIsNone(key(dict(check, pull_requests=[{"number": 42}, {"number": 43}])))
+            self.assertIsNone(key(dict(bridge, conclusion="failure")))
+            context.write_text('{"pr_number": true}')
+            self.assertIsNone(key(bridge))
+
+    def test_only_routing_commands_reach_bash(self):
+        route = self.STEP + "    run: |\n      if true; then\n\n        echo route\n      fi\n"
+        for suffix in ("", self.NEXT, "    shell: bash\n" + self.NEXT):
+            with self.subTest(suffix=suffix):
+                self.assertEqual(routing_script(route + suffix), "if true; then\n\n  echo route\nfi\n")
+
+    def test_missing_or_empty_run_cannot_borrow_the_next_step(self):
+        for field in ("    uses: ./route\n", "    run: |\n\n", "    run: echo route\n"):
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "run block"):
+                routing_script(self.STEP + field + self.NEXT)
+
+
 class QueueWorkflowTests(unittest.TestCase):
     def execute(self, *, event="workflow_dispatch", wf_event="pull_request",
                 sha=HEAD, runs=(), reviews=(), comments=(), queue=(), initial_labels=("new-task",),
@@ -135,9 +204,7 @@ class QueueWorkflowTests(unittest.TestCase):
                 use_isolated_meta_dir=False, wf_path=".github/workflows/ci.yml",
                 files=({"filename": "tasks/bio-fixture-001/task.toml", "status": "added"},)):
         workflow = (ROOT / ".github/workflows/pr-queue.yml").read_text()
-        # The routing step is the last step and its run block is shell source.
-        script = textwrap.dedent(workflow.split("- name: Route PR queue state & reviewer", 1)[1]
-                                .split("run: |\n", 1)[1])
+        script = routing_script(workflow)
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             scripts = root / ".github/scripts"
@@ -199,6 +266,20 @@ class QueueWorkflowTests(unittest.TestCase):
                 env.update(EVENT_NAME="workflow_run", WF_EVENT="pull_request_review", WF_PATH=".github/workflows/review-trigger.yml")
             elif event == "pr_bridge":
                 env.update(EVENT_NAME="workflow_run", WF_NAME="PR Event Bridge", WF_EVENT="pull_request", WF_PATH=".github/workflows/pr-sync-trigger.yml")
+            # Resolve the same job key as the first, read-only workflow job.
+            import resolve_queue_pr
+            run = dict(name=env["WF_NAME"], event=env["WF_EVENT"], path=env["WF_PATH"],
+                       conclusion="success", pull_requests=json.loads(env["WF_PRS_JSON"]),
+                       head_repository={"full_name": env["WF_HEAD_REPO"]}, head_branch=env["WF_HEAD_REF"],
+                       head_sha=env["WF_HEAD_SHA"])
+            ctx = pr_meta_dir if event == "pr_bridge" else ctx_target.parent
+            from unittest.mock import patch
+            with patch.dict(os.environ, env):
+                number = resolve_queue_pr.resolve(env["EVENT_NAME"], {"workflow_run": run, "inputs": {"pr_number": "42"}},
+                                                  ctx / "context.json", REPO)
+            if not number:
+                return []
+            env["QUEUE_PR"] = str(number)
             proc = subprocess.run(["bash", "-c", script], cwd=root, env=env,
                                   capture_output=True, text=True, timeout=10)
             self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
@@ -238,6 +319,34 @@ class QueueWorkflowTests(unittest.TestCase):
         for run in [ci("cancelled"), ci(None, status="in_progress")]:
             with self.subTest(run=run):
                 self.assert_state(self.execute(runs=[ci(), dict(run, id=2, created_at="2026-12-25T02:00:00Z")]), None)
+
+    def test_late_old_review_does_not_displace_current_decision(self):
+        import sync_pr_queue as queue
+        from unittest.mock import patch
+
+        for current in ("APPROVED", "CHANGES_REQUESTED"):
+            for old in ("APPROVED", "CHANGES_REQUESTED", "DISMISSED"):
+                for late in (True, False):
+                    votes = [review(current, body="[Reject]"), review(old, sha=OLD_HEAD)]
+                    with self.subTest(current=current, old=old, late=late), patch.object(
+                        queue, "gh_api", return_value=votes if late else votes[::-1]
+                    ):
+                        result = queue.latest_human_review_state(
+                            REPO, 42, "author", HEAD, eligible_roster={"human"}
+                        )
+                        self.assertEqual(result[0], current)
+                        self.assertEqual(result[3], ["human"])
+                        self.assertEqual(result[4], [])
+                        self.assertEqual(result[5], ["human"] if current == "CHANGES_REQUESTED" else [])
+                        self.assertEqual(result[6], [])
+
+    def test_current_dismissal_still_clears_current_vote(self):
+        import sync_pr_queue as queue
+        from unittest.mock import patch
+
+        with patch.object(queue, "gh_api", return_value=[review(), review("DISMISSED")]):
+            result = queue.latest_human_review_state(REPO, 42, "author", HEAD, eligible_roster={"human"})
+        self.assertEqual(result[:2], (None, 0))
 
     def test_stale_completion_does_not_write_new_head(self):
         self.assertEqual(self.execute(event="workflow_run", sha=OLD_HEAD, runs=[ci(sha=OLD_HEAD)]), [])
@@ -1493,6 +1602,24 @@ class QueueWorkflowTests(unittest.TestCase):
         self.assertTrue(any("--remove-assignee" in e and "YihDu" in e for e in edits))
         self.assertFalse(any("--add-label" in e and "waiting-on-author" in e for e in edits))
 
+    def test_only_current_explicit_split_pauses_author_clock(self):
+        config = ('reviewers_per_pr = 2\nrequired_approvals = 2\ndefault = ["a", "b"]\n'
+                  'merge_maintainers = ["lead", "author"]\n')
+        yes = review(user="a")
+        no = review("CHANGES_REQUESTED", user="b", body="[Reject] Timeline ambiguous.")
+        for runs in ([ci()], [ci("failure")], []):
+            changes = self.execute(reviews=[yes, no], reviewers_toml=config, runs=runs,
+                                   queue=["waiting-on-author", "stale"])
+            edits, _ = self.assert_state(changes, "needs-arbitration")
+            for label in ("waiting-on-author", "stale"):
+                self.assertTrue(any(e[-2:] == ["--remove-label", label] for e in edits))
+            self.assertEqual([e[-1] for e in edits if "--add-assignee" in e], ["lead"])
+        changes = self.execute(reviews=[yes, dict(no, body="Please document units.")],
+                               reviewers_toml=config, runs=[ci()], queue=["needs-arbitration"], assignees=["lead"])
+        edits, _ = self.assert_state(changes, "waiting-on-author")
+        self.assertTrue(any(e[-2:] == ["--remove-assignee", "lead"] for e in edits))
+        self.assertTrue(any(e[-2:] == ["--remove-label", "needs-arbitration"] for e in edits))
+
     def test_human_reject_auto_close_respects_split_reopen_dismissed_and_non_new_task(self):
         toml_pool = (
             'reviewers_per_pr = 2\n'
@@ -1520,7 +1647,8 @@ class QueueWorkflowTests(unittest.TestCase):
             reviewers_toml=toml_pool,
         )
         self.assertFalse(has_close(m_split))
-        self.assert_state(m_split, "waiting-on-author")
+        _, card = self.assert_state(m_split, "needs-arbitration")
+        self.assertIn("resolve conflicting reviews", card)
 
         # 2. 1v1 split with prior-head APPROVED + current-head [Reject] also stays open.
         m_prior_split = self.execute(

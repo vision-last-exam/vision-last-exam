@@ -78,6 +78,7 @@ CANONICAL_LABELS = {
     "new-task": ("0E8A16", "Community contribution adding a new Harbor task"),
     "task-fix": ("D93F0B", "Repair on an existing released task"),
     "infra": ("5319E7", "Repository infrastructure, CI, or documentation update"),
+    "needs-arbitration": ("6436B8", "Current approvals and explicit rejections conflict. Maintainer decision needed."),
     "waiting-on-author": ("E99695", "CI failed or reviewer requested changes; action on PR author"),
     "waiting-on-reviewer": ("FBCA04", "Automated CI passed; ready for human reviewers"),
     "ready-to-merge": ("2CBE4E", "CI passed and required reviewers approved; ready for admin merge or v0.2-candidate curation"),
@@ -85,7 +86,7 @@ CANONICAL_LABELS = {
     "v0.2-borderline": ("D4C5F9", "Approved with borderline reservations; held in v0.2-candidate pool for full-eval selection"),
 }
 
-QUEUE_LABELS = ("waiting-on-author", "waiting-on-reviewer", "ready-to-merge", "v0.2-candidate")
+QUEUE_LABELS = ("needs-arbitration", "waiting-on-author", "waiting-on-reviewer", "ready-to-merge", "v0.2-candidate")
 CATEGORY_LABELS = ("new-task", "task-fix", "infra")
 ELIGIBLE_ASSOCIATIONS = {"OWNER", "MEMBER", "COLLABORATOR"}
 
@@ -149,6 +150,63 @@ def new_task_ids(files: list[dict], frozen_ids: set[str]) -> set[str]:
             if item.get("status", "added") in {"added", "renamed", "copied"}:
                 created.add(segs[1])
     return created
+
+
+class IncompleteDiff(ValueError):
+    """No automated routing decision is safe for this file inventory."""
+
+
+def complete_pr_files(repo: str, pr: dict, files: list[dict], request) -> list[dict]:
+    """Recover a pure new directory beyond the PR files API's 3,000-file cap.
+
+    A directory absent at the merge base accounts for the entire diff only if
+    its full file count equals changed_files and it contains every observed add.
+    Never synthesize patches for repairs, renames or a mixed change.
+    """
+    expected = pr.get("changed_files")
+    paths = {f["filename"] for f in files}
+    if len(files) == len(paths) and (expected == len(files) or (expected is None and len(files) < 3000)):
+        return files
+    error = IncompleteDiff(f"Incomplete PR diff ({len(paths)} unique files, expected {expected}). "
+                           "Inspect the full diff before routing.")
+    if (len(files) != 3000 or len(paths) != len(files) or not isinstance(expected, int)
+            or expected <= len(files) or any(f.get("status") != "added" for f in files)):
+        raise error
+    parts = files[0]["filename"].split("/", 2)
+    if len(parts) != 3 or parts[0] != "tasks" or not parts[1]:
+        raise error
+    task = parts[1]
+    prefix = f"tasks/{task}/"
+    if not all(path.startswith(prefix) for path in paths):
+        raise error
+
+    def tree(sha, recursive=False):
+        suffix = "?recursive=1" if recursive else ""
+        data = request(f"repos/{repo}/git/trees/{sha}{suffix}")
+        if data.get("truncated") is not False or not isinstance(data.get("tree"), list):
+            raise error
+        return data["tree"]
+
+    def directory(ref):
+        tasks = next((e for e in tree(ref) if e["path"] == "tasks" and e["type"] == "tree"), None)
+        if not tasks:
+            raise error
+        return next((e for e in tree(tasks["sha"]) if e["path"] == task), None)
+
+    base, head = pr["base"]["sha"], pr["head"]["sha"]
+    comparison = request(f"repos/{repo}/compare/{base}...{head}?per_page=1")
+    if directory(comparison["merge_base_commit"]["sha"]) is not None:
+        raise error
+    added = directory(head)
+    if not added or added["type"] != "tree":
+        raise error
+    entries = tree(added["sha"], recursive=True)
+    if any(e["type"] not in {"blob", "tree"} for e in entries):
+        raise error
+    complete = {prefix + e["path"] for e in entries if e["type"] == "blob"}
+    if len(complete) != expected or not paths <= complete or prefix + "task.toml" not in complete:
+        raise error
+    return [{"filename": path, "status": "added"} for path in sorted(complete)]
 
 
 def load_reviewer_config() -> dict:
@@ -319,7 +377,7 @@ def sync_merge_assignees(
     category_label: str | None = None,
     dry_run: bool = False,
 ) -> None:
-    """Assign maintainers when ready-to-merge (sends GitHub email), and unassign otherwise.
+    """Assign maintainers at merge or arbitration, and unassign otherwise.
 
     - `new-task` (2/2 Strong Accept -> `ready-to-merge`): assigns `new_task_curation_assignees`
       (defaults to `merge_maintainers` if unset), allowing the lead curator or any admin to
@@ -337,14 +395,18 @@ def sync_merge_assignees(
         return
 
     desired_raw = new_task_curation_assignees() if category_label == "new-task" else merge_maintainers()
-    desired = [m for m in desired_raw if m.lower() != pr_author.lower()] if target_state == "ready-to-merge" else []
+    if target_state == "needs-arbitration":
+        desired_raw = merge_maintainers() or desired_raw
+    if target_state not in {"ready-to-merge", "needs-arbitration"}:
+        desired_raw = []
+    desired = [m for m in desired_raw if m.lower() != pr_author.lower()]
     desired_low = {m.lower() for m in desired}
     cur_low = {a.lower(): a for a in current_assignees}
 
     for m in desired:
         if m.lower() in cur_low:
             continue
-        print(f"PR #{pr_number}: ready-to-merge -> assigning maintainer @{m}")
+        print(f"PR #{pr_number}: {target_state} -> assigning maintainer @{m}")
         if not dry_run:
             proc = subprocess.run(
                 ["gh", "pr", "edit", str(pr_number), "--repo", repo, "--add-assignee", m],
@@ -922,12 +984,15 @@ def latest_human_review_state(
         elif low not in roster and assoc not in ELIGIBLE_ASSOCIATIONS:
             continue
         if state in {"APPROVED", "CHANGES_REQUESTED", "DISMISSED"}:
-            if state == "DISMISSED":
-                latest_by_user.pop(low, None)
-                stale_roster_by_user.pop(low, None)
-                prior_approved_by_user.pop(low, None)
-            elif r.get("commit_id") != head_sha:
-                latest_by_user.pop(low, None)
+            if r.get("commit_id") != head_sha:
+                # A late review (including a dismissal) of an older commit
+                # cannot invalidate the same reviewer's current-head decision.
+                if low in latest_by_user:
+                    continue
+                if state == "DISMISSED":
+                    stale_roster_by_user.pop(low, None)
+                    prior_approved_by_user.pop(low, None)
+                    continue
                 if low in roster:
                     stale_roster_by_user[low] = user
                 if state == "APPROVED":
@@ -935,6 +1000,9 @@ def latest_human_review_state(
                 else:
                     prior_approved_by_user.pop(low, None)
             else:
+                if state == "DISMISSED":
+                    latest_by_user.pop(low, None)
+                    continue
                 rbody = str(r.get("body") or "")
                 is_reject = state == "CHANGES_REQUESTED" and is_explicit_reject_review_body(rbody)
                 is_borderline = state == "APPROVED" and is_borderline_review_body(rbody)
@@ -1258,6 +1326,9 @@ def upsert_sticky_overview(
             else ""
         )
         lines.append(f"| **Approvals** | `{approval_count} / {required_approvals}`{staged_hint} |")
+    if queue_state == "needs-arbitration":
+        lines.append("| **Next step** | A maintainer must resolve conflicting reviews on this commit. "
+                     "The author inactivity timer does not apply. |")
     if capacity_warning:
         lines.append(f"| **Routing Notice** | {capacity_warning} |")
 
@@ -1482,6 +1553,11 @@ def handle_pr(
         return
 
     files = gh_api(f"repos/{repo}/pulls/{pr_number}/files?per_page=100", paginate=True) or []
+    try:
+        files = complete_pr_files(repo, pr, files, gh_api)
+    except IncompleteDiff as exc:
+        print(f"::warning::PR #{pr_number}: {exc}")
+        return
     filenames = [f["filename"] for f in files]  # type: ignore[union-attr]
     touched_tasks = sorted(
         {
@@ -1637,7 +1713,11 @@ def handle_pr(
         and not manual_candidate_hold
         and ai_prescreen_bounce_active(repo, pr_number, pr_author, head_sha, current_labels)
     )
-    if ci_conclusion is None:
+    if category_label == "new-task" and approvers and reject_reviewers:
+        # A split on this commit needs a maintainer even if CI is retried.
+        # Do not put the author on the inactivity clock while it is unresolved.
+        target = "needs-arbitration"
+    elif ci_conclusion is None:
         target = "waiting-on-author" if verdict == "CHANGES_REQUESTED" else None
     elif ci_conclusion != "success":
         target = "waiting-on-author"
@@ -1666,6 +1746,8 @@ def handle_pr(
         extra_labels.append("v0.2-borderline")
 
     remove_extra = list(remove_cat)
+    if target == "needs-arbitration":
+        remove_extra.append("stale")
     if target in ("waiting-on-reviewer", "ready-to-merge", "v0.2-candidate") and "ai:needs-fix" in current_labels:
         remove_extra.append("ai:needs-fix")
 
