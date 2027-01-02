@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-glacier-mosaic-001"
+version = "0.2.0"
+description = "Reassemble a 5x5 grid of rotated, shuffled, and border-eroded false-color Landsat 7 tiles of the Malaspina Glacier piedmont lobe across 28-pixel missing inter-swath gaps."
+keywords = ["vle", "superhuman-vision", "earth-sciences", "remote-sensing", "landsat", "glacier", "mosaic-reassembly", "structure-tensor", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "wikimedia"
+source_id = "File:Malaspina_Glacier,_Alaska_(2749).jpg"
+source_license = "Public-Domain-USGov-USGS-NASA"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 25
+image_resolution = "332x332"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 25 of 25 tiles match exact grid coordinates (row, col) and restoration rotation rotate_ccw_deg (with fixed anchor tile_01.png at (0, 0, 0))"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

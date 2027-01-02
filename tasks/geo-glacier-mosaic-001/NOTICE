@@ -1,0 +1,21 @@
+Source Imagery Attribution and License Notice
+=============================================
+
+Task: geo-glacier-mosaic-001
+Source: USGS / NASA "Earth as Art" — Malaspina Glacier, Alaska
+Wikimedia Commons Identifier: File:Malaspina_Glacier,_Alaska_(2749).jpg
+Source URL: https://commons.wikimedia.org/wiki/File:Malaspina_Glacier,_Alaska_(2749).jpg
+Sensor & Acquisition: Landsat 7 ETM+ false-color composite (bands 7, 4, 2), acquired August 31, 2000.
+
+License: Public Domain (United States Government work — USGS / NASA; 17 U.S.C. § 105).
+Verbatim Wikimedia Commons license status:
+"This image is in the public domain in the United States because it only contains materials
+that originally came from the United States Geological Survey (USGS) / NASA, agencies of
+the United States Department of the Interior and the U.S. federal government."
+
+Modifications for VLE:
+A text-free 3113 x 3113 crop was downsampled via non-integer Lanczos interpolation to
+1800 x 1800 (removing source JPEG 8x8 DCT block boundaries), partitioned into a 5 x 5
+grid of 360 x 360 cells, uniformly eroded by 14 pixels on all four sides (28-pixel
+inter-tile gaps), rotated by multiples of 90 degrees, shuffled (keeping tile_01.png as
+the upright top-left anchor), and saved as lossless metadata-stripped 332 x 332 PNGs.
