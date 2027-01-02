@@ -1,4 +1,6 @@
-The silent video `/workspace/input.mp4` (`35.0 s`) presents 10 anonymized clinical short-axis **Cardiac Cine MRI** studies (`case_01` through `case_10`), each preceded by a `0.5 s` title slate followed by `3.0 s` showing **2 complete synchronized cardiac cycles** across 6 short-axis slices spanning from base (`Slice 1/6`) to apex (`Slice 6/6`). The in-plane physical pixel spacing (`mm/px`) and inter-slice spacing (`mm`) are shown in the header of each study.
+The silent video `/workspace/input.mp4` (`35.0 s`) presents 10 anonymized clinical short-axis **Cardiac Cine MRI** studies (`case_01` through `case_10`), each preceded by a `0.5 s` title slate followed by `3.0 s` showing **2 complete synchronized cardiac cycles** across 6 short-axis slices spanning from base (`Slice 1/6`) to apex (`Slice 6/6`).
+
+The header shows the original scan spacing. The images were resampled for display, so `In-plane` does not give the size of a video pixel. `Slice dz` is the spacing between consecutive source slices. Adjacent panels can skip a slice.
 
 Each study belongs to exactly one of the 5 standard clinical cardiac pathology groups (with **2 studies per class** across the 10 cases):
 - `"NOR"`: Normal cardiac function and anatomy
