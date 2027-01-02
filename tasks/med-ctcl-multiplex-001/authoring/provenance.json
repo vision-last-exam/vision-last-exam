@@ -1,0 +1,70 @@
+{
+  "sources": {
+    "F1": {
+      "sample": "S66",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 27371,
+      "denominator": 681897
+    },
+    "F2": {
+      "sample": "S33",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 1601,
+      "denominator": 168806
+    },
+    "F3": {
+      "sample": "S03",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 20594,
+      "denominator": 187679
+    },
+    "F4": {
+      "sample": "S02",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 1202,
+      "denominator": 194620
+    },
+    "F5": {
+      "sample": "S67",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 3980,
+      "denominator": 151686
+    },
+    "F6": {
+      "sample": "S05",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 14583,
+      "denominator": 194459
+    },
+    "F7": {
+      "sample": "S44",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 22812,
+      "denominator": 92647
+    },
+    "F8": {
+      "sample": "S60",
+      "marker": "Cytokeratin-14-FITC",
+      "numerator": 34747,
+      "denominator": 191528
+    }
+  },
+  "assets": {
+    "F1.png": "0135205ed19c4a816b19d254fabe9d5aaf27b0ac7dfdba4bccd48fcde949964c",
+    "F2.png": "a0ae25b002ec42c7cf06a204dc53bf98e91301e71b23600bc795d1b4aaaa0d08",
+    "F3.png": "54df8e1c4782784896a3343eb80f2d6dbb2edc143f9c93a1176220dd0aeaad47",
+    "F4.png": "1196c74a8d5d76e132c252fcb2689146d7da695ba960d949a241a8d3154d8cb9",
+    "F5.png": "31e58db743df69b3d421cc9f49bcb37eb3c897d0f790dc282e061a2be44cda9f",
+    "F6.png": "53c11a0ce98709abb11ca243fbce6dfed678efafb6b41f65c7f5fcf0512bade0",
+    "F7.png": "5921ec4a238d6062bd45e0a2cfe891a32cca60b2f416dbf40822dd5f6c55ba4d",
+    "F8.png": "d6afb285c7acf6098f49bf613196eede1534fc6ef4267c9d59a72f2257552d53",
+    "T1.png": "b4fb2924c15367b7638d47250aa7f9f429dd6245be14e50bde646f3f34613255",
+    "T2.png": "a05df9fd68d1f0297ecc8c89de9ad2580148adafef804b32540a7bdc461b0930",
+    "T3.png": "350d184250424da64ca631c3a0e13a355c82b4030857b3de4f7d884a733c66f7",
+    "T4.png": "045fb1122eacc5be3d40985ba5e83a267a00064189240ad76874b083cadd1ac5",
+    "T5.png": "4e380c61ae05a448f29c9c10873537a79f201861d571004dce7fb7beb18b276e",
+    "T6.png": "820be2e7addde9e8f79df27b88c8974ff82c8ff5183302e0806deb229890cc7e",
+    "T7.png": "864f58a0e56baeeb1c8d19b7c2707474701a4d4b0ad6a8f2e0cf8f816e0bf512",
+    "T8.png": "6d317d404b53d860d88a2219d92d21fae6e4d57b844937f459cb648c212e7b38"
+  }
+}
