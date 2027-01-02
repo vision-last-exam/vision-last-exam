@@ -1,0 +1,129 @@
+{
+  "placements": {
+    "tile_01.png": {
+      "col": 0,
+      "rotate_ccw_deg": 0,
+      "row": 0
+    },
+    "tile_02.png": {
+      "col": 4,
+      "rotate_ccw_deg": 0,
+      "row": 4
+    },
+    "tile_03.png": {
+      "col": 3,
+      "rotate_ccw_deg": 270,
+      "row": 3
+    },
+    "tile_04.png": {
+      "col": 0,
+      "rotate_ccw_deg": 0,
+      "row": 3
+    },
+    "tile_05.png": {
+      "col": 4,
+      "rotate_ccw_deg": 90,
+      "row": 3
+    },
+    "tile_06.png": {
+      "col": 2,
+      "rotate_ccw_deg": 270,
+      "row": 0
+    },
+    "tile_07.png": {
+      "col": 4,
+      "rotate_ccw_deg": 90,
+      "row": 2
+    },
+    "tile_08.png": {
+      "col": 2,
+      "rotate_ccw_deg": 90,
+      "row": 3
+    },
+    "tile_09.png": {
+      "col": 0,
+      "rotate_ccw_deg": 90,
+      "row": 4
+    },
+    "tile_10.png": {
+      "col": 0,
+      "rotate_ccw_deg": 90,
+      "row": 1
+    },
+    "tile_11.png": {
+      "col": 4,
+      "rotate_ccw_deg": 0,
+      "row": 1
+    },
+    "tile_12.png": {
+      "col": 0,
+      "rotate_ccw_deg": 270,
+      "row": 2
+    },
+    "tile_13.png": {
+      "col": 2,
+      "rotate_ccw_deg": 270,
+      "row": 4
+    },
+    "tile_14.png": {
+      "col": 1,
+      "rotate_ccw_deg": 270,
+      "row": 2
+    },
+    "tile_15.png": {
+      "col": 3,
+      "rotate_ccw_deg": 90,
+      "row": 0
+    },
+    "tile_16.png": {
+      "col": 3,
+      "rotate_ccw_deg": 180,
+      "row": 2
+    },
+    "tile_17.png": {
+      "col": 3,
+      "rotate_ccw_deg": 0,
+      "row": 4
+    },
+    "tile_18.png": {
+      "col": 1,
+      "rotate_ccw_deg": 180,
+      "row": 1
+    },
+    "tile_19.png": {
+      "col": 1,
+      "rotate_ccw_deg": 180,
+      "row": 0
+    },
+    "tile_20.png": {
+      "col": 1,
+      "rotate_ccw_deg": 180,
+      "row": 4
+    },
+    "tile_21.png": {
+      "col": 1,
+      "rotate_ccw_deg": 90,
+      "row": 3
+    },
+    "tile_22.png": {
+      "col": 2,
+      "rotate_ccw_deg": 0,
+      "row": 1
+    },
+    "tile_23.png": {
+      "col": 4,
+      "rotate_ccw_deg": 90,
+      "row": 0
+    },
+    "tile_24.png": {
+      "col": 2,
+      "rotate_ccw_deg": 90,
+      "row": 2
+    },
+    "tile_25.png": {
+      "col": 3,
+      "rotate_ccw_deg": 270,
+      "row": 1
+    }
+  }
+}
