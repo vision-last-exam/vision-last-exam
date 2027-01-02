@@ -1,0 +1,31 @@
+{
+  "solvability_and_media_hygiene_audit": {
+    "grid_spacing_km_per_px": 0.35,
+    "overlaid_text_station_ids_or_timestamps": 0,
+    "radar_origin_min_offset_from_center_px": 18.63,
+    "constant_center_192_origin_hits": "0/12 (every radar origin is >= 25 px from [192,192])",
+    "folded_velocity_probes_fraction": "28/36"
+  },
+  "shortcut_and_classical_cv_baselines": {
+    "zero_image_sidecar_only": {
+      "reward": 0,
+      "storms_passed": 0,
+      "probes_passed": 0
+    },
+    "raw_center_origin_no_dealias": {
+      "reward": 0,
+      "storms_passed": 0,
+      "probes_passed": 8
+    },
+    "poisson_2d_unwrap": {
+      "reward": 0,
+      "storms_passed": 4,
+      "probes_passed": 27
+    },
+    "naive_min_rho_clutter": {
+      "reward": 0,
+      "storms_passed": 3,
+      "probes_passed": 8
+    }
+  }
+}

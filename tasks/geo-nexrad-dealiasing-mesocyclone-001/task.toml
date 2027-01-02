@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-nexrad-dealiasing-mesocyclone-001"
+version = "0.1.0"
+description = "Locate unlabeled WSR-88D radar origins, unwrap Nyquist-folded Doppler radial velocity fields amidst range-folded wedges and clear-air gaps across 12 dual-polarization supercell, derecho, and hurricane radar loops, separate Tornadic Debris Signatures from hail/alias artifacts, and recover integer Nyquist fold orders at 36 storm-core gates (NOAA NEXRAD Level-II)"
+keywords = ["vle", "superhuman-vision", "meteorology", "doppler-radar", "nexrad", "phase-unwrapping", "mesocyclone", "super-decoding", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "noaa_nexrad_aws"
+source_id = "NOAA-NCEI-NEXRAD-Level2-DualPol-2013-2024"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1152x384"
+video_fps = 2
+video_duration_sec = 2.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff answer.json is schema-valid across S01-S12 and P01-P36, at least 10 of 12 storms simultaneously recover radar_origin_xy (<= 4.5 px), exact has_tornadic_debris_signature, tds_vortex_last_xy (null or <= 6.5 px), and |p99_precip_speed_mps - gt| <= 3.5 m/s, and at least 33 of 36 velocity_probes simultaneously recover exact integer nyquist_fold_k and |dealiased_vel_mps - gt| <= 2.2 m/s"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

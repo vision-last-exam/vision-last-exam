@@ -1,0 +1,277 @@
+{
+  "task_id": "geo-nexrad-dealiasing-mesocyclone-001",
+  "storms": {
+    "S01": {
+      "radar_origin_xy": [
+        162.24,
+        166.15
+      ],
+      "has_tornadic_debris_signature": false,
+      "tds_vortex_last_xy": null,
+      "p99_precip_speed_mps": 29.67
+    },
+    "S02": {
+      "radar_origin_xy": [
+        158.24,
+        254.63
+      ],
+      "has_tornadic_debris_signature": false,
+      "tds_vortex_last_xy": null,
+      "p99_precip_speed_mps": 36.23
+    },
+    "S03": {
+      "radar_origin_xy": [
+        188.75,
+        152.29
+      ],
+      "has_tornadic_debris_signature": true,
+      "tds_vortex_last_xy": [
+        193.86,
+        217.55
+      ],
+      "p99_precip_speed_mps": 22.62
+    },
+    "S04": {
+      "radar_origin_xy": [
+        318.05,
+        158.75
+      ],
+      "has_tornadic_debris_signature": true,
+      "tds_vortex_last_xy": [
+        107.49,
+        211.2
+      ],
+      "p99_precip_speed_mps": 20.55
+    },
+    "S05": {
+      "radar_origin_xy": [
+        166.94,
+        169.64
+      ],
+      "has_tornadic_debris_signature": false,
+      "tds_vortex_last_xy": null,
+      "p99_precip_speed_mps": 44.19
+    },
+    "S06": {
+      "radar_origin_xy": [
+        78.83,
+        185.48
+      ],
+      "has_tornadic_debris_signature": false,
+      "tds_vortex_last_xy": null,
+      "p99_precip_speed_mps": 32.29
+    },
+    "S07": {
+      "radar_origin_xy": [
+        175.58,
+        205.72
+      ],
+      "has_tornadic_debris_signature": true,
+      "tds_vortex_last_xy": [
+        228.5,
+        100.62
+      ],
+      "p99_precip_speed_mps": 24.93
+    },
+    "S08": {
+      "radar_origin_xy": [
+        160.13,
+        286.7
+      ],
+      "has_tornadic_debris_signature": true,
+      "tds_vortex_last_xy": [
+        213.47,
+        129.47
+      ],
+      "p99_precip_speed_mps": 21.92
+    },
+    "S09": {
+      "radar_origin_xy": [
+        237.21,
+        145.79
+      ],
+      "has_tornadic_debris_signature": true,
+      "tds_vortex_last_xy": [
+        159.5,
+        221.91
+      ],
+      "p99_precip_speed_mps": 33.27
+    },
+    "S10": {
+      "radar_origin_xy": [
+        191.0,
+        149.84
+      ],
+      "has_tornadic_debris_signature": false,
+      "tds_vortex_last_xy": null,
+      "p99_precip_speed_mps": 32.94
+    },
+    "S11": {
+      "radar_origin_xy": [
+        247.07,
+        275.34
+      ],
+      "has_tornadic_debris_signature": true,
+      "tds_vortex_last_xy": [
+        46.16,
+        53.84
+      ],
+      "p99_precip_speed_mps": 30.49
+    },
+    "S12": {
+      "radar_origin_xy": [
+        209.78,
+        186.44
+      ],
+      "has_tornadic_debris_signature": false,
+      "tds_vortex_last_xy": null,
+      "p99_precip_speed_mps": 36.14
+    }
+  },
+  "velocity_probes": {
+    "P01": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -41.56
+    },
+    "P02": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 35.06
+    },
+    "P03": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -30.56
+    },
+    "P04": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 56.1
+    },
+    "P05": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -54.1
+    },
+    "P06": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -54.1
+    },
+    "P07": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": -25.0
+    },
+    "P08": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": -25.0
+    },
+    "P09": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": -23.5
+    },
+    "P10": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -24.34
+    },
+    "P11": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": -21.0
+    },
+    "P12": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": -20.5
+    },
+    "P13": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 70.2
+    },
+    "P14": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 70.2
+    },
+    "P15": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 66.7
+    },
+    "P16": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -40.8
+    },
+    "P17": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -29.3
+    },
+    "P18": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -26.3
+    },
+    "P19": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 47.7
+    },
+    "P20": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 29.2
+    },
+    "P21": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": 25.5
+    },
+    "P22": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -36.44
+    },
+    "P23": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": -21.0
+    },
+    "P24": {
+      "nyquist_fold_k": 0,
+      "dealiased_vel_mps": -19.5
+    },
+    "P25": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -38.6
+    },
+    "P26": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -36.1
+    },
+    "P27": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -36.1
+    },
+    "P28": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -47.92
+    },
+    "P29": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -43.92
+    },
+    "P30": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -35.92
+    },
+    "P31": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 29.44
+    },
+    "P32": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 29.44
+    },
+    "P33": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 28.94
+    },
+    "P34": {
+      "nyquist_fold_k": 1,
+      "dealiased_vel_mps": 43.24
+    },
+    "P35": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -40.24
+    },
+    "P36": {
+      "nyquist_fold_k": -1,
+      "dealiased_vel_mps": -38.24
+    }
+  }
+}

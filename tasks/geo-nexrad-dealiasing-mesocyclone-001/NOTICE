@@ -1,0 +1,29 @@
+Dataset Attribution & License Notice (geo-nexrad-dealiasing-mesocyclone-001)
+===========================================================================
+
+Source Dataset:
+  NOAA National Weather Service (NWS) Next-Generation Radar (NEXRAD) WSR-88D Level-II Dual-Polarization Archive
+  Hosted on the NOAA Open Data Dissemination (NODD) / AWS Registry of Open Data (`s3://unidata-nexrad-level2`)
+
+Original Agency:
+  National Oceanic and Atmospheric Administration (NOAA) / National Centers for Environmental Information (NCEI) /
+  National Weather Service Radar Operations Center (ROC), U.S. Department of Commerce.
+
+Archive URL:
+  - https://registry.opendata.aws/noaa-nexrad/
+  - https://unidata-nexrad-level2.s3.amazonaws.com/
+  - Stations & Events: KTLX (2013-05-20, 2013-05-31), KDDC (2016-05-24), KCRP (2017-08-26),
+    KEAX (2019-05-28), KDMX (2020-08-10), KDVN (2020-08-10), KLOT (2020-08-10), KFFC (2021-03-26),
+    KLIX (2021-08-29), KPAH (2021-12-11), and KDGX (2023-03-25).
+
+License:
+  Creative Commons Zero v1.0 Universal / U.S. Federal Government Public Domain (17 U.S.C. § 105; CC0-1.0)
+  NOAA NEXRAD Level-II observational data are public domain works of the U.S. Government with no restrictions.
+
+Modifications for Vision's Last Exam (VLE):
+  1. Extracted 4 consecutive 0.5-degree super-resolution dual-polarization scans per storm across 12 severe events
+     and resampled onto 384x384 (350 m/px) Cartesian storm windows transformed by deterministic D4 orientations.
+  2. Encoded synchronized 1152x384 3-panel grayscale loops (`[Reflectivity Z_H | Raw Nyquist-Folded Velocity V_r |
+     Copolar Correlation rho_hv]`, S01.mp4 - S12.mp4) with all station/geographic metadata stripped.
+  3. Ground-truth integer Nyquist fold orders `k` are cross-verified against upper-elevation higher-Nyquist tilts
+     in the full 3D Archive-II volumes.

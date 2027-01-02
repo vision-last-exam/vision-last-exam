@@ -1,0 +1,90 @@
+{
+  "source": "NOAA NWS WSR-88D Level-II Dual-Pol Archive (s3://unidata-nexrad-level2)",
+  "license": "CC0-1.0 (US Government Public Domain)",
+  "storms": [
+    {
+      "storm_id": "S01",
+      "event_tag": "S12_KDVN_Derecho2020",
+      "nyquist_mps": 21.03,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 90
+    },
+    {
+      "storm_id": "S02",
+      "event_tag": "S15_KCRP_HarveyBand17",
+      "nyquist_mps": 27.05,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 90
+    },
+    {
+      "storm_id": "S03",
+      "event_tag": "S01_KTLX_Moore2013",
+      "nyquist_mps": 26.12,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 270
+    },
+    {
+      "storm_id": "S04",
+      "event_tag": "S07_KEAX_Linwood2019",
+      "nyquist_mps": 20.92,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 180
+    },
+    {
+      "storm_id": "S05",
+      "event_tag": "S13_KDMX_Derecho2020",
+      "nyquist_mps": 35.35,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 180
+    },
+    {
+      "storm_id": "S06",
+      "event_tag": "S11_KFFC_Newnan2021",
+      "nyquist_mps": 25.65,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 0
+    },
+    {
+      "storm_id": "S07",
+      "event_tag": "S08_KDDC_DodgeCity2016",
+      "nyquist_mps": 25.85,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 90
+    },
+    {
+      "storm_id": "S08",
+      "event_tag": "S02_KTLX_ElReno2013",
+      "nyquist_mps": 28.22,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 90
+    },
+    {
+      "storm_id": "S09",
+      "event_tag": "S03_KPAH_Mayfield2021",
+      "nyquist_mps": 30.05,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 0
+    },
+    {
+      "storm_id": "S10",
+      "event_tag": "S16_KLOT_BowEcho2020",
+      "nyquist_mps": 23.96,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 90
+    },
+    {
+      "storm_id": "S11",
+      "event_tag": "S04_KDGX_RollingFork23",
+      "nyquist_mps": 26.47,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 0
+    },
+    {
+      "storm_id": "S12",
+      "event_tag": "S14_KLIX_IdaOuter2021",
+      "nyquist_mps": 32.12,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 270
+    }
+  ]
+}

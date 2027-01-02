@@ -1,0 +1,222 @@
+{
+  "storms": {
+    "S01": {
+      "nyquist_velocity_mps": 21.03
+    },
+    "S02": {
+      "nyquist_velocity_mps": 27.05
+    },
+    "S03": {
+      "nyquist_velocity_mps": 26.12
+    },
+    "S04": {
+      "nyquist_velocity_mps": 20.92
+    },
+    "S05": {
+      "nyquist_velocity_mps": 35.35
+    },
+    "S06": {
+      "nyquist_velocity_mps": 25.65
+    },
+    "S07": {
+      "nyquist_velocity_mps": 25.85
+    },
+    "S08": {
+      "nyquist_velocity_mps": 28.22
+    },
+    "S09": {
+      "nyquist_velocity_mps": 30.05
+    },
+    "S10": {
+      "nyquist_velocity_mps": 23.96
+    },
+    "S11": {
+      "nyquist_velocity_mps": 26.47
+    },
+    "S12": {
+      "nyquist_velocity_mps": 32.12
+    }
+  },
+  "velocity_probes": {
+    "P01": {
+      "storm_id": "S01",
+      "pixel_x": 165,
+      "pixel_y": 182
+    },
+    "P02": {
+      "storm_id": "S01",
+      "pixel_x": 144,
+      "pixel_y": 150
+    },
+    "P03": {
+      "storm_id": "S01",
+      "pixel_x": 159,
+      "pixel_y": 199
+    },
+    "P04": {
+      "storm_id": "S02",
+      "pixel_x": 143,
+      "pixel_y": 241
+    },
+    "P05": {
+      "storm_id": "S02",
+      "pixel_x": 223,
+      "pixel_y": 207
+    },
+    "P06": {
+      "storm_id": "S02",
+      "pixel_x": 198,
+      "pixel_y": 274
+    },
+    "P07": {
+      "storm_id": "S03",
+      "pixel_x": 327,
+      "pixel_y": 235
+    },
+    "P08": {
+      "storm_id": "S03",
+      "pixel_x": 346,
+      "pixel_y": 237
+    },
+    "P09": {
+      "storm_id": "S03",
+      "pixel_x": 328,
+      "pixel_y": 213
+    },
+    "P10": {
+      "storm_id": "S04",
+      "pixel_x": 99,
+      "pixel_y": 195
+    },
+    "P11": {
+      "storm_id": "S04",
+      "pixel_x": 326,
+      "pixel_y": 26
+    },
+    "P12": {
+      "storm_id": "S04",
+      "pixel_x": 279,
+      "pixel_y": 9
+    },
+    "P13": {
+      "storm_id": "S05",
+      "pixel_x": 212,
+      "pixel_y": 105
+    },
+    "P14": {
+      "storm_id": "S05",
+      "pixel_x": 261,
+      "pixel_y": 150
+    },
+    "P15": {
+      "storm_id": "S05",
+      "pixel_x": 218,
+      "pixel_y": 123
+    },
+    "P16": {
+      "storm_id": "S06",
+      "pixel_x": 292,
+      "pixel_y": 251
+    },
+    "P17": {
+      "storm_id": "S06",
+      "pixel_x": 303,
+      "pixel_y": 236
+    },
+    "P18": {
+      "storm_id": "S06",
+      "pixel_x": 357,
+      "pixel_y": 271
+    },
+    "P19": {
+      "storm_id": "S07",
+      "pixel_x": 197,
+      "pixel_y": 181
+    },
+    "P20": {
+      "storm_id": "S07",
+      "pixel_x": 196,
+      "pixel_y": 155
+    },
+    "P21": {
+      "storm_id": "S07",
+      "pixel_x": 214,
+      "pixel_y": 164
+    },
+    "P22": {
+      "storm_id": "S08",
+      "pixel_x": 211,
+      "pixel_y": 124
+    },
+    "P23": {
+      "storm_id": "S08",
+      "pixel_x": 133,
+      "pixel_y": 299
+    },
+    "P24": {
+      "storm_id": "S08",
+      "pixel_x": 5,
+      "pixel_y": 90
+    },
+    "P25": {
+      "storm_id": "S09",
+      "pixel_x": 379,
+      "pixel_y": 259
+    },
+    "P26": {
+      "storm_id": "S09",
+      "pixel_x": 382,
+      "pixel_y": 284
+    },
+    "P27": {
+      "storm_id": "S09",
+      "pixel_x": 369,
+      "pixel_y": 316
+    },
+    "P28": {
+      "storm_id": "S10",
+      "pixel_x": 255,
+      "pixel_y": 256
+    },
+    "P29": {
+      "storm_id": "S10",
+      "pixel_x": 188,
+      "pixel_y": 275
+    },
+    "P30": {
+      "storm_id": "S10",
+      "pixel_x": 365,
+      "pixel_y": 357
+    },
+    "P31": {
+      "storm_id": "S11",
+      "pixel_x": 298,
+      "pixel_y": 44
+    },
+    "P32": {
+      "storm_id": "S11",
+      "pixel_x": 350,
+      "pixel_y": 0
+    },
+    "P33": {
+      "storm_id": "S11",
+      "pixel_x": 345,
+      "pixel_y": 35
+    },
+    "P34": {
+      "storm_id": "S12",
+      "pixel_x": 291,
+      "pixel_y": 27
+    },
+    "P35": {
+      "storm_id": "S12",
+      "pixel_x": 383,
+      "pixel_y": 295
+    },
+    "P36": {
+      "storm_id": "S12",
+      "pixel_x": 352,
+      "pixel_y": 347
+    }
+  }
+}
