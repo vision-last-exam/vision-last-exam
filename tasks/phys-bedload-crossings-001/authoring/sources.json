@@ -1,0 +1,30 @@
+{
+  "doi": "10.5281/zenodo.14624102",
+  "files": [
+    {
+      "name": "HFRsequence_2014_7_16_141530dia5etp9pcent69.zip",
+      "archive_checksum": "md5:eb0b8f064ce62fd61970fcd1fce98de5",
+      "sha256": "9c5f269d983398c49896e36aaf95c3f634487fb5bb1fbf1eb582a4bb7715ae04"
+    },
+    {
+      "name": "LFRrotIma5et1p5mm41pcent.zip",
+      "archive_checksum": "md5:5673f99738ecc17428e1af7c56988cdb",
+      "sha256": "6015e091b982474947ea5a37854ae06f1630e53f0b3fce57006531e48d2f6afa"
+    },
+    {
+      "name": "LFRtrackData-05-19_fr0-865_GT.mat",
+      "archive_checksum": "md5:f007b6642e1c72c4194b876a09ff308b",
+      "sha256": "ea606c5d3142e856c90d9bdc9647841268bb304cc46f0b1b47b6786699c221ee"
+    },
+    {
+      "name": "readmeGT.txt",
+      "archive_checksum": "md5:a8d3f0095bbb31f9a1977ad5f194be6f",
+      "sha256": "5922c989b3d50754ead56e5084f2ac85f0f9b517c59bbf70bc8b9ca04e124367"
+    },
+    {
+      "name": "HFRtrackData-09-02-15-51_GT.mat",
+      "archive_checksum": "md5:44055a6b7ec30e9948375b23b8f6f2ec",
+      "sha256": "4090da261c3f51c876dbede2f888af50481dbd30c4bda491b536774d504d3e5b"
+    }
+  ]
+}

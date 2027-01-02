@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/phys-bedload-crossings-001"
+version = "0.1.0"
+description = "Locate the most persistent projected overlap of transparent beads in bedload transport."
+keywords = ["vle", "vision", "projection", "particle-tracking", "occlusion"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.14624102"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1020x100"
+video_fps = 20.0
+video_duration_sec = 17.050000
+reward_rule = "Exact unordered pair in alphabetical order and mean position within 20 pixels inclusive of the reference mean rounded to 0.001 pixel."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
