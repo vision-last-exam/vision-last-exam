@@ -1,0 +1,516 @@
+{
+  "selection": {
+    "(5, 5, 12)": {
+      "counts": [
+        164,
+        160
+      ],
+      "default": "AJRV",
+      "joint_passes": 48,
+      "perturbed": {
+        "AJRV": 48
+      }
+    },
+    "(5, 5, 15)": {
+      "counts": [
+        163,
+        155
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    },
+    "(5, 7, 12)": {
+      "counts": [
+        163,
+        161
+      ],
+      "default": "AJRV",
+      "joint_passes": 48,
+      "perturbed": {
+        "AJRV": 48
+      }
+    },
+    "(5, 7, 15)": {
+      "counts": [
+        163,
+        155
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    },
+    "(7, 5, 12)": {
+      "counts": [
+        164,
+        154
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    },
+    "(7, 5, 15)": {
+      "counts": [
+        161,
+        151
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    },
+    "(7, 7, 12)": {
+      "counts": [
+        163,
+        159
+      ],
+      "default": "AJRV",
+      "joint_passes": 48,
+      "perturbed": {
+        "AJRV": 48
+      }
+    },
+    "(7, 7, 15)": {
+      "counts": [
+        162,
+        152
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    },
+    "(9, 5, 12)": {
+      "counts": [
+        162,
+        153
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    },
+    "(9, 5, 15)": {
+      "counts": [
+        157,
+        148
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    },
+    "(9, 7, 12)": {
+      "counts": [
+        163,
+        159
+      ],
+      "default": "AJRV",
+      "joint_passes": 48,
+      "perturbed": {
+        "AJRV": 48
+      }
+    },
+    "(9, 7, 15)": {
+      "counts": [
+        158,
+        150
+      ],
+      "default": "AJRV",
+      "joint_passes": 43,
+      "perturbed": {
+        "AJRV": 43,
+        "AJQR": 5
+      }
+    }
+  },
+  "ablation": {
+    "cut direction only": "AJRV",
+    "without modes": "AJRV",
+    "without cut slopes": "AJRV",
+    "without length or slopes": "AJRS"
+  },
+  "simple": {
+    "near high depth": "ADRW",
+    "near low depth": "NOPU",
+    "small diameter": "AJMR",
+    "low tag": "AOQR",
+    "rightmost": "AJRT",
+    "direct p=1 unique": "AJRT",
+    "direct p=1 independent": "AJRT",
+    "axis p=1 unique": "AJLR",
+    "axis p=1 independent": "AJLR",
+    "two sizes p=1 unique": "AFNR",
+    "two sizes p=1 independent": "AFNR",
+    "direct p=2 unique": "AJRT",
+    "direct p=2 independent": "AJRT",
+    "axis p=2 unique": "AJLR",
+    "axis p=2 independent": "AJLR",
+    "two sizes p=2 unique": "AFNR",
+    "two sizes p=2 independent": "AFNR"
+  },
+  "extra_rear_gates": "AJRV",
+  "per_tag": {
+    "N": {
+      "paint": 1,
+      "estimated": 4669.8097652382685,
+      "archived_mate": 4669.8097652382685,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        468.13,
+        687.61
+      ],
+      "estimated_rear_pixel": [
+        468.13,
+        687.61
+      ]
+    },
+    "U": {
+      "paint": 2,
+      "estimated": 4700.524079886702,
+      "archived_mate": 4700.524079886702,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        617.17,
+        536.65
+      ],
+      "estimated_rear_pixel": [
+        617.17,
+        536.65
+      ]
+    },
+    "G": {
+      "paint": 3,
+      "estimated": 4749.555458686265,
+      "archived_mate": 4749.555458686265,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        726.94,
+        610.3
+      ],
+      "estimated_rear_pixel": [
+        726.94,
+        610.3
+      ]
+    },
+    "P": {
+      "paint": 4,
+      "estimated": 4687.16460119393,
+      "archived_mate": 4687.16460119393,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1013.35,
+        691.8
+      ],
+      "estimated_rear_pixel": [
+        1013.35,
+        691.8
+      ]
+    },
+    "F": {
+      "paint": 5,
+      "estimated": 4755.311316078644,
+      "archived_mate": 4755.4975681113765,
+      "correct_match": false,
+      "measured_rear_pixel": [
+        1016.35,
+        800.2
+      ],
+      "estimated_rear_pixel": [
+        971.31,
+        793.78
+      ]
+    },
+    "I": {
+      "paint": 6,
+      "estimated": 4677.474945450928,
+      "archived_mate": 4677.474945450928,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        999.09,
+        562.73
+      ],
+      "estimated_rear_pixel": [
+        999.09,
+        562.73
+      ]
+    },
+    "E": {
+      "paint": 7,
+      "estimated": 4761.775264546439,
+      "archived_mate": 4761.775264546439,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1221.95,
+        485.2
+      ],
+      "estimated_rear_pixel": [
+        1221.95,
+        485.2
+      ]
+    },
+    "V": {
+      "paint": 8,
+      "estimated": 4619.7839823226195,
+      "archived_mate": 4619.7839823226195,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1386.88,
+        676.36
+      ],
+      "estimated_rear_pixel": [
+        1386.88,
+        676.36
+      ]
+    },
+    "C": {
+      "paint": 9,
+      "estimated": 4710.012473387523,
+      "archived_mate": 4710.012473387523,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1455.0,
+        500.97
+      ],
+      "estimated_rear_pixel": [
+        1455.0,
+        500.97
+      ]
+    },
+    "B": {
+      "paint": 10,
+      "estimated": 4713.187742890566,
+      "archived_mate": 4713.187742890566,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1437.73,
+        327.17
+      ],
+      "estimated_rear_pixel": [
+        1437.73,
+        327.17
+      ]
+    },
+    "S": {
+      "paint": 11,
+      "estimated": 4728.427810080773,
+      "archived_mate": 4728.427810080773,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1571.82,
+        487.07
+      ],
+      "estimated_rear_pixel": [
+        1571.82,
+        487.07
+      ]
+    },
+    "M": {
+      "paint": 12,
+      "estimated": 4692.839194014399,
+      "archived_mate": 4667.416864073534,
+      "correct_match": false,
+      "measured_rear_pixel": [
+        1617.78,
+        772.34
+      ],
+      "estimated_rear_pixel": [
+        1659.83,
+        820.68
+      ]
+    },
+    "X": {
+      "paint": 13,
+      "estimated": 4698.677508583998,
+      "archived_mate": 4698.677508583998,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1704.36,
+        647.97
+      ],
+      "estimated_rear_pixel": [
+        1704.36,
+        647.97
+      ]
+    },
+    "L": {
+      "paint": 14,
+      "estimated": 4693.82568925353,
+      "archived_mate": 4693.82568925353,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1645.43,
+        406.21
+      ],
+      "estimated_rear_pixel": [
+        1645.43,
+        406.21
+      ]
+    },
+    "H": {
+      "paint": 15,
+      "estimated": 4761.696070237904,
+      "archived_mate": 4761.696070237904,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1890.21,
+        445.81
+      ],
+      "estimated_rear_pixel": [
+        1890.21,
+        445.81
+      ]
+    },
+    "T": {
+      "paint": 16,
+      "estimated": 4675.487180475793,
+      "archived_mate": 4675.487180475793,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        2360.65,
+        730.26
+      ],
+      "estimated_rear_pixel": [
+        2360.65,
+        730.26
+      ]
+    },
+    "J": {
+      "paint": 17,
+      "estimated": 4248.1911205232755,
+      "archived_mate": 4248.1911205232755,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        2622.95,
+        764.36
+      ],
+      "estimated_rear_pixel": [
+        2622.95,
+        764.36
+      ]
+    },
+    "R": {
+      "paint": 18,
+      "estimated": 4151.8676370988,
+      "archived_mate": 4151.8676370988,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        2774.69,
+        753.59
+      ],
+      "estimated_rear_pixel": [
+        2774.69,
+        753.59
+      ]
+    },
+    "A": {
+      "paint": 19,
+      "estimated": 4195.920908270956,
+      "archived_mate": 4195.920908270956,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        3002.99,
+        920.31
+      ],
+      "estimated_rear_pixel": [
+        3002.99,
+        920.31
+      ]
+    },
+    "Q": {
+      "paint": 20,
+      "estimated": 4739.741716845139,
+      "archived_mate": 4739.741716845139,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        2336.44,
+        919.51
+      ],
+      "estimated_rear_pixel": [
+        2336.44,
+        919.51
+      ]
+    },
+    "W": {
+      "paint": 21,
+      "estimated": 4758.484193805418,
+      "archived_mate": 4758.484193805418,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        2110.13,
+        689.99
+      ],
+      "estimated_rear_pixel": [
+        2110.13,
+        689.99
+      ]
+    },
+    "D": {
+      "paint": 22,
+      "estimated": 4697.451330696628,
+      "archived_mate": 4697.451330696628,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1988.26,
+        748.46
+      ],
+      "estimated_rear_pixel": [
+        1988.26,
+        748.46
+      ]
+    },
+    "K": {
+      "paint": 23,
+      "estimated": 4776.037750716005,
+      "archived_mate": 4776.037750716005,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        1834.78,
+        311.0
+      ],
+      "estimated_rear_pixel": [
+        1834.78,
+        311.0
+      ]
+    },
+    "O": {
+      "paint": 24,
+      "estimated": 4712.933989267907,
+      "archived_mate": 4712.933989267907,
+      "correct_match": true,
+      "measured_rear_pixel": [
+        390.88,
+        880.32
+      ],
+      "estimated_rear_pixel": [
+        390.88,
+        880.32
+      ]
+    }
+  },
+  "expected": "AJRV",
+  "parameter_order": [
+    "length",
+    "near normal",
+    "far normal",
+    "diameter",
+    "displacement"
+  ]
+}
