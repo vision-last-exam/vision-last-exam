@@ -1,0 +1,20 @@
+Data attribution and license text
+
+LibriSpeech ASR corpus (dev-clean subset), source of the 12 speech recordings
+and their official normalized transcripts:
+  Authors: Vassil Panayotov, Guoguo Chen, Daniel Povey, Sanjeev Khudanpur
+  Publisher: Open Speech and Language Resources (OpenSLR), resource 12
+  URL: https://www.openslr.org/12/
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  License text: https://creativecommons.org/licenses/by/4.0/
+  Citation:
+    Panayotov, V.; Chen, G.; Povey, D.; Khudanpur, S. (2015). LibriSpeech:
+    an ASR corpus based on public domain audio books. ICASSP 2015.
+  Source texts: LibriVox public-domain recordings of Project Gutenberg books.
+
+Note: ripple.mkv is a controlled synthetic visualization derived deterministically
+from the 0-8 Hz RMS energy envelopes of 12 speaker-disjoint LibriSpeech dev-clean
+utterances. No original audio, no recognisable speech formants, and no faces or
+person images are redistributed. candidates.json contains the 12 short official
+normalized transcripts together with their compact per-slice energy fingerprints.
+All container and stream metadata were stripped from the video.

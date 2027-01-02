@@ -1,0 +1,274 @@
+{
+  "task": "comm-crowd-envelope-001",
+  "source": "LibriSpeech dev-clean (OpenSLR resource 12), CC BY 4.0",
+  "seed": 20270102,
+  "selection": {
+    "pool": "all dev-clean utterances with 3<=round(raw_duration/0.5)<=6 and 3<=word_count<=20",
+    "rule": "12 distinct speakers; 3 utterances per k in {3,4,5,6}; deterministic RNG seed 20270102; candidate IDs shuffled"
+  },
+  "envelope_processing": {
+    "decode": "ffmpeg mono 16 kHz float32",
+    "rms": "40 ms window, 10 ms hop (100 Hz envelope)",
+    "trim": "first/last envelope sample above 2% of peak",
+    "lowpass": "ideal FFT low-pass at 8 Hz",
+    "resample": "linear resample to duration_slices*12 frame values",
+    "normalization": "per-utterance max to 1, affine map to [0.08, 0.72]",
+    "slice_energy": "arithmetic mean over each 12-frame slice, rounded to 6 decimals"
+  },
+  "candidates": [
+    {
+      "utterance_id": "U01",
+      "librispeech_utterance_id": "6313-66129-0032",
+      "source_speaker_id": "6313",
+      "chapter_id": "66129",
+      "raw_duration_s": 1.86,
+      "duration_slices": 4,
+      "word_count": 6,
+      "text": "WHY DON'T YOU MOVE THE PONY",
+      "slice_energy": [
+        0.332759,
+        0.223608,
+        0.308462,
+        0.175964
+      ],
+      "assigned_speaker": "S7"
+    },
+    {
+      "utterance_id": "U02",
+      "librispeech_utterance_id": "422-122949-0029",
+      "source_speaker_id": "422",
+      "chapter_id": "122949",
+      "raw_duration_s": 2.915,
+      "duration_slices": 6,
+      "word_count": 9,
+      "text": "ONLY NAME IT WHATEVER I HAVE I OFFER THEE",
+      "slice_energy": [
+        0.29402,
+        0.441591,
+        0.369621,
+        0.402157,
+        0.325887,
+        0.178041
+      ],
+      "assigned_speaker": null
+    },
+    {
+      "utterance_id": "U03",
+      "librispeech_utterance_id": "1272-135031-0014",
+      "source_speaker_id": "1272",
+      "chapter_id": "135031",
+      "raw_duration_s": 1.74,
+      "duration_slices": 3,
+      "word_count": 3,
+      "text": "WHERE IS THAT",
+      "slice_energy": [
+        0.531167,
+        0.448872,
+        0.436229
+      ],
+      "assigned_speaker": "S8"
+    },
+    {
+      "utterance_id": "U04",
+      "librispeech_utterance_id": "5536-43363-0011",
+      "source_speaker_id": "5536",
+      "chapter_id": "43363",
+      "raw_duration_s": 2.09,
+      "duration_slices": 4,
+      "word_count": 7,
+      "text": "THIS WAS CARRIED OUT TO THE LETTER",
+      "slice_energy": [
+        0.304572,
+        0.579867,
+        0.341429,
+        0.367973
+      ],
+      "assigned_speaker": "S3"
+    },
+    {
+      "utterance_id": "U05",
+      "librispeech_utterance_id": "2277-149896-0004",
+      "source_speaker_id": "2277",
+      "chapter_id": "149896",
+      "raw_duration_s": 1.955,
+      "duration_slices": 4,
+      "word_count": 7,
+      "text": "HOW WOULD THE PAPERS TALK ABOUT IT",
+      "slice_energy": [
+        0.419915,
+        0.239364,
+        0.212642,
+        0.234428
+      ],
+      "assigned_speaker": "S6"
+    },
+    {
+      "utterance_id": "U06",
+      "librispeech_utterance_id": "3170-137482-0029",
+      "source_speaker_id": "3170",
+      "chapter_id": "137482",
+      "raw_duration_s": 2.905,
+      "duration_slices": 6,
+      "word_count": 8,
+      "text": "HE ENTREATED ME TO TELL HIM THE TRUTH",
+      "slice_energy": [
+        0.241736,
+        0.333111,
+        0.2055,
+        0.30838,
+        0.182468,
+        0.088761
+      ],
+      "assigned_speaker": null
+    },
+    {
+      "utterance_id": "U07",
+      "librispeech_utterance_id": "6295-64301-0032",
+      "source_speaker_id": "6295",
+      "chapter_id": "64301",
+      "raw_duration_s": 2.59,
+      "duration_slices": 5,
+      "word_count": 6,
+      "text": "IT'S JUST LIKE HIM HE MURMURED",
+      "slice_energy": [
+        0.368859,
+        0.27938,
+        0.143387,
+        0.153954,
+        0.229984
+      ],
+      "assigned_speaker": "S5"
+    },
+    {
+      "utterance_id": "U08",
+      "librispeech_utterance_id": "1919-142785-0021",
+      "source_speaker_id": "1919",
+      "chapter_id": "142785",
+      "raw_duration_s": 1.69,
+      "duration_slices": 3,
+      "word_count": 3,
+      "text": "TO PICKLE EGGS",
+      "slice_energy": [
+        0.120897,
+        0.414556,
+        0.277511
+      ],
+      "assigned_speaker": "S1"
+    },
+    {
+      "utterance_id": "U09",
+      "librispeech_utterance_id": "2035-147960-0015",
+      "source_speaker_id": "2035",
+      "chapter_id": "147960",
+      "raw_duration_s": 1.56,
+      "duration_slices": 3,
+      "word_count": 4,
+      "text": "OTTO WINKED AT ME",
+      "slice_energy": [
+        0.106276,
+        0.40407,
+        0.141115
+      ],
+      "assigned_speaker": "S4"
+    },
+    {
+      "utterance_id": "U10",
+      "librispeech_utterance_id": "174-84280-0000",
+      "source_speaker_id": "174",
+      "chapter_id": "84280",
+      "raw_duration_s": 2.4,
+      "duration_slices": 5,
+      "word_count": 4,
+      "text": "HOW WE MUST SIMPLIFY",
+      "slice_energy": [
+        0.406527,
+        0.454354,
+        0.305508,
+        0.236998,
+        0.192473
+      ],
+      "assigned_speaker": null
+    },
+    {
+      "utterance_id": "U11",
+      "librispeech_utterance_id": "5694-64038-0012",
+      "source_speaker_id": "5694",
+      "chapter_id": "64038",
+      "raw_duration_s": 2.805,
+      "duration_slices": 6,
+      "word_count": 9,
+      "text": "THE POOR FELLOW STAYED IN THAT WELL ALL NIGHT",
+      "slice_energy": [
+        0.334941,
+        0.340608,
+        0.34536,
+        0.345348,
+        0.476767,
+        0.247936
+      ],
+      "assigned_speaker": "S2"
+    },
+    {
+      "utterance_id": "U12",
+      "librispeech_utterance_id": "1993-147966-0003",
+      "source_speaker_id": "1993",
+      "chapter_id": "147966",
+      "raw_duration_s": 2.595,
+      "duration_slices": 5,
+      "word_count": 6,
+      "text": "FOR AMBROSCH MY MAMA COME HERE",
+      "slice_energy": [
+        0.42683,
+        0.405788,
+        0.376807,
+        0.208696,
+        0.096494
+      ],
+      "assigned_speaker": null
+    }
+  ],
+  "speaker_gains": {
+    "S1": 0.57,
+    "S2": 1.12,
+    "S3": 0.69,
+    "S4": 1.24,
+    "S5": 0.83,
+    "S6": 0.61,
+    "S7": 1.18,
+    "S8": 0.95
+  },
+  "active_sequence": [
+    "S5",
+    "S8",
+    "S3",
+    "S5",
+    "S3",
+    "S3",
+    "S6",
+    "S5",
+    "S2",
+    "S5",
+    "S7",
+    "S8",
+    "S7",
+    "S8",
+    "S2",
+    "S1",
+    "S7",
+    "S2",
+    "S2",
+    "S1",
+    "S6",
+    "S4",
+    "S6",
+    "S3",
+    "S6",
+    "S5",
+    "S2",
+    "S7",
+    "S1",
+    "S4",
+    "S2",
+    "S4"
+  ]
+}
