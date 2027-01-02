@@ -31,15 +31,53 @@ permissions:
   actions: read
   contents: read
 
-concurrency:
-  # `ci` runs carry the PR's own head_sha; bridge runs execute against `main`'s head_sha, so
-  # key bridge runs by workflow_run.id to prevent unrelated PR events (or Copilot auto-requests)
-  # from evicting a queued `ready_for_review` AI pre-screen run.
-  group: pr-queue-${{ github.event.inputs.pr_number || (github.event.workflow_run.name == 'ci' && github.event.workflow_run.head_sha || github.event.workflow_run.id) }}
-  cancel-in-progress: false
-
 jobs:
+  identify:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+    outputs:
+      number: ${{ steps.identify.outputs.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/scripts/resolve_queue_pr.py
+            .github/scripts/sync_pr_queue.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        if: >-
+          github.event.workflow_run.conclusion == 'success' &&
+          ((github.event.workflow_run.name == 'PR Event Bridge' &&
+            github.event.workflow_run.event == 'pull_request' &&
+            startsWith(github.event.workflow_run.path, '.github/workflows/pr-sync-trigger.yml')) ||
+           (github.event.workflow_run.name == 'Review Event Bridge' &&
+            github.event.workflow_run.event == 'pull_request_review' &&
+            startsWith(github.event.workflow_run.path, '.github/workflows/review-trigger.yml')))
+        with:
+          name: ${{ github.event.workflow_run.name == 'PR Event Bridge' && 'pr-context' || 'review-context' }}
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/queue-context
+      - id: identify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/resolve_queue_pr.py
+
   route:
+    needs: identify
+    if: needs.identify.outputs.number != ''
+    # Queue every event for this PR. Eligibility is re-read inside the group,
+    # so overlapping CI, edit and Ready runs see the first bot comment.
+    concurrency:
+      group: pr-queue-number-${{ needs.identify.outputs.number }}
+      queue: max
     runs-on: ubuntu-latest
     steps:
       - name: Checkout trusted queue scripts & reviewer table
@@ -103,6 +141,7 @@ jobs:
           (github.event_name == 'workflow_dispatch' && github.event.inputs.run_ai_prescreen == 'true')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          QUEUE_PR: ${{ needs.identify.outputs.number }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL || secrets.OPENAI_BASE_URL || 'https://api.openai.com/v1' }}
           VLE_REVIEW_MODEL: ${{ vars.VLE_REVIEW_MODEL || 'gpt-4o' }}
@@ -112,12 +151,7 @@ jobs:
           REPO: ${{ github.repository }}
           EVENT_NAME: ${{ github.event_name }}
           WF_NAME: ${{ github.event.workflow_run.name }}
-          TARGET_PR: ${{ github.event.inputs.pr_number }}
           PR_META_DIR: ${{ runner.temp }}/pr-meta
-          WF_HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
-          WF_HEAD_REF: ${{ github.event.workflow_run.head_branch }}
-          WF_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
-          WF_PRS_JSON: ${{ toJson(github.event.workflow_run.pull_requests) }}
         run: |
           set -euo pipefail
           if [ -z "${OPENAI_API_KEY:-}" ]; then
@@ -127,31 +161,17 @@ jobs:
 
           ARGS=(--repo "$REPO" --include-fixes)
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
-            ARGS+=(--prs "$TARGET_PR")
-          elif [ "$WF_NAME" = "PR Event Bridge" ]; then
-            CTX_FILE="${PR_META_DIR}/context.json"
-            if [ ! -f "$CTX_FILE" ]; then
-              echo "No PR context artifact; skipping AI pre-screen."
-              exit 0
-            fi
-            PR_NUM=$(jq -r '.pr_number // empty' "$CTX_FILE")
-            PR_ACT=$(jq -r '.action // empty' "$CTX_FILE")
-            if [[ "$PR_ACT" != "edited" && "$PR_ACT" != "ready_for_review" && "$PR_ACT" != "reopened" ]] || ! [[ "$PR_NUM" =~ ^[0-9]+$ ]]; then
-              echo "PR Event Bridge action '$PR_ACT' does not trigger AI pre-screen."
-              exit 0
-            fi
-            ARGS+=(--prs "$PR_NUM" --require-green-ci)
+            ARGS+=(--prs "$QUEUE_PR")
           else
-            PR_COUNT=$(echo "$WF_PRS_JSON" | jq 'length')
-            if [ "$PR_COUNT" -eq 1 ]; then
-              PR_NUM=$(echo "$WF_PRS_JSON" | jq -r '.[0].number')
-              ARGS+=(--prs "$PR_NUM")
-            elif [ "$PR_COUNT" -eq 0 ]; then
-              ARGS+=(--ci-head-sha "$WF_HEAD_SHA" --ci-head-repo "$WF_HEAD_REPO" --ci-head-ref "$WF_HEAD_REF")
-            else
-              echo "Ambiguous PR associations; skipping AI pre-screen."
-              exit 0
+            if [ "$WF_NAME" = "PR Event Bridge" ]; then
+              CTX_FILE="${PR_META_DIR}/context.json"
+              PR_ACT=$(jq -r '.action // empty' "$CTX_FILE")
+              if [[ "$PR_ACT" != "edited" && "$PR_ACT" != "ready_for_review" && "$PR_ACT" != "reopened" ]]; then
+                echo "This PR event does not trigger AI pre-screen."
+                exit 0
+              fi
             fi
+            ARGS+=(--prs "$QUEUE_PR" --require-green-ci)
           fi
 
           ELIG_OUT=""
@@ -174,17 +194,14 @@ jobs:
       - name: Route PR queue state & reviewer
         if: env.SKIP_ROUTE_DRAFT != '1'
         env:
+          QUEUE_PR: ${{ needs.identify.outputs.number }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           EVENT_NAME: ${{ github.event_name }}
           WF_NAME: ${{ github.event.workflow_run.name }}
           WF_EVENT: ${{ github.event.workflow_run.event }}
           WF_PATH: ${{ github.event.workflow_run.path }}
-          WF_HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
-          WF_HEAD_REF: ${{ github.event.workflow_run.head_branch }}
           WF_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
-          WF_PRS_JSON: ${{ toJson(github.event.workflow_run.pull_requests) }}
-          TARGET_PR: ${{ github.event.inputs.pr_number }}
           REVIEW_META_DIR: ${{ runner.temp }}/review-meta
           PR_META_DIR: ${{ runner.temp }}/pr-meta
         run: |
@@ -192,7 +209,7 @@ jobs:
 
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             python3 .github/scripts/sync_pr_queue.py \
-              --repo "$REPO" --pr "$TARGET_PR" --event reconcile
+              --repo "$REPO" --pr "$QUEUE_PR" --event reconcile
             exit 0
           fi
 
@@ -205,7 +222,7 @@ jobs:
             fi
             PR_NUM=$(jq -r '.pr_number // empty' "$CTX_FILE")
             PR_ACT=$(jq -r '.action // empty' "$CTX_FILE")
-            if ! [[ "$PR_NUM" =~ ^[0-9]+$ ]]; then
+            if ! [[ "$PR_NUM" =~ ^[0-9]+$ ]] || [ "$PR_NUM" != "$QUEUE_PR" ]; then
               echo "Invalid pr_number in PR context; skipping."
               exit 0
             fi
@@ -230,7 +247,7 @@ jobs:
             REVIEW_ACTION=$(jq -r '.action // empty' "$CTX_FILE")
             REVIEW_STATE=$(jq -r '.review_state // empty' "$CTX_FILE")
             REVIEWER=$(jq -r '.reviewer // empty' "$CTX_FILE")
-            if ! [[ "$PR_NUM" =~ ^[0-9]+$ ]]; then
+            if ! [[ "$PR_NUM" =~ ^[0-9]+$ ]] || [ "$PR_NUM" != "$QUEUE_PR" ]; then
               echo "Invalid pr_number in review context; skipping."
               exit 0
             fi
@@ -248,22 +265,9 @@ jobs:
             exit 0
           fi
 
-          # Use an explicit GitHub association where available. For forks
-          # GitHub often returns an empty list; the trusted script then checks
-          # for a unique open PR with the exact head SHA, repository and branch.
-          PR_COUNT=$(echo "$WF_PRS_JSON" | jq 'length')
-          if [ "$PR_COUNT" -eq 1 ]; then
-            PR_NUM=$(echo "$WF_PRS_JSON" | jq -r '.[0].number')
-            python3 .github/scripts/sync_pr_queue.py \
-              --repo "$REPO" --pr "$PR_NUM" --event ci_completed \
-              --ci-head-sha "$WF_HEAD_SHA"
-          elif [ "$PR_COUNT" -eq 0 ]; then
-            python3 .github/scripts/sync_pr_queue.py \
-              --repo "$REPO" --event ci_completed --ci-head-sha "$WF_HEAD_SHA" \
-              --ci-head-repo "$WF_HEAD_REPO" --ci-head-ref "$WF_HEAD_REF"
-          else
-            echo "Ambiguous PR associations for commit $WF_HEAD_SHA; nothing to route."
-          fi
+          python3 .github/scripts/sync_pr_queue.py \
+            --repo "$REPO" --pr "$QUEUE_PR" --event ci_completed \
+            --ci-head-sha "$WF_HEAD_SHA"
 
       - name: Notify external VLE ops dashboard (event-driven, cooldown-guarded)
         if: always()
