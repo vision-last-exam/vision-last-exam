@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-contact-compliance-001"
+version = "0.1.0"
+description = "infer hidden gripper contact compliance from a wrist trace"
+keywords = ["vle", "visual-inversion", "calibration", "synthetic-capture"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "controlled_physical_render"
+source_id = "ind-contact-compliance-001-controlled-render-v1"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "160x120"
+video_fps = 30
+video_duration_sec = 12.8
+reward_rule = "Binary all-record exact schema with physically justified frame and continuous tolerances."
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 300
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"

@@ -1,0 +1,64 @@
+{
+  "attempts": {
+    "01": {
+      "mode": "rigid",
+      "contact_frame": 13,
+      "impulse": 40
+    },
+    "02": {
+      "mode": "slip",
+      "contact_frame": 14,
+      "impulse": 100
+    },
+    "03": {
+      "mode": "compliant",
+      "contact_frame": 15,
+      "impulse": 160
+    },
+    "04": {
+      "mode": "rigid",
+      "contact_frame": 13,
+      "impulse": 40
+    },
+    "05": {
+      "mode": "slip",
+      "contact_frame": 14,
+      "impulse": 100
+    },
+    "06": {
+      "mode": "compliant",
+      "contact_frame": 15,
+      "impulse": 160
+    },
+    "07": {
+      "mode": "slip",
+      "contact_frame": 13,
+      "impulse": 100
+    },
+    "08": {
+      "mode": "rigid",
+      "contact_frame": 14,
+      "impulse": 40
+    },
+    "09": {
+      "mode": "compliant",
+      "contact_frame": 15,
+      "impulse": 160
+    },
+    "10": {
+      "mode": "rigid",
+      "contact_frame": 13,
+      "impulse": 40
+    },
+    "11": {
+      "mode": "slip",
+      "contact_frame": 14,
+      "impulse": 100
+    },
+    "12": {
+      "mode": "compliant",
+      "contact_frame": 15,
+      "impulse": 160
+    }
+  }
+}
