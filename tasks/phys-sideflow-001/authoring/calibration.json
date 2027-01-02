@@ -1,0 +1,142 @@
+{
+  "source_sha256": {
+    "4D_flow_MRI/M4_printed_16/4Dflow_5venc_aneurysm/gerbera_3Dstent_70por_WIP 4Dflow_0.75iso_4.5cs_5venc_aneurysm_20_1.REC": {
+      "bytes_read": 43827200,
+      "sha256": "0381febfb2fa92ffdb2d47ed579e36cbc3e0f43d3ba4e1ce83155c56c6c6ffdb",
+      "xml_sha256": "38b7ac9354162c072b02c879f7bc3d18d9aee447d4c1346adf9c0c6f0b6c28b1"
+    },
+    "4D_flow_MRI/M4_printed_16/4Dflow_5venc_aneurysm/gerbera_3Dstent_70por_WIP 4DFLOW_AP_20_4.REC": {
+      "bytes_read": 438272000,
+      "sha256": "f4b1a473c69a33b2dac809246dbc0744964427cd9db10aeec81fee02472ad1e8",
+      "xml_sha256": "42e7748860551408eff6773013052aba50e0a752450c4310baa142c8806f502b"
+    },
+    "4D_flow_MRI/M4_printed_16/4DFlow_50venc_inlet/gerbera_3Dstent_70por_WIP 4Dflow_0.75iso_4.5cs_80venc-inlet_19_1.REC": {
+      "bytes_read": 43827200,
+      "sha256": "755c2ee8f217b088c091729a413f10d81f04442ce48151da562bca20930e9666",
+      "xml_sha256": "5e38872025860895a05e9007f08f0fff4b076bdf7a0b70c2a052f4492ae531b7"
+    },
+    "4D_flow_MRI/M4_printed_16/4DFlow_50venc_inlet/gerbera_3Dstent_70por_WIP 4DFLOW_FH_19_5.REC": {
+      "bytes_read": 438272000,
+      "sha256": "e795f2f67762f6e29b29c5c4888774ef8b84a95626b694e773ba471d5e9da8f6",
+      "xml_sha256": "81cf5c8423e6ff548f6382876b1e58367de94ff197dbc60b83d8c1332580c6b6"
+    },
+    "4D_flow_MRI/M4_printed_16/4DFlow_50venc_inlet/gerbera_3Dstent_70por_WIP 4DFLOW_AP_19_4.REC": {
+      "bytes_read": 438272000,
+      "sha256": "8e57e5e38abff909951ceef1de5398eb23f5202fe92fcc5ffe332337ddeb18ff",
+      "xml_sha256": "e4b77c8cd2af13e29af886f5be8b8f1edd10b50a95704fa2c02234ae3493920d"
+    }
+  },
+  "input_images": 21,
+  "unscaled_mean_ml_s": 4.112104415893555,
+  "axial_checks": [
+    {
+      "pad_mm": 0.0,
+      "y_first": 240,
+      "y_last": 300,
+      "rms_ml_s": 0.028873242437839508,
+      "max_abs_ml_s": 0.0702657699584961
+    },
+    {
+      "pad_mm": 0.0,
+      "y_first": 228,
+      "y_last": 239,
+      "rms_ml_s": 0.0429588221013546,
+      "max_abs_ml_s": 0.07201385498046875
+    },
+    {
+      "pad_mm": 0.0,
+      "y_first": 301,
+      "y_last": 315,
+      "rms_ml_s": 0.04862924665212631,
+      "max_abs_ml_s": 0.09655618667602539
+    },
+    {
+      "pad_mm": 0.1875,
+      "y_first": 240,
+      "y_last": 300,
+      "rms_ml_s": 0.01649215817451477,
+      "max_abs_ml_s": 0.03679466247558594
+    },
+    {
+      "pad_mm": 0.1875,
+      "y_first": 228,
+      "y_last": 239,
+      "rms_ml_s": 0.04170233756303787,
+      "max_abs_ml_s": 0.08823299407958984
+    },
+    {
+      "pad_mm": 0.1875,
+      "y_first": 301,
+      "y_last": 315,
+      "rms_ml_s": 0.046440087258815765,
+      "max_abs_ml_s": 0.08751821517944336
+    },
+    {
+      "pad_mm": 0.375,
+      "y_first": 240,
+      "y_last": 300,
+      "rms_ml_s": 0.0,
+      "max_abs_ml_s": 0.0
+    },
+    {
+      "pad_mm": 0.375,
+      "y_first": 228,
+      "y_last": 239,
+      "rms_ml_s": 0.04038740321993828,
+      "max_abs_ml_s": 0.0934441089630127
+    },
+    {
+      "pad_mm": 0.375,
+      "y_first": 301,
+      "y_last": 315,
+      "rms_ml_s": 0.055222559720277786,
+      "max_abs_ml_s": 0.10246777534484863
+    },
+    {
+      "pad_mm": 0.5625,
+      "y_first": 240,
+      "y_last": 300,
+      "rms_ml_s": 0.022480351850390434,
+      "max_abs_ml_s": 0.03841137886047363
+    },
+    {
+      "pad_mm": 0.5625,
+      "y_first": 228,
+      "y_last": 239,
+      "rms_ml_s": 0.051573287695646286,
+      "max_abs_ml_s": 0.11408686637878418
+    },
+    {
+      "pad_mm": 0.5625,
+      "y_first": 301,
+      "y_last": 315,
+      "rms_ml_s": 0.07674010097980499,
+      "max_abs_ml_s": 0.15575194358825684
+    }
+  ],
+  "transfer": {
+    "same_trigger_rmse": 0.4577814778769343,
+    "estimate_ml_s": [
+      3.1752525212560516,
+      4.1969128604945505,
+      4.547200671151133,
+      5.0907426202347335,
+      5.465051706991204,
+      4.8680592225095936,
+      4.527063063351308,
+      4.041435482928466,
+      4.179153232454281,
+      3.907157480852728,
+      3.9768988228661404,
+      3.0063518506267997,
+      3.023541684545707,
+      3.474607126588474,
+      3.521917103657175,
+      3.6727414815652453,
+      3.5635899814833754,
+      3.1749817513397827,
+      3.0847182480140516,
+      2.635156517772148
+    ]
+  }
+}

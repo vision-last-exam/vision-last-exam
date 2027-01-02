@@ -1,0 +1,17 @@
+Phase-contrast MRI of a printed flow phantom
+Mariya Pravdivtseva and Lana Bautz (Zenodo).
+4D Flow MRI data of a reference aneurysm model with an inserted commercial
+flow-diverter and combined 3D-printed aneurysm-flow-diverter models
+https://doi.org/10.5281/zenodo.14981710
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+Source: 4D_flow_MRI.zip, M4_printed_16.
+Publisher MD5: 6e2437d0107677ad38708e01772db85d
+The task preserves native magnitude and signed transverse phase codes in
+reformatted inlet sections. The answer summarizes axial flux in a separate
+measurement and the reported pump setting.
+
+Related publication requested by the depositors
+Bautz et al., Development of 3D-printed flow-diverting stents for studying
+the effect of aneurysm treatment in vitro. Annals of 3D Printed Medicine (2025).
+https://doi.org/10.1016/j.stlm.2025.100196

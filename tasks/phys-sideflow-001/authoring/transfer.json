@@ -1,0 +1,5 @@
+{
+  "utc": "2027-01-02T07:53:30+00:00",
+  "estimator": "5c23e77a21e19ee6508043ffce09bb8d4f43b023221734e1b4af27698a0eb856",
+  "inputs": "M4 50 cm/s AP and FFE, same 80 sections, same code and default threshold, pad and branch rule, change only the specified velocity range from 5 to 50. Compare to the independent FH readout as in the task both at zero shift and best shift. No parameter changes on failure."
+}

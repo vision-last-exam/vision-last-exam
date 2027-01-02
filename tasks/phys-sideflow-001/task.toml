@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-sideflow-001"
+version = "0.1.0"
+description = "Recover the absolute flow waveform of a pulsatile pump from transverse phase images of a curved inlet."
+keywords = ["vle", "fluid-mechanics", "continuity", "phase-contrast", "flow-meter"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.14981710"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 21
+image_resolution = "21 x 640x336"
+reward_rule = "One 20-point volume-rate curve. Minimum squared error over circular shifts at most one quarter of the reference sum of squared deviations from its mean."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 180
+environment_mode = "shared"
+user = "root"
