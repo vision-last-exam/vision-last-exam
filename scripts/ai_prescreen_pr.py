@@ -120,7 +120,8 @@ def gh_api_json(
             out = subprocess.check_output(cmd, env=env, input=stdin_text, text=True)
             break
         except subprocess.CalledProcessError:
-            if attempt == 2:
+            # Retrying a close here would bypass the revision check on the retry.
+            if attempt == 2 or (method == "PATCH" and payload == {"state": "closed"}):
                 raise
             time.sleep(1.5)
     data = json.loads(out) if out.strip() else None
@@ -208,6 +209,17 @@ def _has_green_pr_ci(repo: str, pr: dict, env: dict[str, str]) -> bool:
     return latest.get("status") == "completed" and latest.get("conclusion") == "success"
 
 
+def _pr_files(repo: str, number: int, pr: dict, env: dict[str, str]) -> list[dict]:
+    # The queue script is already in the trusted sparse checkout.
+    queue_dir = str(REPO_ROOT / ".github" / "scripts")
+    if queue_dir not in sys.path:
+        sys.path.insert(0, queue_dir)
+    from sync_pr_queue import complete_pr_files
+
+    rows = gh_api_json(f"repos/{repo}/pulls/{number}/files?per_page=100", env, paginate=True) or []
+    return complete_pr_files(repo, pr, rows, lambda url: gh_api_json(url, env))
+
+
 def is_authoring_only_fix(filenames: list[str]) -> bool:
     """Return True iff every changed file lies strictly under tasks/<id>/authoring/."""
     if not filenames:
@@ -246,6 +258,25 @@ def classify_pr_mode(files: list[dict], frozen_ids: set[str]) -> str:
     return "other"
 
 
+def _human_review_blocker(repo: str, pr_number: int, pr: dict, env: dict[str, str]) -> str:
+    human_requested = [
+        r for r in (pr.get("requested_reviewers") or [])
+        if isinstance(r, dict)
+        and str(r.get("type") or "").lower() != "bot"
+        and not str(r.get("login") or "").lower().endswith("[bot]")
+        and str(r.get("login") or "").lower() not in {"copilot", "copilot-pull-request-reviewer"}
+    ]
+    if human_requested:
+        return "already has requested reviewers"
+    reviews = gh_api_json(f"repos/{repo}/pulls/{pr_number}/reviews?per_page=100", env, paginate=True) or []
+    author_low = str((pr.get("user") or {}).get("login") or "").lower()
+    for r in reviews:  # type: ignore[union-attr]
+        u = str((r.get("user") or {}).get("login") or "")
+        if u and u.lower() != author_low and not u.endswith("[bot]") and r.get("state") in {"APPROVED", "CHANGES_REQUESTED"}:
+            return "already has human review"
+    return ""
+
+
 def check_apply_eligibility(
     repo: str,
     pr_number: int,
@@ -267,8 +298,11 @@ def check_apply_eligibility(
     if not force and SKIP_LABEL in labels:
         return False, f"PR has {SKIP_LABEL} label"
 
-    files = gh_api_json(f"repos/{repo}/pulls/{pr_number}/files?per_page=100", env, paginate=True) or []
-    filenames = [f["filename"] for f in files if isinstance(f, dict) and f.get("filename")]  # type: ignore[union-attr]
+    try:
+        files = _pr_files(repo, pr_number, pr, env)
+    except ValueError as exc:
+        return False, str(exc)
+    filenames = [f["filename"] for f in files]
     touched_tasks = sorted({fn.split("/")[1] for fn in filenames if fn.startswith("tasks/") and len(fn.split("/")) >= 3})
     outside_task_files = [fn for fn in filenames if not (fn.startswith("tasks/") and len(fn.split("/")) >= 3)]
     frozen_ids = load_frozen_v01_ids()
@@ -290,21 +324,9 @@ def check_apply_eligibility(
                 return False, f"missing mandatory PR-body evidence ({len(missing_ev)} item(s)); deferred to zero-API gate"
         if require_green_ci and not _has_green_pr_ci(repo, pr, env):
             return False, "CI is not green on current head SHA"
-        human_requested = [
-            r for r in (pr.get("requested_reviewers") or [])
-            if isinstance(r, dict)
-            and str(r.get("type") or "").lower() != "bot"
-            and not str(r.get("login") or "").lower().endswith("[bot]")
-            and str(r.get("login") or "").lower() not in {"copilot", "copilot-pull-request-reviewer"}
-        ]
-        if human_requested:
-            return False, "already has requested reviewers"
-        reviews = gh_api_json(f"repos/{repo}/pulls/{pr_number}/reviews?per_page=100", env, paginate=True) or []
-        author_low = str((pr.get("user") or {}).get("login") or "").lower()
-        for r in reviews:  # type: ignore[union-attr]
-            u = str((r.get("user") or {}).get("login") or "")
-            if u and u.lower() != author_low and not u.endswith("[bot]") and r.get("state") in {"APPROVED", "CHANGES_REQUESTED"}:
-                return False, "already has human review"
+        reason = _human_review_blocker(repo, pr_number, pr, env)
+        if reason:
+            return False, reason
         comments = gh_api_json(f"repos/{repo}/issues/{pr_number}/comments?per_page=100", env, paginate=True) or []
         for c in comments:  # type: ignore[union-attr]
             if PRESCREEN_MARKER in str(c.get("body") or ""):
@@ -620,7 +642,50 @@ def sync_ai_tier_label(
             print(f"::warning::PR #{pr_number}: failed to add label '{target_label}': {exc}", file=sys.stderr)
 
 
-def apply_prescreen_result(repo: str, bundle: dict, verdict: dict, env: dict[str, str], dry_run: bool = False) -> bool:
+def _current_for_write(
+    repo: str, bundle: dict, env: dict[str, str], require_green_ci: bool, force: bool,
+) -> dict | None:
+    """Revalidate after inference. Even a forced run must match the reviewed revision."""
+    number = bundle["number"]
+    current = gh_api_json(f"repos/{repo}/pulls/{number}", env)
+    if (
+        not isinstance(current, dict)
+        or current.get("state") != "open"
+        or current.get("draft")
+        or not bundle.get("head_sha")
+        or (current.get("head") or {}).get("sha") != bundle["head_sha"]
+        or (current.get("title") or "") != (bundle.get("title") or "")
+        or (current.get("body") or "") != (bundle.get("source_body") or "")
+    ):
+        print(f"PR #{number}: changed during pre-screen, skipping stale result.", file=sys.stderr)
+        return None
+    labels = {label["name"] for label in current.get("labels") or []}
+    if "design-todo" in labels or (not force and SKIP_LABEL in labels):
+        print(f"PR #{number}: pre-screen on hold, skipping write.", file=sys.stderr)
+        return None
+    if require_green_ci and not _has_green_pr_ci(repo, current, env):
+        print(f"PR #{number}: CI no longer green, skipping write.", file=sys.stderr)
+        return None
+    if not force and _human_review_blocker(repo, number, current, env):
+        print(f"PR #{number}: human review started, skipping write.", file=sys.stderr)
+        return None
+    return current
+
+
+def _post_if_current(
+    repo: str, bundle: dict, body: str, env: dict[str, str], require_green_ci: bool, force: bool,
+) -> dict | None:
+    """The author can push while the comment is in flight. Recheck before labels or closure."""
+    if _current_for_write(repo, bundle, env, require_green_ci, force) is None:
+        return None
+    gh_api_json(f"repos/{repo}/issues/{bundle['number']}/comments", env, method="POST", payload={"body": body})
+    return _current_for_write(repo, bundle, env, require_green_ci, force)
+
+
+def apply_prescreen_result(
+    repo: str, bundle: dict, verdict: dict, env: dict[str, str], dry_run: bool = False,
+    *, require_green_ci: bool = False, force: bool = False,
+) -> bool:
     """Post the pre-screen comment, sync the advisory `ai:*` tier label, and close high-confidence rejects."""
     body, is_bounce = render_prescreen_comment(bundle, verdict)
     pr_num = bundle["number"]
@@ -628,24 +693,19 @@ def apply_prescreen_result(repo: str, bundle: dict, verdict: dict, env: dict[str
     auto_close = should_auto_close_reject(verdict)
     action = "REJECT_CLOSE" if auto_close else ("BOUNCE" if is_bounce else "PASS")
     print(f"PR #{pr_num}: AI pre-screen -> {action} (label={tier_label})", file=sys.stderr)
-    if not dry_run:
-        gh_api_json(
-            f"repos/{repo}/issues/{pr_num}/comments",
-            env,
-            method="POST",
-            payload={"body": body},
-        )
-    sync_ai_tier_label(repo, pr_num, tier_label, list(bundle.get("labels") or []), env, dry_run=dry_run)
-    if auto_close:
-        if dry_run:
+    if dry_run:
+        sync_ai_tier_label(repo, pr_num, tier_label, list(bundle.get("labels") or []), env, dry_run=True)
+        if auto_close:
             print(f"PR #{pr_num}: [dry-run] would close PR (high-confidence ai:reject)", file=sys.stderr)
-        else:
-            gh_api_json(
-                f"repos/{repo}/pulls/{pr_num}",
-                env,
-                method="PATCH",
-                payload={"state": "closed"},
-            )
+        return is_bounce
+
+    current = _post_if_current(repo, bundle, body, env, require_green_ci, force)
+    if current is None:
+        return False
+    if auto_close:
+        gh_api_json(f"repos/{repo}/pulls/{pr_num}", env, method="PATCH", payload={"state": "closed"})
+    labels = [label["name"] for label in current.get("labels") or []]
+    sync_ai_tier_label(repo, pr_num, tier_label, labels, env)
     return is_bounce
 
 
@@ -849,7 +909,7 @@ def collect_pr_bundle(repo: str, pr_number: int, env: dict[str, str], include_me
     pr = gh_api_json(f"repos/{repo}/pulls/{pr_number}", env)
     assert isinstance(pr, dict), f"PR #{pr_number} not found"
     head_sha = (pr.get("head") or {}).get("sha") or ""
-    files = gh_api_json(f"repos/{repo}/pulls/{pr_number}/files?per_page=100", env, paginate=True) or []
+    files = _pr_files(repo, pr_number, pr, env)
     filenames = [f["filename"] for f in files]  # type: ignore[index]
     active_filenames = [f["filename"] for f in files if f.get("status") != "removed"]  # type: ignore[index]
     touched_tasks = sorted({fn.split("/")[1] for fn in filenames if fn.startswith("tasks/") and len(fn.split("/")) >= 3})
@@ -1073,6 +1133,7 @@ def collect_pr_bundle(repo: str, pr_number: int, env: dict[str, str], include_me
         "url": pr.get("html_url") or "",
         "head_sha": head_sha,
         "labels": [l["name"] for l in (pr.get("labels") or [])],
+        "source_body": pr.get("body") or "",  # Compare the full input, including the truncated middle.
         "body": truncate_text(pr.get("body") or "", MAX_BODY_CHARS, head_tail=True),
         "task_id": task_id,
         "touched_tasks": touched_tasks,
@@ -1092,7 +1153,7 @@ def collect_fix_pr_bundle(repo: str, pr_number: int, env: dict[str, str]) -> dic
     pr = gh_api_json(f"repos/{repo}/pulls/{pr_number}", env)
     assert isinstance(pr, dict), f"PR #{pr_number} not found"
     head_sha = (pr.get("head") or {}).get("sha") or ""
-    files = gh_api_json(f"repos/{repo}/pulls/{pr_number}/files?per_page=100", env, paginate=True) or []
+    files = _pr_files(repo, pr_number, pr, env)
     filenames = [f["filename"] for f in files if isinstance(f, dict) and f.get("filename")]  # type: ignore[union-attr]
     touched_tasks = sorted({fn.split("/")[1] for fn in filenames if fn.startswith("tasks/") and len(fn.split("/")) >= 3})
     patches: list[str] = []
@@ -1117,6 +1178,7 @@ def collect_fix_pr_bundle(repo: str, pr_number: int, env: dict[str, str]) -> dic
         "url": pr.get("html_url") or "",
         "head_sha": head_sha,
         "labels": [l["name"] for l in (pr.get("labels") or [])],
+        "source_body": pr.get("body") or "",  # Compare the full input, including the truncated middle.
         "body": truncate_text(pr.get("body") or "", MAX_BODY_CHARS, head_tail=True),
         "task_id": touched_tasks[0] if len(touched_tasks) == 1 else f"batch({len(touched_tasks)})",
         "touched_tasks": touched_tasks,
@@ -1463,6 +1525,7 @@ def apply_fix_prescreen_result(
     verdict: dict,
     env: dict[str, str],
     dry_run: bool = False,
+    *, require_green_ci: bool = False, force: bool = False,
 ) -> bool:
     """Post task-fix pre-screen comment, sync label (`ai:reject` or `design-todo`), and close high-confidence low-value fixes."""
     comment_body, should_close = render_fix_prescreen_comment(bundle, verdict)
@@ -1475,12 +1538,15 @@ def apply_fix_prescreen_result(
     if dry_run:
         print(f"[DRY-RUN] PR #{pr_num} task-fix -> decision={decision} close={should_close}\n{comment_body}", file=sys.stderr)
         return should_close
-    gh_api_json(f"repos/{repo}/issues/{pr_num}/comments", env, method="POST", payload={"body": comment_body})
+    current = _post_if_current(repo, bundle, comment_body, env, require_green_ci, force)
+    if current is None:
+        return False
+    labels = [label["name"] for label in current.get("labels") or []]
     if should_close:
-        sync_ai_tier_label(repo, pr_num, "ai:reject", list(bundle.get("labels") or []), env, dry_run=False)
         gh_api_json(f"repos/{repo}/pulls/{pr_num}", env, method="PATCH", payload={"state": "closed"})
+        sync_ai_tier_label(repo, pr_num, "ai:reject", labels, env)
     elif is_hold:
-        if "design-todo" not in (bundle.get("labels") or []):
+        if "design-todo" not in labels:
             gh_api_json(f"repos/{repo}/issues/{pr_num}/labels", env, method="POST", payload={"labels": ["design-todo"]})
     return should_close
 
@@ -1512,7 +1578,12 @@ def main() -> int:
     ap.add_argument("--no-media", action="store_true", help="Skip downloading media / 3x3 sheet")
     ap.add_argument("--legacy-gt-advisory", action="store_true", help="Treat missing GT bullet on older PRs as advisory")
     ap.add_argument("--check-eligible", action="store_true", help="Exit 0 iff target PR is eligible for --apply (no LLM call)")
-    ap.add_argument("--require-green-ci", action="store_true", help="Require completed success ci.yml run on current head SHA in eligibility check")
+    # A delayed workflow_run can name a PR that has advanced since CI finished.
+    ap.add_argument(
+        "--require-green-ci", action="store_true",
+        default=os.environ.get("GITHUB_EVENT_NAME") == "workflow_run",
+        help="Require ci.yml success on the current head before screening and applying (default for workflow_run)",
+    )
     ap.add_argument("--apply", action="store_true", help="Post idempotent pre-screen comment (max 1 automated bounce per PR)")
     ap.add_argument("--include-fixes", action="store_true", help="Also pre-screen frozen v0.1 task-fix PRs against Part C rubric")
     ap.add_argument("--force", action="store_true", help="Bypass anti-loop guard when used with --apply")
@@ -1573,7 +1644,8 @@ def main() -> int:
                 continue
         print(f"--- Pre-screening PR #{num} ---", file=sys.stderr)
         if args.include_fixes and (mode_reason == "eligible-fix" or not args.apply):
-            files_probe = gh_api_json(f"repos/{args.repo}/pulls/{num}/files?per_page=100", env, paginate=True) or []
+            pr = gh_api_json(f"repos/{args.repo}/pulls/{num}", env)
+            files_probe = _pr_files(args.repo, num, pr, env)
             if classify_pr_mode(files_probe, load_frozen_v01_ids()) == "task-fix":
                 fix_bundle = collect_fix_pr_bundle(args.repo, num, env)
                 if not is_authoring_only_fix(fix_bundle["filenames"]) and not api_key:
@@ -1589,7 +1661,10 @@ def main() -> int:
                 )
                 should_close = False
                 if args.apply:
-                    should_close = apply_fix_prescreen_result(args.repo, fix_bundle, fix_verdict, env, dry_run=args.dry_run)
+                    should_close = apply_fix_prescreen_result(
+                        args.repo, fix_bundle, fix_verdict, env, dry_run=args.dry_run,
+                        require_green_ci=args.require_green_ci, force=args.force,
+                    )
                 else:
                     _, should_close = render_fix_prescreen_comment(fix_bundle, fix_verdict)
                 results.append({"pr": num, "mode": "task-fix", "task_id": fix_bundle["task_id"], "ai": fix_verdict, "closed": should_close})
@@ -1611,7 +1686,10 @@ def main() -> int:
         )
         bounced = False
         if args.apply:
-            bounced = apply_prescreen_result(args.repo, bundle, verdict, env, dry_run=args.dry_run)
+            bounced = apply_prescreen_result(
+                args.repo, bundle, verdict, env, dry_run=args.dry_run,
+                require_green_ci=args.require_green_ci, force=args.force,
+            )
         results.append(
             {
                 "pr": num,
