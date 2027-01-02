@@ -1,0 +1,7 @@
+feature (correct with same rank, with reversed rank); chance 1.0
+same number                                                  1
+file size                                                    1 0
+mean brightness                                              1 1
+bright area in front of bumper / ground in side view         2 1
+bright area in front of bumper / wall in side view           1 2
+bumper strip brightness / car body brightness                1 2
