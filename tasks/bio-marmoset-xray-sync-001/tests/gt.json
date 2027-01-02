@@ -1,0 +1,54 @@
+{
+ "task_id": "bio-marmoset-xray-sync-001",
+ "tolerance_frames": 8,
+ "answers": {
+  "still_01": {
+   "clip": "clip_A",
+   "frame": 407.27
+  },
+  "still_02": {
+   "clip": "clip_A",
+   "frame": 363.58
+  },
+  "still_03": {
+   "clip": "clip_A",
+   "frame": 537.34
+  },
+  "still_04": {
+   "clip": "clip_B",
+   "frame": 753.41
+  },
+  "still_05": {
+   "clip": "clip_C",
+   "frame": 95.43
+  },
+  "still_06": {
+   "clip": "clip_A",
+   "frame": 74.64
+  },
+  "still_07": {
+   "clip": "clip_B",
+   "frame": 647.94
+  },
+  "still_08": {
+   "clip": "clip_A",
+   "frame": 110.38
+  },
+  "still_09": {
+   "clip": "clip_B",
+   "frame": 543.46
+  },
+  "still_10": {
+   "clip": "clip_B",
+   "frame": 587.24
+  },
+  "still_11": {
+   "clip": "clip_C",
+   "frame": 34.9
+  },
+  "still_12": {
+   "clip": "clip_B",
+   "frame": 463.86
+  }
+ }
+}

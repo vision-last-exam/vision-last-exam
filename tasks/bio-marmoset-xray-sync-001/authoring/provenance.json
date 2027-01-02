@@ -1,0 +1,70 @@
+{
+ "seed": 20270101,
+ "pool_size": 24,
+ "pool_per_event": {
+  "03": 11,
+  "08": 10,
+  "13": 3
+ },
+ "clips": {
+  "03": "clip_A",
+  "08": "clip_B",
+  "13": "clip_C"
+ },
+ "calibration": {
+  "15": "cal_1",
+  "18": "cal_2",
+  "07": "cal_3",
+  "02": "cal_4"
+ },
+ "stills": {
+  "still_01": {
+   "event": "03",
+   "xray_frame": 411
+  },
+  "still_02": {
+   "event": "03",
+   "xray_frame": 367
+  },
+  "still_03": {
+   "event": "03",
+   "xray_frame": 542
+  },
+  "still_04": {
+   "event": "08",
+   "xray_frame": 758
+  },
+  "still_05": {
+   "event": "13",
+   "xray_frame": 97
+  },
+  "still_06": {
+   "event": "03",
+   "xray_frame": 76
+  },
+  "still_07": {
+   "event": "08",
+   "xray_frame": 652
+  },
+  "still_08": {
+   "event": "03",
+   "xray_frame": 112
+  },
+  "still_09": {
+   "event": "08",
+   "xray_frame": 547
+  },
+  "still_10": {
+   "event": "08",
+   "xray_frame": 591
+  },
+  "still_11": {
+   "event": "13",
+   "xray_frame": 36
+  },
+  "still_12": {
+   "event": "08",
+   "xray_frame": 467
+  }
+ }
+}
