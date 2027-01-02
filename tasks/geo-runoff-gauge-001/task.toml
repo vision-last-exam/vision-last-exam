@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-runoff-gauge-001"
+version = "0.1.0"
+description = "Outline the drainage areas of eight stream gauges on five aerial photographs of bare, dissected hills."
+keywords = ["vle", "superhuman-vision", "hydrology", "geomorphology", "catchment", "drainage-divide", "aerial-photograph", "D05", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "USDA NAIP orthophotos; USGS 3D Elevation Program"
+source_id = "14 NAIP tiles of 2024 and the 3DEP elevation of the same five areas, listed in authoring/areas.csv"
+source_license = "Public domain (works of the U.S. Government)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 5
+image_resolution = "2500x2500"
+reward_rule = "1 if each of the eight outlines has at most 220 misclassified samples in every 60 m disc on the 5 m grid, otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
