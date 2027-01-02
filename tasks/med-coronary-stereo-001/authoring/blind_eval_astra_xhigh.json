@@ -1,0 +1,79 @@
+{
+  "provider": "codex",
+  "model": "gpt-6.3-astra",
+  "effort": "xhigh",
+  "elapsed_sec": 716.5,
+  "turns": 45,
+  "usage_totals": {
+    "input_tokens": 1388959,
+    "output_tokens": 6176,
+    "reasoning_tokens": 3839
+  },
+  "airgapped": true,
+  "network_mode": "none",
+  "web_search": 0,
+  "has_answer_json": true,
+  "evaluation": {
+    "task": "vle/med-coronary-stereo-001",
+    "valid_format": true,
+    "is_bijection": true,
+    "reward": 0,
+    "passed": false,
+    "correct": 6,
+    "total": 10,
+    "continuous_score": 0.6,
+    "per_query": {
+      "rao_01": {
+        "pred": "lao_H",
+        "gt": "lao_H",
+        "ok": true
+      },
+      "rao_02": {
+        "pred": "lao_I",
+        "gt": "lao_E",
+        "ok": false
+      },
+      "rao_03": {
+        "pred": "lao_A",
+        "gt": "lao_G",
+        "ok": false
+      },
+      "rao_04": {
+        "pred": "lao_G",
+        "gt": "lao_A",
+        "ok": false
+      },
+      "rao_05": {
+        "pred": "lao_E",
+        "gt": "lao_I",
+        "ok": false
+      },
+      "rao_06": {
+        "pred": "lao_C",
+        "gt": "lao_C",
+        "ok": true
+      },
+      "rao_07": {
+        "pred": "lao_F",
+        "gt": "lao_F",
+        "ok": true
+      },
+      "rao_08": {
+        "pred": "lao_B",
+        "gt": "lao_B",
+        "ok": true
+      },
+      "rao_09": {
+        "pred": "lao_J",
+        "gt": "lao_J",
+        "ok": true
+      },
+      "rao_10": {
+        "pred": "lao_D",
+        "gt": "lao_D",
+        "ok": true
+      }
+    },
+    "error": null
+  }
+}

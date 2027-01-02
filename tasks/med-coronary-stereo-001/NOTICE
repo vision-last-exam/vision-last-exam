@@ -1,0 +1,13 @@
+Third-Party Media Attribution and License Notice
+
+Source Dataset: MesserMMP/coronary-angiography-syntax (Hugging Face)
+URL: https://huggingface.co/datasets/MesserMMP/coronary-angiography-syntax
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Modifications for VLE task med-coronary-stereo-001:
+- Selected 12 de-identified Left Coronary Artery (LCA) stereo projection pairs (2 reference + 10 blind)
+  containing zero radiopaque implants, stents, or guidewires.
+- Extracted 18-frame (1.20 s at 15 fps) center-cropped (448x448) cine windows centered on peak contrast
+  opacification, globally intensity-normalized per clip, re-encoded as silent H.264 MP4 with all DICOM
+  and container metadata removed.
