@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-chandra-xray-spectroscopy-001"
+version = "0.1.0"
+description = "Invert Anscombe-encoded 64-channel Wolter-I X-ray photon-event cubes across 12 supernova remnants, pulsar wind nebulae, young stellar clusters, quasar jets, and galaxy clusters to separate interior relativistic continuum sources from shocked thermal ejecta knots, recover net diffuse median energy and Fe-K emission, and decode Equivalent-Width spectral classes, hardness ratios, and median energies across 36 localized probes (NASA Chandra ACIS Level-2)"
+keywords = ["vle", "superhuman-vision", "astrophysics", "x-ray-spectroscopy", "chandra", "supernova-remnant", "hyperspectral", "super-decoding", "D01", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "nasa_chandra_cda"
+source_id = "NASA-CDA-ACIS-Level2-ObsIDs-115-116-117-120-122-123-126-725-775-906-1669-1707"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "384x384"
+video_fps = 16
+video_duration_sec = 4.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff answer.json is schema-valid across C01-C12 and P01-P36, at least 10 of 12 cubes simultaneously recover exact has_interior_compact_continuum, compact_continuum_xy (null or <= 4.5 px), |diffuse_median_energy_kev - gt| <= 0.09 keV, and exact has_diffuse_fe_k_line, and at least 31 of 36 spectral_probes simultaneously recover exact dominant_spectral_feature, |net_hardness_ratio - gt| <= 0.12, and |net_median_energy_kev - gt| <= 0.16 keV"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

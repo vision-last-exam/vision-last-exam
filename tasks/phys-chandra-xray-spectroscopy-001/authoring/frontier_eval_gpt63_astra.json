@@ -1,0 +1,28 @@
+{
+  "task_id": "phys-chandra-xray-spectroscopy-001",
+  "harness": "harbor-codex-cli",
+  "model": "openai/gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "network_mode": "no-network (strictly airgapped Docker container)",
+  "n_trials": 1,
+  "reward": 0.0,
+  "elapsed_sec": 768.5,
+  "tokens": {
+    "input_tokens": 1988000,
+    "cached_tokens": 1885158,
+    "output_tokens": 24437
+  },
+  "submetrics": {
+    "cubes_passed": 9,
+    "cubes_required": 10,
+    "cubes_total": 12,
+    "probes_passed": 25,
+    "probes_required": 31,
+    "probes_total": 36
+  },
+  "failure_analysis": {
+    "zero_ambiguity_verification": "On resolved cubes and isolated probes, the agent matched compact_continuum_xy within 0.02-0.08 px, net_hardness_ratio within 0.001-0.008, and net_median_energy_kev within 0.000-0.047 keV, confirming zero encoding or formula ambiguity.",
+    "cube_failures": "Scored 9/12 cubes (< 10/12 gate): failed outer sky background subtraction on faint synchrotron PWN MSH 15-52 (C04 diffuse_e50_err = 0.406 keV), falsely flagged hard non-thermal synchrotron continuum on 3C 273 (C06) as diffuse Fe-K line emission, and drifted on RCW 103 (C03).",
+    "probe_failures": "Scored 25/36 probes (69.4% < 31/36 gate): misclassified dominant_spectral_feature on 7 probes (P01, P03, P16, P27, P33, P34, P35) due to continuum-baseline / Equivalent-Width errors, and exceeded net HR / E50 tolerances on 4 crowded or diffuse-embedded probes (P23, P30, P31, P36, errors up to 0.249 keV)."
+  }
+}

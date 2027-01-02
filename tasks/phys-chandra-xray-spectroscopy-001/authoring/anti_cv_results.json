@@ -1,0 +1,36 @@
+{
+  "solvability_and_hygiene_audit": {
+    "n_cubes": 12,
+    "n_probes": 36,
+    "overlaid_text_or_metadata_streams": 0,
+    "min_cco_offset_from_frame_center_px": 35.9,
+    "probe_feature_distribution": {
+      "Fe_L_Ne": 10,
+      "O_VIII": 3,
+      "Si_XIII": 9,
+      "continuum": 14
+    }
+  },
+  "shortcut_and_naive_cv_baselines": {
+    "zero_image_sidecar_only": {
+      "reward": 0,
+      "cubes_passed": 0,
+      "probes_passed": 0
+    },
+    "forgot_anscombe_squaring": {
+      "reward": 0,
+      "cubes_passed": 3,
+      "probes_passed": 11
+    },
+    "broadband_peak_spatial_only": {
+      "reward": 0,
+      "cubes_passed": 3,
+      "probes_passed": 15
+    },
+    "hard_band_unsubtracted_aperture": {
+      "reward": 0,
+      "cubes_passed": 5,
+      "probes_passed": 15
+    }
+  }
+}

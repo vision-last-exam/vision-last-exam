@@ -1,0 +1,222 @@
+{
+  "cubes": {
+    "C01": {
+      "c_max_counts": 88.0
+    },
+    "C02": {
+      "c_max_counts": 27.0
+    },
+    "C03": {
+      "c_max_counts": 18.0
+    },
+    "C04": {
+      "c_max_counts": 29.0
+    },
+    "C05": {
+      "c_max_counts": 18.0
+    },
+    "C06": {
+      "c_max_counts": 38.0
+    },
+    "C07": {
+      "c_max_counts": 45.0
+    },
+    "C08": {
+      "c_max_counts": 172.0
+    },
+    "C09": {
+      "c_max_counts": 71.0
+    },
+    "C10": {
+      "c_max_counts": 6.0
+    },
+    "C11": {
+      "c_max_counts": 20.0
+    },
+    "C12": {
+      "c_max_counts": 16.0
+    }
+  },
+  "spectral_probes": {
+    "P01": {
+      "cube_id": "C01",
+      "pixel_x": 113,
+      "pixel_y": 87
+    },
+    "P02": {
+      "cube_id": "C01",
+      "pixel_x": 173,
+      "pixel_y": 262
+    },
+    "P03": {
+      "cube_id": "C01",
+      "pixel_x": 227,
+      "pixel_y": 131
+    },
+    "P04": {
+      "cube_id": "C01",
+      "pixel_x": 233,
+      "pixel_y": 157
+    },
+    "P05": {
+      "cube_id": "C01",
+      "pixel_x": 238,
+      "pixel_y": 121
+    },
+    "P06": {
+      "cube_id": "C01",
+      "pixel_x": 239,
+      "pixel_y": 190
+    },
+    "P07": {
+      "cube_id": "C03",
+      "pixel_x": 227,
+      "pixel_y": 199
+    },
+    "P08": {
+      "cube_id": "C05",
+      "pixel_x": 311,
+      "pixel_y": 234
+    },
+    "P09": {
+      "cube_id": "C06",
+      "pixel_x": 159,
+      "pixel_y": 239
+    },
+    "P10": {
+      "cube_id": "C07",
+      "pixel_x": 137,
+      "pixel_y": 123
+    },
+    "P11": {
+      "cube_id": "C07",
+      "pixel_x": 175,
+      "pixel_y": 141
+    },
+    "P12": {
+      "cube_id": "C07",
+      "pixel_x": 188,
+      "pixel_y": 161
+    },
+    "P13": {
+      "cube_id": "C07",
+      "pixel_x": 193,
+      "pixel_y": 149
+    },
+    "P14": {
+      "cube_id": "C07",
+      "pixel_x": 207,
+      "pixel_y": 163
+    },
+    "P15": {
+      "cube_id": "C07",
+      "pixel_x": 218,
+      "pixel_y": 180
+    },
+    "P16": {
+      "cube_id": "C07",
+      "pixel_x": 317,
+      "pixel_y": 235
+    },
+    "P17": {
+      "cube_id": "C08",
+      "pixel_x": 153,
+      "pixel_y": 162
+    },
+    "P18": {
+      "cube_id": "C08",
+      "pixel_x": 191,
+      "pixel_y": 271
+    },
+    "P19": {
+      "cube_id": "C08",
+      "pixel_x": 194,
+      "pixel_y": 122
+    },
+    "P20": {
+      "cube_id": "C08",
+      "pixel_x": 200,
+      "pixel_y": 308
+    },
+    "P21": {
+      "cube_id": "C08",
+      "pixel_x": 212,
+      "pixel_y": 280
+    },
+    "P22": {
+      "cube_id": "C08",
+      "pixel_x": 213,
+      "pixel_y": 94
+    },
+    "P23": {
+      "cube_id": "C08",
+      "pixel_x": 355,
+      "pixel_y": 139
+    },
+    "P24": {
+      "cube_id": "C09",
+      "pixel_x": 164,
+      "pixel_y": 167
+    },
+    "P25": {
+      "cube_id": "C09",
+      "pixel_x": 195,
+      "pixel_y": 169
+    },
+    "P26": {
+      "cube_id": "C09",
+      "pixel_x": 202,
+      "pixel_y": 183
+    },
+    "P27": {
+      "cube_id": "C09",
+      "pixel_x": 208,
+      "pixel_y": 145
+    },
+    "P28": {
+      "cube_id": "C09",
+      "pixel_x": 223,
+      "pixel_y": 191
+    },
+    "P29": {
+      "cube_id": "C09",
+      "pixel_x": 247,
+      "pixel_y": 163
+    },
+    "P30": {
+      "cube_id": "C10",
+      "pixel_x": 145,
+      "pixel_y": 113
+    },
+    "P31": {
+      "cube_id": "C10",
+      "pixel_x": 165,
+      "pixel_y": 188
+    },
+    "P32": {
+      "cube_id": "C11",
+      "pixel_x": 203,
+      "pixel_y": 200
+    },
+    "P33": {
+      "cube_id": "C11",
+      "pixel_x": 218,
+      "pixel_y": 198
+    },
+    "P34": {
+      "cube_id": "C11",
+      "pixel_x": 226,
+      "pixel_y": 249
+    },
+    "P35": {
+      "cube_id": "C11",
+      "pixel_x": 236,
+      "pixel_y": 238
+    },
+    "P36": {
+      "cube_id": "C12",
+      "pixel_x": 176,
+      "pixel_y": 176
+    }
+  }
+}

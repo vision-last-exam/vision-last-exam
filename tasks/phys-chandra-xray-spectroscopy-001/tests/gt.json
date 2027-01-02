@@ -1,0 +1,276 @@
+{
+  "cubes": {
+    "C01": {
+      "has_interior_compact_continuum": true,
+      "compact_continuum_xy": [
+        264.41,
+        210.95
+      ],
+      "diffuse_median_energy_kev": 0.953,
+      "has_diffuse_fe_k_line": false
+    },
+    "C02": {
+      "has_interior_compact_continuum": true,
+      "compact_continuum_xy": [
+        201.7,
+        90.4
+      ],
+      "diffuse_median_energy_kev": 0.991,
+      "has_diffuse_fe_k_line": false
+    },
+    "C03": {
+      "has_interior_compact_continuum": true,
+      "compact_continuum_xy": [
+        227.19,
+        199.08
+      ],
+      "diffuse_median_energy_kev": 1.342,
+      "has_diffuse_fe_k_line": false
+    },
+    "C04": {
+      "has_interior_compact_continuum": true,
+      "compact_continuum_xy": [
+        84.83,
+        172.29
+      ],
+      "diffuse_median_energy_kev": 1.287,
+      "has_diffuse_fe_k_line": false
+    },
+    "C05": {
+      "has_interior_compact_continuum": true,
+      "compact_continuum_xy": [
+        310.66,
+        233.84
+      ],
+      "diffuse_median_energy_kev": 1.228,
+      "has_diffuse_fe_k_line": false
+    },
+    "C06": {
+      "has_interior_compact_continuum": true,
+      "compact_continuum_xy": [
+        158.95,
+        238.99
+      ],
+      "diffuse_median_energy_kev": 1.531,
+      "has_diffuse_fe_k_line": false
+    },
+    "C07": {
+      "has_interior_compact_continuum": false,
+      "compact_continuum_xy": null,
+      "diffuse_median_energy_kev": 1.48,
+      "has_diffuse_fe_k_line": true
+    },
+    "C08": {
+      "has_interior_compact_continuum": false,
+      "compact_continuum_xy": null,
+      "diffuse_median_energy_kev": 0.904,
+      "has_diffuse_fe_k_line": true
+    },
+    "C09": {
+      "has_interior_compact_continuum": false,
+      "compact_continuum_xy": null,
+      "diffuse_median_energy_kev": 0.763,
+      "has_diffuse_fe_k_line": false
+    },
+    "C10": {
+      "has_interior_compact_continuum": false,
+      "compact_continuum_xy": null,
+      "diffuse_median_energy_kev": 2.611,
+      "has_diffuse_fe_k_line": true
+    },
+    "C11": {
+      "has_interior_compact_continuum": false,
+      "compact_continuum_xy": null,
+      "diffuse_median_energy_kev": 0.845,
+      "has_diffuse_fe_k_line": false
+    },
+    "C12": {
+      "has_interior_compact_continuum": false,
+      "compact_continuum_xy": null,
+      "diffuse_median_energy_kev": 1.565,
+      "has_diffuse_fe_k_line": true
+    }
+  },
+  "spectral_probes": {
+    "P01": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.972,
+      "net_median_energy_kev": 0.968
+    },
+    "P02": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.979,
+      "net_median_energy_kev": 0.877
+    },
+    "P03": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.958,
+      "net_median_energy_kev": 0.975
+    },
+    "P04": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.985,
+      "net_median_energy_kev": 0.858
+    },
+    "P05": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.978,
+      "net_median_energy_kev": 0.862
+    },
+    "P06": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.95,
+      "net_median_energy_kev": 0.891
+    },
+    "P07": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.461,
+      "net_median_energy_kev": 1.594
+    },
+    "P08": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.547,
+      "net_median_energy_kev": 1.188
+    },
+    "P09": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": 0.657,
+      "net_median_energy_kev": 4.278
+    },
+    "P10": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.624,
+      "net_median_energy_kev": 1.637
+    },
+    "P11": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.738,
+      "net_median_energy_kev": 1.177
+    },
+    "P12": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.663,
+      "net_median_energy_kev": 1.726
+    },
+    "P13": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.523,
+      "net_median_energy_kev": 1.779
+    },
+    "P14": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.66,
+      "net_median_energy_kev": 1.706
+    },
+    "P15": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.737,
+      "net_median_energy_kev": 1.178
+    },
+    "P16": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.527,
+      "net_median_energy_kev": 1.734
+    },
+    "P17": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.895,
+      "net_median_energy_kev": 0.931
+    },
+    "P18": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.923,
+      "net_median_energy_kev": 0.928
+    },
+    "P19": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.836,
+      "net_median_energy_kev": 1.03
+    },
+    "P20": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.917,
+      "net_median_energy_kev": 0.895
+    },
+    "P21": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.915,
+      "net_median_energy_kev": 0.95
+    },
+    "P22": {
+      "dominant_spectral_feature": "Si_XIII",
+      "net_hardness_ratio": -0.89,
+      "net_median_energy_kev": 0.954
+    },
+    "P23": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.656,
+      "net_median_energy_kev": 1.273
+    },
+    "P24": {
+      "dominant_spectral_feature": "O_VIII",
+      "net_hardness_ratio": -0.984,
+      "net_median_energy_kev": 0.681
+    },
+    "P25": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.99,
+      "net_median_energy_kev": 0.807
+    },
+    "P26": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.981,
+      "net_median_energy_kev": 0.86
+    },
+    "P27": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.995,
+      "net_median_energy_kev": 0.714
+    },
+    "P28": {
+      "dominant_spectral_feature": "O_VIII",
+      "net_hardness_ratio": -0.986,
+      "net_median_energy_kev": 0.675
+    },
+    "P29": {
+      "dominant_spectral_feature": "O_VIII",
+      "net_hardness_ratio": -0.992,
+      "net_median_energy_kev": 0.676
+    },
+    "P30": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": 0.379,
+      "net_median_energy_kev": 2.497
+    },
+    "P31": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": 0.506,
+      "net_median_energy_kev": 2.746
+    },
+    "P32": {
+      "dominant_spectral_feature": "Fe_L_Ne",
+      "net_hardness_ratio": -0.947,
+      "net_median_energy_kev": 0.899
+    },
+    "P33": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.957,
+      "net_median_energy_kev": 0.852
+    },
+    "P34": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.978,
+      "net_median_energy_kev": 0.831
+    },
+    "P35": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.985,
+      "net_median_energy_kev": 0.812
+    },
+    "P36": {
+      "dominant_spectral_feature": "continuum",
+      "net_hardness_ratio": -0.438,
+      "net_median_energy_kev": 1.452
+    }
+  }
+}

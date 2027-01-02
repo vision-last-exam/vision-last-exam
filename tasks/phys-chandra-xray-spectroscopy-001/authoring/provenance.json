@@ -1,0 +1,102 @@
+{
+  "source": "NASA Chandra X-Ray Observatory Data Archive (CDA) ACIS Level-2 Event Files",
+  "license": "CC0-1.0 (US Government Public Domain)",
+  "cubes": [
+    {
+      "cube_id": "C01",
+      "source_observation": "ObsID 126: Core-Collapse SNR G292.0+1.8 + Pulsar J1124-5916",
+      "fits_file": "126_G292_SNR_evt2.fits.gz",
+      "n_events": 2581551,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 90
+    },
+    {
+      "cube_id": "C02",
+      "source_observation": "ObsID 123: SNR Kesteven 73 + Magnetar 1E 1841-045",
+      "fits_file": "123_Kes73_SNR_evt2.fits.gz",
+      "n_events": 339039,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 180
+    },
+    {
+      "cube_id": "C03",
+      "source_observation": "ObsID 725: SNR RCW 103 + CCO Neutron Star 1E 161348-5055",
+      "fits_file": "725_RCW103_SNR_evt2.fits.gz",
+      "n_events": 51274,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 270
+    },
+    {
+      "cube_id": "C04",
+      "source_observation": "ObsID 122: Pulsar B1509-58 & Synchrotron Jet in MSH 15-52",
+      "fits_file": "122_MSH1552_PWN_evt2.fits.gz",
+      "n_events": 9215,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 90
+    },
+    {
+      "cube_id": "C05",
+      "source_observation": "ObsID 906: Orion Nebula Cluster & OMC-1 Protostars",
+      "fits_file": "906_Orion_ACISI_evt2.fits.gz",
+      "n_events": 41658,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 0
+    },
+    {
+      "cube_id": "C06",
+      "source_observation": "ObsID 1707: Quasar 3C 273 Core & Relativistic X-Ray Jet",
+      "fits_file": "1707_3C273_Jet_evt2.fits.gz",
+      "n_events": 32142,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 270
+    },
+    {
+      "cube_id": "C07",
+      "source_observation": "ObsID 115: Tycho Type Ia Supernova Remnant (SN 1572)",
+      "fits_file": "115_Tycho_SNR_evt2.fits.gz",
+      "n_events": 3098606,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 180
+    },
+    {
+      "cube_id": "C08",
+      "source_observation": "ObsID 116: Kepler Supernova Remnant (SN 1604)",
+      "fits_file": "116_Kepler_SNR_evt2.fits.gz",
+      "n_events": 2415517,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 90
+    },
+    {
+      "cube_id": "C09",
+      "source_observation": "ObsID 775: LMC Type Ia SNR DEM L71 (+ External Field AGN)",
+      "fits_file": "775_DEM_L71_SNR_evt2.fits.gz",
+      "n_events": 283019,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 270
+    },
+    {
+      "cube_id": "C10",
+      "source_observation": "ObsID 117: Jet-Driven Bipolar SNR W49B",
+      "fits_file": "117_W49B_SNR_evt2.fits.gz",
+      "n_events": 262693,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 0
+    },
+    {
+      "cube_id": "C11",
+      "source_observation": "ObsID 120: SMC Oxygen-Rich SNR 1E 0102.2-7219",
+      "fits_file": "120_E0102_SNR_evt2.fits.gz",
+      "n_events": 59209,
+      "d4_mirror_x": true,
+      "d4_cw_deg": 90
+    },
+    {
+      "cube_id": "C12",
+      "source_observation": "ObsID 1669: Cool-Core Galaxy Cluster Abell 478 (z=0.0881)",
+      "fits_file": "1669_Abell_478_evt2.fits.gz",
+      "n_events": 374176,
+      "d4_mirror_x": false,
+      "d4_cw_deg": 180
+    }
+  ]
+}
