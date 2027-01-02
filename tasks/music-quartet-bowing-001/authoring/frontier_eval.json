@@ -1,0 +1,41 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "harness": "Harbor 0.31.0 (codex agent, Docker, code execution enabled)",
+  "airgapped": true,
+  "web_search_calls": 0,
+  "runtime_sec": 4959,
+  "agent_execution_sec": 4842,
+  "n_errors": 0,
+  "exception": null,
+  "valid_submission": true,
+  "reward": 0,
+  "correct_count": 0,
+  "total_queries": 8,
+  "accuracy": 0.0,
+  "tool_calls": 247,
+  "tool_call_breakdown": {
+    "exec": 208,
+    "view_image": 38,
+    "sleep": 1
+  },
+  "unique_images_inspected": 30,
+  "view_image_calls": 38,
+  "tokens": {
+    "input": 31764936,
+    "cached_input": 30991774,
+    "output": 114500
+  },
+  "cost_usd": 23.16,
+  "per_item": {
+    "video_01.mp4": {"predicted": "audio_L.wav", "correct": false, "pool_idx_delta": 2},
+    "video_02.mp4": {"predicted": "audio_J.wav", "correct": false, "pool_idx_delta": -17},
+    "video_03.mp4": {"predicted": "audio_M.wav", "correct": false, "pool_idx_delta": -4},
+    "video_04.mp4": {"predicted": "audio_O.wav", "correct": false, "pool_idx_delta": 1},
+    "video_05.mp4": {"predicted": "audio_C.wav", "correct": false, "pool_idx_delta": 15},
+    "video_06.mp4": {"predicted": "audio_T.wav", "correct": false, "pool_idx_delta": 5},
+    "video_07.mp4": {"predicted": "audio_P.wav", "correct": false, "pool_idx_delta": -12},
+    "video_08.mp4": {"predicted": "audio_S.wav", "correct": false, "pool_idx_delta": 22}
+  },
+  "failure_summary": "Executed 247 unique tool calls (208 exec, 38 view_image across 30 unique rendered frame grids/spectrograms, 1 sleep) across motion energy, dense optical flow, 4-player ROI band correlations, lag sweeps, Savitzky-Golay smoothing, NMF source separation, pitch/hand-position heuristics, and scipy.optimize.linear_sum_assignment, writing a valid injective answer.json with 0/8 exact matches (3/8 within <=4 pool indices: video_01 +46.5 s, video_03 -28.0 s, video_04 +26.5 s)."
+}

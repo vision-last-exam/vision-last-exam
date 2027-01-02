@@ -1,0 +1,615 @@
+{
+  "task_id": "music-quartet-bowing-001",
+  "source_title": "The Danish String Quartet - Haydn's String Quartet No. 42 in C major, Op. 54, No. 2, Hob.III-57 (video)",
+  "source_performer": "The Danish String Quartet",
+  "source_venue_date": "Tel Aviv Museum of Art, May 2015",
+  "source_youtube_id": "dGgmFFMFICc",
+  "source_wikimedia_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_Danish_String_Quartet_-_Haydn%27s_String_Quartet_No._42_in_C_major%2C_Op._54%2C_No._2%2C_Hob.III-57_%28video%29.webm",
+  "source_license": "CC-BY-3.0",
+  "source_size_bytes": 325201900,
+  "source_sha256": "5f086f75eda6f93306fa2570e581c561562b67a4783a889f52a6354af7b835d7",
+  "composition": "Joseph Haydn (1732-1809), String Quartet No. 42 in C major, Op. 54, No. 2, Hob.III:57, IV. Finale (Adagio - Presto - Adagio) [Public Domain]",
+  "selection_rule": {
+    "movement_window_sec": [
+      765.0,
+      1115.0
+    ],
+    "camera_template_ref_sec": 850.0,
+    "camera_l1_threshold": 20.0,
+    "cut_jump_threshold": 14.0,
+    "cut_margin_sec": 0.5,
+    "clip_duration_sec": 3.0,
+    "rms_min": 0.015,
+    "min_1s_ratio_min": 0.45,
+    "pool_size": 24,
+    "query_indices_in_pool": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21
+    ],
+    "decoy_indices_in_pool": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      22,
+      23
+    ],
+    "rng_seed": 20261231,
+    "reverse_filtering": false
+  },
+  "video_spec": {
+    "count": 8,
+    "resolution": "1280x576",
+    "source_crop": "crop=1640:740:120:90,scale=1280:576:flags=lanczos",
+    "fps": 30,
+    "frames": 90,
+    "duration_sec": 3.0,
+    "audio_streams": 0,
+    "bytes_each": 1300000,
+    "native_cadence_note": "Upstream YouTube/Wikimedia source is a 30 fps container carrying ~25 fps native cadence (12-13 baked-in duplicate frames per 90-frame clip; 77-78 unique frames). Deduplicate onto 25 Hz before computing raw motion curves.",
+    "encoding_note": "CBR-encoded H.264 padded with a zero-filled trailing ISO BMFF free box to exact 1,300,000 bytes (mdat varies ~24.7 KB across clips)."
+  },
+  "audio_spec": {
+    "count": 24,
+    "channels": 1,
+    "sample_rate_hz": 44100,
+    "subtype": "PCM_16",
+    "target_lufs": -16.0,
+    "samples_each": 132300,
+    "duration_sec": 3.0,
+    "bytes_each": 264644
+  },
+  "total_assets_bytes": 16751456,
+  "total_assets_mib": 15.975,
+  "random_guess_chance": "1 / P(24, 8) = 1 / 29654190720 = 3.372e-11",
+  "pool": [
+    {
+      "offset_sec": 0.5,
+      "orig_start_sec": 765.5,
+      "orig_end_sec": 768.5,
+      "raw_rms": 0.019766,
+      "min_1s_ratio": 0.8147
+    },
+    {
+      "offset_sec": 9.0,
+      "orig_start_sec": 774.0,
+      "orig_end_sec": 777.0,
+      "raw_rms": 0.025571,
+      "min_1s_ratio": 0.7045
+    },
+    {
+      "offset_sec": 12.0,
+      "orig_start_sec": 777.0,
+      "orig_end_sec": 780.0,
+      "raw_rms": 0.033096,
+      "min_1s_ratio": 0.4504
+    },
+    {
+      "offset_sec": 28.0,
+      "orig_start_sec": 793.0,
+      "orig_end_sec": 796.0,
+      "raw_rms": 0.02977,
+      "min_1s_ratio": 0.6153
+    },
+    {
+      "offset_sec": 31.0,
+      "orig_start_sec": 796.0,
+      "orig_end_sec": 799.0,
+      "raw_rms": 0.02102,
+      "min_1s_ratio": 0.5593
+    },
+    {
+      "offset_sec": 37.0,
+      "orig_start_sec": 802.0,
+      "orig_end_sec": 805.0,
+      "raw_rms": 0.01913,
+      "min_1s_ratio": 0.9237
+    },
+    {
+      "offset_sec": 40.0,
+      "orig_start_sec": 805.0,
+      "orig_end_sec": 808.0,
+      "raw_rms": 0.015566,
+      "min_1s_ratio": 0.8981
+    },
+    {
+      "offset_sec": 76.5,
+      "orig_start_sec": 841.5,
+      "orig_end_sec": 844.5,
+      "raw_rms": 0.016414,
+      "min_1s_ratio": 0.8432
+    },
+    {
+      "offset_sec": 82.5,
+      "orig_start_sec": 847.5,
+      "orig_end_sec": 850.5,
+      "raw_rms": 0.033715,
+      "min_1s_ratio": 0.8208
+    },
+    {
+      "offset_sec": 85.5,
+      "orig_start_sec": 850.5,
+      "orig_end_sec": 853.5,
+      "raw_rms": 0.033285,
+      "min_1s_ratio": 0.8816
+    },
+    {
+      "offset_sec": 88.5,
+      "orig_start_sec": 853.5,
+      "orig_end_sec": 856.5,
+      "raw_rms": 0.041439,
+      "min_1s_ratio": 0.9379
+    },
+    {
+      "offset_sec": 91.5,
+      "orig_start_sec": 856.5,
+      "orig_end_sec": 859.5,
+      "raw_rms": 0.067114,
+      "min_1s_ratio": 0.7083
+    },
+    {
+      "offset_sec": 94.5,
+      "orig_start_sec": 859.5,
+      "orig_end_sec": 862.5,
+      "raw_rms": 0.038824,
+      "min_1s_ratio": 0.6844
+    },
+    {
+      "offset_sec": 121.0,
+      "orig_start_sec": 886.0,
+      "orig_end_sec": 889.0,
+      "raw_rms": 0.017072,
+      "min_1s_ratio": 0.6597
+    },
+    {
+      "offset_sec": 124.0,
+      "orig_start_sec": 889.0,
+      "orig_end_sec": 892.0,
+      "raw_rms": 0.028177,
+      "min_1s_ratio": 0.641
+    },
+    {
+      "offset_sec": 127.0,
+      "orig_start_sec": 892.0,
+      "orig_end_sec": 895.0,
+      "raw_rms": 0.058124,
+      "min_1s_ratio": 0.7669
+    },
+    {
+      "offset_sec": 130.0,
+      "orig_start_sec": 895.0,
+      "orig_end_sec": 898.0,
+      "raw_rms": 0.051027,
+      "min_1s_ratio": 0.9692
+    },
+    {
+      "offset_sec": 173.5,
+      "orig_start_sec": 938.5,
+      "orig_end_sec": 941.5,
+      "raw_rms": 0.031375,
+      "min_1s_ratio": 0.7823
+    },
+    {
+      "offset_sec": 176.5,
+      "orig_start_sec": 941.5,
+      "orig_end_sec": 944.5,
+      "raw_rms": 0.029389,
+      "min_1s_ratio": 0.7351
+    },
+    {
+      "offset_sec": 179.5,
+      "orig_start_sec": 944.5,
+      "orig_end_sec": 947.5,
+      "raw_rms": 0.027752,
+      "min_1s_ratio": 0.9269
+    },
+    {
+      "offset_sec": 182.5,
+      "orig_start_sec": 947.5,
+      "orig_end_sec": 950.5,
+      "raw_rms": 0.01858,
+      "min_1s_ratio": 0.8028
+    },
+    {
+      "offset_sec": 226.5,
+      "orig_start_sec": 991.5,
+      "orig_end_sec": 994.5,
+      "raw_rms": 0.042067,
+      "min_1s_ratio": 0.9117
+    },
+    {
+      "offset_sec": 229.5,
+      "orig_start_sec": 994.5,
+      "orig_end_sec": 997.5,
+      "raw_rms": 0.041554,
+      "min_1s_ratio": 0.8804
+    },
+    {
+      "offset_sec": 237.5,
+      "orig_start_sec": 1002.5,
+      "orig_end_sec": 1005.5,
+      "raw_rms": 0.05503,
+      "min_1s_ratio": 0.8225
+    }
+  ],
+  "audio_mapping": {
+    "audio_A.wav": {
+      "pool_idx": 11,
+      "offset_sec": 91.5,
+      "orig_start_sec": 856.5,
+      "orig_end_sec": 859.5,
+      "raw_rms": 0.067114,
+      "min_1s_ratio": 0.7083,
+      "input_i_lufs": -23.29,
+      "norm_rms": 0.154875,
+      "norm_peak": 0.668732,
+      "is_query_target": false
+    },
+    "audio_B.wav": {
+      "pool_idx": 7,
+      "offset_sec": 76.5,
+      "orig_start_sec": 841.5,
+      "orig_end_sec": 844.5,
+      "raw_rms": 0.016414,
+      "min_1s_ratio": 0.8432,
+      "input_i_lufs": -35.8,
+      "norm_rms": 0.160405,
+      "norm_peak": 0.691284,
+      "is_query_target": false
+    },
+    "audio_C.wav": {
+      "pool_idx": 18,
+      "offset_sec": 176.5,
+      "orig_start_sec": 941.5,
+      "orig_end_sec": 944.5,
+      "raw_rms": 0.029389,
+      "min_1s_ratio": 0.7351,
+      "input_i_lufs": -30.8,
+      "norm_rms": 0.161504,
+      "norm_peak": 0.822083,
+      "is_query_target": true
+    },
+    "audio_D.wav": {
+      "pool_idx": 10,
+      "offset_sec": 88.5,
+      "orig_start_sec": 853.5,
+      "orig_end_sec": 856.5,
+      "raw_rms": 0.041439,
+      "min_1s_ratio": 0.9379,
+      "input_i_lufs": -27.63,
+      "norm_rms": 0.15809,
+      "norm_peak": 0.723114,
+      "is_query_target": false
+    },
+    "audio_E.wav": {
+      "pool_idx": 16,
+      "offset_sec": 130.0,
+      "orig_start_sec": 895.0,
+      "orig_end_sec": 898.0,
+      "raw_rms": 0.051027,
+      "min_1s_ratio": 0.9692,
+      "input_i_lufs": -26.28,
+      "norm_rms": 0.166649,
+      "norm_peak": 0.780792,
+      "is_query_target": false
+    },
+    "audio_F.wav": {
+      "pool_idx": 19,
+      "offset_sec": 179.5,
+      "orig_start_sec": 944.5,
+      "orig_end_sec": 947.5,
+      "raw_rms": 0.027752,
+      "min_1s_ratio": 0.9269,
+      "input_i_lufs": -31.15,
+      "norm_rms": 0.158781,
+      "norm_peak": 0.791138,
+      "is_query_target": false
+    },
+    "audio_G.wav": {
+      "pool_idx": 15,
+      "offset_sec": 127.0,
+      "orig_start_sec": 892.0,
+      "orig_end_sec": 895.0,
+      "raw_rms": 0.058124,
+      "min_1s_ratio": 0.7669,
+      "input_i_lufs": -24.36,
+      "norm_rms": 0.152178,
+      "norm_peak": 0.690247,
+      "is_query_target": true
+    },
+    "audio_H.wav": {
+      "pool_idx": 3,
+      "offset_sec": 28.0,
+      "orig_start_sec": 793.0,
+      "orig_end_sec": 796.0,
+      "raw_rms": 0.02977,
+      "min_1s_ratio": 0.6153,
+      "input_i_lufs": -31.22,
+      "norm_rms": 0.172126,
+      "norm_peak": 0.84137,
+      "is_query_target": true
+    },
+    "audio_I.wav": {
+      "pool_idx": 5,
+      "offset_sec": 37.0,
+      "orig_start_sec": 802.0,
+      "orig_end_sec": 805.0,
+      "raw_rms": 0.01913,
+      "min_1s_ratio": 0.9237,
+      "input_i_lufs": -34.92,
+      "norm_rms": 0.168441,
+      "norm_peak": 0.8414,
+      "is_query_target": false
+    },
+    "audio_J.wav": {
+      "pool_idx": 4,
+      "offset_sec": 31.0,
+      "orig_start_sec": 796.0,
+      "orig_end_sec": 799.0,
+      "raw_rms": 0.02102,
+      "min_1s_ratio": 0.5593,
+      "input_i_lufs": -33.96,
+      "norm_rms": 0.166198,
+      "norm_peak": 0.839722,
+      "is_query_target": false
+    },
+    "audio_K.wav": {
+      "pool_idx": 20,
+      "offset_sec": 182.5,
+      "orig_start_sec": 947.5,
+      "orig_end_sec": 950.5,
+      "raw_rms": 0.01858,
+      "min_1s_ratio": 0.8028,
+      "input_i_lufs": -35.33,
+      "norm_rms": 0.170773,
+      "norm_peak": 0.638123,
+      "is_query_target": false
+    },
+    "audio_L.wav": {
+      "pool_idx": 17,
+      "offset_sec": 173.5,
+      "orig_start_sec": 938.5,
+      "orig_end_sec": 941.5,
+      "raw_rms": 0.031375,
+      "min_1s_ratio": 0.7823,
+      "input_i_lufs": -30.65,
+      "norm_rms": 0.1687,
+      "norm_peak": 0.84137,
+      "is_query_target": false
+    },
+    "audio_M.wav": {
+      "pool_idx": 2,
+      "offset_sec": 12.0,
+      "orig_start_sec": 777.0,
+      "orig_end_sec": 780.0,
+      "raw_rms": 0.033096,
+      "min_1s_ratio": 0.4504,
+      "input_i_lufs": -29.88,
+      "norm_rms": 0.166466,
+      "norm_peak": 0.841187,
+      "is_query_target": false
+    },
+    "audio_N.wav": {
+      "pool_idx": 12,
+      "offset_sec": 94.5,
+      "orig_start_sec": 859.5,
+      "orig_end_sec": 862.5,
+      "raw_rms": 0.038824,
+      "min_1s_ratio": 0.6844,
+      "input_i_lufs": -28.67,
+      "norm_rms": 0.166957,
+      "norm_peak": 0.690948,
+      "is_query_target": true
+    },
+    "audio_O.wav": {
+      "pool_idx": 13,
+      "offset_sec": 121.0,
+      "orig_start_sec": 886.0,
+      "orig_end_sec": 889.0,
+      "raw_rms": 0.017072,
+      "min_1s_ratio": 0.6597,
+      "input_i_lufs": -35.68,
+      "norm_rms": 0.164544,
+      "norm_peak": 0.810333,
+      "is_query_target": false
+    },
+    "audio_P.wav": {
+      "pool_idx": 6,
+      "offset_sec": 40.0,
+      "orig_start_sec": 805.0,
+      "orig_end_sec": 808.0,
+      "raw_rms": 0.015566,
+      "min_1s_ratio": 0.8981,
+      "input_i_lufs": -36.42,
+      "norm_rms": 0.16337,
+      "norm_peak": 0.783447,
+      "is_query_target": true
+    },
+    "audio_Q.wav": {
+      "pool_idx": 9,
+      "offset_sec": 85.5,
+      "orig_start_sec": 850.5,
+      "orig_end_sec": 853.5,
+      "raw_rms": 0.033285,
+      "min_1s_ratio": 0.8816,
+      "input_i_lufs": -29.51,
+      "norm_rms": 0.158706,
+      "norm_peak": 0.840179,
+      "is_query_target": true
+    },
+    "audio_R.wav": {
+      "pool_idx": 1,
+      "offset_sec": 9.0,
+      "orig_start_sec": 774.0,
+      "orig_end_sec": 777.0,
+      "raw_rms": 0.025571,
+      "min_1s_ratio": 0.7045,
+      "input_i_lufs": -32.12,
+      "norm_rms": 0.165633,
+      "norm_peak": 0.837189,
+      "is_query_target": false
+    },
+    "audio_S.wav": {
+      "pool_idx": 22,
+      "offset_sec": 229.5,
+      "orig_start_sec": 994.5,
+      "orig_end_sec": 997.5,
+      "raw_rms": 0.041554,
+      "min_1s_ratio": 0.8804,
+      "input_i_lufs": -27.41,
+      "norm_rms": 0.152745,
+      "norm_peak": 0.841522,
+      "is_query_target": false
+    },
+    "audio_T.wav": {
+      "pool_idx": 14,
+      "offset_sec": 124.0,
+      "orig_start_sec": 889.0,
+      "orig_end_sec": 892.0,
+      "raw_rms": 0.028177,
+      "min_1s_ratio": 0.641,
+      "input_i_lufs": -30.99,
+      "norm_rms": 0.158789,
+      "norm_peak": 0.841431,
+      "is_query_target": false
+    },
+    "audio_U.wav": {
+      "pool_idx": 0,
+      "offset_sec": 0.5,
+      "orig_start_sec": 765.5,
+      "orig_end_sec": 768.5,
+      "raw_rms": 0.019766,
+      "min_1s_ratio": 0.8147,
+      "input_i_lufs": -34.58,
+      "norm_rms": 0.162885,
+      "norm_peak": 0.748322,
+      "is_query_target": true
+    },
+    "audio_V.wav": {
+      "pool_idx": 21,
+      "offset_sec": 226.5,
+      "orig_start_sec": 991.5,
+      "orig_end_sec": 994.5,
+      "raw_rms": 0.042067,
+      "min_1s_ratio": 0.9117,
+      "input_i_lufs": -27.17,
+      "norm_rms": 0.15226,
+      "norm_peak": 0.839874,
+      "is_query_target": true
+    },
+    "audio_W.wav": {
+      "pool_idx": 23,
+      "offset_sec": 237.5,
+      "orig_start_sec": 1002.5,
+      "orig_end_sec": 1005.5,
+      "raw_rms": 0.05503,
+      "min_1s_ratio": 0.8225,
+      "input_i_lufs": -25.22,
+      "norm_rms": 0.159605,
+      "norm_peak": 0.841125,
+      "is_query_target": false
+    },
+    "audio_X.wav": {
+      "pool_idx": 8,
+      "offset_sec": 82.5,
+      "orig_start_sec": 847.5,
+      "orig_end_sec": 850.5,
+      "raw_rms": 0.033715,
+      "min_1s_ratio": 0.8208,
+      "input_i_lufs": -29.8,
+      "norm_rms": 0.165131,
+      "norm_peak": 0.763947,
+      "is_query_target": false
+    }
+  },
+  "video_mapping": {
+    "video_01.mp4": {
+      "pool_idx": 15,
+      "offset_sec": 127.0,
+      "orig_start_sec": 892.0,
+      "orig_end_sec": 895.0,
+      "raw_rms": 0.058124,
+      "min_1s_ratio": 0.7669,
+      "sha256": "c6c043e3be53d6758659532d1eb4eb3b412bec2a8e51fec80b0eb1810fc37931"
+    },
+    "video_02.mp4": {
+      "pool_idx": 21,
+      "offset_sec": 226.5,
+      "orig_start_sec": 991.5,
+      "orig_end_sec": 994.5,
+      "raw_rms": 0.042067,
+      "min_1s_ratio": 0.9117,
+      "sha256": "1a01afcb4cea29cba47e24cc8bb4b69cb25811443864789d2db776e92fa349c8"
+    },
+    "video_03.mp4": {
+      "pool_idx": 6,
+      "offset_sec": 40.0,
+      "orig_start_sec": 805.0,
+      "orig_end_sec": 808.0,
+      "raw_rms": 0.015566,
+      "min_1s_ratio": 0.8981,
+      "sha256": "4bacf92ca4fc1976cfff3cd1ec478a55e24d7c43a41431fed26beb9d6e2015f4"
+    },
+    "video_04.mp4": {
+      "pool_idx": 12,
+      "offset_sec": 94.5,
+      "orig_start_sec": 859.5,
+      "orig_end_sec": 862.5,
+      "raw_rms": 0.038824,
+      "min_1s_ratio": 0.6844,
+      "sha256": "d59b84ee2aaa2673281ffd78b76eea649278a5422be2005bdf943dd7956ea673"
+    },
+    "video_05.mp4": {
+      "pool_idx": 3,
+      "offset_sec": 28.0,
+      "orig_start_sec": 793.0,
+      "orig_end_sec": 796.0,
+      "raw_rms": 0.02977,
+      "min_1s_ratio": 0.6153,
+      "sha256": "9f24d19621b7e1e830a5e5c51f0b16690ca7cef06828149449434db8f5816d82"
+    },
+    "video_06.mp4": {
+      "pool_idx": 9,
+      "offset_sec": 85.5,
+      "orig_start_sec": 850.5,
+      "orig_end_sec": 853.5,
+      "raw_rms": 0.033285,
+      "min_1s_ratio": 0.8816,
+      "sha256": "1b4779369a26ca8f9587e62504e57f64291e76087ec43434050132d03369ac44"
+    },
+    "video_07.mp4": {
+      "pool_idx": 18,
+      "offset_sec": 176.5,
+      "orig_start_sec": 941.5,
+      "orig_end_sec": 944.5,
+      "raw_rms": 0.029389,
+      "min_1s_ratio": 0.7351,
+      "sha256": "772a656894f80c071247785b00412371cb8eaeb269e97dbc7a0e9b135d35cfa9"
+    },
+    "video_08.mp4": {
+      "pool_idx": 0,
+      "offset_sec": 0.5,
+      "orig_start_sec": 765.5,
+      "orig_end_sec": 768.5,
+      "raw_rms": 0.019766,
+      "min_1s_ratio": 0.8147,
+      "sha256": "100a8d60a5adb4b9bab93542888684cd1e8deae95ad020fc582939b70552bc7e"
+    }
+  }
+}

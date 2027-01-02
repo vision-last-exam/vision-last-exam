@@ -1,0 +1,45 @@
+Third-Party Attribution and License Notice
+
+Task: music-quartet-bowing-001 (Vision's Last Exam)
+
+1. Source Recording
+   Title:    The Danish String Quartet - Haydn's String Quartet No. 42 in C major,
+             Op. 54, No. 2, Hob.III-57 (video)
+   Performer / Author: The Danish String Quartet
+   Venue / Recording Date: Tel Aviv Museum of Art, May 2015
+   Original Publication Date: 2015-07-24
+   Upstream Source: YouTube ID dGgmFFMFICc
+                    https://www.youtube.com/watch?v=dGgmFFMFICc
+   Mirror / Review: Wikimedia Commons (Media of the Day, 2023-05-21)
+                    File:The_Danish_String_Quartet_-_Haydn's_String_Quartet_No._42_in_C_major,_Op._54,_No._2,_Hob.III-57_(video).webm
+                    https://commons.wikimedia.org/wiki/File:The_Danish_String_Quartet_-_Haydn%27s_String_Quartet_No._42_in_C_major,_Op._54,_No._2,_Hob.III-57_(video).webm
+   License:  Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+             https://creativecommons.org/licenses/by/3.0/
+             Verified directly on YouTube ("Creative Commons Attribution license
+             (reuse allowed)") and Wikimedia Commons on 2026-12-31.
+
+2. Underlying Musical Composition
+   Work:     String Quartet No. 42 in C major, Op. 54, No. 2, Hob.III:57
+             (Movement IV: Finale — Adagio - Presto - Adagio)
+   Composer: Joseph Haydn (1732-1809; composed 1788)
+   Status:   Public Domain worldwide (expired copyright).
+
+3. Modifications Made for This Benchmark Task
+   - Extracted 24 non-overlapping 3.00-second excerpts from a single locked
+     wide-stage camera angle during Movement IV under a pre-registered
+     continuous-playing non-silence filter.
+   - Separated audio and video modalities:
+     * 8 interleaved query excerpts were encoded as silent, spatially cropped,
+       metadata-stripped, exact-size CBR-encoded H.264 MP4 clips padded with a
+       zero-filled trailing free box (video_01.mp4 .. video_08.mp4).
+     * All 24 excerpts (8 targets + 16 interleaved same-movement decoys) were
+       mixed down to mono (-ac 1), loudness-normalized to -16 LUFS, stripped
+       of metadata, and saved as exact-size 44.1 kHz 16-bit PCM WAV files
+       (audio_A.wav .. audio_X.wav).
+   - Video and audio clip labels were independently shuffled into a strict
+     derangement (0/8 positional matches) using a fixed PRNG seed.
+
+4. Disclaimer
+   This task is distributed for research and benchmarking purposes under
+   CC BY 3.0 attribution. No endorsement by The Danish String Quartet or the
+   Tel Aviv Museum of Art is implied.
