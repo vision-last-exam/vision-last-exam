@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/answer.json", destination = "answer.json"}]
+
+[task]
+name = "vle/med-molar-canal-001"
+version = "0.1.0"
+description = "Locate paired mandibular molar and canal surfaces at their closest three-dimensional approach on dental CBCT."
+keywords = ["vle", "D02", "CBCT", "mandibular-canal", "dental-anatomy", "3D-localization"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Figshare"
+source_id = "10.6084/m9.figshare.31239889.v5"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 60
+image_resolution = "512x768"
+reward_rule = "Exact present molars by FDI, both endpoints within 5 voxels of a common reference pair at most 2 voxels above the minimum, predicted separation within 4 voxels of the minimum, all inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
