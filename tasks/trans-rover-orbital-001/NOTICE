@@ -1,0 +1,16 @@
+Third-Party Data Attribution and License Notice (`trans-rover-orbital-001`)
+
+1. Surface Rover Imagery & Geometric Telemetry
+   - Source: NASA Mars 2020 Perseverance Rover Navigation Camera (`NAVCAM_LEFT`, `NLF_` full-color subframes) with JPL hardware CAHVORE camera calibration models, rover body-to-site attitude quaternions, and localized rover waypoint telemetry (`M20_waypoints.json`).
+   - Provider: NASA / Jet Propulsion Laboratory-Caltech (https://mars.nasa.gov/mars2020/).
+   - License: Public Domain (U.S. Government Work; NASA Media Usage Guidelines).
+
+2. Orbital Reference Orthomosaic
+   - Source: Mars Reconnaissance Orbiter (MRO) High Resolution Imaging Science Experiment (HiRISE) pre-landing Jezero Crater RGB/CTX orthomosaic (`M20_HiRISE_RGB_CTX_mosaic_25cm_v7_Merge_LERC_clip`, resampled to `0.50 m/px` at zoom level 17).
+   - Provider: NASA / JPL-Caltech / University of Arizona (HiRISE) / USGS Astrogeology Science Center.
+   - License: Public Domain (U.S. Government Work; NASA Planetary Data System / HiRISE open access).
+
+3. Derivatives & Sanitization
+   - All 12 ground panoramas were gravity-leveled and projected into True Geographic North-East-Down (NED) cylindrical coordinates solely from NASA's raw CAHVORE camera models and hardware attitude quaternions, cyclically rolled by OS CSPRNG azimuth offsets, and stripped of all EXIF/text metadata.
+   - All 12 orbital patches are North-up `704 x 704` px (`352 m x 352 m`) pre-landing crops centered on the rover stop coordinates, stripped of metadata.
+   - Contains strictly unmanned Martian geological terrain and rover deck hardware (`strict_zero_face`).

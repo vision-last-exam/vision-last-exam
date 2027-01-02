@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-rover-orbital-001"
+version = "0.1.0"
+description = "Planetary rover ground-to-orbital 3D visual localization: match 12 shuffled gravity-leveled 360-degree Mars 2020 Perseverance NAVCAM_LEFT cylindrical ground panoramas (acquired across diverse morning, midday, and afternoon solar times and unknown rover body headings in Jezero Crater) 1-to-1 against 12 shuffled North-up MRO HiRISE 0.50 m/px orbital orthomosaic patches centered on each stop, and recover the True Geographic compass azimuth of each panorama's center meridian."
+keywords = ["vle", "mars-2020", "perseverance", "hirise", "ground-to-orbital", "visual-localization", "planetary-rover", "cross-view", "360-panorama", "super-decoding"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "nasa-jpl"
+source_id = "NASA Mars 2020 Perseverance Rover Raw NAVCAM_LEFT Imagery with CAHVORE Camera Models & Site-Frame Attitude Quaternions (mars.nasa.gov/mars2020), M20 Rover Localization Waypoints (M20_waypoints.json), and MRO HiRISE 25 cm/px Jezero Crater Pre-Landing Orthomosaic (NASA/JPL-Caltech/University of Arizona, 12 spatially disjoint Jezero Crater stops)"
+source_license = "Public Domain (U.S. Government Work / NASA JPL-Caltech)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 24
+image_resolution = "1800x160;704x704"
+reward_rule = "Binary 1 iff all 12 rover ground panoramas (pano_01..pano_12) form an exact 1-to-1 bijection onto sat_01..sat_12 with center-meridian True Geographic compass azimuth within <= 15.0 deg circular error (inclusive) of NASA JPL hardware CAHVORE and rover attitude quaternion ground truth; otherwise 0."
+
+[agent]
+timeout_sec = 5400
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
