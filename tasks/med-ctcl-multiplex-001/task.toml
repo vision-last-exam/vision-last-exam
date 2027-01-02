@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/answer.json", destination = "answer.json"}]
+
+[task]
+name = "vle/med-ctcl-multiplex-001"
+version = "0.1.0"
+description = "Recover variable-magnification T-cell fields and quantify keratin-adjacent fluorescence in skin microscopy."
+keywords = ["vle", "D02", "multiplex-imaging"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.11125482"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 16
+image_resolution = "512x512"
+reward_rule = "Exact tile, 3 degree and 3 percent scale-unit tolerance, centre <= 6 px, proximity <= 4 percentage points."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
