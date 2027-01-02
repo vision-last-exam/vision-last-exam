@@ -1,0 +1,10 @@
+{
+  "seed": 20261229,
+  "correct_rigs": 12,
+  "from_quantized_arrays": {
+    "points": 288,
+    "runs": 12,
+    "reward": 1,
+    "switches": 16
+  }
+}

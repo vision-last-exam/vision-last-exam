@@ -1,0 +1,205 @@
+[
+  {
+    "stream": 7,
+    "unique_displacements": 236,
+    "top_240_hits": 198,
+    "exact": true,
+    "registration_error": 5.280221693215736e-07
+  },
+  {
+    "stream": 8,
+    "unique_displacements": 232,
+    "top_240_hits": 182,
+    "exact": true,
+    "registration_error": 7.788624082627482e-07
+  },
+  {
+    "stream": 9,
+    "unique_displacements": 236,
+    "top_240_hits": 208,
+    "exact": true,
+    "registration_error": 4.445436595154617e-07
+  },
+  {
+    "stream": 10,
+    "unique_displacements": 236,
+    "top_240_hits": 192,
+    "exact": true,
+    "registration_error": 5.182709937323615e-07
+  },
+  {
+    "stream": 11,
+    "unique_displacements": 236,
+    "top_240_hits": 190,
+    "exact": true,
+    "registration_error": 5.569643825031889e-07
+  },
+  {
+    "stream": 12,
+    "unique_displacements": 234,
+    "top_240_hits": 184,
+    "exact": true,
+    "registration_error": 4.976014730262435e-07
+  },
+  {
+    "stream": 13,
+    "unique_displacements": 230,
+    "top_240_hits": 170,
+    "exact": true,
+    "registration_error": 3.861451315090303e-07
+  },
+  {
+    "stream": 14,
+    "unique_displacements": 240,
+    "top_240_hits": 196,
+    "exact": true,
+    "registration_error": 3.597019741508056e-07
+  },
+  {
+    "stream": 15,
+    "unique_displacements": 236,
+    "top_240_hits": 190,
+    "exact": true,
+    "registration_error": 5.34357847727096e-07
+  },
+  {
+    "stream": 16,
+    "unique_displacements": 240,
+    "top_240_hits": 188,
+    "exact": true,
+    "registration_error": 4.6922452802411474e-07
+  },
+  {
+    "stream": 17,
+    "unique_displacements": 240,
+    "top_240_hits": 196,
+    "exact": true,
+    "registration_error": 7.852566063920596e-07
+  },
+  {
+    "stream": 18,
+    "unique_displacements": 240,
+    "top_240_hits": 178,
+    "exact": true,
+    "registration_error": 6.72574255261571e-07
+  },
+  {
+    "stream": 19,
+    "unique_displacements": 238,
+    "top_240_hits": 186,
+    "exact": true,
+    "registration_error": 4.52545493975472e-07
+  },
+  {
+    "stream": 20,
+    "unique_displacements": 238,
+    "top_240_hits": 184,
+    "exact": true,
+    "registration_error": 4.4697005919559774e-07
+  },
+  {
+    "stream": 21,
+    "unique_displacements": 240,
+    "top_240_hits": 204,
+    "exact": true,
+    "registration_error": 8.667647549698287e-07
+  },
+  {
+    "stream": 22,
+    "unique_displacements": 236,
+    "top_240_hits": 202,
+    "exact": true,
+    "registration_error": 4.891836000997518e-07
+  },
+  {
+    "stream": 23,
+    "unique_displacements": 232,
+    "top_240_hits": 196,
+    "exact": true,
+    "registration_error": 6.38073476555423e-07
+  },
+  {
+    "stream": 24,
+    "unique_displacements": 234,
+    "top_240_hits": 194,
+    "exact": true,
+    "registration_error": 6.20556576218928e-07
+  },
+  {
+    "stream": 25,
+    "unique_displacements": 240,
+    "top_240_hits": 192,
+    "exact": true,
+    "registration_error": 7.186574904269327e-07
+  },
+  {
+    "stream": 26,
+    "unique_displacements": 236,
+    "top_240_hits": 184,
+    "exact": true,
+    "registration_error": 3.9575451207113366e-07
+  },
+  {
+    "stream": 27,
+    "unique_displacements": 222,
+    "top_240_hits": 182,
+    "exact": true,
+    "registration_error": 6.877026033427769e-07
+  },
+  {
+    "stream": 28,
+    "unique_displacements": 240,
+    "top_240_hits": 206,
+    "exact": true,
+    "registration_error": 4.573454265160981e-07
+  },
+  {
+    "stream": 29,
+    "unique_displacements": 240,
+    "top_240_hits": 202,
+    "exact": true,
+    "registration_error": 4.3507182585084125e-07
+  },
+  {
+    "stream": 30,
+    "unique_displacements": 232,
+    "top_240_hits": 184,
+    "exact": true,
+    "registration_error": 3.995130444314765e-07
+  },
+  {
+    "stream": 31,
+    "unique_displacements": 236,
+    "top_240_hits": 198,
+    "exact": true,
+    "registration_error": 3.028243069636005e-07
+  },
+  {
+    "stream": 32,
+    "unique_displacements": 236,
+    "top_240_hits": 190,
+    "exact": true,
+    "registration_error": 4.0446861965248715e-07
+  },
+  {
+    "stream": 33,
+    "unique_displacements": 240,
+    "top_240_hits": 192,
+    "exact": true,
+    "registration_error": 5.013962135341776e-07
+  },
+  {
+    "stream": 34,
+    "unique_displacements": 228,
+    "top_240_hits": 190,
+    "exact": true,
+    "registration_error": 4.6385042575675106e-07
+  },
+  {
+    "stream": 35,
+    "unique_displacements": 236,
+    "top_240_hits": 180,
+    "exact": true,
+    "registration_error": 3.671779463792352e-07
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "harbor": "0.31.0",
+  "engine": "rootless Docker",
+  "command": "harbor run -p tasks/music-piano-ringdown-001 --agent <agent> --cpus ignore --jobs-dir <jobs> --job-name <job>",
+  "memory_mb": 4096,
+  "independent_network_none_input_hashes": {
+    "bank.wav": "964cda0443db544dc8fde7a17a9275b78a0c20046c68dcf2c41f3e04485a9bfd",
+    "power.png": "c20165e1bf8d4d9ad8f8d3aff7cfbb2a77cb9eb759c04e7c11f3b81df5b4d615",
+    "decay.avi": "1675a145b84137bb85a4ddfeaf54697f1036aba518d15a3d27f2d9507f3416cd"
+  },
+  "task_files_sha256": {
+    "NOTICE": "91c2ae295bf23dfc028fda34423146917b136eb11821afb4273b56150e958760",
+    "environment/Dockerfile": "51f4e32cd301aa5153e2320e3a4c6c643f7d5a9fabc07b571a2fd6bd65e7c379",
+    "environment/assets/bank.wav": "964cda0443db544dc8fde7a17a9275b78a0c20046c68dcf2c41f3e04485a9bfd",
+    "environment/assets/decay.avi": "1675a145b84137bb85a4ddfeaf54697f1036aba518d15a3d27f2d9507f3416cd",
+    "environment/assets/power.png": "c20165e1bf8d4d9ad8f8d3aff7cfbb2a77cb9eb759c04e7c11f3b81df5b4d615",
+    "instruction.md": "e1b0c782e48dd6d5a973f580debccddbd988f4611d9696fd924acf944c9ffe3d",
+    "solution/decode.py": "69df04066aeadbbc2c409d388efd342e6e1587b1b2d4646310485253fcd9afa9",
+    "solution/register.py": "e497ad262f5a14832b31237eb8b5a55dfafab5a24f3447c1ad3ba0b8aa66b696",
+    "solution/solve.sh": "a04a766783f5cbde6c957a8607e05927e89bfa303a708134d3f4292205b81330",
+    "task.toml": "9a8350fbca9d7302400387dcfb78718af2577c98116e838e3d48290746d0ebb2",
+    "tests/evaluate.py": "29f4ab42061bfa2c9c1e22a29fabd39bbdb890759cf4307de6fe11ffbad09481",
+    "tests/gt.json": "a5e7193ca36e73d5d1cb763d414a415a7dfd87b6ce7371e59ea6fd778f3670fd",
+    "tests/test.sh": "ec06904ff15e5d151c777fd2b5b488033bcf021f92d81bd3d7f5fab83f8e8dcc"
+  },
+  "jobs": [
+    {
+      "job": "nop-stage8441",
+      "agent": "nop",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "4ab41769434553cb08b01e9165ec30c39a3677e65cdb1fa68630c10ad6685b27",
+      "skipped_os_check": true,
+      "optional_download_failed": true
+    },
+    {
+      "job": "nop-stage8442",
+      "agent": "nop",
+      "mean": 0.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "4ab41769434553cb08b01e9165ec30c39a3677e65cdb1fa68630c10ad6685b27",
+      "skipped_os_check": true,
+      "optional_download_failed": true
+    },
+    {
+      "job": "oracle-stage8441",
+      "agent": "oracle",
+      "mean": 1.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "ebe55d95768c7c8c740b24531578b2837a7b3f3014ef27effe47f4e039816dec",
+      "skipped_os_check": true,
+      "optional_download_failed": false
+    },
+    {
+      "job": "oracle-stage8442",
+      "agent": "oracle",
+      "mean": 1.0,
+      "n_completed_trials": 1,
+      "n_errored_trials": 0,
+      "n_retries": 0,
+      "report_sha256": "ebe55d95768c7c8c740b24531578b2837a7b3f3014ef27effe47f4e039816dec",
+      "skipped_os_check": true,
+      "optional_download_failed": false
+    }
+  ]
+}

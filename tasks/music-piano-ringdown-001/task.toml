@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/music-piano-ringdown-001"
+version = "0.2.0"
+description = "Recover piano strike identities and trigger times from drifting calibration fringes and optically integrated ringdowns with photon counting noise and subpixel gate misalignment."
+keywords = ["vle", "acoustics", "interferometry", "piano", "phase-retrieval"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "FreePats and controlled physical simulation"
+source_id = "Upright Piano KW (2022-02-21), UprightPianoKW-SFZ+FLAC-20220221.7z, https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html"
+source_license = "CC0-1.0 (piano recordings), Original-Synthetic-CC-BY-4.0 (optical calibration and vibrometry)"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "192x192"
+video_fps = 240
+video_duration_sec = 2.4
+reward_rule = "1 iff both record and tick are exact for both triggers at every driver in all twelve trials, independent of order within a driver. Otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

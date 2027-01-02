@@ -1,0 +1,44 @@
+{
+  "png_chunks": [
+    "IDAT",
+    "IEND",
+    "IHDR"
+  ],
+  "columns": [
+    "correct_points",
+    "correct_ids",
+    "reward"
+  ],
+  "baselines": {
+    "rms": [
+      1,
+      14,
+      0
+    ],
+    "zero_crossings": [
+      5,
+      22,
+      0
+    ],
+    "spectral_peak": [
+      0,
+      20,
+      0
+    ],
+    "peak_level": [
+      2,
+      22,
+      0
+    ],
+    "pcm_bytes": [
+      1,
+      13,
+      0
+    ],
+    "ffv1_packets": [
+      1,
+      15,
+      0
+    ]
+  }
+}

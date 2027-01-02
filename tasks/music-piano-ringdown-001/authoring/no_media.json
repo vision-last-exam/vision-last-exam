@@ -1,0 +1,22 @@
+{
+  "prompt_order": {
+    "valid_format": true,
+    "correct_points": 2,
+    "total_points": 288,
+    "correct_ids": 14,
+    "correct_sites": 0,
+    "correct_runs": 0,
+    "continuous_score": 0.006944444444444444,
+    "reward": 0
+  },
+  "all_sidecars_cyclic": {
+    "valid_format": true,
+    "correct_points": 1,
+    "total_points": 288,
+    "correct_ids": 13,
+    "correct_sites": 0,
+    "correct_runs": 0,
+    "continuous_score": 0.003472222222222222,
+    "reward": 0
+  }
+}

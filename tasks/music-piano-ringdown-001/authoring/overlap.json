@@ -1,0 +1,9 @@
+{
+  "shared_kernel_rmse_levels": 1165.1266292651142,
+  "shared_kernel_rank": 10,
+  "separate_weights_rank": 144,
+  "moment_reconstruction_max_error": 2.099882767669925e-15,
+  "largest_shift_difference_from_fit": 9.517807003089906e-06,
+  "max_shift_interval_width_pitch": 0.0009718795341501722,
+  "maximum_flat_residual_levels": 0.49804353031504434
+}

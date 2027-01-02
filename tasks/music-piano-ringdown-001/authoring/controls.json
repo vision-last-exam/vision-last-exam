@@ -1,0 +1,155 @@
+{
+  "rms_range": [
+    0.17929057430337655,
+    0.17929162146671182
+  ],
+  "scores": {
+    "order": {
+      "correct_points": 2,
+      "correct_ids": 14,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "rms": {
+      "correct_points": 2,
+      "correct_ids": 19,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "zero_crossings": {
+      "correct_points": 0,
+      "correct_ids": 16,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "crest": {
+      "correct_points": 0,
+      "correct_ids": 16,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "map_moments_nearest": {
+      "correct_points": 2,
+      "correct_ids": 26,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "map_moments_ridge": {
+      "correct_points": 2,
+      "correct_ids": 29,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "map_histogram_nearest": {
+      "correct_points": 1,
+      "correct_ids": 22,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "map_histogram_ridge": {
+      "correct_points": 0,
+      "correct_ids": 19,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "power_nearest": {
+      "correct_points": 1,
+      "correct_ids": 17,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "power_ridge": {
+      "correct_points": 0,
+      "correct_ids": 26,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "packet_size_nearest": {
+      "correct_points": 1,
+      "correct_ids": 15,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "packet_size_ridge": {
+      "correct_points": 1,
+      "correct_ids": 17,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "mean_std_nearest": {
+      "correct_points": 1,
+      "correct_ids": 16,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "mean_std_ridge": {
+      "correct_points": 2,
+      "correct_ids": 18,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "histogram_nearest": {
+      "correct_points": 1,
+      "correct_ids": 8,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "histogram_ridge": {
+      "correct_points": 1,
+      "correct_ids": 9,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "endpoints_nearest": {
+      "correct_points": 0,
+      "correct_ids": 16,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "endpoints_ridge": {
+      "correct_points": 0,
+      "correct_ids": 13,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "difference_energy_nearest": {
+      "correct_points": 1,
+      "correct_ids": 22,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "difference_energy_ridge": {
+      "correct_points": 3,
+      "correct_ids": 20,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    },
+    "power_matched_filter": {
+      "correct_points": 2,
+      "correct_ids": 20,
+      "correct_sites": 0,
+      "correct_runs": 0,
+      "reward": 0
+    }
+  }
+}

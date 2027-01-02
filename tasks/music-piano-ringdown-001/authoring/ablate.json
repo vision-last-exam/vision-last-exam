@@ -1,0 +1,101 @@
+{
+  "metric": "minimum RMS pixel residual in sensor counts",
+  "trials": [
+    {
+      "correct": 1899.1027288609992,
+      "rounded_gates": 21220719.245807886,
+      "offset_one_gate": 17154622.451232195,
+      "speed_off_by_one": 145201.03498238794,
+      "uniform": 17684049.95780653,
+      "neighboring_trial": 16484468.193082144
+    },
+    {
+      "correct": 1645.527142492119,
+      "rounded_gates": 16949611.457781762,
+      "offset_one_gate": 10357765.562354373,
+      "speed_off_by_one": 128362.96189719738,
+      "uniform": 23666712.451219287,
+      "neighboring_trial": 21997372.420737732
+    },
+    {
+      "correct": 2020.9136607813432,
+      "rounded_gates": 25728905.23840745,
+      "offset_one_gate": 18214100.347624335,
+      "speed_off_by_one": 201143.66904104722,
+      "uniform": 40891401.45292679,
+      "neighboring_trial": 32495511.86696178
+    },
+    {
+      "correct": 1661.9531754109164,
+      "rounded_gates": 17979427.319486365,
+      "offset_one_gate": 11226194.965974946,
+      "speed_off_by_one": 303518.97729641496,
+      "uniform": 36568785.664380066,
+      "neighboring_trial": 32172057.563322593
+    },
+    {
+      "correct": 2263.548592557144,
+      "rounded_gates": 32805231.921077985,
+      "offset_one_gate": 28023307.042288058,
+      "speed_off_by_one": 526290.2612532355,
+      "uniform": 107509317.66116948,
+      "neighboring_trial": 53573328.94210941
+    },
+    {
+      "correct": 2533.9063583926136,
+      "rounded_gates": 41925916.48599346,
+      "offset_one_gate": 45159009.791441455,
+      "speed_off_by_one": 392502.5276850077,
+      "uniform": 67160423.73484005,
+      "neighboring_trial": 58435077.588517934
+    },
+    {
+      "correct": 1848.6268168781614,
+      "rounded_gates": 22443035.679263756,
+      "offset_one_gate": 14987311.558754923,
+      "speed_off_by_one": 171645.08650779593,
+      "uniform": 36049075.07016379,
+      "neighboring_trial": 34074434.529484674
+    },
+    {
+      "correct": 2836.2288987179763,
+      "rounded_gates": 49871446.42707165,
+      "offset_one_gate": 23663095.368483532,
+      "speed_off_by_one": 499484.9555908697,
+      "uniform": 116754275.04033254,
+      "neighboring_trial": 103058683.15594582
+    },
+    {
+      "correct": 2159.535221024989,
+      "rounded_gates": 28600765.53645565,
+      "offset_one_gate": 17870736.536360815,
+      "speed_off_by_one": 347590.81822080415,
+      "uniform": 50566936.14309178,
+      "neighboring_trial": 62693274.71671525
+    },
+    {
+      "correct": 1976.7745404588259,
+      "rounded_gates": 23922206.4616862,
+      "offset_one_gate": 14676891.551647969,
+      "speed_off_by_one": 188095.0295559294,
+      "uniform": 40616604.61014983,
+      "neighboring_trial": 34429039.01557028
+    },
+    {
+      "correct": 3021.53301575483,
+      "rounded_gates": 56460328.58708333,
+      "offset_one_gate": 47420962.739434645,
+      "speed_off_by_one": 541304.7623584776,
+      "uniform": 65421661.89549543,
+      "neighboring_trial": 88592945.26022735
+    },
+    {
+      "correct": 1214.9731345259502,
+      "rounded_gates": 8818659.50535845,
+      "offset_one_gate": 5992512.772613154,
+      "speed_off_by_one": 35501.96000401693,
+      "uniform": 17932921.04532834,
+      "neighboring_trial": 16078896.597016329
+    }
+  ]
+}
