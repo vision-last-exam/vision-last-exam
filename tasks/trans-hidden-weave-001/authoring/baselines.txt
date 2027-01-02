@@ -1,0 +1,4 @@
+572 vehicles; nearest appearance right: 0.31
+vehicles right 514/572, lane changers right 26/62 among 56 listed (gap 1.2, time weight 0.01)
+vehicles right 508/572, lane changers right 29/62 among 64 listed (gap 0.8, time weight 0)
+vehicles right 503/572, lane changers right 25/62 among 50 listed (gap 1.2, time weight 0)

@@ -1,0 +1,38 @@
+[
+ {
+  "run": "hw_opus_1",
+  "version": "80 vehicles, 15 changers, 07:50 recording",
+  "model": "Claude Opus 5.6, high",
+  "matched": "15/15",
+  "listed": 15,
+  "minutes": 4.2,
+  "reward": 1
+ },
+ {
+  "run": "hw_opus_2",
+  "version": "244 vehicles, 33 changers",
+  "model": "Claude Opus 5.6, high",
+  "matched": "30/33 as graded; all 32 listed identities right, truth of that version was faulty",
+  "listed": 32,
+  "minutes": 23.0,
+  "reward": "void (faulty truth)"
+ },
+ {
+  "run": "hw_opus_3",
+  "version": "submitted media and prompt",
+  "model": "Claude Opus 5.6, high",
+  "matched": "62/62",
+  "listed": 63,
+  "minutes": 33.7,
+  "reward": 0,
+  "note": "one false entry: a car that stayed in lane 5 was paired with a car that had joined from the ramp"
+ },
+ {
+  "run": "hw_son55_1",
+  "version": "submitted media and prompt",
+  "model": "Claude Sonnet 5.5, high",
+  "matched": "21/62",
+  "listed": 39,
+  "reward": 0
+ }
+]
