@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/trans-parking-gantry-001"
+version = "0.1.0"
+description = "Use a moving stereo rig to place three parallel gantry tracks through a diagonal parking row after towing three vehicles."
+keywords = ["vle", "vision", "transport", "stereo", "motion scale", "oriented clearance"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "KITTI Vision Benchmark Suite"
+source_id = "Tracking training sequence 0011, frames 110 to 204 every second frame, cameras 02 and 03"
+source_license = "CC-BY-NC-SA-3.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "560x548"
+video_fps = 5.0
+video_duration_sec = 9.6
+reward_rule = "An admissible three-car removal, heading and offset must achieve a common strip width within 0.55 m of the joint optimum, inclusive."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
