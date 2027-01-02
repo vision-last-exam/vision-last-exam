@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/comm-finger-load-transfer-001"
+version = "0.1.0"
+description = "Find the two touch gestures with the strongest reversal in how the fingers share load."
+keywords = ["vle", "vision", "comm", "touch", "contact-pressure"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D11 Human Communication"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "PressureVisionDB"
+source_id = "9010_cray_crane/press_fingers_high_5x_{left,right}"
+source_license = "MIT"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "1320x680"
+video_fps = 15
+video_duration_sec = 20
+reward_rule = "Both press IDs and their corresponding leading donor digits must match the unique maximum reversal, in either order."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
