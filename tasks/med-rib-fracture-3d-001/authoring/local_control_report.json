@@ -1,0 +1,58 @@
+{
+  "control_type": "blinded_4afc_3_same_scan_intact_rib_distractors_triplanar",
+  "model": "gpt-6.3-astra (xhigh)",
+  "correct": 6,
+  "total": 7,
+  "accuracy": 0.8571,
+  "trials": {
+    "trial_01": {
+      "scan": "scan_a",
+      "gt_idx": 1,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    },
+    "trial_02": {
+      "scan": "scan_a",
+      "gt_idx": 2,
+      "gt": "D",
+      "pred": "D",
+      "correct": true
+    },
+    "trial_03": {
+      "scan": "scan_a",
+      "gt_idx": 3,
+      "gt": "D",
+      "pred": "C",
+      "correct": false
+    },
+    "trial_04": {
+      "scan": "scan_b",
+      "gt_idx": 1,
+      "gt": "D",
+      "pred": "D",
+      "correct": true
+    },
+    "trial_05": {
+      "scan": "scan_b",
+      "gt_idx": 2,
+      "gt": "D",
+      "pred": "D",
+      "correct": true
+    },
+    "trial_06": {
+      "scan": "scan_d",
+      "gt_idx": 1,
+      "gt": "D",
+      "pred": "D",
+      "correct": true
+    },
+    "trial_07": {
+      "scan": "scan_d",
+      "gt_idx": 2,
+      "gt": "A",
+      "pred": "A",
+      "correct": true
+    }
+  }
+}

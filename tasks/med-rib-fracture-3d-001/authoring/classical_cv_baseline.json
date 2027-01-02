@@ -1,0 +1,29 @@
+[
+  {
+    "method": "3D_bone_zgrad_p99.85",
+    "reward": 0,
+    "scans_passed": 0,
+    "tp": 1,
+    "gt": 7,
+    "fp": 15,
+    "fn": 6
+  },
+  {
+    "method": "3D_bone_zgrad_p99.92",
+    "reward": 0,
+    "scans_passed": 0,
+    "tp": 1,
+    "gt": 7,
+    "fp": 15,
+    "fn": 6
+  },
+  {
+    "method": "3D_bone_zgrad_p99.96",
+    "reward": 0,
+    "scans_passed": 0,
+    "tp": 1,
+    "gt": 7,
+    "fp": 14,
+    "fn": 6
+  }
+]

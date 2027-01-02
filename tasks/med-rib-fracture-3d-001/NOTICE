@@ -1,0 +1,7 @@
+This task derives bone-windowed thoracic CT axial video sequences and radiologist-verified 3D rib fracture annotations from the RibFrac 2020 Dataset:
+
+- Dataset: RibFrac Dataset (MICCAI 2020 Rib Fracture Detection and Classification Challenge; volumes: RibFrac496, RibFrac185, RibFrac439, RibFrac11)
+- Authors: Liang Jin, Jiancheng Yang, Kaiming Kuang, Bingbing Ni, Yiyi Gao, Yingli Sun, Pan Gao, Weiling Ma, Mingyu Tan, Hui Kang, Jiajun Chen, Ming Li (EBioMedicine 2020; https://doi.org/10.1016/j.ebiom.2020.103106)
+- Source: https://ribfrac.grand-challenge.org/ and https://huggingface.co/datasets/MedOtter/RibFrac2020
+- License: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)
+- Modifications: Extracted 120-slice thoracic axial crops, applied standard clinical bone windowing (W=1800 HU, L=400 HU), and encoded high-quality silent grayscale H.264 MP4 volumes with anonymized scan IDs.

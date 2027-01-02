@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/med-rib-fracture-3d-001"
+version = "0.1.0"
+description = "Detect and localize radiologist-confirmed subtle cortical rib fractures with unknown per-scan counts (0-5, including a negative control) across four 3D bone-windowed thoracic CT volumes"
+keywords = ["vle", "real", "D02", "clinical-medicine", "micro-perception", "ct", "radiology", "rib-fracture"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "silent_video"
+source_platform = "HuggingFace / Grand-Challenge"
+source_id = "MedOtter/RibFrac2020 (RibFrac496, RibFrac185, RibFrac439, RibFrac11)"
+source_license = "CC-BY-NC-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "512x512"
+video_fps = 10
+video_duration_sec = 12.0
+reward_rule = "All 4/4 thoracic CT volumes pass simultaneously: exact per-scan fracture count match (0 FP, 0 FN; including 0 on negative control) and 1-to-1 physical 3D Euclidean localization within <= 8.0 mm using anisotropic voxel spacing."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

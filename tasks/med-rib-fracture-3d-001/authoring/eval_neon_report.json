@@ -1,0 +1,54 @@
+{
+  "reward": 0,
+  "schema_valid": true,
+  "errors": [],
+  "tolerance_mm": 8.0,
+  "scans_passed": 1,
+  "scans_total": 4,
+  "total_tp": 2,
+  "total_fp": 0,
+  "total_fn": 5,
+  "total_gt": 7,
+  "scans": {
+    "scan_a": {
+      "passed": false,
+      "pred_count": 1,
+      "gt_count": 3,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "matched_dists_mm": [
+        1.79
+      ]
+    },
+    "scan_b": {
+      "passed": false,
+      "pred_count": 0,
+      "gt_count": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "matched_dists_mm": []
+    },
+    "scan_c": {
+      "passed": true,
+      "pred_count": 0,
+      "gt_count": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "matched_dists_mm": []
+    },
+    "scan_d": {
+      "passed": false,
+      "pred_count": 1,
+      "gt_count": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "matched_dists_mm": [
+        3.47
+      ]
+    }
+  }
+}

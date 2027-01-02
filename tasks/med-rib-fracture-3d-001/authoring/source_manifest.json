@@ -1,0 +1,50 @@
+[
+  {
+    "scan_id": "scan_a",
+    "public_id": "RibFrac496",
+    "z_crop": [
+      15,
+      134
+    ],
+    "desc": "Right posterior-lateral scattered [2,1,3]",
+    "n_fractures": 3,
+    "min_dist_mm": 49.02,
+    "size_mb": 3.79
+  },
+  {
+    "scan_id": "scan_b",
+    "public_id": "RibFrac185",
+    "z_crop": [
+      115,
+      234
+    ],
+    "desc": "Bilateral opposite-chest pure inner-cortex buckles [3,3]",
+    "n_fractures": 2,
+    "min_dist_mm": 163.74,
+    "size_mb": 3.33
+  },
+  {
+    "scan_id": "scan_c",
+    "public_id": "RibFrac439",
+    "z_crop": [
+      42,
+      161
+    ],
+    "desc": "Negative trauma control [0 fractures]",
+    "n_fractures": 0,
+    "min_dist_mm": 999.0,
+    "size_mb": 1.72
+  },
+  {
+    "scan_id": "scan_d",
+    "public_id": "RibFrac11",
+    "z_crop": [
+      154,
+      273
+    ],
+    "desc": "Right anterior widely-separated buckle/nondisplaced [3,2]",
+    "n_fractures": 2,
+    "min_dist_mm": 75.66,
+    "size_mb": 1.59
+  }
+]
