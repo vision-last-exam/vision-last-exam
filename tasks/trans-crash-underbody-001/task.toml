@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-crash-underbody-001"
+version = "0.1.0"
+description = "Match 27 crash-tested cars to their underbodies filmed from a pit under the crash track"
+keywords = ["vle", "crash-test", "underbody", "cross-view", "matching", "vehicle", "D06", "trans"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "NHTSA Vehicle Crash Test Database"
+source_id = "27 frontal NCAP tests listed in authoring/sources.json"
+source_license = "Public-Domain-US-Government"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 108
+image_resolution = "1400x697"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 27 underbodies are matched to the correct car"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

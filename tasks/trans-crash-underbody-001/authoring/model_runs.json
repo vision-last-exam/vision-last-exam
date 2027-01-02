@@ -1,0 +1,186 @@
+[
+ {
+  "run": "crash_u1_opus",
+  "model": "Claude Opus 5.6, high, Claude Code",
+  "setup": "Docker, network limited to the model API, code execution on, web tools off",
+  "assets": "first version: rear pit pictures of 17 crashes were cropped to a square",
+  "minutes": 8.2,
+  "correct": 20,
+  "of": 27,
+  "wrong": {
+   "under_03": {
+    "answer": "car_04",
+    "truth": "car_15"
+   },
+   "under_04": {
+    "answer": "car_15",
+    "truth": "car_05"
+   },
+   "under_06": {
+    "answer": "car_16",
+    "truth": "car_08"
+   },
+   "under_13": {
+    "answer": "car_05",
+    "truth": "car_04"
+   },
+   "under_14": {
+    "answer": "car_12",
+    "truth": "car_22"
+   },
+   "under_25": {
+    "answer": "car_22",
+    "truth": "car_12"
+   },
+   "under_27": {
+    "answer": "car_08",
+    "truth": "car_16"
+   }
+  },
+  "reward": 0
+ },
+ {
+  "run": "crash_u2_opus",
+  "model": "Claude Opus 5.6, high, Claude Code",
+  "setup": "Docker, network limited to the model API, code execution on, web tools off",
+  "assets": "current framing; only difference to the released files: the maker name moulded into one fuel tank (under_16_rear) was not yet covered, and grey conversion rounding",
+  "minutes": 5.8,
+  "correct": 25,
+  "of": 27,
+  "wrong": {
+   "under_03": {
+    "answer": "car_05",
+    "truth": "car_15"
+   },
+   "under_04": {
+    "answer": "car_15",
+    "truth": "car_05"
+   }
+  },
+  "reward": 0
+ },
+ {
+  "run": "crash_u3_opus",
+  "model": "Claude Opus 5.6, high, Claude Code",
+  "setup": "Docker, network limited to the model API, code execution on, web tools off",
+  "assets": "submitted files",
+  "minutes": 17.1,
+  "correct": 22,
+  "of": 27,
+  "wrong": {
+   "under_02": {
+    "answer": "car_21",
+    "truth": "car_13"
+   },
+   "under_04": {
+    "answer": "car_04",
+    "truth": "car_05"
+   },
+   "under_09": {
+    "answer": "car_22",
+    "truth": "car_21"
+   },
+   "under_13": {
+    "answer": "car_05",
+    "truth": "car_04"
+   },
+   "under_14": {
+    "answer": "car_13",
+    "truth": "car_22"
+   }
+  },
+  "reward": 0
+ },
+ {
+  "run": "crash_son55_1",
+  "model": "Claude Sonnet 5.5, high, Claude Code",
+  "setup": "Docker, network limited to the model API, code execution on, web tools off",
+  "assets": "submitted files",
+  "minutes": 14.9,
+  "correct": 7,
+  "of": 27,
+  "wrong": {
+   "under_01": {
+    "answer": "car_01",
+    "truth": "car_09"
+   },
+   "under_02": {
+    "answer": "car_02",
+    "truth": "car_13"
+   },
+   "under_03": {
+    "answer": "car_05",
+    "truth": "car_15"
+   },
+   "under_04": {
+    "answer": "car_04",
+    "truth": "car_05"
+   },
+   "under_05": {
+    "answer": "car_24",
+    "truth": "car_02"
+   },
+   "under_08": {
+    "answer": "car_18",
+    "truth": "car_06"
+   },
+   "under_09": {
+    "answer": "car_09",
+    "truth": "car_21"
+   },
+   "under_11": {
+    "answer": "car_10",
+    "truth": "car_03"
+   },
+   "under_12": {
+    "answer": "car_12",
+    "truth": "car_26"
+   },
+   "under_13": {
+    "answer": "car_13",
+    "truth": "car_04"
+   },
+   "under_14": {
+    "answer": "car_17",
+    "truth": "car_22"
+   },
+   "under_15": {
+    "answer": "car_15",
+    "truth": "car_01"
+   },
+   "under_16": {
+    "answer": "car_22",
+    "truth": "car_17"
+   },
+   "under_17": {
+    "answer": "car_03",
+    "truth": "car_18"
+   },
+   "under_18": {
+    "answer": "car_14",
+    "truth": "car_20"
+   },
+   "under_20": {
+    "answer": "car_20",
+    "truth": "car_14"
+   },
+   "under_21": {
+    "answer": "car_21",
+    "truth": "car_10"
+   },
+   "under_23": {
+    "answer": "car_06",
+    "truth": "car_24"
+   },
+   "under_25": {
+    "answer": "car_07",
+    "truth": "car_12"
+   },
+   "under_26": {
+    "answer": "car_26",
+    "truth": "car_07"
+   }
+  },
+  "reward": 0
+ }
+]

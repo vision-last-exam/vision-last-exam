@@ -1,0 +1,256 @@
+{
+ "database": "NHTSA Vehicle Crash Test Database, https://www.nhtsa.gov/research-data/research-testing-databases",
+ "api": "https://nrd.api.nhtsa.dot.gov/nhtsa/vehicle/api/v1/vehicle-database-test-results/get-multimedia-files/<test>",
+ "licence": "US Government work, public domain",
+ "pit_films_turned_180": [
+  10391,
+  10195,
+  10383
+ ],
+ "permutation_seed": "numpy default_rng(606)",
+ "tests": [
+  {
+   "test": 9997,
+   "title": "35 MPH NCAP FRONTAL - 2017 CHRYSLER 200C 4-DOOR SEDAN",
+   "under": "under_02",
+   "car": "car_13",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v00000/v09900/v09997C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v00000/v09900/v09997C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v00000/v09900/v09997C015.wmv"
+  },
+  {
+   "test": 9999,
+   "title": "35 MPH NCAP FRONTAL - 2017 FORD F-250 SUPERCREW 4-DOOR TRUCK",
+   "under": "under_22",
+   "car": "car_23",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v00000/v09900/v09999C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v00000/v09900/v09999C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v00000/v09900/v09999C015.wmv"
+  },
+  {
+   "test": 10000,
+   "title": "35 MPH NCAP FRONTAL - 2017 MAZDA 3 4-DOOR SEDAN",
+   "under": "under_14",
+   "car": "car_22",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10000C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10000C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10000C015.wmv"
+  },
+  {
+   "test": 10007,
+   "title": "35 MPH NCAP FRONTAL - 2017 LEXUS RX 350 5-DOOR MPV",
+   "under": "under_26",
+   "car": "car_07",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10007C005.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10007C006.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10007C014.wmv"
+  },
+  {
+   "test": 10027,
+   "title": "35 MPH NCAP FRONTAL - 2017 CADILLAC ATS-V 4-DOOR SEDAN",
+   "under": "under_17",
+   "car": "car_18",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10027C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10027C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10027C015.wmv"
+  },
+  {
+   "test": 10031,
+   "title": "35 MPH NCAP FRONTAL - 2017 LEXUS IS 200T 4-DOOR SEDAN",
+   "under": "under_01",
+   "car": "car_09",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10031C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10031C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10031C015.wmv"
+  },
+  {
+   "test": 10034,
+   "title": "35 MPH NCAP FRONTAL - 2017 HONDA RIDGELINE 4-DOOR TRUCK",
+   "under": "under_12",
+   "car": "car_26",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10034C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10034C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10034C015.wmv"
+  },
+  {
+   "test": 10039,
+   "title": "35 MPH NCAP FRONTAL - 2017 SMART FORTWO 2-DOOR COUPE",
+   "under": "under_07",
+   "car": "car_25",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10039C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10039C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10039C015.wmv"
+  },
+  {
+   "test": 10049,
+   "title": "35 MPH NCAP FRONTAL - 2017 NISSAN TITAN CREW CAB 4WD 4-DOOR TRUCK",
+   "under": "under_10",
+   "car": "car_27",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10049C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10049C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10049C015.wmv"
+  },
+  {
+   "test": 10050,
+   "title": "35 MPH NCAP FRONTAL - 2017 NISSAN FRONTIER CREW CAB 4WD 4-DOOR TRUCK",
+   "under": "under_20",
+   "car": "car_14",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10050C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10050C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10050C015.wmv"
+  },
+  {
+   "test": 10068,
+   "title": "35 MPH NCAP FRONTAL - 2017 FORD FOCUS RS 5-DOOR HATCHBACK",
+   "under": "under_23",
+   "car": "car_24",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10068C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10068C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10068C015.wmv"
+  },
+  {
+   "test": 10075,
+   "title": "35 MPH NCAP FRONTAL - 2017 MAZDA CX-5 TOURING AWD 5-DOOR MPV",
+   "under": "under_25",
+   "car": "car_12",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10075C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10075C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10075C015.wmv"
+  },
+  {
+   "test": 10076,
+   "title": "35 MPH NCAP FRONTAL - 2017 TESLA MODEL X 75D 5-DOOR MPV",
+   "under": "under_06",
+   "car": "car_08",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10076C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10076C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10076C015.wmv"
+  },
+  {
+   "test": 10088,
+   "title": "35 MPH NCAP FRONTAL - 2017 FORD F-250 SUPERCAB 4-DOOR TRUCK",
+   "under": "under_24",
+   "car": "car_11",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10088C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10088C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10000/v10088C015.wmv"
+  },
+  {
+   "test": 10150,
+   "title": "35 MPH NCAP FRONTAL - 2018 SUBARU LEGACY 2.5L /JAB 4-DOOR SEDAN",
+   "under": "under_04",
+   "car": "car_05",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10150C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10150C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10150C015.wmv"
+  },
+  {
+   "test": 10159,
+   "title": "35 MPH NCAP FRONTAL - 2018 JEEP COMPASS SPORT 4X4 5-DOOR MPV",
+   "under": "under_09",
+   "car": "car_21",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10159C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10159C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10159C015.wmv"
+  },
+  {
+   "test": 10168,
+   "title": "35 MPH NCAP FRONTAL - 2018 CHEVROLET CAMARO 1SS 2-DOOR COUPE",
+   "under": "under_05",
+   "car": "car_02",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10168C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10168C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10168C015.wmv"
+  },
+  {
+   "test": 10169,
+   "title": "35 MPH NCAP FRONTAL - 2018 AUDI Q5 2.0T QUATTRO 5-DOOR MPV",
+   "under": "under_11",
+   "car": "car_03",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10169C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10169C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10169C015.wmv"
+  },
+  {
+   "test": 10195,
+   "title": "35 MPH NCAP FRONTAL - 2018 FORD MUSTANG 2-DOOR COUPE",
+   "under": "under_08",
+   "car": "car_06",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10195C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10195C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10100/v10195C015.wmv"
+  },
+  {
+   "test": 10309,
+   "title": "35 MPH NCAP FRONTAL - 2018 JEEP GRAND CHEROKEE LAREDO 4X4 5-DOOR MPV",
+   "under": "under_21",
+   "car": "car_10",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10309C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10309C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10309C015.wmv"
+  },
+  {
+   "test": 10312,
+   "title": "35 MPH NCAP FRONTAL - 2018 NISSAN ARMADA 5-DOOR MPV",
+   "under": "under_15",
+   "car": "car_01",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10312C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10312C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10312C015.wmv"
+  },
+  {
+   "test": 10317,
+   "title": "35 MPH NCAP FRONTAL - 2018 SUBARU IMPREZA 2.0/JLB 5-DOOR HATCHBACK",
+   "under": "under_13",
+   "car": "car_04",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10317C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10317C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10317C015.wmv"
+  },
+  {
+   "test": 10320,
+   "title": "35 MPH NCAP FRONTAL - 2018 FORD EXPEDITION XLT MAX 4X4 5-DOOR MPV",
+   "under": "under_18",
+   "car": "car_20",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10320C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10320C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10320C015.wmv"
+  },
+  {
+   "test": 10346,
+   "title": "35 MPH NCAP FRONTAL - 2018 NISSAN ROGUE SPORT S AWD SUV",
+   "under": "under_16",
+   "car": "car_17",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10346C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10346C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10346C015.wmv"
+  },
+  {
+   "test": 10349,
+   "title": "35 MPH NCAP FRONTAL - 2018 NISSAN MAXIMA S 4-DOOR SEDAN",
+   "under": "under_19",
+   "car": "car_19",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10349C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10349C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10349C015.wmv"
+  },
+  {
+   "test": 10383,
+   "title": "35 MPH NCAP FRONTAL - 2018 TESLA MODEL 3 LONG RANGE 4-DOOR SEDAN",
+   "under": "under_27",
+   "car": "car_16",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10383C007.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10383C008.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10383C016.wmv"
+  },
+  {
+   "test": 10391,
+   "title": "35 MPH NCAP FRONTAL - 2019 SUBARU ASCENT 5-DOOR MPV",
+   "under": "under_03",
+   "car": "car_15",
+   "pit_front": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10391C006.wmv",
+   "pit_rear": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10391C007.wmv",
+   "side": "https://nrd-static.nhtsa.dot.gov/videos/vehdb/v10000/v10300/v10391C015.wmv"
+  }
+ ]
+}
